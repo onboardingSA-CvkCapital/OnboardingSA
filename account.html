@@ -86,6 +86,10 @@ select:disabled{background-color:#F4F6FA;cursor:default}
 @media (max-width:680px){.role{grid-template-columns:1fr}}
 .dob{display:grid;grid-template-columns:.8fr 1.4fr 1fr;gap:8px}
 .langs{display:flex;flex-wrap:wrap;gap:8px 18px}.langs label{display:flex;align-items:center;gap:7px;font-weight:400;font-size:14.5px;margin:0;cursor:pointer}.langs input{width:17px;height:17px;accent-color:var(--navy)}
+.phone{display:flex;align-items:stretch;border:1px solid #CBD2DC;border-radius:6px;overflow:hidden;background:#fff;height:44px}
+.phone:focus-within{outline:2px solid #C9D6EC;border-color:var(--navy)}
+.phone span{display:flex;align-items:center;padding:0 12px;background:#F4F6FA;border-right:1px solid #CBD2DC;font:600 15px Inter,system-ui,sans-serif;color:var(--navy);white-space:nowrap}
+.phone input{border:0!important;outline:none!important;height:auto!important;flex:1;min-width:0;letter-spacing:.02em}
 </style>
 </head>
 <body>
@@ -120,7 +124,7 @@ select:disabled{background-color:#F4F6FA;cursor:default}
   <form id="pForm" novalidate>
     <div class="blk"><h2>Personal details</h2><div class="f">
       <div><label for="fullName">Full name</label><input id="fullName" autocomplete="name"></div>
-      <div><label for="cell">Cell number</label><input id="cell" type="tel" inputmode="tel" autocomplete="tel"></div>
+      <div><label for="cellShow">Cell number</label><div class="phone"><span>🇿🇦 +27</span><input id="cellShow" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="72 123 4567"></div><input type="hidden" id="cell"></div>
       <div class="w"><label for="street">Street address</label><input id="street" autocomplete="street-address"></div>
       <div><label for="suburb">Suburb</label><input id="suburb"></div>
       <div><label for="postal">Postal code</label><input id="postal" inputmode="numeric" maxlength="4" autocomplete="postal-code"></div>
@@ -250,6 +254,12 @@ function setTowns(p, v) {
 
 // job titles
 let roles = [];
+// cell number: shown as +27 72 123 4567, stored as 0721234567
+function fmtCell(digits) { const d = digits.slice(0, 9); return [d.slice(0, 2), d.slice(2, 5), d.slice(5, 9)].filter(Boolean).join(" "); }
+function cellDigits(v) { let d = String(v || "").replace(/\D/g, ""); if (d.startsWith("27")) d = d.slice(2); if (d.startsWith("0")) d = d.slice(1); return d.slice(0, 9); }
+$("cellShow").addEventListener("input", () => { const d = cellDigits($("cellShow").value); $("cellShow").value = fmtCell(d); $("cell").value = d ? "0" + d : ""; });
+function showCell(v) { const d = cellDigits(v); $("cellShow").value = fmtCell(d); $("cell").value = d ? "0" + d : ""; }
+
 // languages: tick boxes
 const LANGS = ["English", "Afrikaans", "isiZulu", "isiXhosa", "Sepedi", "Setswana", "Sesotho", "Xitsonga", "siSwati", "Tshivenda", "isiNdebele"];
 $("langs").innerHTML = LANGS.map(l => `<label><input type="checkbox" value="${l}">${l}</label>`).join("");
@@ -407,7 +417,7 @@ function setForm(d) {
   roles = Array.isArray(d.roles) ? d.roles.slice() : [];
   buildRoleSel();
   $("alerts").checked = !!d.alerts;
-  showDob(d.dob);
+  showDob(d.dob); showCell(d.cell);
   edu = Array.isArray(d.education) && d.education.length ? d.education.map(q => ({ ...q }))
       : (d.qualification ? [{ level: d.qualification, field: d.field || "", institution: d.institution || "", year: d.qualYear || "" }] : []);
   drawEdu();
