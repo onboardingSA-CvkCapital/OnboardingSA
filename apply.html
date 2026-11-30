@@ -181,6 +181,8 @@ document.getElementById('f').onsubmit=async e=>{
     const d={uid:window.acctUid,name:v('name'),report_email:v('report'),pnet_email:v('pe'),titles:t,signed_up:new Date().toISOString()};
     if(pw) d.pnet_password=pw;
     if(idn) d.id_number=idn;
+    const P=window.acctProfile||{}, keys=['fullName','nationality','province','town','age','licence','gender','race','homeLang','marital','vaccinated','relocate','institution','employer','position','started','notice','qualification','field','experience','status','registration','currentSalary','expectedSalary','jobType'];
+    d.profile={}; keys.forEach(k=>{ if(P[k]) d.profile[k]=P[k]; });
     const body=new URLSearchParams(); body.append(FORM_ENTRY,await lock(d));
     await fetch(FORM_ACTION,{method:'POST',mode:'no-cors',body});
     const keep={name:d.name,report_email:d.report_email,pnet_email:d.pnet_email,titles:t,updated:d.signed_up,
@@ -213,6 +215,7 @@ onAuthStateChanged(auth, async u => {
   if (!u) return;
   let p = {};
   try { const s = await getDoc(doc(db, "profiles", u.uid)); p = s.exists() ? s.data() : {}; } catch (e) {}
+  window.acctProfile = p;
   window.saveAuto = keep => setDoc(doc(db, "profiles", u.uid), { autoApply: keep }, { merge: true });
   window.fillSaved(p.autoApply || null, { name: p.fullName || u.displayName || "", email: u.email || "" });
 });

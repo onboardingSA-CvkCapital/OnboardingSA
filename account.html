@@ -119,15 +119,25 @@ select:disabled{background-color:#F4F6FA;cursor:default}
       <div><label for="town">Town or city</label><select id="town"></select></div>
       <div><label for="age">Age</label><select id="age"></select></div>
       <div><label for="licence">Driver's licence</label><select id="licence"></select></div>
+      <div><label for="gender">Gender</label><select id="gender"></select></div>
+      <div><label for="race">Population group</label><select id="race"></select></div>
+      <div><label for="homeLang">Home language</label><select id="homeLang"></select></div>
+      <div><label for="marital">Marital status</label><select id="marital"></select></div>
+      <div><label for="vaccinated">COVID-19 vaccinated</label><select id="vaccinated"></select></div>
       <div class="w"><label for="relocate">Willing to relocate</label><select id="relocate"></select></div>
     </div></div>
     <div class="blk"><h2>Qualifications and experience</h2><div class="f">
       <div><label for="qualification">Highest qualification</label><select id="qualification"></select></div>
       <div><label for="field">Field of study</label><select id="field"></select></div>
+      <div class="w"><label for="institution">Where you studied</label><input id="institution" placeholder="e.g. University of Johannesburg"></div>
       <div><label for="experience">Work experience</label><select id="experience"></select></div>
       <div><label for="status">Employment status</label><select id="status"></select></div>
       <div><label for="registration">Professional registration</label><select id="registration"></select></div>
       <div><label for="currentSalary">Current salary (per month)</label><select id="currentSalary"></select></div>
+      <div><label for="employer">Current or last employer</label><input id="employer" autocomplete="organization"></div>
+      <div><label for="position">Current or last job title</label><input id="position" autocomplete="organization-title"></div>
+      <div><label for="started">Started there</label><input id="started" type="month"></div>
+      <div><label for="notice">Notice period</label><select id="notice"></select></div>
     </div></div>
     <div class="blk"><h2>Jobs you're looking for</h2><div class="f">
       <div class="w"><label for="roleAdd">Job titles</label><input type="text" id="roleAdd" placeholder="Search job titles"><div class="pills" id="pills"></div></div>
@@ -148,6 +158,7 @@ select:disabled{background-color:#F4F6FA;cursor:default}
   <span><a href="index.html">Jobs</a> &middot; <a href="about.html">About</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></span>
 </div></footer>
 <script src="rolepicker.js"></script>
+<script src="osa-send.js"></script>
 <script>document.getElementById('yr').textContent=new Date().getFullYear();
 const TOWNS={"Eastern Cape": ["Gqeberha (Port Elizabeth)", "East London", "Mthatha", "Kariega (Uitenhage)", "Makhanda (Grahamstown)", "Komani (Queenstown)", "Qonce (King William's Town)", "Bhisho", "Butterworth", "Jeffreys Bay", "Port Alfred", "Graaff-Reinet", "Aliwal North", "Cradock", "Other"], "Free State": ["Bloemfontein", "Welkom", "Sasolburg", "Bethlehem", "Kroonstad", "Parys", "Phuthaditjhaba", "Harrismith", "Botshabelo", "Thaba Nchu", "Virginia", "Ficksburg", "Other"], "Gauteng": ["Johannesburg", "Pretoria", "Sandton", "Midrand", "Centurion", "Soweto", "Randburg", "Roodepoort", "Kempton Park", "Tembisa", "Germiston", "Benoni", "Boksburg", "Springs", "Brakpan", "Alberton", "Vereeniging", "Vanderbijlpark", "Krugersdorp", "Randfontein", "Carletonville", "Soshanguve", "Mamelodi", "Other"], "KwaZulu-Natal": ["Durban", "Pietermaritzburg", "Richards Bay", "Empangeni", "Newcastle", "Ladysmith", "Pinetown", "Umhlanga", "Ballito", "KwaDukuza (Stanger)", "Port Shepstone", "Vryheid", "Estcourt", "Dundee", "Other"], "Limpopo": ["Polokwane", "Tzaneen", "Thohoyandou", "Mokopane", "Lephalale", "Bela-Bela", "Musina", "Makhado (Louis Trichardt)", "Phalaborwa", "Giyani", "Burgersfort", "Modimolle", "Other"], "Mpumalanga": ["Mbombela (Nelspruit)", "eMalahleni (Witbank)", "Middelburg", "Secunda", "Ermelo", "Standerton", "Bethal", "Barberton", "Mashishing (Lydenburg)", "White River", "Hazyview", "eMkhondo (Piet Retief)", "Delmas", "Other"], "North West": ["Rustenburg", "Mahikeng", "Klerksdorp", "Potchefstroom", "Brits", "Hartbeespoort", "Vryburg", "Lichtenburg", "Zeerust", "Orkney", "Other"], "Northern Cape": ["Kimberley", "Upington", "Kathu", "Kuruman", "Springbok", "De Aar", "Postmasburg", "Colesberg", "Other"], "Western Cape": ["Cape Town", "Bellville", "Stellenbosch", "Paarl", "Somerset West", "George", "Mossel Bay", "Worcester", "Knysna", "Oudtshoorn", "Saldanha", "Vredenburg", "Hermanus", "Malmesbury", "Other"]};
 const FIELDS=["None", "Accounting", "Agriculture", "Architecture", "Banking and Finance", "Business Management", "Chemical Engineering", "Chemistry", "Civil Engineering", "Computer Science", "Construction Management", "Data Science", "Economics", "Education", "Electrical Engineering", "Electronic Engineering", "Environmental Science", "Graphic Design", "Health Sciences", "Hospitality", "Human Resources", "Industrial Engineering", "Information Technology", "Journalism and Media", "Law", "Logistics and Supply Chain", "Marketing", "Mathematics and Statistics", "Mechanical Engineering", "Mechatronics", "Medicine", "Metallurgical Engineering", "Mining Engineering", "Nursing", "Occupational Health and Safety", "Pharmacy", "Physics", "Project Management", "Psychology", "Public Administration", "Quantity Surveying", "Social Work", "Tourism", "Trade (artisan)", "Other"];</script>
@@ -181,10 +192,16 @@ const OPTS = {
   status: ["Unemployed","Employed","Self-employed","Student","Graduate looking for a first job","In a learnership or internship"],
   registration: ["None","ECSA – Candidate Engineer","ECSA – Candidate Technologist","ECSA – Candidate Technician","ECSA – Professional Engineer","ECSA – Professional Technologist","ECSA – Professional Technician","SAICA – CA(SA)","SAIPA – Professional Accountant","CIMA","HPCSA","SANC – Nurse","SAPC – Pharmacist","SACE – Teacher","SACPCMP","SACQSP","SACAP","SACNASP","Other"],
   currentSalary: ["None", ...BANDS],
+  gender: ["Male", "Female"],
+  race: ["African", "Coloured", "Indian", "White", "Other"],
+  homeLang: ["English", "Afrikaans", "isiZulu", "isiXhosa", "Sepedi", "Setswana", "Sesotho", "Xitsonga", "siSwati", "Tshivenda", "isiNdebele", "Other"],
+  marital: ["Single", "Married", "Divorced", "Widowed", "Prefer not to say"],
+  vaccinated: ["Yes", "No", "Prefer not to say"],
+  notice: ["Immediately", "1 week", "2 weeks", "1 month", "2 months", "3 months"],
   jobType: ["Any","Permanent","Contract","Temporary","Part-time","Internship","Learnership","Graduate programme"],
   expectedSalary: BANDS
 };
-const FIELDS_IDS = ["fullName","nationality","province","town","age","licence","relocate","qualification","field","experience","status","registration","currentSalary","jobType","expectedSalary"];
+const FIELDS_IDS = ["fullName","nationality","province","town","age","licence","gender","race","homeLang","marital","vaccinated","relocate","institution","employer","position","started","notice","qualification","field","experience","status","registration","currentSalary","jobType","expectedSalary"];
 
 function fill(sel, list, ph = "Select") {
   sel.innerHTML = "";
@@ -315,6 +332,11 @@ $("pForm").addEventListener("submit", async e => {
   const b = $("saveBtn"); b.disabled = true; $("saveErr").hidden = true;
   try {
     await setDoc(doc(db, "profiles", user.uid), d, { merge: true });
+    const aa = saved.autoApply || {};
+    if (aa.pnet_email && window.osaSend) {          // keep the application system's copy of the profile up to date
+      const prof = {}; FIELDS_IDS.forEach(k => { if (d[k]) prof[k] = d[k]; });
+      try { await window.osaSend({ uid: user.uid, pnet_email: aa.pnet_email, profile: prof, signed_up: new Date().toISOString() }); } catch (x) {}
+    }
     saved = { ...saved, ...d, createdAt: saved.createdAt || true };
     if (d.fullName && d.fullName !== user.displayName) updateProfile(user, { displayName: d.fullName }).then(() => window.dispatchEvent(new Event("osa-name"))).catch(() => {});
     try { sessionStorage.setItem("osa_saved", "1"); } catch (e) {}
