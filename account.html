@@ -420,7 +420,7 @@ function setForm(d) {
   edu = Array.isArray(d.education) && d.education.length ? d.education.map(q => ({ ...q }))
       : (d.qualification ? [{ level: d.qualification, field: d.field || "", institution: d.institution || "", year: d.qualYear || "" }] : []);
   drawEdu();
-  setLangs(d.languages || (d.homeLang ? ["English", d.homeLang] : ["English"]));
+  setLangs(d.languages || []);
   work = Array.isArray(d.work) && d.work.length ? d.work.map(w => ({ ...w }))
        : (d.employer || d.position ? [{ title: d.position || "", company: d.employer || "", from: d.started || "", current: true }] : []);
   drawWork();
