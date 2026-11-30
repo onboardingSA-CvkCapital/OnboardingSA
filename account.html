@@ -121,6 +121,9 @@ select:disabled{background-color:#F4F6FA;cursor:default}
     <div class="blk"><h2>Personal details</h2><div class="f">
       <div><label for="fullName">Full name</label><input id="fullName" autocomplete="name"></div>
       <div><label for="cell">Cell number</label><input id="cell" type="tel" inputmode="tel" autocomplete="tel"></div>
+      <div class="w"><label for="street">Street address</label><input id="street" autocomplete="street-address"></div>
+      <div><label for="suburb">Suburb</label><input id="suburb"></div>
+      <div><label for="postal">Postal code</label><input id="postal" inputmode="numeric" maxlength="4" autocomplete="postal-code"></div>
       <div><label for="nationality">Nationality</label><select id="nationality"></select></div>
       <div><label for="province">Province</label><select id="province"></select></div>
       <div><label for="town">Town or city</label><select id="town"></select></div>
@@ -129,23 +132,27 @@ select:disabled{background-color:#F4F6FA;cursor:default}
       <div><label for="gender">Gender</label><select id="gender"></select></div>
       <div><label for="race">Population group</label><select id="race"></select></div>
       <div><label for="homeLang">Home language</label><select id="homeLang"></select></div>
+      <div><label for="permit">Work permit</label><select id="permit"></select></div>
+      <div><label for="transport">Own transport</label><select id="transport"></select></div>
       <div><label for="disability">Disability</label><select id="disability"></select></div>
+      <div><label for="criminal">Criminal record</label><select id="criminal"></select></div>
+      <div><label for="dismissed">Ever dismissed from a job</label><select id="dismissed"></select></div>
       <div><label for="marital">Marital status</label><select id="marital"></select></div>
       <div><label for="vaccinated">COVID-19 vaccinated</label><select id="vaccinated"></select></div>
       <div class="w"><label>Languages you speak</label><div class="langs" id="langs"></div></div>
       <div><label for="relocate">Willing to relocate</label><select id="relocate"></select></div>
       <div><label for="workWhere">Where you want to work</label><select id="workWhere"></select></div>
     </div></div>
-    <div class="blk"><h2>Qualifications and experience</h2><div class="f">
-      <div><label for="qualification">Highest qualification</label><select id="qualification"></select></div>
-      <div><label for="field">Field of study</label><select id="field"></select></div>
-      <div><label for="qualYear">Year completed</label><select id="qualYear"></select></div>
-      <div><label for="institution">Where you studied</label><input id="institution" placeholder="e.g. University of Johannesburg"></div>
+    <div class="blk"><h2>Experience</h2><div class="f">
       <div><label for="experience">Years of experience</label><select id="experience"></select></div>
       <div><label for="status">Employment status</label><select id="status"></select></div>
       <div><label for="registration">Professional registration</label><select id="registration"></select></div>
       <div><label for="currentSalary">Current salary (per month)</label><select id="currentSalary"></select></div>
       <div><label for="notice">Notice period</label><select id="notice"></select></div>
+    </div></div>
+    <div class="blk"><h2>Qualifications</h2><div class="f">
+      <div class="w" id="edu"></div>
+      <div class="w"><button type="button" class="sec" id="addEdu">Add another qualification</button></div>
     </div></div>
     <div class="blk"><h2>Work experience</h2><div class="f">
       <div class="w" id="work"></div>
@@ -215,20 +222,24 @@ const OPTS = {
   industry: ["Manufacturing", "Mining", "Engineering", "Construction", "Chemicals", "Energy and Utilities", "Automotive", "Food and Beverage", "FMCG", "Information Technology", "Telecommunications", "Banking and Finance", "Insurance", "Retail", "Logistics and Transport", "Healthcare", "Education", "Government", "Agriculture", "Hospitality", "Legal", "Media and Marketing", "Property", "Other"],
   jobFunction: ["Engineering", "Production and Operations", "Maintenance", "Quality", "Health and Safety", "Project Management", "Information Technology", "Data and Analytics", "Finance and Accounting", "Sales", "Marketing", "Human Resources", "Administration", "Customer Service", "Supply Chain and Logistics", "Procurement", "Legal", "Healthcare", "Education", "Science and Research", "Other"],
   remote: ["Yes", "No"],
+  transport: ["Yes", "No"],
+  criminal: ["No", "Yes"],
+  dismissed: ["No", "Yes"],
+  permit: ["Not needed (South African or permanent resident)", "Yes", "No"],
   marital: ["Single", "Married", "Divorced", "Widowed", "Prefer not to say"],
   vaccinated: ["Yes", "No", "Prefer not to say"],
   notice: ["Immediately", "1 week", "2 weeks", "1 month", "2 months", "3 months"],
   jobType: ["Any","Permanent","Contract","Temporary","Part-time","Internship","Learnership","Graduate programme"],
   expectedSalary: BANDS
 };
-const FIELDS_IDS = ["fullName","nationality","cell","province","town","dob","licence","disability","workWhere","qualYear","industry","jobFunction","remote","gender","race","homeLang","marital","vaccinated","relocate","institution","notice","qualification","field","experience","status","registration","currentSalary","jobType","expectedSalary"];
+const FIELDS_IDS = ["fullName","nationality","cell","street","suburb","postal","transport","criminal","dismissed","permit","province","town","dob","licence","disability","workWhere","industry","jobFunction","remote","gender","race","homeLang","marital","vaccinated","relocate","notice","experience","status","registration","currentSalary","jobType","expectedSalary"];
 
 function fill(sel, list, ph = "Select") {
   sel.innerHTML = "";
   sel.add(new Option(ph, ""));
   list.forEach(v => sel.add(new Option(v, v)));
 }
-for (const [id, list] of Object.entries(OPTS)) fill($(id), list);
+for (const [id, list] of Object.entries(OPTS)) if ($(id)) fill($(id), list);
 fill($("town"), [], "Select a province first");
 $("province").addEventListener("change", () => setTowns($("province").value, ""));
 function setTowns(p, v) {
@@ -256,6 +267,35 @@ const setLangs = v => $("langs").querySelectorAll("input").forEach(i => { i.chec
   ["dobD", "dobM", "dobY"].forEach(id => $(id).addEventListener("change", sync));
 })();
 function showDob(v) { const [y, m, d] = (v || "--").split("-"); $("dobY").value = y || ""; $("dobM").value = m || ""; $("dobD").value = d || ""; $("dob").value = v || ""; }
+
+// qualifications: one box per qualification
+const QUALS = OPTS.qualification, FIELDS_OF_STUDY = OPTS.field;
+let edu = [];
+function eduBox(q, i) {
+  const box = document.createElement("div"); box.className = "role";
+  const sel = (list, v, ph) => `<select>${[`<option value="">${ph}</option>`].concat(list.map(x => `<option${x === v ? " selected" : ""}>${x}</option>`)).join("")}</select>`;
+  box.innerHTML = `<div><label>Qualification</label>${sel(QUALS, q.level, "Select")}</div>
+    <div><label>Field of study</label>${sel(FIELDS_OF_STUDY, q.field, "Select")}</div>
+    <div><label>Institution</label><input class="inst" placeholder="e.g. University of Johannesburg"></div>
+    <div class="yr"><label>Year completed</label>${sel(YEARS, q.year, "Year")}</div>
+    <label class="w tick"><input type="checkbox" class="cur"><span>Still studying</span></label>
+    ${edu.length > 1 ? '<button type="button" class="link rm">Remove</button>' : ""}`;
+  box.querySelector(".inst").value = q.institution || "";
+  const cur = box.querySelector(".cur"); cur.checked = !!q.studying;
+  const yr = box.querySelector(".yr"); yr.hidden = cur.checked; cur.onchange = () => { yr.hidden = cur.checked; };
+  const rm = box.querySelector(".rm"); if (rm) rm.onclick = () => { readEdu(); edu.splice(i, 1); drawEdu(); };
+  return box;
+}
+function drawEdu() { const el = $("edu"); el.innerHTML = ""; if (!edu.length) edu = [{}]; edu.forEach((q, i) => el.appendChild(eduBox(q, i))); }
+function readEdu() {
+  edu = [...$("edu").children].map(b => {
+    const s = b.querySelectorAll("select"), st = b.querySelector(".cur").checked;
+    return { level: s[0].value, field: s[1].value, institution: b.querySelector(".inst").value.trim(), year: st ? "" : s[2].value, studying: st };
+  });
+  return edu.filter(q => q.level || q.institution)
+    .sort((a, b) => QUALS.indexOf(b.level) - QUALS.indexOf(a.level));
+}
+$("addEdu").onclick = () => { readEdu(); edu.push({}); drawEdu(); };
 
 // work experience: one box per role, newest first
 const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
@@ -368,6 +408,9 @@ function setForm(d) {
   buildRoleSel();
   $("alerts").checked = !!d.alerts;
   showDob(d.dob);
+  edu = Array.isArray(d.education) && d.education.length ? d.education.map(q => ({ ...q }))
+      : (d.qualification ? [{ level: d.qualification, field: d.field || "", institution: d.institution || "", year: d.qualYear || "" }] : []);
+  drawEdu();
   setLangs(d.languages || (d.homeLang ? ["English", d.homeLang] : ["English"]));
   work = Array.isArray(d.work) && d.work.length ? d.work.map(w => ({ ...w }))
        : (d.employer || d.position ? [{ title: d.position || "", company: d.employer || "", from: d.started || "", current: true }] : []);
@@ -403,7 +446,10 @@ $("pForm").addEventListener("submit", async e => {
   const d = {};
   FIELDS_IDS.forEach(id => d[id] = $(id).value);
   d.roles = roles; d.alerts = $("alerts").checked;
-  d.work = readWork(); d.languages = getLangs(); d.email = user.email;
+  d.work = readWork(); d.languages = getLangs();
+  d.education = readEdu();
+  const top = d.education[0] || {};          // highest qualification, for job matching and recruiter forms
+  d.qualification = top.level || ""; d.field = top.field || ""; d.institution = top.institution || ""; d.qualYear = top.year || ""; d.email = user.email;
   d.updatedAt = serverTimestamp();
   if (!saved.createdAt) d.createdAt = serverTimestamp();
   const b = $("saveBtn"); b.disabled = true; $("saveErr").hidden = true;
@@ -411,7 +457,8 @@ $("pForm").addEventListener("submit", async e => {
     await setDoc(doc(db, "profiles", user.uid), d, { merge: true });
     const aa = saved.autoApply || {};
     if (aa.pnet_email && window.osaSend) {          // keep the application system's copy of the profile up to date
-      const prof = {}; FIELDS_IDS.forEach(k => { if (d[k]) prof[k] = d[k]; }); prof.work = d.work; prof.languages = d.languages;
+      const prof = {}; FIELDS_IDS.forEach(k => { if (d[k]) prof[k] = d[k]; }); prof.work = d.work; prof.languages = d.languages; prof.education = d.education;
+      Object.assign(prof, { qualification: d.qualification, field: d.field, institution: d.institution, qualYear: d.qualYear });
       try { await window.osaSend({ uid: user.uid, pnet_email: aa.pnet_email, profile: prof, signed_up: new Date().toISOString() }); } catch (x) {}
     }
     saved = { ...saved, ...d, createdAt: saved.createdAt || true };

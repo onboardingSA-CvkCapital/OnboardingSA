@@ -181,7 +181,7 @@ document.getElementById('f').onsubmit=async e=>{
     const d={uid:window.acctUid,name:v('name'),report_email:v('report'),pnet_email:v('pe'),titles:t,signed_up:new Date().toISOString()};
     if(pw) d.pnet_password=pw;
     if(idn) d.id_number=idn;
-    const P=window.acctProfile||{}, keys=['fullName','nationality','cell','province','town','dob','licence','disability','workWhere','qualYear','industry','jobFunction','remote','languages','gender','race','homeLang','marital','vaccinated','relocate','institution','employer','position','started','notice','qualification','field','experience','status','registration','currentSalary','expectedSalary','jobType','work'];
+    const P=window.acctProfile||{}, keys=['fullName','nationality','cell','street','suburb','postal','transport','criminal','dismissed','permit','province','town','dob','licence','disability','workWhere','qualYear','industry','jobFunction','remote','languages','education','gender','race','homeLang','marital','vaccinated','relocate','institution','employer','position','started','notice','qualification','field','experience','status','registration','currentSalary','expectedSalary','jobType','work'];
     d.profile={}; keys.forEach(k=>{ if(P[k]) d.profile[k]=P[k]; });
     const body=new URLSearchParams(); body.append(FORM_ENTRY,await lock(d));
     await fetch(FORM_ACTION,{method:'POST',mode:'no-cors',body});
