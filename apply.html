@@ -168,7 +168,15 @@ document.getElementById('f').onsubmit=async e=>{
   const t=roles.slice();
   const email=/^[^@\s]+@[^@\s]+\.[^@\s]+$/;
   const pw=document.getElementById('pp').value, idn=v('idn').replace(/\s/g,'');
-  if(!v('name')) return say('Please enter your full name.');
+  if(v('name').split(/\s+/).length<2) return say('Please enter your name and surname.');
+  {   // recruiter forms ask for these, so they must be on the profile before we apply
+    const P=window.acctProfile||{}, need=[['cell','Cell number'],['dob','Date of birth'],['gender','Gender'],['race','Population group'],
+      ['nationality','Nationality'],['homeLang','Home language'],['province','Province'],['town','Town or city'],['licence',"Driver's licence"],
+      ['qualification','Qualifications'],['experience','Years of experience'],['notice','Notice period'],['expectedSalary','Expected salary']];
+    const miss=need.filter(([k])=>!P[k]).map(([,l])=>l);
+    if(!(P.work||[]).some(w=>w.title&&w.company)) miss.push('Work experience');
+    if(miss.length) return say('Complete these on <a href="account.html#profile">My profile</a> first: '+miss.join(', ')+'.');
+  }
   if(!email.test(v('report'))) return say('Please enter a valid email for your daily report.');
   if(!email.test(v('pe'))) return say('Please enter your PNet email.');
   const havePw=!!(saved&&(saved.pnet_password||saved.has_password)), haveId=!!(saved&&(saved.id_number||saved.has_id));
