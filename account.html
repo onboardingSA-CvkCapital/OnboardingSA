@@ -84,6 +84,7 @@ select:disabled{background-color:#F4F6FA;cursor:default}
 .role .w{grid-column:1/-1}.role .two{display:grid;grid-template-columns:1.3fr 1fr;gap:8px}
 .role .rm{grid-column:1/-1;justify-self:end;margin-top:-4px}
 @media (max-width:680px){.role{grid-template-columns:1fr}}
+.dob{display:grid;grid-template-columns:.8fr 1.4fr 1fr;gap:8px}
 </style>
 </head>
 <body>
@@ -121,7 +122,7 @@ select:disabled{background-color:#F4F6FA;cursor:default}
       <div><label for="nationality">Nationality</label><select id="nationality"></select></div>
       <div><label for="province">Province</label><select id="province"></select></div>
       <div><label for="town">Town or city</label><select id="town"></select></div>
-      <div><label for="age">Age</label><select id="age"></select></div>
+      <div><label for="dobD">Date of birth</label><div class="dob"><select id="dobD"></select><select id="dobM"></select><select id="dobY"></select></div><input type="hidden" id="dob"></div>
       <div><label for="licence">Driver's licence</label><select id="licence"></select></div>
       <div><label for="gender">Gender</label><select id="gender"></select></div>
       <div><label for="race">Population group</label><select id="race"></select></div>
@@ -188,7 +189,6 @@ const BANDS = ["Under R5 000","R5 000 – R9 999","R10 000 – R14 999","R15 000
 const OPTS = {
   nationality: ["South African citizen","Permanent resident","Foreign national with a work permit","Foreign national without a work permit"],
   province: Object.keys(TOWNS),
-  age: ["18 – 24","25 – 29","30 – 34","35 – 39","40 – 44","45 – 49","50 – 54","55 – 59","60 and older"],
   licence: ["None","Learner's licence","Code A (motorcycle)","Code B (Code 8)","Code C1 (Code 10)","Code EC1 (Code 10 with trailer)","Code C (Code 14)","Code EC (Code 14 with trailer)"],
   relocate: ["No","Yes, within my province","Yes, anywhere in South Africa"],
   qualification: ["Grade 11 or lower","Grade 12 (Matric)","N1 – N3","N4 – N6","Trade certificate (Red Seal)","Higher Certificate (NQF 5)","Diploma (NQF 6)","Advanced Certificate (NQF 6)","Bachelor's degree (NQF 7)","Advanced Diploma (NQF 7)","Honours degree (NQF 8)","Postgraduate Diploma (NQF 8)","Master's degree (NQF 9)","Doctorate (NQF 10)"],
@@ -206,7 +206,7 @@ const OPTS = {
   jobType: ["Any","Permanent","Contract","Temporary","Part-time","Internship","Learnership","Graduate programme"],
   expectedSalary: BANDS
 };
-const FIELDS_IDS = ["fullName","nationality","province","town","age","licence","gender","race","homeLang","marital","vaccinated","relocate","institution","notice","qualification","field","experience","status","registration","currentSalary","jobType","expectedSalary"];
+const FIELDS_IDS = ["fullName","nationality","province","town","dob","licence","gender","race","homeLang","marital","vaccinated","relocate","institution","notice","qualification","field","experience","status","registration","currentSalary","jobType","expectedSalary"];
 
 function fill(sel, list, ph = "Select") {
   sel.innerHTML = "";
@@ -224,6 +224,18 @@ function setTowns(p, v) {
 
 // job titles
 let roles = [];
+// date of birth: day / month / year dropdowns, stored as YYYY-MM-DD
+(() => {
+  const M = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  const now = new Date().getFullYear();
+  $("dobD").innerHTML = '<option value="">Day</option>' + Array.from({ length: 31 }, (_, i) => `<option value="${String(i + 1).padStart(2, "0")}">${i + 1}</option>`).join("");
+  $("dobM").innerHTML = '<option value="">Month</option>' + M.map((m, i) => `<option value="${String(i + 1).padStart(2, "0")}">${m}</option>`).join("");
+  $("dobY").innerHTML = '<option value="">Year</option>' + Array.from({ length: 70 }, (_, i) => `<option>${now - 15 - i}</option>`).join("");
+  const sync = () => { $("dob").value = ($("dobY").value && $("dobM").value && $("dobD").value) ? `${$("dobY").value}-${$("dobM").value}-${$("dobD").value}` : ""; };
+  ["dobD", "dobM", "dobY"].forEach(id => $(id).addEventListener("change", sync));
+})();
+function showDob(v) { const [y, m, d] = (v || "--").split("-"); $("dobY").value = y || ""; $("dobM").value = m || ""; $("dobD").value = d || ""; $("dob").value = v || ""; }
+
 // work experience: one box per role, newest first
 const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 const YEARS = Array.from({ length: 50 }, (_, i) => String(new Date().getFullYear() - i));
@@ -334,6 +346,7 @@ function setForm(d) {
   roles = Array.isArray(d.roles) ? d.roles.slice() : [];
   buildRoleSel();
   $("alerts").checked = !!d.alerts;
+  showDob(d.dob);
   work = Array.isArray(d.work) && d.work.length ? d.work.map(w => ({ ...w }))
        : (d.employer || d.position ? [{ title: d.position || "", company: d.employer || "", from: d.started || "", current: true }] : []);
   drawWork();
