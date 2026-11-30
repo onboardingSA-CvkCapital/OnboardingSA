@@ -85,7 +85,7 @@ select:disabled{background-color:#F4F6FA;cursor:default}
 .role .rm{grid-column:1/-1;justify-self:end;margin-top:-4px}
 @media (max-width:680px){.role{grid-template-columns:1fr}}
 .dob{display:grid;grid-template-columns:.8fr 1.4fr 1fr;gap:8px}
-.langs{display:flex;flex-wrap:wrap;gap:8px 18px}.langs label{display:flex;align-items:center;gap:7px;font-weight:400;font-size:14.5px;margin:0;cursor:pointer}.langs input{width:17px;height:17px;accent-color:var(--navy)}
+.langs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 12px}@media (min-width:681px){.langs{grid-template-columns:repeat(4,minmax(0,1fr))}}.langs label{display:flex;align-items:center;gap:7px;font-weight:400;font-size:14.5px;margin:0;cursor:pointer}.langs input{width:17px;height:17px;accent-color:var(--navy)}
 .phone{display:flex;align-items:stretch;border:1px solid #CBD2DC;border-radius:6px;overflow:hidden;background:#fff;height:44px}
 .phone:focus-within{outline:2px solid #C9D6EC;border-color:var(--navy)}
 .phone span{display:flex;align-items:center;padding:0 12px;background:#F4F6FA;border-right:1px solid #CBD2DC;font:600 15px Inter,system-ui,sans-serif;color:var(--navy);white-space:nowrap}
@@ -420,7 +420,7 @@ function setForm(d) {
   edu = Array.isArray(d.education) && d.education.length ? d.education.map(q => ({ ...q }))
       : (d.qualification ? [{ level: d.qualification, field: d.field || "", institution: d.institution || "", year: d.qualYear || "" }] : []);
   drawEdu();
-  setLangs(d.languages || []);
+  setLangs(d.languages || (d.homeLang ? ["English", d.homeLang] : ["English"]));
   work = Array.isArray(d.work) && d.work.length ? d.work.map(w => ({ ...w }))
        : (d.employer || d.position ? [{ title: d.position || "", company: d.employer || "", from: d.started || "", current: true }] : []);
   drawWork();
