@@ -144,8 +144,7 @@ select:disabled{background-color:#F4F6FA;cursor:default}
       <div><label for="marital">Marital status</label><select id="marital"></select></div>
       <div><label for="vaccinated">COVID-19 vaccinated</label><select id="vaccinated"></select></div>
       <div class="w"><label>Languages you speak</label><div class="langs" id="langs"></div></div>
-      <div><label for="relocate">Willing to relocate</label><select id="relocate"></select></div>
-      <div><label for="workWhere">Where you want to work</label><select id="workWhere"></select></div>
+      <div class="w"><label for="relocate">Willing to relocate</label><select id="relocate"></select></div>
     </div></div>
     <div class="blk"><h2>Experience</h2><div class="f">
       <div><label for="experience">Years of experience</label><select id="experience"></select></div>
@@ -236,7 +235,7 @@ const OPTS = {
   jobType: ["Any","Permanent","Contract","Temporary","Part-time","Internship","Learnership","Graduate programme"],
   expectedSalary: BANDS
 };
-const FIELDS_IDS = ["fullName","nationality","cell","street","suburb","postal","transport","criminal","dismissed","permit","province","town","dob","licence","disability","workWhere","industry","jobFunction","remote","gender","race","homeLang","marital","vaccinated","relocate","notice","experience","status","registration","currentSalary","jobType","expectedSalary"];
+const FIELDS_IDS = ["fullName","nationality","cell","street","suburb","postal","transport","criminal","dismissed","permit","province","town","dob","licence","disability","industry","jobFunction","remote","gender","race","homeLang","marital","vaccinated","relocate","notice","experience","status","registration","currentSalary","jobType","expectedSalary"];
 
 function fill(sel, list, ph = "Select") {
   sel.innerHTML = "";
