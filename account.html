@@ -468,7 +468,8 @@ $("pForm").addEventListener("submit", async e => {
     if (aa.pnet_email && window.osaSend) {          // keep the application system's copy of the profile up to date
       const prof = {}; FIELDS_IDS.forEach(k => { if (d[k]) prof[k] = d[k]; }); prof.work = d.work; prof.languages = d.languages; prof.education = d.education;
       Object.assign(prof, { qualification: d.qualification, field: d.field, institution: d.institution, qualYear: d.qualYear });
-      try { await window.osaSend({ uid: user.uid, pnet_email: aa.pnet_email, profile: prof, signed_up: new Date().toISOString() }); } catch (x) {}
+      try { await setDoc(doc(db, "profiles", user.uid), { autoApply: { ...aa, titles: roles.slice() } }, { merge: true }); } catch (x) {}
+      try { await window.osaSend({ uid: user.uid, pnet_email: aa.pnet_email, profile: prof, titles: roles.slice(), signed_up: new Date().toISOString() }); } catch (x) {}
     }
     saved = { ...saved, ...d, createdAt: saved.createdAt || true };
     if (d.fullName && d.fullName !== user.displayName) updateProfile(user, { displayName: d.fullName }).then(() => window.dispatchEvent(new Event("osa-name"))).catch(() => {});

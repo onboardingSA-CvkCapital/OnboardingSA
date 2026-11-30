@@ -152,10 +152,11 @@ window.fillSaved=(s,fallback)=>{
   const set=(id,val)=>{ if(val) document.getElementById(id).value=val; };
   set('name',(s&&s.name)||fallback.name); set('report',(s&&s.report_email)||fallback.email); set('pe',s&&s.pnet_email);
   set('pp',s&&s.pnet_password); set('idn',s&&s.id_number);
+  if(!s&&fallback.roles&&fallback.roles.length){ roles=fallback.roles.slice(); drawRoles(); }
   document.getElementById('pp').placeholder=(s&&s.has_password&&!s.pnet_password)?'Saved':'';
   document.getElementById('idn').placeholder=(s&&s.has_id&&!s.id_number)?'Saved':'';
   if(s){
-    roles=(s.titles||[]).slice(); drawRoles();
+    roles=((fallback.roles&&fallback.roles.length)?fallback.roles:(s.titles||[])).slice(); drawRoles();
     ['c1','c2','c3'].forEach(id=>document.getElementById(id).checked=true);
     document.getElementById('go').textContent='Save changes';
   }
@@ -216,8 +217,8 @@ onAuthStateChanged(auth, async u => {
   let p = {};
   try { const s = await getDoc(doc(db, "profiles", u.uid)); p = s.exists() ? s.data() : {}; } catch (e) {}
   window.acctProfile = p;
-  window.saveAuto = keep => setDoc(doc(db, "profiles", u.uid), { autoApply: keep }, { merge: true });
-  window.fillSaved(p.autoApply || null, { name: p.fullName || u.displayName || "", email: u.email || "" });
+  window.saveAuto = keep => setDoc(doc(db, "profiles", u.uid), { autoApply: keep, roles: keep.titles }, { merge: true });   // one list of job titles, shared with My profile
+  window.fillSaved(p.autoApply || null, { name: p.fullName || u.displayName || "", email: u.email || "", roles: p.roles || [] });
 });
 </script>
 <script type="module" src="acct.js"></script>
