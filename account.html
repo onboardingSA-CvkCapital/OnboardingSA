@@ -161,6 +161,12 @@ select:disabled{background-color:#F4F6FA;cursor:default}
       <div class="w" id="work"></div>
       <div class="w"><button type="button" class="sec" id="addWork">Add another role</button></div>
     </div></div>
+    <div class="blk"><h2>Reference</h2><div class="f">
+      <div><label for="refName">Referee's full name</label><input type="text" id="refName" autocomplete="off"></div>
+      <div><label for="refRelation">How they know you</label><input type="text" id="refRelation" autocomplete="off"></div>
+      <div><label for="refPhone">Referee's phone</label><input type="tel" id="refPhone" inputmode="tel" autocomplete="off"></div>
+      <div><label for="refEmail">Referee's email</label><input type="email" id="refEmail" autocomplete="off"></div>
+    </div></div>
     <div class="blk"><h2>Jobs you're looking for</h2><div class="f">
       <div class="w"><label for="roleAdd">Job titles</label><input type="text" id="roleAdd" placeholder="Search job titles"><div class="pills" id="pills"></div></div>
       <div><label for="industry">Industry</label><select id="industry"></select></div>
@@ -235,7 +241,7 @@ const OPTS = {
   jobType: ["Any","Permanent","Contract","Temporary","Part-time","Internship","Learnership","Graduate programme"],
   expectedSalary: BANDS
 };
-const FIELDS_IDS = ["fullName","nationality","cell","street","suburb","postal","transport","criminal","dismissed","permit","province","town","dob","licence","disability","industry","jobFunction","remote","gender","race","homeLang","marital","vaccinated","relocate","notice","experience","status","registration","currentSalary","jobType","expectedSalary"];
+const FIELDS_IDS = ["fullName","nationality","cell","street","suburb","postal","transport","criminal","dismissed","permit","province","town","dob","licence","disability","industry","jobFunction","remote","gender","race","homeLang","marital","vaccinated","relocate","notice","experience","status","registration","currentSalary","jobType","expectedSalary","refName","refRelation","refPhone","refEmail"];
 
 function fill(sel, list, ph = "Select") {
   sel.innerHTML = "";
