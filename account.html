@@ -228,7 +228,7 @@ const OPTS = {
   relocate: ["No","Yes, within my province","Yes, anywhere in South Africa"],
   qualification: ["Grade 11 or lower","Grade 12 (Matric)","N1 – N3","N4 – N6","Trade certificate (Red Seal)","Higher Certificate (NQF 5)","Diploma (NQF 6)","Advanced Certificate (NQF 6)","Bachelor's degree (NQF 7)","Advanced Diploma (NQF 7)","Honours degree (NQF 8)","Postgraduate Diploma (NQF 8)","Master's degree (NQF 9)","Doctorate (NQF 10)"],
   field: FIELDS,
-  experience: ["None","Less than 1 year","1 – 2 years","3 – 5 years","6 – 10 years","More than 10 years"],
+  experience: ["None","Less than 1 year","1 year",...Array.from({ length: 19 }, (_, i) => `${i + 2} years`),"More than 20 years"],
   status: ["Unemployed","Employed","Self-employed","Student","Graduate looking for a first job","In a learnership or internship"],
   registration: ["None","ECSA – Candidate Engineer","ECSA – Candidate Technologist","ECSA – Candidate Technician","ECSA – Professional Engineer","ECSA – Professional Technologist","ECSA – Professional Technician","SAICA – CA(SA)","SAIPA – Professional Accountant","CIMA","HPCSA","SANC – Nurse","SAPC – Pharmacist","SACE – Teacher","SACPCMP","SACQSP","SACAP","SACNASP","Other"],
   currentSalary: ["None", ...BANDS],
