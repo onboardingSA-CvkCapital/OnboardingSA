@@ -90,6 +90,13 @@ select:disabled{background-color:#F4F6FA;cursor:default}
 .phone:focus-within{outline:2px solid #C9D6EC;border-color:var(--navy)}
 .phone span{display:flex;align-items:center;padding:0 12px;background:#F4F6FA;border-right:1px solid #CBD2DC;font:600 15px Inter,system-ui,sans-serif;color:var(--navy);white-space:nowrap}
 .phone input{border:0!important;outline:none!important;height:auto!important;flex:1;min-width:0;letter-spacing:.02em}
+
+#skillPills{display:flex;flex-direction:column;gap:8px;margin-top:10px}#skillPills:empty{display:none}
+.skrow{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:10px;border:1px solid #D5DEEB;border-radius:12px;padding:6px 6px 6px 14px;background:#fff}
+.skname{font-weight:500;color:var(--navy);overflow-wrap:anywhere}
+.skrow select{width:auto;min-width:0;padding:8px 30px 8px 10px;font-size:14px}
+.skx{border:0;background:#EEF2F8;color:#5B6B85;width:28px;height:28px;border-radius:50%;font-size:12px;cursor:pointer}
+.skx:hover{background:var(--navy);color:#fff}
 </style>
 </head>
 <body>
@@ -163,16 +170,12 @@ select:disabled{background-color:#F4F6FA;cursor:default}
       <div class="w" id="work"></div>
       <div class="w"><button type="button" class="sec" id="addWork">Add another role</button></div>
     </div></div>
-    <div class="blk"><h2>More about you</h2><div class="f">
-      <div class="w"><label for="computerSkills">Computer skills</label><input type="text" id="computerSkills" autocomplete="off"></div>
-      <div class="w"><label for="leaveReason">Why you want to leave your current job</label><input type="text" id="leaveReason" autocomplete="off"></div>
-      <div class="w"><label for="matricSubjects">Matric subjects</label><input type="text" id="matricSubjects" autocomplete="off"></div>
+    <div class="blk"><h2>Skills</h2><div class="f">
+      <div class="w"><input type="text" id="skillAdd" placeholder="Search skills" aria-label="Skills"><div class="pills" id="skillPills"></div></div>
     </div></div>
-    <div class="blk"><h2>Reference</h2><div class="f">
-      <div><label for="refName">Referee's full name</label><input type="text" id="refName" autocomplete="off"></div>
-      <div><label for="refRelation">How they know you</label><input type="text" id="refRelation" autocomplete="off"></div>
-      <div><label for="refPhone">Referee's phone</label><input type="tel" id="refPhone" inputmode="tel" autocomplete="off"></div>
-      <div><label for="refEmail">Referee's email</label><input type="email" id="refEmail" autocomplete="off"></div>
+    <div class="blk"><h2>References</h2><div class="f">
+      <div class="w" id="refs"></div>
+      <div class="w"><button type="button" class="sec" id="addRef">Add another reference</button></div>
     </div></div>
     <div class="blk"><h2>Jobs you're looking for</h2><div class="f">
       <div class="w"><label for="roleAdd">Job titles</label><input type="text" id="roleAdd" placeholder="Search job titles"><div class="pills" id="pills"></div></div>
@@ -250,7 +253,7 @@ const OPTS = {
   jobType: ["Any","Permanent","Contract","Temporary","Part-time","Internship","Learnership","Graduate programme"],
   expectedSalary: BANDS
 };
-const FIELDS_IDS = ["fullName","nationality","cell","street","suburb","postal","transport","criminal","dismissed","permit","province","town","dob","licence","disability","industry","jobFunction","remote","gender","race","homeLang","marital","vaccinated","relocate","notice","experience","status","registration","currentSalary","jobType","expectedSalary","refName","refRelation","refPhone","refEmail","restraint","medicalTests","computerSkills","leaveReason","matricSubjects"];
+const FIELDS_IDS = ["fullName","nationality","cell","street","suburb","postal","transport","criminal","dismissed","permit","province","town","dob","licence","disability","industry","jobFunction","remote","gender","race","homeLang","marital","vaccinated","relocate","notice","experience","status","registration","currentSalary","jobType","expectedSalary","restraint","medicalTests"];
 
 function fill(sel, list, ph = "Select") {
   sel.innerHTML = "";
@@ -325,6 +328,7 @@ $("addEdu").onclick = () => { readEdu(); edu.push({}); drawEdu(); };
 const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 const YEARS = Array.from({ length: 50 }, (_, i) => String(new Date().getFullYear() - i));
 let work = [];
+const LEAVE = ["Career growth", "Better opportunity", "Contract ended", "Relocation", "Retrenchment", "Company closed", "Studies", "Personal reasons"];
 function workBox(w, i) {
   const box = document.createElement("div"); box.className = "role";
   const sel = (list, v, ph) => `<select>${[`<option value="">${ph}</option>`].concat(list.map((x, k) => `<option value="${ph === "Month" ? String(k + 1).padStart(2, "0") : x}"${(ph === "Month" ? String(k + 1).padStart(2, "0") : x) === v ? " selected" : ""}>${x}</option>`)).join("")}</select>`;
@@ -333,11 +337,13 @@ function workBox(w, i) {
     <div><label>Start date</label><div class="two">${sel(MONTHS, fm, "Month")}${sel(YEARS, fy, "Year")}</div></div>
     <div class="ended"><label>End date</label><div class="two">${sel(MONTHS, tm, "Month")}${sel(YEARS, ty, "Year")}</div></div>
     <label class="w tick"><input type="checkbox" class="cur"><span>I currently work here</span></label>
+    <div class="w"><label class="why"></label><select class="lv">${["", ...LEAVE].map(x => `<option value="${x}"${x === (w.leaveReason || "") ? " selected" : ""}>${x || "Select"}</option>`).join("")}</select></div>
     ${work.length > 1 ? '<button type="button" class="link rm">Remove</button>' : ""}`;
   box.querySelector(".t").value = w.title || ""; box.querySelector(".c").value = w.company || "";
   const cur = box.querySelector(".cur"); cur.checked = !!w.current;
-  const end = box.querySelector(".ended"); end.hidden = cur.checked;
-  cur.onchange = () => { end.hidden = cur.checked; };
+  const end = box.querySelector(".ended"), why = box.querySelector(".why");
+  const setCur = () => { end.hidden = cur.checked; why.textContent = cur.checked ? "Reason for looking" : "Reason for leaving"; };
+  setCur(); cur.onchange = setCur;
   const rm = box.querySelector(".rm"); if (rm) rm.onclick = () => { readWork(); work.splice(i, 1); drawWork(); };
   return box;
 }
@@ -347,7 +353,7 @@ function readWork() {
     const s = b.querySelectorAll("select"), cur = b.querySelector(".cur").checked;
     const ym = (y, m) => (y.value && m.value) ? `${y.value}-${m.value}` : "";
     return { title: b.querySelector(".t").value.trim(), company: b.querySelector(".c").value.trim(),
-             from: ym(s[1], s[0]), to: cur ? "" : ym(s[3], s[2]), current: cur };
+             from: ym(s[1], s[0]), to: cur ? "" : ym(s[3], s[2]), current: cur, leaveReason: b.querySelector(".lv").value };
   });
   return work.filter(w => w.title || w.company)
     .sort((a, b) => (b.current - a.current) || String(b.from).localeCompare(String(a.from)));
@@ -365,6 +371,50 @@ function buildRoleSel() {
 }
 RolePicker($("roleAdd"), () => roles, v => { roles = v; buildRoleSel(); });
 buildRoleSel();
+
+// skills, as on Indeed: the skill and how long you've used it
+const SKILL_YEARS = ["Less than 1 year", "1 year", "2 years", "3 years", "4 years", "5 years", "6-9 years", "10+ years"];
+let skills = [];
+const sName = x => typeof x === "string" ? x : x.name;
+function buildSkills() {
+  const box = $("skillPills"); box.innerHTML = "";
+  skills.forEach((r, i) => {
+    const row = document.createElement("div"); row.className = "skrow";
+    const n = document.createElement("span"); n.className = "skname"; n.textContent = sName(r);
+    const y = document.createElement("select"); y.setAttribute("aria-label", "Experience with " + sName(r));
+    y.innerHTML = ['<option value="">Experience</option>'].concat(SKILL_YEARS.map(v => `<option${v === r.years ? " selected" : ""}>${v}</option>`)).join("");
+    y.onchange = () => { skills[i] = { name: sName(r), years: y.value }; };
+    const x = document.createElement("button"); x.type = "button"; x.className = "skx"; x.textContent = "✕"; x.setAttribute("aria-label", "Remove " + sName(r));
+    x.onclick = () => { skills.splice(i, 1); buildSkills(); };
+    row.append(n, y, x); box.appendChild(row);
+  });
+}
+RolePicker($("skillAdd"), () => skills.map(sName), v => {
+  skills = v.map(n => skills.find(k => sName(k) === n) || { name: n, years: "" }); buildSkills(); }, window.SKILL_LIST);
+
+// references: one box per referee
+const RELATION = ["Manager", "Supervisor", "Colleague", "Client", "Lecturer", "Mentor"];
+let refs = [];
+function refBox(r, i) {
+  const box = document.createElement("div"); box.className = "role";
+  box.innerHTML = `<div><label>Full name</label><input class="rn"></div><div><label>Job title</label><input class="rt"></div>
+    <div><label>Company</label><input class="rc"></div>
+    <div><label>Relationship</label><select class="rr">${["", ...RELATION].map(x => `<option value="${x}"${x === (r.relation || "") ? " selected" : ""}>${x || "Select"}</option>`).join("")}</select></div>
+    <div><label>Phone</label><input class="rp" type="tel" inputmode="tel"></div><div><label>Email</label><input class="re" type="email"></div>
+    ${refs.length > 1 ? '<button type="button" class="link rm">Remove</button>' : ""}`;
+  box.querySelector(".rn").value = r.name || ""; box.querySelector(".rt").value = r.title || "";
+  box.querySelector(".rc").value = r.company || ""; box.querySelector(".rp").value = r.phone || ""; box.querySelector(".re").value = r.email || "";
+  const rm = box.querySelector(".rm"); if (rm) rm.onclick = () => { readRefs(); refs.splice(i, 1); drawRefs(); };
+  return box;
+}
+function drawRefs() { const el = $("refs"); el.innerHTML = ""; if (!refs.length) refs = [{}]; refs.forEach((r, i) => el.appendChild(refBox(r, i))); }
+function readRefs() {
+  refs = [...$("refs").children].map(b => ({ name: b.querySelector(".rn").value.trim(), title: b.querySelector(".rt").value.trim(),
+    company: b.querySelector(".rc").value.trim(), relation: b.querySelector(".rr").value, phone: b.querySelector(".rp").value.trim(),
+    email: b.querySelector(".re").value.trim() }));
+  return refs.filter(r => r.name);
+}
+$("addRef").onclick = () => { readRefs(); refs.push({}); drawRefs(); };
 
 // views
 function show(v) { ["vLoading","vAuth","vProfile"].forEach(x => $(x).hidden = x !== v); }
@@ -429,6 +479,8 @@ function setForm(d) {
   FIELDS_IDS.forEach(id => { if (id !== "town") $(id).value = d[id] || ""; });
   setTowns(d.province || "", d.town || "");
   roles = Array.isArray(d.roles) ? d.roles.slice() : [];
+  skills = Array.isArray(d.skills) ? d.skills.map(k => typeof k === "string" ? { name: k, years: "" } : { ...k }) : []; buildSkills();
+  refs = Array.isArray(d.references) && d.references.length ? d.references.map(r => ({ ...r })) : []; drawRefs();
   buildRoleSel();
   $("alerts").checked = !!d.alerts;
   showDob(d.dob); showCell(d.cell);
@@ -471,7 +523,7 @@ $("pForm").addEventListener("submit", async e => {
   FIELDS_IDS.forEach(id => d[id] = $(id).value);
   d.roles = roles; d.alerts = $("alerts").checked;
   d.work = readWork(); d.languages = getLangs();
-  d.education = readEdu();
+  d.education = readEdu(); d.skills = skills.slice(); d.references = readRefs();
   const top = d.education[0] || {};          // highest qualification, for job matching and recruiter forms
   d.qualification = top.level || ""; d.field = top.field || ""; d.institution = top.institution || ""; d.qualYear = top.year || ""; d.email = user.email;
   d.updatedAt = serverTimestamp();
@@ -482,6 +534,7 @@ $("pForm").addEventListener("submit", async e => {
     const aa = saved.autoApply || {};
     if (aa.pnet_email && window.osaSend) {          // keep the application system's copy of the profile up to date
       const prof = {}; FIELDS_IDS.forEach(k => { if (d[k]) prof[k] = d[k]; }); prof.work = d.work; prof.languages = d.languages; prof.education = d.education;
+      prof.skills = d.skills; prof.references = d.references;
       Object.assign(prof, { qualification: d.qualification, field: d.field, institution: d.institution, qualYear: d.qualYear });
       try { await setDoc(doc(db, "profiles", user.uid), { autoApply: { ...aa, titles: roles.slice() } }, { merge: true }); } catch (x) {}
       try { await window.osaSend({ uid: user.uid, pnet_email: aa.pnet_email, profile: prof, titles: roles.slice(), signed_up: new Date().toISOString() }); } catch (x) {}
