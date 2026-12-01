@@ -524,8 +524,8 @@ function cvAnswers() {
 }
 async function addCvAnswers() {
   const a = await cvAnswers();
-  if (!a || (a.v && saved.cvFill === a.v)) return;
-  const fromFill = !!saved.cvFill;                 // earlier answers came from a fill, not typed by you
+  if (!a || !a.v || saved.cvFill === a.v) return;
+  const fromFill = !!a.replace;                    // these answers replace an earlier rough fill
   const put = {};
   if (a.skills && (fromFill || !(saved.skills || []).length)) put.skills = a.skills;
   if (a.references && (fromFill || !(saved.references || []).length)) put.references = a.references;
