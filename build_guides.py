@@ -140,7 +140,7 @@ HEAD = """<!DOCTYPE html>
     <a class="brand" href="index.html" aria-label="OnboardingSA home">
       {logo}
     </a>
-    <nav class="nav"><a href="employers/index.html">Employers</a><a class="on" href="guide-index.html">Guides</a><a href="about.html">About</a></nav>
+    <nav class="nav"><a href="employers/index.html">Employers</a><a class="on" href="guide-index.html">Guides</a><a href="about.html">About</a><a href="account.html" aria-label="My account" title="My account" style="display:inline-flex;align-items:center;vertical-align:middle"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3.2"/><path d="M6.3 18.6c1.3-2.3 3.3-3.5 5.7-3.5s4.4 1.2 5.7 3.5"/></svg></a></nav>
   </div>
 </header>
 """
@@ -151,6 +151,7 @@ FOOT = """<footer class="site">
     <span><a href="about.html">About</a> &nbsp;&middot;&nbsp; <a href="contact.html">Contact</a> &nbsp;&middot;&nbsp; <a href="privacy.html">Privacy</a> &nbsp;&middot;&nbsp; <a href="terms.html">Terms</a></span>
   </div>
 </footer>
+<script type="module" src="acct.js"></script>
 </body>
 </html>
 """
