@@ -37,6 +37,20 @@ ol li::marker{color:var(--muted);font-weight:600}
 .e-list .soon{color:#B23B3B;font-weight:600}
 .e-prov{font-family:Poppins;font-weight:600;font-size:14px;color:var(--navy);margin:22px 0 2px}
 .e-empty{font-size:14.5px;color:var(--muted)}
+.e-ana{margin-top:34px;border-top:2px solid var(--navy);padding-top:6px}
+.e-about{font-size:15.5px;margin:4px 0 0;max-width:680px}
+.e-towns{list-style:none;margin:6px 0 0;padding:0;columns:3;column-gap:28px;max-width:680px}
+.e-towns li{margin:0 0 7px;break-inside:avoid;font-size:15px}
+.e-towns a{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+.e-towns a.on{font-weight:700;text-decoration:none}
+.e-towns span{color:var(--muted);font-size:13px}
+.e-ana .m{color:var(--muted);font-size:13px;display:block}
+.e-ana .sal{font-family:Poppins;font-weight:600;color:var(--navy);margin-left:4px}
+.fcount{font:500 13px Inter,system-ui,sans-serif;color:var(--muted);margin-left:6px}
+@media(max-width:640px){.e-towns{columns:2}}
+.e-ana h3{font-family:Poppins;font-weight:600;font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:20px 0 6px}
+.e-ana ul{margin:0;padding-left:20px}
+.e-ana li{font-size:15px;color:var(--text);margin-bottom:5px}
 .section ol.e-grid{margin:4px 0 0;padding-left:30px}
 .e-grid li{border-bottom:1px solid var(--line)}
 .e-grid li:last-child{border-bottom:0}
@@ -72,7 +86,7 @@ def job_card(j):
         if dl is not None and 0 <= dl <= 7:
             when = f'<span class="soon">{when} ({"today" if dl == 0 else f"{dl} day" + ("s" if dl != 1 else "") + " left"})</span>'
         bits.append(when)
-    return (f'<li><a href="../jobs/{page_id(j.get("id"))}.html">{esc(j.get("job_title"))}</a>'
+    return (f'<li data-fam="{esc(_title_family(j.get("job_title")))}" data-town="{esc(_town(j))}"><a href="../jobs/{page_id(j.get("id"))}.html">{esc(j.get("job_title"))}</a>'
             f'<div class="meta">{" · ".join(bits)}</div></li>')
 
 
@@ -174,6 +188,155 @@ def stats_line(jobs):
     return '<p class="e-stats">' + " · ".join(bits) + "</p>"
 
 
+_PROV = {"gauteng", "western cape", "eastern cape", "northern cape", "free state", "kwazulu-natal", "limpopo",
+         "mpumalanga", "north west", "national", "south africa"}
+
+
+def _town(j):
+    l = (j.get("location") or "").strip()
+    m = re.search(r"\(([^)]+)\)", l)
+    if m:
+        l = m.group(1)
+    l = l.split(",")[0].strip()
+    if not l or len(l) > 30 or l.lower() in _PROV or re.search(r"office|head|various|regional|district|default|government|department", l, re.I):
+        return ""
+    from sa_places import TOWNS
+    known = {x.lower(): x for v in TOWNS.values() for x in v}
+    return known.get(l.lower(), "")
+
+
+def snapshot(jobs, g=None):
+    """Indeed style: a plain list of towns. Each one is a link that shows only that town's posts."""
+    if len(jobs) < 3:
+        return ""
+    towns = collections.Counter(t for t in (_town(j) for j in jobs) if t)
+    tw = towns.most_common(12)
+    out = []
+    if g and g.get("intro"):
+        first = re.sub(r"<[^>]+>", "", g["intro"][0]).split(". ")[0].rstrip(".") + "."
+        out.append(f'<h2 class="e-h">About {esc(g["short"])}</h2><p class="e-about">{esc(first)}</p>')
+    if len(tw) >= 2:
+        out.append('<h2 class="e-h">Jobs by town</h2><ul class="e-towns">'
+                   + '<li><a href="#" class="ftown on" data-v="">All towns</a></li>'
+                   + "".join(f'<li><a href="#" class="ftown" data-v="{esc(x)}">{esc(x)}</a> <span>{c}</span></li>' for x, c in tw)
+                   + "</ul>")
+    return "".join(out)
+
+
+FILTER_JS = """<script>
+(function(){var cur='';
+function apply(){var shown=0;document.querySelectorAll('.e-list li').forEach(function(li){var ok=!cur||li.dataset.town===cur;li.style.display=ok?'':'none';if(ok)shown++;});
+document.querySelectorAll('.e-prov').forEach(function(h){var l=h.nextElementSibling;var any=l&&[].some.call(l.children,function(c){return c.style.display!=='none'});h.style.display=any?'':'none';});
+var c=document.getElementById('fcount');if(c)c.textContent=cur?shown+' in '+cur:'';}
+document.querySelectorAll('.ftown').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();cur=a.dataset.v;
+document.querySelectorAll('.ftown').forEach(function(x){x.classList.toggle('on',x===a)});apply();var h=document.querySelector('.e-body');if(h&&cur)h.scrollIntoView({behavior:'smooth'});});});
+})();
+</script>"""
+
+def _title_family(t):
+    t = re.sub(r"\(.*?\)|\[.*?\]", " ", t or "")
+    t = re.sub(r"\s[-:|]\s.*$", "", t)
+    t = re.sub(r"\b(x\s*\d+|\d+\s*posts?|re-?advert(isement)?|senior|junior|principal|chief|assistant|deputy|lead|trainee)\b", " ", t, flags=re.I)
+    t = re.sub(r"\bProf\b\.?", "Professional", t)
+    t = re.sub(r"[^A-Za-z&/ ]", " ", t)
+    t = re.sub(r"\s+", " ", t).strip()
+    return re.sub(r"\b(Ii|Iii|Iv|Vi)\b", lambda m: m.group(1).upper(), t.title()) if t else ""
+
+
+def analysis(jobs, g):
+    """What the live adverts say: roles, places, requirements, pay, how to apply. Built from the data, no AI."""
+    if len(jobs) < 3:
+        return ""
+    from job_extras import source_of, how_to_apply
+    n = len(jobs)
+    pct = lambda k: round(100 * k / n)
+    sec = []
+    fam = collections.Counter(f for f in (_title_family(j.get("job_title")) for j in jobs) if f)
+    top = [(f, c) for f, c in fam.most_common(6) if c > 1][:5]
+    top = None
+    town = _town
+    def _unused(j):
+        l = (j.get("location") or "").strip()
+        m = re.search(r"\(([^)]+)\)", l)
+        if m:
+            l = m.group(1)
+        l = l.split(",")[0].strip()
+        if not l or len(l) > 30 or l.lower() in PROV or re.search(r"office|head|various|regional|district|default|government|department", l, re.I):
+            return ""
+        from sa_places import province_of
+        return l if province_of(l) else ""
+    towns = collections.Counter(town(j) for j in jobs)
+    tw = [(t, c) for t, c in towns.most_common(6) if t][:5]
+    tw = None
+    req = []
+    def share(pat, label):
+        k = sum(1 for j in jobs if re.search(pat, (j.get("requirements") or "") + " " + (j.get("about_role") or ""), re.I))
+        if k >= max(2, n * 0.15):
+            req.append((k, f"{label}: {pct(k)}% of posts ({k} of {n})"))
+    share(r"\b(grade\s*12|matric|national senior certificate|nsc)\b", "Ask for matric")
+    share(r"\b(degree|bachelor|b\.?tech|honours)\b", "Ask for a degree")
+    share(r"\bdiploma\b", "Ask for a diploma")
+    share(r"driver.?s?\s*licen[cs]e", "Ask for a driver's licence")
+    share(r"\b(sanc|hpcsa|sace|sacssp|ecsa|saica|sapc|psira|sacpcmp|legal practice council)\b", "Ask for professional registration")
+    share(r"computer literac|ms office|microsoft office|excel", "Ask for computer skills")
+    yrs = [int(m) for j in jobs for m in re.findall(r"\b(\d{1,2})\s*(?:\+\s*)?years?'?\s*(?:of\s+)?(?:relevant\s+|working\s+|work\s+)?experience", j.get("requirements") or "", re.I) if 0 < int(m) < 30]
+    if len(yrs) >= 3:
+        yrs.sort()
+        req.append((len(yrs), f"Experience asked for: usually {yrs[len(yrs)//2]} years (from {yrs[0]} to {yrs[-1]})"))
+    if req:
+        sec.append(("What they look for", [x for _, x in sorted(req, reverse=True)]))
+    pay = []
+    monthly = []
+    for j in jobs:
+        b = base_salary(j.get("salary"))
+        if b:
+            v = b["value"]; mult = 1 / 12 if v["unitText"] == "YEAR" else 1 if v["unitText"] == "MONTH" else None
+            if mult:
+                monthly += [x * mult for x in (v.get("minValue", v.get("value")), v.get("maxValue", v.get("value"))) if x]
+    published = sum(1 for j in jobs if base_salary(j.get("salary")))
+    byrole = collections.defaultdict(list)
+    for j in jobs:
+        b = base_salary(j.get("salary"))
+        if b and b["value"]["unitText"] == "YEAR":
+            v = b["value"]; byrole[_title_family(j.get("job_title"))].append(v.get("minValue", v.get("value")))
+    roles = sorted(((f, sorted(v)) for f, v in byrole.items() if f and len(v) >= 2), key=lambda x: -len(x[1]))[:8]
+    if roles:
+        pay += [f'<b>{esc(f)}</b> <span class="sal">{money(round(sum(v) / len(v) / 12, -2))} per month</span> '
+                f'<span class="m">average from {len(v)} adverts</span>' for f, v in roles]
+    lv = sorted({int(m) for j in jobs for m in re.findall(r"Level\s*(\d+)", j.get("salary") or "")})
+
+    if pay:
+        sec.append(("Salaries", pay))
+    how = []
+    srcs = collections.Counter(source_of(j) for j in jobs)
+    s0 = srcs.most_common(1)[0][0]
+    steps = how_to_apply(jobs[0], s0).split("</li>")
+    first = re.sub(r"<[^>]+>", "", steps[1] if s0 == "gov" else steps[0])
+    first = re.sub(r"\s*Quote the post's reference number.*?advert\.", "", first)
+    first = re.sub(r"\s*Our Z83 guide.*$", "", first)
+    how.append(_html.unescape(first))
+    open_days = []
+    for j in jobs:
+        try:
+            a = datetime.date.fromisoformat(j["posted_date"][:10]); b = datetime.date.fromisoformat(j["closing_date"][:10])
+            if 0 < (b - a).days < 120:
+                open_days.append((b - a).days)
+        except Exception:
+            pass
+    if len(open_days) >= 3:
+        open_days.sort()
+        how.append(f"Posts usually stay open for about {open_days[len(open_days)//2]} days, so apply early")
+    soon = sum(1 for j in jobs if j.get("closing_date") and (days_left(j["closing_date"]) or 99) <= 7 and (days_left(j["closing_date"]) or -1) >= 0)
+    if soon:
+        how.append(f"{soon} post{'s close' if soon != 1 else ' closes'} in the next 7 days")
+    sec.append(("Good to know", how))
+    out = [f'<div class="e-ana"><h2 class="e-h">About {esc(g["short"])} adverts</h2>']
+    for h, items in sec:
+        out.append(f'<h3>{esc(h)}</h3><ul>' + "".join(f"<li>{x}</li>" for x in items) + "</ul>")
+    out.append("</div>")
+    return "".join(out)
+
+
 def render_group(g, jobs):
     url = f"{SITE}/{OUT_DIR}/{g['slug']}.html"
     n = len(jobs)
@@ -187,7 +350,8 @@ def render_group(g, jobs):
     parts.append(f'''      <h1 class="e-title">{esc(g["short"])} jobs</h1>
       <p class="e-stats">Updated {esc(fmt_date(datetime.date.today().isoformat()))}</p>
       {facts(jobs, g['short'])}
-      <div class="e-body"><h2 class="e-h">Open posts</h2>''')
+      {snapshot(jobs, g)}
+      <div class="e-body"><h2 class="e-h">Open posts <span id="fcount" class="fcount"></span></h2>''')
     if not jobs:
         parts.append('<p class="e-empty">There are no open posts right now. New posts are added every day, so check back soon.</p>')
     elif g.get("by_province") and len({j.get("province") for j in jobs}) > 1:
@@ -200,6 +364,8 @@ def render_group(g, jobs):
     else:
         parts.append('<ol class="e-list">' + "".join(job_card(j) for j in jobs) + "</ol>")
     parts.append("</div>\n")
+    parts.append(analysis(jobs, g))
+    parts.append(FILTER_JS)
     parts.append(FOOT.format(year=datetime.date.today().year))
     page = "".join(parts)
     page = page.replace('<a class="back-link" href="../index.html">← All jobs</a>',

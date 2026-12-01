@@ -125,6 +125,20 @@ ol li::marker{color:var(--muted);font-weight:600}
 .e-list .soon{color:#B23B3B;font-weight:600}
 .e-prov{font-family:Poppins;font-weight:600;font-size:14px;color:var(--navy);margin:22px 0 2px}
 .e-empty{font-size:14.5px;color:var(--muted)}
+.e-ana{margin-top:34px;border-top:2px solid var(--navy);padding-top:6px}
+.e-about{font-size:15.5px;margin:4px 0 0;max-width:680px}
+.e-towns{list-style:none;margin:6px 0 0;padding:0;columns:3;column-gap:28px;max-width:680px}
+.e-towns li{margin:0 0 7px;break-inside:avoid;font-size:15px}
+.e-towns a{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+.e-towns a.on{font-weight:700;text-decoration:none}
+.e-towns span{color:var(--muted);font-size:13px}
+.e-ana .m{color:var(--muted);font-size:13px;display:block}
+.e-ana .sal{font-family:Poppins;font-weight:600;color:var(--navy);margin-left:4px}
+.fcount{font:500 13px Inter,system-ui,sans-serif;color:var(--muted);margin-left:6px}
+@media(max-width:640px){.e-towns{columns:2}}
+.e-ana h3{font-family:Poppins;font-weight:600;font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:20px 0 6px}
+.e-ana ul{margin:0;padding-left:20px}
+.e-ana li{font-size:15px;color:var(--text);margin-bottom:5px}
 .section ol.e-grid{margin:4px 0 0;padding-left:30px}
 .e-grid li{border-bottom:1px solid var(--line)}
 .e-grid li:last-child{border-bottom:0}
@@ -158,8 +172,17 @@ ol li::marker{color:var(--muted);font-weight:600}
       <h1 class="e-title">Pick n Pay jobs</h1>
       <p class="e-stats">Updated 1 Dec 2026</p>
       <p class="summary">There are 4 Pick n Pay posts open right now, all in Western Cape. All are full-time posts in management. Salaries are market related and not published in the adverts. <span class="soon">2 close this week</span>, so don't wait.</p>
-      <div class="e-body"><h2 class="e-h">Open posts</h2><ol class="e-list"><li><a href="../jobs/PNP-JR105939.html">Baker (Ottery)</a><div class="meta">Ottery, Western Cape · Market related · Closes 30 Nov 2026</div></li><li><a href="../jobs/PNP-JR105810.html">Baker (Promenade)</a><div class="meta">Promenade, Western Cape · Market related · Closes 30 Nov 2026</div></li><li><a href="../jobs/PNP-JR106235.html">Local Liquor Store Manager - Langebaan</a><div class="meta">Langebaan, Western Cape · Market related · <span class="soon">Closes 4 Dec 2026 (3 days left)</span></div></li><li><a href="../jobs/PNP-JR106222.html">Retail Media Manager</a><div class="meta">Kenilworth, Cape Town, Western Cape · Market related · <span class="soon">Closes 5 Dec 2026 (4 days left)</span></div></li></ol></div>
-    </div>
+      <h2 class="e-h">About Pick n Pay</h2><p class="e-about">Pick n Pay is a South African supermarket group with stores, distribution centres and offices across the country.</p>
+      <div class="e-body"><h2 class="e-h">Open posts <span id="fcount" class="fcount"></span></h2><ol class="e-list"><li data-fam="Baker" data-town=""><a href="../jobs/PNP-JR105939.html">Baker (Ottery)</a><div class="meta">Ottery, Western Cape · Market related · Closes 30 Nov 2026</div></li><li data-fam="Baker" data-town=""><a href="../jobs/PNP-JR105810.html">Baker (Promenade)</a><div class="meta">Promenade, Western Cape · Market related · Closes 30 Nov 2026</div></li><li data-fam="Local Liquor Store Manager" data-town=""><a href="../jobs/PNP-JR106235.html">Local Liquor Store Manager - Langebaan</a><div class="meta">Langebaan, Western Cape · Market related · <span class="soon">Closes 4 Dec 2026 (3 days left)</span></div></li><li data-fam="Retail Media Manager" data-town=""><a href="../jobs/PNP-JR106222.html">Retail Media Manager</a><div class="meta">Kenilworth, Cape Town, Western Cape · Market related · <span class="soon">Closes 5 Dec 2026 (4 days left)</span></div></li></ol></div>
+<div class="e-ana"><h2 class="e-h">About Pick n Pay adverts</h2><h3>What they look for</h3><ul><li>Ask for computer skills: 50% of posts (2 of 4)</li></ul><h3>Good to know</h3><ul><li>Pick n Pay uses Workday for applications. When you click Apply, you can fill the form from your CV ("Autofill with Resume") or apply manually.</li><li>Posts usually stay open for about 7 days, so apply early</li><li>2 posts close in the next 7 days</li></ul></div><script>
+(function(){var cur='';
+function apply(){var shown=0;document.querySelectorAll('.e-list li').forEach(function(li){var ok=!cur||li.dataset.town===cur;li.style.display=ok?'':'none';if(ok)shown++;});
+document.querySelectorAll('.e-prov').forEach(function(h){var l=h.nextElementSibling;var any=l&&[].some.call(l.children,function(c){return c.style.display!=='none'});h.style.display=any?'':'none';});
+var c=document.getElementById('fcount');if(c)c.textContent=cur?shown+' in '+cur:'';}
+document.querySelectorAll('.ftown').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();cur=a.dataset.v;
+document.querySelectorAll('.ftown').forEach(function(x){x.classList.toggle('on',x===a)});apply();var h=document.querySelector('.e-body');if(h&&cur)h.scrollIntoView({behavior:'smooth'});});});
+})();
+</script>    </div>
   </div>
 </main>
 <footer class="site">
