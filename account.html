@@ -544,6 +544,31 @@ async function addCvAnswers() {
   try { await setDoc(doc(db, "profiles", user.uid), put, { merge: true }); } catch (x) { return; }
   Object.assign(saved, put);
 }
+// The application system's copy of the profile (encrypted, read only by the job bot). Sent on every save, and once
+// on opening the page when what the bot holds is older than the profile, so answers typed here always reach it.
+function profileForBot(d) {
+  const prof = {}; FIELDS_IDS.forEach(k => { if (d[k]) prof[k] = d[k]; });
+  Object.assign(prof, { work: d.work, languages: d.languages, education: d.education, skills: d.skills, references: d.references,
+    qualification: d.qualification, field: d.field, institution: d.institution, qualYear: d.qualYear });
+  return prof;
+}
+async function sendProfile(d) {
+  if (!window.osaSend) return;
+  const aa = saved.autoApply || {}, prof = profileForBot(d);
+  const msg = { uid: user.uid, profile: prof, signed_up: new Date().toISOString() };
+  if (aa.pnet_email) { msg.pnet_email = aa.pnet_email; msg.titles = roles.slice(); }
+  try {
+    if (aa.pnet_email) await setDoc(doc(db, "profiles", user.uid), { autoApply: { ...aa, titles: roles.slice() } }, { merge: true });
+    await window.osaSend(msg);
+    const h = JSON.stringify(prof).length + ":" + [...JSON.stringify(prof)].reduce((a, c) => (a * 31 + c.charCodeAt(0)) | 0, 0);
+    await setDoc(doc(db, "profiles", user.uid), { botCopy: h }, { merge: true }); saved.botCopy = h;
+  } catch (x) {}
+}
+async function syncBotCopy() {
+  const prof = profileForBot(saved);
+  const h = JSON.stringify(prof).length + ":" + [...JSON.stringify(prof)].reduce((a, c) => (a * 31 + c.charCodeAt(0)) | 0, 0);
+  if (Object.keys(prof).length > 3 && saved.botCopy !== h) await sendProfile(saved);
+}
 async function loadProfile() {
   $("saveErr").hidden = true;
   try {
@@ -556,6 +581,7 @@ async function loadProfile() {
   if (!saved.fullName) saved.fullName = user.displayName || pendingName || "";
   await addCvAnswers();
   setForm(saved);
+  syncBotCopy();
 }
 onAuthStateChanged(auth, async u => {
   user = u;
@@ -584,14 +610,7 @@ $("pForm").addEventListener("submit", async e => {
   const b = $("saveBtn"); b.disabled = true; $("saveErr").hidden = true;
   try {
     await setDoc(doc(db, "profiles", user.uid), d, { merge: true });
-    const aa = saved.autoApply || {};
-    if (aa.pnet_email && window.osaSend) {          // keep the application system's copy of the profile up to date
-      const prof = {}; FIELDS_IDS.forEach(k => { if (d[k]) prof[k] = d[k]; }); prof.work = d.work; prof.languages = d.languages; prof.education = d.education;
-      prof.skills = d.skills; prof.references = d.references;
-      Object.assign(prof, { qualification: d.qualification, field: d.field, institution: d.institution, qualYear: d.qualYear });
-      try { await setDoc(doc(db, "profiles", user.uid), { autoApply: { ...aa, titles: roles.slice() } }, { merge: true }); } catch (x) {}
-      try { await window.osaSend({ uid: user.uid, pnet_email: aa.pnet_email, profile: prof, titles: roles.slice(), signed_up: new Date().toISOString() }); } catch (x) {}
-    }
+    await sendProfile(d);
     saved = { ...saved, ...d, createdAt: saved.createdAt || true };
     if (d.fullName && d.fullName !== user.displayName) updateProfile(user, { displayName: d.fullName }).then(() => window.dispatchEvent(new Event("osa-name"))).catch(() => {});
     try { sessionStorage.setItem("osa_saved", "1"); } catch (e) {}
