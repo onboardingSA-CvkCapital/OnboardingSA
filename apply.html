@@ -173,7 +173,8 @@ document.getElementById('f').onsubmit=async e=>{
     const P=window.acctProfile||{}, need=[['cell','Cell number'],['dob','Date of birth'],['gender','Gender'],['race','Population group'],
       ['nationality','Nationality'],['homeLang','Home language'],['province','Province'],['town','Town or city'],['licence',"Driver's licence"],
       ['qualification','Qualifications'],['experience','Years of experience'],['notice','Notice period'],['expectedSalary','Expected salary'],['currentSalary','Current salary'],
-      ['refName',"Referee's name"],['refEmail',"Referee's email"],['refPhone',"Referee's phone"]];
+      ['refName',"Referee's name"],['refEmail',"Referee's email"],['refPhone',"Referee's phone"],
+      ['computerSkills','Computer skills'],['leaveReason','Why you want to leave your current job']];
     const miss=need.filter(([k])=>!P[k]).map(([,l])=>l);
     if(!(P.work||[]).some(w=>w.title&&w.company)) miss.push('Work experience');
     if(miss.length) return say('Complete these on <a href="account.html#profile">My profile</a> first: '+miss.join(', ')+'.');
@@ -191,7 +192,7 @@ document.getElementById('f').onsubmit=async e=>{
     const d={uid:window.acctUid,name:v('name'),report_email:v('report'),pnet_email:v('pe'),titles:t,signed_up:new Date().toISOString()};
     if(pw) d.pnet_password=pw;
     if(idn) d.id_number=idn;
-    const P=window.acctProfile||{}, keys=['fullName','nationality','cell','street','suburb','postal','transport','criminal','dismissed','permit','province','town','dob','licence','disability','qualYear','industry','jobFunction','remote','languages','education','gender','race','homeLang','marital','vaccinated','relocate','institution','employer','position','started','notice','qualification','field','experience','status','registration','currentSalary','expectedSalary','jobType','work','refName','refRelation','refPhone','refEmail'];
+    const P=window.acctProfile||{}, keys=['fullName','nationality','cell','street','suburb','postal','transport','criminal','dismissed','permit','province','town','dob','licence','disability','qualYear','industry','jobFunction','remote','languages','education','gender','race','homeLang','marital','vaccinated','relocate','institution','employer','position','started','notice','qualification','field','experience','status','registration','currentSalary','expectedSalary','jobType','work','refName','refRelation','refPhone','refEmail','restraint','medicalTests','computerSkills','leaveReason','matricSubjects'];
     d.profile={}; keys.forEach(k=>{ if(P[k]) d.profile[k]=P[k]; });
     const body=new URLSearchParams(); body.append(FORM_ENTRY,await lock(d));
     await fetch(FORM_ACTION,{method:'POST',mode:'no-cors',body});

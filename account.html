@@ -141,6 +141,8 @@ select:disabled{background-color:#F4F6FA;cursor:default}
       <div><label for="disability">Disability</label><select id="disability"></select></div>
       <div><label for="criminal">Criminal record</label><select id="criminal"></select></div>
       <div><label for="dismissed">Ever dismissed from a job</label><select id="dismissed"></select></div>
+      <div><label for="restraint">Bound by a restraint of trade</label><select id="restraint"></select></div>
+      <div><label for="medicalTests">Willing to do medical tests</label><select id="medicalTests"></select></div>
       <div><label for="marital">Marital status</label><select id="marital"></select></div>
       <div><label for="vaccinated">COVID-19 vaccinated</label><select id="vaccinated"></select></div>
       <div class="w"><label>Languages you speak</label><div class="langs" id="langs"></div></div>
@@ -160,6 +162,11 @@ select:disabled{background-color:#F4F6FA;cursor:default}
     <div class="blk"><h2>Work experience</h2><div class="f">
       <div class="w" id="work"></div>
       <div class="w"><button type="button" class="sec" id="addWork">Add another role</button></div>
+    </div></div>
+    <div class="blk"><h2>More about you</h2><div class="f">
+      <div class="w"><label for="computerSkills">Computer skills</label><input type="text" id="computerSkills" autocomplete="off"></div>
+      <div class="w"><label for="leaveReason">Why you want to leave your current job</label><input type="text" id="leaveReason" autocomplete="off"></div>
+      <div class="w"><label for="matricSubjects">Matric subjects</label><input type="text" id="matricSubjects" autocomplete="off"></div>
     </div></div>
     <div class="blk"><h2>Reference</h2><div class="f">
       <div><label for="refName">Referee's full name</label><input type="text" id="refName" autocomplete="off"></div>
@@ -234,6 +241,8 @@ const OPTS = {
   transport: ["Yes", "No"],
   criminal: ["No", "Yes"],
   dismissed: ["No", "Yes"],
+  restraint: ["No", "Yes"],
+  medicalTests: ["Yes", "No"],
   permit: ["Not needed (South African or permanent resident)", "Yes", "No"],
   marital: ["Single", "Married", "Divorced", "Widowed", "Prefer not to say"],
   vaccinated: ["Yes", "No", "Prefer not to say"],
@@ -241,7 +250,7 @@ const OPTS = {
   jobType: ["Any","Permanent","Contract","Temporary","Part-time","Internship","Learnership","Graduate programme"],
   expectedSalary: BANDS
 };
-const FIELDS_IDS = ["fullName","nationality","cell","street","suburb","postal","transport","criminal","dismissed","permit","province","town","dob","licence","disability","industry","jobFunction","remote","gender","race","homeLang","marital","vaccinated","relocate","notice","experience","status","registration","currentSalary","jobType","expectedSalary","refName","refRelation","refPhone","refEmail"];
+const FIELDS_IDS = ["fullName","nationality","cell","street","suburb","postal","transport","criminal","dismissed","permit","province","town","dob","licence","disability","industry","jobFunction","remote","gender","race","homeLang","marital","vaccinated","relocate","notice","experience","status","registration","currentSalary","jobType","expectedSalary","refName","refRelation","refPhone","refEmail","restraint","medicalTests","computerSkills","leaveReason","matricSubjects"];
 
 function fill(sel, list, ph = "Select") {
   sel.innerHTML = "";
