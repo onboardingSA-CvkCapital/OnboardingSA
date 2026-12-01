@@ -2,7 +2,7 @@ import json, os, sys, html, re, datetime
 
 SITE = "https://www.onboardingsa.co.za"
 OUT_DIR = "jobs"
-THIN_WORDS = 40   # pages with fewer unique content words get noindex + no sitemap entry
+THIN_WORDS = 100  # pages with fewer unique content words get noindex + no sitemap entry
 TODAY_ISO = (datetime.datetime.utcnow() + datetime.timedelta(hours=2)).date().isoformat()   # SAST
 
 try:
@@ -156,6 +156,11 @@ main{{padding:22px 0 60px}}
 .section li{{font-size:14.5px;color:var(--text);margin-bottom:6px}}
 .section li.sub{{list-style:none;margin:14px 0 6px -18px;font-weight:600;color:var(--navy)}}
 .section li.sub:first-child{{margin-top:0}}
+.section ol{{margin:0;padding-left:20px}}
+.section p+p{{margin-top:10px}}
+.section a{{color:var(--navy);font-weight:500}}
+.extras-note p{{font-size:13px;color:var(--muted)}}
+.sim-meta{{color:var(--muted);font-size:13px}}
 .d-foot{{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted);margin-top:20px;flex-wrap:wrap}}
 @media(max-width:640px){{.detail{{padding:22px 18px}}.d-head h1{{font-size:22px}}.actions .apply{{flex:1 1 100%;justify-content:center}}}}
 footer.site{{border-top:1px solid var(--line);background:#fff;padding:24px 0;font-size:13px;color:var(--muted)}}
@@ -177,7 +182,7 @@ footer.site a{{color:var(--navy);text-decoration:none;font-weight:500}}
         <text x="150" y="101" font-family="Poppins,Arial,sans-serif" font-size="60" font-weight="600" letter-spacing="-0.5"><tspan fill="#12294D">Onboarding</tspan><tspan fill="#E8A33D">SA</tspan></text>
       </svg>
     </a>
-    <nav class="nav"><a href="../employers/index.html">Employers</a><a href="../about.html">About</a><a href="../account.html" aria-label="My account" title="My account" style="display:inline-flex;align-items:center;vertical-align:middle"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3.2"/><path d="M6.3 18.6c1.3-2.3 3.3-3.5 5.7-3.5s4.4 1.2 5.7 3.5"/></svg></a></nav>
+    <nav class="nav"><a href="../employers/index.html">Employers</a><a href="../about.html">About</a></nav>
   </div>
 </header>
 <main>
@@ -210,11 +215,12 @@ FOOT = """    </div>
   }});
 }})();
 </script>
-<script type="module" src="../acct.js"></script>
 <script type="module" src="../applied.js"></script>
 </body>
 </html>
 """
+
+ALL_JOBS = []
 
 def render(j):
     title=esc(j.get("job_title"))
@@ -322,6 +328,8 @@ def render(j):
     featured_badge=('<div style="font-family:Poppins;font-weight:600;font-size:11px;color:var(--gold-600);margin-bottom:4px">★ FEATURED</div>'
                     if j.get("featured","").lower()=="yes" else "")
 
+    from job_extras import render_extras
+    extras=render_extras(j, ALL_JOBS, lambda i: re.sub(r'[^A-Za-z0-9_\-]', '-', i or ''), group_for)
     grp=group_for(j.get("employer"))
     more=(f'<div class="section"><a href="../employers/{grp["slug"]}.html" style="font-family:Poppins;font-weight:600;font-size:14.5px;color:var(--navy)">'
           f'See all {esc(grp["short"])} jobs →</a></div>') if grp else ""
@@ -338,6 +346,7 @@ def render(j):
       <div class="actions">{apply}<button class="share" id="shareBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v7a1 1 0 001 1h14a1 1 0 001-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v14"/></svg><span id="shareLabel">Share this job</span></button></div>
       {handoff}
       {sections}
+      {extras}
       {more}
       <div class="d-foot">{foot_meta}</div>
 """
@@ -347,6 +356,8 @@ def render(j):
 def main():
     with open("jobs.json","r",encoding="utf-8") as f:
         jobs=json.load(f)
+    global ALL_JOBS
+    ALL_JOBS=[x for x in jobs if x.get("status","live")=="live"]
     os.makedirs(OUT_DIR, exist_ok=True)
     # clear old pages
     for fn in os.listdir(OUT_DIR):
