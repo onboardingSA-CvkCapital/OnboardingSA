@@ -8,6 +8,7 @@ from employers_data import GROUPS, group_for
 OUT_DIR = "employers"
 MIN_JOBS = 5          # fewer live jobs than this: page stays up but is hidden from Google and the homepage
 INDEX_FILE = "index.html"
+ADS_TAG = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5134977183220630" crossorigin="anonymous"></script>\n'
 
 EXTRA_CSS = """
 .e-intro p{font-size:15px;margin:0 0 12px;white-space:normal}
@@ -80,7 +81,7 @@ def month_year():
 
 
 def head(title, metadesc, canonical, schema, noindex):
-    h = HEAD.format(title=esc(title), employer="", metadesc=esc(metadesc), canonical=canonical,
+    h = HEAD.replace(ADS_TAG, "").format(title=esc(title), employer="", metadesc=esc(metadesc), canonical=canonical,
                     schema=json.dumps(schema, ensure_ascii=False),
                     robots='<meta name="robots" content="noindex,follow">\n' if noindex else "")
     h = h.replace(" at  | OnboardingSA</title>", " | OnboardingSA</title>")
