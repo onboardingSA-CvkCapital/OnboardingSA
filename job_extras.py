@@ -206,7 +206,7 @@ def similar(j, all_jobs, safe_id, group_for):
 
 def render_extras(j, all_jobs, safe_id, group_for):
     src = source_of(j)
-    out = ['<div class="section extras-note"><p>The sections below are written by OnboardingSA to help you apply. They are not part of the employer\'s advert.</p></div>']
+    out = []
     out.append(f'<div class="section"><h2>How to apply for this job</h2><ol>{how_to_apply(j, src)}</ol></div>')
     pay = what_it_pays(j, src)
     if pay:
