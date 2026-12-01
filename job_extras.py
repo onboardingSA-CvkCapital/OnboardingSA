@@ -36,7 +36,7 @@ def source_of(j):
 def how_to_apply(j, src):
     emp = esc(j.get("employer"))
     ref = esc(re.sub(r"^(TRANSNET|AECI|CAPITEC|SAB|PNP|FRB|SB|VP|OUT|RW)-", "", j.get("reference_no") or ""))
-    ref_line = f" Quote the reference number <strong>{ref}</strong>." if ref and src == "gov" else ""
+    ref_line = " Quote the post's reference number exactly as it appears in the advert." if src == "gov" else ""
     if src == "gov":
         steps = [
             "Read the full official advert and check that you meet every minimum requirement. Government posts are screened strictly on these.",
@@ -83,7 +83,8 @@ MONEY = re.compile(r"R\s?([\d][\d,\s]*\d)")
 def what_it_pays(j, src):
     sal = (j.get("salary") or "").strip()
     if not sal or re.match(r"market related", sal, re.I):
-        out = (f"<p>{esc(j.get('employer'))} has not published a salary for this post, so it is \"market related\": "
+        out = ('<div class="pay-fig"><span class="pay-amt">Market related</span><span class="pay-per">agreed with you at offer stage</span></div>'
+               f"<p>{esc(j.get('employer'))} has not published a salary for this post, so it is \"market related\": "
                "it depends on your experience and is agreed when you get an offer.</p>"
                "<p>Look up what similar posts pay before an interview so you can answer the salary question with a realistic range.</p>")
         return out
@@ -96,7 +97,8 @@ def what_it_pays(j, src):
         hi = nums[1] if len(nums) > 1 else None
         m_lo = round(lo / 12 / 100) * 100
         txt = f"R{m_lo:,}" if not hi else f"R{m_lo:,} to R{round(hi / 12 / 100) * 100:,}"
-        parts.append(f"<p>The advertised salary of <strong>{esc(sal)}</strong> works out to about <strong>{txt} a month</strong> before tax and other deductions.</p>")
+        parts.append(f'<div class="pay-fig"><span class="pay-amt">{txt}</span><span class="pay-per">a month, before tax</span></div>'
+                     f"<p>Based on the advertised salary of {esc(sal)}.</p>")
     elif nums:
         parts.append(f"<p>The advertised pay is <strong>{esc(sal)}</strong>, before tax and other deductions.</p>")
     if lvl:
@@ -198,24 +200,30 @@ def similar(j, all_jobs, safe_id, group_for):
     same.sort(key=lambda x: x.get("closing_date") or "9999")
     rows = []
     for x in same[:5]:
-        where = x.get("location") or x.get("province") or ""
-        rows.append(f'<li><a href="{safe_id(x.get("id"))}.html">{esc(x.get("job_title"))}</a>'
-                    f'<span class="sim-meta"> · {esc(x.get("employer"))}{" · " + esc(where) if where else ""}</span></li>')
+        where = x.get("location") or ""
+        if not where or len(where) > 28 or "," in where:
+            where = x.get("province") or ""
+        cd = x.get("closing_date") or ""
+        rows.append(f'<li><a href="{safe_id(x.get("id"))}.html"><span class="st">{esc(x.get("job_title"))}</span>'
+                    f'<span class="sm">{esc(x.get("employer"))}{" · " + esc(where) if where else ""}</span></a></li>')
     return "".join(rows)
 
 
 def render_extras(j, all_jobs, safe_id, group_for):
     src = source_of(j)
-    out = []
-    out.append(f'<div class="section"><h2>How to apply for this job</h2><ol>{how_to_apply(j, src)}</ol></div>')
     pay = what_it_pays(j, src)
-    if pay:
-        out.append(f'<div class="section"><h2>What this job pays</h2>{pay}</div>')
-    out.append(f'<div class="section"><h2>Documents to have ready</h2><ul>{documents(j, src)}</ul></div>')
     g = guides(j, src)
-    if g:
-        out.append(f'<div class="section"><h2>Guides for this job</h2><ul>{g}</ul></div>')
     s = similar(j, all_jobs, safe_id, group_for)
+    out = ['<section class="prep"><h2 class="prep-title">Before you apply</h2>']
+    out.append(f'<div class="prep-block"><h3>How to apply</h3><ol class="tl">{how_to_apply(j, src)}</ol></div>')
+    out.append('<div class="prep-grid">')
+    if pay:
+        out.append(f'<div class="prep-block"><h3>What it pays</h3>{pay}</div>')
+    out.append(f'<div class="prep-block"><h3>Documents to have ready</h3><ul class="chk">{documents(j, src)}</ul></div>')
+    out.append('</div>')
+    if g:
+        out.append(f'<div class="prep-block"><h3>Read first</h3><ul class="gl">{g}</ul></div>')
+    out.append('</section>')
     if s:
-        out.append(f'<div class="section"><h2>Similar jobs</h2><ul class="sim">{s}</ul></div>')
+        out.append(f'<section class="prep sim-wrap"><h2 class="prep-title">Similar jobs</h2><ul class="simlist">{s}</ul></section>')
     return "".join(out)
