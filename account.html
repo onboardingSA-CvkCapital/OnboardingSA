@@ -527,18 +527,20 @@ async function addCvAnswers() {
   if (!a || !a.v || saved.cvFill === a.v) return;
   const fromFill = !!a.replace;                    // these answers replace an earlier rough fill
   const put = {};
+  for (const [k, v] of Object.entries(a.fields || {})) if (v && !saved[k]) put[k] = v;
   if (a.skills && (fromFill || !(saved.skills || []).length)) put.skills = a.skills;
   if (a.references && (fromFill || !(saved.references || []).length)) put.references = a.references;
-  if (Array.isArray(saved.work)) {
-    const pick = w => {
-      const c = (w.company || "").toLowerCase();
-      const m = (a.leave || []).find(x => { const k = x.company.toLowerCase(); return c.includes(k) || (c && k.includes(c)); });
-      return m ? m.reason : (w.current ? a.leaveReason || "" : "");
-    };
-    const nw = saved.work.map(w => w.leaveReason ? w : { ...w, leaveReason: pick(w) });
-    if (JSON.stringify(nw) !== JSON.stringify(saved.work)) put.work = nw;
-  }
-  if (a.v) put.cvFill = a.v;
+  if ((a.education || []).length && !(saved.education || []).length) put.education = a.education;
+  const same = (x, y) => { x = (x || "").toLowerCase(); y = (y || "").toLowerCase(); return !!x && !!y && (x.includes(y) || y.includes(x)); };
+  let work = Array.isArray(saved.work) ? saved.work.map(w => ({ ...w })) : [];
+  for (const w of a.work || []) if (!work.some(x => same(x.company, w.company))) work.push({ ...w });
+  work = work.map(w => {
+    if (w.leaveReason) return w;
+    const m = (a.leave || []).find(x => same(w.company, x.company));
+    return { ...w, leaveReason: m ? m.reason : (w.current ? a.leaveReason || "" : "") };
+  });
+  if (JSON.stringify(work) !== JSON.stringify(saved.work || [])) put.work = work;
+  put.cvFill = a.v;
   try { await setDoc(doc(db, "profiles", user.uid), put, { merge: true }); } catch (x) { return; }
   Object.assign(saved, put);
 }
