@@ -524,13 +524,21 @@ function cvAnswers() {
 }
 async function addCvAnswers() {
   const a = await cvAnswers();
-  if (!a) return;
+  if (!a || (a.v && saved.cvFill === a.v)) return;
+  const fromFill = !!saved.cvFill;                 // earlier answers came from a fill, not typed by you
   const put = {};
-  if (a.skills && !(saved.skills || []).length) put.skills = a.skills;
-  if (a.references && !(saved.references || []).length) put.references = a.references;
-  if (a.leaveReason && Array.isArray(saved.work) && saved.work.some(w => !w.leaveReason))
-    put.work = saved.work.map(w => w.leaveReason ? w : { ...w, leaveReason: a.leaveReason });
-  if (!Object.keys(put).length) return;
+  if (a.skills && (fromFill || !(saved.skills || []).length)) put.skills = a.skills;
+  if (a.references && (fromFill || !(saved.references || []).length)) put.references = a.references;
+  if (Array.isArray(saved.work)) {
+    const pick = w => {
+      const c = (w.company || "").toLowerCase();
+      const m = (a.leave || []).find(x => { const k = x.company.toLowerCase(); return c.includes(k) || (c && k.includes(c)); });
+      return m ? m.reason : (w.current ? a.leaveReason || "" : "");
+    };
+    const nw = saved.work.map(w => w.leaveReason ? w : { ...w, leaveReason: pick(w) });
+    if (JSON.stringify(nw) !== JSON.stringify(saved.work)) put.work = nw;
+  }
+  if (a.v) put.cvFill = a.v;
   try { await setDoc(doc(db, "profiles", user.uid), put, { merge: true }); } catch (x) { return; }
   Object.assign(saved, put);
 }
