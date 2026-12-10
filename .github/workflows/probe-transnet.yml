@@ -13,22 +13,14 @@ jobs:
       - name: Fetch
         shell: bash {0}
         run: |
-          mkdir -p probe20
+          mkdir -p probe21
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"
-          A="https://api.smartrecruiters.com/v1/companies/OUTsurance/postings"
-          curl -sSL -A "$UA" -o probe20/list.json -w "list %{http_code}\n" "$A?limit=100" > probe20/status.txt
-          n=0
-          for id in $(python3 -c "import json;c=json.load(open('probe20/list.json')).get('content',[]);print(' '.join(str(x['id']) for x in c[:3]+c[-2:]))"); do
-            n=$((n+1)); curl -sSL -A "$UA" -o probe20/d$n.json -w "d$n %{http_code}\n" "$A/$id" >> probe20/status.txt
-          done
-          curl -sSL -A "$UA" -o probe20/home.html -w "home %{http_code} %{url_effective}\n" "https://www.outsurance.co.za/" >> probe20/status.txt
-          L=$(grep -oiE '(src|href|content)="[^"]*(logo|og-image|apple-touch|favicon)[^"]*"' probe20/home.html | sed -E 's/^[a-z]+="//I; s/"$//' | sort -u | head -10)
-          echo "$L" >> probe20/status.txt
-          i=0; for u in $L; do i=$((i+1)); case "$u" in http*) U="$u";; //*) U="https:$u";; /*) U="https://www.outsurance.co.za$u";; *) U="https://www.outsurance.co.za/$u";; esac
-            curl -sSL -A "$UA" -o "probe20/logo$i.${U##*.}" -w "logo$i %{http_code} %{content_type} $U\n" "$U" >> probe20/status.txt; done
-          cat probe20/status.txt
+          curl -sSL -A "$UA" -o probe21/dws.pdf -w "dws %{http_code} %{content_type} %{size_download}\n" "https://www.dws.gov.za/vacancies/Amended%20Z83%20WEF%201%20JAN%202021.pdf" > probe21/status.txt
+          curl -sSL -A "$UA" -o probe21/npa.pdf -w "npa %{http_code} %{content_type} %{size_download}\n" "https://www.npa.gov.za/sites/default/files/careers/Approved%20New%20Z83%20form%20Gazetted%206%20Nov%202020.pdf" >> probe21/status.txt
+          curl -sSL -A "$UA" -o probe21/doe.pdf -w "doe %{http_code} %{content_type} %{size_download}\n" "https://www.education.gov.za/Portals/0/Vacancies/Z83.pdf" >> probe21/status.txt
+          cat probe21/status.txt
       - name: Commit
         shell: bash {0}
         run: |
           git config user.name "github-actions"; git config user.email "actions@github.com"
-          git add probe20; git commit -m "probe outsurance" || true; git push
+          git add probe21; git commit -m "probe z83" || true; git push
