@@ -13,11 +13,16 @@ jobs:
       - name: Fetch
         shell: bash {0}
         run: |
-          sudo apt-get install -y poppler-utils tesseract-ocr >/dev/null
-          pip install -q playwright requests && python -m playwright install --with-deps chromium >/dev/null
-          python dump_titles.py 2>&1 | tail -40
+          mkdir -p probe23
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"
+          for d in firstjobly.co.za www.govpage.co.za www.careersportal.co.za www.salearnership.co.za www.jobmail.co.za www.puffandpass.co.za www.sajobs.co.za www.jobvine.co.za; do
+            curl -sSL -m 30 -A "$UA" -o "probe23/$d.html" -w "$d %{http_code} %{size_download}\n" "https://$d/" >> probe23/status.txt
+            curl -sSL -m 30 -A "$UA" -o "probe23/$d.ads.txt" -w "$d/ads.txt %{http_code} %{size_download}\n" "https://$d/ads.txt" >> probe23/status.txt
+          done
+          curl -sSL -m 30 -A "$UA" -o probe23/firstjobly-job.html "https://firstjobly.co.za/jobs/general-worker-at-hxp-staffing-solutions-3"
+          cat probe23/status.txt
       - name: Commit
         shell: bash {0}
         run: |
           git config user.name "github-actions"; git config user.email "actions@github.com"
-          git add probe22; git commit -m "probe titles" || true; git push
+          git add probe23; git commit -m "probe ads" || true; git push
