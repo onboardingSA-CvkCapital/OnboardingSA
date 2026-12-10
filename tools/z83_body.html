@@ -1,0 +1,150 @@
+<section class="hero"><div class="wrap">
+  <h1>Fill in the Z83 online</h1>
+  <p>Type your answers once, and download the official government Z83 application form filled in, signed and ready to send. Free, and nothing leaves your phone or computer.</p>
+</div></section>
+
+<main class="wrap z83">
+  <ul class="z-facts">
+    <li><b>Official form.</b> This fills the real Z83 (81/971431), effective 1 January 2021, the one every national and provincial department uses.</li>
+    <li><b>Private.</b> Your answers are saved only on this device. We never see or store them.</li>
+    <li><b>Reusable.</b> Next time you apply, only change section A. Everything else is remembered.</li>
+  </ul>
+
+  <div id="z-prefill" class="z-note" hidden></div>
+
+  <form id="z83" autocomplete="on" novalidate>
+
+  <fieldset><legend><span>A</span> The post you are applying for</legend>
+    <p class="hint">Copy these exactly as they appear in the advert. A wrong reference number is one of the most common reasons applications are thrown out.</p>
+    <label>Position, as advertised<input name="post" required placeholder="e.g. Administration Clerk: Supply Chain"></label>
+    <label>Department where the post was advertised<input name="department" required placeholder="e.g. Department of Health"></label>
+    <label>Reference number, as stated in the advert<input name="reference" required placeholder="e.g. HR 4/1/2/26"></label>
+    <label>If you are offered the post, when can you start, or how much notice must you give?<input name="notice" required placeholder="e.g. Immediately, or one month's notice"></label>
+  </fieldset>
+
+  <fieldset><legend><span>B</span> Personal information</legend>
+    <p class="hint">Your details must match your ID or passport exactly.</p>
+    <div class="row2">
+      <label>Surname<input name="surname" required autocomplete="family-name"></label>
+      <label>Full first names<input name="firstnames" required autocomplete="given-name" placeholder="All your first names"></label>
+    </div>
+    <div class="radio" data-name="idtype"><span class="q">Do you have a South African ID number?</span>
+      <label><input type="radio" name="idtype" value="id" checked> Yes, ID number</label>
+      <label><input type="radio" name="idtype" value="passport"> No, passport</label>
+    </div>
+    <div class="row2">
+      <label class="if-id">Identity number<input name="idnumber" inputmode="numeric" maxlength="13" placeholder="13 digits"><small id="id-msg"></small></label>
+      <label class="if-passport" hidden>Passport number<input name="passport" maxlength="13"></label>
+      <label>Date of birth (DD/MM/YY)<input name="dob" required placeholder="DD/MM/YY" maxlength="8"></label>
+    </div>
+    <div class="radio"><span class="q">Race <em>(used only for the Employment Equity Act)</em></span>
+      <label><input type="radio" name="race" value="african"> African</label>
+      <label><input type="radio" name="race" value="white"> White</label>
+      <label><input type="radio" name="race" value="coloured"> Coloured</label>
+      <label><input type="radio" name="race" value="indian"> Indian</label>
+      <label><input type="radio" name="race" value="other"> Other</label>
+    </div>
+    <div class="radio"><span class="q">Gender</span>
+      <label><input type="radio" name="gender" value="female"> Female</label>
+      <label><input type="radio" name="gender" value="male"> Male</label>
+    </div>
+    <div class="radio yn" data-q="disability"><span class="q">Do you have a disability?</span></div>
+    <div class="radio yn" data-q="citizen"><span class="q">Are you a South African citizen?</span></div>
+    <div class="if-citizen-no" hidden>
+      <label>Your nationality<input name="nationality"></label>
+      <div class="radio yn" data-q="workpermit"><span class="q">Do you have a valid work permit?</span></div>
+    </div>
+    <div class="radio yn" data-q="criminal" data-details="Give the details"><span class="q">Have you been convicted or found guilty of a criminal offence (including an admission of guilt)?</span></div>
+    <div class="radio yn" data-q="pending_criminal" data-details="Give the details"><span class="q">Do you have any pending criminal case against you?</span></div>
+    <div class="radio yn" data-q="dismissed" data-details="Give the details"><span class="q">Have you ever been dismissed for misconduct from the Public Service?</span></div>
+    <div class="radio yn" data-q="pending_disciplinary" data-details="Give the details"><span class="q">Do you have any pending disciplinary case against you?</span></div>
+    <div class="radio yn" data-q="resigned" data-details="Give the details"><span class="q">Have you resigned from a recent job pending any disciplinary proceeding against you?</span></div>
+    <div class="radio yn" data-q="discharged"><span class="q">Have you been discharged or retired from the Public Service on grounds of ill-health, or on condition that you cannot be re-employed?</span></div>
+    <div class="radio yn" data-q="business" data-details="Give the details"><span class="q">Are you conducting business with the State, or are you a director of a company conducting business with the State?</span></div>
+    <div class="if-business" hidden>
+      <div class="radio yn" data-q="relinquish"><span class="q">If you are employed in the Public Service, will you immediately give up those business interests?</span></div>
+    </div>
+    <div class="row2">
+      <label>Years of experience, private sector<input name="years_private" inputmode="decimal" placeholder="0"></label>
+      <label>Years of experience, public sector<input name="years_public" inputmode="decimal" placeholder="0"></label>
+    </div>
+    <div class="radio yn" data-q="registered"><span class="q">Does your profession need official registration (for example SANC, HPCSA, ECSA, SACE)?</span></div>
+    <div class="row2 if-registered" hidden>
+      <label>Date of registration<input name="reg_date" placeholder="DD/MM/YYYY"></label>
+      <label>Registration body and number<input name="reg_number" placeholder="e.g. SANC 12345678"></label>
+    </div>
+  </fieldset>
+
+  <fieldset><legend><span>C</span> Contact details</legend>
+    <label>Preferred language for correspondence<input name="pref_language" placeholder="e.g. English"></label>
+    <div class="radio"><span class="q">How should they contact you?</span>
+      <label><input type="radio" name="method" value="email"> E-mail</label>
+      <label><input type="radio" name="method" value="telephone"> Telephone</label>
+      <label><input type="radio" name="method" value="post"> Post</label>
+      <label><input type="radio" name="method" value="fax"> Fax</label>
+    </div>
+    <div class="row2">
+      <label>Cellphone number<input name="phone" inputmode="tel" autocomplete="tel"></label>
+      <label>E-mail address<input name="email" type="email" autocomplete="email"></label>
+    </div>
+    <label>Postal or home address <em>(optional)</em><input name="address" autocomplete="street-address"></label>
+  </fieldset>
+
+  <fieldset><legend><span>D</span> Languages</legend>
+    <p class="hint">Rate each language you know as good, fair or poor. Up to five.</p>
+    <div id="langs" class="grid"></div>
+  </fieldset>
+
+  <fieldset><legend><span>E</span> Qualifications, highest first</legend>
+    <p class="hint">Start with your highest qualification. Include your matric.</p>
+    <div id="quals" class="grid"></div>
+    <label>Current study, institution and qualification <em>(leave empty if none)</em><input name="current_study"></label>
+  </fieldset>
+
+  <fieldset><legend><span>F</span> Work experience</legend>
+    <p class="hint">Start with your current or most recent job. The form has space for three. Attach a detailed CV for the rest.</p>
+    <div id="jobs" class="grid"></div>
+    <div class="radio yn" data-q="reappointment" data-details="Name of the department and the condition"><span class="q">If you worked in the Public Service before, is there any condition that prevents your re-appointment?</span></div>
+  </fieldset>
+
+  <fieldset><legend><span>G</span> References</legend>
+    <p class="hint">Ask people before you list them. Office-hours numbers work best.</p>
+    <div id="refs" class="grid"></div>
+  </fieldset>
+
+  <fieldset><legend><span>✓</span> Sign and initial</legend>
+    <p class="hint">The Z83 must be signed and initialled, or it can be disqualified. Sign with your finger or mouse below, or leave it empty and sign by hand after printing.</p>
+    <div class="sigwrap"><canvas id="sig" width="900" height="260" aria-label="Signature pad"></canvas>
+      <button type="button" class="link" id="sig-clear">Clear signature</button></div>
+    <div class="row2">
+      <label>Initials<input name="initials" placeholder="e.g. T.M."></label>
+      <label>Date<input name="sign_date" placeholder="DD/MM/YYYY"></label>
+    </div>
+    <label class="check"><input type="checkbox" name="declare"> I declare that all the information is complete and correct. I understand that false information can disqualify my application or lead to disciplinary action.</label>
+  </fieldset>
+
+  <div id="z-missing" class="z-warn" hidden></div>
+  <div class="actions">
+    <button type="button" id="dl" class="btn">Download my Z83 (PDF)</button>
+    <button type="button" id="pv" class="btn ghost">Preview</button>
+  </div>
+  <p class="small">Saved on this device automatically. <button type="button" class="link" id="clear">Clear all my answers</button> · <a href="forms/z83-official.pdf" download>Download the blank official Z83</a></p>
+  </form>
+
+  <h2>Before you send it</h2>
+  <ul>
+    <li>Open the PDF and check every answer against your ID and the advert.</li>
+    <li>Attach a detailed CV. The Z83 only has space for three jobs.</li>
+    <li>Only attach certified copies if the advert asks for them now. Many departments ask only shortlisted candidates. See our <a href="guide-certified-copies.html">certified copies guide</a>.</li>
+    <li>Send it to the exact email address, portal or postal address in the advert, before the closing date.</li>
+  </ul>
+
+  <h2>Questions people ask</h2>
+  <details><summary>Will a typed Z83 be accepted?</summary><p>Yes. The Z83 must be complete, accurate and legible, and typed answers are the most legible kind. What matters is that every section is filled in and the form is signed and initialled. If a specific advert asks for a handwritten form, follow the advert.</p></details>
+  <details><summary>Is the signature on screen valid?</summary><p>Most departments accept a signed PDF sent by email. If you are not sure, leave the signature empty, print the form and sign it by hand in blue or black pen, then scan it.</p></details>
+  <details><summary>What if a question doesn't apply to me?</summary><p>The form says all sections are compulsory. This tool writes "N/A" in the detail boxes of questions you answer "No" to, so nothing is left empty.</p></details>
+  <details><summary>Where does my information go?</summary><p>Nowhere. The PDF is built inside your browser. Your answers are kept in this browser's storage so you don't have to retype them, and you can clear them at any time with the link above.</p></details>
+  <details><summary>Can I use one Z83 for several jobs?</summary><p>No. Each application needs its own Z83 with that post's title, department and reference number. With this tool you only change section A and download again.</p></details>
+
+  <p>New to the Z83? Read <a href="guide-z83-form-explained.html">the Z83 form explained</a> and <a href="guide-z83-mistakes.html">the Z83 mistakes that get applications rejected</a>, then find a post on our <a href="employers/government-jobs.html">government jobs page</a>.</p>
+</main>

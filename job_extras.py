@@ -7,6 +7,7 @@ Each job page gets help the employer's advert does not have:
   - Guides for this job, and similar open jobs
 """
 import re
+from urllib.parse import urlencode
 import html
 
 esc = lambda s: html.escape(str(s or ""), quote=True)
@@ -40,7 +41,8 @@ def how_to_apply(j, src):
     if src == "gov":
         steps = [
             "Read the full official advert and check that you meet every minimum requirement. Government posts are screened strictly on these.",
-            "Download the latest Z83 application form, fill in every section for this post and sign it." + ref_line +
+            'Fill in the Z83 application form for this post, every section, and sign it. <a href="../z83.html?' + esc(urlencode({"post": j.get("job_title") or "", "dept": j.get("employer") or ""})) +
+            '">Fill in the Z83 online</a> and download it ready to send.' + ref_line +
             ' Our <a href="../guide-z83-form-explained.html">Z83 guide</a> explains each part, and <a href="../guide-z83-mistakes.html">Z83 mistakes</a> lists the errors that get forms rejected.',
             "Attach a detailed CV with your qualifications and each job you have held, with dates and duties.",
             "Only attach certified copies of documents if the advert asks for them now. Many departments ask only shortlisted candidates to bring them. See our <a href=\"../guide-certified-copies.html\">certified copies guide</a>.",

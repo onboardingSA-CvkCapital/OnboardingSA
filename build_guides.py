@@ -61,6 +61,7 @@ header.site{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px s
 .article ul,.article ol{margin:0 0 22px;padding-left:24px}
 .article li{margin-bottom:9px}
 .article strong,.article b{color:var(--navy)}
+.tool-note{border-left:4px solid var(--gold);padding:4px 0 4px 14px;margin:0 0 28px}
 .inshort{background:var(--sand);border-radius:14px;padding:22px 26px;margin:0 0 34px}
 .inshort p.t{font-family:Inter,system-ui,sans-serif;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-600);margin:0 0 8px}
 .inshort ul{margin:0;padding-left:20px}.inshort li{font-size:17px;margin-bottom:6px}
@@ -148,7 +149,7 @@ HEAD = """<!DOCTYPE html>
 FOOT = """<footer class="site">
   <div class="wrap">
     <span>&copy; {year} OnboardingSA &middot; onboardingsa.co.za</span>
-    <span><a href="about.html">About</a> &nbsp;&middot;&nbsp; <a href="contact.html">Contact</a> &nbsp;&middot;&nbsp; <a href="privacy.html">Privacy</a> &nbsp;&middot;&nbsp; <a href="terms.html">Terms</a></span>
+    <span><a href="about.html">About</a> &nbsp;&middot;&nbsp; <a href="z83.html">Z83 form filler</a> &nbsp;&middot;&nbsp; <a href="contact.html">Contact</a> &nbsp;&middot;&nbsp; <a href="privacy.html">Privacy</a> &nbsp;&middot;&nbsp; <a href="terms.html">Terms</a></span>
   </div>
 </footer>
 <script type="module" src="acct.js"></script>
@@ -227,6 +228,8 @@ def render(g, all_guides):
 """)
     if g.get("keypoints"):
         out.append('    <div class="inshort"><p class="t">In short</p><ul>' + "".join(f"<li>{k}</li>" for k in g["keypoints"]) + "</ul></div>\n")
+    if "z83" in g["slug"]:
+        out.append('    <p class="tool-note"><b>Free tool:</b> <a href="z83.html">Fill in the Z83 online</a>. Type your answers once and download the official form filled in and signed, ready to send.</p>\n')
     out.append(body + "\n")
     if faq:
         out.append('<h2 id="faq">Questions people ask</h2>\n<div class="faq">' +

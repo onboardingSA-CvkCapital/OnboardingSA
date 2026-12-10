@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Z83 Form Filler: Fill In the Official Z83 Online, Free | OnboardingSA</title>
+<meta name="description" content="Fill in the official government Z83 application form online and download it as a ready, signed PDF. Free, private and saved on your device for your next application.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+<link rel="icon" type="image/svg+xml" href="/onboardingsa-icon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#12294D;--navy-700:#1B3A6B;--gold:#E8A33D;--bg:#F4F6FA;--text:#16213A;--muted:#5B6B85;--line:#E4E9F1;--tint:#F0F4FB}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.65}
+.wrap{max-width:820px;margin:0 auto;padding:0 22px}
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+header .wrap{max-width:1160px;display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand>svg{height:34px;display:block}
+.nav a{font-weight:500;color:var(--muted);text-decoration:none;margin-left:22px}.nav a{white-space:nowrap}@media(max-width:480px){.brand>svg{height:28px}.nav a{font-size:14px;margin-left:14px}}.nav a:hover{color:var(--navy)}
+.hero{background:linear-gradient(180deg,#EAF0FA,var(--bg));border-bottom:1px solid var(--line);padding:46px 0 40px}
+.hero h1{font-family:Poppins;font-weight:700;color:var(--navy);font-size:34px;margin:0 0 12px;line-height:1.15}
+.hero p{font-size:18px;color:var(--text);margin:0;max-width:640px}
+h2{font-family:Poppins;font-weight:600;color:var(--navy);font-size:22px;margin:34px 0 10px}
+p{margin:0 0 14px}
+.lead{font-size:16px}
+.steps{display:grid;gap:12px;margin:14px 0 6px}
+.step{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.step .n{flex:none;width:30px;height:30px;border-radius:8px;background:var(--navy);color:#fff;font-family:Poppins;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
+.step h3{font-family:Poppins;font-size:15px;color:var(--navy);margin:2px 0 3px}
+.step p{margin:0;font-size:14.5px;color:var(--muted)}
+.pledge{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:20px 22px;margin:16px 0}
+.pledge ul{margin:10px 0 0;padding-left:18px}
+.pledge li{margin-bottom:8px;font-size:15px}
+.cta{background:var(--navy);border-radius:14px;padding:26px 24px;margin:34px 0 10px;text-align:center}
+.cta h2{color:#fff;margin:0 0 8px}
+.cta p{color:#C7D2E6;margin:0 0 16px}
+.cta a{display:inline-block;font-family:Poppins;font-weight:600;background:var(--gold);color:var(--navy);text-decoration:none;padding:12px 26px;border-radius:10px}
+.cta a:hover{background:#fff}
+footer.site{border-top:1px solid var(--line);background:#fff;padding:24px 0;font-size:13px;color:var(--muted);margin-top:20px}
+footer .wrap{max-width:1160px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+footer a{color:var(--navy);text-decoration:none;font-weight:500}
+@media(max-width:600px){.hero h1{font-size:28px}.hero p{font-size:16px}}
+
+.z83 [hidden]{display:none!important}
+.z83 fieldset{border:0;margin:40px 0 0;padding:0;min-width:0}
+.z83 legend{display:block;width:100%;font-family:Poppins;font-weight:600;color:var(--navy);font-size:20px;padding:0 0 8px;margin:0 0 14px;border-bottom:2px solid var(--navy)}
+.z83 legend span{display:inline-block;min-width:28px;color:var(--gold)}
+.z83 label{display:block;font-size:14.5px;font-weight:500;margin:0 0 14px}
+.z83 label em,.z83 .q em{font-weight:400;color:var(--muted);font-style:normal}
+.z83 input:not([type=radio]):not([type=checkbox]),.z83 select,.z83 textarea{display:block;width:100%;margin-top:5px;font:inherit;font-weight:400;font-size:16px;
+  color:var(--text);background:#fff;border:1px solid #C9D2E0;border-radius:8px;padding:10px 12px}
+.z83 input:focus,.z83 select:focus,.z83 textarea:focus{outline:2px solid var(--navy-700);outline-offset:0;border-color:var(--navy-700)}
+.z83 .hint{color:var(--muted);font-size:14.5px;margin:0 0 14px}
+.z83 .row2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.z83 .radio{margin:0 0 16px;font-size:14.5px}
+.z83 .radio .q{display:block;font-weight:500;margin-bottom:6px}
+.z83 .radio label{display:inline-flex;align-items:center;gap:7px;font-weight:400;margin:0 20px 6px 0;font-size:15px;cursor:pointer}
+.z83 .radio input{width:19px;height:19px;accent-color:var(--navy);margin:0}
+.z83 .yn{border-bottom:1px solid var(--line);padding-bottom:10px}
+.z83 .yn .opts{display:block}
+.z83 .radio label.det{display:block;font-weight:500;margin:8px 0 4px;font-size:14.5px}
+.z83 .rowset{display:grid;grid-template-columns:22px 1fr 1fr auto auto;gap:0 12px;align-items:end;border-bottom:1px solid var(--line);margin-bottom:12px}
+.z83 #langs .rowset,.z83 #quals .rowset,.z83 #refs .rowset{grid-template-columns:22px 2fr 2fr 1fr}
+.z83 #jobs .rowset{grid-template-columns:22px 1fr 1fr 110px 110px 1fr}
+.z83 .rn{font-family:Poppins;font-weight:600;color:var(--muted);padding-bottom:26px}
+.z83 small{display:block;font-weight:400;font-size:13px;margin-top:4px;color:var(--muted)}
+.z83 small.ok{color:#1E7B45}.z83 small.bad{color:#B42318}
+.z83 .sigwrap{margin:0 0 14px}
+.z83 #sig{display:block;width:100%;max-width:520px;aspect-ratio:900/260;background:#fff;border:1px solid #C9D2E0;border-radius:8px;touch-action:none;cursor:crosshair}
+.z83 .check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.z83 .check input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--navy)}
+.z83 .actions{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 10px}
+.z83 .btn{font-family:Poppins;font-weight:600;font-size:16px;background:var(--navy);color:#fff;border:0;border-radius:10px;padding:14px 24px;cursor:pointer}
+.z83 .btn:hover{background:var(--navy-700)}.z83 .btn:disabled{opacity:.6;cursor:wait}
+.z83 .btn.ghost{background:#fff;color:var(--navy);border:1px solid var(--navy)}
+.z83 .link{background:none;border:0;padding:0;font:inherit;color:var(--navy);font-weight:600;text-decoration:underline;cursor:pointer}
+.z83 .add{display:block;margin:0 0 18px}
+.z83 .small{font-size:13.5px;color:var(--muted)}
+.z83 .z-facts{list-style:none;padding:0;margin:26px 0 0}
+.z83 .z-facts li{margin:0 0 8px;font-size:15px}
+.z83 .z-note,.z83 .z-warn{border-left:4px solid var(--gold);padding:4px 0 4px 14px;margin:20px 0 0;font-size:15px}
+.z83 .z-warn{border-color:#B42318}
+.z83 details{border-bottom:1px solid var(--line);padding:12px 0}
+.z83 summary{font-weight:600;cursor:pointer;color:var(--navy)}
+.z83 details p{margin:10px 0 0;color:var(--text)}
+@media(max-width:640px){.z83 .row2{grid-template-columns:1fr}
+  .z83 .rowset,.z83 #langs .rowset,.z83 #quals .rowset,.z83 #refs .rowset,.z83 #jobs .rowset{grid-template-columns:1fr 1fr}
+  .z83 .rowset .rn{grid-column:1/-1;padding:4px 0}
+  .z83 .rowset label:not(.s){grid-column:1/-1}}
+</style>
+<link rel="canonical" href="https://www.onboardingsa.co.za/z83.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Z83 Form Filler","url":"https://www.onboardingsa.co.za/z83.html","applicationCategory":"BusinessApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"ZAR"},"publisher":{"@type":"Organization","name":"OnboardingSA","url":"https://www.onboardingsa.co.za/"}}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5134977183220630" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="OnboardingSA home">
+    <svg viewBox="0 0 640 160" xmlns="http://www.w3.org/2000/svg"><svg viewBox="0 0 240 240" x="8" y="20" width="120" height="120"><rect x="20" y="20" width="200" height="200" rx="46" fill="#12294D"/><path d="M120 56 L160 112 L133 112 L133 168 L107 168 L107 112 L80 112 Z" fill="#E8A33D"/><rect x="76" y="176" width="88" height="14" rx="7" fill="#E8A33D"/></svg><text x="150" y="101" font-family="Poppins,Arial" font-size="60" font-weight="600" letter-spacing="-0.5"><tspan fill="#12294D">Onboarding</tspan><tspan fill="#E8A33D">SA</tspan></text></svg>
+  </a>
+  <nav class="nav"><a href="index.html">Jobs</a><a href="privacy.html">Privacy</a><a href="account.html" aria-label="My account" title="My account" style="display:inline-flex;align-items:center;vertical-align:middle"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3.2"/><path d="M6.3 18.6c1.3-2.3 3.3-3.5 5.7-3.5s4.4 1.2 5.7 3.5"/></svg></a></nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <h1>Fill in the Z83 online</h1>
+  <p>Type your answers once, and download the official government Z83 application form filled in, signed and ready to send. Free, and nothing leaves your phone or computer.</p>
+</div></section>
+
+<main class="wrap z83">
+  <ul class="z-facts">
+    <li><b>Official form.</b> This fills the real Z83 (81/971431), effective 1 January 2021, the one every national and provincial department uses.</li>
+    <li><b>Private.</b> Your answers are saved only on this device. We never see or store them.</li>
+    <li><b>Reusable.</b> Next time you apply, only change section A. Everything else is remembered.</li>
+  </ul>
+
+  <div id="z-prefill" class="z-note" hidden></div>
+
+  <form id="z83" autocomplete="on" novalidate>
+
+  <fieldset><legend><span>A</span> The post you are applying for</legend>
+    <p class="hint">Copy these exactly as they appear in the advert. A wrong reference number is one of the most common reasons applications are thrown out.</p>
+    <label>Position, as advertised<input name="post" required placeholder="e.g. Administration Clerk: Supply Chain"></label>
+    <label>Department where the post was advertised<input name="department" required placeholder="e.g. Department of Health"></label>
+    <label>Reference number, as stated in the advert<input name="reference" required placeholder="e.g. HR 4/1/2/26"></label>
+    <label>If you are offered the post, when can you start, or how much notice must you give?<input name="notice" required placeholder="e.g. Immediately, or one month's notice"></label>
+  </fieldset>
+
+  <fieldset><legend><span>B</span> Personal information</legend>
+    <p class="hint">Your details must match your ID or passport exactly.</p>
+    <div class="row2">
+      <label>Surname<input name="surname" required autocomplete="family-name"></label>
+      <label>Full first names<input name="firstnames" required autocomplete="given-name" placeholder="All your first names"></label>
+    </div>
+    <div class="radio" data-name="idtype"><span class="q">Do you have a South African ID number?</span>
+      <label><input type="radio" name="idtype" value="id" checked> Yes, ID number</label>
+      <label><input type="radio" name="idtype" value="passport"> No, passport</label>
+    </div>
+    <div class="row2">
+      <label class="if-id">Identity number<input name="idnumber" inputmode="numeric" maxlength="13" placeholder="13 digits"><small id="id-msg"></small></label>
+      <label class="if-passport" hidden>Passport number<input name="passport" maxlength="13"></label>
+      <label>Date of birth (DD/MM/YY)<input name="dob" required placeholder="DD/MM/YY" maxlength="8"></label>
+    </div>
+    <div class="radio"><span class="q">Race <em>(used only for the Employment Equity Act)</em></span>
+      <label><input type="radio" name="race" value="african"> African</label>
+      <label><input type="radio" name="race" value="white"> White</label>
+      <label><input type="radio" name="race" value="coloured"> Coloured</label>
+      <label><input type="radio" name="race" value="indian"> Indian</label>
+      <label><input type="radio" name="race" value="other"> Other</label>
+    </div>
+    <div class="radio"><span class="q">Gender</span>
+      <label><input type="radio" name="gender" value="female"> Female</label>
+      <label><input type="radio" name="gender" value="male"> Male</label>
+    </div>
+    <div class="radio yn" data-q="disability"><span class="q">Do you have a disability?</span></div>
+    <div class="radio yn" data-q="citizen"><span class="q">Are you a South African citizen?</span></div>
+    <div class="if-citizen-no" hidden>
+      <label>Your nationality<input name="nationality"></label>
+      <div class="radio yn" data-q="workpermit"><span class="q">Do you have a valid work permit?</span></div>
+    </div>
+    <div class="radio yn" data-q="criminal" data-details="Give the details"><span class="q">Have you been convicted or found guilty of a criminal offence (including an admission of guilt)?</span></div>
+    <div class="radio yn" data-q="pending_criminal" data-details="Give the details"><span class="q">Do you have any pending criminal case against you?</span></div>
+    <div class="radio yn" data-q="dismissed" data-details="Give the details"><span class="q">Have you ever been dismissed for misconduct from the Public Service?</span></div>
+    <div class="radio yn" data-q="pending_disciplinary" data-details="Give the details"><span class="q">Do you have any pending disciplinary case against you?</span></div>
+    <div class="radio yn" data-q="resigned" data-details="Give the details"><span class="q">Have you resigned from a recent job pending any disciplinary proceeding against you?</span></div>
+    <div class="radio yn" data-q="discharged"><span class="q">Have you been discharged or retired from the Public Service on grounds of ill-health, or on condition that you cannot be re-employed?</span></div>
+    <div class="radio yn" data-q="business" data-details="Give the details"><span class="q">Are you conducting business with the State, or are you a director of a company conducting business with the State?</span></div>
+    <div class="if-business" hidden>
+      <div class="radio yn" data-q="relinquish"><span class="q">If you are employed in the Public Service, will you immediately give up those business interests?</span></div>
+    </div>
+    <div class="row2">
+      <label>Years of experience, private sector<input name="years_private" inputmode="decimal" placeholder="0"></label>
+      <label>Years of experience, public sector<input name="years_public" inputmode="decimal" placeholder="0"></label>
+    </div>
+    <div class="radio yn" data-q="registered"><span class="q">Does your profession need official registration (for example SANC, HPCSA, ECSA, SACE)?</span></div>
+    <div class="row2 if-registered" hidden>
+      <label>Date of registration<input name="reg_date" placeholder="DD/MM/YYYY"></label>
+      <label>Registration body and number<input name="reg_number" placeholder="e.g. SANC 12345678"></label>
+    </div>
+  </fieldset>
+
+  <fieldset><legend><span>C</span> Contact details</legend>
+    <label>Preferred language for correspondence<input name="pref_language" placeholder="e.g. English"></label>
+    <div class="radio"><span class="q">How should they contact you?</span>
+      <label><input type="radio" name="method" value="email"> E-mail</label>
+      <label><input type="radio" name="method" value="telephone"> Telephone</label>
+      <label><input type="radio" name="method" value="post"> Post</label>
+      <label><input type="radio" name="method" value="fax"> Fax</label>
+    </div>
+    <div class="row2">
+      <label>Cellphone number<input name="phone" inputmode="tel" autocomplete="tel"></label>
+      <label>E-mail address<input name="email" type="email" autocomplete="email"></label>
+    </div>
+    <label>Postal or home address <em>(optional)</em><input name="address" autocomplete="street-address"></label>
+  </fieldset>
+
+  <fieldset><legend><span>D</span> Languages</legend>
+    <p class="hint">Rate each language you know as good, fair or poor. Up to five.</p>
+    <div id="langs" class="grid"></div>
+  </fieldset>
+
+  <fieldset><legend><span>E</span> Qualifications, highest first</legend>
+    <p class="hint">Start with your highest qualification. Include your matric.</p>
+    <div id="quals" class="grid"></div>
+    <label>Current study, institution and qualification <em>(leave empty if none)</em><input name="current_study"></label>
+  </fieldset>
+
+  <fieldset><legend><span>F</span> Work experience</legend>
+    <p class="hint">Start with your current or most recent job. The form has space for three. Attach a detailed CV for the rest.</p>
+    <div id="jobs" class="grid"></div>
+    <div class="radio yn" data-q="reappointment" data-details="Name of the department and the condition"><span class="q">If you worked in the Public Service before, is there any condition that prevents your re-appointment?</span></div>
+  </fieldset>
+
+  <fieldset><legend><span>G</span> References</legend>
+    <p class="hint">Ask people before you list them. Office-hours numbers work best.</p>
+    <div id="refs" class="grid"></div>
+  </fieldset>
+
+  <fieldset><legend><span>✓</span> Sign and initial</legend>
+    <p class="hint">The Z83 must be signed and initialled, or it can be disqualified. Sign with your finger or mouse below, or leave it empty and sign by hand after printing.</p>
+    <div class="sigwrap"><canvas id="sig" width="900" height="260" aria-label="Signature pad"></canvas>
+      <button type="button" class="link" id="sig-clear">Clear signature</button></div>
+    <div class="row2">
+      <label>Initials<input name="initials" placeholder="e.g. T.M."></label>
+      <label>Date<input name="sign_date" placeholder="DD/MM/YYYY"></label>
+    </div>
+    <label class="check"><input type="checkbox" name="declare"> I declare that all the information is complete and correct. I understand that false information can disqualify my application or lead to disciplinary action.</label>
+  </fieldset>
+
+  <div id="z-missing" class="z-warn" hidden></div>
+  <div class="actions">
+    <button type="button" id="dl" class="btn">Download my Z83 (PDF)</button>
+    <button type="button" id="pv" class="btn ghost">Preview</button>
+  </div>
+  <p class="small">Saved on this device automatically. <button type="button" class="link" id="clear">Clear all my answers</button> · <a href="forms/z83-official.pdf" download>Download the blank official Z83</a></p>
+  </form>
+
+  <h2>Before you send it</h2>
+  <ul>
+    <li>Open the PDF and check every answer against your ID and the advert.</li>
+    <li>Attach a detailed CV. The Z83 only has space for three jobs.</li>
+    <li>Only attach certified copies if the advert asks for them now. Many departments ask only shortlisted candidates. See our <a href="guide-certified-copies.html">certified copies guide</a>.</li>
+    <li>Send it to the exact email address, portal or postal address in the advert, before the closing date.</li>
+  </ul>
+
+  <h2>Questions people ask</h2>
+  <details><summary>Will a typed Z83 be accepted?</summary><p>Yes. The Z83 must be complete, accurate and legible, and typed answers are the most legible kind. What matters is that every section is filled in and the form is signed and initialled. If a specific advert asks for a handwritten form, follow the advert.</p></details>
+  <details><summary>Is the signature on screen valid?</summary><p>Most departments accept a signed PDF sent by email. If you are not sure, leave the signature empty, print the form and sign it by hand in blue or black pen, then scan it.</p></details>
+  <details><summary>What if a question doesn't apply to me?</summary><p>The form says all sections are compulsory. This tool writes "N/A" in the detail boxes of questions you answer "No" to, so nothing is left empty.</p></details>
+  <details><summary>Where does my information go?</summary><p>Nowhere. The PDF is built inside your browser. Your answers are kept in this browser's storage so you don't have to retype them, and you can clear them at any time with the link above.</p></details>
+  <details><summary>Can I use one Z83 for several jobs?</summary><p>No. Each application needs its own Z83 with that post's title, department and reference number. With this tool you only change section A and download again.</p></details>
+
+  <p>New to the Z83? Read <a href="guide-z83-form-explained.html">the Z83 form explained</a> and <a href="guide-z83-mistakes.html">the Z83 mistakes that get applications rejected</a>, then find a post on our <a href="employers/government-jobs.html">government jobs page</a>.</p>
+</main>
+
+<footer class="site"><div class="wrap">
+  <span>&copy; <span id="yr"></span> OnboardingSA &middot; onboardingsa.co.za</span>
+  <span><a href="index.html">Jobs</a> &middot; <a href="privacy.html">Privacy</a></span>
+</div></footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script src="js/pdf-lib.min.js" defer></script>
+<script src="js/z83-fill.js" defer></script>
+<script src="js/z83-page.js" defer></script>
+<script type="module" src="acct.js"></script>
+</body>
+</html>
