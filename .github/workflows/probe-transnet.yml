@@ -13,23 +13,21 @@ jobs:
       - name: Fetch
         shell: bash {0}
         run: |
-          mkdir -p probe24
+          mkdir -p probe25
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"
-          get(){ curl -sSL -m 30 -A "$UA" -o "probe24/$1.html" -w "$1 %{http_code} %{size_download}\n" "$2" >> probe24/status.txt; }
-          get salearn-job "https://www.salearnership.co.za/lancewood-general-workers/"
-          get salearn-job2 "https://www.salearnership.co.za/ovk-group-temporary-it-learner-programmer/"
-          get salearn-home "https://www.salearnership.co.za/"
-          get puff-home "https://www.puffandpass.co.za/"
-          get govpage-home "https://www.govpage.co.za/"
-          get careersportal-home "https://www.careersportal.co.za/"
-          # first job-looking links from each homepage
-          for f in puff-home govpage-home careersportal-home; do
-            grep -oE 'href="https://www\.(puffandpass|govpage|careersportal)\.co\.za/[a-z0-9-]{25,}[^"]*"' probe24/$f.html | sed 's/href="//;s/"$//' | sort -u | head -4 > probe24/$f.links
-            n=0; while read u; do n=$((n+1)); get "$f-post$n" "$u"; done < probe24/$f.links
-          done
-          cat probe24/status.txt
+          get(){ curl -sSL -m 30 -A "$UA" -o "probe25/$1.html" -w "$1 %{http_code} %{size_download}\n" "$2" >> probe25/status.txt; }
+          get sl-brights "https://www.salearnership.co.za/brights-hardware-merchandiser-building-department/"
+          get sl-capeunion "https://www.salearnership.co.za/cape-union-mart-part-time-sales-assistant-3/"
+          get sl-fidelity "https://www.salearnership.co.za/fidelity-services-group-electronic-security-installation-practices-learnership/"
+          get sl-istore "https://www.salearnership.co.za/istore-part-time-sales-consultant/"
+          get sl-verify "https://www.salearnership.co.za/how-we-verify-listings/"
+          get sl-state "https://www.salearnership.co.za/the-current-state-of-entry-level-jobs-in-south-africa-2026/"
+          get gp-vacancies "https://www.govpage.co.za/latest-govpage-updates/category/vacancies"
+          grep -oE 'href="https://www\.govpage\.co\.za/[^"]*vacanc[^"]*"' probe25/gp-vacancies.html | sed 's/href="//;s/"$//' | sort -u | head -3 > probe25/gp.links
+          n=0; while read u; do n=$((n+1)); get "gp-post$n" "$u"; done < probe25/gp.links
+          cat probe25/status.txt
       - name: Commit
         shell: bash {0}
         run: |
           git config user.name "github-actions"; git config user.email "actions@github.com"
-          git add probe24; git commit -m "probe posts" || true; git push
+          git add probe25; git commit -m "probe style" || true; git push
