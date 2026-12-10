@@ -7,27 +7,20 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
       - name: Fetch
         shell: bash {0}
+        timeout-minutes: 300
         run: |
-          mkdir -p probe25
-          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36"
-          get(){ curl -sSL -m 30 -A "$UA" -o "probe25/$1.html" -w "$1 %{http_code} %{size_download}\n" "$2" >> probe25/status.txt; }
-          get sl-brights "https://www.salearnership.co.za/brights-hardware-merchandiser-building-department/"
-          get sl-capeunion "https://www.salearnership.co.za/cape-union-mart-part-time-sales-assistant-3/"
-          get sl-fidelity "https://www.salearnership.co.za/fidelity-services-group-electronic-security-installation-practices-learnership/"
-          get sl-istore "https://www.salearnership.co.za/istore-part-time-sales-consultant/"
-          get sl-verify "https://www.salearnership.co.za/how-we-verify-listings/"
-          get sl-state "https://www.salearnership.co.za/the-current-state-of-entry-level-jobs-in-south-africa-2026/"
-          get gp-vacancies "https://www.govpage.co.za/latest-govpage-updates/category/vacancies"
-          grep -oE 'href="https://www\.govpage\.co\.za/[^"]*vacanc[^"]*"' probe25/gp-vacancies.html | sed 's/href="//;s/"$//' | sort -u | head -3 > probe25/gp.links
-          n=0; while read u; do n=$((n+1)); get "gp-post$n" "$u"; done < probe25/gp.links
-          cat probe25/status.txt
+          nproc; free -g
+          curl -fsSL https://ollama.com/install.sh | sh >/dev/null 2>&1
+          (ollama serve > /tmp/ollama.log 2>&1 &) ; sleep 5
+          ollama pull qwen3:8b > /dev/null 2>&1; ollama list
+          python3 agent/agent_write.py agent/pilot_jobs.json qwen3:8b
       - name: Commit
         shell: bash {0}
         run: |
           git config user.name "github-actions"; git config user.email "actions@github.com"
-          git add probe25; git commit -m "probe style" || true; git push
+          git add agent; git commit -m "agent pilot" || true; git push
