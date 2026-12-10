@@ -141,9 +141,29 @@ def ocr_fix(t):
     return t.replace("}", ")").replace("{", "(").replace("|", " ").strip()
 
 
+INCOMPLETE = re.compile(r"(?:\band|\bor|\bof|\bfor|\bin|&|[-(,/])\s*$", re.I)
+NEXT_LABEL = re.compile(r"^\s*[A-Za-z][A-Za-z .()/&]{1,40}?\s*:")
+
+
+def full_title(block):
+    """The post title, including the line it wraps onto ("MIDWIFERY AND" / "NEONATAL")."""
+    m = re.search(LABEL.format(TITLE_LABELS), block, re.M | re.I)
+    if not m:
+        return ""
+    title = m.group(1).strip()
+    for l in block[m.end():].splitlines()[1:3]:
+        unbalanced = title.count("(") > title.count(")")
+        if not (INCOMPLETE.search(title) or unbalanced) or not l.strip() or NEXT_LABEL.match(l):
+            break
+        title += " " + l.strip()
+    return norm_ws(title)
+
+
 def read_post(block, cover, row, full=""):
-    title = ocr_fix(field(block, TITLE_LABELS))
-    title = re.split(r"\s{3,}|\bREF(?:ERENCE)?\s*NO\b", title, flags=re.I)[0].strip(" :-")
+    title = ocr_fix(full_title(block))
+    title = re.split(r"\s{3,}|\bREF(?:ERENCE)?\s*NO\b", title, flags=re.I)[0].strip(" :-([")
+    title = re.sub(r"\s*[\u2013\u2014]\s*", " - ", title)
+    title = re.sub(r"[\s(]*\b(?:AMENDED|RE-?ADVERT\w*)\b\)?\s*$", "", title, flags=re.I).strip(" :-")
     ref = field(block, r"REF(?:ERENCE)?\.?\s*(?:NO|NUMBER)\.?") or row["ref"]
     ref = re.split(r"\s{2,}|\(", ref)[0].strip(" .:")
     salary = field(block, r"SALARY(?:\s+(?:NOTCH|LEVEL|SCALE|RANGE|PACKAGE))?|REMUNERATION|PACKAGE|STIPEND", multiline=True)

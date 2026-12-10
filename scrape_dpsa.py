@@ -525,9 +525,9 @@ def build_row(p, circular_no, posted_date, source_url, pdf_url):
     title_raw = " ".join(caps)
     title_raw = re.split(r"[“\"]?\b(?:REF\b(?=\.?\s*(?:NO|NUMBER)?\.?\s*:?\s*[^\n]{0,25}\d)|REF(?:ERENCE)?\.?\s*(?:NO|NUMBER)\b|RE\s+NO\b)",
                          title_raw, flags=re.I)[0]
-    title_raw = title_raw.strip(" \"“”'’")
+    title_raw = title_raw.strip(" \"“”'’([")   # "TITLE (REF NO: X)" leaves a stray "("
     title_raw = COUNT_RE.sub("", title_raw)
-    title_raw = re.sub(r"\(\s*X\s*\d+\s*$", "", title_raw).strip(" :-,")
+    title_raw = re.sub(r"\(\s*X\s*\d+\s*$", "", title_raw).strip(" :-,([")
     title = title_case(re.sub(r"\s+", " ", title_raw))
 
     extra_lines = [ln for ln in title_block[len(caps):]]

@@ -31,6 +31,31 @@ def fingerprint(row):
             + "|" + _norm(row.get("reference_no")))
     return hashlib.sha1(base.encode("utf-8")).hexdigest()[:16]
 
+_CUT = re.compile(r"(?:\s+(?:and|or|of|for|in)|[\s&\-(,/])+$")
+
+def _tcmp(s):
+    s = re.sub(r"\s*[-\u2013\u2014]\s*", " - ", _norm(s))
+    return re.sub(r"\s+", " ", s).strip()
+
+def _ref_stem(ref):
+    return re.sub(r"-[0-9a-f]{5}$", "", (ref or "").strip(), flags=re.I)
+
+def _same_post_fixed_title(r, live, col):
+    """A live row for the same post whose title was cut short or written with another dash.
+    Scraper fixes then update that row instead of adding a duplicate."""
+    new = _tcmp(r.get("job_title"))
+    g = lambda row, name: row[col[name]] if name in col and col[name] < len(row) else ""
+    hits = []
+    for n, row in live:
+        if (_norm(g(row, "employer")) != _norm(r.get("employer")) or _norm(g(row, "location")) != _norm(r.get("location"))
+                or _ref_stem(g(row, "reference_no")) != _ref_stem(r.get("reference_no"))):
+            continue
+        old = _tcmp(g(row, "job_title"))
+        stem = _CUT.sub("", old)
+        if old == new or (stem != old and stem and new.startswith(stem)):
+            hits.append((n, row))
+    return hits[0] if len(hits) == 1 else None
+
 def _existing_keys(ws):
     vals = ws.get_all_values()
     if not vals:
@@ -59,11 +84,13 @@ def upsert_jobs(rows, update_fields=()):
     vals = ws.get_all_values()
     header = vals[0] if vals else COLUMNS
     col = {name: i for i, name in enumerate(header)}
-    where, by_ref = {}, {}
+    where, by_ref, live = {}, {}, []
     for n, r in enumerate(vals[1:], start=2):
         g = lambda name: r[col[name]] if name in col and col[name] < len(r) else ""
         where[fingerprint({"employer": g("employer"), "job_title": g("job_title"),
                            "location": g("location"), "reference_no": g("reference_no")})] = (n, r)
+        if g("status").lower() == "live":
+            live.append((n, r))
         if COMPANY_REF.match(g("reference_no")) and g("status").lower() == "live":
             by_ref.setdefault((g("employer"), g("reference_no")), []).append((n, r))
     to_write, updates, touched = [], [], set()
@@ -90,6 +117,14 @@ def upsert_jobs(rows, update_fields=()):
                     if (old[col[f]] if col[f] < len(old) else "") != r.get(f, ""):
                         updates.append({"range": rowcol_to_a1(by_ref[key][-1][0], col[f] + 1), "values": [[r.get(f, "")]]})
                         touched.add(by_ref[key][-1][0])
+        if fp not in where:
+            hit = _same_post_fixed_title(r, live, col)
+            if hit:
+                where[fp] = hit
+                for f in ("id", "job_title", "reference_no"):
+                    if f in col and (hit[1][col[f]] if col[f] < len(hit[1]) else "") != r.get(f, ""):
+                        updates.append({"range": rowcol_to_a1(hit[0], col[f] + 1), "values": [[r.get(f, "")]]})
+                        touched.add(hit[0])
         if fp in where:
             n, old = where[fp]
             if "posted_date" in col and n and not (old[col["posted_date"]] if col["posted_date"] < len(old) else "").strip():
