@@ -1,4 +1,10 @@
 User-agent: *
 Allow: /
 
+# Job adverts are the employers' own words, so we show no ads on them.
+# The ads crawler only needs the pages that carry ads: our guides and tools.
+User-agent: Mediapartners-Google
+Disallow: /jobs/
+Disallow: /job.html
+
 Sitemap: https://www.onboardingsa.co.za/sitemap.xml
