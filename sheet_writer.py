@@ -157,7 +157,7 @@ def append_jobs(rows):
     new, _ = upsert_jobs(rows)
     return new
 
-def retire_missing(employer, live_refs):
+def retire_missing(employer, live_refs, ref_prefix=""):
     """Jobs from `employer` that are no longer on its careers site get status 'closed' (they drop off the site).
     Only call this after a scrape that actually found jobs, so a site outage never closes everything."""
     if not live_refs:
@@ -174,7 +174,8 @@ def retire_missing(employer, live_refs):
     g = lambda r, c: r[col[c]] if col[c] < len(r) else ""
     updates = []
     for n, r in enumerate(vals[1:], start=2):
-        if g(r, "employer") == employer and g(r, "status").lower() == "live" and g(r, "reference_no") not in live_refs:
+        if (g(r, "employer") == employer and g(r, "status").lower() == "live" and g(r, "reference_no") not in live_refs
+                and g(r, "reference_no").startswith(ref_prefix)):
             updates.append({"range": rowcol_to_a1(n, col["status"] + 1), "values": [["closed"]]})
     if updates:
         ws.batch_update(updates, value_input_option="RAW")

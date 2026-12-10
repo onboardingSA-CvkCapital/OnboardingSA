@@ -247,6 +247,9 @@ def rows_from_advert(text, row, quiet=False):
 
 # ----------------------------------------------------------------- run
 
+SKIPPED = [0]   # adverts that failed this run; retiring is unsafe when any did
+
+
 def scrape():
     from playwright.sync_api import sync_playwright
     out = []
@@ -263,10 +266,12 @@ def scrape():
             try:
                 b64 = retry(lambda: pg.evaluate(FETCH_JS, r["pdf"]))
                 if not b64:
+                    SKIPPED[0] += 1
                     print(f"  skipped (advert would not download): {r['vacancy'][:60]}", file=sys.stderr)
                     continue
                 out += advert_rows(base64.b64decode(b64), r)
             except Exception as e:
+                SKIPPED[0] += 1
                 print(f"  skipped (error): {r['vacancy'][:60]}: {str(e)[:150]}", file=sys.stderr)
         b.close()
     seen, final = set(), []
@@ -287,7 +292,11 @@ def main():
         return
     import sheet_writer
     wrote, updated = sheet_writer.upsert_jobs(rows, update_fields=("closing_date", "about_role"))
-    print(f"KZN Health: {len(rows)} open posts, {wrote} new rows, {updated} updated.", file=sys.stderr)
+    gone = 0
+    if rows and not SKIPPED[0]:          # only when every advert was read, so a failed download never closes a live post
+        gone = sheet_writer.retire_missing(EMPLOYER, {r["reference_no"] for r in rows}, ref_prefix="KZNH-")
+    print(f"KZN Health: {len(rows)} open posts, {wrote} new rows, {updated} updated, {gone} closed (no longer advertised)."
+          + (f" Not closing any: {SKIPPED[0]} adverts could not be read." if SKIPPED[0] else ""), file=sys.stderr)
 
 
 if __name__ == "__main__":

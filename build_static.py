@@ -226,7 +226,7 @@ FOOT = """    </div>
 <footer class="site">
   <div class="wrap">
     <span>© {year} OnboardingSA · onboardingsa.co.za</span>
-    <span><a href="../about.html">About</a> &nbsp;·&nbsp; <a href="../z83.html">Z83 form filler</a> &nbsp;·&nbsp; <a href="../contact.html">Contact</a> &nbsp;·&nbsp; <a href="../privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="../terms.html">Terms</a></span>
+    <span><a href="../about.html">About</a> &nbsp;·&nbsp; <a href="../editorial.html">Editorial policy</a> &nbsp;·&nbsp; <a href="../z83.html">Z83 form filler</a> &nbsp;·&nbsp; <a href="../contact.html">Contact</a> &nbsp;·&nbsp; <a href="../privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="../terms.html">Terms</a></span>
   </div>
 </footer>
 <script>
@@ -411,7 +411,7 @@ def main():
     print(f"Wrote static job pages ({len(urls)} indexable, {thin_count} thin/noindex).", file=sys.stderr)
     # sitemap with main pages + all job pages
     main_pages=["/","/index.html","/about.html","/contact.html","/privacy.html","/terms.html",
-               "/guide-index.html","/z83.html","/guide-ats-friendly-cv.html","/guide-z83-form-explained.html",
+               "/guide-index.html","/z83.html","/editorial.html","/guide-ats-friendly-cv.html","/guide-z83-form-explained.html",
                "/guide-learnerships.html","/guide-bursaries.html","/guide-job-scams.html",
                "/guide-first-interview.html"]
     sm=['<?xml version="1.0" encoding="UTF-8"?>',

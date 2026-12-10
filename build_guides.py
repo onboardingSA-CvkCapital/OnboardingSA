@@ -149,7 +149,7 @@ HEAD = """<!DOCTYPE html>
 FOOT = """<footer class="site">
   <div class="wrap">
     <span>&copy; {year} OnboardingSA &middot; onboardingsa.co.za</span>
-    <span><a href="about.html">About</a> &nbsp;&middot;&nbsp; <a href="z83.html">Z83 form filler</a> &nbsp;&middot;&nbsp; <a href="contact.html">Contact</a> &nbsp;&middot;&nbsp; <a href="privacy.html">Privacy</a> &nbsp;&middot;&nbsp; <a href="terms.html">Terms</a></span>
+    <span><a href="about.html">About</a> &nbsp;&middot;&nbsp; <a href="editorial.html">Editorial policy</a> &nbsp;&middot;&nbsp; <a href="z83.html">Z83 form filler</a> &nbsp;&middot;&nbsp; <a href="contact.html">Contact</a> &nbsp;&middot;&nbsp; <a href="privacy.html">Privacy</a> &nbsp;&middot;&nbsp; <a href="terms.html">Terms</a></span>
   </div>
 </footer>
 <script type="module" src="acct.js"></script>
