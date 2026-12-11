@@ -3,17 +3,42 @@
  "hash": "9398a1ade04102e7",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Medical Specialist Grade 1, 2 &3 for a permanent post at Ngwelezane Hospital. The role involves providing specialist care and managing clinical operations in the ENT department.",
-  "read_first": "Applicants must have a tertiary qualification in Health Science (MBChB) and be registered with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Otorhinolaryngology. They must also have relevant experience as specified for each grade.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the reference number NGWE 08/2026. Quote NGWE 08/2026 when applying."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Medical Specialist Grade 1, 2 &3 for Ngwelezane Hospital. The role involves providing specialist care in ENT and managing patient care.",
+  "read_first": "Applicants must have a Senior Certificate / Grade 12. Grade 01 requires no experience. Grade 02 needs five years experience. Grade 03 needs ten years experience.",
   "duties": [
-   "Provide specialist care to patients in ENT domain. Provide specialist care in outpatient clinics. Provide after-hours coverage in ENT department. Undertake training of medical students. Conduct regular ward rounds. Provide outreach to District Hospitals. Participate in quality improvement programs. Set protocols for patient management. Ensure equipment is maintained. Attend to administrative matters. Manage allocated human resources. Comply with legal prescripts and hospital procedures."
+   "Provide specialist care to patients needing ENT services.",
+   "Provide specialist care in outpatient clinics.",
+   "Provide after-hours coverage in ENT department and support junior staff.",
+   "Train undergraduate and postgraduate medical students.",
+   "Support clinical research and CPD activities.",
+   "Conduct regular ward rounds and manage patient care.",
+   "Provide outreach to District Hospitals.",
+   "Participate in quality improvement programs.",
+   "Set protocols for patient management.",
+   "Ensure equipment is maintained."
   ],
   "requirements": [
-   "Senior Certificate / Grade 12. Appropriate qualification for registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Otorhinolaryngology. Appropriate tertiary qualification in Health Science (MBChB). Initial and current registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Otorhinolaryngology. Proof of current and previous working experience endorsed by Human Resource department (certificate of service). Applicants must submit confirmation letter of relevant experience from their supervisors in an official letterhead of the employer when they apply. Grade 01. No experience required Grade 02. A minimum of five (05) years relevant experience after registration with Health Profession Council of South Africa (HPCSA) as a Medical Specialist in Otorhinolaryngology. Grade 03. A minimum of ten (10) years relevant experience after registration with the Health Profession Council of South Africa (HPCSA) as a Medical Specialist in Otorhinolaryngology. Sound clinical concept within the specific domain. Ability to work in multidisciplinary team. Teaching and supervisory skills. Ability to diagnose and manage most common psychiatry conditions, including emergencies. Good verbal and written communication skills and interpersonal skills. Knowledge of all Public Service Legislation, Policies and Procedures. Conflict management skills. Innovation, drive and stress tolerance. Concern of excellence."
+   "Senior Certificate / Grade 12.",
+   "Appropriate qualification for registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Otorhinolaryngology.",
+   "Appropriate tertiary qualification in Health Science (MBChB).",
+   "Initial and current registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Otorhinolaryngology.",
+   "Proof of current and previous working experience endorsed by Human Resource department (certificate of service).",
+   "Applicants must submit confirmation letter of relevant experience from their supervisors in an official letterhead of the employer when they apply.",
+   "Grade 01.",
+   "No experience required.",
+   "Grade 02.",
+   "A minimum of five (05) years relevant experience after registration with the Health Profession Council of South Africa (HPCSA) as a Medical Specialist in Otorhinolaryngology.",
+   "Grade 03.",
+   "A minimum of ten (10) years relevant experience after registration with the Health Profession Council of South Africa (HPCSA) as a Medical Specialist in Otorhinolaryngology."
   ],
   "documents": [
    "Z83 form",
@@ -21,9 +46,7 @@
   ],
   "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post at Ngwelezane Hospital.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not quoting the reference number NGWE 08/2026. Quote NGWE 08/2026 when applying."
+   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the reference number NGWE 08/2026. Quote NGWE 08/2026 when applying."
   ]
  }
 }

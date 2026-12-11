@@ -3,27 +3,50 @@
  "hash": "e56ea0283478d84b",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Mentioning qualifications not stated in the advert. Only include National Senior Certificate and NQF level 7 qualification in Supply Chain Management/Financial Management. Mentioning experience not stated in the advert. Only include 5 years’ working experience at a middle/senior managerial level in Supply Chain Management environment. Mentioning competencies not stated in the advert. Only include the competencies listed in the advert."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Provincial Treasury (Limpopo) is looking for a Director: Transversal Contract Management. The role is based in Polokwane and involves managing contracts for provincial departments and public entities.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Supply Chain Management or Financial Management. They must have 5 years of managerial experience. A valid driver’s license is required unless the applicant has a disability.",
+  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Supply Chain Management or Financial Management. They must have 5 years’ experience in a middle or senior managerial role in Supply Chain Management.",
   "duties": [
-   "Manage new transversal contracts for provincial departments. Facilitate transversal contracts on behalf of departments. Identify commodities for central facilitation. Develop business cases for new commodities. Negotiate bulk procurement prices. Manage bid committee nominations. Develop bid specifications. Manage bid advertisements. Manage bid evaluation reports. Manage bid adjudication reports. Develop service level contracts. Manage instruction notes for approved commodities. Implement strategic procurement frameworks. Identify commodities for set asides. Monitor transversal term contracts. Manage existing contracts. Assess compliance with transversal contracts. Analyse data from monitoring tools. Prepare compliance assessment reports. Monitor adherence to master contracts. Monitor adherence to service level agreements. Present compliance reports and corrective measures. Identify projects for CSI funding. Monitor CSI implementation. Monitor supplier performance. Develop supplier performance programmes. Develop supplier performance tools. Assess supplier compliance. Analyse data from supplier tools. Compile supplier performance reports. Communicate performance reports to suppliers. Coordinate supplier development. Manage directorate resources. Compile performance agreements. Compile performance reviews. Submit signed agreements to PDMS Unit. Submit signed reviews to PDMS Unit. Compile procurement plans for training. Manage directorate risks. Identify risks for commodities. Manage risk register and action plans. Report on risk register."
+   "Manage new Transversal Contracts for provincial departments and public entities.",
+   "Facilitate Transversal Contracts on their behalf.",
+   "Identify commodities for central facilitation.",
+   "Develop business cases for new commodities.",
+   "Negotiate bulk procurement prices.",
+   "Manage bid committee nominations.",
+   "Develop Bid Specifications.",
+   "Manage bid advertisements.",
+   "Manage Bid Evaluation Reports.",
+   "Manage Bid Adjudication Reports."
   ],
   "requirements": [
-   "National Senior Certificate. NQF level 7 qualification in Supply Chain Management or Financial Management. 5 years’ working experience at middle/senior managerial level in Supply Chain Management environment. Valid vehicle driver’s license (with exception of persons with disabilities). Core & Processes. Strategic Capability and Leadership. People Management and Empowerment. Programme and Project Management. Financial Management. Change Management. Knowledge Management. Service Delivery Innovation (SDI). Problem-solving and Analysis. Client orientation and Customer focus. Communication. Honesty and Integrity. Ability to manage and oversee project implementation processes and activities. Ability to work successfully under pressure and partner with a dynamic leadership team. Knowledge of HR practices. Ability to liaise with internal and external stakeholders and network widely. Exceptional ability to apply innovative thought, vision, drive and strong leadership. Knowledge of the Public Finance Management Act (PFMA), Public Service Act and Regulations and other relevant government Human Resource policies and prescripts."
+   "National Senior Certificate.",
+   "NQF level 7 qualification in Supply Chain Management/Financial Management as recognized by SAQA. 5 years’ working experience at a middle/senior managerial level in Supply Chain Management environment.",
+   "Valid vehicle driver’s license (with exception of persons with disabilities).",
+   "Strategic Capability and Leadership.",
+   "People Management and Empowerment.",
+   "Programme and Project Management.",
+   "Financial Management.",
+   "Change Management.",
+   "Knowledge Management.",
+   "Service Delivery Innovation (SDI).",
+   "Problem-solving and Analysis.",
+   "Client orientation and Customer focus."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and is responsible for managing financial and procurement processes for provincial departments and public entities.",
+  "about_employer": "The Provincial Treasury (Limpopo) is responsible for managing financial and administrative matters for the province.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as requested.",
-   "Not attaching a detailed CV. Include a detailed CV with your application.",
-   "Failing to quote the reference number LPT/352. Make sure to include the reference number in your application."
+   "Mentioning qualifications not stated in the advert. Only include National Senior Certificate and NQF level 7 qualification in Supply Chain Management/Financial Management. Mentioning experience not stated in the advert. Only include 5 years’ working experience at a middle/senior managerial level in Supply Chain Management environment. Mentioning competencies not stated in the advert. Only include the competencies listed in the advert."
   ]
  }
 }

@@ -3,10 +3,15 @@
  "hash": "2f84fd6e283192dc",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: timed out"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Trade, Industry and Competition is looking for an Assistant Director: Business Partnering in Pretoria. The role involves providing HR strategic support and advisory services to the department.",
   "read_first": "Applicants must have a qualification at NQF level 7 in Human Resource Management or Public Administration. They must have 3-5 years’ management experience in HR. Preference is given to Coloured males, Coloured females and White males.",
   "duties": [

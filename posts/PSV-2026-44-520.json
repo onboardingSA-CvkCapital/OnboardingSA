@@ -3,10 +3,15 @@
  "hash": "9dc5dc32af17c189",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring two Registry Clerk: General Records posts in Polokwane. The job involves managing records and providing registry services.",
   "read_first": "You must have a Grade 12 / Matric / NQF level 4 qualification as recognized by SAQA. You need a valid driver’s license unless you are a person with disability. You must live in Limpopo.",
   "duties": [

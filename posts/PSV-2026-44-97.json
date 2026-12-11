@@ -4,9 +4,52 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Higher Education and Training is hiring 3 Principal posts. These posts are based in Community Education and Training Colleges in Mpumalanga. The job involves managing college operations and ensuring compliance with education and training regulations.",
+  "read_first": "Applicants must have a Bachelor’s Degree or Advanced Diploma at NQF Level 7 in Education, Public, Business Administration, or a related field. They must have at least 5 years’ experience in the Post School Education and Training sector and 5 years’ experience in middle or senior management. A valid driver’s license is required.",
+  "duties": [
+   "Manage college governance and ensure compliance with regulations",
+   "Build and lead an effective management team",
+   "Oversee financial and supply chain management",
+   "Develop and monitor human resource and stakeholder engagement systems",
+   "Create systems for management decision-making",
+   "Design and deliver vocational and occupational programs",
+   "Establish partnerships for student placements and workplace learning",
+   "Manage student support and governance systems",
+   "Manage college infrastructure and physical resources",
+   "Facilitate program articulation and upward progression"
+  ],
+  "requirements": [
+   "Bachelor’s Degree/Advanced Diploma (NQF Level 7) in Education/Public/Business Administration or related qualification",
+   "Postgraduate qualification in Post Schooling Education and Training sector (added advantage)",
+   "At least 5 years’ experience in Post School Education and Training sector",
+   "At least 5 years’ experience at middle/senior managerial level",
+   "Successful completion of Nyukela Public Service SMS Pre-entry Programmed as endorsed by NSG",
+   "Extensive experience in college/education institution management, strategy management, education management, human resource management, and development",
+   "Proven management skills in strategic, operational, and financial management plans",
+   "Relevant work experience in training and development or related environment",
+   "Ability to design internal systems for organizational governance and financial control",
+   "Proven computer literacy in advanced MS Word, MS Excel, and MS PowerPoint",
+   "Proven report writing and presentation skills",
+   "Sound knowledge of public CET college sector and its regulatory framework"
+  ],
+  "documents": [
+   "CV",
+   "Z83 form",
+   "Supporting documents (where required)",
+   "Certified copies of qualifications",
+   "Other relevant documents"
+  ],
+  "about_employer": "The Department of Higher Education and Training is responsible for managing education and training in South Africa. It is committed to equal opportunities and affirmative action in employment.",
+  "mistakes": [
+   "Mentioning a postgraduate qualification as an advantage when the advert says it is an added advantage. Keep it as stated.",
+   "Mentioning the Nyukela Public Service SMS Pre-entry Programmed as a requirement when the advert says it is a requirement. Keep it as stated.",
+   "Including qualifications or requirements not stated in the advert. Only include what is clearly stated."
+  ]
+ },
+ "draft": null
 }

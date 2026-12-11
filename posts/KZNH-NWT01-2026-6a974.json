@@ -3,37 +3,40 @@
  "hash": "76f7c150d7adf784",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Clinical Nurse Practitioner: PHC. The post is based in Inanda Newtown Clinic and is permanent.",
-  "read_first": "You must have a Grade 12. You need a Degree/Diploma in general nursing, Midwifery plus 1 year post basic qualification in Primary Health Care. You must be registered with SANC as a General Nurse, Midwifery and Primary Health Care Nurse. You must have current SANC receipt for 2026.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Mentioning 4 years experience. The advert does not say this. Add: The advert does not mention 4 years experience. Mentioning 1 year post basic qualification in PHC. The advert does not say this. Add: The advert does not mention 1 year post basic qualification in PHC. Mentioning 14 years experience. The advert does not say this. Add: The advert does not mention 14 years experience. Mentioning 10 years experience after obtaining 1 year post basic qualification in PHC. The advert does not say this. Add: The advert does not mention 10 years experience after obtaining 1 year post basic qualification in PHC."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Clinical Nurse Practitioner: PHC. The post is based in Inanda Newtown Clinic and is permanent.",
+  "read_first": "You must have Grade 12. You must have a Degree/Diploma in general nursing, Midwifery. You must have 1 year post basic qualification in Primary Health Care. You must be registered with SANC as a General Nurse, Midwifery and Primary Health Care Nurse. You must have a current SANC receipt from 2026.",
   "duties": [
-   "Provide quality comprehensive Primary Health Care service",
-   "Provide administrative service such as providing accurate statistics",
-   "Motivate staff regarding development to increase level of expertise",
-   "Ensure Batho Pele principles and patients right are implemented",
-   "Ensure proper utilization and safe keeping of basic medical equipment",
-   "Encourage research by assisting in regional and departmental projects",
-   "Ensure implementation of Primary Health Care re-engineering",
-   "Ensure implementation of OHSC and ICRM",
-   "Ensure patients care through the utilization of Primary Health Care indicators",
-   "Ensure monitoring of the facility target for programs in the facility"
+   "Provide quality comprehensive Primary Health Care service.",
+   "Provide administrative service such as providing accurate statistics.",
+   "Motivate staff regarding development.",
+   "Ensure Batho Pele principles and patients right are implemented.",
+   "Ensure proper utilization and safe keeping of basic medical equipment.",
+   "Encourage research by assisting in regional and departmental projects.",
+   "Ensure the implementation of Primary Health Care re-engineering.",
+   "Ensure implementation of OHSC and ICRM.",
+   "Ensure patients care through the utilization of Primary Health Care indicators.",
+   "Ensure monitoring of the facility target for programs in the facility."
   ],
   "requirements": [
-   "Grade 12",
-   "Degree/Diploma in general nursing, Midwifery plus 1 year post basic qualification in Primary Health Care",
-   "Current registration with SANC as a General Nurse, Midwifery and Primary Health Care Nurse",
-   "Current (2026) SANC receipt",
-   "Previous work experience/certificate of service endorsed by your Human Resource Department Experience",
-   "GRADE 1: A minimum of 4 years appropriate/recognizable experience in nursing after registration as a General Nurse with SANC",
-   "GRADE 1: A one year post basic qualification in PHC",
-   "GRADE 2: A minimum of 14 years appropriate/recognizable experience in Nursing after registration as a Professional Nurse with the SANC in General Nursing",
-   "GRADE 2: Of which 10 years must be appropriate/recognizable experience after obtaining the one year post basic qualification PHC",
-   "Knowledge of nursing care processes and procedures",
-   "Knowledge of nursing statutes and other relevant Legal frameworks i.e., Nursing Acts, Mental Act OH& S Act Labour Relations Act Batho Pele and patient right Charter",
-   "Good insight of procedures and policies pertaining to nursing care"
+   "Grade 12.",
+   "Degree/Diploma in general nursing, Midwifery plus 1 year post basic qualification in Primary Health Care.",
+   "Current registration with SANC as a General Nurse, Midwifery and Primary Health Care Nurse.",
+   "Current (2026) SANC receipt.",
+   "Knowledge of nursing care processes and procedures, nursing statutes and other relevant Legal frameworks i.e., Nursing Acts, Mental Act OH& S Act Labour Relations Act Batho Pele and patient right Charter.",
+   "Good insight of procedures and policies pertaining to nursing care.",
+   "Leadership, organizational, decision making and problem-solving abilities.",
+   "Interpersonal skills including public relations, negotiating, conflict handling and counselling.",
+   "Financial and budgetary knowledge.",
+   "Computer skills on basic programs."
   ],
   "documents": [
    "Z83 form",
@@ -41,9 +44,7 @@
   ],
   "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post in Inanda Newtown Clinic.",
   "mistakes": [
-   "Not including the reference number NWT01/2026. Quote it when applying.",
-   "Not attaching a Z83 form. Use the new Z83 form and attach it.",
-   "Not including the SANC registration number. Add your number at the top of your CV."
+   "Mentioning 4 years experience. The advert does not say this. Add: The advert does not mention 4 years experience. Mentioning 1 year post basic qualification in PHC. The advert does not say this. Add: The advert does not mention 1 year post basic qualification in PHC. Mentioning 14 years experience. The advert does not say this. Add: The advert does not mention 14 years experience. Mentioning 10 years experience after obtaining 1 year post basic qualification in PHC. The advert does not say this. Add: The advert does not mention 10 years experience after obtaining 1 year post basic qualification in PHC."
   ]
  }
 }

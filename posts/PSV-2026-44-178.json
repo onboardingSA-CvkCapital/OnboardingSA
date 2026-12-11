@@ -3,10 +3,46 @@
  "hash": "270705790fd5acf2",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Public Service and Administration is hiring a Director: Macro Organising of the State in Pretoria. The role involves managing operations and providing support to government departments and stakeholders.",
+  "read_first": "Applicants must have a minimum qualification at NQF level 7 in specified fields. They must have 5 years of middle or senior managerial experience and 8 years in an Organisational Development environment.",
+  "duties": [
+   "Manage development of prescripts on Macro Organising of the State.",
+   "Provide implementation support to departments and public entities.",
+   "Monitor compliance and impact assessments of prescripts.",
+   "Manage operations, systems and processes of the Directorate.",
+   "Give advice to the Minister, Cabinet, Parliament and stakeholders.",
+   "Take part in task teams and committees."
+  ],
+  "requirements": [
+   "A minimum qualification at NQF level 7 in Management Services/Operations Management/Organisational Development/Industrial and Organisational Psychology.",
+   "Minimum 5 years’ of experience at a middle/senior managerial level. 8 years’ of experience in an Organisational Development environment.",
+   "Knowledge of the Constitution of the Republic of South Africa, government legislative frameworks, Public Service legislative and policy frameworks, government programs such as the National Development Plan, Outcome 12, key strategic priorities of government, and legislative prescripts governing the public service.",
+   "Managerial.",
+   "Decisionmaking and problem-solving.",
+   "Written and verbal communication.",
+   "Stakeholder management and coordination.",
+   "Strategic thinking and leadership.",
+   "Analytical skills.",
+   "Interpersonal relations.",
+   "Teamwork.",
+   "Confidentiality."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Public Service and Administration is looking for someone to manage operations and provide support to government departments and stakeholders.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form.",
+   "Not attaching a detailed CV. Attach a detailed CV.",
+   "Not quoting the reference number DPSA 30/2026. Quote DPSA 30/2026 in your application."
+  ]
+ },
+ "draft": null
 }

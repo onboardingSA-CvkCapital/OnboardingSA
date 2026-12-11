@@ -3,23 +3,30 @@
  "hash": "d6b7dfaaab2d998f",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "Omnia is hiring a General Assistant - Gamsberg in Northern Cape, Gamsberg. The role involves supporting operations and ensuring tasks are done safely and to standard.",
-  "read_first": "Applicant must have Grade 12 with Mathematic. Must have Code 08 / Code B Licence. Must have Blasting assistant certificate (MQA). Must have Magazine Master Ticket. Must have Stemming Loader. Must have 2 years blasting assistant experience.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not including Grade 12 with Mathematic. Include it in your application.",
+  "not supported by the advert: Missing Code 08 / Code B Licence. Add this to your documents.",
+  "not supported by the advert: Not providing Blasting assistant certificate (MQA). Include this certificate."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Omnia is hiring a General Assistant - Gamsberg in Northern Cape, Gamsberg. The role involves supporting operations and ensuring compliance with safety and quality standards.",
+  "read_first": "Applicants must have Grade 12 with Mathematic. They need 2 years blasting assistant experience. A Code 08 / Code B Licence is required. A Blasting assistant certificate (MQA) is also needed.",
   "duties": [
-   "Refill the truck at the loading points with raw materials",
-   "Assist the Truck Operator with pre-use inspections",
-   "Keep the vehicle clean for public view",
-   "Clean site areas, silos and ablution facilities",
-   "Maintain personal cleanliness as per sherq requirement",
-   "Inspect holes and measure depth with the Truck Operator",
-   "Report out of spec holes to the Truck Operator",
-   "Place charging hose into correct holes",
-   "Check detonator is not stuck before charging",
-   "Secure detonator line at the hole collar"
+   "Refill the truck at the loading points with the prescribed raw materials",
+   "Assist the Truck Operator in conducting pre-use inspections",
+   "Perform cleanliness duties of the vehicle to keep it presentable",
+   "Perform housekeeping duties as instructed by the Foreman",
+   "Ensure personal cleanliness at all times",
+   "Inspect all holes and measure them to ensure correct depth",
+   "Report any out of spec holes to the truck operator",
+   "Place the charging hose into the correct holes as per procedures",
+   "Ensure the detonator is not stuck at the bottom of the hole before charging",
+   "Secure the detonator line at the collar of the hole"
   ],
   "requirements": [
    "Grade 12 with Mathematic",
@@ -33,8 +40,10 @@
    "Attention to detail",
    "Strong communication/interpersonal skills"
   ],
-  "documents": [],
-  "about_employer": "Omnia is hiring for a role in BME Operations.",
+  "documents": [
+   "Blasting assistant certificate (MQA)"
+  ],
+  "about_employer": "Omnia is hiring for a General Assistant role in BME Operations, based in Northern Cape, Gamsberg.",
   "mistakes": [
    "Not including Grade 12 with Mathematic. Include it in your application.",
    "Missing Code 08 / Code B Licence. Add this to your documents.",

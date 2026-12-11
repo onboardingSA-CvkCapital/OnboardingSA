@@ -3,27 +3,46 @@
  "hash": "4129a20b5ae9069c",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation is hiring a Control Engineering Technician Grade A in Worcester - Western Cape. The role involves managing water schemes and ensuring the supply of bulk water.",
-  "read_first": "Applicants must have a National Diploma in Civil Engineering. They need 6 years of technical engineering experience. They must be registered with ECSA as a professional engineering technician.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Mentioning experience in achieving compliance and dam safety requirements. These are advantages, not requirements. Mentioning civil construction and contract management experience. These are advantages, not requirements. Mentioning excellent administrative and organizational skills. These are advantages, not requirements."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is hiring a Control Engineering Technician Grade A in Worcester, Western Cape. The role involves managing water schemes, dam safety, and infrastructure maintenance.",
+  "read_first": "Applicants must have a National Diploma in Civil Engineering and 6 years of post-qualification experience. A valid driver’s license is required. The closing date is 21 December 2026.",
   "duties": [
-   "Work in the Western Cape Office under the Operations Sub-Directorate. Carry out civil maintenance on water schemes. Inspect dams and prepare reports. Update O&M Manuals and Emergency Plans. Manage civil work contracts. Handle financial aspects of the section. Manage human resources for the section. Communicate with Water Users Institutions. Handle general administration. Ensure workplace safety. Manage financial and human resources."
+   "Perform duties in the Western Cape Office under the Sub-Directorate: Operations: Breede/Gouritz WMA.",
+   "Execute and oversee civil maintenance on Government Water Schemes.",
+   "Conduct comprehensive dam safety inspections.",
+   "Update and implement Operation and Maintenance Manuals.",
+   "Manage contracts for civil work, land use, and buildings.",
+   "Manage the financial aspects of the section.",
+   "Overseer human resource management for the section.",
+   "Ensure effective liaison and communication with stakeholders.",
+   "Manage the general administration of the section.",
+   "Manage Occupational Health and Safety in the workplace."
   ],
   "requirements": [
-   "A National Diploma in Civil Engineering. 6 years of post-qualification technical Engineering experience. Compulsory registration with Engineering Council of South Africa (ECSA) as a professional engineering technician. Disclosure of a valid unexpired driver’s license. Proven computer literacy skills. Financial management and verbal and written communication skills. Ability to work in confined spaces and on high structures. Work outdoors in remote areas under severe weather conditions. Strong customer orientation and problem-solving abilities. Experience in achieving compliance and dam safety requirements. Experience in conveying, storage and distribution of bulk water and maintaining infrastructure. Civil construction and contract management experience. Excellent administrative and organizational skills. General management experience. Willingness to travel extensively within the region."
+   "A National Diploma in Civil Engineering. 6 years of post-qualification technical Engineering experience required.",
+   "Compulsory registration with Engineering Council of South Africa (ECSA) as a professional engineering technician.",
+   "Disclosure of a valid unexpired driver’s license.",
+   "Proven computer literacy skills.",
+   "Financial management and verbal and written communication skills.",
+   "Must be able to work in confined spaces, and on high structures.",
+   "Work outdoors in remote areas, under severe weather conditions.",
+   "Strong customer orientation and problem-solving abilities."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is looking for someone to manage water schemes and ensure the supply of bulk water.",
+  "about_employer": "The Department of Water and Sanitation is responsible for managing water resource infrastructure operations and maintenance in the Southern Operations area.",
   "mistakes": [
-   "Not quoting the reference number 211226/17. Quote the reference number when applying.",
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
+   "Mentioning experience in achieving compliance and dam safety requirements. These are advantages, not requirements. Mentioning civil construction and contract management experience. These are advantages, not requirements. Mentioning excellent administrative and organizational skills. These are advantages, not requirements."
   ]
  }
 }

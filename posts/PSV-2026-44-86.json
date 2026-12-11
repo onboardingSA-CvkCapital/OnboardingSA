@@ -3,30 +3,55 @@
  "hash": "1ad8ba3c255dac4f",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Higher Education and Training is looking for a Chief Director: Information Technology and Business System Management. This is a permanent position in Corporate Services. The role involves managing IT systems and supporting the department's IT needs.",
-  "read_first": "Applicants must have a bachelor’s degree or advanced diploma in IT or related field. They need at least 5 years of experience, including 5 years at senior management level. A valid drivers license is required.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Including a valid drivers license in requirements. A valid drivers license is required. Include it in your application.",
+  "not supported by the advert: Not completing the Z83 form correctly. Use the new Z83 form and follow the instructions carefully.",
+  "not supported by the advert: Failing to include the Pre-entry Certificate. Complete the pre-entry course and submit the certificate."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Higher Education and Training is hiring a Chief Director for Information Technology and Business System Management. This is a permanent position in Corporate Services.",
+  "read_first": "Applicants must have a bachelor’s degree or advanced diploma in Information Technology or related field. They must have at least 5 years of relevant experience at the Senior Management level. A valid drivers license is required.",
   "duties": [
-   "Manage IT services. Develop and implement IT systems. Manage information security. Manage application development. Oversee IT service agreements. Provide ICT research and advisory services. Represent the department on the Government Information Technology Council. Ensure compliance with IT policies. Provide information security advice and training."
+   "Manage ICT services for the department.",
+   "Develop and implement IT systems.",
+   "Manage information security and records.",
+   "Oversee application development.",
+   "Manage IT service agreements.",
+   "Provide ICT research and advisory services.",
+   "Represent the department on the Government Information Technology Council.",
+   "Ensure compliance with IT policies.",
+   "Provide advice on information security."
   ],
   "requirements": [
-   "An appropriate bachelor’s degree or advanced diploma (NQF Level 7) in Information Technology/Computer Science/Information Systems as recognised by SAQA or related qualification. At least 5 years’ work experience. At least 5 years of relevant experience at the Senior Management level (salary level 13). In-depth knowledge of ICT legislation. Knowledge of policies and governance frameworks. Strong understanding of ICT infrastructure management. Knowledge of cloud computing and enterprise networking. Knowledge of systems development life cycle (SDLC). Knowledge of enterprise architecture and application management. Knowledge of information security management frameworks (ISO27001, COBIT, ITIL, NIST). Knowledge of records management legislation. Knowledge of policies and best practices. Knowledge of digital transformation trends. Knowledge of egovernment platforms and emerging technologies (AI, big data, IoT, RPA). Knowledge of risk management and ICT project management principles. Pre-entry certificate into SMS as endorsed by NSG. A valid drivers license."
+   "An appropriate bachelor’s degree or advanced diploma (NQF Level 7) in Information Technology, Computer Science, Information Systems, or related field as recognised by SAQA.",
+   "At least 5 years’ work experience, with at least 5 years of relevant experience at the Senior Management level (salary level 13).",
+   "Knowledge of ICT legislation, policies, and governance frameworks.",
+   "Strong understanding of ICT infrastructure management.",
+   "Knowledge of cloud computing and enterprise networking.",
+   "Knowledge of systems development life cycle (SDLC).",
+   "Knowledge of enterprise architecture and application management.",
+   "Knowledge of information security management frameworks (ISO27001, COBIT, ITIL, NIST).",
+   "Knowledge of records management legislation, policies, and best practices.",
+   "Knowledge of digital transformation trends.",
+   "Knowledge of e-government platforms and emerging technologies (AI, big data, IoT, RPA).",
+   "Knowledge of risk management and ICT project management principles."
   ],
   "documents": [
-   "a comprehensive CV",
-   "a detailed Curriculum Vitae",
+   "a detailed CV",
    "a fully completed and signed Z83 form",
    "certified documents/copies of qualifications",
-   "other relevant documents"
+   "any other document where required"
   ],
-  "about_employer": "The Department of Higher Education and Training is looking for a Chief Director to manage IT systems and support the department's IT needs.",
+  "about_employer": "The Department of Higher Education and Training is responsible for managing higher education and training in South Africa.",
   "mistakes": [
+   "Including a valid drivers license in requirements. A valid drivers license is required. Include it in your application.",
    "Not completing the Z83 form correctly. Use the new Z83 form and follow the instructions carefully.",
-   "Failing to include the Pre-entry Certificate. Complete the pre-entry course and submit the certificate.",
-   "Not attaching a detailed CV. Include a comprehensive CV with all relevant information."
+   "Failing to include the Pre-entry Certificate. Complete the pre-entry course and submit the certificate."
   ]
  }
 }

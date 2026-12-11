@@ -3,27 +3,47 @@
  "hash": "64f49a059067598c",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Cooperative Governance is looking for a Director: Gender and Stakeholder Coordination in Pretoria. The role involves managing policies and programs related to gender, youth, disability and stakeholder coordination.",
-  "read_first": "Applicants must have an undergraduate degree in Social Sciences or equivalent at NQF Level 7. They must have 5 years of managerial experience in gender, youth and disability. A driver’s license is required.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Mentioning core competencies not mentioned in the advert. Remove all core competencies from your application.",
+  "not supported by the advert: Mentioning technical competencies not mentioned in the advert. Remove all technical competencies from your application.",
+  "not supported by the advert: Including the Nyukela Senior Management Pre-Entry Programme as a requirement. It is not a requirement but an additional programme to be completed before appointment."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Cooperative Governance is hiring a Director for Gender and Stakeholder Coordination in Pretoria. The role involves managing policies and programmes related to gender, youth, disability and stakeholder coordination.",
+  "read_first": "Applicants must have an undergraduate qualification in Social Sciences or equivalent at NQF Level 7. They must have 5 years of relevant managerial experience. A driver’s licence is required. They must be based in Pretoria.",
   "duties": [
-   "Oversee policy development for gender equity, youth development and disability support. Coordinate advocacy programs for gender, youth and disability. Mainstream gender, youth and disability priorities. Coordinate stakeholder programs for social cohesion and transformation."
+   "Oversee policy development for gender equity, youth development and disability support."
   ],
+  "Oversee advocacy programmes for gender, youth and disability responsiveness in the Department and local government sector.": "Oversee the integration of gender, youth and disability priorities.",
+  "Oversee stakeholder coordination for social cohesion and transformation programmes.": "Manage the implementation of policies to support persons with disability.",
+  "Coordinate with local government to promote gender and youth responsiveness.": "Develop and implement support programmes for youth and disability inclusion.",
+  "Ensure alignment with government transformation and employment equity goals.": "Promote the government's framework on affirmative action and skills development.",
   "requirements": [
-   "Undergraduate qualification in Social Sciences or equivalent at NQF Level 7 as recognised by SAQA. 5 years of relevant experience at middle/senior managerial level in Gender, Youth and Disability mainstreaming. Proficient in Microsoft Office Packages (MS Word, MS PowerPoint, MS Teams, MS Exell and Outlook etc.). Complete Nyukela Senior Management Pre-Entry Programme before appointment. Driver’s License. Extensive Travelling. Strategic Capacity and Leadership. People Management and Empowerment. Programme and Project Management. Financial Management. Change Management. Service Delivery Innovation. Problem Solving and Analysis. Client Orientation and Customer Focus. Communication. In-depth knowledge and understanding of Local Government Legislation, Socio-Economic Policies and Human rights. Transformation agenda of Government. Government framework on employment equity. Affirmative Action. Skills Development. Monitoring and evaluation"
+   "Undergraduate qualification in Social Sciences or equivalent at NQF Level 7 as recognised by SAQA."
   ],
+  "5 years of relevant experience at middle/senior managerial level in Gender, Youth and Disability mainstreaming.": "Proficient in Microsoft Office Packages (MS Word, MS PowerPoint, MS Teams, MS Exell and Outlook etc.).",
+  "Nyukela Senior Management Pre-Entry Programme is to be completed before appointment to the post.": "Driver’s License.",
+  "Extensive Travelling.": "Core Competencies: Strategic Capacity and Leadership.",
+  "Core Competencies: People Management and Empowerment.": "Core Competencies: Programme and Project Management.",
+  "Core Competencies: Financial Management.": "Core Competencies: Change Management.",
+  "Core Competencies: Service Delivery Innovation.": "Core Competencies: Problem Solving and Analysis.",
+  "Core Competencies: Client Orientation and Customer Focus.": "Core Competencies: Communication.",
+  "Technical Competencies: In-depth knowledge and understanding of Local Government Legislation, Socio-Economic Policies and Human rights.": "Technical Competencies: Transformation agenda of Government.",
+  "Technical Competencies: Government framework on employment equity.": "Technical Competencies: Affirmative Action.",
+  "Technical Competencies: Skills Development.": "Technical Competencies: Monitoring and evaluation.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Cooperative Governance is based in Pretoria. It is looking for a permanent Director: Gender and Stakeholder Coordination.",
+  "about_employer": "The Department of Cooperative Governance is based in Pretoria and is responsible for managing local government and promoting social cohesion and transformation.",
   "mistakes": [
-   "Not completing the Nyukela Senior Management Pre-Entry Programme. Complete it before appointment.",
-   "Not attaching a detailed CV. Include a detailed CV with your application.",
-   "Not using the Z83 form. Use the new Z83 form when submitting your application."
-  ]
+   "Mentioning core competencies not mentioned in the advert. Remove all core competencies from your application."
+  ],
+  "Mentioning technical competencies not mentioned in the advert. Remove all technical competencies from your application.": "Including the Nyukela Senior Management Pre-Entry Programme as a requirement. It is not a requirement but an additional programme to be completed before appointment."
  }
 }

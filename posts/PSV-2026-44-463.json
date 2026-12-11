@@ -4,9 +4,42 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Library Assistant. The post is based in Polokwane and involves library administration and information support.",
+  "read_first": "Applicants must have a Grade 12 or an equivalent NQF Level 4 qualification. Exposure in library is an added advantage.",
+  "duties": [
+   "Handle library administration",
+   "Provide information support services",
+   "Maintain the library collection",
+   "Offer administrative support services"
+  ],
+  "requirements": [
+   "Grade 12 or an equivalent appropriate NQF Level 4 qualification as recognised by SAQA",
+   "Exposure in library will be an added advantage",
+   "Knowledge of Library and information science matters",
+   "Knowledge of Prescripts and legislation",
+   "Knowledge of Procedures and processes",
+   "Knowledge of Departmental financial manuals",
+   "Knowledge of Public Finance Management Act",
+   "Knowledge of Departmental policy and strategy",
+   "Skills in organising",
+   "Skills in problem solving",
+   "Skills in customer care",
+   "Skills in good interpersonal relations"
+  ],
+  "documents": [
+   "Z83 form",
+   "Detailed CV"
+  ],
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Polokwane and operates across several districts in Limpopo.",
+  "mistakes": [
+   "Not quoting the reference number LDARD 110/12/2026. Quote the reference number on the application.",
+   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
+  ]
+ },
+ "draft": null
 }

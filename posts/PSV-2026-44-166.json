@@ -3,10 +3,43 @@
  "hash": "afef6fdc37a28e0f",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The National Prosecuting Authority is hiring an Administrative Clerk in Pretoria Head Office. The role involves providing clerical support across different areas of the organisation.",
+  "read_first": "Applicants must have Grade 12 or equivalent. No specific years of experience are mentioned.",
+  "duties": [
+   "Provide general clerical support",
+   "Offer supply chain clerical support",
+   "Give personnel administration clerical support",
+   "Offer financial administration support"
+  ],
+  "requirements": [
+   "Grade 12 or equivalent",
+   "Able to type",
+   "Ability to work independently and under pressure",
+   "Integrity, reliable, tolerant, and determined",
+   "Ability to identify and handle highly confidential matters",
+   "Demonstrable competency in acting Independently, Professionally, Accountable and with Credibility",
+   "Sound planning and organising skills, written and verbal communication",
+   "General computer literacy skills and knowledge of programs such as MS Word, Excel, PowerPoint, and Outlook",
+   "Good people skills",
+   "Strong interpersonal and communication skills",
+   "Knowledge of clerical duties, practices as well as the ability to capture data, operate computer and collecting statistics",
+   "Knowledge and understanding of the legislative framework governing the public services"
+  ],
+  "documents": [
+   "Z83 form",
+   "Detailed CV"
+  ],
+  "about_employer": "The National Prosecuting Authority is the body responsible for prosecuting serious crimes in South Africa.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the correct form as specified.",
+   "Not attaching a detailed CV. Include a comprehensive CV with your application."
+  ]
+ },
+ "draft": null
 }

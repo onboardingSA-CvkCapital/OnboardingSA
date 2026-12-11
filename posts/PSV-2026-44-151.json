@@ -3,10 +3,48 @@
  "hash": "b72406bf720ac60f",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The National Prosecuting Authority is looking for a Head Control Prosecutor 3. The role is based in several locations across the Western Cape and is a permanent position.",
+  "read_first": "Applicants must have an LLB. They must have at least 6 years’ post qualification legal experience. A valid driver's license is required.",
+  "duties": [
+   "Manage and train prosecutors.",
+   "Study case dockets and decide on criminal proceedings.",
+   "Handle matters and inquests in regional and district courts.",
+   "Prepare cases for court and draft charge sheets.",
+   "Present the State’s case in court.",
+   "Assist with staff performance assessments.",
+   "Manage court and case administration.",
+   "Promote community involvement and customer satisfaction."
+  ],
+  "requirements": [
+   "An LLB.",
+   "For serving prosecutors seeking promotion any appropriate legal qualification.",
+   "At least 6 years’ post qualification legal experience.",
+   "Demonstrable competency in acting independently, professionally, accountable and with credibility.",
+   "Proficiency in prosecuting/litigation, guiding investigation and giving instructions in reasonably complex or more difficult common law and statutory offences in the lower courts.",
+   "Proficiently drafting complex charge sheets and other complex court documents.",
+   "Must be able to act independently without constant supervision and manage court and case flow independently.",
+   "Good management and administrative skills.",
+   "General computer literacy with excellent knowledge of Ms Word, PowerPoint, Excel and Outlook ECMS system.",
+   "High level of reliability.",
+   "Ability to act with tact and discretion.",
+   "Ability to identify and handle confidential matters."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The National Prosecuting Authority is responsible for prosecuting criminal cases in South Africa.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form.",
+   "Not attaching a detailed CV. Attach a detailed CV.",
+   "Not quoting the correct reference number. Quote the reference number when applying."
+  ]
+ },
+ "draft": null
 }

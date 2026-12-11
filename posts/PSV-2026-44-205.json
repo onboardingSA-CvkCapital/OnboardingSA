@@ -3,10 +3,40 @@
  "hash": "d829c6836cfe4258",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The National Treasury is hiring two Deputy Director: Provincial Budget Analysis & Monitoring posts in Pretoria. These are permanent roles focused on budget analysis, monitoring, and intergovernmental coordination.",
+  "read_first": "Applicants must have a Grade 12 and a National Diploma or Bachelor’s degree in Economics, Public Finance, Accounting, or Statistical Analysis. They must have at least 4 years’ experience, including 2 years at Assistant Director level or equivalent.",
+  "duties": [
+   "Evaluate provincial budget submissions and assess revenue and expenditure estimates.",
+   "Analyse data for annual benchmarks and provide updated information to stakeholders.",
+   "Participate in provincial MTEC hearings and produce reports.",
+   "Compile reports on provincial budget status and spending trends.",
+   "Assist in drafting presentations for senior officials and committees.",
+   "Provide inputs during budget visits and compile reports on outcomes.",
+   "Develop provincial non-financial databases.",
+   "Manage data submissions aligned with the budget process.",
+   "Prepare reports and presentations for parliament and stakeholders.",
+   "Contribute to publications on provincial budget reviews."
+  ],
+  "requirements": [
+   "A Grade 12 is required coupled with a minimum National Diploma (equivalent to NQF level 6) or Bachelor’s degree (equivalent to NQF level 7) in Economics or Public Finance or Accounting or Statistical Analysis.",
+   "A minimum 4 years’ experience of which 2 years should be at an Assistant Director level or equivalent obtained in public finance and budget allocation systems.",
+   "Knowledge and experience of public financial management systems.",
+   "Knowledge and experience of the Public Finance framework pertaining to applicable laws and regulations on public sector budgeting methodologies."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The National Treasury is based in Pretoria and is responsible for budget analysis and intergovernmental relations.",
+  "mistakes": [
+   "Not quoting the reference number S132/2026. Always include the reference number when applying. Not using the new Z83 form. Use the new Z83 form as specified."
+  ]
+ },
+ "draft": null
 }

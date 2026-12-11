@@ -3,27 +3,46 @@
  "hash": "7414a11e963c27bf",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Higher Education and Training is looking for a Chief Director: University Planning and Institutional Funding in Pretoria. The role involves managing higher education planning and funding across public institutions.",
-  "read_first": "Applicants must have a bachelor’s degree or advanced diploma at NQF Level 7. They need at least 5 years of experience at Senior Management level. A valid drivers license is required.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Claiming to have a valid drivers license when none is required. Check the advert to see what is required. Including the Pre-entry certificate into SMS as endorsed by NSG when it is not required. The advert says it is a minimum entry requirement, not a requirement for the post."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Higher Education and Training is hiring a Chief Director for University Planning and Institutional Funding in Pretoria. The role involves managing higher education planning, funding, and policy development.",
+  "read_first": "Applicants must have a bachelor’s degree or advanced diploma (NQF Level 7) in Public Management, Financial Management, Education, or a related field. They must have at least 5 years’ work experience, including 5 years at the Senior Management level (salary level 13). A valid drivers license is required.",
   "duties": [
-   "Provide strategic leadership to four Directorates. Manage programme applications. Develop institutional PQMs. Create the Ministerial Enrolment Planning Statement. Develop new initiatives. Build the Central Application Service. Allocate funding to universities. Present annual funding statements. Monitor fund usage. Implement student housing programmes. Support data reporting. Maintain higher education management systems."
+   "Provide strategic leadership to four Directorates.",
+   "Manage programme applications.",
+   "Develop and maintain institutional PQMs.",
+   "Create the Ministerial Enrolment Planning Statement.",
+   "Develop new initiatives in higher education.",
+   "Set up the Central Application Service (CAS) for PSET.",
+   "Allocate funding to universities.",
+   "Present an annual Ministerial Statement for University Funding.",
+   "Monitor use of earmarked funds.",
+   "Monitor use of infrastructure and efficiency funds."
   ],
   "requirements": [
-   "Bachelor’s degree or advanced diploma in Public Management/Financial Management/Education or related field. At least 5 years’ work experience. At least 5 years of relevant experience at Senior Management level (salary level 13). Expertise in institutional research and planning. Expertise in infrastructure planning. Expertise in academic programme development. Expertise in enrolment planning. Expertise in university funding. Expertise in higher education management systems. Knowledge of the Higher Education Act. Knowledge of Funding Framework for Universities. Knowledge of Higher Education Qualification Sub-Framework. Knowledge of White Paper for PSET System. Valid drivers license. Pre-entry certificate into SMS as endorsed by NSG."
+   "An appropriate bachelor’s degree/Advanced diploma (NQF Level 7) in Public Management/Financial Management/Education or any related qualification.",
+   "At least 5 years’ work experience with at least 5 years of relevant experience at the Senior Management level (salary level 13) in institutional funding and planning environment.",
+   "Expertise in institutional research and planning, infrastructure planning, academic programme development and enrolment planning, funding of universities, and higher education management information systems.",
+   "Good knowledge and understanding of the Higher Education Act, Funding Framework for Universities, Higher Education Qualification Sub-Framework, and White Paper for the post School Education and Training (PSET) System.",
+   "A valid drivers license.",
+   "Pre-entry certificate into SMS as endorsed by NSG."
   ],
   "documents": [
-   "Z83 form",
-   "CV"
+   "a detailed CV",
+   "a fully completed and signed Z83 form",
+   "supporting documents",
+   "certified documents/copies of qualifications and other relevant documents"
   ],
-  "about_employer": "The Department of Higher Education and Training is based in Pretoria. It is looking for a Chief Director to manage higher education planning and funding.",
+  "about_employer": "The Department of Higher Education and Training is responsible for higher education policy development and research in South Africa.",
   "mistakes": [
-   "Not completing the Z83 form correctly. Use the new Z8,3 form and follow the instructions.",
-   "Failing to include the Pre-entry Certificate. Complete the pre-entry course and submit the certificate.",
-   "Not attaching a detailed CV. Include a comprehensive CV with all relevant information."
+   "Claiming to have a valid drivers license when none is required. Check the advert to see what is required. Including the Pre-entry certificate into SMS as endorsed by NSG when it is not required. The advert says it is a minimum entry requirement, not a requirement for the post."
   ]
  }
 }

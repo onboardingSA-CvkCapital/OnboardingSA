@@ -3,23 +3,52 @@
  "hash": "036048924416713b",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: You must live in the Northern Cape.",
+  "not supported by the advert: You must quote reference number 3/2/1/2026/421.",
+  "not supported by the advert: Not quoting the reference number 3/2/1/2026/421. Quote the reference number in your application.",
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
+  "not supported by the advert: Not submitting documents specified in the advertisement. Only submit documents specified in the advertisement."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Land Reform and Rural Development is hiring a Senior Supply Chain Practitioner in Kimberley, Northern Cape. The role involves managing procurement, contracts, and asset verification.",
-  "read_first": "Applicants must have a National Diploma in Supply Chain Management or related field. They need 2 years’ experience in a Supply Chain Management environment.",
+  "read_first": "You must have a National Diploma in Supply Chain Management or related field. You need 2 years of experience in supply chain management. You must live in the Northern Cape. You must quote reference number 3/2/1/2026/421.",
   "duties": [
-   "Administer procurement of goods and services. Consolidate inputs and compile DMP. Preview specifications for goods and services. Evaluate quotations and submit for adjudication. Review receipting of goods and services. Review payment batch on the system. Verify invoices with purchase order. Administer the stores. Conduct spot check to determine deficits and surpluses. Verify stocks issuing and replenishment. Supervise the administration of contracts. Facilitate signing and acceptance of contracts. Monitor performance of contractors. Check the updating of contract register. Administer the verification of assets. Provide asset inputs during compilation of DMP. Verify quantity and quality against purchase order. Authorize updated inventory list. Compile maintenance and warranty register. Manage government-owned vehicle. Facilitate issuing of vehicle and trip authorisation."
+   "Administer procurement of goods and services",
+   "Compile DMP inputs",
+   "Preview specifications for goods and services",
+   "Evaluate quotations and submit for adjudication",
+   "Review receipting of goods and services",
+   "Review payment batch on the system",
+   "Verify invoices with purchase orders",
+   "Provide comments on requisition and accrual reports",
+   "Administer the stores",
+   "Conduct spot checks for stock deficits"
   ],
   "requirements": [
-   "Grade 12 certificate. National Diploma in Supply Chain Management/Public Management/Public Administration/Logistics/Purchasing Management or related equivalent qualification. 2 years’ experience in Supply Chain Management environment. Knowledge of Public Finance Management Act (PMFA). Treasury Regulations. Preferential Procurement Policy Framework Act (PPPFA). Preferential Procurement Regulations. Supply Chain Management Framework. Black Broad-based Economic Empowerment Act. Computer Literacy. Interpersonal skills. Administration skills. Written and verbal communication skills. Presentation skills. Supervisory skills. Time Management"
+   "Grade 12 certificate",
+   "National Diploma in Supply Chain Management/Public Management/Public Administration/Logistics/Purchasing Management or related equivalent qualification",
+   "2 years’ experience in Supply Chain Management environment",
+   "Knowledge of Public Finance Management Act (PMFA)",
+   "Knowledge of Treasury Regulations",
+   "Knowledge of Preferential Procurement Policy Framework Act (PPPFA)",
+   "Knowledge of Preferential Procurement Regulations",
+   "Knowledge of Supply Chain Management Framework",
+   "Knowledge of Black Broad-based Economic Empowerment Act",
+   "Computer Literacy",
+   "Interpersonal skills",
+   "Administration skills"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Land Reform and Rural Development is based in Northern Cape Deeds Registry (Kimberley).",
+  "about_employer": "The Department of Land Reform and Rural Development is based in the Northern Cape Deeds Registry (Kimberley).",
   "mistakes": [
    "Not quoting the reference number 3/2/1/2026/421. Quote the reference number in your application.",
    "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",

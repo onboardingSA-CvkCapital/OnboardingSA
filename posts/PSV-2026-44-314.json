@@ -3,46 +3,50 @@
  "hash": "5034054e356e235c",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is looking for a Registry Clerk Asset Management (Production) in Chris Hani District (Komani). The role involves managing records and handling mail.",
-  "read_first": "Applicants must have a National Senior Certificate. No specific years of experience are mentioned. A valid driving license is an added advantage. You must live in the Eastern Cape.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: A Diploma/Degree (NQF level 6) in Records Management, Public Administration or Public Management will be an added advantage.",
+  "not supported by the advert: Exposure in the field will be an added advantage.",
+  "not supported by the advert: A valid driving license will be an added advantage."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring a Registry Clerk Asset Management (Production) in Chris Hani District (Komani). The role involves managing registry services and handling mail and correspondence.",
+  "read_first": "Applicants must have a National Senior Certificate. No minimum experience is stated. A valid driving license is an added advantage. Applications must be submitted via e-Recruitment system or by hand delivering to specific addresses.",
   "duties": [
-   "Provide services at the registry counter",
+   "Provide registry counter services",
    "Attend to clients",
-   "Handle phone and other enquiries",
-   "Receive and register hand delivered mail or files",
-   "Manage incoming and outgoing correspondence",
+   "Handle telephonic and other enquiries",
+   "Receive and register hand delivered mail/files",
+   "Handle incoming and outgoing correspondence",
    "Receive all mail",
-   "Sort, register and send out mail",
-   "Distribute notices about registry issues",
-   "Keep files in order and manage records",
-   "Open and close files according to the classification system"
+   "Sort, register and dispatch mail",
+   "Distribute notices on registry issues",
+   "Render effective filing and record management services",
+   "Open and close files according to record classification system"
   ],
   "requirements": [
    "National Senior Certificate",
-   "Diploma/Degree (NQF level 6) in Records Management, Public Administration or Public Management will be an added advantage",
-   "Exposure in the field will be an added advantage",
    "Knowledge of SCM procedures and processes, registry duties, practices as well as the ability to capture data, and operate computer",
    "Working knowledge and understanding of the legislative framework governing the Public Service",
    "Knowledge of storage and retrieval procedures in terms of the working environment",
    "Understanding of the work in Good written and verbal communication",
    "Acceptable report writing skills",
    "Computer literacy",
-   "Ability to ensure maximum level of confidentiality",
-   "A valid driving license will be an added advantage"
+   "Ability to ensure maximum level of confidentiality"
   ],
   "documents": [
    "Z83 form",
    "Detailed CV"
   ],
-  "about_employer": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is based in Chris Hani District (Komani).",
+  "about_employer": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is based in the Eastern Cape province.",
   "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form and attach it.",
-   "Sending applications to the wrong email address. Do not send any applications to recruitment@ecscrac.gov.za.",
-   "Not applying via the e-Recruitment system. Apply via the provincial e-recruitment system accessible at https://ecprov.gov.za and/or https://erecruitment.ecotp.gov.za."
+   "Mentioning a Diploma/Degree (NQF level 6) in Records Management, Public Administration or Public Management. This is an added advantage, not a requirement.",
+   "Mentioning exposure in the field. This is an added advantage, not a requirement.",
+   "Mentioning a valid driving license. This is an added advantage, not a requirement."
   ]
  }
 }

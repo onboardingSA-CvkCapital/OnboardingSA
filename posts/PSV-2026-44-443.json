@@ -3,27 +3,48 @@
  "hash": "94324eb58fd63e7f",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring three Agricultural Resource Technician posts. These posts are based in Mopani West, Sekhukhune East and Vhembe Central. The role involves coordinating Landcare services and implementing conservation agriculture projects.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Mentioning computer literacy testing. The advert says computer proficiency is required, not testing.",
+  "not supported by the advert: Using the wrong reference number. Use LDARD 70/12/2026, LDARD 71/12/2026, or LDARD 72/12/2026."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring Agricultural Resource Technicians. The posts are based in Mopani West, Sekhukhune East and Vhembe Central. The job involves coordinating Landcare services and implementing conservation agriculture projects.",
   "read_first": "Applicants must have a Grade 12 and an NQF level 6 qualification in Agriculture, Natural Resource Management or Environmental Science. They must have at least 1 year of relevant experience. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
-   "Coordinate Landcare services. Implement Landcare Programme and Conservation Agriculture. Implement Landcare projects according to legislation. Develop farm plans for sustainable farming. Conduct soil surveys. Develop awareness for Landcare. Provide soil conservation services. Coordinate EPWP reporting on Landcare."
+   "Coordinate Landcare services.",
+   "Implement the Landcare Programme and Conservation Agriculture.",
+   "Implement Landcare projects according to rules and laws.",
+   "Develop farm plans for sustainable farming.",
+   "Conduct soil surveys to assess soil potential.",
+   "Develop awareness and training for Landcare.",
+   "Provide soil conservation services.",
+   "Coordinate EPWP reporting for Landcare."
   ],
   "requirements": [
-   "Grade 12. NQF level 6 qualification in Agriculture/Natural Resource Management/Environmental Science. At least 1 year relevant experience. Valid driver’s license. Knowledge of Conservation of Agricultural Resources Act (Act 43 of 1983). Knowledge of Subdivision of Agricultural Land Act (Act 70 of 1970). Sound knowledge in surveying and designs. Knowledge in soil potential determination. Skills in GPS and GIS. Understanding of PFMA and DoRA. Understanding of EPWP and Landcare Programme. Good interpersonal relations. Computer proficiency. Report writing. Computer literacy will be tested."
+   "Grade 12 and NQF level 6 qualification in Agriculture/Natural Resource Management/Environmental Science.",
+   "At least 1 year relevant experience in LandCare/Agriculture/Environment after NQF level 6.",
+   "Valid driver’s license (exception for people with disabilities).",
+   "Knowledge of Conservation of Agricultural Resources Act (Act 43 of 1983) and Subdivision of Agricultural Land Act (Act 70 of 1970).",
+   "Sound knowledge in surveying and designs like contours, waterways, stock watering systems.",
+   "Knowledge in determining soil potential.",
+   "Basic skills in GPS and GIS and satellite data use.",
+   "Understanding of governmental service delivery, teamwork, PFMA, DoRA, EPWP, Limpopo Development Plan, Labour Relations Act, Integrated Development Plans, Intergovernmental Relations Framework Act, Implementation Framework for Landcare Programme, project planning and conflict resolution.",
+   "Good interpersonal relations.",
+   "Computer proficiency."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is responsible for managing agricultural and rural development in the province.",
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is responsible for agricultural and rural development in the province.",
   "mistakes": [
-   "Not quoting the correct reference number. Use LDARD 70/12/2026, LDARD 71/12/2026 or LDARD 72/12/2026.",
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not including the NQF level 6 qualification. Mention your qualification exactly as stated."
+   "Mentioning computer literacy testing. The advert says computer proficiency is required, not testing.",
+   "Using the wrong reference number. Use LDARD 70/12/2026, LDARD 71/12/2026, or LDARD 72/12/2026."
   ]
  }
 }

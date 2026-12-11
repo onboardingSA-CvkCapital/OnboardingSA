@@ -3,27 +3,45 @@
  "hash": "b134ff6f4ffb75ee",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (Limpopo) is hiring Clinical Nurse Practitioner PHC Grade 1 - 2 (Pn - B1) (Shifts) posts. The job involves providing nursing care and supporting quality patient care in primary health clinics across Limpopo.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not including SANC registration number. Add your SANC registration number to your CV."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (Limpopo) is hiring Clinical Nurse Practitioner PHC Grade 1 - 2 (Pn - B1) (Shifts) posts. These are permanent posts in Primary Health Care clinics across Limpopo.",
   "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus Basic R425 qualification in nursing. They must have at least 4 years experience for Grade 1 and 14 years for Grade 2. They must be registered with the South African Nursing Council [SANC] as Professional Nurse.",
   "duties": [
-   "Provide direction for the Nursing plan. Implement standards for quality Nursing. Practice nursing according to laws and regulations. Maintain good relationships with stakeholders. Use resources efficiently."
+   "Provide direction and supervision for the nursing plan.",
+   "Implement standards for quality nursing.",
+   "Practice nursing according to laws and regulations.",
+   "Maintain good relationships with stakeholders.",
+   "Use resources efficiently and effectively."
   ],
   "requirements": [
-   "Qualification and Experience: National Senior Certificate/Grade 12/Matric plus Basic R425 qualification in nursing or equivalent. Post basic nursing qualification in a specialty with at least 1 year duration. Current registration with the South African Nursing Council [SANC] as Professional Nurse. Experience for Grade 1: at least 4 years nursing experience after registration. Experience for Grade 2: at least 14 years nursing experience after registration and at least 10 years of that must be after obtaining the 1-year post-basic qualification. Must be able to work shifts including night duty and public holidays. Willingness to work extra hours on short notice. Knowledge of nursing care processes and procedures. Knowledge of Nursing Act. Knowledge of Health Act. Knowledge of Occupational Health and Safety Act. Knowledge of Patients’ right charter. Knowledge of Batho Pele principles. Knowledge of Public Service Regulations 2016. Knowledge of Labour Relations Act 1995. Knowledge of Disciplinary code and procedure. Knowledge of Grievance procedure. Good communication. Report writing. Facilitation. Liaison. Networking and Problem-Solving Skills. Information Management. Knowledge of Management, Planning and organizing. Personal Attributes: Integrity and professionalism. Attention to detail and accuracy. Accountability and reliability. Proactive and results oriented. Calm under pressure and adaptable to change. Respectful and diplomatic with stakeholders. Team player. Committed to continuous learning and Batho Pele principles"
+   "A National Senior Certificate/Grade 12/Matric plus Basic R425 qualification in nursing or equivalent.",
+   "A post-basic nursing qualification in a specialty with at least 1 year accreditation with the SANC.",
+   "Current registration with the South African Nursing Council [SANC] as Professional Nurse.",
+   "At least 4 years experience for Grade 1 after SANC registration.",
+   "At least 14 years experience for Grade 2 after SANC registration.",
+   "At least 10 years of the 14 years must be after obtaining the 1-year post-basic qualification.",
+   "Must be able to work shifts including night duty and public holidays.",
+   "Willingness to work extra hours on short notice.",
+   "Knowledge of nursing care processes and procedures.",
+   "Knowledge of nursing statutes and other legal frameworks such as: Nursing Act.",
+   "Health Act.",
+   "Occupational Health and Safety Act."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is hiring 143 Clinical Nurse Practitioner PHC Grade 1 - 2 (Pn - B1) (Shifts) posts. This is a permanent post, paying R495,423 a year.",
+  "about_employer": "The Department of Health (Limpopo) is hiring for Primary Health Care clinics in Limpopo.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not including SANC registration number. Add your SANC registration number to your CV."
+   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not including SANC registration number. Add your SANC registration number to your CV."
   ]
  }
 }

@@ -3,10 +3,41 @@
  "hash": "eb2a0835087153eb",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "CV is not in the advert"
- ],
- "post": null
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "Eskom is looking for a Senior Technician Maintenance (Electrical) in Lephalale or Ellisras, Limpopo. The role involves developing and implementing optimised systems and processes for electrical maintenance at the Medupi Power Station.",
+  "read_first": "You need a National Diploma Technical at NQF6 with 240 credits. You must have 3 years of technical services experience.",
+  "duties": [
+   "Recommend maintenance improvements.",
+   "Provide advice to the maintenance team.",
+   "Solve daily technical problems.",
+   "Offer technical support.",
+   "Carry out and assess modifications.",
+   "Improve fault finding methods.",
+   "Manage projects and ensure contracts are handled properly.",
+   "Ensure equipment and employee safety."
+  ],
+  "requirements": [
+   "National Diploma Technical at NQF6 with 240 credits. 3 Years Technical services.",
+   "Knowledge of Operating Regulations for High Voltage Systems (ORHVS) and Plant Safety Regulations (PSR) regulations.",
+   "Project management skills.",
+   "Systems Applications and Products (SAP) materials management (MM).",
+   "Systems Applications and Products (SAP) plant maintenance (PM).",
+   "Contracts management skills.",
+   "Quality control knowledge.",
+   "Maintenance process control manuals (PCMs).",
+   "Ability to develop scope of work.",
+   "Ability to develop work packages."
+  ],
+  "documents": [],
+  "about_employer": "Eskom is the national electricity utility of South Africa.",
+  "mistakes": [
+   "Not stating the National Diploma Technical at NQF6 with 240 credits. Add your qualification exactly as written. Not mentioning 3 years of technical services experience. Include this in your application."
+  ]
+ },
+ "draft": null
 }

@@ -4,9 +4,44 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is hiring Forensic Pathology Officers (Grade 1) for permanent posts. The job involves handling corpses, conducting post-mortem examinations and other related duties.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric. They must also have relevant experience in a forensic pathology laboratory. A valid driver’s license is required unless you have a disability. You must use the Z83 form when applying.",
+  "duties": [
+   "Admit corpses to the facility.",
+   "Store corpses safely.",
+   "Release corpses when needed.",
+   "Complete official documents.",
+   "Help conduct post-mortem exams.",
+   "Attend court when required.",
+   "Transport corpses to the post-mortem location.",
+   "Clean autopsy equipment properly.",
+   "Prepare bodies for post- and pre-mortem procedures.",
+   "Work standby duties during after hours and overtime."
+  ],
+  "requirements": [
+   "Qualifications and competencies: National Senior Certificate/Grade 12/Matric.",
+   "Experience in a forensic pathology laboratory.",
+   "Willingness to work after hours and on call including shift work.",
+   "Valid driver’s license except for people with disabilities.",
+   "Computer literacy.",
+   "Financial and asset management skills.",
+   "Planning skills.",
+   "Ability to compile reports for the units.",
+   "Ability to work independently."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (Limpopo) is responsible for health services in the province.",
+  "mistakes": [
+   "Not stating the National Senior Certificate/Grade 12/Matric. Add your qualification clearly in the application. Not attaching a Z83 form. Use the Z83 form as instructed."
+  ]
+ },
+ "draft": null
 }

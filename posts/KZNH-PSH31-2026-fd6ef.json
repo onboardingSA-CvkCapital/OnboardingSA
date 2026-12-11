@@ -3,23 +3,50 @@
  "hash": "797ea81e69d18182",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Clinical Programme Coordinator - Infection Control. The post is based in Port Shepstone Regional Hospital and involves managing infection control programmes and ensuring compliance with health regulations.",
-  "read_first": "Applicants must have a Diploma or Degree in General Nursing and Midwifery. They must be registered with the SANC as a General Nurse and Midwife or Accoucher. They must have at least 7 years’ experience as a professional nurse and midwife. They must have a current SANC receipt for 2026.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not using the Z83 form. Use the new Z83 form.",
+  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV.",
+  "not supported by the advert: Sending a CV without the SANC registration number. Add your number at the top of your CV."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Clinical Programme Coordinator - Infection Control. The post is based at PORT SHEPSTONE REGIONAL HOSPITAL and involves managing infection control programmes and ensuring compliance with health regulations.",
+  "read_first": "Applicants must have a Diploma / Degree in General Nursing and Midwifery. They must be registered with the SANC as a General Nurse and Midwife or Accoucher. They must have at least 7 years’ experience as a professional nurse and midwife. They must have a current SANC receipt for 2026. They must have a valid unendorsed Code B Driver’s license. They must use the new Z83 form and attach a detailed CV.",
   "duties": [
-   "Coordinate infection control programmes. Maintain annual infection control plans. Support the IPC Committee. Ensure policies are implemented. Provide regular reports to management. Conduct HAI surveillance. Monitor infection trends. Analyse data. Initiate corrective actions. Provide monthly/quarterly reports. Ensure early detection of outbreaks. Coordinate outbreak responses. Implement isolation measures. Document outcomes. Conduct hand hygiene and PPE audits. Promote standard precautions. Provide feedback to clinical units. Monitor environmental cleanliness. Manage healthcare waste. Handle linen and water risks. Prevent occupational exposure. Monitor equipment cleaning and sterilisation. Conduct audits. Verify documentation. Address gaps in decontamination. Monitor antimicrobial resistance. Collaborate with pharmacy and lab teams. Support antimicrobial use. Participate in stewardship activities. Develop annual training programmes. Provide induction and in-service training. Conduct outbreak drills. Assess staff competency. Monitor occupational exposures. Promote staff vaccination. Support post-exposure management. Conduct IPC audits. Perform gap analysis. Implement quality improvements. Monitor corrective actions. Maintain IPC records. Validate data. Submit reports on time. Educate patients and visitors. Promote hand hygiene. Involve patients in infection prevention. Maintain emergency plans. Ensure PPE readiness. Conduct simulations. Prepare for inspections. Work with multidisciplinary teams."
+   "Coordinate infection control programmes.",
+   "Maintain an annual infection control plan.",
+   "Support an effective infection control committee.",
+   "Ensure policies and guidelines are implemented.",
+   "Provide regular reports to hospital management.",
+   "Conduct healthcare-associated infection (HAI) surveillance.",
+   "Monitor infection trends and hotspots.",
+   "Analyse data.",
+   "Initiate corrective interventions.",
+   "Provide monthly/quarterly reports."
   ],
   "requirements": [
-   "Grade 12 / Matric Certificate or equivalent. Diploma / Degree in General Nursing and Midwifery. Registration with the SANC as a General Nurse and Midwife or Accoucher. At least 7 years’ experience as a professional nurse and midwife. Current SANC receipt for 2026. Computer certificate. Valid unendorsed Code B Driver’s license. Knowledge of infection control procedures. Knowledge of infection control practices. Sound verbal and written communication skills. Knowledge of public service policies. Knowledge of SANC Acts, rules and regulations. Knowledge of Health and Safety Act. Good management and supervisory skills. Knowledge of National Core Standards. Comprehensive knowledge of infection prevention. Knowledge of healthcare-associated infections. Knowledge of standard and transmission-based precautions. Knowledge of national, provincial and institutional IPC policies. Knowledge of outbreak preparedness. Knowledge of surveillance methods. Knowledge of antimicrobial resistance. Knowledge of sterilisation and decontamination. Knowledge of environmental IPC. Knowledge of occupational health and safety risks. Knowledge of TB and respiratory infections. Knowledge of quality improvement methodologies. Knowledge of emergency preparedness. Knowledge of health information systems. Excellent surveillance and data analysis skills. Ability to conduct IPC audits. Ability to develop corrective action plans. Strong outbreak investigation skills. Excellent communication and report-writing skills. Training and facilitation skills. Ability to influence behavioural change. Problem-solving and critical-thinking skills. Data-management and computer skills. Project and quality-improvement management skills. Conflict-resolution and interpersonal skills. Stakeholder-engagement skills. Ability to work under pressure. Ability to maintain accurate records. Strategic planning and performance-management skills. Practical experience in infection control. Experience in HAI surveillance. Experience in IPC audits. Experience in developing improvement plans. Experience in outbreak response. Experience in staff training. Experience in multidisciplinary teamwork. Experience in quality improvement. Experience in occupational exposure management. Experience in environmental health risks. Experience in equipment reprocessing. Experience in antimicrobial stewardship. Experience in preparing reports. Experience in developing IPC policies. Experience in emergency preparedness."
+   "Grade 12 / Matric Certificate or equivalent.",
+   "Diploma / Degree in General Nursing and Midwifery.",
+   "Registration with the SANC as a General Nurse and Midwife or Accoucher.",
+   "At least 7 years’ experience as a professional nurse and midwife.",
+   "Current SANC receipt for 2026.",
+   "Computer certificate.",
+   "Valid unendorsed Code B Driver’s license.",
+   "Good communication, leadership and interpersonal skills.",
+   "Knowledge of infection control procedures, protocols, quality assurance standards.",
+   "Knowledge of infection control practice, norms and standards.",
+   "Sound verbal and written communication skills.",
+   "Knowledge of public service policies, acts and regulations."
   ],
   "documents": [
    "Z83 form",
    "Curriculum Vitae"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is based in KwaZulu-Natal. It is hiring for a permanent post.",
+  "about_employer": "The Department of Health (KwaZulu-Natal) is responsible for healthcare services in the province. The post is based at PORT SHEPSTONE REGIONAL HOSPITAL.",
   "mistakes": [
    "Not using the Z83 form. Use the new Z83 form.",
    "Not attaching a detailed CV. Attach a detailed CV.",

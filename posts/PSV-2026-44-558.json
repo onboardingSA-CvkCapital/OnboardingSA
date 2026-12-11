@@ -3,12 +3,36 @@
  "hash": "564f47d4ad6d824b",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "the number 18 is not in the advert",
-  "the number 65 is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Education (Limpopo) is hiring two Supply Chain Management Clerk: Acquisition Management posts. The job is based in Polokwane, Limpopo, and involves supporting bid processes and contract management.",
+  "read_first": "Applicants must have a Matric or Grade 12/NQF 4 qualification. No specific years of experience are mentioned.",
+  "duties": [
+   "Provide support during bid processes. Write bid invitations. Request quotations. Place orders. Issue bid documents."
+  ],
+  "requirements": [
+   "Matric/Grade 12/NQF 4 qualification as recognized by SAQA.",
+   "Qualification in Finance/SCM is an added advantage.",
+   "Knowledge of data capturing.",
+   "Collecting statistics.",
+   "Knowledge of SCM regulations, policies and legislations.",
+   "Report writing.",
+   "Good communication skills.",
+   "Good organizing skills.",
+   "Functional computer literacy in Ms word, PowerPoint, Excel and Outlook."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Education (Limpopo) is based in Polokwane and is looking for support in managing supply chain and acquisition processes.",
+  "mistakes": [
+   "Not using the correct reference numbers. Quote LDoE 99/10/2026 and LDoE 100/10/2026. Not using the new Z83 form. Attach the Z83 form with your application."
+  ]
+ },
+ "draft": null
 }

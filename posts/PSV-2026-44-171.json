@@ -3,27 +3,45 @@
  "hash": "a40ea40d188a6dd8",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Office of the Chief Justice wants a Registrar’s Clerk in Durban. The job is based in the Kwazulu-Natal Division of The High Court.",
-  "read_first": "You need a Grade twelve certificate. You must have at least 1 year of relevant experience. A valid driver’s license is an added advantage.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Valid driver’s license will serve as an added advantage"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Office of the Chief Justice is hiring a Registrar’s Clerk in Kwazulu-Natal Division of The High Court Durban. The job involves performing clerical and administrative work within the court.",
+  "read_first": "Applicants must have a Grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA. At least 1 year relevant experience is required.",
   "duties": [
-   "Perform clerical and administrative work. Assist with court records. Manage civil processes and criminal matters. Process reviews and appeals. Compile statistics. Attend public enquiries. Handle court online duties. Deal with file requests. Keep statistics. Do other duties as needed."
+   "Perform clerical and administrative work within the court",
+   "Assist with management and control of court records",
+   "Fill and issue civil processes and criminal matter",
+   "Process reviews and appeals",
+   "Compile statistics",
+   "Attend and oversee general public enquiries and correspondence",
+   "Handle court online related duties",
+   "Deal with requests for files and filing",
+   "Keep statistics",
+   "Perform any other duties required for the effective and efficient functioning of the court"
   ],
   "requirements": [
-   "A Grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA. At least 1 year relevant experience. Understanding of appeal process and petition procedures. Experience in general administration or court-related functions. Valid driver’s license. Knowledge of document management and filing. Skilled in communication (written and verbal). Computer literacy (MS Office). Interpersonal skills. Public relations skills. Ability to work under pressure. Customer service skills."
+   "A Grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA",
+   "At least 1 year relevant experience",
+   "Understanding of appeal process and petition procedures",
+   "Appropriate experience in general administration or court-related functions",
+   "Valid driver’s license will serve as an added advantage"
   ],
   "documents": [
-   "Z83 form",
-   "detailed CV"
+   "Detailed CV",
+   "Z83 form"
   ],
-  "about_employer": "The Office of the Chief Justice is hiring for a permanent post in the Kwazulu-Natal Division of The High Court.",
+  "about_employer": "The Office of the Chief Justice is the employer.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not quoting the reference number. Quote 2026/196/OCJ when applying."
+   "Mentioning knowledge of document management and filing. Do not include this as it is not stated in the advert.",
+   "Mentioning communication skills. Do not include this as it is not stated in the advert.",
+   "Mentioning computer literacy. Do not include this as it is not stated in the advert."
   ]
  }
 }

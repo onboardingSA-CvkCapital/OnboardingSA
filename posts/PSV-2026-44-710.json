@@ -3,20 +3,48 @@
  "hash": "712cd7f6a8197d63",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is looking for a Chief Quantity Surveyor Grade A. The post is based in Polokwane and involves managing quantity survey operations and financial aspects.",
-  "read_first": "Applicants must have a NQF Level 7 qualification in Quantity Survey recognized by SAQA. They need 6 years of post-qualification experience. Registration with SACQSP is compulsory. A valid driver’s license is required unless the applicant has a disability.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Applicants must have a NQF Level 7 qualification in Quantity Survey recognized by SAQA. They must have 6 years of post-qualification experience. A valid driver’s license is required, with the exception of applicants with disabilities. Applications must include the reference number S.4/3/12/7.",
+  "not supported by the advert: Not quoting the reference number S.4/3/12/7. Include the reference number in the application.",
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified.",
+  "not supported by the advert: Not attaching a detailed CV. Include a detailed CV with the application."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Chief Quantity Surveyor Grade A. The post is based in Polokwane and involves managing quantity survey operations and financial management in infrastructure projects.",
+  "read_first": "Applicants must have a NQF Level 7 qualification in Quantity Survey recognized by SAQA. They must have 6 years of post-qualification experience. A valid driver’s license is required, except for applicants with disabilities. Applications must include the reference number S.4/3/12/7.",
   "duties": [
-   "Review quantity survey procedures for final approvals. Coordinate quantity survey efforts across disciplines. Maintain quantity survey operational effectiveness. Manage quantity survey strategy execution. Set quantity survey standards and service levels. Monitor quantity survey efficiencies. Ensure funds are available to meet MTEF objectives. Manage capital project portfolio. Manage commercial value of projects. Compile innovation proposals. Allocate and control expenditure. Allocate and control resources. Compile risk logs and manage risks. Provide technical services for quantity survey matters. Manage knowledge sharing initiatives. Monitor information exchange and protection. Manage human resources for quantity survey services. Monitor subordinates’ performance and take corrective actions."
+   "Review quantity survey procedures for final approvals.",
+   "Coordinate quantity survey efforts across disciplines.",
+   "Maintain quantity survey operational effectiveness.",
+   "Manage quantity survey strategy execution.",
+   "Set quantity survey standards and service levels.",
+   "Monitor quantity survey efficiencies.",
+   "Ensure funds are available to meet MTEF objectives.",
+   "Manage capital project portfolios.",
+   "Manage commercial value of projects.",
+   "Compile innovation proposals."
   ],
   "requirements": [
-   "Grade 12/Matric certificate. Qualification at NQF Level 7 in Quantity Survey recognized by SAQA. 6 years’ post-qualification experience in Quantity Survey. Compulsory registration with SACQSP. Valid driver’s license, with exception for applicants with disabilities. Strategic capability and leadership. Problem solving and analysis. Decision making. Team leadership. Creativity. Financial management. Customer focus and responsiveness. Communication. Computer skills. People management. Planning and organizing. Conflict management. Negotiation skills. Change management. Programme and project management. Quantity Survey legal and operational compliance. Quantity Survey operational communication. Process knowledge and skills. Maintenance skills and knowledge. Mobile equipment operating skills. Research and development. Computer-aided engineering applications. Creating high performance culture. Technical consulting. Professional judgement"
+   "Grade 12/Matric certificate.",
+   "Qualification at NQF Level 7 in Quantity Survey as recognized by SAQA. 6 years’ post-qualification Quantity Survey experience.",
+   "Compulsory registration with SACQSP as a Professional Quantity Surveyor.",
+   "Valid driver’s license, with the exception of applicants with disabilities.",
+   "Strategic capability and leadership.",
+   "Problem solving and analysis.",
+   "Decision making.",
+   "Team leadership.",
+   "Creativity.",
+   "Financial management.",
+   "Customer focus and responsiveness.",
+   "Communication."
   ],
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
   ],
   "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for infrastructure delivery in the province.",

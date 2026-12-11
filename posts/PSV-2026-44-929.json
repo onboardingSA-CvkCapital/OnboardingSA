@@ -3,10 +3,46 @@
  "hash": "932be6eed34cd6b1",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is hiring a Supply Chain Management Clerk. The role involves supporting clerical tasks related to supply chain management and asset records.",
+  "read_first": "Applicants must have a Grade 12 Certificate. No specific years of experience are mentioned.",
+  "duties": [
+   "Render asset management clerical support.",
+   "Compile and maintain records.",
+   "Check and issue furniture, equipment and accessories.",
+   "Render demand and acquisition clerical support.",
+   "Request inputs for demand and procurement plans.",
+   "Prepare specifications.",
+   "Assist with secretarial services for BID specification and evaluation committees.",
+   "Prepare requests for quotations.",
+   "Evaluate received quotations.",
+   "Provide weekly, monthly and quarterly reports."
+  ],
+  "requirements": [
+   "Applicants must be in possession of a Grade 12 Certificate.",
+   "Knowledge of Supply Chain Management.",
+   "Knowledge of Treasury Regulations.",
+   "Knowledge of Government stores policies.",
+   "Computer literacy.",
+   "Communication skills (verbal and written).",
+   "Organising skills.",
+   "Good interpersonal skills"
+  ],
+  "documents": [
+   "application form Z83",
+   "CV"
+  ],
+  "about_employer": "The Department of Arts, Culture, Sports and Recreation (North West) is a government department responsible for arts, culture, sports and recreation in the North West province.",
+  "mistakes": [
+   "Not quoting the reference number. Quote the reference number 2026/ACSR78/NW in the subject line.",
+   "Sending documents other than PDF. Attach only a combined PDF document with the Z83 form and CV.",
+   "Sending multiple applications in one. Submit separate applications for each post applied for."
+  ]
+ },
+ "draft": null
 }

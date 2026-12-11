@@ -3,17 +3,39 @@
  "hash": "ad543ffba7802fca",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Applicants must have Grade 12 or equivalent. They must complete the Senior Management Pre-Entry Programme from the National School of Government. They must also submit a detailed CV with three contactable references."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Forestry, Fisheries and the Environment is hiring a Human Resource Officer: Recruitment, Service Conditions & Benefits in the Eastern Cape. The role involves supporting recruitment, service conditions and benefits processes.",
   "read_first": "Applicants must have Grade 12 or equivalent. They must complete the Senior Management Pre-Entry Programme from the National School of Government. They must also submit a detailed CV with three contactable references.",
   "duties": [
-   "Support coordination and processing of appointment documents. Administer and process placement on PERSAL. Advise on reinstatement of policies and medical aid issues. Render human resource support. Support recruitment and selection processes. Support service conditions and benefits implementation. Render administration support on resettlement processes. Provide advice on leave matters. Support service termination processes. Monitor injury on duty by checking compliance with legislation."
+   "Support coordination and processing of appointment documents",
+   "Administer and process placement of employees on PERSAL",
+   "Advise officials on reinstatement of policies and medical aid issues when transferred to the Department",
+   "Provide effective human resource support",
+   "Support and facilitate implementation of recruitment and selection processes",
+   "Support and facilitate implementation of service conditions and benefits",
+   "Render administration support on resettlement processes",
+   "Provide advice on leave related matters",
+   "Support implementation of service termination process",
+   "Monitor injury on duty by checking compliance with legislation"
   ],
   "requirements": [
-   "Grade 12 (NQF level 4) or equivalent qualification. Post-matric qualification and relevant experience in Human Resource Management. Understanding of Human Resource Management Legislation, Public Service Act, Public Service Regulations, and HR practices and procedures. Personnel management. Good communication skills (verbal and written). Interpersonal skills. Organising and Planning. Computer Literacy. Ability to work individually and in a team."
+   "Grade 12 (NQF level 4) or equivalent qualification",
+   "Post-matric qualification and relevant experience in Human Resource Management will be an added advantage",
+   "Understanding of Human Resource Management Legislation, and regulatory framework i.e., Public Service Act, Public Service Regulations, and HR practices and procedures",
+   "Personnel management",
+   "Good communication skills (verbal and written)",
+   "Interpersonal skills",
+   "Organising and Planning",
+   "Computer Literacy",
+   "Ability to work individually and in a team"
   ],
   "documents": [
    "Z83 form",
@@ -25,9 +47,9 @@
   ],
   "about_employer": "The Department of Forestry, Fisheries and the Environment is an equal opportunity, affirmative action employer. Preference may be given to appointable applicants from underrepresented designated groups. Persons with disabilities are encouraged to apply.",
   "mistakes": [
-   "Not completing all sections on the Z83 form. Complete all sections on the online Z83.",
-   "Failing to attach three contactable references. Include at least three contactable references in your CV.",
-   "Not providing proof of the Senior Management Pre-Entry Programme. Submit proof of successful completion of the course."
+   "Not completing all sections on the online Z83 form. Complete all sections on the online Z83 form.",
+   "Not attaching a detailed CV with three contactable references. Attach a detailed CV with at least three contactable references.",
+   "Not providing proof of successful completion of the Senior Management Pre-Entry Programme. Provide proof of successful completion of the course."
   ]
  }
 }

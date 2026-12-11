@@ -2,11 +2,16 @@
  "id": "KZNH-MOSV09-2026-786c0",
  "hash": "0fd75abf08dbe502",
  "model": "qwen3:8b",
- "written": "2026-12-10",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "written": "2026-12-11",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Health (KwaZulu-Natal) is looking for an Operational Manager Gr1 specialty - (ICDM Department) based in Mosvold Hospital. The role involves managing health programmes and ensuring services meet quality standards.",
   "read_first": "Applicants must have a National Diploma or Degree in General Nursing. They must also have a valid driver’s license and be registered with SANC. Proof of previous and current work experience must be attached.",
   "duties": [
@@ -39,6 +44,8 @@
    "Not attaching proof of previous and current work experience",
    "Failing to include a valid driver’s license",
    "Not quoting the reference number MOSV09/2026"
-  ]
+  ],
+  "documents": [],
+  "about_employer": ""
  }
 }

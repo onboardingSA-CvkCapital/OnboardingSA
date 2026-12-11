@@ -3,32 +3,51 @@
  "hash": "126c449f90ca4ec1",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Shortlisted candidates must bring certified copies of qualifications, ID and driver's license on the day of the interview.",
+  "not supported by the advert: Not including the reference number DARDLEA/NKA/2026/12/94. Add the reference number to your application.",
+  "not supported by the advert: Sending a CV without contactable references. Include telephone numbers and email addresses in your CV."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Cleaner in Siyabuswa (Dr. JS Moroka). The job involves cleaning different areas within the working environment and maintaining cleaning materials and equipment.",
-  "read_first": "Applicants must have Grade 10/ABET Level 4 or equivalent. Experience in cleaning is an added advantage. A driver's license is required. Applications must be submitted online.",
+  "read_first": "Applicants must have Grade 10/ABET Level 4 or equivalent. Experience in cleaning is an added advantage. Shortlisted candidates must bring certified copies of qualifications, ID and driver's license on the day of the interview.",
   "duties": [
-   "Clean different areas within the working environment. Maintain cleaning materials and equipment. Advise supervisor of areas needing special attention. Clean offices, hallways, toilets and other buildings. Empty dustbins. Request cleaning materials from stores. Report defects in the workplace. Perform other duties assigned by the supervisor."
+   "Clean different areas within the working environment.",
+   "Maintain cleaning materials and equipment.",
+   "Advise supervisor of areas needing special attention.",
+   "Clean offices, hallways, toilets and other buildings.",
+   "Empty dustbins.",
+   "Request cleaning materials from stores.",
+   "Report defects in the workplace.",
+   "Perform other duties assigned by the supervisor."
   ],
   "requirements": [
-   "Grade 10/ABET Level 4 or equivalent. Ability for physical execution of manual tasks. Experience in cleaning is an added advantage. Must be physically fit to lift heavy objects. Ability to operate cleaning machinery and equipment such as vacuum cleaners, polishers and pressure cleaners. Basic knowledge of cleaning chemicals, cleaning equipment’s and ablution hygienic principles. Good personal and organisational skills. Communication and problem-solving skills. Ability to work in a team and independently. Knowledge of Batho Pele Principles"
+   "Grade 10/ABET Level 4 or equivalent.",
+   "Ability for physical execution of manual tasks.",
+   "Experience in cleaning will be an added advantage.",
+   "Must be physically fit to lift heavy objects.",
+   "Ability to operate cleaning machinery and equipment such as vacuum cleaners, polishers and pressure cleaners.",
+   "Basic knowledge of cleaning chemicals, cleaning equipment’s and ablution hygienic principles.",
+   "Good personal and organisational skills.",
+   "Communication and problem-solving skills.",
+   "Ability to work in a team and independently.",
+   "Knowledge of Batho Pele Principles"
   ],
   "documents": [
-   "recent comprehensive CV",
+   "CV",
    "ID",
-   "contactable references (telephone numbers and email addresses)",
+   "driver's license",
    "certified copies of all qualifications",
-   "Senior Certificate",
-   "identity document",
-   "driver's license"
+   "Senior Certificate"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Cleaner in Nkangala District Agricultural District Services, based in Siyabuswa (Dr. JS Moroka).",
+  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is based in Siyabuswa (Dr. JS Moroka).",
   "mistakes": [
-   "Not including the reference number DARDLEA/NKA/2026/12/94. Include it in the application.",
-   "Not attaching a detailed CV. Attach a detailed CV with the application.",
-   "Not having foreign qualifications evaluated by SAQA. Evaluate foreign qualifications by SAQA before applying."
+   "Not including the reference number DARDLEA/NKA/2026/12/94. Add the reference number to your application. Sending a CV without contactable references. Include telephone numbers and email addresses in your CV. Not bringing certified copies of qualifications, ID and driver's license on the day of the interview. Bring these documents with you on the day of the interview."
   ]
  }
 }

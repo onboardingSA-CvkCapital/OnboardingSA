@@ -3,27 +3,40 @@
  "hash": "335c16c8e8d2b186",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The National Prosecuting Authority wants a State Advocate in DPP Limpopo (Polokwane). This is a permanent job in the criminal justice system.",
-  "read_first": "You need an LLB. You must have at least 5 years’ legal experience. You must be registered with the NPA.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Mentioning the need to be registered with the NPA. The advert does not state this requirement. Do not assume registration is needed unless stated."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The National Prosecuting Authority is hiring a State Advocate for DPP Limpopo in Polokwane. The role involves prosecuting criminal cases and representing the State in court.",
+  "read_first": "Applicants must have an LLB and at least 5 years’ post qualification legal experience. They must also have the right of appearance under section 25(2) of the NPA Act, 32 of 1998.",
   "duties": [
-   "Study case dockets. Decide to start criminal proceedings. Draft court documents. Represent the State in court. Prepare cases for court. Present the State’s case. Argue cases in court. Attend to legal representations. Appear in court for criminal matters. Follow NPA policies."
+   "Study and guide the investigations in case dockets."
   ],
+  "Decide on the institution of and conduct criminal proceedings.": "Draft charge sheets, indictments and other court documents.",
+  "Represent the State in all courts.": "Prepare a case for court, including the acquisition of additional evidence and draft charge sheets and indictments.",
+  "Present the State’s case in court, lead and cross-examine witnesses, address the court on, inter alia, conviction and sentence, and study appeals and reviews.": "Attend to representations, prepare opinions and heads of arguments and argue cases in the appropriate court.",
+  "Appear in court in motion application pertaining to criminal matters and in general conduct prosecution on behalf of the state.": "Perform all duties related thereto in accordance with the code of conduct policy and directives of the NPA.",
+  "Promote partner integration, community involvement and customer satisfaction in conjunction with partners in the criminal justice system.": "requirements",
   "requirements": [
-   "LLB. Legal qualification for serving prosecutors. Right of appearance under section 25(2) of the NPA Act, 32 of 1998. At least 5 years’ post qualification legal experience. Demonstrable competency in acting independently, professionally, accountably, and with Credibility. High level of proficiency in prosecuting/litigating and presenting/arguing cases in court. Experience in guiding criminal investigations. Interpersonal skills. Knowledge or experience in POCA matters. Written and verbal communication skills. Ability to work independently."
+   "An LLB."
   ],
+  "For serving prosecutors seeking promotion any appropriate legal qualification.": "Right of appearance as contemplated in section 25(2) of the NPA Act, 32 of 1998.",
+  "At least 5 years’ post qualification legal experience.": "Demonstrable competency in acting independently, professionally, accountably, and with Credibility.",
+  "High level of proficiency in prosecuting/litigating and presenting/arguing cases in court.": "Experience in guiding criminal investigations and giving instructions in law and statutory offences.",
+  "Interpersonal skills.": "Knowledge of and or experience in prosecution/litigation of the Prevention of Organised Crime Act (POCA) matters.",
+  "Written and verbal communication skills.": "Ability to work independently.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The National Prosecuting Authority is part of National Prosecutions Services.",
+  "about_employer": "The National Prosecuting Authority is responsible for prosecuting criminal cases and representing the State in court.",
   "mistakes": [
-   "Not quoting the reference number. Quote RECRUIT 2026/467.",
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV."
+   "Mentioning the need to be registered with the NPA. The advert does not state this requirement. Do not assume registration is needed unless stated."
   ]
  }
 }

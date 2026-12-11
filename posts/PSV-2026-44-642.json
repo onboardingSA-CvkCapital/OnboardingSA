@@ -3,10 +3,38 @@
  "hash": "33dd5b74e32d7f07",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is hiring 10 Handyman posts. The job involves maintaining buildings and equipment in a hospital setting.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric or ABET/AET NQF level 4. They must also have verifiable competencies in carpentry and joinery, repairs and installations.",
+  "duties": [
+   "Maintain buildings.",
+   "Carry out minor repairs.",
+   "Assist with emergency repairs.",
+   "Repair equipment and furniture.",
+   "Perform maintenance on plant equipment.",
+   "Fix mechanical fittings."
+  ],
+  "requirements": [
+   "Qualification must be National Senior Certificate/Grade 12/Matric or ABET/AET NQF level 4.",
+   "Must have verifiable competencies in carpentry and joinery, repairs and installations.",
+   "Ability to use industrial woodwork machinery and electrical power tools.",
+   "Willingness to work shifts, weekends, public holidays and standby duties.",
+   "Must be physically able to perform duties.",
+   "Knowledge of General Machinery Regulations and Occupational Health and Safety Acts."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (Limpopo) is hiring for permanent posts.",
+  "mistakes": [
+   "Not using the Z83 form. Use the Z83 form as specified. Not attaching a detailed CV. Include a detailed CV with your application."
+  ]
+ },
+ "draft": null
 }

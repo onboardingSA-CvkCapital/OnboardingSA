@@ -3,11 +3,30 @@
  "hash": "8ef5da8e9be6f232",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "ZIP is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Office of the Premier (Limpopo) is hiring a State Accountant: Debts and Bank Reconciliation in Polokwane. The job involves handling bank reconciliation and debt collection.",
+  "read_first": "Applicants must have a National Senior Certificate and an undergraduate qualification in Financial Management or related field. They must have 2 years’ experience in Financial Management.",
+  "duties": [
+   "Do bank reconciliation. Handle revenue. Collect debt."
+  ],
+  "requirements": [
+   "Have a National Senior Certificate.",
+   "Have an undergraduate qualification (NQF level 6) in Financial Management/Cost & Management Accounting or equivalent qualification in the related field as recognized by SAQA.",
+   "Have 2 years’ experience in Financial Management."
+  ],
+  "documents": [
+   "CV in PDF",
+   "Z83 application form"
+  ],
+  "about_employer": "The Office of the Premier (Limpopo) is based in Polokwane.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
+  ]
+ },
+ "draft": null
 }

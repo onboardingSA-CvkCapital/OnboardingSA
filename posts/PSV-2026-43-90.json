@@ -3,27 +3,42 @@
  "hash": "1bbaf0c271b4a0b2",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Higher Education and Training wants an Assistant Director: Supply Chain Management. The post is based in Central Office, North West. The role involves managing supply chain processes and procurement.",
-  "read_first": "Applicants must have a Bachelor's degree or National Diploma in Supply Chain Management or related field. They need at least 5 years' experience, with 3 years in a supervisory role. A valid driver's license is required.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Mentioning computer skills. Remove computer skills from requirements.",
+  "not supported by the advert: Mentioning knowledge of the Public Finance Management Act. Remove this from requirements.",
+  "not supported by the advert: Mentioning knowledge of Treasury Regulations. Remove this from requirements.",
+  "not supported by the advert: Mentioning knowledge of Preferential Procurement Policy Framework Act and applicable procurement prescripts, B-BBEE requirements, asset management, demand, acquisition, logistics, contract and disposal management. Remove this from requirements.",
+  "not supported by the advert: documents: [\"Z83 form\", \"CV\"]"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Higher Education and Training is looking for an Assistant Director: Supply Chain Management. The post is based in Central Office, North West, and is permanent.",
+  "read_first": "Applicants must have a Grade 12 or NC(V) Level 4, a recognised three-year National Diploma or Bachelor's degree (NQF Level 6) in Supply Chain Management, Logistics, Finance or another relevant qualification. They must have at least 5 years' relevant supply chain management experience, of which at least 3 years must have been at supervisory level.",
   "duties": [
-   "Develop supply chain policies and procedures. Implement and monitor internal controls. Manage demand planning and procurement processes. Oversee procurement of goods and services. Handle supplier records and contracts. Manage asset inventory and disposal. Monitor procurement risks and compliance. Manage staff, budgets and resources."
+   "Develop supply chain management policies and procedures."
   ],
+  "Implement and monitor internal controls for supply chain management policies and procedures.": "Manage demand planning, acquisition and logistics processes.",
+  "Support the annual procurement plan.": "Oversee procurement of goods and services.",
+  "Manage quotations, bids, supplier records, contract administration and procurement reporting.": "Oversee asset management, inventory and disposal processes.",
+  "Ensure reliable audit trails and records.": "Monitor procurement risks, compliance and audit findings.",
+  "Manage staff, budgets and resources within the unit.": "",
   "requirements": [
-   "Grade 12 or NC(V) Level 4. A recognised three-year National Diploma or Bachelor's degree (NQF Level 6) in Supply Chain Management, Logistics, Finance or another relevant qualification. At least 5 years' relevant supply chain management experience. At least 3 years at supervisory level. A valid driver's license. Computer skills. Knowledge of the Public Finance Management Act. Knowledge of Treasury Regulations. Knowledge of Preferential Procurement Policy Framework Act. Knowledge of applicable procurement prescripts. Knowledge of B-BBEE requirements. Knowledge of asset management. Knowledge of demand, acquisition, logistics, contract and disposal management. Strong ethical judgement. Strong procurement planning skills. Strong stakeholder coordination skills. Strong report writing skills. Strong financial control skills. Strong people management skills."
+   "Grade 12 or NC(V) Level 4."
   ],
+  "A recognised three-year National Diploma or Bachelor's degree (NQF Level 6) in Supply Chain Management, Logistics, Finance or another relevant qualification.": "At least 5 years' relevant supply chain management experience.",
+  "Of which at least 3 years must have been at supervisory level.": "A valid driver's license.",
   "documents": [
    "Z83 form",
    "CV"
   ],
-  "about_employer": "The Department of Higher Education and Training is based in Central Office. It is looking for a permanent Assistant Director: Supply Chain Management.",
+  "about_employer": "The Department of Higher Education and Training is based in Central Office, North West.",
   "mistakes": [
-   "Not quoting the reference number. Quote TLT/21/11/2026 in the subject line.",
-   "Sending a CV without a detailed CV. Attach a comprehensive, updated CV.",
-   "Not using the new Z83 form. Use the 2021 version of the Z83 form."
-  ]
+   "Mentioning computer skills. Remove computer skills from requirements."
+  ],
+  "Mentioning knowledge of the Public Finance Management Act. Remove this from requirements.": "Mentioning knowledge of Treasury Regulations. Remove this from requirements."
  }
 }

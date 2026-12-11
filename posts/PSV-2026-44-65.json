@@ -4,9 +4,46 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Employment and Labour is hiring a Medical Claims Processor in Pretoria. The role involves processing and assessing medical claims for the Compensation Fund.",
+  "read_first": "You must have a Grade 12 Certificate. Applications must be submitted by 21 December 2026 at 16:00 or 23:59. Use the new Z83 form and attach it with your CV.",
+  "duties": [
+   "Verify medical documents.",
+   "Analyse medical documents.",
+   "Assess medical documents.",
+   "Capture refund invoices.",
+   "Administer financial activities.",
+   "Process medical payments.",
+   "Reject medical payments.",
+   "Manage financial activities.",
+   "Communicate with medical service providers."
+  ],
+  "requirements": [
+   "A Grade 12 Certificate.",
+   "No Experience.",
+   "Knowledge of Compensation Fund objectives and business functions.",
+   "Knowledge of Biology and medical anatomy.",
+   "Knowledge of Customer service (Batho Pele Principles).",
+   "Knowledge of Operations systems.",
+   "Knowledge of Risk awareness.",
+   "Knowledge of COIDA medical tariffs.",
+   "Knowledge of Basic Conditions of Employment Act (BCEA).",
+   "Knowledge of Legislative Requirements COIDA.",
+   "Knowledge of Public Service Act.",
+   "Knowledge of PFMA and National Treasury Regulations."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Employment and Labour is hiring for the Compensation Fund in Pretoria.",
+  "mistakes": [
+   "Mentioning priority groups in the application. Do not mention persons with disability, Indians or Whites. Sending an application after the closing date. Apply by 21 December 2026 at 16:00 or 23:59. Not using the Z83 form. Use the new Z83 form and attach it with your CV."
+  ]
+ },
+ "draft": null
 }

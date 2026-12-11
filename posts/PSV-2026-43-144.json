@@ -3,27 +3,52 @@
  "hash": "43f010adf553b930",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Preference may be given to candidates who meet Employment Equity goals."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Office of the Chief Justice is hiring a Data Capturer in Mpumalanga Division of The High Court Mbombela. The role involves capturing and managing data for court records and proceedings.",
-  "read_first": "Applicants must have a Grade twelve certificate or equivalent qualification at NQF level four. No experience is required. A valid driver’s licence is an added advantage.",
+  "read_first": "You must have a Grade twelve certificate or equivalent qualification at NQF level four. No experience is required. Preference may be given to candidates who meet Employment Equity goals.",
   "duties": [
-   "Capture data from records into required formats. Verify and correct data errors. Review and validate all data. Submit data and make backups. Update registers and statistics. Keep and maintain records. Conduct pre-recording of court proceedings. Report faults and log queries. Capture court rolls and schedule cases. Record court proceedings. Add party details and annotations. Transfer court recordings to the server. Provide administrative services. Save and scan court documents. Report IT problems to supervisor. Ensure case records are safe. Sort and distribute incoming data. Quality control data."
+   "Capture data from records into required formats",
+   "Verify and check for missing data and errors",
+   "Review and validate all data from records",
+   "Submit data and make regular backups",
+   "Update registers and statistics",
+   "Keep and maintain records and files",
+   "Conduct pre-recording and record court proceedings",
+   "Report faults and log queries to helpdesk",
+   "Capture court roll from court list/books",
+   "Record court proceedings as per court appearance"
   ],
   "requirements": [
-   "A Grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA. Qualification (NQF 6) in the relevant field will be an added advantage. A valid driver’s licence will serve as an added advantage. Knowledge of clerical duties. Practices as well as the ability to capture data. Operate computer and collecting statistics. MS office package with experience in Word processing. Outlook. Power Point and Excel. Office administration. Knowledge and understanding of the legislative framework governing public service. Clerical duties. Knowledge and understanding of the legal framework governing the public service. Working procedures in terms of the working environment. Knowledge on HAST program and records management and Batho Pele principles. Skilled in communication, problem solving, public relations, monitoring and analytical, computer literacy (MS Teams), planning and organising, report writing and typing."
+   "A Grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA",
+   "No experience required",
+   "Qualification (NQF 6) in the relevant field will be an added advantage",
+   "A valid driver’s licence will serve as an added advantage",
+   "Knowledge of clerical duties",
+   "Practices as well as the ability to capture data",
+   "Operate computer and collecting statistics",
+   "MS office package with experience in Word processing",
+   "Outlook",
+   "Power Point and Excel",
+   "Office administration",
+   "Knowledge and understanding of the legislative framework governing public service"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Office of the Chief Justice is based in Mpumalanga Division of The High Court Mbombela. It offers a permanent position paying R201,093 to R236,877 a year.",
+  "about_employer": "The Office of the Chief Justice is part of the South African judiciary and is responsible for managing court operations and administrative functions.",
   "mistakes": [
-   "Not including the reference number 2026/192/OCJ. Include it in the email subject line.",
-   "Not using the new Z83 form. Use the new Z83 form when submitting the application.",
-   "Not quoting the reference number in the email. Quote the reference number in the email message."
+   "Not including the reference number 2026/192/OCJ in the application. Include it in the email subject or message.",
+   "Sending an application without the Z83 form. Attach the form with your application.",
+   "Not quoting the reference number in the email. Make sure to include it when applying."
   ]
  }
 }

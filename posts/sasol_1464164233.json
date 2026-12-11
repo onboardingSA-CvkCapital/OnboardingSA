@@ -3,11 +3,36 @@
  "hash": "1a4d43da5617ac19",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "ECSA is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "Sasol is looking for a Technician Instrument & Control in Secunda, Mpumalanga. The role involves maintaining and improving control systems to help machines operate efficiently.",
+  "read_first": "Applicants must have Matric/N3 with Mathematics, English and Physical Science. A University National Diploma or BEng Tech or B-Tech (Instrumentation) is required.",
+  "duties": [
+   "Maintain and troubleshoot instruments and control systems.",
+   "Solve technical problems with project teams.",
+   "Upgrade instruments and install new control systems.",
+   "Review existing engineering criteria for changes.",
+   "Give technical advice on installing or improving instruments.",
+   "Adjust control systems and test their performance.",
+   "Use DCS techniques to improve system performance.",
+   "Analyse failures and find their causes.",
+   "Suggest ways to prevent future failures.",
+   "Use predictive methods to find and reduce risks."
+  ],
+  "requirements": [
+   "Matric/N3 with Mathematics, English and Physical Science",
+   "University National Diploma or BEng Tech or B-Tech (Instrumentation)"
+  ],
+  "documents": [],
+  "about_employer": "Sasol is a major employer in the energy and chemical industries.",
+  "mistakes": [
+   "Not including the required qualifications in the application. List your qualifications clearly.",
+   "Missing the N3 or Matric details. Make sure to state your education level accurately."
+  ]
+ },
+ "draft": null
 }

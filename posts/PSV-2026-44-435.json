@@ -3,27 +3,44 @@
  "hash": "c7f0dac14308e552",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is looking for an IT Specialist: IT & Library Services. The post is based at Madzivhandila College in Limpopo and is permanent.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not quoting the reference number LDARD 59/12/2026. Quote the reference number on the application. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV. Sending an application without a detailed CV. Attach a detailed CV with your application."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an IT Specialist: IT & Library Services. The post is based in Madzivhandila College and involves providing IT and library services.",
   "read_first": "Applicants must have Grade 12 and an undergraduate qualification in Information Technology at NQF level 6. They must have 2-3 years’ experience in an IT environment.",
   "duties": [
-   "Teach practical and theoretical classes to students and others in agriculture. Provide IT technical support. Provide library services. Supervise subordinates and use resources as per directives and legislation."
+   "Teach practical and theoretical classes to students and other people in agriculture.",
+   "Provide IT technical support.",
+   "Provide library services.",
+   "Supervise staff and use resources as per rules and laws."
   ],
   "requirements": [
-   "Grade 12. Undergraduate qualification in Information Technology at NQF level 6. 2-3 years’ experience in IT environment. Basic knowledge of IT duties and data capture. Operate computer and collect statistics. Basic knowledge of public service legislation. Basic knowledge of work procedures in the workplace. Job knowledge. Knowledge of policies governing students. Knowledge of Act on Higher Education. Computer skills. Communication skills. Planning and organization. Interpersonal relations skills. Flexibility. Good verbal and written skills. Teamwork. Problem-solving skills. Customer service skills. Knowledge of PFMA. Knowledge of Batho Pele Principles"
+   "Grade 12.",
+   "Undergraduate qualification in Information Technology at NQF level 6. 2-3 years’ experience in IT environment.",
+   "Basic knowledge of IT duties and data capture.",
+   "Operate computer and collect statistics.",
+   "Basic knowledge of public service legislation.",
+   "Basic knowledge of work procedures in the workplace.",
+   "Job knowledge.",
+   "Knowledge of policies for students.",
+   "Knowledge of Act on Higher Education.",
+   "Computer skills.",
+   "Communication skills.",
+   "Planning and organization."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Limpopo and provides IT and library services at Madzivhandila College.",
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Madzivhandila College and provides IT and library services.",
   "mistakes": [
-   "Not quoting the reference number LDARD 59/12/2026. Quote the reference number on the application.",
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-   "Sending an application without a detailed CV. Attach a detailed CV with your application."
+   "Not quoting the reference number LDARD 59/12/2026. Quote the reference number on the application. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV. Sending an application without a detailed CV. Attach a detailed CV with your application."
   ]
  }
 }

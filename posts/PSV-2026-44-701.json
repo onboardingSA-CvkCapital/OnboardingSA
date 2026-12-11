@@ -3,27 +3,56 @@
  "hash": "7dd2045b056f95b8",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring for an Internal Auditor: Risk Based & Fraud Auditing internship. The post is based in Polokwane. The role involves providing internal audit services to Limpopo Provincial Departments.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 6 qualification in Internal Auditing or related field. They must have 2 years of experience in auditing. A valid driver’s license is required unless the applicant has a disability.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Proof of disability if you do not have a valid driver’s license.",
+  "not supported by the advert: Sound knowledge of relevant prescripts.",
+  "not supported by the advert: Understanding of the legislative framework governing the Public Service such as: PFMA, Treasury Regulations, King Report, Public Service Act, Audit Management System, Professional Standards.",
+  "not supported by the advert: Communication skills.",
+  "not supported by the advert: Report Writing skills.",
+  "not supported by the advert: Presentation skills.",
+  "not supported by the advert: Problem solving skills.",
+  "not supported by the advert: Time Management.",
+  "not supported by the advert: Analytical skills."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Provincial Treasury (Limpopo) is hiring for an Internal Auditor: Risk Based & Fraud Auditing internship. The position is based in Polokwane, Limpopo. The intern will provide internal audit services to Limpopo Provincial Departments.",
+  "read_first": "Applicants must have a National Senior Certificate and an NQF level 6 qualification in Internal Auditing or related field. They must have 2 years of experience in Internal/External Auditing or related field. A valid driver’s license is required unless you have a disability.",
   "duties": [
-   "Provide internal audit services to Limpopo Provincial Departments. Provide inputs to the draft annual plans. Prepare the planning and implementation of individual projects. Execute approved audit projects. Prepare exception reports for individual projects. Manage leave, performance appraisals and project hours."
+   "Provide internal audit services to Limpopo Provincial Departments.",
+   "Provide inputs to the draft annual plans.",
+   "Support and prepare the planning and implementation of individual projects.",
+   "Execute approved audit projects.",
+   "Prepare outcome reports for individual projects.",
+   "Manage leave, performance appraisals and project hours."
   ],
   "requirements": [
-   "A National Senior Certificate. An NQF level 6 qualification in Internal Auditing or related field as recognized by SAQA. 2 years functional experience in Internal/External Auditing or related field. Valid vehicle driver’s license. Sound knowledge of relevant prescripts. Understanding of the legislative framework governing the Public Service. Communication skills. Report Writing skills. Presentation skills. Problem solving skills. Time Management. Analytical skills. Interviewing skills. Leadership skills. Project Management. Conflict management skills. Interpersonal skills. Computer skills. Auditing skills. Goals. Change/Diversity Management"
+   "A National Senior Certificate.",
+   "An NQF level 6 qualification in Internal Auditing or related field as recognized by SAQA. 2 years functional experience in Internal/External Auditing or related field.",
+   "Valid vehicle driver’s license.",
+   "Proof of disability if you do not have a valid driver’s license.",
+   "Sound knowledge of relevant prescripts.",
+   "Understanding of the legislative framework governing the Public Service such as: PFMA, Treasury Regulations, King Report, Public Service Act, Audit Management System, Professional Standards.",
+   "Communication skills.",
+   "Report Writing skills.",
+   "Presentation skills.",
+   "Problem solving skills.",
+   "Time Management.",
+   "Analytical skills."
   ],
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is offering internships in Internal Audit Services based in Polokwane.",
+  "about_employer": "The Provincial Treasury (Limpopo) is offering internships in Internal Auditor: Risk Based & Fraud Auditing in Shared Internal Audit Services.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Applying after the closing date. Apply before 12 January 2027 at 16:00."
+   "Not quoting the reference numbers. Quote LPT/525 or LPT/526.",
+   "Applying after the closing date. Apply before 12 January 2027 at 16:00.",
+   "Not using the new Z83 form. Use the new Z83 form."
   ]
  }
 }

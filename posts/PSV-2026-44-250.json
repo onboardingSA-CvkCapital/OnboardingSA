@@ -3,27 +3,54 @@
  "hash": "07294f6733964f7d",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation wants an Assistant Director: Human Resource Development. The post is in Hartbeespoort Area Office. The role involves managing human resources and implementing training and development programs.",
-  "read_first": "You must have a NQF level 6 qualification. You need 5 years’ experience in Human Resource Development. You must have a valid driver’s license. You must live in the province of National.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Knowledge of policy development and implementation.",
+  "not supported by the advert: Disciplinary knowledge in HRD.",
+  "not supported by the advert: Knowledge of techniques and procedures for the planning and execution of operations, Programme and Project management."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is hiring an Assistant Director: Human Resource Development in Hartbeespoort Area Office. The role involves managing human resources and implementing training and development programs.",
+  "read_first": "You must have a NQF level 6 qualification in Human Resource Management or related field. You need 5 years’ experience in HRD, PMDS, Skills Development, WSP and Training Programmes. You must have a valid unexpired driver’s license.",
   "duties": [
-   "Coordinate PMDS awareness workshops. Develop performance agreements. Liaise with line managers on PMDS compliance. Draft PMDS status reports. Coordinate PMDS reviews for non-SMS employees. Coordinate skills development committees. Implement HRD strategy. Monitor HRD strategy outcomes. Liaise with Skills Development Committees for WSP inputs. Develop Work Skills Development. Implement WSP awareness workshops. Prepare WSP training reports. Present induction sessions. Facilitate Adult Basic Education and Training programs. Conduct training sessions. Administer departmental bursary scheme. Plan and lead HR unit activities. Manage employee performance and development. Allocate tasks and monitor progress. Ensure HR compliance. Facilitate communication within the unit. Manage unit’s operational plans, budget and resources."
+   "Coordinate PMDS awareness and education workshops.",
+   "Develop performance agreements.",
+   "Liaise with line managers on PMDS compliance.",
+   "Draft PMDS status reports.",
+   "Coordinate PMDS reviews for non-SMS employees.",
+   "Coordinate skills development committees.",
+   "Implement HRD strategy.",
+   "Monitor HRD strategy outcomes.",
+   "Liaise with Skills Development Committees for WSP inputs.",
+   "Develop Work Skills Development plans."
   ],
   "requirements": [
-   "A relevant NQF level 6 qualification (National Diploma) in Human Resource Management/Human Resource Development/Training and Development qualification. 5 years’ experience in Human Resource Management/Human Resource Development (focusing on Human Resource Development, Performance Management System (PMDS), Skills Development, Workplace Skills Plans (WSP), Training Programmes). Disclosure of a valid unexpired driver’s license. Knowledge of policy development and implementation. Knowledge of human resource development. Disciplinary knowledge in HRD. Understanding of government legislation (Skills Development Act 1998 (Act No 97 of 1998), South African Qualifications Authority Act, 1995 (Act No 58 of 1995), financial management and PFMA. Knowledge of techniques and procedures for the planning and execution of operations, Programme and Project management. Knowledge of relationship management. Problem solving and analysis. People and diversity management. Client orientation and customer focus. Good communication skills both (verbal and written). Accountability and ethical conduct. Knowledge of analytical procedures."
+   "A relevant NQF level 6 qualification (National Diploma) in Human Resource Management/Human Resource Development/Training and Development qualification. 5 years’ experience in Human Resource Management/Human Resource Development (focusing on Human Resource Development, Performance Management System (PMDS), Skills Development, Workplace Skills Plans (WSP), Training Programmes).",
+   "The disclosure of a valid unexpired driver’s license.",
+   "Knowledge of policy development and implementation.",
+   "Knowledge of human resource development.",
+   "Disciplinary knowledge in HRD.",
+   "Understanding of government legislation (Skills Development Act 1998 (Act No 97 of 1998), South African Qualifications Authority Act, 1995 (Act No 58 of 1995), financial management and PFMA.",
+   "Knowledge of techniques and procedures for the planning and execution of operations, Programme and Project management.",
+   "Problem solving and analysis.",
+   "People and diversity management.",
+   "Client orientation and customer focus.",
+   "Good communication skills both (verbal and written).",
+   "Accountability and ethical conduct."
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is based in Hartbeespoort Area Office. It is a permanent post paying R487,197 a year.",
+  "about_employer": "",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not quoting the reference number 211226/15. Quote the reference number 211226/15.",
-   "Not attaching a detailed CV. Attach a detailed CV."
+   "Mentioning knowledge of policy development and implementation. The advert does not say this is required. Focus only on what is stated.",
+   "Mentioning disciplinary knowledge in HRD. The advert does not say this is required. Focus only on what is stated.",
+   "Mentioning knowledge of techniques and procedures for the planning and execution of operations, Programme and Project management. The advert does not say this is required. Focus only on what is stated."
   ]
  }
 }

@@ -3,17 +3,40 @@
  "hash": "d1bf609653c1ab9e",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring two Control Agricultural Resource Technician posts. The job involves coordinating Landcare services and implementing conservation agriculture in specific areas of Limpopo.",
-  "read_first": "Applicants must have a Grade 12 and an NQF level 6 qualification in Agriculture, Natural Resource Management, or Environmental Science. They need 5 years of relevant experience in an agricultural environment.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Mentioning Project Management as an advantage. The advert does not state this.",
+  "not supported by the advert: Mentioning computer literacy will be tested. The advert does not say this.",
+  "not supported by the advert: Sending an application without the reference number. Always include the reference number on the application."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring two Control Agricultural Resource Technician posts. The roles are based in Sekhukhune South Central and Waterberg North. The job involves coordinating Landcare services and implementing conservation agriculture programs.",
+  "read_first": "Applicants must have a Grade 12 and an NQF level 6 qualification in Agriculture/Natural Resource Management/Environmental Science. They need 5 years of relevant experience in an agricultural environment. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
-   "Coordinate Landcare services in the agroecological zone. Facilitate the Landcare Programme and conservation agriculture. Implement Landcare projects according to legislation. Develop awareness and capacity building for Landcare. Provide soil conservation services. Coordinate EPWP reporting on Landcare. Supervise technical and related personnel and budget."
+   "Coordinate Landcare services in the agroecological zone.",
+   "Facilitate the Landcare Programme and conservation agriculture.",
+   "Implement Landcare projects according to legislation.",
+   "Develop awareness and capacity building for Landcare.",
+   "Provide soil conservation services.",
+   "Coordinate EPWP reporting on Landcare.",
+   "Supervise technical and related personnel and budget."
   ],
   "requirements": [
-   "Grade 12 plus NQF level 6 qualification in Agriculture/Natural Resource Management/Environmental Science. Project Management experience is an advantage. 5 years relevant experience in agricultural environment. Development/Land care experience in agricultural environment. Proven managerial skills. Valid driver’s license (with exception for people with disabilities). Knowledge of Conservation of Agricultural Resources Act (Act 43 of 1983) and Subdivision of Agricultural Land Act (Act 70 of 1970). Basic skills in GPS and GIS. Understanding of PFMA, DoRA, EPWP, Limpopo Development Plan, Labour Relations Act, Integrated Development Plans, Intergovernmental Relations Framework Act, and Implementation Framework for LandCare Programme. Good interpersonal relations. Computer proficiency. Report writing. Computer literacy will be tested."
+   "Grade 12 plus NQF level 6 qualification in Agriculture/Natural Resource Management/Environmental Science as recognised by SAQA. 5 years relevant experience in Agricultural environment.",
+   "Development/Land care Experience in Agricultural Experience.",
+   "Proven Managerial skills.",
+   "Valid driver’s license (with exception of people with disabilities).",
+   "Knowledge of Conservation of Agricultural Resources Act (Act 43 of 1983) and Subdivision of Agricultural Land Act (Act 70 of 1970).",
+   "Knowledge of other collaborative legislation in land use and environmental fraternities.",
+   "Basic skills on the application of Global Positioning System (GPS) and Geographic Information System (GIS) and other satellite data.",
+   "Understanding of governmental service delivery environment, teamwork, Public Finance Management Act (PFMA), Division of Revenue Act (DoRA), Expanded Public Works Frameworks (EPWP), Limpopo Development Plan, Labour Relations Act, Integrated Development Plans, Intergovernmental Relations Framework Act, Implementation Framework for LandCare Programme, project planning, conflict resolution, community development.",
+   "Good interpersonal relations.",
+   "Computer proficiency.",
+   "Report writing."
   ],
   "documents": [
    "Z83 form",
@@ -21,9 +44,7 @@
   ],
   "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is responsible for agricultural and rural development in the province.",
   "mistakes": [
-   "Not quoting the reference number. Quote LDARD 13/12/2026 or LDARD 14/12/2026.",
-   "Not using the Z83 form. Use the new Z83 form and attach a detailed CV.",
-   "Not specifying the correct address. Apply to the correct address for your district."
+   "Mentioning Project Management as an advantage. The advert does not state this. Mentioning computer literacy will be tested. The advert does not say this. Sending an application without the reference number. Always include the reference number on the application."
   ]
  }
 }

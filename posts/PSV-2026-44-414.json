@@ -3,27 +3,46 @@
  "hash": "8f0164e578a85f63",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not quoting the reference number LDARD 7/12/2026. Quote the reference number on the application.",
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
+  "not supported by the advert: Not including the PERSAL Training Certificate. Include the PERSAL Training Certificate in your application."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is looking for a Deputy Director: Human Resource Planning & Information. The role is based in Polokwane and is a permanent position.",
-  "read_first": "Applicants must have a Grade 12 and a NQF level 6 qualification in Human Resource Management, Public Management or equivalent. They must have 3-5 years of relevant experience in a junior management position.",
+  "read_first": "Applicants must have a Grade 12 and a NQF level 6 qualification in Human Resource Management, Public Management or equivalent. They must have 3-5 years of relevant experience in junior management. A valid driver’s licence is required, except for people with disabilities. They must use the new Z83 form and quote the reference number LDARD 7/12/2026.",
   "duties": [
-   "Coordinate the development and review of Human Resource Plan. Coordinate the conducting of Human Resource Assessment. Coordinate the development and implementation of Employment Equity Plan. Coordinate employee satisfaction survey and exit interviews. Supervise subordinates. Utilise resources in accordance with relevant directives and Legislation."
+   "Coordinate the development and review of Human Resource Plan."
   ],
+  "Coordinate the conducting of Human Resource Assessment.": "Coordinate the development and implementation of Employment Equity Plan.",
+  "Coordinate employee satisfaction survey and exit interviews.": "Supervise subordinates and utilise resources in accordance with relevant directives and Legislation.",
   "requirements": [
-   "Grade 12 plus an appropriate (NQF level 6) qualification in Human Resource Management, Public Management or equivalent qualification as recognised by SAQA. At least 3-5 years relevant experience in junior management position. PERSAL Training Certificate. A valid driver’s licence (with the exception of people with disabilities). Sound and in-depth knowledge of relevant prescripts and understanding of the legislative framework governing the Public Service i.e Public Service Act, Public Service Regulations, Labour Relations Act, Public Finance Management Act. Computer Literacy. Presentation Skills. Report Writing Skills. Communication Skills. Problem Solving Skills. Negotiation Skills. Creativity and Innovation. Time Management. Computer Skills. Interpersonal skills. Teamwork skills. Attention to details. Enthusiasm and personal drive. Initiative. Management and organizational skills. Willingness to learn. Leadership Skills"
+   "Grade 12 plus an appropriate (NQF level 6) qualification in Human Resource Management, Public Management or equivalent qualification as recognised by SAQA."
   ],
+  "At least 3-5 years relevant experience in junior management position.": "PERSAL Training Certificate.",
+  "A valid driver’s licence (with the exception of people with disabilities).": "Sound and in-depth knowledge of relevant prescripts and understanding of the legislative framework governing the Public Service i.e Public Service Act, Public Service Regulations, Labour Relations Act, Public Finance Management Act",
+  "Computer Literacy": "Presentation Skills",
+  "Report Writing Skills": "Communication Skills",
+  "Problem Solving Skills": "Negotiation Skills",
+  "Creativity and Innovation": "Time Management",
+  "Computer Skills": "Interpersonal skills",
+  "Teamwork skills": "Attention to details",
+  "Enthusiasm and personal drive": "Initiative",
+  "Management and organizational skills": "Willingness to learn",
+  "Leadership Skills": "",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Polokwane.",
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Polokwane and operates in the Limpopo province.",
   "mistakes": [
-   "Not quoting the reference number LDARD 7/12/2026. Quote the reference number on the application.",
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-   "Not including the PERSAL Training Certificate. Include the PERSAL Training Certificate in your application."
-  ]
+   "Not quoting the reference number LDARD 7/12/2026. Quote the reference number on the application."
+  ],
+  "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.": "Not including the PERSAL Training Certificate. Include the PERSAL Training Certificate in your application."
  }
 }

@@ -3,27 +3,47 @@
  "hash": "3ff6539c714ddf6d",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring a Deputy Director for Mopani SCM Services. The role is based in Mopani SCM Services and involves supporting supply chain management activities.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Supply Chain Management or related field. They must have 5 years’ experience, including 3 years at junior managerial level. A valid driver’s license is required.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Applying after 12 January 2027 will result in disqualification.",
+  "not supported by the advert: Submitting the application without the Z83 form will result in disqualification."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Provincial Treasury (Limpopo) is hiring a Deputy Director for Mopani SCM Services. The role involves supporting supply chain management activities for government and external stakeholders.",
+  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Supply Chain Management or related field. They must have 5 years’ experience, including 3 years at junior managerial level. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
-   "Support government and external stakeholders with supply chain management. Provide training for suppliers. Assist districts-based organs of state. Help implement a central supplier database. Manage HR resources in the sub-directorate. Handle risk management for sub-directorate activities."
+   "Provide support to government and external stakeholders in supply chain management.",
+   "Build capacity for suppliers in supply chain management.",
+   "Support districts-based organs of state.",
+   "Implement the central supplier database.",
+   "Manage resources and HRM in the sub-directorate.",
+   "Manage risks for sub-directorate activities."
   ],
   "requirements": [
-   "National Senior Certificate. NQF level 7 qualification in Supply Chain Management/Financial Management or related field as recognized by SAQA. 5 years’ experience in the field. 3 years’ functional experience at junior managerial level or Assistant Director level in Supply Chain Management. Valid vehicle driver’s license. Knowledge of Public Sector SCM Policies and procedures. Knowledge of Technical/Standards/Procedure. Knowledge of Finance. Planning & organising skills. Computer skills (Microsoft Word, Advanced Excel and PowerPoint). Knowledge of needs and priorities of the department. Legal background. Ability to interpret and apply policy. Analytical and communication skills. Adaptability during changes to meet the goals. Financial Management skills. Policy formulation skills. Leadership skills. Research skills. Strategic Management skills."
+   "National Senior Certificate.",
+   "NQF level 7 qualification in Supply Chain Management/Financial Management or related field as recognized by SAQA. 5 years’ experience in the field. 3 years’ functional experience at junior managerial level or Assistant Director level in Supply Chain Management.",
+   "Valid vehicle driver’s license (with exception for persons with disabilities).",
+   "Knowledge of Public Sector SCM Policies and procedures.",
+   "Technical/Standards/Procedure.",
+   "Finance.",
+   "Planning & organising.",
+   "Computer (Microsoft Word, Advanced Excel and PowerPoint).",
+   "Needs and priorities of the department.",
+   "Legal background.",
+   "Ability to interpret and apply policy.",
+   "Analytical and communication skills."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is hiring for a permanent position in Mopani SCM Services.",
+  "about_employer": "The Provincial Treasury (Limpopo) is a government department responsible for managing financial and administrative functions in the province.",
   "mistakes": [
-   "Not quoting the reference number LPT/366. Include the reference number in your application.",
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
+   "Applying after 12 January 2027 will result in disqualification. Use the reference number LPT/366 when applying. Submitting the application without the Z83 form will result in disqualification."
   ]
  }
 }

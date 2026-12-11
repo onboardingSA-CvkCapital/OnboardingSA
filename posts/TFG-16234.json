@@ -3,10 +3,41 @@
  "hash": "f8e39955a2682685",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "TFG is hiring a Field Visual Merchandise Manager in Gauteng. The role involves training and developing store employees to meet visual standards.",
+  "read_first": "Applicants must have a Higher Certificate or Diploma in Fashion, Marketing, Retail Management, or Business. This is an advantage, not a requirement.",
+  "duties": [
+   "Train store employees.",
+   "Develop visual standards.",
+   "Work with others to achieve goals.",
+   "Communicate clearly.",
+   "Set goals and take action.",
+   "Hold others accountable.",
+   "Simplify complex information.",
+   "Understand organisational dynamics.",
+   "Develop plans aligned with goals."
+  ],
+  "requirements": [
+   "Knowledge of Branding and Positioning.",
+   "Knowledge of Content Marketing.",
+   "Knowledge of Integrated Marketing Communications.",
+   "Knowledge of Marketing Metrics.",
+   "Knowledge of Media and Public Relations.",
+   "Knowledge of Digital Advertising.",
+   "Knowledge of Digital Analytics.",
+   "Knowledge of Digital Ecosystem Management.",
+   "Knowledge of Marketing Digital Literacy."
+  ],
+  "documents": [],
+  "about_employer": "TFG is hiring for a Field Visual Merchandise Manager role in Gauteng.",
+  "mistakes": [
+   "Mentioning skills not listed in the requirements. Only include skills from the advert. Applying without a Higher Certificate or Diploma. This is an advantage, not a requirement."
+  ]
+ },
+ "draft": null
 }

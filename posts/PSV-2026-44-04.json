@@ -3,27 +3,59 @@
  "hash": "2c49a9d51ddc9192",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture is hiring a Personal Assistant for an internship in Pretoria. The role involves supporting the Manager in International Relations and Trade.",
-  "read_first": "Applicants must have a National Diploma in Secretarial/Office Administration/Management (NQF6). They need at least 3 years’ experience in supporting senior management.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not including the reference number 3/3/1/110/2026. Include it in your application.",
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified.",
+  "not supported by the advert: Not quoting the closing date 21 December 2026 at 16:00. Mention the closing date in your application."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture is hiring a Personal Assistant in International Relations and Trade. The position is based in Pretoria, Gauteng. The role involves providing secretarial and administrative support to a senior manager.",
+  "read_first": "Applicants must have a National Diploma in Secretarial/Office Administration/Management (NQF6). They must have at least 3 years’ experience in supporting senior management. They must be able to work extended hours.",
   "duties": [
-   "Provide secretarial and receptionist support to the Manager. Receive and forward telephone calls. Perform advanced typing work. Operate office equipment. Record the Manager's engagements. Decide whether to accept or refer meeting requests. Coordinate with the Manager on engagements. Compile schedules for appointments. Render administrative support. Ensure information flows effectively. Keep documentation secure. Compile reports like progress and monthly reports. Scrutinise routine submissions and make notes. Respond to internal and external enquiries. Draft documents as needed. File documents for the Manager. Collect and analyse information. Clarify instructions for the Manager. Coordinate travel arrangements. Prioritise tasks in the Manager's office. Manage the leave register and telephone accounts. Handle procurement of stationery and refreshments. Obtain necessary signatures on documents. Support the Manager with meetings. Prepare briefing notes for the Manager. Coordinate logistical arrangements for meetings. Support the Manager with budget administration. Collect documents for the Manager's budget. Assist with funding requirements for MTEF submissions. Keep records of expenditure. Monitor spending and alert the Manager. Check BAS reports for correct allocation. Identify fund transfers and compile memos. Compare MTEF allocation with the requested budget. Study relevant policies and ensure proper application. Stay updated on applicable procedures."
+   "Provide secretarial and receptionist support to the manager."
   ],
+  "Receive and forward telephone calls appropriately while finalising some enquiries.": "Perform advanced typing work.",
+  "Ensure office equipment like fax machines and photocopiers are working properly.": "Record the manager's engagements.",
+  "Decide whether to accept, decline or refer meeting requests based on urgency and importance.": "Coordinate with the manager on engagements and provide advice.",
+  "Compile realistic appointment schedules.": "Render administrative support services.",
+  "Ensure information and documents flow effectively between the manager's office and others.": "Keep all documentation secure in line with legislation and policies.",
+  "Compile reports such as progress, monthly and management reports.": "Scrutinise routine submissions and make notes or recommendations for the manager.",
+  "Respond to enquiries from internal and external stakeholders.": "Draft documents as required.",
+  "File documents for the manager and the unit.": "Collect and analyse information requested by the manager.",
+  "Clarify instructions and notes on behalf of the manager.": "Coordinate travel arrangements.",
+  "Prioritise issues in the manager's office.": "Manage the leave register and telephone accounts for the unit.",
+  "Procure standard items like stationery and refreshments for the manager and unit.": "Obtain necessary signatures on documents like procurement advice and salary reports.",
+  "Support the manager with meetings.": "Scrutinise documents to determine actions or information needed for meetings.",
+  "Collect and compile documents for the manager to inform them of contents.": "Record minutes and decisions, communicate to relevant people and follow up on progress.",
+  "Prepare briefing notes for the manager as required.": "Coordinate logistical arrangements for meetings.",
+  "Support the manager with their budget administration.": "Collect and coordinate documents related to the manager's budget.",
+  "Assist the manager in determining funding requirements for MTEF submissions.": "Keep records of expenditure, monitor spending and alert the manager of over- or under-spending.",
+  "Check and correlate BAS reports to ensure correct expenditure allocation.": "Identify the need to move funds between items, consult the manager and compile draft memos.",
+  "Compare MTEF allocation with requested budget and inform the manager of changes.": "Study relevant public service and departmental documents to ensure proper application.",
+  "Stay updated on prescripts, policies and procedures to support the manager effectively.": "Stay informed about procedures and processes in the manager's office.",
   "requirements": [
-   "National Diploma in Secretarial/Office Administration/Management (NQF6). At least 3 years’ experience in supporting senior management. Knowledge on relevant legislation/policies/prescripts and procedures. Telephone etiquette. Basic knowledge on financial administration. Sound organisational skills. Computer literacy (MS Office). Good interpersonal relations. High level of reliability. Written communication, Language skills. Ability to communicate with people at different levels and backgrounds. Ability to act with tact and discretion. Good grooming and presentation. Self-management and motivation. Extended working hours."
+   "National Diploma in Secretarial/Office Administration/Management (NQF6)."
   ],
+  "At least 3 years’ experience in supporting senior management.": "Knowledge of relevant legislation, policies, prescripts and procedures.",
+  "Telephone etiquette.": "Basic knowledge of financial administration.",
+  "Sound organisational skills.": "Computer literacy (MS Office).",
+  "Good interpersonal relations.": "High level of reliability.",
+  "Written communication and language skills.": "Ability to communicate with people at different levels and backgrounds.",
+  "Ability to act with tact and discretion.": "Good grooming and presentation.",
+  "Self-management and motivation.": "Ability to work extended hours.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture is based in Pretoria and offers an internship for a Personal Assistant in International Relations and Trade.",
+  "about_employer": "The Department of Agriculture is based in Pretoria, Gauteng.",
   "mistakes": [
-   "Not including the reference number 3/3/1/110/2026. Include it in the application.",
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not quoting the closing date 21 December 2026 at 16:00. Mention the closing date in the application."
-  ]
+   "Not including the reference number 3/3/1/110/2026. Include it in your application."
+  ],
+  "Not using the new Z83 form. Use the new Z83 form as specified.": "Not quoting the closing date 21 December 2026 at 16:00. Mention the closing date in your application."
  }
 }

@@ -3,17 +3,37 @@
  "hash": "06fbe5293f3ca90e",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Deputy Director: Special Programmes and Diversity Management in Polokwane. The role involves managing human rights and diversity programmes.",
-  "read_first": "Applicants must have Matric plus an undergraduate qualification in Social Sciences/Public Administration or related. They must have at least 5 years’ experience, with 3 years at Assistant Director level. A valid driver’s license is required.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Deputy Director: Special Programmes and Diversity Management in Polokwane. The role involves managing and promoting human dignity and human rights.",
+  "read_first": "Applicants must have a Matric plus an undergraduate qualification (NQF Level 6) in Social Sciences/Public Administration or related. They must have at least 5 years’ experience, including 3 years at Assistant Director/Junior Management level. A valid driver’s license is required.",
   "duties": [
-   "Manage human rights and dignity for women, youth, children, older persons and people with disabilities. Promote Special Programmes policies and strategies. Support municipalities and departments during events. Represent youth, women and people with disabilities."
+   "Manage human dignity and human rights.",
+   "Promote integration of Special Programmes policies.",
+   "Support municipalities and departments during events.",
+   "Provide representation for youth, women and people with disabilities.",
+   "Manage implementation of service programmes."
   ],
   "requirements": [
-   "Matric plus an undergraduate qualification (NQF Level 6) in Social Sciences/Public Administration or related as recognized by SAQA. At least 5 years’ experience, with 3 years at Assistant Director/Junior Management level. Valid driver’s license. Sound knowledge of relevant prescripts. Application of the legislative framework governing the public service. Public Service Regulation. Public Service Act. National Youth Development Agency Act 54 of 2008. Children’s Act 38 of 2005. Beijing Declaration and Platform of Action (1995). Gender Policy Framework for Local Government. Older Person’s Rights Act 13 of 2006. White Paper on the Rights of persons with Disabilities of 09th March 2016. Employment Equity Act 55 of 1998. Negotiation skills. Presentation/Facilitation skills. Report Writing. Time management. Communication. Creative/innovative. Analytical Thinking skills"
+   "Matric plus an undergraduate qualification (NQF Level 6) in Social Sciences/Public Administration or related as recognized by SAQA.",
+   "At least 5 years’ experience within the environment of which 3 years MUST be at Assistant Director/Junior Management level.",
+   "Valid driver’s license.",
+   "Sound and in-depth knowledge of relevant prescripts.",
+   "Application of the legislative framework governing the public service e.g Public Service Regulation.",
+   "Public Service Act.",
+   "National Youth Development Agency Act 54 of 2008.",
+   "Children’s Act 38 of 2005.",
+   "Beijing Declaration and Platform of Action (1995).",
+   "Gender Policy Framework for Local Government.",
+   "Older Person’s Rights Act 13 of 2006.",
+   "White Paper on the Rights of persons with Disabilities of 09th March 2016."
   ],
   "documents": [
    "Z83 form",
@@ -21,9 +41,9 @@
   ],
   "about_employer": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is based in Polokwane.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not quoting the reference number. Quote COGHSTA 58/26."
+   "Mentioning duties not in the advert. Only include duties from the advert.",
+   "Listing requirements not in the advert. Only include requirements from the advert.",
+   "Including competencies not in the advert. Only include competencies from the advert."
   ]
  }
 }

@@ -3,27 +3,46 @@
  "hash": "db263af00b0c816c",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Trade, Industry and Competition is looking for a Director: Strategic Partnership and Customer Care. The post is based in Cape Town Office, Western Cape. The role involves building strategic partnerships and managing customer care for incentive schemes.",
-  "read_first": "Applicants must have a qualification at NQF level 7 in Economics/Commerce or relevant field. They need 5 years’ experience in middle or senior management. Preference is given to African males, African females, White males and persons with disabilities.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Preference is given to African males, African females, White males and persons with disabilities."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Trade, Industry and Competition is looking for a Director: Strategic Partnership and Customer Care. The post is based in Cape Town Office, Western Cape. The role involves building strategic partnerships and managing customer care to support the DTIC’s incentive schemes.",
+  "read_first": "Applicants must have a qualification at NQF level 7 in Economics/Commerce or a relevant field. They must have 5 years’ experience in middle or senior management. Preference is given to African males, African females, White males and persons with disabilities.",
   "duties": [
-   "Establish and manage strategic partnerships with key stakeholders. Create and maintain structured platforms for engagement between the DTIC and other sectors. Develop and execute a stakeholder engagement plan. Coordinate joint programmes to improve industrial competitiveness. Design, implement and oversee a customer care framework. Establish clear service standards and turnaround times. Design, implement and oversee a customer care framework. Establish clear service standards and turnaround times. Direct customer feedback mechanisms. Ensure digital channels are updated with accurate information. Establish proactive account management protocols. Provide technical and advisory support to companies. Support companies to improve productivity and competitiveness. Assist companies with securing finance. Provide financial due diligence guidance. Assist companies with access to markets. Advise companies on governance and compliance. Manage quarterly performance analysis. Provide inputs into research on incentive schemes. Provide guidance on analysis and review of incentive schemes. Manage strategic planning of the unit. Manage financial resources and assets. Manage human resources in the unit. Ensure proper record keeping. Manage the Risk Register for the business unit."
+   "Establish and manage strategic partnerships with key stakeholders.",
+   "Create and maintain structured platforms for engagement between the DTIC, other government tiers, and the private sector.",
+   "Develop and execute a comprehensive stakeholder engagement plan.",
+   "Coordinate joint programmes with relevant bodies.",
+   "Design, implement, and oversee a customer care framework.",
+   "Establish clear service standards and turnaround times for customer queries.",
+   "Design, implement and oversee an end-to-end customer care framework.",
+   "Establish clear service standards and turnaround times for customer queries.",
+   "Direct customer feedback mechanisms to measure satisfaction.",
+   "Ensure digital and online channels are updated with accurate information."
   ],
   "requirements": [
-   "Qualification at NQF level 7 as recognised by the SAQA in Economics/Commerce or relevant qualification. 5 years’ experience at middle/senior managerial level in economic, industrial or trade environment in public/private sector. Computer Literacy (Microsoft Office Package), Project Management. Experience in strategic capability and leadership skills, project management, financial management, change management, people management and empowerment. Communication skills (verbal and written) and competent communicator, presentation skills, planning and organising, analytical and thinking skills, client orientation and customer focus. Business knowledge of the DT,IC and knowledge of international protocols. Knowledge and understanding of Public Service Regulations, Public Service Act, Public Finance Management Act and Treasury Regulations. Knowledge and understanding of key legislation applicable to public entities and the DTIC."
+   "Qualification at NQF level 7 as recognised by the SAQA in Economics/Commerce or relevant qualification. 5 years’ experience at middle/senior managerial level in an economic, industrial or trade environment in the public/private sector.",
+   "Computer Literacy (Microsoft Office Package), Project Management.",
+   "Experience in strategic capability and leadership skills, project management, financial management, change management, people management and empowerment.",
+   "Communication skills (verbal and written) and competent communicator, presentation skills, planning and organising, analytical and thinking skills, client orientation and customer focus.",
+   "Business knowledge of the DTIC and knowledge of international protocols.",
+   "Knowledge and understanding of Public Service Regulations, Public Service Act, Public Finance Management Act and Treasury Regulations.",
+   "Knowledge and understanding of key legislation applicable to public entities and the DTIC."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Trade, Industry and Competition is hiring for a permanent post in Cape Town Office, Western Cape.",
+  "about_employer": "The Department of Trade, Industry and Competition is based in Cape Town Office, Western Cape. It is looking for a permanent Director: Strategic Partnership and Customer Care.",
   "mistakes": [
    "Not including the reference number in the subject line. Add the reference number to the subject line of your email.",
-   "Not using the new Z83 form. Use the new Z83 form and attach it with your application.",
-   "Not quoting the correct reference number. Use IFB-097 as the reference number."
+   "Not using the new Z83 form. Use the new Z83 form and attach it with your application."
   ]
  }
 }

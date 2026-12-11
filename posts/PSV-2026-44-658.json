@@ -3,11 +3,37 @@
  "hash": "c4bfe6ad306509f4",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "ZIP is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Office of the Premier (Limpopo) is hiring an Assistant Director: Public Sector HRD Programmes in Polokwane. The role involves coordinating workplace skills plans and HRD implementation plans for the provincial government.",
+  "read_first": "Applicants must have a National Senior certificate plus an undergraduate qualification in Human Resource Management or related field. They must have 3 years’ experience in HRD at a supervisory level.",
+  "duties": [
+   "Coordinate workplace skills plans.",
+   "Monitor implementation of workplace skills plans.",
+   "Coordinate annual HRD implementation plan.",
+   "Monitor annual HRD implementation plan.",
+   "Coordinate policy guidelines for HRD programmes.",
+   "Monitor policy guidelines for HRD programmes."
+  ],
+  "requirements": [
+   "National Senior certificate.",
+   "Undergraduate qualification in Human Resource Management/Human Resource Development/Public Management/Public Administration.",
+   "Equivalent qualification recognized by SAQA. 3 years’ experience in HRD environment at Supervisory level.",
+   "Valid driver’s license.",
+   "Except for people with disability."
+  ],
+  "documents": [
+   "CV in PDF format",
+   "Z83 application form"
+  ],
+  "about_employer": "The Office of the Premier (Limpopo) is based in Polokwane and is part of the provincial government.",
+  "mistakes": [
+   "Mentioning a disability without stating it. Say nothing about disability unless asked. Submitting documents in formats other than PDF. Only submit CV in PDF format."
+  ]
+ },
+ "draft": null
 }

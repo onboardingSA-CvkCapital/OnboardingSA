@@ -3,10 +3,39 @@
  "hash": "105f3953ff3af093",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Provincial Treasury (Limpopo) is hiring an Administration Clerk: Facilities & Auxiliary Management Services. The post is based in Polokwane and involves clerical support in Records Management & Auxiliary Services.",
+  "read_first": "Applicants must have ABET or Grade 12. No experience is required. Applications must include a Z83 form and a detailed CV.",
+  "duties": [
+   "Provide clerical support to the Auxiliary Services Sub-directorate.",
+   "Record cleaning materials and protective clothing.",
+   "Complete cleaning checklist.",
+   "Record and report all identified maintenance faults or defects.",
+   "Update register for cleaning equipment and materials.",
+   "Ensure equipment is handed over to asset management for auctioning.",
+   "Request payments stub and communicate information to service providers."
+  ],
+  "requirements": [
+   "ABET or Grade 12.",
+   "No experience required.",
+   "Knowledge of administrative support procedures.",
+   "Report writing, communication, language, time management, analytical thinking, organisational and interpersonal skills.",
+   "Accuracy, responsiveness, initiative, professionalism, flexibility and the ability to work under pressure."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and is hiring for a permanent position in Records Management & Auxiliary Services.",
+  "mistakes": [
+   "Using the old Z83 form. Use the new Z83 form instead.",
+   "Not quoting the reference number LPT/121. Include the reference number in your application."
+  ]
+ },
+ "draft": null
 }

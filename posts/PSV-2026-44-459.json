@@ -3,10 +3,43 @@
  "hash": "b939fa5ebfcee3b8",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Laboratory Assistant for a permanent position at Makhado Laboratory. The job involves preparing samples, performing analysis and maintaining laboratory equipment.",
+  "read_first": "Applicants must have Grade 12 with science and maths as recommendation or an equivalent NQF Level 4 qualification. No experience is required. You must quote the reference number LDARD 103/12/2026 on your application.",
+  "duties": [
+   "Prepare samples for chemical residues, pH, EC, mycology tests",
+   "Perform routine analysis under supervision",
+   "Maintain laboratory equipment and perform basic maintenance",
+   "Report faulty equipment to senior staff",
+   "Keep laboratories clean and tidy",
+   "Sterilize and clean glassware and equipment",
+   "Manage animal production stock",
+   "Handle administrative tasks"
+  ],
+  "requirements": [
+   "Grade 12 with science and maths as recommendation or equivalent NQF Level 4 qualification",
+   "No experience required",
+   "Ability to read and write",
+   "Interpersonal skills",
+   "Communication skills",
+   "Time management",
+   "Conflict management",
+   "Ability to analyze data"
+  ],
+  "documents": [
+   "Z83 form",
+   "Detailed CV"
+  ],
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is responsible for agricultural and rural development in the province.",
+  "mistakes": [
+   "Not quoting the reference number LDARD 103/12/2026. Always include the reference number on your application.",
+   "Not using the Z83 form. Use the new Z83 form as specified."
+  ]
+ },
+ "draft": null
 }

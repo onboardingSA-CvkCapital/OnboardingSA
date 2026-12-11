@@ -5,8 +5,11 @@
  "written": "2026-12-11",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": true,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "model error: HTTP Error 500: Internal Server Error"
  ],
- "post": null
+ "post": null,
+ "draft": null
 }

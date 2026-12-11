@@ -1,12 +1,56 @@
 {
  "id": "PSV-2026-44-103",
- "hash": "006a4129c370b45c",
+ "hash": "d22912c980dbf1c6",
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "not supported by the advert: A National Diploma in Financial Management, Financial Accounting, Accounting or Public Finance is an added advantage.",
+  "not supported by the advert: Knowledge of Public sector financial administration, basic accounting principle, understanding of PFMA.",
+  "not supported by the advert: Basic knowledge of financial functions, practices as well as the ability to capture data, operate computer and collate financial statistics.",
+  "not supported by the advert: Knowledge of basic financial operating systems (PERSAL, BAS, LOGIS and related Management prescripts).",
+  "not supported by the advert: Basic knowledge of the Public Service financial legislations, procedures and treasury regulations (PFMA, DORA, PSA, PSR, PPPFA, Financial Manual) and Computerized financial systems.",
+  "not supported by the advert: Financial administration, Numerical, Data capturing, reconciliation, record keeping, interpersonal communication skills and Computer Skills."
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Department of Higher Education and Training is hiring a Finance Clerk for a permanent post at Admin Hub in East London. The role involves processing financial documents, transactions, and supporting financial administration.",
+  "read_first": "Applicants must have a senior certificate (Grade 12) or National Senior Certificate. No specific years of experience are mentioned. A National Diploma in Financial Management, Financial Accounting, Accounting or Public Finance is an added advantage.",
+  "duties": [
+   "Receive and process financial documents and transactions.",
+   "Capture financial transactions accurately.",
+   "Process payments, journals and other financial transactions.",
+   "Maintain proper filing and safekeeping of financial records.",
+   "Provide expenditure administration support.",
+   "Receive and verify invoices, claims and payment requests.",
+   "Check invoices against supporting documentation and approved authorizations.",
+   "Assist with the processing and monitoring of supplier payments.",
+   "Maintain expenditure-related records and registers.",
+   "Provide revenue and receipt administration support."
+  ],
+  "requirements": [
+   "A senior certificate (Grade 12) or National Senior Certificate.",
+   "An undergraduate National Diploma in Financial Management, Financial Accounting, Accounting or Public Finance will be an added advantage.",
+   "Knowledge of Public sector financial administration, basic accounting principle, understanding of PFMA.",
+   "Basic knowledge of financial functions, practices as well as the ability to capture data, operate computer and collate financial statistics.",
+   "Knowledge of basic financial operating systems (PERSAL, BAS, LOGIS and related Management prescripts).",
+   "Basic knowledge of the Public Service financial legislations, procedures and treasury regulations (PFMA, DORA, PSA, PSR, PPPFA, Financial Manual) and Computerized financial systems.",
+   "Financial administration, Numerical, Data capturing, reconciliation, record keeping, interpersonal communication skills and Computer Skills."
+  ],
+  "documents": [
+   "Z83 form",
+   "CV",
+   "certified copies of qualifications",
+   "other relevant documents"
+  ],
+  "about_employer": "The Department of Higher Education and Training is hiring for a permanent post in East London. The post is part of the Community Education and Training Section: Financial Accounting.",
+  "mistakes": [
+   "Listing a National Diploma in Financial Management, Financial Accounting, Accounting or Public Finance as a requirement. This is an added advantage. Remove it from the requirements.",
+   "Including knowledge of financial operating systems and legislations as requirements. These are not listed as specific qualifications. Remove them from the requirements.",
+   "Listing skills like financial administration, numerical ability, data capturing, reconciliation, record keeping, interpersonal communication, and computer skills as requirements. These are not explicitly stated as requirements in the advert. Remove them from the requirements."
+  ]
+ }
 }

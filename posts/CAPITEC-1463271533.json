@@ -5,8 +5,47 @@
  "written": "2026-12-11",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "SANC is not in the advert",
+  "CV is not in the advert"
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "Capitec is hiring a Software Development Manager based in Stellenbosch. The role involves leading teams responsible for cash-device technology platforms and providing technical leadership in a banking environment.",
+  "read_first": "You must have a Bachelor's Degree in Commerce or Information Technology - Computer Science. You need 8+ years' experience in technology delivery or similar. You must be willing to work in Stellenbosch.",
+  "duties": [
+   "Lead technical delivery teams for cash-device platforms and vendor applications",
+   "Drive technical solution design and integration governance",
+   "Ensure system availability, performance, and security",
+   "Oversee vendor software implementation and production support",
+   "Manage major incidents and root cause analysis",
+   "Build high-performing teams through coaching and mentoring",
+   "Manage vendor relationships and technology roadmaps",
+   "Partner with stakeholders to deliver strategic objectives",
+   "Translate product roadmaps into delivery plans and team priorities",
+   "Lead agile planning and delivery tracking"
+  ],
+  "requirements": [
+   "8+ years' experience in technology delivery, systems engineering, software engineering, application support or platform management",
+   "Proven experience leading technical delivery, application, integration or platform teams",
+   "Experience in banking, fintech, payments, financial services or another large-scale transactional technology environment",
+   "Strong understanding of software and systems engineering principles, application architecture, configuration management, systems integration and the technology delivery lifecycle",
+   "Experience managing high-availability, business-critical production systems",
+   "Experience with transaction processing, system integrations, APIs, messaging or event-driven architectures",
+   "Demonstrated ability to develop capability across unfamiliar technologies and complex business domains",
+   "Experience leading teams in an agile delivery environment",
+   "Proven ability to build high-performing teams through coaching, mentoring, capability development, succession planning and career growth initiatives",
+   "Experience working within regulated technology environments",
+   "Awareness of PCI DSS, PCI PIN or similar security standards is advantageous",
+   "Bachelor's Degree in Commerce or Information Technology - Computer Science"
+  ],
+  "documents": [],
+  "about_employer": "Capitec is a financial services company based in Stellenbosch.",
+  "mistakes": [
+   "Not including a SANC registration number. The advert does not mention SANC, so it is not required.",
+   "Sending a CV without the required documents. The advert does not mention sending a CV or any documents, so it is not required."
+  ]
+ }
 }

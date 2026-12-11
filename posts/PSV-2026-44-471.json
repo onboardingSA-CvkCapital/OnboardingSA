@@ -3,10 +3,15 @@
  "hash": "bcac27a73dfdfeb4",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Chief Director for Human Resource Management and Development. The post is based in Polokwane and is permanent.",
   "read_first": "Applicants must have Matric and an undergraduate qualification in Human Resource Management or related field. They must have at least 5 years’ experience in senior managerial roles. A valid driver’s license is required unless the applicant is a person with disability.",
   "duties": [

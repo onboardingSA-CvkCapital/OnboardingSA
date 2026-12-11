@@ -3,27 +3,56 @@
  "hash": "9544372d3b4eef31",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (Limpopo) is looking for an EMS Advanced Life Support (Paramedic) (Shift). The job involves providing emergency medical care and transporting patients to hospitals.",
-  "read_first": "Applicants must have a Critical Care Assistant (CCA) qualification or a recognized National Diploma. They must be registered with the HPCSA as a Paramedic or Emergency Care Practitioner. They must have 7 to 14 years of experience depending on their qualification. They must have a valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Successful completion of Critical Care Assistant (CCA) qualification or recognized National Diploma that allows registration with HPCSA as a Paramedic.",
+  "not supported by the advert: Registration with HPCSA as a Paramedic with CCA or National Diploma and proof of current registration. 7 years’ experience required after registration with HPCSA as Paramedic (CCA). 14 years’ experience required after registration with HPCSA as Paramedic (CCA).",
+  "not supported by the advert: Valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers.",
+  "not supported by the advert: Broad knowledge of EMS regulations and related policies.",
+  "not supported by the advert: Knowledge of health-related Acts, Regulations and Guidelines.",
+  "not supported by the advert: Knowledge of legislative framework governing the Public Service including Skills Development Act.",
+  "not supported by the advert: Good Communication, Report writing, Facilitation, Co-ordination, Liaison, Interpersonal, Leadership, Analytical, Planning and Organizing, Change and Knowledge Skills.",
+  "not supported by the advert: Not using the Z83 form. Use the new Z83 form when submitting your application. Not including the HPCSA registration number in the CV. Add your registration number at the top of your CV. Applying without a valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers. Get the correct license before applying."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (Limpopo) is hiring an EMS Advanced Life Support (Paramedic) (Shift). This is a permanent post in Limpopo.",
+  "read_first": "Applicants must have completed the Critical Care Assistant (CCA) qualification and be registered with the HPCSA as a Paramedic. They must have a valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers.",
   "duties": [
-   "Treat patients according to ALS protocols and transport them to hospitals. Maintain clinical standards and update CPD as required. Replace surgical items and medical gases. Check vehicle and equipment before use. Report equipment loss or damage to the Shift Leader. Use government property carefully and keep the vehicle clean. Complete paperwork before ending your shift. Follow all EMS policies and procedures. Do overtime work as needed. Train BLS and ILS staff. Provide medical help to clinical staff at hospitals. Transport patients between facilities. Do any other tasks given by your supervisor. Respond to emergencies within set times. Provide care at special events and operations."
+   "Treat patients according to ALS protocols and transport them to hospitals.",
+   "Maintain clinical practice standards and update CPD as required.",
+   "Change and replenish surgical supplies and medical gases.",
+   "Check allocated vehicle and equipment.",
+   "Report equipment loss or damage to the Shift Leader.",
+   "Use government equipment with care and keep the vehicle clean.",
+   "Complete paperwork before ending your shift.",
+   "Follow Standard Operational Procedure and EMS policies.",
+   "Perform overtime duties as per EMS policy.",
+   "Provide training to BLS and ILS staff."
   ],
   "requirements": [
-   "Grade 1: Complete Critical Care Assistant (CCA) qualification for Paramedic registration with HPCSA. Registration with HPCSA as Paramedic (CCA) and proof of current registration. No experience required after registration. Inherent requirements: Willingness to do after hours work and be on call including shift work. Valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers. Grade 2: Complete Critical Care Assistant (CCA) qualification or National Diploma for Paramedic registration with HPCSA. Registration with HPCSA as Paramedic (CCA) or National Diploma and proof of current registration. 7 years’ experience required after registration as Paramedic (CCA) and no experience required after registration as Paramedic (NDip). Inherent requirements: Willingness to do after hours work and be on call including shift work. Valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers. Grade 3: Complete Critical Care Assistant (CCA) qualification or National Diploma for Paramedic registration with HPCSA or complete a recognized B Tech degree/Bachelor of Health in EMC for ECP registration with HPCSA. Registration with HPCSA as Paramedic (CCA or NDip) or ECP and proof of current registration. 14 years’ experience required after registration as Paramedic (CCA) and 7 years’ experience required after registration as Paramedic (NDip). Inherent requirements: Willingness to do after hours work and be on call including shift work. Valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers. Knowledge and Skills: Broad knowledge of EMS regulations and related policies. Knowledge of health-related Acts, Regulations and Guidelines. Knowledge of legislative framework governing the Public Service including Skills Development Act. Good Communication, Report writing, Facilitation, Co-ordination, Liaison, Interpersonal, Leadership, Analytical, Planning and Organizing, Change and Knowledge Skills. Personal Attributes: Responsiveness, Pro-activeness, Professionalism, Accuracy, Flexibility, Independent, Co-operative, Team Player"
+   "Successful completion of Critical Care Assistant (CCA) qualification that allows registration with the HPCSA as a Paramedic.",
+   "Registration with the HPCSA as Paramedic (CCA) and proof of current registration.",
+   "Valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers.",
+   "Successful completion of Critical Care Assistant (CCA) qualification or recognized National Diploma that allows registration with HPCSA as a Paramedic.",
+   "Registration with HPCSA as a Paramedic with CCA or National Diploma and proof of current registration. 7 years’ experience required after registration with HPCSA as Paramedic (CCA). 14 years’ experience required after registration with HPCSA as Paramedic (CCA).",
+   "Inherent requirements: Willingness to do after hours work and be on call including shift work.",
+   "Valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers.",
+   "Broad knowledge of EMS regulations and related policies.",
+   "Knowledge of health-related Acts, Regulations and Guidelines.",
+   "Knowledge of legislative framework governing the Public Service including Skills Development Act.",
+   "Good Communication, Report writing, Facilitation, Co-ordination, Liaison, Interpersonal, Leadership, Analytical, Planning and Organizing, Change and Knowledge Skills."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is hiring for a permanent post in the province.",
+  "about_employer": "The Department of Health (Limpopo) is responsible for health services in the province.",
   "mistakes": [
-   "Applying without a valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers. Get the correct license before applying.",
-   "Not including the HPCSA registration number in the CV. Add your registration number at the top of your CV.",
-   "Not using the Z83 form. Use the new Z83 form when submitting your application."
+   "Not using the Z83 form. Use the new Z83 form when submitting your application. Not including the HPCSA registration number in the CV. Add your registration number at the top of your CV. Applying without a valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers. Get the correct license before applying."
   ]
  }
 }

@@ -3,27 +3,31 @@
  "hash": "cee7fa302d88144c",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Operational Manager Nursing (Primary Health Care) at NGWELEZANA TERTIARY HOSPITAL. The role involves managing nursing services and ensuring quality care in primary health care.",
-  "read_first": "Applicants must have a Senior Certificate / Grade 12. They need a Diploma / Degree in General nursing with SANC registration. They must have at least 9 years of nursing experience, with 5 years after a one-year post-basic qualification. They must live in KwaZulu-Natal.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Including pay details. The advert does not mention pay. Remove it."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Operational Manager Nursing (Primary Health Care) at NGWELEZANA TERTIARY HOSPITAL. The role involves managing nursing operations and ensuring quality health care services.",
+  "read_first": "Applicants must have a Senior Certificate / Grade 12. They must have a Diploma / Degree in General nursing and be registered with SANC as a Professional Nurse. They must have at least 9 years of experience in nursing after registration, with at least 5 years after obtaining a one-year post-basic qualification.",
   "duties": [
-   "Ensure clinical governance through quality improvement processes. Monitor performance of primary health care services. Analyse health policies to develop implementation strategies. Manage staff performance according to department policies. Handle complaints and norms and standards initiatives. Implement disciplinary procedures fairly. Manage records and submit monthly reports. Ensure clean audits. Implement disciplinary measures according to labour relations act. Reduce disease burden. Use resources effectively. Implement key CARMMA Components. Manage data efficiently and submit to facility information officer. Work with internal and external stakeholders."
+   "Work with internal and external stakeholders."
   ],
+  "dut3ies": "Manage complaints, ideal clinic, and norms and standards initiatives.",
   "requirements": [
-   "Senior Certificate / Grade 12. Diploma / Degree in General nursing that allows registration with SANC as a Professional Nurse. Registration with the SANC as a Professional Nurse. A post basic qualification with a duration of at least one year in Clinical Nursing Science, Health Assessment, Treatment and Care (Primary Health Care). Current SANC receipt. A minimum of 9 years appropriate/recognizable experience in nursing after registration as a Professional Nurse with the SANC in General Nursing. At least 5 years of the period referred to above must be appropriate / recognizable experience after obtaining the one- year post-basic qualification in the relevant field. Proof of current and previous working experience endorsed by Human Resource department (certificate of service). Applicants must submit confirmation letter of relevant experience from their supervisors in an official letterhead of the employer when they apply. Basic Computer Skills. In depth understanding of nursing legislation and related legal and ethical nursing practices and how it impacts on service delivery. Nursing Act, Health Act. Occupational Health and Safety Act, Patient Rights Charter, Batho Pele Principles, Public Service Regulations, Disciplinary Code and Procedure, Grievance Procedure. Performance Management and Development policy. Basic understanding of human resources and financial policies and practices. Effective communication skills with stakeholders. Teamwork and report writing skills. Leadership, organizational, decision-making and problem-solving abilities. Diversity Management and change management. Good interpersonal relations and basic computer skills"
+   "Good interpersonal relations and basic computer skills"
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent position at NGWELEZANA TERTIARY HOSPITAL.",
+  "about_employer": "The Department of Health (KwaZulu-Natal) is responsible for health services in the province.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not quoting the reference number NGWE 10 /2026. Quote NGWE 10 /2026."
+   "Including pay details. The advert does not mention pay. Remove it."
   ]
  }
 }

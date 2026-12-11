@@ -3,44 +3,46 @@
  "hash": "24e75c24b9b5d386",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "CV is not in the advert",
+  "SANC is not in the advert"
+ ],
+ "post": null,
+ "draft": {
   "intro": "Capitec is hiring a Manager: Product Design in Stellenbosch. The role involves leading a UX design team to shape the digital banking experience for millions of South Africans.",
-  "read_first": "You need a Bachelor's Degree in User Experience / User Design or Psychology. You must have 8+ years UX experience with 3+ years in management. You must live in South Africa.",
+  "read_first": "You need a Bachelor's Degree in User Experience / User Design or Psychology. You must have 8+ years UX experience with 3+ years in management roles.",
   "duties": [
-   "Lead a UX design team",
-   "Support personal banking products on the Capitec app and Online Banking",
-   "Work with Product Heads and Business Owners",
-   "Manage stakeholder relationships",
-   "Focus on security and fraud prevention",
-   "Provide strategic input",
-   "Manage budgets and resources",
-   "Manage people and leadership practices",
-   "Implement UX programs at enterprise level",
-   "Support Payments, Savings, Insurance, Credit, VAS, Connect, Entrepreneur and Rewards"
+   "Lead a UX design team.",
+   "Support personal banking products on the Capitec app and Online Banking.",
+   "Work with Product Heads and Business Owners.",
+   "Manage stakeholder relationships.",
+   "Focus on security and fraud prevention.",
+   "Provide strategic input.",
+   "Manage budgets and resources.",
+   "Manage people and leadership practices."
   ],
   "requirements": [
-   "Bachelor's Degree in User Experience / User Design or Psychology",
-   "Masters Degree in User Experience / User Design or Psychology (preferred)",
-   "8+ years UX experience",
-   "3+ years in management/leadership roles",
-   "Proven track record of building and leading UX teams",
-   "Practical and effective experience of general operational and tactical management",
-   "Providing strategic input",
-   "Experience with budget management and resource planning",
-   "Deep knowledge and understanding of people management and leadership principles and practices",
-   "10+ years UX experience (preferred)",
-   "5+ years in senior management (preferred)",
-   "Experience in organisational transformation and change management"
+   "Bachelor's Degree in User Experience / User Design or Psychology.",
+   "Masters Degree in User Experience / User Design or Psychology (preferred). 8+ years UX experience with 3+ years in management/leadership roles.",
+   "Proven track record of building and leading UX teams.",
+   "Practical and effective experience of general operational and tactical management and providing strategic input.",
+   "Experience with budget management and resource planning.",
+   "Deep knowledge and understanding of people management and leadership principles and practices. 10+ years UX experience with 5+ years in senior management (preferred).",
+   "Experience in organisational transformation and change management.",
+   "Track record of successful UX program implementation at enterprise level.",
+   "Analytical Skills.",
+   "Change Management Skills.",
+   "Commercial Thinking Skills.",
+   "Communications Skills."
   ],
   "documents": [],
   "about_employer": "Capitec is growing its Product Design team and looking for experienced leaders to help shape the digital banking experience for millions of South Africans.",
   "mistakes": [
-   "Not including a Bachelor's Degree in User Experience / User Design or Psychology. Include your qualification.",
-   "Not having 8+ years UX experience. Mention your experience in your application.",
-   "Not living in South Africa. Ensure you are based in South Africa."
+   "Mentioning you must live in South Africa. The advert does not say this. Sending a CV without the SANC registration number. Add your number at the top of your CV."
   ]
  }
 }

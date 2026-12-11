@@ -3,17 +3,43 @@
  "hash": "3a059d5c7fb456ff",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer in Bushbuckridge North Municipality. The job involves handling administrative tasks for the municipality.",
-  "read_first": "Applicants must have a National Diploma or Undergraduate NQF Level 6 qualification. They need 2 years' experience after qualification. A valid driver's license is required.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Mentioning Grade 12 as a requirement. The advert does not state Grade 12 is required. Only mention the National Diploma or Undergraduate NQF Level 6 qualification.",
+  "not supported by the advert: Sending an incomplete CV. The advert says a detailed CV must be attached. Make sure your CV includes all relevant details."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer in Bushbuckridge North Municipality. The role involves handling administrative duties for the municipality and its stakeholders.",
+  "read_first": "Applicants must have a National Diploma or Undergraduate NQF Level 6 qualification in Office Administration. They must have 2 years' experience after qualification. A valid driver's license is required.",
   "duties": [
-   "Handle administrative duties. Manage correspondence with stakeholders. Maintain filing system. Update authorisations database. Keep records of expenditure. Assist with budget compilation. Administer procurement. Manage payment processes. Support recruitment processes. Administer performance management. Create training plans. Arrange meetings and workshops. Prepare meeting documents. Take meeting minutes. Organise travel arrangements."
+   "Handle administrative duties in the municipality.",
+   "Manage correspondence between the municipality and its stakeholders.",
+   "Maintain filing system.",
+   "Update authorisations database.",
+   "Keep record of expenditure.",
+   "Assist with budget compilation.",
+   "Administer procurement process.",
+   "Manage payment processes.",
+   "Support recruitment and selection processes.",
+   "Administer performance management."
   ],
   "requirements": [
-   "Grade 12. Recognised National Diploma or Undergraduate NQF Level 6 qualification in Office Administration. 2 years' experience post qualification in a related field. Good interpersonal skills. Organising and planning skills. Communication skills (written and verbal). Strategic, analytical and creative thinking skills. Understanding of financial management and procurement policies of the department. Ability to work individually and in a team. Ability to collect and interpret information and reports. Ability to work efficiently under extreme pressure. Computer literate (MS Word, MS Excel and MS PowerPoint). Valid driver's license."
+   "Grade 12.",
+   "Recognised National Diploma or Undergraduate NQF Level 6 qualification in Office Administration. 2 years' experience post qualification in a related field.",
+   "Good interpersonal skills.",
+   "Organising and planning skills.",
+   "Communication skills (written and verbal).",
+   "Strategic, analytical and creative thinking skills.",
+   "Understanding of financial management and procurement policies of the department.",
+   "Ability to work individually and in a team.",
+   "Ability to collect and interpret information and reports.",
+   "Ability to work efficiently under extreme pressure.",
+   "Computer literate (MS Word, MS Excel and MS PowerPoint).",
+   "Valid driver's license."
   ],
   "documents": [
    "recent comprehensive CV",
@@ -24,11 +50,9 @@
    "identity document",
    "driver's license"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring for a permanent post in Bushbuckridge North Municipality.",
+  "about_employer": "The employer is the Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga).",
   "mistakes": [
-   "Not quoting the reference number. Include DARDLEA/EHN/2026/12/78 in your application.",
-   "Not attaching a detailed CV. Make sure your CV is comprehensive and includes all relevant details.",
-   "Not submitting certified copies of qualifications. Provide certified copies of all qualifications and documents on the day of the interview."
+   "Mentioning Grade 12 as a requirement. The advert does not state Grade 12 is required. Only mention the National Diploma or Undergraduate NQF Level 6 qualification. Sending an incomplete CV. The advert says a detailed CV must be attached. Make sure your CV includes all relevant details."
   ]
  }
 }

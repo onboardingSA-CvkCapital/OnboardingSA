@@ -3,27 +3,53 @@
  "hash": "27c66a12dc40aeb5",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an Administrative Clerk. The post is based at Madzivhandila College of Agriculture in Limpopo. The role involves managing and facilitating vehicle operations and administrative tasks.",
-  "read_first": "Applicants must have a Grade 12 qualification. No specific years of experience are mentioned. No licence or registration is required. No mention of where you must live or age.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: No specific years of experience are mentioned.",
+  "not supported by the advert: No licence or registration is required.",
+  "not supported by the advert: No age or residence requirements are stated.",
+  "not supported by the advert: Not quoting the reference number LDARD 86/12/2026. Quote the reference number on the application.",
+  "not supported by the advert: Not using the new Z85 form. Use the new Z83 form and attach a detailed CV.",
+  "not supported by the advert: Sending an incomplete CV. Attach a detailed CV with your application."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an Administrative Clerk. The post is based at Madzivhandila College of Agriculture and is permanent.",
+  "read_first": "Applicants must have a Grade 12 or equivalent qualification. No specific years of experience are mentioned. No licence or registration is required. No age or residence requirements are stated.",
   "duties": [
-   "Manage GG and subsidized vehicles. Facilitate GG vehicles. Facilitate maintenance of GG and subsidized vehicles. Book for maintenance service and service for GG vehicles. Facilitate booking of vehicles. Facilitate maintenance of vehicles. Close logbook at the end of each month. Supervise drivers."
+   "Manage GG and subsidized vehicles.",
+   "Facilitate GG vehicles.",
+   "Facilitate maintenance of GG and subsidized vehicles.",
+   "Book for maintenance service and service for GG vehicles.",
+   "Facilitate booking of vehicles.",
+   "Facilitate maintenance of vehicles.",
+   "Close logbook at the end of each month.",
+   "Supervise drivers."
   ],
   "requirements": [
-   "Grade 12 or equivalent qualification. Relevant appropriate tertiary qualification recognised by SAQA will be an added advantage. Exposure in the field will be an added advantage. Knowledge of clerical duties, practices as well as the ability to capture data, operate computer and collecting statistics. Knowledge and understanding of the legislative framework governing the Public Service. Knowledge of working procedures in terms of the working environment. Job Knowledge. Good verbal and written communication skills. Interpersonal relations. Flexibility. Teamwork. Computer literacy. Planning and organisation"
+   "Grade 12 or equivalent qualification.",
+   "Relevant appropriate tertiary qualification recognised by SAQA will be an added advantage.",
+   "Exposure in the field will be an added advantage.",
+   "Knowledge of clerical duties, practices as well as the ability to capture data, operate computer and collecting statistics.",
+   "Knowledge and understanding of the legislative framework governing the Public Service.",
+   "Knowledge of working procedures in terms of the working environment.",
+   "Job Knowledge.",
+   "Good verbal and written communication skills.",
+   "Interpersonal relations.",
+   "Flexibility.",
+   "Teamwork.",
+   "Computer literacy."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Limpopo. The employer is responsible for managing agricultural and rural development activities in the province.",
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based at Madzivhandila College of Agriculture.",
   "mistakes": [
-   "Not quoting the reference number LDARD 86/12/2026. Quote the reference number on the application.",
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-   "Sending an incomplete CV. Attach a detailed CV with your application."
+   "Not quoting the reference number LDARD 86/12/2026. Quote the reference number on the application. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV. Sending an incomplete CV. Attach a detailed CV with your application."
   ]
  }
 }

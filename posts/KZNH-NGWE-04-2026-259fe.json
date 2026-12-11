@@ -3,17 +3,44 @@
  "hash": "e17693d46b698fe4",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Head Clinical Department (Medical) Grade 1. The post is based in Ngwelezane Hospital and involves managing psychiatry services in Region 4.",
-  "read_first": "Applicants must have a Senior Certificate / Grade 12. They must be registered with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry. They must have at least 7 years experience as a Medical Specialist in Psychiatry.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form.",
+  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV.",
+  "not supported by the advert: Not quoting the reference number NGWE 04 /2026. Quote NGWE 04 /2026."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Head Clinical Department (Medical) Grade 1. The post is based in Ngwelezane Hospital, KwaZulu-Natal. The role involves managing psychiatry services and ensuring quality patient care.",
+  "read_first": "Applicants must have a Senior Certificate / Grade 12. They must have a tertiary qualification in Health Science (MBChB). They must have at least 7 years experience as a Medical Specialist in Psychiatry. They must have a valid driver’s license.",
   "duties": [
-   "Manage psychiatry specialist services in Region 4. Provide efficient psychiatry services to patients in Ngwelezana Hospital and other hospitals. Ensure clinical governance for psychiatry services. Use resources like lab tests and medication wisely. Administer the psychiatry department effectively. Train staff including registrars and interns. Develop tertiary services in internal medicine. Give expert advice on patient diagnosis and treatment. Conduct outpatient and inpatient clinics. Monitor services, teaching, and research. Provide 24-hour psychiatry service. Inspire employees to deliver quality health services. Manage human resources performance. Ensure workplace safety and compliance with Health and Safety Act. Create and manage protocols according to Department of Health policies. Plan and control expenditure. Provide quality assurance guidance. Generate reports and do administrative duties. Build partnerships with stakeholders like Medical Schools and Research Councils. Maintain clinical, professional, and ethical standards."
+   "Manage psychiatry specialist services in Region 4.",
+   "Provide efficient psychiatry services to patients in Ngwelezana Hospital and other facilities.",
+   "Ensure clinical governance for psychiatry services.",
+   "Use resources like lab tests, medication and equipment wisely.",
+   "Administer the psychiatry department effectively.",
+   "Train staff including registrars, interns and students.",
+   "Develop tertiary services in internal medicine.",
+   "Give expert advice on patient diagnosis and treatment.",
+   "Conduct outpatient and inpatient clinics.",
+   "Monitor services, teaching, research and training."
   ],
   "requirements": [
-   "Senior Certificate / Grade 12. Qualification for registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry. Tertiary qualification in Health Science (MBChB). Initial and current registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry. Minimum of 7 years experience as a Medical Specialist in Psychiatry after registration with the Health Professions Council of South Africa (HPCSA). Proof of current and previous working experience endorsed by Human Resource department (certificate of service). Confirmation letter of relevant experience from supervisor on official letterhead. Specialist procedures and protocols in field of expertise. Understanding of basic Human Resource matters including Labour Relations. Control of budget, monitoring expenditure and project management. Assessment, diagnose and management of patients. Managerial and financial management skills. Computer skills. Driving skills. Problem solving skills. Concern of excellence. Courtesy and interpersonal relation skills. Stress tolerance and innovation skills. Awareness of cross-cultural differences. Valid driver’s license"
+   "Senior Certificate / Grade 12.",
+   "Appropriate qualification for registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry.",
+   "Tertiary qualification in Health Science (MBChB).",
+   "Initial and current registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry.",
+   "Minimum of 7 years experience as a Medical Specialist in Psychiatry after registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist.",
+   "Proof of current and previous working experience endorsed by Human Resource department (certificate of service).",
+   "Confirmation letter of relevant experience from supervisor on official letterhead.",
+   "Understanding of basic Human Resource matters including Labour Relations.",
+   "Control of budget, monitoring expenditure and project management.",
+   "Assessment, diagnose and management of patients within the field of expertise.",
+   "Managerial and financial management skills.",
+   "Computer skills."
   ],
   "documents": [
    "Z83 form",
@@ -21,9 +48,9 @@
   ],
   "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post in Ngwelezane Hospital.",
   "mistakes": [
-   "Not including the reference number NGWE 04 /2026. Include the reference number when applying.",
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
+   "Not using the new Z83 form. Use the new Z83 form.",
+   "Not attaching a detailed CV. Attach a detailed CV.",
+   "Not quoting the reference number NGWE 04 /2026. Quote NGWE 04 /2026."
   ]
  }
 }

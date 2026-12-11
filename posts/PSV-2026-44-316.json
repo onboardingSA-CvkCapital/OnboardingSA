@@ -3,43 +3,50 @@
  "hash": "6af91c7f17aca22e",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring two Mpp Sport Administrator posts. The job involves supporting sport and recreation events, data collection, and administrative tasks in different districts.",
-  "read_first": "Applicants must have a National Senior Certificate. Experience in sport and recreation is an advantage. A valid driver’s licence is required. You must live in the Eastern Cape.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not using the Z83 form. Use the new Z83 form and attach it.",
+  "not supported by the advert: Sending applications to recruitment@ecscrac.gov.za. Do not use this email address.",
+  "not supported by the advert: Not following the closing date. Applications received after 21 December 2026 will not be considered."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring two Mpp Sport Administrator posts. The roles are based in Chris Hani District and Joe Gqabi District. The job involves organizing sport and recreation events and supporting administrative tasks.",
+  "read_first": "Applicants must have a National Senior Certificate. A Diploma/Degree (NQF Level 6) in Sport Management or related fields is an advantage. A valid driver’s licence is required. Applications must be submitted via the provincial e-recruitment system or by hand delivery to the specified addresses.",
   "duties": [
    "Organize sport and recreation events",
-   "Receive information on disadvantaged communities",
-   "Promote youth participation in clubs",
+   "Receive information targeting disadvantaged communities",
+   "Promote youth participation in clubs and at-risk youth",
    "Collect data on participants with disabilities",
-   "Receive inputs on active participation",
-   "Collect data from IDRP priority areas",
-   "Compile databases for MPP programmes",
-   "Handle Conditional Grant compliance",
-   "Receive and check district reports",
-   "Prepare reports for submission"
+   "Receive inputs for active participation in communities",
+   "Collect data from IDRP priority areas and high crime communities",
+   "Compile databases for MPP recreation programmes",
+   "Support Conditional Grant compliance matters",
+   "Receive and check district monthly reports",
+   "Prepare reports for submission to the supervisor"
   ],
   "requirements": [
    "National Senior Certificate",
-   "Diploma/Degree (NQF Level 6) in Sport Management or Human Movement Science or Sport Administration or Recreation and Leisure Studies",
-   "Exposure in school sport environment",
-   "Understanding of MPP Conditional Grant framework",
+   "Diploma/Degree (NQF Level 6) in Sport Management or Human Movement Science or Sport Administration or Recreation and Leisure Studies (added advantage)",
+   "Exposure in a sport and recreation environment with a focus on school sport (added advantage)",
+   "Fair understanding of the MPP Conditional Grant framework",
    "Good presentation, verbal and writing skills",
    "Willingness to work under pressure",
    "Computer skills",
    "Valid driver’s licence",
-   "Basic understanding of government financial administration",
-   "Procurement processes",
-   "Records management",
-   "Report compilation"
+   "Basic understanding of government financial administration, procurement processes, records management, report compilation and compliance with departmental policies",
+   "Ability to collect, capture, verify, organize and maintain programme information and statistics with attention to accuracy and record-keeping",
+   "Good interpersonal and organisational skills",
+   "Ability to communicate effectively with schools, sport federations, municipalities, community structures, service providers and other stakeholders"
   ],
   "documents": [
    "Z83 form",
    "Detailed CV"
   ],
-  "about_employer": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is looking for Mpp Sport Administrators to work in different districts.",
+  "about_employer": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is responsible for managing sport, recreation, arts and culture activities in the Eastern Cape province.",
   "mistakes": [
    "Not using the Z83 form. Use the new Z83 form and attach it.",
    "Sending applications to recruitment@ecscrac.gov.za. Do not use this email address.",

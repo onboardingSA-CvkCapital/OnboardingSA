@@ -2,11 +2,37 @@
  "id": "SB-80444179A-0002",
  "hash": "64aefd31ef6bdfa3",
  "model": "qwen3:8b",
- "written": "2026-12-10",
- "tries": 1,
+ "written": "2026-12-11",
+ "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "CV is not in the advert"
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "Standard Bank is hiring a Private Banking Relationship Banker in Cape Town, Western Cape. The role involves building relationships with clients and offering tailored financial solutions.",
+  "read_first": "Applicants must have a Bachelor of Commerce, Advanced Diploma or equivalent NQF 7 or higher qualification in Finance, Business Commerce, Accounting or a related field. They must also have 2 to 4 years’ experience in private banking or relationship management.",
+  "duties": [
+   "Build and maintain relationships with clients.",
+   "Drive portfolio growth through retention and sales.",
+   "Understand client needs and recommend solutions.",
+   "Support credit applications and portfolio management.",
+   "Manage client queries and compliance requirements."
+  ],
+  "requirements": [
+   "Qualification must be FAIS recognised or FAIS aligned.",
+   "The incumbent must meet the Fit and Proper requirements.",
+   "Experience in sales, service, relationship management, credit applications and financial solutioning.",
+   "Experience in lending, credit processes, financial analysis and client reviews will be advantageous.",
+   "Proven ability to identify sales opportunities and deliver value-adding solutions.",
+   "Bachelor of Commerce, Advanced Diploma or equivalent NQF 7 or higher qualification in Finance, Business Commerce, Accounting or a related field."
+  ],
+  "documents": [],
+  "about_employer": "Standard Bank is hiring for a Private Banking Relationship Banker role in Cape Town, Western Cape.",
+  "mistakes": [
+   "Not including FAIS registration number in CV. Add your FAIS registration number at the top of your CV. Mentioning experience not stated in the advert. Only include experience mentioned in the advert."
+  ]
+ }
 }

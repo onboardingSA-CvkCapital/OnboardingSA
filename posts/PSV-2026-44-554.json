@@ -3,27 +3,48 @@
  "hash": "0bbf1c973c4eacd7",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Education (Limpopo) is looking for a Provisioning Administration Officer: Purchases and Stores in Mopani West. The role involves managing purchases and stock records.",
-  "read_first": "You must have a Matric/Grade 12 and a NQF level 6 qualification in Commerce/Supply Chain Management/Logistics or related field. You need at least 02 years of relevant experience.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Sending a CV without a detailed CV. Include a detailed CV. Not quoting the reference number. Quote LDOE 89/10/2026."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Education (Limpopo) is hiring a Provisioning Administration Officer: Purchases and Stores in Mopani West. The role involves managing purchases and stores for the department.",
+  "read_first": "Applicants must have a Matric/Grade 12 and a NQF level 6 qualification in Commerce/Supply Chain Management/Logistics or related field. They must have at least 02 years of relevant experience in a finance environment.",
   "duties": [
-   "Prepare purchase orders. Obtain supplier quotations. Keep records of materials. Monitor stock levels. Conduct stock checks. Report discrepancies. Prepare monthly reports."
+   "Prepare purchase orders.",
+   "Obtain quotations from suppliers.",
+   "Compare prices and recommend suppliers.",
+   "Keep records of incoming and outgoing materials.",
+   "Monitor stock levels.",
+   "Conduct physical stock checks.",
+   "Report discrepancies.",
+   "Prepare monthly reports on purchases and stock balances."
   ],
   "requirements": [
-   "Matric/Grade 12. NQF level 6 Qualification as recognized by SAQA in Commerce/Supply Chain Management/Logistics or related qualification. At least 02 years relevant experience in the finance environment. Valid driver’s licence except for people with disabilities. Knowledge of PFMA, Treasury Regulations. Computer literacy in Ms word, PowerPoint, Excel and Outlook. Ability to compile reports. Strong communication skills. Good record keeping."
+   "Matric/Grade 12.",
+   "NQF level 6 Qualification as recognized by SAQA in Commerce/Supply Chain Management/Logistics or related qualification.",
+   "At least 02 years relevant experience in the finance environment.",
+   "Valid driver’s licence except for people with disabilities.",
+   "Knowledge of PFMA, Treasury Regulations.",
+   "Computer literacy in Ms word, PowerPoint, Excel and Outlook.",
+   "Ability to compile reports.",
+   "Strong communication skills (written and verbal).",
+   "Good interpersonal skills.",
+   "Problem solving skills.",
+   "Planning and organizational skills.",
+   "Good record keeping."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Education (Limpopo) is based in Mopani West. It is a permanent post.",
+  "about_employer": "The Department of Education (Limpopo) is based in Mopani West and is looking for a permanent Provisioning Administration Officer: Purchases and Stores.",
   "mistakes": [
-   "Not quoting the reference number. Quote LDOE 89/10/2026.",
-   "Not using the Z83 form. Use the new Z83 form.",
-   "Sending a CV without a detailed CV. Include a detailed CV."
+   "Sending a CV without a detailed CV. Include a detailed CV. Not quoting the reference number. Quote LDOE 89/10/2026."
   ]
  }
 }

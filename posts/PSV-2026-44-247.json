@@ -3,11 +3,50 @@
  "hash": "21eb28ff11b29809",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "the number 231226 is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Water and Sanitation is hiring an Assistant Director: Accommodation and Maintenance in Pretoria Head Office. The role involves managing facilities and accommodation for government offices.",
+  "read_first": "Applicants must have a NQF level 6 qualification in Public Administration or Business Administration. Five years of experience in facilities management is required. A valid drivers licence is needed.",
+  "duties": [
+   "Implement facilities management policies and strategies.",
+   "Implement accommodation plans according to GIAMA and space norms.",
+   "Facilitate the acquisition of office accommodation nationally.",
+   "Liaise with DPWI on procurement and travel of leases.",
+   "Maintain buildings, both leased and state-owned.",
+   "Manage maintenance contractors.",
+   "Facilitate property payments.",
+   "Conduct invoice enquiries with stakeholders and DPWI.",
+   "Manage contracts and budget allocations for office accommodation.",
+   "Monitor lease expiry dates."
+  ],
+  "requirements": [
+   "A relevant NQF level 6 qualification in Public Administration/Business Administration.",
+   "Five year’s functional experience in Office Accommodation and Maintenance in a facilities management environment.",
+   "Knowledge of Public Finance Management Act (PFMA) and Treasury regulations.",
+   "Knowledge of administrative, clerical procedures and systems.",
+   "Understanding of government financial systems.",
+   "Committed to high level of quality control.",
+   "Knowledge of implementing policies of PMDS.",
+   "Good organisational skills.",
+   "Problem solving and analysis.",
+   "People and diversity management.",
+   "Client orientation and customer focus.",
+   "Good communication skills both verbal and written."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Water and Sanitation is based in Pretoria Head Office. It is looking for someone to manage facilities and accommodation for government offices.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form as instructed.",
+   "Not quoting the reference number 211226/12. Include the reference number in your application.",
+   "Not attaching a detailed CV. Include a detailed CV with your application."
+  ]
+ },
+ "draft": null
 }

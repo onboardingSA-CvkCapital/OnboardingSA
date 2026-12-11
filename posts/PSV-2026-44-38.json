@@ -3,10 +3,50 @@
  "hash": "7cda5b19f2fd3479",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Correctional Services is hiring an Area Coordinator: Finance. The post is based in Gauteng region Kgoši Mampuru II. The job involves managing financial and supply chain services in a correctional services environment.",
+  "read_first": "Applicants must have an undergraduate qualification in Financial and Management Accounting. They must have five years of managerial experience. A valid driver’s licence is required. Applications must be submitted online using the new Z83 form.",
+  "duties": [
+   "Manage supply chain services",
+   "Coordinate procurement and demand services",
+   "Handle logistics and disposal management",
+   "Manage financial and management accounting services",
+   "Monitor budget usage",
+   "Collect revenue in the management area",
+   "Render financial accounting services",
+   "Monitor expenditure control",
+   "Develop compliance strategies",
+   "Manage performance information"
+  ],
+  "requirements": [
+   "Undergraduate qualification (NQF level 7) in Financial and Management Accounting or equivalent",
+   "Five [5] years of experience at a middle/senior managerial level",
+   "Certificate for entry into the Senior Management Services (SMS) from the National School of Government (NSG)",
+   "Computer literate",
+   "Valid driver’s licence",
+   "Knowledge of Justice Cluster dynamics and White Paper on Corrections",
+   "Knowledge of White Paper on Remand Detainees",
+   "Understanding of Public Service Act and Regulations",
+   "Understanding of Public Finance Management Act",
+   "Understanding of Correctional Service Act 111 of 1998",
+   "Understanding of Treasury Regulations",
+   "Knowledge of Tax Legislation"
+  ],
+  "documents": [
+   "new Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Correctional Services is responsible for managing correctional services in South Africa.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
+   "Submitting applications by email, post or hand delivery. Applications must be submitted online.",
+   "Not quoting the reference number HO 2026/12/10. Include the reference number when applying."
+  ]
+ },
+ "draft": null
 }

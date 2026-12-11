@@ -3,27 +3,54 @@
  "hash": "2a6641f49f763a10",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring for two Civil/ Structural Engineer [grade A-C] posts. The job is based in Polokwane and involves planning, designing and managing civil engineering projects.",
-  "read_first": "Applicants must have a qualification at NQF level 07 in Civil Engineering. They must have 03 years’ experience. They must be registered with ECSA as a Professional Engineer. They must have a valid driver’s license unless they have a disability.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Applicants must live in Limpopo. The advert says they must live in Limpopo.",
+  "not supported by the advert: Applicants must use the Z83 form. Use the Z83 form as specified.",
+  "not supported by the advert: Applicants must include a detailed CV. Include a detailed CV with your application."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring Civil/ Structural Engineer [grade A-C] posts. The job is based in Polokwane and involves planning, designing and managing civil engineering projects.",
+  "read_first": "Applicants must have a qualification at NQF level 07 in Civil Engineering. They must have 03 years’ experience. A valid driver’s license is required, except for disabled applicants. They must apply using the Z83 form and include a detailed CV.",
   "duties": [
-   "Design systems to solve civil engineering challenges. Plan, design, operate and maintain projects. Develop cost-effective solutions. Evaluate technical manuals and procedures. Develop tender specifications. Approve civil engineering works. Train technicians and engineers. Supervise civil engineering work. Administer performance management. Manage resources and budgets. Monitor expenditure. Report on service delivery. Research new technologies. Liaise with relevant bodies."
+   "Design systems to solve civil engineering challenges",
+   "Plan and manage civil engineering projects",
+   "Develop cost-effective solutions according to standards",
+   "Evaluate technical manuals and procedures",
+   "Develop tender specifications for civil projects",
+   "Approve civil engineering works according to standards",
+   "Train and develop technicians and engineers",
+   "Supervise civil engineering work",
+   "Administer performance management",
+   "Manage resources and prepare budget plans"
   ],
   "requirements": [
-   "Grade 12/Matric certificate. Qualification at NQF level 07 in Civil Engineering as recognised by SAQA. 03 years’ experience in Civil Engineering. Registration with ECSA as Professional Engineer. Valid driver’s license. Technical competencies include programme and project management, engineering design, research and development, computer-aided engineering, legal compliance, technical report writing, creating high performance culture, professional judgment, networking. Generic competencies include decision making, team leadership, analytical skills, creativity, self-management, financial management, customer focus, communication, computer literacy, planning and organizing, conflict management, problem solving and people management."
+   "Grade 12/Matric certificate",
+   "Qualification at NQF level 07 in Civil Engineering",
+   "03 years’ experience in Civil Engineering",
+   "Compulsory valid registration with ECSA as Professional Engineer",
+   "Valid driver’s license, with exception for disabled applicants",
+   "Programme and project management",
+   "Engineering design and analysis knowledge",
+   "Research and development",
+   "Computer-aided engineering applications",
+   "Knowledge of legal compliance",
+   "Technical report writing",
+   "Creating high performance culture"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
   "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for infrastructure delivery in health and education.",
   "mistakes": [
-   "Not quoting the reference number S.4/3/13/6. Quote the reference number when applying.",
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
+   "Applicants must live in Limpopo. The advert says they must live in Limpopo.",
+   "Applicants must use the Z83 form. Use the Z83 form as specified.",
+   "Applicants must include a detailed CV. Include a detailed CV with your application."
   ]
  }
 }

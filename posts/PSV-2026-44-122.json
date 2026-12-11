@@ -3,14 +3,21 @@
  "hash": "cf7459a50b69fb87",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 2,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Land Reform and Rural Development is hiring a Secretary in Quality Assurance and Administration. The post is based in Gauteng (Pretoria) and is permanent.",
-  "read_first": "Applicants must have a Grade 12 Certificate. They must be able to communicate well with people at different levels and from different backgrounds. They must use the new Z83 form and attach a detailed CV.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form.",
+  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV.",
+  "not supported by the advert: Not quoting the reference number 3/1/1/1/2026/414. Quote the reference number 3/1/1/1/2026/414."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Land Reform and Rural Development is hiring a Secretary in Pretoria. The role involves providing secretarial and administrative support to the Director and senior staff.",
+  "read_first": "Applicants must have a Grade 12 Certificate. They must use the new Z83 form and attach a detailed CV. They must quote reference number 3/1/1/1/2026/414.",
   "duties": [
-   "Provide secretariat and receptionist support to the Director",
+   "Provide secretarial and receptionist support to the Director",
    "Receive and refer telephone calls to the correct person",
    "Record appointments and events in the diary",
    "Type documents for the senior manager and other staff",
@@ -22,20 +29,19 @@
    "Identify venues, invite people, organise refreshments and set up meeting schedules"
   ],
   "requirements": [
-   "Minimum requirements: A Grade 12 Certificate",
-   "Job related knowledge: Computer literacy (Microsoft Word, Microsoft Excel, PowerPoint, etc.)",
-   "Job related skills: Good telephone etiquette",
-   "Job related skills: Sound organisational ability",
-   "Job related skills: Good people skills",
-   "Job related skills: Computer literacy",
-   "Job related skills: Ability to communicate well with people at different levels and from different backgrounds (both written and verbal)",
-   "Job related skills: Ability to act with tact and discretion"
+   "A Grade 12 Certificate",
+   "Computer literacy (Microsoft Word, Microsoft Excel, PowerPoint, etc.)",
+   "Good telephone etiquette",
+   "Sound organisational ability",
+   "Good people skills",
+   "Ability to communicate well with people at different levels and from different backgrounds (both written and verbal)",
+   "Ability to act with tact and discretion"
   ],
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Land Reform and Rural Development is looking for a Secretary to support the Director in Quality Assurance and Administration.",
+  "about_employer": "The Department of Land Reform and Rural Development is based in Pretoria and offers a permanent position paying R237,453 a year.",
   "mistakes": [
    "Not using the new Z83 form. Use the new Z83 form.",
    "Not attaching a detailed CV. Attach a detailed CV.",

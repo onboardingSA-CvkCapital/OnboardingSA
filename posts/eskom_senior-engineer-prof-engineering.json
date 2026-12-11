@@ -3,12 +3,34 @@
  "hash": "26ba8024aef43d2c",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "the number 83 is not in the advert",
-  "Z83 is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "Eskom is looking for a Senior Engineer Prof Engineering in Sunninghill, Gauteng. The role involves developing and supporting planning strategies, processes, standards, specifications and designs.",
+  "read_first": "Applicants must have a BSc/B Eng in Engineering at NQF8 with 480 credits. They must be registered with the Engineering Council of South Africa (ECSA) as a professional engineer. They must have 4 years of related technical experience in engineering related technologies.",
+  "duties": [
+   "Provide technical consulting, investigation and support services.",
+   "Produce and integrate asset creation engineering solutions.",
+   "Develop discipline specific philosophies, technical standards, procedures and work practices.",
+   "Provide input into discipline specific roadmaps.",
+   "Conduct discipline specific new technologies research.",
+   "Manage and conduct product, equipment, material, service development and technical change management.",
+   "Participate in national and international technical forums.",
+   "Contribute to development of engineers in specified disciplines"
+  ],
+  "requirements": [
+   "Qualification(s): BSc/B Eng in Engineering at NQF8 with 480 credits.",
+   "Professional Registration Body: Engineering Council of South Africa (ECSA) as a professional engineer.",
+   "Experience: Related 4 years technical experience engineering related technologies"
+  ],
+  "documents": [],
+  "about_employer": "Eskom is looking for a Senior Engineer Prof Engineering in Sunninghill, Gauteng. The role involves developing and supporting planning strategies, processes, standards, specifications and designs.",
+  "mistakes": [
+   "Not mentioning the NQF8 level in the qualification. Add 'at NQF8' after BSc/B Eng in Engineering. Not stating the professional registration body. Include Engineering Council of South Africa (ECSA) as a professional engineer."
+  ]
+ },
+ "draft": null
 }

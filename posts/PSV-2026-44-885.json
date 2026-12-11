@@ -3,17 +3,46 @@
  "hash": "1529556afdf98d67",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Cleaner in Bushbuckridge North Municipality. The job involves cleaning offices, buildings and other areas within the district office.",
-  "read_first": "Applicants must have Grade10/ABET Level 4 or equivalent. Experience in cleaning is an added advantage. Must be physically fit to lift heavy objects.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Experience in cleaning is an added advantage.",
+  "not supported by the advert: Must be physically fit to lift heavy objects",
+  "not supported by the advert: Ability to operate cleaning machinery and equipment such as vacuum cleaners, polishers and pressure cleaners",
+  "not supported by the advert: Basic knowledge of cleaning chemicals, cleaning equipment’s and ablution hygienic principles",
+  "not supported by the advert: Good personal and organisational skills",
+  "not supported by the advert: Communication and problem-solving skills",
+  "not supported by the advert: Ability to work in a team and independently",
+  "not supported by the advert: Knowledge of Batho Pele Principles",
+  "not supported by the advert: Not including the reference number DARDLEA/EHN/2026/12/91. Add the reference number to your application. Not attaching a detailed CV. Make sure your CV is detailed and includes all relevant information. Not having foreign qualifications evaluated by SAQA. If you have foreign qualifications, get them evaluated before applying."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Cleaner in Bushbuckridge North Municipality. The job involves cleaning services and maintaining the workplace.",
+  "read_first": "Applicants must have Grade10/ABET Level 4 or equivalent. Experience in cleaning is an added advantage. Foreign qualifications must be evaluated by SAQA.",
   "duties": [
-   "Clean offices and buildings. Sweep, scrub and clean areas. Empty dustbins. Maintain cleaning materials. Report defects to supervisor. Request cleaning supplies. Keep areas tidy. Perform other duties as assigned."
+   "Clean different areas within the working environment.",
+   "Keep cleaning materials and equipment.",
+   "Report defects in the workplace.",
+   "Sweep, scrub and clean offices.",
+   "Clean hallways, toilets and other buildings.",
+   "Empty dustbins.",
+   "Request cleaning materials from stores.",
+   "Perform other duties assigned by the supervisor."
   ],
   "requirements": [
-   "Grade10/ABET Level 4 or equivalent. Ability to perform manual tasks. Experience in cleaning is an added advantage. Physically fit to lift heavy objects. Ability to operate cleaning machinery. Basic knowledge of cleaning chemicals. Good personal and organisational skills. Communication and problem-solving skills. Ability to work in a team and independently. Knowledge of Batho Pele Principles"
+   "Grade10/ABET Level 4 or equivalent.",
+   "Ability for physical execution of manual tasks.",
+   "Experience in cleaning will be an added advantage.",
+   "Must be physically fit to lift heavy objects.",
+   "Ability to operate cleaning machinery and equipment such as vacuum cleaners, polishers and pressure cleaners.",
+   "Basic knowledge of cleaning chemicals, cleaning equipment’s and ablution hygienic principles.",
+   "Good personal and organisational skills.",
+   "Communication and problem-solving skills.",
+   "Ability to work in a team and independently.",
+   "Knowledge of Batho Pele Principles"
   ],
   "documents": [
    "recent comprehensive CV",
@@ -22,13 +51,12 @@
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
-   "driver's license"
+   "driver's license",
+   "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Cleaner in Ehlanzeni North Agricultural District Services.",
+  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Cleaner in Ehlanzeni North Agricultural District Services, based in Bushbuckridge North Municipality.",
   "mistakes": [
-   "Not including the reference number DARDLEA/EHN/2026/12/91. Include it in your application.",
-   "Not attaching a detailed CV. Make sure your CV is detailed and includes all relevant information.",
-   "Not having foreign qualifications evaluated by SAQA. If you have foreign qualifications, get them evaluated before applying."
+   "Not including the reference number DARDLEA/EHN/2026/12/91. Add the reference number to your application. Not attaching a detailed CV. Make sure your CV is detailed and includes all relevant information. Not having foreign qualifications evaluated by SAQA. If you have foreign qualifications, get them evaluated before applying."
   ]
  }
 }

@@ -3,29 +3,37 @@
  "hash": "289613cefbf45855",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is looking for a Deputy Director: Organizational Development. The role is based in Qonce and is a permanent position.",
-  "read_first": "Applicants must have a National Diploma (NQF L6) or B Degree (NQF L7) in relevant fields. They must have at least 3 years of experience. A JE Certificate is compulsory. They must live in the Eastern Cape.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: A valid code 08 driving license is required.",
+  "not supported by the advert: Not including the reference number DSRAC 02/12/2026. Include it in your application.",
+  "not supported by the advert: Sending applications to recruitment@ecscrac.gov.za. Do not use this email address as applications will be considered lost.",
+  "not supported by the advert: Not using the Z83 form. Attach it with your application."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is looking for a Deputy Director: Organizational Development. The role is based in Qonce and involves managing organisational structures and processes.",
+  "read_first": "Applicants must have a National Diploma (NQF L6) or B Degree (NQF L7) in a relevant field. They must have at least 3 years’ experience. A valid code 08 driving license is required.",
   "duties": [
    "Manage organisational structure design and maintenance",
-   "Develop service delivery models and operational needs",
+   "Develop service delivery models and operational requirements",
    "Assess organisational structures",
    "Plan and maintain staff establishment",
-   "Coordinate restructuring and realignment",
-   "Ensure compliance with regulations and directives",
-   "Maintain accurate records of structures and staff",
-   "Develop and update job profiles",
+   "Coordinate restructuring and realignment processes",
+   "Ensure compliance with regulations and governance frameworks",
+   "Maintain accurate organisational records",
+   "Develop and review job profiles",
    "Align job profiles with organisational goals",
    "Standardize job profiling templates"
   ],
   "requirements": [
-   "National Senior Certificate plus National Diploma (NQF L6) or B Degree (NQF L7)",
-   "At least 3 years’ relevant experience",
+   "National Senior Certificate plus National Diploma (NQF L6) or B Degree (NQF L7) in Organizational Development/Human Resource Management/Public Management/Public Administration/Operations Management/Industrial Psychology",
+   "At least 3 years’ relevant experience in Organisational Development environment at Assistant Director/Junior Management level",
    "JE Certificate is compulsory",
-   "Business Process and Change Management certificates are an added advantage",
+   "Business Process and Change Management certificates will be an added advantage",
    "Strategic and Organisational Knowledge",
    "Organisational Culture and Change",
    "Policy, Compliance and Legal Awareness",
@@ -37,13 +45,13 @@
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is based in Qonce and is part of the provincial government.",
+  "about_employer": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is based in Qonce and is responsible for managing sport, recreation, arts and culture in the Eastern Cape province.",
   "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form and attach a detailed CV.",
-   "Sending applications to the wrong email address. Do not send applications to recruitment@ecscrac.gov.za as they will be considered lost.",
-   "Not applying via the e-Recruitment system. Use the provincial e-recruitment system accessible at the provided links."
+   "Not including the reference number DSRAC 02/12/2026. Include it in your application.",
+   "Sending applications to recruitment@ecscrac.gov.za. Do not use this email address as applications will be considered lost.",
+   "Not using the Z83 form. Attach it with your application."
   ]
  }
 }

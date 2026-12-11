@@ -3,27 +3,54 @@
  "hash": "ee30035817ed80e9",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Diagnostic Radiographer for a permanent post at BENEDICTINE DISTRICT HOSPITAL. The role involves providing radiographic services and ensuring patient care.",
-  "read_first": "Applicants must have a National Diploma or Degree in Diagnostic Radiography. Minimum 10 years’ experience after registration with HPCSA for RSA qualified candidates. Foreign nationals do not need to do community service.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Including requirements not stated in the advert, such as sound knowledge of radiation control and safety measures. Add only what is stated.",
+  "not supported by the advert: Including requirements not stated in the advert, such as ability to perform basic quality assurance tests. Add only what is stated.",
+  "not supported by the advert: Including requirements not stated in the advert, such as sound knowledge in PACS/RIS operation. Add only what is stated."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Diagnostic Radiographer for a permanent post at BENEDICTINE DISTRICT HOSPITAL. The role involves providing diagnostic radiographic services and ensuring patient care.",
+  "read_first": "Applicants must have a National Diploma/Degree in Diagnostic Radiography. They must be registered with HPCSA as a Diagnostic Radiographer. Minimum experience depends on grade: Grade 1 requires 1 year, Grade 2 requires 10 years, Grade 3 requires 20 years.",
   "duties": [
-   "Provide radiographic services according to patient needs. Promote good health practices and ensure patient care. Execute clinical procedures to prevent complications. Provide 24-hour radiographic services including weekends and public holidays. Perform reception and clerical duties. Compile shift reports. Comply with radiation protection standards. Contribute to the work process. Comply with Batho Pele Principles. Inspect and use equipment professionally. Participate in quality assurance projects. Participate in National Core Standards."
+   "Provide diagnostic radiographic services according to patient needs",
+   "Promote good health practices and ensure optimal patient care",
+   "Execute clinical procedures to prevent complications",
+   "Provide 24-hour radiographic services including weekends and public holidays",
+   "Perform reception and clerical duties as required",
+   "Compile shift reports as needed",
+   "Comply with safe radiation protection standards",
+   "Contribute to the overall work process in the component",
+   "Comply with and promote Batho Pele Principles",
+   "Inspect and use equipment professionally to ensure safety regulations"
   ],
   "requirements": [
-   "Grade 1: Nil experience after registration with HPCSA for RSA qualified who have done community service. Grade 2: Minimum 10 years’ experience after registration with HPCSA for RSA qualified who have done community service. Grade 3: Minimum 20 years’ experience after registration with HPCSA for RSA qualified who have done community service. Senior Certificate/Grade 12 or equivalent. National Diploma/Degree in Diagnostic Radiography. Registration with HPCSA as a Diagnostic Radiographer. Current registration with HPCSA as a Diagnostic Radiographer. Experience endorsed by Human Resources department. Minimum one year in service. Sound knowledge of radiation control and safety measures. Sound knowledge of Diagnostic Radiography procedures and general equipment. Computer Literacy. Knowledge of relevant Health and Safety Acts. Ability to communicate effectively and problem-solving skills. Good interpersonal relations and team performance. Ability to perform basic quality assurance tests. Sound knowledge in PACS/RIS operation."
+   "Grade 1: Nil experience after registration with HPCSA in respect of RSA qualified who have performed community service and 1 year appropriate recognized experience after registration as a Radiographer with HPCSA in respect of foreign nationals are not required to perform community service",
+   "Grade 2: A minimum of 10 (Ten) years’ experience after registration with HPCSA in respect of RSA qualified who have performed community service and 1-year appropriate recognized experience after registration as a Radiographer with HPCSA in respect of foreign nationals are not required to perform community service",
+   "Grade 3: A minimum of 20 (Twenty) years’ experience after registration with HPCSA in respect of RSA qualified who have performed community service and 1-year appropriate recognized experience after registration as a Radiographer with HPCSA in respect of foreign nationals are not required to perform community service",
+   "Senior Certificate/Grade 12 or Equivalent",
+   "National Diploma/Degree in Diagnostic Radiography",
+   "Registration with HPCSA as a Diagnostic Radiographer",
+   "Current registration with HPC S A as a Diagnostic Radiographer",
+   "Current and previous experience endorsed by Human Resources department will be required from shortlisted candidates where applicable",
+   "All successful candidates will have to spend minimum one year in service",
+   "Sound knowledge of radiation control and safety measures for all radiography modalities",
+   "Sound knowledge of Diagnostic Radiography procedures and general equipment",
+   "Computer Literacy"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post at BENEDICTINE DISTRICT HOSPITAL.",
+  "about_employer": "The Department of Health (KwaZulu-Natal) is responsible for providing healthcare services in the province.",
   "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form.",
-   "Not quoting the reference number. Quote BEN/DR/01/2026 when applying.",
-   "Not attaching a detailed CV. Attach a detailed CV with your application."
+   "Including requirements not stated in the advert, such as sound knowledge of radiation control and safety measures. Add only what is stated.",
+   "Including requirements not stated in the advert, such as ability to perform basic quality assurance tests. Add only what is stated.",
+   "Including requirements not stated in the advert, such as sound knowledge in PACS/RIS operation. Add only what is stated."
   ]
  }
 }

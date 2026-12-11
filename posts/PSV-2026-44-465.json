@@ -4,9 +4,43 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Household Aid: (Student Administration) at Tompi Seleka College. The role involves providing housekeeping and cleaning services in the college facilities.",
+  "read_first": "Applicants must have a NQF level 1 or 2 (Abet level 2 certificate) or an equivalent qualification as recognized by SAQA.",
+  "duties": [
+   "Provide housekeeping and cleaning services.",
+   "Remove garbage disposal.",
+   "Ensure cleanliness and hygiene in restrooms, bathrooms and other places in the facilities.",
+   "Provide safeguarding and maintenance services.",
+   "Monitor hazards in the building offices residential area.",
+   "Ensure adherence to infection control and hygiene regulations."
+  ],
+  "requirements": [
+   "NQF level 1 or 2 (Abet level 2 certificate) or an equivalent qualification as recognized by SAQA.",
+   "Exposure in the field will be an added advantage.",
+   "Basic knowledge of household services.",
+   "Basic knowledge and understanding of the legislative framework governing the Public Service.",
+   "Basic knowledge of work procedures in terms of the working environment.",
+   "Job Knowledge.",
+   "Communication skills.",
+   "Interpersonal Relations skills.",
+   "Flexibility.",
+   "Good verbal and written.",
+   "Teamwork.",
+   "Problem-solving skills."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Tompi Seleka College and offers a permanent position.",
+  "mistakes": [
+   "Mentioning experience when none is required. Do not include experience in your application. Mentioning a licence, registration or place of residence when none is required. Do not include these details. Mentioning an age when none is specified. Do not include age in your application."
+  ]
+ },
+ "draft": null
 }

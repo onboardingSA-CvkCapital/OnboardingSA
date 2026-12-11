@@ -3,14 +3,29 @@
  "hash": "3afcd7902265bc8d",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring cleaners. The job involves cleaning offices, corridors, restrooms and kitchens across several locations in the Free State.",
-  "read_first": "No specific qualification is required. No experience is needed.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "the number 85 is not in the advert",
+  "Z85 is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring cleaners. The job involves cleaning offices, corridors, restrooms and kitchens in various locations across the Free State.",
+  "read_first": "You must have ABET Training. No experience is required. You must apply via the e-Recruitment System using the new Z83 form.",
   "duties": [
-   "Clean offices and corridors. Dust and wax furniture. Sweep and scrub floors. Vacuum and shampoo floors. Clean walls, windows and doors. Empty and clean bins. Collect and remove waste papers. Freshen office areas. Clean kitchens. Clean restrooms. Refill soap and toilet paper. Empty and wash bins. Maintain cleaning materials. Report broken equipment. Clean machines after use. Request cleaning supplies."
+   "Clean offices and corridors.",
+   "Dust and wax furniture.",
+   "Sweep and scrub floors.",
+   "Vacuum and shampoo floors.",
+   "Clean walls, windows and doors.",
+   "Empty and clean bins.",
+   "Collect and remove waste papers.",
+   "Freshen office areas.",
+   "Clean kitchens.",
+   "Clean restrooms."
   ],
   "requirements": [
    "ABET Training. No experience required."
@@ -19,10 +34,9 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring 30 Cleaner posts. This is a permanent post, paying R144,024 a year.",
+  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is responsible for agricultural and environmental affairs in the province.",
   "mistakes": [
-   "Applying without the Z83 form. Include the Z83 form with your application.",
-   "Not using the e-Recruitment System. Apply via the online link provided."
+   "Applying without the Z83 form. Include the Z85 form with your application. Not using the e-Recruitment System. Apply via the online link provided."
   ]
  }
 }

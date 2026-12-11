@@ -3,10 +3,41 @@
  "hash": "d17666bd841c0a05",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Artisan Production Grade A posts. The job is based at Glen College of Agriculture; Facilities Management in the Free State.",
+  "read_first": "Applicants must have a Trade Test Certificate in Plumbing, Electrical or Mechanics. They must also have a valid driver's license.",
+  "duties": [
+   "Design objects according to client specification.",
+   "Produce objects with materials and equipment.",
+   "Ensure quality of produced objects.",
+   "Inspect equipment for technical faults.",
+   "Repair equipment according to standards.",
+   "Test repaired equipment.",
+   "Ensure quality of services and maintained equipment.",
+   "Compile and submit reports.",
+   "Provide inputs to the operational plan.",
+   "Keep and maintain job records."
+  ],
+  "requirements": [
+   "An appropriate Trade Test Certificate in Plumbing, Electrical or Mechanics.",
+   "Knowledge of OHSA Act.",
+   "Knowledge of operation of equipment, tools and materials.",
+   "Knowledge of general built environment.",
+   "A valid driver's license."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
+  "mistakes": [
+   "Not using the correct reference number. Always quote AP/2026 when applying. Not submitting the Z83 form. Make sure to include the Z83 form with your application."
+  ]
+ },
+ "draft": null
 }

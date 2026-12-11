@@ -3,10 +3,29 @@
  "hash": "50a2869ef66f8878",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "Eskom is looking for two senior advisors in Power Purchase Agreement Claims Management. The role is based in Germiston, Gauteng. The job involves providing expert advice on power purchase agreements and managing claims.",
+  "read_first": "Applicants must have a B Degree or B Tech in Law/Commerce/Quantity Surveying at NQF7 with 360 credits. They need 5 years of experience in the electrical utility industry, specifically in contract claims management and power purchase agreements.",
+  "duties": [
+   "Provide claims advisory management service for power purchase agreement related claims.",
+   "Advise on contract interpretation for power purchase and other related agreements.",
+   "Provide advice to the Programme Development department.",
+   "Support the department on external legal consultant service appointments and manage contracts.",
+   "Establish an effective recordkeeping and reporting system."
+  ],
+  "requirements": [
+   "B Degree or B Tech in Law/Commerce/Quantity Surveying at NQF7 with 360 credits. 5 years extensive experience in an electrical utility industry and worked with contract claims management; and/or power purchase agreements"
+  ],
+  "documents": [],
+  "about_employer": "Eskom is the national electricity utility company in South Africa. The job is part of the Central Purchasing Agency within the Energy Market Services business unit.",
+  "mistakes": [
+   "Not including the NQF7 level in the qualification. Write 'B Degree or B Tech in Law/Commerce/Quantity Surveying at NQF7' exactly as stated. Not mentioning the 360 credits. Include 'with 360 credits' in the qualification."
+  ]
+ },
+ "draft": null
 }

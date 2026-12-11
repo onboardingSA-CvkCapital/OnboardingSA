@@ -3,10 +3,36 @@
  "hash": "3a01bd735c71e366",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Water and Sanitation is hiring an Assistant Director: Debt Management in Pretoria Head Office. The job involves managing debt and supporting legal procedures for non-payments.",
+  "read_first": "Applicants must have a NQF level 7 qualification in Finance. They must have 5 years’ experience in debt and credit management.",
+  "duties": [
+   "Implement debt management policies and strategies.",
+   "Collect debt and debtors accounts.",
+   "Analyse debt information.",
+   "Provide administration support on the coordination of legal procedures for non-payments.",
+   "Manage staff."
+  ],
+  "requirements": [
+   "A relevant NQF level 7 qualification in Finance as recognised by SAQA. 5 years’ experience in debt and credit management.",
+   "Knowledge of financial management and accounting.",
+   "Knowledge and understanding of Public Finance Management Act (PFMA), Treasury regulations, Tax legislation, National Credit Act, Prescription Act and Debt Collector’s Act.",
+   "Knowledge and practical understanding of SAP financial system.",
+   "Good communication skills both verbal and written."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Water and Sanitation is based in Pretoria Head Office.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form. Not quoting the reference number 211226/14. Quote the reference number 211226/14."
+  ]
+ },
+ "draft": null
 }

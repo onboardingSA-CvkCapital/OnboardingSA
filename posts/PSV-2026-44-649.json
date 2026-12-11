@@ -4,9 +4,36 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Office of the Premier (Limpopo) is looking for a Deputy Director: Research and Development in Polokwane. The role involves managing research and development projects in the province.",
+  "read_first": "Applicants must have a National Senior Certificate and an undergraduate qualification at NQF level 6. They must have 5 years’ experience in research and development, with 3 years at Assistant Director level or equivalent.",
+  "duties": [
+   "Coordinate the review and implementation of the Provincial Research & Development Framework.",
+   "Coordinate the development and implementation of Provincial Research & Innovation Agenda.",
+   "Manage and coordinate the Limpopo Research Ethics Committee.",
+   "Facilitate and coordinate the Limpopo Research Forum.",
+   "Manage the Limp,opo Policy Research Repository."
+  ],
+  "requirements": [
+   "National Senior Certificate.",
+   "Undergraduate qualification at NQF level 6 in Public Administration/Public Management/Public Affairs/Development Studies/Development Planning and Management/Social Science as recognized by SAQA or equivalent. 5 years’ experience in Research and Development. 3 years’ experience at Assistant Director or equivalent level.",
+   "Driver’s license except for persons with disabilities."
+  ],
+  "documents": [
+   "Curriculum Vitae (CV) in PDF",
+   "Z83 application form",
+   "Reference number OTP: 11"
+  ],
+  "about_employer": "The Office of the Premier (Limpopo) is based in Polokwane and offers a permanent position.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form instead.",
+   "Sending documents in formats other than PDF. Only send CVs in PDF format.",
+   "Not quoting the reference number OTP: 11. Include the reference number OTP: 11 in your application."
+  ]
+ },
+ "draft": null
 }

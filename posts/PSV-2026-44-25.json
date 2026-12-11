@@ -3,10 +3,15 @@
  "hash": "2c3e0e64b324b336",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Cooperative Governance is hiring an Assistant Director for Local Government Operations and Support in Kwazulu-Natal. The post is based in Pretoria and is permanent.",
   "read_first": "You must have a 3-Year National Diploma or Bachelor’s degree in Public Administration or equivalent. You need 3-5 years’ experience in a related field.",
   "duties": [

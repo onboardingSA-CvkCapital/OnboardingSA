@@ -4,9 +4,27 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Reserve Assistants for Bathurst Nature Reserve. The job involves maintaining infrastructure, supporting reserve management and helping preserve game and veldt.",
+  "read_first": "Applicants must be residents of Botshabelo or adjacent farms. You must be able to read and write at Abet Level 1 to 4. Apply via the e-Recruitment System using reference number DARDEA 30/12/26 before 23 December 2026.",
+  "duties": [
+   "Maintain buildings, fences and roads. Assist with cleaning and gardening. Support preservation of game and livestock. Support preservation of veldt."
+  ],
+  "requirements": [
+   "Ability to read and write (Abet Level 1 - 4). Must be able to work in a team."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is based in the Free State province.",
+  "mistakes": [
+   "Not quoting the reference number DARDEA 30/12/26. Add the reference number to your application. Applying after 23 December 2026. Submit your application before the closing date."
+  ]
+ },
+ "draft": null
 }

@@ -3,11 +3,50 @@
  "hash": "12d542a5d9d4d47a",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "SANC is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Professional Nurse General. The post is based at ST MARY’S DISTRICT HOSPITAL MARIANNHILL. The role involves providing quality nursing care and following hospital protocols.",
+  "read_first": "Applicants must have a Midwifery Diploma. They must also know about nursing care processes, the Nursing Act, Health Act, and other legal frameworks. They must be able to communicate well and use a computer.",
+  "duties": [
+   "Assess patient needs and plan care.",
+   "Administer medication and treatments.",
+   "Follow infection control rules.",
+   "Keep accurate nursing records.",
+   "Monitor patient recovery.",
+   "Ensure patient safety.",
+   "Take part in training and audits.",
+   "Coordinate patient rights and governance.",
+   "Manage hospital supplies.",
+   "Analyse statistics for planning."
+  ],
+  "requirements": [
+   "Midwifery Diploma.",
+   "Knowledge of nursing care processes and procedures.",
+   "Knowledge of nursing statues and other legal framework such as: Nursing Act, Health Act, Patient’s Rights Charter, Batho Pele Principles, Public Service Regulations, Labour Relation Act, Disciplinary Code and Procedure, etc.",
+   "Communication skills.",
+   "Report writing skills.",
+   "Facilitation skills.",
+   "Co-ordination skills.",
+   "Planning and organizing skills.",
+   "Decision making skills.",
+   "Computer usage.",
+   "Ability to formulate patient related policies.",
+   "Basic understanding of HR and Financial policies and procedures."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent position at ST MARY’S DISTRICT HOSPITAL MARIANNHILL.",
+  "mistakes": [
+   "Not quoting the reference number SMMH /10/NURS/2026. Quote the reference number when applying.",
+   "Not using the new Z83 form. Use the new Z83 form as specified.",
+   "Not attaching a detailed CV. Include a detailed CV with your application."
+  ]
+ },
+ "draft": null
 }

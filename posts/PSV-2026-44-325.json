@@ -3,10 +3,39 @@
  "hash": "39926686ebb7b3e8",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Control Engineering Technician Grade A - B posts. The role involves managing technical services and supporting engineering activities in the Agricultural Engineering Section.",
+  "read_first": "Applicants must have a National Diploma or B Tech in Engineering. They must be registered with the Engineering Council of South Africa as a Professional Engineering Technician. They must have 6 years of technical experience after qualification and a valid driver’s license (code B).",
+  "duties": [
+   "Manage technical services and support.",
+   "Ensure safety compliance.",
+   "Evaluate technical manuals and procedures.",
+   "Ensure quality assurance of designs.",
+   "Manage administrative functions.",
+   "Provide inputs for budgeting.",
+   "Compile and submit reports.",
+   "Provide inputs to the technical plan.",
+   "Maintain databases.",
+   "Manage technical personnel and assets."
+  ],
+  "requirements": [
+   "National Diploma or B Tech in Engineering.",
+   "Compulsory registration with the Engineering Council of South Africa as a Professional Engineering Technician.",
+   "Valid driver’s license (code B). 6 years post qualification technical experience."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is responsible for agricultural and environmental affairs in the province.",
+  "mistakes": [
+   "Not using the correct reference number. Always include CET/2026 in your application. Not attaching a detailed CV. Make sure your CV is comprehensive and includes all relevant experience."
+  ]
+ },
+ "draft": null
 }

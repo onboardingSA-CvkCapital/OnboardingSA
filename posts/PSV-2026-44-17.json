@@ -3,27 +3,46 @@
  "hash": "0dc642c2dea1fec0",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Cooperative Governance is looking for a Chief Director: CWP Implementation (Ec, Wc and Nc) in Pretoria. This is a permanent role focused on implementing and managing CWP processes across provinces.",
-  "read_first": "You must have an undergraduate qualification in Social Sciences/Community Development/Public Administration or equivalent at NQF Level 7. You need 5 years’ experience at a senior managerial level. You must have a valid driver’s license. You must live in the province where you are based.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Applicants must live in the province where the post is based.",
+  "not supported by the advert: Not mentioning proficiency in MS PowerPoint and MS Project. These are advantages, so include them if applicable."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Cooperative Governance is hiring a Chief Director: CWP Implementation (Ec, Wc and Nc) in Pretoria. This is a permanent position focused on implementing and managing the Community Work Programme across different provinces.",
+  "read_first": "Candidates must have an undergraduate qualification in Social Sciences/Community Development/Public Administration or equivalent at NQF Level 7. They must have 5 years’ experience at a senior managerial level. A valid driver’s license is required. Applicants must live in the province where the post is based.",
   "duties": [
-   "Facilitate CWP implementation in allocated provinces. Coordinate CWP processes, policies, and standards. Monitor and report on contract management. Establish provincial stakeholder coordination. Create smart partnerships for CWP impact."
+   "Facilitate the implementation of CWP in allocated provinces.",
+   "Oversee and coordinate the implementation of CWP processes, policies, frameworks, norms and standards.",
+   "Oversee the monitoring and reporting to ensure effective contract management.",
+   "Oversee the establishment and functionality of CWP provincial stakeholder coordination processes.",
+   "Coordinate the establishment, facilitation and implementation of smart partnerships."
   ],
   "requirements": [
-   "Undergraduate qualification in Social Sciences/Community Development/Public Administration or equivalent at NQF Level 7 as recognised by SAQA. 5 years’ experience at a senior managerial level. Proficiency in MS Word. Complete Nyukela Senior Management Pre-Entry Programme before appointment. Valid driver’s license. Intensive travelling. MS PowerPoint and MS Project (advantage). Strategic capacity and leadership. People Management and Empowerment. Programme and project management. Financial management. Change management. Knowledge management. Service delivery innovation. Problem solving and analysis. Client orientation and customer focus. Communication (verbal and written). Technical Competencies: Extensive. Knowledge in Community Development Approaches. Knowledge in Cooperative Governance. Knowledge in Poverty eradication and job creation. Knowledge in Public-private partnerships. Knowledge in Stakeholder relations. Knowledge in Due diligence. Knowledge in Resource mobilisation"
+   "Undergraduate qualification in Social Sciences/Community Development/Public Administration or equivalent qualification at NQF Level 7 as recognised by SAQA. 5 years’ experience at a senior managerial level.",
+   "Proficiency in MS Word.",
+   "Nyukela Senior Management Pre-Entry Programme must be completed before appointment to the post.",
+   "A valid driver’s license.",
+   "Intensive travelling.",
+   "MS PowerPoint and MS Project (advantage).",
+   "Strategic capacity and leadership.",
+   "People Management and Empowerment.",
+   "Programme and project management.",
+   "Financial management.",
+   "Change management.",
+   "Knowledge management."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Cooperative Governance is based in Pretoria. It is looking for a Chief Director for a permanent post.",
+  "about_employer": "The Department of Cooperative Governance is responsible for cooperative governance and related matters in South Africa.",
   "mistakes": [
-   "Not completing the Nyukela Senior Management Pre-Entry Programme. Complete the programme before appointment.",
-   "Not using the new Z83 form. Use the new Z83 form when submitting your application.",
-   "Not attaching a detailed CV. Attach a detailed CV with your application."
+   "Not completing the Nyukela Senior Management Pre-Entry Programme. Complete the programme before appointment. Not using the new Z83 form. Use the new Z83 form when submitting your application. Not attaching a detailed CV. Attach a detailed CV with your application. Not mentioning proficiency in MS PowerPoint and MS Project. These are advantages, so include them if applicable."
   ]
  }
 }

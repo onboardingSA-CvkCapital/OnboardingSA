@@ -3,17 +3,39 @@
  "hash": "4e934c4e72e7eb88",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Including EPMDS in duties. Remove EPMDS from duties. Adding recommendations about Nursing Management and computer skills. Remove these recommendations. Including financial management and leadership skills. These are not stated in the advert."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring an Assistant Manager Nursing - (MCWH) and Paediatric Unit. The post is based in Benedictine Hospital, KwaZulu-Natal, and is permanent.",
-  "read_first": "Applicants must have a Senior certificate/Grade 12 or equivalent. They must have a Diploma/Degree in General Nursing and Midwifery. They must have one year Post Basic Diploma in Advanced Midwifery and Neonatal Nursing Science. They must have at least 09 years experience after registration. They must have at least 5 years of that experience after obtaining the Post Basic qualification. They must have at least 3 years of that experience at management level.",
+  "read_first": "Applicants must have a Senior certificate/Grade 12 or equivalent. They must have a Diploma/Degree in General Nursing and Midwifery. They must have one year Post Basic Diploma in Advanced Midwifery and Neonatal Nursing Science. They must have a minimum of 09 years appropriate experience after registration. They must have at least 5 years of that experience after obtaining the Post Basic qualification. They must have at least 3 years of that experience at management level. They must be currently registered with SANC as General Nurse and Midwife.",
   "duties": [
-   "Provide management and leadership in specialized units. Implement maternal and child health care programmes. Manage resources effectively. Promote patient care and adhere to Batho Pele principles. Develop staff and evaluate EPMDS. Maintain clinical competence. Resolve conflicts and manage absenteeism. Lead implementation of National Core Standards. Ensure quality data management. Ensure compliance with IHRM and OHSC standards in obstetrics and paediatrics units."
+   "Provide effective management and professional leadership in the specialized units.",
+   "Ensure implementation of maternal and child health care programmes.",
+   "Ensure cost effective and appropriate management of resources.",
+   "Display a concern for patients, promoting, advocating and facilitating proper treatment and care.",
+   "Ensure staff development.",
+   "Maintain clinical competence.",
+   "Resolve conflicts, oversee disciplinary and grievance matters.",
+   "Provide leadership in the implementation of the National Core Standards.",
+   "Ensure Quality Data Management.",
+   "Ensure that obstetrics and Gynaecology Units as well as Paediatric ward comply with IHRM and OHSC standards."
   ],
   "requirements": [
-   "Senior certificate/Grade 12 or equivalent qualification. Diploma/Degree in General Nursing and Midwifery. One year Post Basic Diploma in Advanced Midwifery and Neonatal Nursing Science. Current registration with SANC as General Nurse and Midwife. At least 09 years appropriate/recognisable experience after registration as a Professional Nurse with SANC in General Nursing. At least 5 years of the period above must be recognizable experience after obtaining one year Post Basic qualification in Advanced Midwifery and Neonatal Nursing Science. At least 3 years of the period referred to above must be appropriate/recognizable experience at management level. Certificate of service from previous employers is compulsory. Verification of employment from current employer must be endorsed and signed by Human Resource Management. Diploma/Degree in Nursing Management. Computer literacy with proficiency in MS office software application. Financial management skills. Leadership skills. Organizational skills. Decision making skills. Problem solving skills. Knowledge of public service policies and other health related prescripts. Sound knowledge of code of conduct. Good interpersonal skills. Knowledge of Human Resource Management and Labour Relations Act. Knowledge of Public Services Acts, Regulations and Policies. Knowledge and experience in implementation of Batho Pele Principles, patient's right charter and code of conduct. Knowledge on SANC rules and regulations."
+   "Senior certificate/Grade 12 or equivalent qualification.",
+   "Diploma/ Degree in General Nursing and Midwifery.",
+   "One year Post Basic Diploma in Advanced Midwifery and Neonatal Nursing Science.",
+   "Current registration with SANC as General Nurse and Midwife.",
+   "A minimum of 09 years appropriate/ recognisable experience after registration as a Professional Nurse with SANC IN General Nursing.",
+   "At least 5 years of the period above must be recognizable experience after obtaining one year Post Basic qualification in Advanced Midwifery and Neonatal - Nursing Science.",
+   "At least 3 years of the period referred to above must be appropriate/recognizable experience at management level.",
+   "Certificate of service from previous employers is compulsory.",
+   "Verification of employment from current employer, which must be endorsed and signed by Human Resource Management."
   ],
   "documents": [
    "Z83 form",
@@ -21,9 +43,7 @@
   ],
   "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post in Benedictine Hospital.",
   "mistakes": [
-   "Not including the reference number AMN MCWH & Paeds 1/2026. Add the reference number to your application.",
-   "Not attaching a Z83 form. Include the Z83 form with your application.",
-   "Not including verification of employment from current employer. Provide a signed and endorsed verification from your current employer."
+   "Including EPMDS in duties. Remove EPMDS from duties. Adding recommendations about Nursing Management and computer skills. Remove these recommendations. Including financial management and leadership skills. These are not stated in the advert."
   ]
  }
 }

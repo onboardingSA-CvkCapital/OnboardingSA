@@ -3,27 +3,54 @@
  "hash": "58775ead04870ad3",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation wants an Artisan Foreman Grade A (Mechanical). The post is in Tugela Vaal. The role involves supervising and maintaining technical services.",
-  "read_first": "Applicants must have a Trade Test Certificate in Fitter and Turner. They need 5 years of experience after qualification. A valid driver’s license is required.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Including computer literacy in requirements. The advert says 'computercomputer literacy' which is likely a typo. Correct it to 'computer literacy'.",
+  "not supported by the advert: Mentioning the Z83 form in the requirements section. The advert says to use the new Z83 form, but it is not a requirement. Remove it from the requirements list.",
+  "not supported by the advert: Including 'sound interpersonal and leadership skills' in requirements. The advert says 'sound interpersonal and leadership skills', but it is not a requirement. Remove it from the requirements list."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is hiring an Artisan Foreman Grade A (Mechanical) in Tugela Vaal. The role involves supervising technical design, maintenance, and repair of mechanical and electrical equipment.",
+  "read_first": "Applicants must have a Trade Test Certificate in Fitter and Turner. They must have 5 years of post-qualification experience. A valid driver’s license is required.",
   "duties": [
-   "Supervise technical design and production. Supervise and produce design according to specifications. Produce objects with material and equipment. Supervise the maintenance of technical services. Repair mechanical/electrical equipment. Service and maintain equipment according to schedule. Perform administrative functions. Update register on faults. Compile and submit reports. Provide inputs to the maintenance plan. Ensure safety standards are followed. Manage human resources. Supervise and mentor staff. Plan resources and schedule maintenance."
+   "Supervise technical design and production of technical services",
+   "Supervise and produce design according to specifications",
+   "Produce objects with material and equipment according to job specification",
+   "Supervise the maintenance of technical services",
+   "Repair mechanical/electrical equipment structures according to standards",
+   "Service/maintain equipment according to schedule",
+   "Perform administrative and related functions",
+   "Update register on maintained and repaired faults",
+   "Compile and submit reports as required",
+   "Provide inputs to the maintenance plan"
   ],
   "requirements": [
-   "An appropriate Trade Test Certificate in Fitter and Turner. 5 years post qualification experience required. A valid unexpired driver’s license. Knowledge of legal compliance. Computer literacy. Team leadership. Production, process knowledge and skills. Ability to work independently and in a team. Knowledge of project management. Planning, organizing and execution. Technical report writing. Problem solving and analysis, decision making, creativity, self-management, customer focus and responsiveness. Sound interpersonal and leadership skills. Strong verbal and written communication skills. Financial and people management. Willingness to travel throughout South Africa."
+   "An appropriate Trade Test Certificate in Fitter and Turner",
+   "5 years post qualification experience required as an Artisan",
+   "The disclosure of a valid unexpired driver’s license",
+   "Knowledge of legal compliance",
+   "Computer literacy",
+   "Team leadership",
+   "Production, process knowledge and skills",
+   "Ability to work independently and in a team",
+   "Knowledge of project management",
+   "Planning, organizing and execution",
+   "Technical report writing",
+   "Problem solving and analysis, decision making, creativity, self-management, customer focus and responsiveness"
   ],
   "documents": [
-   "Z83 form",
-   "detailed CV"
+   "detailed CV",
+   "Z83 form"
   ],
-  "about_employer": "The Department of Water and Sanitation is hiring for a permanent post in Infrastructure Management.",
+  "about_employer": "The Department of Water and Sanitation is looking for someone to work in Infrastructure Management: Central Operation Cd: Water Resource Infrastructure Operations and Maintenance Dir: Operations Central Div: Maintenance.",
   "mistakes": [
-   "Not quoting the reference number 211226/18. Quote the reference number when applying.",
-   "Not using the new Z83 form. Use the new Z83 form as instructed.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
+   "Including computer literacy in requirements. The advert says 'computercomputer literacy' which is likely a typo. Correct it to 'computer literacy'.",
+   "Mentioning the Z83 form in the requirements section. The advert says to use the new Z83 form, but it is not a requirement. Remove it from the requirements list.",
+   "Including 'sound interpersonal and leadership skills' in requirements. The advert says 'sound interpersonal and leadership skills', but it is not a requirement. Remove it from the requirements list."
   ]
  }
 }

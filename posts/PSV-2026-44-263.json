@@ -3,44 +3,46 @@
  "hash": "46505cd2ca8a75e2",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 2,
+ "tries": 1,
  "failed": false,
+ "verified": true,
+ "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Water and Sanitation is hiring a Finance Clerk Production in Port Elizabeth. The job involves handling payroll, invoices, and financial records for water resource infrastructure operations.",
-  "read_first": "Applicants must have a Senior/Grade 12 certificate with accounting as a passed subject. They must be able to work under pressure.",
+  "intro": "The Department of Water and Sanitation is hiring a Finance Clerk Production in Port Elizabeth. The role involves handling payroll, invoices, and financial records for water resource infrastructure operations.",
+  "read_first": "Applicants must have a Senior/Grade 12 certificate with accounting as a passed subject. They must use the new Z83 form and quote reference number 211226/28 when applying.",
   "duties": [
    "Compile payroll allowances on PERSAL",
    "Check and capture payroll transactions",
    "Liaise with third parties on court maintenance orders",
    "Distribute pay slips to officials",
-   "Submit signed pay point certificates",
-   "Attend to payroll enquiries",
    "Receive and record vendor invoices",
    "Liaise with sections for source documents",
    "Compile invoices to pay vendors on SAP",
-   "Pay creditors within 30 days"
+   "Pay creditors within 30 days",
+   "Perform creditors reconciliation",
+   "Compile payables and accruals reports"
   ],
   "requirements": [
    "Senior/Grade 12 certificate with accounting as a passed subject",
    "Basic knowledge of financial functions and practices",
    "Ability to capture data and use spreadsheets",
-   "Basic knowledge of Public Service Financial legislation",
-   "Knowledge of PFMA, DORA, PSA, PISR, PPPFA, Financial Manual",
+   "Basic knowledge of Public Service Financial legislation (PFMA, DORA, PSA, PISR, PPPFA, Financial Manual)",
    "Knowledge of financial systems like PERSAL and SAP",
    "Good communication skills",
    "Accountability, integrity, honesty and ethical conduct",
-   "Must be able to work under pressure"
+   "Ability to work under pressure"
   ],
   "documents": [
-   "Z83 form",
+   "New Z83 form",
    "Detailed CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is based in Port Elizabeth and is responsible for water resource infrastructure operations.",
+  "about_employer": "The Department of Water and Sanitation is responsible for water resource infrastructure operations in the Eastern Cape.",
   "mistakes": [
    "Not using the new Z83 form. Use the new Z83 form and attach it with your application.",
-   "Not quoting the reference number 211226/28. Include the reference number when submitting your application.",
+   "Not quoting reference number 211226/28. Include the reference number when submitting your application.",
    "Not attaching a detailed CV. Include a detailed CV with your application."
   ]
- }
+ },
+ "draft": null
 }

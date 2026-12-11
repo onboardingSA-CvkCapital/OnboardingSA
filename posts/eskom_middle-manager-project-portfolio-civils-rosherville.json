@@ -3,10 +3,37 @@
  "hash": "02ffe943e4a1da9b",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "Eskom is hiring a Middle Manager Project Portfolio - Civils in Rosherville. The role involves managing the Civils portfolio within Construction Services to ensure sustainable delivery and growth.",
+  "read_first": "Applicants must have a B Eng. / BTech Civil or BSc Civils or Quantity Surveyor at NQF7 with 360 credits. They must have 7 years’ management experience in Power Generation, Transmission or Distribution.",
+  "duties": [
+   "Provide strategic and operational leadership for the Civils portfolio.",
+   "Accountable for overall Civils project delivery performance.",
+   "Ensure profitability, growth and effective cost management.",
+   "Implement and maintain Civils project management best practice.",
+   "Maintain active oversight of project execution.",
+   "Build and maintain key client relationships.",
+   "Drive SHEQ leadership and compliance.",
+   "Lead and manage Civils resources.",
+   "Manage performance, discipline and industrial relations matters.",
+   "Ensure accurate weekly and monthly portfolio and project reporting."
+  ],
+  "requirements": [
+   "Qualification(s): B Eng. / BTech Civil or BSc Civils or Quantity Surveyor at NQF7 with 360 credits.",
+   "Relevant management qualification (e.g., Management Development Programme).",
+   "Experience: 7 years’ management experience in Power Generation, Transmission or Distribution;",
+   "Construction; or a comparable operational environment"
+  ],
+  "documents": [],
+  "about_employer": "Eskom is the national electricity utility of South Africa, responsible for the generation, transmission and distribution of electricity.",
+  "mistakes": [
+   "Mentioning irrelevant experience. Only include experience in Power Generation, Transmission or Distribution; Construction; or a comparable operational environment. Leaving out the NQF7 qualification. Ensure your qualification is at NQF7."
+  ]
+ },
+ "draft": null
 }

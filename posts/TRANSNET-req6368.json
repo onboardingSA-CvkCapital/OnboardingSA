@@ -3,23 +3,29 @@
  "hash": "527f6ca80e14a7e8",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "Transnet is looking for a Snr Specialist: Risk & Compliance in Parktown. The role involves managing governance, risk, audit and compliance for ICT within TRIM.",
-  "read_first": "Applicants must have a relevant Bachelors' Degree in Information Systems or Computer Science. They need 5 - 8 years of ICT experience, including at least 3 years in ICT Governance, Risk and Compliance.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Functional Competencies: Service Change Management. The advert does not say this is required. Remove it.",
+  "not supported by the advert: Functional Competencies: Service Change Design. The advert does not say this is required. Remove it."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Transnet is hiring a Snr Specialist: Risk & Compliance in Parktown. The role involves managing governance, risk, audit and compliance for ICT operations to support business strategies and objectives.",
+  "read_first": "Applicants must have a relevant Bachelors' Degree in Information Systems and/or Computer Science. They need 5 - 8 years related experience, with at least 3 years in ICT Governance, Risk and Compliance.",
   "duties": [
-   "Direct activities related to Governance, Risk, Audit and Compliance",
-   "Implement best practices governance frameworks",
-   "Provide assurance services to ICT Functional areas",
-   "Review ICT process controls effectiveness",
-   "Encourage management to take ownership of control improvement",
-   "Identify and report control deficiencies",
+   "Direct and control activities related to Governance, Risk, Audit and Compliance",
+   "Implement and maintain governance frameworks like COBIT, ITIL, ISO 20000",
+   "Review ICT process controls and ensure they meet business and regulatory requirements",
+   "Monitor internal controls and improve the IT control environment",
+   "Identify and report control deficiencies to stakeholders",
    "Ensure assurance entities are independent and competent",
-   "Plan and execute assurance initiatives",
-   "Identify external compliance requirements",
-   "Confirm compliance with legal and regulatory requirements"
+   "Plan and execute assurance initiatives with findings and recommendations",
+   "Identify and monitor changes in legal and regulatory requirements",
+   "Confirm compliance with policies and legal requirements",
+   "Evaluate and manage IT-related enterprise risk"
   ],
   "requirements": [
    "Relevant Bachelors' Degree in Information Systems and/or Computer Science or related",
@@ -32,15 +38,14 @@
    "Quality management ISO 20 000 and Lean Six Sigma advantageous",
    "Requirement of Trust and Honesty in the handling of Finances as per the National Credit Act Amendment 19",
    "Standard Job Requirements Driver's license",
-   "Develops, documents and implements changes based on requests for change",
-   "Contributes to the improvement of service design activities"
+   "Functional Competencies: Service Change Management",
+   "Functional Competencies: Service Change Design"
   ],
   "documents": [],
-  "about_employer": "Transnet is hiring for a senior role in Parktown. The role reports to the Snr Manager. Grade: E.",
+  "about_employer": "Transnet (Transnet Rail Infrastructure Manager (TRIM)) is hiring for this role.",
   "mistakes": [
-   "Not including the National Credit Act Amendment 19 in the application. Mention it in the application.",
-   "Missing the COBIT and/or ITIL Foundation certification. Include it in the application.",
-   "Not listing the required driver's license. Include it in the application."
+   "Mentioning Functional Competencies: Service Change Management. The advert does not say this is required. Remove it.",
+   "Mentioning Functional Competencies: Service Change Design. The advert does not say this is required. Remove it."
   ]
  }
 }

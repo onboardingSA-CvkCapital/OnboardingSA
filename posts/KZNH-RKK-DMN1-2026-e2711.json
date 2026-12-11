@@ -3,27 +3,52 @@
  "hash": "7a2de94285b89939",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) wants a Deputy Manager Nursing. The post is based at R.K KHAN HOSPITAL in KwaZulu-Natal. The role involves managing nursing care and supporting hospital operations.",
-  "read_first": "You must have a Senior Certificate. You need a Degree or Diploma in General Nursing and Midwifery. You must have 9 years of nursing experience after registration. At least 4 of those years must be in management. You must live in KwaZulu-Natal.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not using the Z83 form. Use the new Z83 form when applying.",
+  "not supported by the advert: Not including the SANC registration number. Add your number at the top of your CV.",
+  "not supported by the advert: Mentioning living in KwaZulu-Natal. This is not mentioned in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Deputy Manager Nursing. The post is based in R.K KHAN HOSPITAL and is permanent.",
+  "read_first": "You must have a Senior Certificate. You must have a Degree/Diploma in General Nursing and Midwifery. You must have a minimum of 9 years experience in Nursing after registration. At least 4 of those years must be at Management Level. You must have current registration with SANC (2026 receipt).",
   "duties": [
-   "Provide leadership in nursing. Implement nursing policies and standards. Plan and manage nursing programs. Ensure compliance with national standards. Coordinate quality improvement projects. Manage nursing staff recruitment and training. Handle disciplinary and grievance issues. Work with multidisciplinary teams. Manage resources effectively. Use statistics for change management. Support hospital and department goals. Advise on nursing standards. Ensure compliance with health standards. Submit reports to the CEO. Support senior management."
+   "Provide strategic leadership and direction within the Nursing component.",
+   "Facilitate implementation of policies, programs, practices, procedures and standards pertaining to Nursing care.",
+   "Plan, manage, co-ordinate, monitor and evaluate quality patient care through management and control of nursing care programs.",
+   "Ensure compliance with National Core Standards.",
+   "Co-ordinate, facilitate and implement quality improvement initiatives.",
+   "Ensure control of recruitment, selection and retention of nursing staff.",
+   "Facilitate training and development for Nursing staff.",
+   "Ensure proper management of disciplinary matters, grievances and Labour issues.",
+   "Establish, maintain and participate in multidisciplinary teams to provide efficient and effective health care.",
+   "Manage and utilize human and material resources cost effectively in accordance with relevant directives and legislation."
   ],
   "requirements": [
-   "Have a Senior Certificate. Have a Degree or Diploma in General Nursing and Midwifery. Be registered with SANC as a Professional Nurse & Midwife. Have 9 years of nursing experience after registration. At least 4 years of that experience must be in management. Be currently registered with SANC (2026 receipt). Provide proof of work experience endorsed by Human Resource (Certificate of Service). Have a Driver’s License. Have a Degree or Diploma in Nursing Administration. Have experience working at a large multidisciplinary facility. Know Public Services Policies, legislation and Regulations. Know nursing care policies, statutory regulations and guidelines including Nursing Act, OHS Act. Have mentorship and supervisory skills. Have good verbal and written communication skills. Know Labour Relations legislation including disciplinary and grievance procedures. Have broad knowledge of Nursing Management. Know financial planning and management practices. Have decision making and problem solving skills."
+   "Senior Certificate.",
+   "Degree/Diploma in General Nursing and Midwifery.",
+   "Registration certificate with SANC as a Professional Nurse & Midwife.",
+   "A minimum of 9 years appropriate/recognisable experience in Nursing after registration as a Professional Nurse with SANC in General Nursing.",
+   "At least 4 years of the period referred to above must be appropriate/recognisable experience at Management Level.",
+   "Current registration with SANC (2026 receipt).",
+   "Proof of current and previous work experience endorsed by Human Resource (Certificate of Service).",
+   "Driver’s License.",
+   "Degree/Diploma in Nursing Administration.",
+   "Working knowledge of Public Services Policies, legislation and Regulations.",
+   "Knowledge of nursing care policies and procedures, statutory regulations and guidelines - including Nursing Act, OHS Act.",
+   "Mentorship, Supervisory skills."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent position at R.K KHAN HOSPITAL.",
+  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post at R.K KHAN HOSPITAL.",
   "mistakes": [
-   "Not including the SANC registration number. Add your number at the top of your CV.",
-   "Not using the Z83 form. Use the new Z83 form when applying.",
-   "Not quoting the reference number. Include RKK/DMN1//2026 in your application."
+   "Not using the Z83 form. Use the new Z83 form when applying. Not including the SANC registration number. Add your number at the top of your CV. Mentioning living in KwaZulu-Natal. This is not mentioned in the advert."
   ]
  }
 }

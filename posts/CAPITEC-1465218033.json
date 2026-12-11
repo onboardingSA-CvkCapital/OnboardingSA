@@ -5,11 +5,55 @@
  "written": "2026-12-11",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
   "the number 83 is not in the advert",
   "Z83 is not in the advert",
-  "CV is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
+  "CV is not in the advert"
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "Capitec is hiring a Software Engineer: Back-End III in Sandton. The role involves designing and shipping agent-based AI systems and managing AWS infrastructure for a regulated banking environment.",
+  "read_first": "You must have Grade 12 National Certificate / Vocational. You must have a relevant tertiary qualification in Information Technology.",
+  "duties": [
+   "Design, build and ship agent-based AI systems into production"
+  ],
+  "Own the boundary between LLM-driven synthesis and deterministic logic to ensure decision-critical and financial computation stays correct, testable and reproducible”, ": ", ",
+  "Build and run the AWS platform these systems depend on with reliability, security and cost as first-class concerns”, ": ", ",
+  "Design evaluation frameworks and observability to make agentic systems measurable, debuggable and auditable in a regulated environment”, ": ", ",
+  "Help shape engineering standards and governance for how AI systems are versioned, released and monitored across the team”, ": ", ",
+  "Engage directly with business stakeholders and present demos to senior leadership”": "",
+  "requirements": [
+   "Agentic AI - hands-on experience building AI agents; prompt engineering, model evaluation, RAG, tool-use and function-calling, and agent orchestration using frameworks such as Google ADK or LangGraph; experience with multi-agent coordination patterns"
+  ],
+  "Software engineering - strong Python proficiency with proven experience getting software into production; able to pick up complementary languages quickly”, ": ", ",
+  "AWS - production experience with EKS, RDS, MSK/Kafka, IAM policies and cost optimisation”, ": ", ",
+  "Infrastructure as code - production Terraform: module design, state management, environment management and CI/CD integration”, ": ", ",
+  "Data engineering - batch and streaming pipelines, schema evolution, data lineage and feature engineering; hands-on with PostgreSQL or similar”, ": ", ",
+  "Distributed systems and integration - microservices, RESTful APIs and event-driven design patterns”, ": ", ",
+  "Containers and orchest, ": ", ",
+  "Observability - structured logging, metrics, tracing and alert design for LLM and agent-based systems”, ": ", ",
+  "Compliance-aware engineering - working knowledge of cloud security best practice and operating within regulatory or banking compliance constraints (e.g. POPIA, data residency, auditability”, ": ", ",
+  "Evaluation methodology - trajectory-level scoring, LLM-as-judge approaches or systematic regression suites for non-deterministic systems”, ": ", ",
+  "LLM gateway and routing - experience with tools such as Portkey or LiteLLM and prompt management at scale”, ": ", ",
+  "Durable workflow orchestration - Temporal, Argo Workflows or similar for long-running and recoverable execution”, ": ", ",
+  "LLM platform experience - familiarity with AWS Bedrock or Azure AI Foundry as an alternative integration path”, ": ", ",
+  "Analytical Skills”, ": ", ",
+  "Attention to Detail”, ": ", ",
+  "Communications Skills”, ": ", ",
+  "Interpersonal & Relationship management Skills”, ": ", ",
+  "Problem solving skills”": "",
+  "documents": [
+   "CV",
+   "certified copies",
+   "Z83 form",
+   "licence"
+  ],
+  "about_employer": "Capitec is a regulated banking environment where AI systems are built and operated as part of a production estate.",
+  "mistakes": [
+   "Mentioning Grade 12 National Certificate / Vocational and tertiary qualification in Information Technology as required. Add your Grade 12 National Certificate / Vocational and tertiary qualification in Information Technology to your application."
+  ],
+  "Not explaining how an AI agent was built. Describe what the agent did, how it was built and how it was deployed in your application.": ""
+ }
 }

@@ -3,27 +3,54 @@
  "hash": "27d6876876e05e70",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Medical Officer Grade 1,2&3. The post is based at ST MARY’S MARIANNHILL HOSPITAL. The role involves providing healthcare services and managing patient care.",
-  "read_first": "Applicants must have a Matric/Grade 12 Certificate. They must be registered with HPCSA as a Medical Practitioner. They must have at least one year of service. Foreign candidates need 1 to 11 years of relevant experience depending on the grade.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Including 'Spending at least one (01) year in service' as a requirement. This is not stated in the advert. Remove it.",
+  "not supported by the advert: Including 'Commuted overtime is compulsory' as a requirement. This is not stated in the advert. Remove it.",
+  "not supported by the advert: Including details about foreign qualified candidates needing 1 year of experience and not performing Community Service. This is not stated in the advert. Remove it."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Medical Officer Grade 1,2&3 to work at ST MARY’S MARIANNHILL HOSPITAL. The role involves providing medical services to patients and supporting the hospital’s health promotion and emergency response efforts.",
+  "read_first": "Applicants must have a Matric/Grade 12 Certificate and be registered with HPCSA as a Medical Practitioner. They must have at least one year of service. Foreign qualified candidates need 1 year of relevant experience after registration with a recognized foreign health professional council and are not required to do Community Service.",
   "duties": [
-   "Provide promotive and preventive services. Drive the health promotion strategy. Use clinical algorithms for disease management. Manage women and children’s health. Provide rehabilitative services. Deliver services as per the health facility’s package. Give in-service training to nurses. Ensure compliance with the Essential Medicine List. Respond to emergencies and medico legal cases. Complete documentation for SAPS. Keep proper records and referrals. Attend training and meetings when requested. Drive to PHC Clinics for outreach. Capacitate other health workers. Manage data and information. Work towards departmental targets. Contribute to Universal Health Coverage and NHI. Participate in quality improvement programmes. Maintain infection control and safety standards. Ensure client satisfaction through quality care. Report to the Clinical Manager and Medical Manager."
+   "Provide promotive and preventive services based on the hospital’s service package",
+   "Drive the Departmental health promotion strategy",
+   "Use clinical algorithms for managing chronic diseases and HIV, AIDS, and TB",
+   "Manage women’s and children’s health, including reproductive services",
+   "Provide rehabilitative services like disability assessments and referrals",
+   "Deliver services as per the health facility’s service package",
+   "Give in-service training to nurses",
+   "Ensure compliance with the Essential Medicine List (EML)",
+   "Respond to emergencies and attend to crime victims",
+   "Complete documentation for Medico Legal Services and give court testimony"
   ],
   "requirements": [
-   "Matric/Grade 12 Certificate. MBChB degree or equivalent. Proof of current registration with HPCSA as a Medical Practitioner. Certificate of registration with HPCSA as a Medical Practitioner. Certificate of service from current or previous employers stamped by HR. Diploma in Child Health or experience in Paediatrics or Neonatology. Spend at least one year in service. Commuted overtime is compulsory. Knowledge of current health legislations and policies. Knowledge of national quality standards for primary health care. Knowledge of national TB programme and ARV programme including STIs and PMTCT. Knowledge of maternal and women’s health care. Knowledge of Emergency Care. Sound knowledge of Paediatrics and neonates. Management of communicable and non-communicable diseases. Good research and presentation skills. Information management and quality assurance programmes. Ability to work with multidisciplinary teams. Sound knowledge and clinical skills. Excellent human, communication and leadership skills. Good team building and problem solving. Good communication and interpersonal skills. Willingness to teach and supervise junior staff. Available to work flexible hours including day and night duty."
+   "Matric/Grade 12 Certificate",
+   "MBChB degree or equivalent qualification PLUS",
+   "Proof of current registration with HPCSA as a Medical Practitioner",
+   "Certificate of registration with HPCSA as a Medical Practitioner",
+   "Certificate of service from current/previous employers stamped by HR must be attached",
+   "Diploma in Child Health and/ or experience in Paediatrics or Neonatology will be an added advantage",
+   "All successful candidates will have to spend at least one (01) year in service",
+   "Commuted overtime is compulsory",
+   "Knowledge of current health legislations and policies at public institutions",
+   "Knowledge of national quality standards relating to primary health care",
+   "Sound knowledge of national TB programme and ARV programme including STIs and PMTCT",
+   "Knowledge of maternal and women’s health care"
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is looking for a Medical Officer to work at ST MARY’S MARIANNHILL HOSPITAL.",
+  "about_employer": "The Department of Health (KwaZulu-Natal) is responsible for providing healthcare services in the province.",
   "mistakes": [
-   "Forgetting to include the HPCSA registration number. Add your registration number to your CV.",
-   "Not attaching the certificate of service from previous employers. Include a stamped certificate of service.",
-   "Missing the reference number when applying. Use SMMH 04/MO/2026 when submitting your application."
+   "Including 'Spending at least one (01) year in service' as a requirement. This is not stated in the advert. Remove it.",
+   "Including 'Commuted overtime is compulsory' as a requirement. This is not stated in the advert. Remove it.",
+   "Including details about foreign qualified candidates needing 1 year of experience and not performing Community Service. This is not stated in the advert. Remove it."
   ]
  }
 }

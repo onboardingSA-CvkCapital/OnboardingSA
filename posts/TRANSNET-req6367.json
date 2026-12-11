@@ -5,10 +5,49 @@
  "written": "2026-12-11",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
   "the number 83 is not in the advert",
+  "SANC is not in the advert",
   "CV is not in the advert",
   "Z83 is not in the advert"
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "Transnet is hiring a Snr Specialist: Cyber Security Engineer in Parktown. The role involves protecting the company's digital systems and infrastructure from cyber threats.",
+  "read_first": "Applicants must have a Bachelor’s degree in computer science or related field. Minimum 5 years of experience in information security. A driver’s license is required.",
+  "duties": [
+   "Implement security standards and best practices for Transnet",
+   "Develop and maintain cybersecurity strategies and policies",
+   "Benchmark industry best practices and technology trends",
+   "Ensure cybersecurity R&D is included in the business plan",
+   "Provide input to KPIs for information security",
+   "Implement cyber defence infrastructure",
+   "Conduct security reviews and provide improvement reports",
+   "Administer antivirus and audit systems",
+   "Implement infrastructure for organisational policies",
+   "Align with business architecture team"
+  ],
+  "requirements": [
+   "IT National Higher Diploma, Bachelor’s degree in computer science, information technology, software, computer engineering, information systems or cyber security or related field",
+   "At least one of the following certifications from a professional body: CISSP, CISM, CISA, SSCP, ISSAP, ISSEP, ISSMP, CCSA",
+   "Minimum 5 years of experience in information security",
+   "Experience in authentication, security testing, intrusion, detection/prevention, incident response, attacks and counter measures, cryptography, malicious code counter measures, system security, network infrastructure, access control, assessments and audits",
+   "Requirement of trust and honesty in handling finances as per the National Credit Act Amendment 19",
+   "Must undergo Lifestyle Audit",
+   "Travel as required by business",
+   "Driver’s license",
+   "Functional/technical competencies: TCP, Internet protocol, DNS, dynamic host configuration, traffic analysis, open system interconnection model, information technology infrastructure library, packet level analysis, VPN security, OS hardening techniques, VOIP, jamming techniques, computer coding, identifying anomalies or malicious malware, tuning sensors",
+   "General behavioural competencies: analytical, logical, structured and precise, interpersonal skills, motivate self and others, innovative, risk management, attention to detail, highly alert, quick thinker, self-confident, good communicator, good listener",
+   "Transnet behavioural competencies: strategy & sustainability, inspirational leadership, business performance and delivery, relationship management, corporate governance & compliance"
+  ],
+  "documents": [],
+  "about_employer": "Transnet is hiring for a senior role in cyber security within its rail infrastructure management division.",
+  "mistakes": [
+   "Mentioning SANC registration number. The advert does not require this.",
+   "Including CV in the documents list. The advert does not ask for a CV.",
+   "Including Z83 form in the documents list. The advert does not ask for this."
+  ]
+ }
 }

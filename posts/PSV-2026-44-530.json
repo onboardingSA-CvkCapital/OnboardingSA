@@ -3,10 +3,41 @@
  "hash": "6879408f0cbe7b1d",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Education (Limpopo) is hiring for a Senior Personnel Practitioner: Human Resource Condition of Service post. The role involves managing conditions of service and employee benefits for staff.",
+  "read_first": "Applicants must have a Matric/Grade 12 plus NQF level 6 qualification in Human Resource Management or related field. They must have at least 3 years’ relevant experience.",
+  "duties": [
+   "Monitor conditions of service for educators and public service staff.",
+   "Track employee benefits like housing allowances and pensions.",
+   "Process resignations and update records.",
+   "Approve conditions of service on PERSAL.",
+   "Compile monthly reports for management."
+  ],
+  "requirements": [
+   "Matric/Grade 12 plus NQF level 6 qualification as recognized by SAQA in Human Resource Management/Public Management/Public Administration or any related qualification.",
+   "Certificate/Proof of Introductory PERSAL.",
+   "At least 3 years’ relevant experience in Human Resource Management or related field.",
+   "A valid driver’s license except for people with disabilities.",
+   "Problem-solving and analysis skills.",
+   "Programme & Project Management skills.",
+   "Knowledge of Public Service Regulatory Framework.",
+   "Excellent communication skills.",
+   "Planning and organizing skills.",
+   "Functional computer literacy in MS Word, MS Excel, MS Power Point and MS Outlook."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Education (Limpopo) is hiring for two permanent posts in Corporate Management.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form as specified. Sending applications after 22 January 2027. Submit applications before 22 January 2027."
+  ]
+ },
+ "draft": null
 }

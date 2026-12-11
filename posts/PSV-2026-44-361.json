@@ -3,10 +3,32 @@
  "hash": "10eee23ec117735f",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Protected Areas Clerk. The post is based in Erfenis Dam Nature Reserve (Theunissen) and is permanent.",
+  "read_first": "Applicants must be residents of Theunissen or adjacent Farms. A Senior Certificate or Certificate in Office Administration is required.",
+  "duties": [
+   "Handle revenue according to Treasury Regulations.",
+   "Manage entrance control to the Reserve.",
+   "Handle enquiries and bookings.",
+   "Safeguard the building and equipment under control."
+  ],
+  "requirements": [
+   "Senior Certificate or Certificate in Office Administration"
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Protected Areas Clerk.",
+  "mistakes": [
+   "Applying from outside Theunissen or adjacent Farms. Only residents of Theunissen and adjacent Farms will be considered.",
+   "Not using the Z83 form. Use the new Z83 form and attach a detailed CV."
+  ]
+ },
+ "draft": null
 }

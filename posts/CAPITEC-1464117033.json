@@ -5,10 +5,45 @@
  "written": "2026-12-11",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "the number 83 is not in the advert",
-  "Z83 is not in the advert",
+  "SANC is not in the advert",
   "CV is not in the advert"
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "Capitec is hiring a Data Analyst II in Sandton. The role involves analysing data to support business decisions and improve client strategies.",
+  "read_first": "You must have a Bachelor's Degree in Analytical/Data/Technical or Other. You need at least 5 years' experience in data analysis, with a significant portion in financial services or banking.",
+  "duties": [
+   "Analyse sales, product and client data to identify trends and areas for improvement",
+   "Turn complex datasets into clear insights that support business decisions",
+   "Analyse client journeys to find where clients drop off and what influences conversion",
+   "Provide insights that help shape product strategies and client value propositions",
+   "Analyse who the company is selling to and identify ways to improve targeting",
+   "Support analysis across sales performance, risk, pricing and fees",
+   "Work with data across multiple products and datasets",
+   "Identify opportunities to improve client targeting and product propositions"
+  ],
+  "requirements": [
+   "Strong SQL and Python capability, with experience analysing large and complex datasets",
+   "Strong analytical and problem-solving skills",
+   "Ability to move beyond reporting and translate data into commercially relevant insights",
+   "Strong data storytelling, presentation and stakeholder communication skills",
+   "Understanding of how data can inform product, sales and client strategy",
+   "Ability to work across multiple products and datasets rather than analysing one product in isolation",
+   "Experience delivering insights that influence business decisions and measurable outcomes",
+   "Technical skills: SQL and Python are the minimum technical requirements for this role",
+   "Advanced SQL - complex query writing and large dataset management",
+   "Python - data manipulation and visualisation (pandas, numpy, matplotlib or similar)",
+   "Advanced visualisations and dashboards - Power BI, Tableau or similar",
+   "Advanced Excel"
+  ],
+  "documents": [],
+  "about_employer": "Capitec is hiring for a Data Analyst II role in Sandton.",
+  "mistakes": [
+   "Not including the SANC registration number in the CV. Add your number at the top of your CV.",
+   "Not having a Bachelor's Degree in Analytical/Data/Technical or Other. Make sure you meet the minimum qualification requirement."
+  ]
+ }
 }

@@ -3,27 +3,49 @@
  "hash": "297c15c4d3681e6f",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Employment and Labour wants a Director: Financial Reporting. The post is based in Pretoria, Gauteng. The role involves managing financial reporting and compliance.",
-  "read_first": "Applicants must have an undergraduate degree in Accounting, Finance or Business Management. They need 5 years of managerial experience. They must live in South Africa. They must be able to work in a public service environment.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Applicants must have an undergraduate qualification (NQF level 7) in Accounting/Finance/Business Management or (Administration). They must have 5 years’ functional experience at middle/senior managerial level. They must use the new Z83 form and attach a detailed CV.",
+  "not supported by the advert: Not quoting the reference number. Quote HR 5/1/2/3/44.",
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form.",
+  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Employment and Labour is hiring a Director: Financial Reporting. The post is based in Pretoria, Gauteng. The role involves managing financial reporting and compliance.",
+  "read_first": "Applicants must have an undergraduate qualification (NQF level 7) in Accounting/Finance/Business Management or (Administration). They must have 5 years’ functional experience at middle/senior managerial level. They must use the new Z83 form and attach a detailed CV.",
   "duties": [
-   "Manage financial reporting compliance. Operate financial systems accurately. Ensure statutory compliance and audit readiness. Manage Directorate resources."
+   "Manage the implementation and compliance of legislative prescripts, policies and procedures within Financial Reporting Directorate.",
+   "Manage the operations of the financial system and its sub modules to ensure complete and accurate financial reporting.",
+   "Manage a process of compliance with statutory requirements, audit and the policies and procedures management processes.",
+   "Manage resources in the Directorate."
   ],
   "requirements": [
-   "Undergraduate qualification (NQF level 7) in Accounting/Finance/Business Management or (Administration). 5 years’ functional experience at middle/senior managerial level in financial management environment. Knowledge of Compensation Fund policies, procedures and processes. Technical knowledge. Knowledge of relevant stakeholders. Knowledge of financial management models processes and techniques. Knowledge of data and records management. Knowledge of customer service (Batho Pele Principles). Knowledge of fund governance and risk management. Knowledge of budgeting and financial management. Knowledge of COIDA. Knowledge of public service regulation. Knowledge of public service act. Knowledge of legislative. Knowledge of national treasury regulations. Knowledge of public finance management act (PFMA). Knowledge of white paper on transformation of public services. Skills in technical proficiency. Skills in communication (verbal and written). Skills in managing interpersonal conflict. Skills in problem solving. Skills in people and performance management. Skills in planning and organising. Skills in analytical thinking. Skills in decision making. Skills in team leadership. Skills in negotiation. Skills in programme and project management. Skills in financial management."
+   "Undergraduate qualification (NQF level 7) in Accounting/Finance/Business Management or (Administration). 5 years’ functional experience at middle/senior managerial level in financial management environment.",
+   "Knowledge of Compensation Fund policies, procedures and processes.",
+   "Technical knowledge.",
+   "Knowledge of relevant stakeholders.",
+   "Knowledge of financial management models processes and techniques.",
+   "Knowledge of data and records management.",
+   "Knowledge of customer service (Batho Pele Principles).",
+   "Knowledge of fund governance and risk management.",
+   "Knowledge of budgeting and financial management.",
+   "Knowledge of COIDA.",
+   "Knowledge of public service regulation.",
+   "Knowledge of public service act."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is hiring for a permanent position in Pretoria, Gauteng.",
+  "about_employer": "The Department of Employment and Labour is hiring for a permanent post in Pretoria, Gauteng.",
   "mistakes": [
+   "Not quoting the reference number. Quote HR 5/1/2/3/44.",
    "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not quoting the reference number. Quote HR 5/1/2/3/44."
+   "Not attaching a detailed CV. Attach a detailed CV."
   ]
  }
 }

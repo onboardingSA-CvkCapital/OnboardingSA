@@ -3,27 +3,41 @@
  "hash": "eb1fe1845ce3be01",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Employment and Labour is hiring Employer Assessment Clerk posts. The job is based in Pretoria, Gauteng, and is permanent.",
-  "read_first": "You must have a grade 12 with Accounting as a passed subject. No experience is needed. You must be able to work with COIDA.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Employment and Labour is hiring Employer Assessment Clerk posts. These posts are based in Pretoria and are permanent. The job involves handling employer assessments and related administrative tasks.",
+  "read_first": "You must have a grade 12 with Accounting as a passed subject. You must use the new Z83 form and attach a detailed CV. Priority will be given to Persons with disability, Indians and Whites.",
   "duties": [
-   "Handle employer assessment process. Render revisions to the assessment process. Perform general administration functions. Conduct employer inspections. Enforce non-reporting. Conduct employer audits. Conduct employer verifications. Manage conflicts. Think critically and innovatively. Communicate effectively. Ensure quality assurance. Manage knowledge. Manage risks. Deliver innovative service. Develop stakeholder relations."
+   "Handle employer assessment process. Render revisions to the assessment process. Perform general administration functions."
   ],
   "requirements": [
-   "A grade 12 with Accounting as a passed subject. No Experience. Knowledge of Financial Management. Knowledge of Financial Risk Management and Control. Knowledge of Financial Accounts Management. Knowledge of Employer Assessment and Auditing. Knowledge of Revision of Assessment. Knowledge of Financial Compliance and Reporting. Knowledge of Monitoring and Assurance. Knowledge of Compensation Fund, policies and procedures. Knowledge of White paper transformation. Knowledge of Public Service Regulations (PSR). Knowledge of PFMA and National Treasury Regulations. Knowledge of Public Service Act (PSA). Knowledge of Labour Relation Act. Knowledge of Legislative. Requirements: COIDA. Skills in Employer Inspections. Skills in Enforcements and non-reporting. Skills in Employer Audits. Skills in Employer Verifications. Skills in Conflict Management. Skills in Critical and Innovative Thinking. Skills in Communication. Skills in Quality Assurance. Skills in Knowledge Management. Skills in Risk Management. Skills in Service Delivery Innovation. Skills in Stakeholder Development & Relations"
+   "A grade 12 with Accounting as a passed subject.",
+   "No Experience.",
+   "Knowledge of Financial Management.",
+   "Knowledge of Financial Risk Management and Control.",
+   "Knowledge of Financial Accounts Management.",
+   "Knowledge of Employer Assessment and Auditing.",
+   "Knowledge of Revision of Assessment.",
+   "Knowledge of Financial Compliance and Reporting.",
+   "Knowledge of Monitoring and Assurance.",
+   "Knowledge of Compensation Fund, policies and procedures.",
+   "Knowledge of White paper transformation.",
+   "Knowledge of Public Service Regulations (PSR)."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is hiring Employer Assessment Clerk posts. The job is based in Pretoria, Gauteng, and is permanent.",
+  "about_employer": "The Department of Employment and Labour is hiring for Employer Assessment Clerk posts in Pretoria. The post is permanent and pays R280,278 a year.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not quoting the reference number. Quote HR 5/1/2/3/55."
+   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV."
   ]
  }
 }

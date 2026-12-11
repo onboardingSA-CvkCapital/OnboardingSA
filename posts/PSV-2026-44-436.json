@@ -4,9 +4,41 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is looking for an Organisational Development Practitioner. The role is based in Polokwane and is a permanent position.",
+  "read_first": "Applicants must have Grade 12 and a NQF level 6 qualification in Organisation and Work study, Management Services, Production Management, Operations Management, or Industrial and Organisation Psychology. They must have at least 1-2 years’ experience in organisational development.",
+  "duties": [
+   "Conduct work study investigations to advise on organisational structure, post provision and overall organisational efficiencies.",
+   "Conduct Job analysis and evaluation for grading of mandatory and non-mandatory jobs.",
+   "Facilitate the development of job descriptions and job profiles.",
+   "Conduct business process management and improvement."
+  ],
+  "requirements": [
+   "Grade 12 plus an appropriate qualifications NQF level 6 in Organisation and Work study, Management Services, Production Management, Operations Management, Industrial and Organisation Psychology tertiary qualification as recognized by SAQA.",
+   "At least 1-2 years’ experience in organisational development environment.",
+   "A valid driver’s licence (with exception of people with disabilities).",
+   "Knowledge of the legislative framework governing the Public Service, i.e.",
+   "Public Service Act, Public Service Regulations, Labour Relations Act, Public Finance Management Act, etc.",
+   "Experience in organisational development practices.",
+   "Organisational design.",
+   "Job evaluation system.",
+   "Job descriptions & job profile development.",
+   "Business process re-engineering.",
+   "Workstudy techniques (Method study and work measurement).",
+   "Understanding of Amended 2015 Directive on changes to organisational structures by Departments, Organisational design toolkit."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Polokwane and operates in multiple districts across Limpopo.",
+  "mistakes": [
+   "Not quoting the reference number LDARD. Always include the reference number on your application. Not using the new Z83 form. Use the Z83 form as specified."
+  ]
+ },
+ "draft": null
 }

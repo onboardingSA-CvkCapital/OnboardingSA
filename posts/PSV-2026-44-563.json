@@ -3,10 +3,39 @@
  "hash": "4becc33dc16b2e05",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Education (Limpopo) is hiring two Registry Clerk: Records Management posts. The roles are based in Sekhukhune East and Vhembe West. The job involves managing records and handling correspondence.",
+  "read_first": "Applicants must have a Matric/Grade 12/NQF 4 qualification. No experience is specified. No licence or registration is required. No mention of where you must live or age.",
+  "duties": [
+   "Manage records and provide registry services.",
+   "Handle incoming and outgoing letters.",
+   "Keep files in order.",
+   "Write reports.",
+   "Communicate with people.",
+   "Use computers for office tasks."
+  ],
+  "requirements": [
+   "Matric/Grade 12/NQF 4 qualification as recognized by SAQA.",
+   "Qualification in Public Administration/Human Resource Management/Public Management/Archives is an added advantage.",
+   "Knowledge of Public Service regulations, policies and legislations.",
+   "Ability to write reports.",
+   "Good communication skills.",
+   "Good organizing skills.",
+   "Functional computer literacy with Ms word, PowerPoint, Excel and Outlook."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Education (Limpopo) is hiring for posts in Corporate Management.",
+  "mistakes": [
+   "Not using the correct reference numbers. Quote LDoE 115/10/2026 and LDoE 116/10/2026. Not attaching a detailed CV. Include a CV with your application."
+  ]
+ },
+ "draft": null
 }

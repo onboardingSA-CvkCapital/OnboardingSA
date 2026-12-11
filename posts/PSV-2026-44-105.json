@@ -1,29 +1,56 @@
 {
  "id": "PSV-2026-44-105",
- "hash": "c2d39a3e67a09872",
+ "hash": "fd75db8b9e289156",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is hiring a Physiotherapist Grade 1 to 3 (6/8th) at Alexandra Hospital. The job involves providing physiotherapy services and managing administrative tasks.",
-  "read_first": "Applicants must have a qualification that allows registration with the Health Professions Council of South Africa (HPSCA) as a Physiotherapist. RSA-qualified candidates need 10 years experience for Grade 2 and 20 years for Grade 3. Foreign-qualified candidates need 11 years for Grade 2 and 21 years for Grade 3.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Including required skills and competencies not stated in the advert. Only include qualifications and experience mentioned.",
+  "not supported by the advert: Mentioning a valid drivers’ license as an added advantage when it is not stated in the advert. Check the advert for any mention of a license.",
+  "not supported by the advert: Including willingness to travel and work extended hours as requirements when the advert does not state this. Only include what is explicitly mentioned."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Home Affairs is looking for a Deputy Director: Business Intelligence in Tshwane. This is a permanent role involving managing data and analytics for the department's operations.",
+  "read_first": "Applicants must have an undergraduate qualification at NQF level 6 in specific fields. They need 3 years of experience in a BI environment. A valid drivers’ license is an added advantage.",
   "duties": [
-   "Provide physiotherapy services to individuals and groups. Manage human and physical resources. Do administrative tasks related to physiotherapy. Teach undergraduates in clinical education. Keep up with professional development. Take part in outreach and stakeholder work."
+   "Manage BI coordination operations for the Branch",
+   "Collect, review, and validate customer data",
+   "Monitor analytics and implement new data analysis methods",
+   "Review customer files to ensure data integrity",
+   "Analyze department processes and report on analytics and financials",
+   "Interact with data sources for tactical conclusions",
+   "Audit data quality and make recommendations",
+   "Extract insights from datasets and translate into business conclusions",
+   "Conduct risk analysis and collect intelligence data",
+   "Ensure sustainable BI solutions and data visualisation"
   ],
   "requirements": [
-   "Have a qualification that allows registration with the Health Professions Council of South Africa (HPSCA) as a Physiotherapist. Be registered with the HPCSA as a Physiotherapist. Have 10 years relevant experience after registration for Grade 2 (RSA-qualified). Have 11 years relevant experience after registration for Grade 2 (foreign-qualified). Have 20 years relevant experience after registration for Grade 3 (RSA-qualified). Have 21 years relevant experience after registration for Grade 3 (foreign-qualified). Have a valid Code (B/EB) driver licence. Know physiotherapy assessment, treatment, rehabilitation and health promotion. Be able to think critically and make evidence-informed decisions. Know physical health conditions, mental health disorders, intellectual disabilities and physiotherapy interventions. Know health legislation, regulations and ethical standards. Know Public Health Acts, policies, procedures and clinical governance frameworks. Be able to identify and implement risk management strategies. Be committed to evidence-based practice and continuous learning. Know people management, performance management and staff development practices. Be able to compile monthly reports and maintain service statistics."
+   "Undergraduate qualification in Business Management, Public Management, BSc Information Science or Social Sciences at NQF level 6 as recognised by SAQA",
+   "3 Years’ experience in an Assistant Director (Junior Management) level in a Business Intelligence (BI) environment",
+   "Knowledge of the South African Constitution",
+   "Knowledge of Immigration Act, Refugee Act and Citizenship Act",
+   "Sound knowledge and understanding of the Citizenship Act and Identification Act",
+   "Knowledge and understanding of Civic Services legislation and Prescripts",
+   "Knowledge of the Public Service Regulations Act",
+   "Knowledge of IT governance frameworks (COBIT, ITIL, ISO/IEC 20000)",
+   "Knowledge of Service Model, Operating Model, Revenue Model and Delivery Model Design",
+   "Knowledge of the Public Finance Management Act (PFMA) and National Treasury Regulations",
+   "Knowledge of International Immigration Practices",
+   "Knowledge of Government Programme of Action and Medium-Term Expenditure Framework (MTEF)"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Health and Wellness (Western Cape) is hiring for a permanent post at Alexandra Hospital.",
+  "about_employer": "The Department of Home Affairs is responsible for managing immigration, citizenship, and identity services in South Africa.",
   "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form when applying.",
-   "Not attaching a detailed CV. Include a detailed CV with your application.",
-   "Not including the HPCSA registration number. Add your HPCSA registration number to your CV."
+   "Including required skills and competencies not stated in the advert. Only include qualifications and experience mentioned.",
+   "Mentioning a valid drivers’ license as an added advantage when it is not stated in the advert. Check the advert for any mention of a license.",
+   "Including willingness to travel and work extended hours as requirements when the advert does not state this. Only include what is explicitly mentioned."
   ]
  }
 }

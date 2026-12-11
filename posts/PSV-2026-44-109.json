@@ -1,29 +1,56 @@
 {
  "id": "PSV-2026-44-109",
- "hash": "80c5ba6006e27c3f",
+ "hash": "b468a5b6e6df3eff",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is hiring a Household Aid. The post is based in Swartland Hospital, Malmesbury. The job involves cleaning and supporting hospital operations.",
-  "read_first": "Applicants must have basic numeracy and literacy. They need experience in a hospital cleaning environment. They must be willing to work shifts, weekends, night-duty and overtime.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Mentioning preference for certain groups. Do not mention any preference in your application.",
+  "not supported by the advert: Not including the Nyukela certificate. Include the Nyukela certificate (Pre-entry Certificate to the SMS) with your application.",
+  "not supported by the advert: Not using the correct reference number. Include reference number 3/1/1/1/2026/423 in your application."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Land Reform and Rural Development is hiring a District Director in George / Beafort West. The post is based in the Western Cape and involves managing land reform and rural development projects.",
+  "read_first": "Applicants must have a Bachelor’s Degree or Advanced Diploma in Business Administration or related field at NQF level 7. They must have at least 5 years of managerial experience. A valid driver’s licence is required.",
   "duties": [
-   "Clean hospital areas to keep them hygienic. Do food service tasks. Manage cleaning supplies and stock. Help nursing staff with domestic tasks. Handle waste properly. Improve personal skills and ethics."
+   "Provide capacity building and NARYSEC services.",
+   "Support community development projects.",
+   "Coordinate NARYSEC project implementation.",
+   "Reduce household poverty through CRDP.",
+   "Provide strategic land acquisition services.",
+   "Procure service providers for project proposals.",
+   "Coordinate land acquisition implementation.",
+   "Facilitate poverty reduction and cooperative development.",
+   "Promote rural businesses and development financing.",
+   "Manage business plans for agrarian projects."
   ],
   "requirements": [
-   "Minimum educational qualification: Basic numeracy and literacy. Experience: Appropriate cleaning experience in a hospital environment. Inherent requirements of the job: Ability to do physical hard work and stand for long hours. Willingness to relieve in other departments when required. Willingness to work shifts, weekends, night-duty, and overtime. Competencies (knowledge/skills): Good interpersonal skills. Good verbal, as well as written communication skills. Appropriate knowledge with the use of the cleaning equipment, cleaning materials and cleaning detergents and stock"
+   "A Grade 12 Certificate and a Bachelor’s Degree or Advanced Diploma in Business Administration/Public Management/Public Administration/Project Management/Bachelor of Arts in Sociology/Anthropology/Community Development Studies (NQF level 7) or related equivalent qualification and a Nyukela certificate (Pre-entry Certificate to the SMS) submitted prior to appointment.",
+   "At least 5 years of experience at middle/senior managerial level in the relevant environment.",
+   "Experience in the implementation and management of projects.",
+   "A valid driver’s licence.",
+   "A thorough understanding of project management.",
+   "Understanding of corporate governance principles.",
+   "Ability to implement performance management and monitoring systems.",
+   "Knowledge of government systems.",
+   "Ability to think conceptually when analysing data designing concepts to modify corporate policies, procedures and processes.",
+   "Project management.",
+   "Coaching and mentoring (though leadership).",
+   "Analytical thinking."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health and Wellness (Western Cape) is based in the Western Cape. It is hiring for a permanent position at Swartland Hospital.",
+  "about_employer": "The Department of Land Reform and Rural Development is responsible for managing land reform and rural development projects in the Western Cape.",
   "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form when applying.",
-   "Not attaching a detailed CV. Include a detailed CV with your application.",
-   "Sending an application after the closing date. Apply before 21 December 2026, 17:00PM."
+   "Mentioning preference for certain groups. Do not mention any preference in your application.",
+   "Not including the Nyukela certificate. Include the Nyukela certificate (Pre-entry Certificate to the SMS) with your application.",
+   "Not using the correct reference number. Include reference number 3/1/1/1/2026/423 in your application."
   ]
  }
 }

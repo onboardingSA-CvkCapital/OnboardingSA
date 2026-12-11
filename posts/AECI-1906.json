@@ -3,44 +3,51 @@
  "hash": "569040b7647a07f3",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "the number 83 is not in the advert",
+  "CV is not in the advert",
+  "Z83 is not in the advert"
+ ],
+ "post": null,
+ "draft": {
   "intro": "AECI is hiring a Production Manager in Burgersdorp, Eastern Cape. The role involves leading manufacturing operations and ensuring production targets are met safely and efficiently.",
-  "read_first": "Applicants must have a National Diploma or Degree in Production Management, Operations Management, Engineering, or a related field. Minimum 5 years' experience in manufacturing or production is required.",
+  "read_first": "Applicants must have a National Diploma or Degree in Production Management, Operations Management, Engineering, or a related field. They must have at least 5 years' experience in manufacturing and 3 years' experience managing production teams.",
   "duties": [
-   "Lead and manage daily production activities",
-   "Ensure production targets are achieved safely and on time",
+   "Lead and manage day-to-day production activities",
+   "Ensure production targets are achieved safely and on schedule",
    "Monitor operational performance and take corrective actions",
    "Optimise use of labour, equipment, and materials",
    "Ensure compliance with SOPs and GMP requirements",
    "Coordinate production schedules with other teams",
    "Ensure availability of labour, materials, and equipment",
-   "Manage production supervisors and teams",
-   "Promote a safe working environment and compliance",
-   "Drive initiatives to improve productivity and efficiency"
+   "Identify capacity constraints and suggest improvements",
+   "Lead, coach, and develop production supervisors and teams",
+   "Manage employee performance and disciplinary processes"
   ],
   "requirements": [
    "National Diploma or Degree in Production Management, Operations Management, Engineering, or a related field",
-   "Leadership or Middle Management qualification",
-   "Lean Manufacturing qualification",
-   "Continuous Improvement qualification",
-   "Project Management qualification",
+   "Leadership or Middle Management qualification (advantageous)",
+   "Lean Manufacturing qualification (advantageous)",
+   "Continuous Improvement qualification (advantageous)",
+   "Project Management qualification (advantageous)",
    "Minimum 5 years' experience in manufacturing or production",
-   "Minimum 3 years' experience managing production teams",
-   "Experience in Animal Feed, Agricultural, Chemical, or FMCG manufacturing",
-   "Lean Manufacturing implementation experience",
-   "Continuous Improvement experience",
-   "Production Planning experience",
-   "ISO and/or GMP manufacturing experience"
+   "Minimum 3 years' experience managing or leading production teams",
+   "Experience in Animal Feed, Agricultural, Chemical, or FMCG manufacturing (advantageous)",
+   "Lean Manufacturing implementation experience (advantageous)",
+   "Continuous Improvement experience (advantageous)",
+   "Production Planning experience (advantageous)",
+   "ISO and/or GMP manufacturing experience (advantageous)"
   ],
   "documents": [],
   "about_employer": "AECI is a company that operates manufacturing facilities in the Animal Health sector.",
   "mistakes": [
-   "Not including a National Diploma or Degree in the required fields. Include your qualification in the application.",
-   "Not providing enough production experience. Mention your years of experience in the application.",
-   "Missing a required qualification like Lean Manufacturing. Include all relevant qualifications."
+   "Mentioning the number 83. The advert does not mention this number.",
+   "Including CV in the documents list. The advert does not ask for a CV.",
+   "Including Z83 in the documents list. The advert does not ask for a Z83 form."
   ]
  }
 }

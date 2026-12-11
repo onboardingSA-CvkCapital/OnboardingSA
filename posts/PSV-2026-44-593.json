@@ -3,27 +3,48 @@
  "hash": "6a8eba9543b2fe6c",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (Limpopo) is hiring a Chief Radiographer (Grade 1) for Kgapane Hospital. The role involves managing radiography services and ensuring quality standards are met.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric and a qualification for registration with HPCSA. They must have at least 3 years of experience as a Radiographer after registration.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not including HPCSA registration number in the CV. Add your HPCSA registration number to your CV."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (Limpopo) is hiring a Chief Radiographer (Grade 1) at Kgapane Hospital. The role involves managing radiography services and ensuring quality standards are met.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus a qualification for HPCSA registration. They must have at least 3 years of experience as a radiographer after registration. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
-   "Perform radiography services. Implement quality assurance plan. Implement policies and protocols. Supervise subordinates. Lead and manage the Unit. Ensure strategic and operational plans are followed. Record radiation exposure and doses."
+   "Perform radiography services.",
+   "Implement quality assurance plan.",
+   "Implement policies and protocols.",
+   "Supervise subordinates.",
+   "Lead and manage the unit.",
+   "Ensure strategic and operational plans are implemented.",
+   "Manage budget and resources.",
+   "Record radiation exposure and doses."
   ],
   "requirements": [
-   "Qualifications and competencies: National Senior Certificate/Grade 12/Matric plus an appropriate qualification for HPCSA registration. Current registration with HPCSA plus proven competencies. At least 3 years of experience as Radiographer after HPCSA registration. Willingness to work shifts, day-night duty, weekends and public holidays. Willingness to work extra hours on short notice. Computer literacy including MS Outlook, Word, Excel and PowerPoint. Virtual meeting platforms literacy. Valid driver’s license except for people with disabilities. Knowledge and skills in Diagnostic Radiography. Knowledge of various X-ray equipment. Knowledge of Occupational Health and Safety and Hazardous Substance Act 15 of 1973. Good interpersonal relations, communication, supervisory and report writing skills. Personal attributes: Integrity and professionalism. Attention to detail and accuracy. Accountability and reliability. Proactive and results orientated. Calm under pressure and adaptable to change. Team player. Committed to continuous learning and Batho Pele principles"
+   "Qualifications and competencies: National Senior Certificate/Grade 12/Matric plus an appropriate qualification for HPCSA registration.",
+   "Current registration with HPCSA plus proven competencies.",
+   "At least 3 years of experience as radiographer after HPCSA registration.",
+   "Willingness to work shifts, day-night duty, weekends and public holidays.",
+   "Willingness to work extra hours on short notice.",
+   "Computer literacy including MS Outlook, Word, Excel and PowerPoint.",
+   "Virtual meeting platforms literacy.",
+   "Valid driver’s license except for people with disabilities.",
+   "Knowledge and skills in Diagnostic Radiography.",
+   "Knowledge of various X-ray equipment.",
+   "Knowledge of Occupational Health and Safety and Hazardous Substance Act 15 of 1973.",
+   "Good interpersonal relations, communication, supervisory and report writing skills."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is responsible for health services in the province.",
+  "about_employer": "The Department of Health (Limpopo) is responsible for providing healthcare services in the province.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as instructed.",
-   "Not attaching a detailed CV. Include a detailed CV with your application.",
-   "Missing HPCSA registration number. Add your HPCSA registration number to your CV."
+   "Not including HPCSA registration number in the CV. Add your HPCSA registration number to your CV."
   ]
  }
 }

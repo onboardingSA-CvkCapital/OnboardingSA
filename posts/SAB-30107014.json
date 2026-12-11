@@ -3,33 +3,38 @@
  "hash": "e6b33f6cbfba026a",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "SAB is looking for a Packaging Machine Specialist in Polokwane Brewery, Limpopo. The role involves maintaining, repairing and optimising packaging machines to ensure product quality and plant availability.",
-  "read_first": "Applicant must have N6 or higher qualification. Experience in mechanical or millwright work is required.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "the number 83 is not in the advert",
+  "Z83 is not in the advert",
+  "CV is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "SAB is hiring a Packaging Machine Specialist for a full-time role at the Polokwane Brewery in Limpopo. The role involves maintaining, repairing and optimising plant and associated devices to ensure plant availability and product quality.",
+  "read_first": "Applicants must have a N6 or higher qualification. They must have experience in Mechanical or Millwright work.",
   "duties": [
-   "Attend maintenance planning meetings and share ideas",
-   "Ensure maintenance backlog meets minimum hours",
-   "Perform maintenance during planned windows",
-   "Help team members with their tasks during planned windows",
-   "Take part in maintenance reviews to share lessons learned",
-   "Clean, lubricate and inspect equipment as scheduled",
-   "Fix issues found during routine checks",
-   "Report problems to the Maintenance Planner",
-   "Monitor equipment conditions as scheduled",
-   "Solve problems using correct methods"
+   "Take part in maintenance planning meetings.",
+   "Ensure backlog meets minimum hours.",
+   "Carry out work during planned maintenance windows.",
+   "Assist team members during planned maintenance.",
+   "Participate in maintenance postmortems.",
+   "Carry out ATO cleaning, lubrication and inspection.",
+   "Resolve problems using problem-solving techniques.",
+   "Communicate problems to the Maintenance Planner.",
+   "Carry out condition monitoring activities.",
+   "Apply correct problem-solving approach to resolve issues."
   ],
   "requirements": [
-   "N6 or higher qualification",
-   "Mechanical OR Millwright"
+   "N6 or higher qualification. Mechanical OR Millwright."
   ],
   "documents": [],
-  "about_employer": "SAB is a major employer in the beverage industry with operations in Limpopo.",
+  "about_employer": "SAB is a major employer in South Africa with a focus on brewing and beverage production.",
   "mistakes": [
-   "Not including the N6 qualification in the application. Include your qualification in your application.",
-   "Not specifying mechanical or millwright experience. State your relevant experience clearly."
+   "Mentioning CV in the application. The advert does not mention CV. Mentioning Z83 form. The advert does not mention Z83. Mentioning number 83. The advert does not mention number 83."
   ]
  }
 }

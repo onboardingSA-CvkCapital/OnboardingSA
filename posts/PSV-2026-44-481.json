@@ -3,10 +3,15 @@
  "hash": "7c3ac098e0370f23",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Control GIS Technologist in Polokwane. The role involves using GIS technology to support the department’s strategic goals.",
   "read_first": "Applicants must have a Matric and a 3 to 4 years undergraduate qualification in GIS or related field. They must have 6 years of post-qualification experience. Registration with PLATO is compulsory. They must live in Limpopo.",
   "duties": [

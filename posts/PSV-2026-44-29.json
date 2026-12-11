@@ -3,23 +3,24 @@
  "hash": "8fc521d565ecf1e9",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 2,
+ "tries": 1,
  "failed": false,
+ "verified": true,
+ "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Cooperative Governance is hiring an Accounting Clerk: Financial Management in Pretoria. The role involves handling financial tasks related to payments and reconciliations.",
-  "read_first": "You must have a Senior Certificate or equivalent. No experience is required. You must live in Gauteng.",
+  "intro": "The Department of Cooperative Governance is hiring an Accounting Clerk: Financial Management in Pretoria. The role involves handling financial transactions and supporting financial management tasks.",
+  "read_first": "You must have a Senior Certificate or equivalent. No experience is required. You must use the new Z83 form when applying.",
   "duties": [
-   "Compile travel agency and virtual credit card invoices for payments",
-   "Capture travel agency payments on BAS",
-   "Compile and process normal BAS sundry payment transactions",
-   "Compile and capture journals on BAS",
-   "Capture municipal grants transfer payments on BAS using the payment schedule",
-   "Reconcile creditors’ payments"
+   "Compiling travel agency and virtual credit card invoices for payments",
+   "Capturing travel agency payments on BAS",
+   "Compiling and processing normal BAS sundry payment transactions",
+   "Compiling and capturing journals on BAS",
+   "Capturing municipal grants transfer payments on BAS using the payment schedule",
+   "Reconciling creditors’ payments"
   ],
   "requirements": [
    "Senior Certificate or equivalent qualification",
-   "No experience required",
    "Proficient in Microsoft Office packages (MS Word, MS PowerPoint, MS Teams, MS Excel land Outlook etc.)",
    "Senior certificate with accounting will be an added advantage",
    "Basic Accounting System (BAS)",
@@ -29,16 +30,18 @@
    "Planning and Execution",
    "Reliability",
    "Communication",
-   "Teamwork"
+   "Teamwork",
+   "Public sector financial budgeting arrangements and processes"
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
   "about_employer": "The Department of Cooperative Governance is based in Pretoria and offers a permanent position.",
   "mistakes": [
    "Not using the new Z83 form. Use the new Z83 form when applying.",
-   "Not attaching a detailed CV. Attach a detailed CV with your application."
+   "Not quoting the reference number DCOG-AC1. Include the reference number in your application."
   ]
- }
+ },
+ "draft": null
 }

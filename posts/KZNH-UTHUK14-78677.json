@@ -4,9 +4,45 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse. The post is based in Various Institutions within uThukela Health District. The job involves providing nursing care and supporting patient treatment.",
+  "read_first": "You must have a Diploma/Degree in General nursing and Midwife. You must be registered with the S.A.N.C. as a General Nurse and midwife. You must use the Z83 form with your application.",
+  "duties": [
+   "Communicate effectively with patients and colleagues.",
+   "Work with people from different backgrounds.",
+   "Promote proper patient care.",
+   "Follow Batho Pele principles.",
+   "Assist with relief duties.",
+   "Keep patient records.",
+   "Use resources efficiently.",
+   "Supervise nursing plans.",
+   "Follow nursing laws and regulations.",
+   "Work with other healthcare professionals."
+  ],
+  "requirements": [
+   "Have Matric certificate/Grade 12/ Standard 10.",
+   "Have Diploma/Degree in General nursing and Midwife.",
+   "Be registered with the S.A.N.C. as a General Nurse and midwife.",
+   "Have current registration with the South African Nursing Council receipt (SANC 2026).",
+   "Know nursing care processes and procedures.",
+   "Know nursing statutes and legal frameworks.",
+   "Have good communication and report writing skills.",
+   "Have skills in facilitation, co-ordination, planning, organizing, decision making, and computer usage.",
+   "Be able to formulate patient related policies.",
+   "Have basic understanding of HR and Financial policies and procedures."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (KwaZulu-Natal) is part of the Republic of South Africa's health system.",
+  "mistakes": [
+   "Not using the Z83 form. Include the Z83 form with your application."
+  ]
+ },
+ "draft": null
 }

@@ -3,26 +3,43 @@
  "hash": "4a7742ff5d57892d",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "the number 85 is not in the advert",
+  "Z85 is not in the advert"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Administration Clerk: Game Management and Capture in Bloemfontein. The role involves providing clerical support across different areas of the department.",
-  "read_first": "You must have a Grade 12 Certificate. You must be able to use a computer. You must have good verbal and written communication skills.",
+  "read_first": "Applicants must have a Grade 12 Certificate. No specific years of experience are mentioned. A certificate in Office Administration or related qualifications is an added advantage.",
   "duties": [
-   "Record and organise correspondence and data. Store and retrieve documents. Update registers and statistics. Handle routine enquiries. Make photocopies. Distribute documents to stakeholders. Maintain the filing system. Type letters when needed. Provide supply chain support. Liaise with stakeholders on procurement. Complete procurement forms. Keep track of office supplies. Maintain asset register. Provide personnel administration support. Maintain leave register. Keep personnel records. Arrange travel and accommodation. Provide financial support. Capture expenditure details. Check subsistence and travel claims. Submit claims for approval."
+   "Record and organise correspondence and data.",
+   "Store and retrieve documents.",
+   "Update registers and statistics.",
+   "Handle routine enquiries.",
+   "Make photocopies.",
+   "Distribute documents to stakeholders.",
+   "Maintain the filing system.",
+   "Type letters or correspondence when needed.",
+   "Provide supply chain support.",
+   "Liaise with stakeholders for procurement."
   ],
   "requirements": [
-   "A Grade 12 Certificate. Good verbal and written communication skills. Computer literacy. Certificate in Office Administration or related qualifications as recognised by SAQA will be an added advantage."
+   "A Grade 12 Certificate.",
+   "Good verbal and written communication skills.",
+   "Computer literacy.",
+   "A certificate in Office Administration or related qualifications as recognised by SAQA will be an added advantage."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is based in Bloemfontein.",
+  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
   "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form instead.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
+   "Using the wrong reference number. Use DESTEA 20/12/26 instead of Z85. Submitting an application without the Z83 form. Use the new Z83 form as instructed."
   ]
  }
 }

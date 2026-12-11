@@ -3,17 +3,35 @@
  "hash": "b44880657ff6afa9",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Environmental Officer Production Grade A: Environmental Impact Assessment (Eia) posts in Bloemfontein. The job involves handling environmental impact assessments and providing advice to stakeholders.",
-  "read_first": "Applicants must have a Bachelors’ Degree in Natural Science/Environmental Science/Management or related field. Minimum 1 year experience in environmental management is required. A valid driver’s license is needed.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified. Not quoting the reference number. Quote DARDEA 17/12/26 in your application."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Environmental Officer Production Grade A: Environmental Impact Assessment (Eia) posts in Bloemfontein. The job involves handling environmental impact assessments and providing technical advice.",
+  "read_first": "Applicants must have a Bachelors’ Degree in Natural Science/Environmental Science/Management or related field. Minimum 1 year experience in environmental management is required. A valid driver’s license is needed. Applications must be submitted via the e-Recruitment System and include the reference number DARDEA 17/12/26.",
   "duties": [
-   "Handle EIA application(s). Provide technical and procedural advice to stakeholders and applicants. Attend Environmental Management Committee meetings. Develop environmental advice notes. Handle environmental impact management enquiries. Conduct site inspections. Draft and recommend environmental authorization(s). Develop EIA project submissions. Ensure EIA projects are processed on time. Provide information to internal clients. Perform administrative functions."
+   "Handle EIA application(s).",
+   "Provide technical and procedural advice to stakeholders and applicants.",
+   "Attend Environmental Management Committee meetings for project presentations.",
+   "Develop environmental advice notes for stakeholders.",
+   "Handle environmental impact management enquiries.",
+   "Conduct site inspections and draft environmental authorization recommendations.",
+   "Develop EIA project submissions for stakeholder decisions.",
+   "Ensure EIA projects are processed within legislated timeframes.",
+   "Provide information to internal clients for effective environmental management.",
+   "Perform administrative functions and follow correct protocols."
   ],
   "requirements": [
-   "An appropriate Bachelors’ Degree as recognised by SAQA in Natural Science/Environmental Science/Management or environmental related field. Minimum 1 year experience in environmental management field. Good communication and report writing skills. Computer literacy. A valid driver’s license. Registered as an EAP Candidate with EAPASA."
+   "An appropriate Bachelors’ Degree as recognised by SAQA in Natural Science/Environmental Science/Management or environmental related field.",
+   "Minimum 1 year experience in environmental management field.",
+   "Good communication and report writing skills.",
+   "Computer literacy.",
+   "A valid driver’s license."
   ],
   "documents": [
    "Z83 form",
@@ -21,9 +39,7 @@
   ],
   "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is based in Bloemfontein and offers permanent employment.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as instructed.",
-   "Not attaching a detailed CV. Include a detailed CV with your application.",
-   "Not quoting the reference number. Quote DARDEA 17/12/26 when applying."
+   "Not using the new Z83 form. Use the new Z83 form as specified. Not quoting the reference number. Quote DARDEA 17/12/26 in your application."
   ]
  }
 }

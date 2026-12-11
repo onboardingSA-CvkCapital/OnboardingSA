@@ -4,9 +4,45 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Correctional Services is hiring a Director: Area Commissioner. The post is based in the Free State and Northern Cape region, with specific locations including Goedemoed, Grootvlei, Upington and Brandvlei. The role involves overseeing corrections and managing operations in the area.",
+  "read_first": "Applicants must have an undergraduate qualification at NQF level 7 in Public Administration, Law, Criminology, Criminal Justice, Social Sciences or equivalent. They must also have a certificate for entry into the Senior Management Services from the National School of Government. Five years of middle or senior managerial experience is required.",
+  "duties": [
+   "Oversee incarceration and corrections.",
+   "Manage security systems and risk assessments.",
+   "Ensure policies are followed.",
+   "Build relationships with stakeholders.",
+   "Handle court appearances for remand detainees.",
+   "Manage operational risks.",
+   "Handle human resources, finance and assets.",
+   "Promote social responsibility for offenders.",
+   "Manage performance information."
+  ],
+  "requirements": [
+   "Undergraduate qualification at NQF level 7 in Public Administration/Law/Criminology/Criminal Justice/Social Sciences or equivalent as recognized by SAQA.",
+   "Certificate for entry into the Senior Management Services (SMS) obtained from the National School of Government (NSG). 5 years of experience at a middle/senior managerial level.",
+   "Computer literate.",
+   "Valid driver’s licence.",
+   "Knowledge of the South African Criminal Justice System and Correctional Services architecture.",
+   "Understanding of public service policy and related legislative framework including the Public Service Act, Public Finance Management Act and Correctional Services Act 111 of 1998 as amended.",
+   "Strategic capability and leadership.",
+   "Programme and project management.",
+   "Financial, change and diversity management.",
+   "Knowledge management and service delivery innovation.",
+   "Problem solving and analysis.",
+   "People management and empowerment."
+  ],
+  "documents": [
+   "Z83 form. Detailed CV."
+  ],
+  "about_employer": "The Department of Correctional Services is responsible for managing correctional services in South Africa. The post is under the Correctional Service Act.",
+  "mistakes": [
+   "Not using the new Z83 form. Include the Z83 form with your application. Not quoting the reference numbers. Include the reference numbers in your application."
+  ]
+ },
+ "draft": null
 }

@@ -3,26 +3,51 @@
  "hash": "d95e166a88624a07",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Higher Education and Training wants a Senior Provisioning Officer (Asset Management). The post is based in East London, Eastern Cape. The role involves managing procurement and asset processes.",
-  "read_first": "Applicants must have a National Senior Certificate or equivalent plus a National Diploma in Supply Chain Management or related field. They must have at least 3 years’ experience in asset and supply chain management.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: A valid driver’s licence is required."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Higher Education and Training is looking for a Senior Provisioning Officer (Asset Management) in East London. The role involves managing procurement, contracts, and asset management for the College.",
+  "read_first": "Applicants must have a National Senior Certificate or equivalent plus a National Diploma in Supply Chain Management, Logistics, Public Management, Purchasing Management, or related field. They must have at least 3 years’ experience in Supply Chain Management and Assets Management. A valid driver’s licence is required.",
   "duties": [
-   "Evaluate suppliers and follow procurement policies. Create purchase orders and submit for approval. Manage contracts for the College. Develop service level agreements. Process contract renewals and terminations. Monitor contract compliance. Handle asset logistics and disposal. Keep goods safe and track them. Maintain an asset register. Record asset movements and authorizations. Liaise with suppliers and internal teams. Provide asset management services to the College."
+   "Evaluate suppliers and implement procurement policies.",
+   "Generate and submit purchase orders.",
+   "Manage contracts and service level agreements.",
+   "Process contract renewals, amendments, and terminations.",
+   "Monitor contract compliance.",
+   "Administer logistical and disposal services.",
+   "Ensure goods are safely stored and distributed.",
+   "Receive and check goods on the register.",
+   "Maintain the College assets register.",
+   "Record and authorise asset movements."
   ],
   "requirements": [
-   "National Senior Certificate or equivalent plus National Diploma in Supply Chain Management, Logistics, Public Management, Purchasing Management or related field. BAS, LOGIS and MIS will be added advantage. At least 3 years’ experience in Supply Chain Management and Assets Management environment. Knowledge of Assets disposal procedure, Supply Chain Management legislation and policies, Public Finance Management Act (PFMA), Treasury Regulations, Preferential Procurement Policy Framework Act (PPPFA) and BBBEE requirements. Report writing and administrative skills. Communication and interpersonal skills. Planning, Organising and problem-solving skills. Customer care services. Computer Literacy (MS Office and SCM Systems)"
+   "National Senior Certificate or equivalent (NQF level 4) plus National Diploma (NQF level 6) in Supply Chain Management, Logistics, Public Management, Purchasing Management, or related qualification.",
+   "BAS, LOGIS, and MIS are an advantage.",
+   "At least 3 years’ experience in Supply Chain Management and Assets Management environment.",
+   "Knowledge of Assets disposal procedure, Supply Chain Management legislation and policies, Public Finance Management Act (PFMA), Treasury Regulations, Preferential Procurement Policy Framework Act (PPPFA), and BBBEE requirements.",
+   "Report writing and administrative skills.",
+   "Communication and interpersonal skills.",
+   "Planning, organising, and problem-solving skills.",
+   "Customer care services.",
+   "Computer Literacy (MS Office and SCM Systems)."
   ],
   "documents": [
    "Z83 form",
-   "CV"
+   "CV",
+   "certified copies of qualifications",
+   "other relevant documents"
   ],
-  "about_employer": "The Department of Higher Education and Training is looking for someone to manage procurement and asset processes in Community Education and Training.",
+  "about_employer": "The Department of Higher Education and Training is looking for a Senior Provisioning Officer (Asset Management) in East London.",
   "mistakes": [
-   "Not including the reference number ECCET 07/11/2026. Add it to the application.",
-   "Not using the new Z83 form. Use the new Z83 form from any public service Department or DPSA website."
+   "Not including the reference number ECCET 07/11/2026. Add the reference number to your application.",
+   "Not using the new Z83 form. Use the new Z83 form when submitting your application.",
+   "Not quoting the reference number ECCET 07/11/2026. Quote the reference number when submitting your application."
   ]
  }
 }

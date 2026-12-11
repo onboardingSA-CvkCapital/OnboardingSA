@@ -3,23 +3,45 @@
  "hash": "a42c61c1e148c34a",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is hiring Medical Specialist Grade 1 to 3 posts. The job is based in Lentegeur Hospital, Western Cape. The role involves providing specialist clinical services and supporting clinical teams.",
-  "read_first": "Applicants must have a qualification that allows registration with the Health Professions Council of South Africa as a Medical Specialist in Psychiatry. Grade 1 requires no experience. Grade 2 needs 5 years’ experience. Grade 3 needs 10 years’ experience. You must have a valid Code B/EB driver’s licence.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not using the Z83 form. Use the new Z83 form.",
+  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV.",
+  "not supported by the advert: Not including the HPCSA registration number. Add your HPCSA registration number to your CV."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health and Wellness (Western Cape) is hiring Medical Specialist Grade 1 to 3 posts in Mental Health, Psychiatric and Medical Services, and Child and Adolescent care. The job is based at Lentegeur Hospital in the Western Cape and is a permanent position.",
+  "read_first": "Applicants must have the appropriate qualification to register with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry. Grade 1 requires no experience, Grade 2 needs at least 5 years’ experience, and Grade 3 needs at least 10 years’ experience. You must have a valid (Code B/EB) driver’s licence.",
   "duties": [
-   "Provide specialist clinical services to inpatients and outpatients. Support consultant body and Head of Clinical unit. Manage clinical governance and administrative requirements. Lead a multidisciplinary clinical team. Teach, train and research."
+   "Provide specialist clinical services to inpatients and outpatients.",
+   "Support consultants and the Head of Clinical unit for clinical services, meetings and training.",
+   "Manage clinical governance and administrative requirements.",
+   "Lead a multidisciplinary clinical team.",
+   "Teach, train and research."
   ],
   "requirements": [
-   "Minimum educational qualification: Appropriate qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry. Registration with a professional council: Registration with the HPCSA as a Medical Specialist in Psychiatry. Experience: Grade 1: None after registration with the HPCSA as Medical Specialist in Psychiatry. Grade 2: at least 5 years’ appropriate experience as Medical Specialist after registration with the HPCSA. Grade 3: at least 10 years’ appropriate experience as Medical Specialist after registration with the HPCSA. Inherent requirements: Available and willing to participate in after-hours duties. Valid (Code B/EB) driver’s licence. Competencies: Strong record of clinical expertise. Clinical governance. Research. Teaching and training at under and post graduate level. Excellent managerial, interpersonal, leadership, administrative, communication, analytical and problem-solving skills. Ability to supervise clinical training and teaching. Appropriate experience in teaching, training and supervision of students, Registrars and Medical staff"
+   "Minimum educational qualification: Appropriate qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry.",
+   "Registration with a professional council: Registration with the HPCSA as a Medical Specialist in Psychiatry.",
+   "Experience: Grade 1: None after registration with the HPCSA as Medical Specialist in Psychiatry.",
+   "Grade 2: at least 5 years’ appropriate experience as Medical Specialist after registration with the HPCSA (or a recognised foreign Health Professional Council in respect of a foreign-qualified employee) as a Medical Specialist in Psychiatry.",
+   "Grade 3: at least 10 years’ appropriate experience as Medical Specialist after registration with the HPCSA (or a recognised foreign Health Professional Council in respect of a foreign-qualified employee) as a Medical Specialist in Psychiatry.",
+   "Inherent requirements: Available and willing to participate in after-hours duties.",
+   "Valid (Code B/EB) driver’s licence.",
+   "Competencies (knowledge/skills): Strong record of clinical expertise.",
+   "Clinical governance.",
+   "Research.",
+   "Teaching and training at under and post graduate level.",
+   "Excellent managerial, interpersonal, leadership, administrative, communication, analytical and problem-solving skills."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health and Wellness (Western Cape) is hiring for posts at Lentegeur Hospital. The job is permanent and pays R1,395,528 a year.",
+  "about_employer": "The Department of Health and Wellness (Western Cape) is hiring for posts based at Lentegeur Hospital.",
   "mistakes": [
    "Not using the Z83 form. Use the new Z83 form.",
    "Not attaching a detailed CV. Attach a detailed CV.",

@@ -3,10 +3,15 @@
  "hash": "07fbc03e59c3ca5c",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Health (KwaZulu-Natal) is looking for a Medical Officer (Grade 1-3) in Obstetrics & Gynaecology. The post is based at Newcastle Regional Hospital in KwaZulu-Natal. The role involves providing medical services in the Amajuba District.",
   "read_first": "You must have a MBCHB degree and be registered with the HPCSA as a Medical Officer (2023/2024). You must also have completed Community Service. Foreign professionals must include a Permanent Residence Certificate.",
   "duties": [

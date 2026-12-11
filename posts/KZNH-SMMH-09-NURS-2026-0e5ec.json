@@ -4,10 +4,40 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "problems": [
-  "SANC is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse General with Midwifery. The post is based at ST MARY’S DISTRICT HOSPITAL MARIANNHILL. The role involves providing patient care and managing nursing services.",
+  "read_first": "Applicants must use the new Z83 form and attach a detailed CV. They must quote the reference number SMMH /09/NURS/2026 when applying.",
+  "duties": [
+   "Provide quality patient care through setting standards, policies and procedures.",
+   "Conduct antenatal and post-natal assessment and care.",
+   "Implement maternal and obstetric policies and guidelines.",
+   "Promote baby friendly status.",
+   "Implement obstetric programs like PIPP, CHIPP, PMTC, CARMA, MBFI, ESMOE.",
+   "Provide nursing care that improves service delivery.",
+   "Manage resources within the unit cost effectively.",
+   "Create and maintain patient records and registers.",
+   "Implement Norms and Standards and Ideal Facility Standards.",
+   "Participate in Nursing and Clinical Care Plan."
+  ],
+  "requirements": [
+   "Knowledge of nursing care processes, nursing statues and legal framework such as Nursing Act, Health Act, Patient’s Rights Charter, Batho Pele Principles, Public Service Regulations, Labour Relation Act, Disciplinary Code and Procedure.",
+   "Communication, report writing, facilitation, co-ordination, planning & organizing, decision making, computer usage.",
+   "Ability to formulate patient related policies.",
+   "Basic understanding of HR and Financial policies and procedures.",
+   "Team building and cross cultural awareness."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post at ST MARY’S DISTRICT HOSPITAL MARIANNHILL.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form as instructed. Not attaching a detailed CV. Attach a detailed CV as requested."
+  ]
+ },
+ "draft": null
 }

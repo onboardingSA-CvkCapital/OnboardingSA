@@ -3,10 +3,47 @@
  "hash": "f6d3e10b2a8ed4e7",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The National Prosecuting Authority wants a Senior State Advocate in Limpopo (Polokwane). The job is permanent and involves managing legal matters for the State.",
+  "read_first": "Applicants must have an LLB. They must have at least 8 years of experience after qualifying. A valid driver’s licence is needed.",
+  "duties": [
+   "Act as nodal point for the Legal Affairs Division.",
+   "Manage and monitor civil litigation.",
+   "Defend civil claims on behalf of the State.",
+   "Obtain background documents and court transcripts.",
+   "Study case dockets and conduct legal research.",
+   "Draft recommendations for State Attorneys.",
+   "Draft correspondences, pleadings and affidavits.",
+   "Arrange and attend consultations with State Attorneys, counsel and witnesses.",
+   "Deal with civil applications.",
+   "Evaluate service level agreements and give legal advice."
+  ],
+  "requirements": [
+   "LLB.",
+   "For serving prosecutors seeking promotion any appropriate legal qualification.",
+   "At least 8 years post qualification experience.",
+   "Demonstrable competency in acting Independently, Professionally, Accountable and with Credibility.",
+   "Right of appearance as contemplated in section 25(2) of the NPA Act, 32 of 1998.",
+   "Good knowledge of civil litigation and criminal procedure.",
+   "Ability to plan, prioritise and manage.",
+   "Strong computer skills and knowledge of MS Word, Excel, Outlook and PowerPoint.",
+   "Ability to work independently.",
+   "Valid driver’s licence"
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The National Prosecuting Authority is a government body responsible for prosecuting crimes in South Africa.",
+  "mistakes": [
+   "Not quoting the reference number RECRUIT 2026/459. Quote the reference number in your email.",
+   "Not using the new Z83 form. Use the new Z83 form when applying."
+  ]
+ },
+ "draft": null
 }

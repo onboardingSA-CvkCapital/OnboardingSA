@@ -1,12 +1,52 @@
 {
  "id": "PSV-2026-44-108",
- "hash": "5314799df6e35d77",
+ "hash": "36d477555ebf3614",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of International Relations and Cooperation is looking for a Deputy Director-General: Foreign Service. The role is based in Pretoria, Gauteng. The position is a contract role.",
+  "read_first": "Applicants must have an NQF Level 8 qualification in Political/Social/Human Science. They must have at least 8 years’ experience at Senior Managerial Level. A preentry certificate from National School of Government is required.",
+  "duties": [
+   "Manage the branch and missions in promoting South Africa’s foreign policy.",
+   "Provide strategic support to strengthen diplomatic relations.",
+   "Provide strategic support to promote trade, investment and tourism.",
+   "Manage and monitor internal and external stakeholders.",
+   "Manage the Chief Directorate’s performance.",
+   "Participate in corporate governance.",
+   "Manage financial resources.",
+   "Provide leadership and manage human resources.",
+   "Manage planning.",
+   "Monitor and evaluate performance."
+  ],
+  "requirements": [
+   "NQF Level 8 qualification in Political/Social/Human Science as recognised by SAQA.",
+   "At least 8 years’ experience at Senior Managerial Level in International Relations or related fields.",
+   "A preentry certificate (Nyukela certificate) obtained from National School of Government (NSG).",
+   "Knowledge of Legislative Framework governing Public Service.",
+   "Knowledge of SA foreign policy objectives.",
+   "Knowledge of national policies and priorities.",
+   "Knowledge of South Africa’s history.",
+   "Understanding of international trade and investment.",
+   "Knowledge of political science and international relations.",
+   "In depth knowledge of South Africa, the region and the continent.",
+   "Knowledge of South Africa’s domestic and foreign policy objectives and strategies.",
+   "Strategic Capability and Leadership."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of International Relations and Cooperation is responsible for promoting South Africa’s foreign policy.",
+  "mistakes": [
+   "Not quoting the reference number DIRCO1127/01. Quote the reference number in the subject line.",
+   "Not using the new Z83 form. Use the new Z83 form when submitting the application.",
+   "Not attaching a detailed CV. Attach a detailed CV with the application."
+  ]
+ },
+ "draft": null
 }

@@ -3,33 +3,40 @@
  "hash": "29f0afa8fffc94bf",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "Sasol is looking for a Process Operator Gr 1 in Secunda, Mpumalanga. The role involves operating production machinery and supporting maintenance tasks to keep the production environment running efficiently.",
-  "read_first": "You must have a National Senior Certificate or N3 qualification. No experience is mentioned, but you must be able to work in a production environment.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "the number 83 is not in the advert",
+  "Z83 is not in the advert",
+  "CV is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Sasol is looking for a Process Operator Gr 1 in Secunda, Mpumalanga. The role involves operating production machinery and supporting first line maintenance to ensure efficient production.",
+  "read_first": "Applicants must have a National Senior Certificate/N3. No minimum years of experience is stated.",
   "duties": [
    "Clean machines, benches, floors, PPE, and other areas according to routine.",
-   "Pack materials in storage areas as per routine.",
+   "Pack materials in storage areas according to routine.",
    "Handle, pack, and store raw materials, hazardous chemicals, and gas cylinders safely.",
-   "Keep your area of responsibility clean and organized.",
-   "Perform painting tasks during Sasol Nitro Employee Induction.",
-   "Do ad hoc tasks when asked by senior staff.",
-   "Work overtime when needed.",
+   "Keep the area of responsibility neat and tidy.",
+   "Perform painting tasks as part of Sasol Nitro Employee Induction including Emergency Preparedness.",
+   "Do ad hoc job-related tasks when asked by more senior personnel.",
+   "Work overtime when required.",
    "Use hand tools and equipment safely.",
    "Handle process chemicals and explosives safely.",
-   "Off load tankers if required."
+   "Offload tankers where applicable."
   ],
   "requirements": [
-   "National Senior Certificate or N3 qualification."
+   "National Senior Certificate/N3"
   ],
   "documents": [],
-  "about_employer": "Sasol is a major employer in the energy and chemicals sector.",
+  "about_employer": "Sasol is a major player in the energy sector, focusing on the production of fuels and chemicals.",
   "mistakes": [
-   "Not including the N3 qualification in your application. Mention your qualification clearly.",
-   "Failing to highlight your experience with hazardous materials. Emphasize any relevant experience.",
-   "Not mentioning your ability to work at heights if required. Include this in your application."
+   "Mentioning Z83 or the number 83. The advert does not mention these.",
+   "Including CV in the documents list. The advert does not ask for a CV.",
+   "Adding any benefits or pay details. The advert does not mention these."
   ]
  }
 }

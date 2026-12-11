@@ -3,10 +3,31 @@
  "hash": "1041f1efc226c2df",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Reserve Assistants for Gariep Dam Nature Reserve. The job involves maintaining reserve infrastructure and supporting conservation efforts.",
+  "read_first": "Applicants must be residents of Gariep Dam or adjacent farms. They must have Abet Level 1 to 4 reading and writing skills. Teamwork is required.",
+  "duties": [
+   "Maintain buildings, fences and roads.",
+   "Assist with cleaning and gardening tasks.",
+   "Support game and livestock preservation.",
+   "Help preserve veldt for the reserve's livelihood."
+  ],
+  "requirements": [
+   "Ability to read and write at Abet Level 1 to 4. Must be able to work in a team."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is responsible for managing Gariep Dam Nature Reserve.",
+  "mistakes": [
+   "Not quoting the reference number DARDEA 31/12/26. Always include the reference number in your application. Applying from outside Gariep Dam or adjacent farms. Only residents of Gariep Dam and adjacent farms will be considered."
+  ]
+ },
+ "draft": null
 }

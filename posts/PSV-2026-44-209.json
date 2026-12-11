@@ -3,10 +3,50 @@
  "hash": "28cff2543bb46ffd",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "National Treasury is hiring a Human Resources Practitioner: Graduate Development Programmes in Pretoria. The role involves coordinating graduate development programmes and managing bursary schemes.",
+  "read_first": "Applicants must have a Diploma or Degree at NQF level 6 or 7 in relevant fields. They need at least 2 years' experience in HR development.",
+  "duties": [
+   "Coordinate graduate development programmes.",
+   "Administer applications and selection processes.",
+   "Prepare appointment documents.",
+   "Coordinate onboarding.",
+   "Maintain beneficiary databases.",
+   "Monitor contracts for compliance.",
+   "Coordinate mentor allocations and training.",
+   "Track learning agreements.",
+   "Prepare quarterly reports on candidates.",
+   "Coordinate exit processes."
+  ],
+  "requirements": [
+   "A Grade 12 certificate.",
+   "Diploma or Degree at NQF level 6 or 7 in Human Resources Management, Public Administration, Public Management, or Industrial Psychology.",
+   "At least 2 years' experience in Human Resource Development.",
+   "Experience in Bursary Administration, Graduate Development Programmes, or related HR environments.",
+   "Experience in the Public Service.",
+   "Exposure to graduate development programmes.",
+   "Experience dealing with Higher Education Institutions.",
+   "Knowledge of bursary funding administration.",
+   "Talent Management initiatives."
+  ],
+  "documents": [
+   "Z83 form",
+   "CV",
+   "copies of all qualifications including National Senior Certificate/Matric certificate",
+   "ID",
+   "full official academic record"
+  ],
+  "about_employer": "National Treasury is based in Pretoria and operates an e-Recruitment System for all applications.",
+  "mistakes": [
+   "Not completing the e-Recruitment profile. Ensure your profile is fully completed.",
+   "Using AI in assessments. Do not use AI when completing assessments.",
+   "Failing to evaluate foreign qualifications with SAQA. Have your foreign qualifications evaluated by SAQA."
+  ]
+ },
+ "draft": null
 }

@@ -3,27 +3,54 @@
  "hash": "c51c6e1e36d9986e",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation wants a State Accountant: Revenue Management in Groblersdal Area Office. The job is about managing revenue services and customer accounts.",
-  "read_first": "You need a National Diploma (NQF level 6) in Financial Management or related field. You must have 1 to 2 years of relevant experience. You must have a valid driver’s license.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Mentioning a National Diploma in a related field. The advert specifies Financial Management/Financial Accounting/Management Accounting/Internal Auditing.",
+  "not supported by the advert: Writing 'at least at least One (1) to 2 years'. The advert says 'at least One (1) to 2 years'.",
+  "not supported by the advert: Writing 'valid driver’s license' instead of 'valid unexpired driver’s license'. The advert requires 'valid unexpired driver’s license'."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is hiring a State Accountant: Revenue Management in Groblersdal Area Office, Limpopo. The role involves managing revenue services and debt collection for water resource infrastructure operations.",
+  "read_first": "Applicants must have a National Diploma (NQF level 6) in Financial Management/Financial Accounting/Management Accounting/Internal Auditing. They must have at least One (1) to 2 years of relevant experience. A valid unexpired driver’s license is required.",
   "duties": [
-   "Manage debtor relationships. Collect debt and reconcile customer accounts. Record all receivables. Implement billing and debt management policies. Plan and manage revenue services. Provide financial administration of SAP. Monitor customer reconciliation and debt reports. Investigate suspense account payments. Follow up on bad debt and attend meetings. Implement revenue strategies and supervise staff. Compile and submit reports. Liaise with customers and stakeholders to resolve queries."
+   "Coordinate debtor relationships.",
+   "Collect debt and reconcile customer accounts.",
+   "Record all receivables.",
+   "Implement billing and debt management policies.",
+   "Plan and manage revenue services for the Area office and Cluster.",
+   "Administer SAP financially.",
+   "Monitor customer reconciliation and monthly debt reports.",
+   "Investigate suspense account payments.",
+   "Follow up on bad debt and attend meetings.",
+   "Implement revenue strategies and supervise staff."
   ],
   "requirements": [
-   "A National Diploma (NQF level 6) in Financial Management/Financial Accounting/Management Accounting/Internal Auditing. At least One (1) to 2 years of relevant experience in Revenue Management. A valid unexpired driver’s license. Knowledge of PFMA, Treasury Regulations, GRAP, and applicable public-sector financial prescripts. Knowledge of debtors and revenue collection. Knowledge of internal controls and audit processes. Knowledge of SAP authorisations. Computer literacy. Particularly MS Excel. Word, and Outlook. Analytical skills. Problem-solving and analysis. People management and Client orientation. Good communication and interpersonal skills. Attention to detail and ability to meet deadlines. Integrity, accountability, and professionalism"
+   "National Diploma (NQF level 6) in Financial Management/Financial Accounting/Management Accounting/Internal Auditing.",
+   "At least One (1) to 2 years of relevant experience.",
+   "Valid unexpired driver’s license.",
+   "Knowledge of PFMA, Treasury Regulations, GRAP, and public-sector financial prescripts.",
+   "Knowledge of debtors and revenue collection.",
+   "Knowledge of internal controls and audit processes.",
+   "Knowledge of SAP authorisations.",
+   "Computer literacy.",
+   "Particularly MS Excel.",
+   "Word, Outlook, and analytical skills.",
+   "Problem-solving and analysis.",
+   "People management and client orientation."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is based in Groblersdal Area Office in Limpopo. It is looking for a permanent State Accountant: Revenue Management.",
+  "about_employer": "The Department of Water and Sanitation is responsible for water resource infrastructure operations and maintenance in the Northern region.",
   "mistakes": [
-   "Writing 'at least One (1) to 2 years' instead of 'One (1) to 2 years'. Write 'One (1) to 2 years' exactly as stated.",
-   "Missing the reference number 211226/21 when applying. Always include the reference number in your application.",
-   "Not using the new Z83 form. Use the new Z83 form as specified in the advert."
+   "Mentioning a National Diploma in a related field. The advert specifies Financial Management/Financial Accounting/Management Accounting/Internal Auditing.",
+   "Writing 'at least at least One (1) to 2 years'. The advert says 'at least One (1) to 2 years'.",
+   "Writing 'valid driver’s license' instead of 'valid unexpired driver’s license'. The advert requires 'valid unexpired driver’s license'."
   ]
  }
 }

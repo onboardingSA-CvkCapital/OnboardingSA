@@ -5,9 +5,41 @@
  "written": "2026-12-11",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "CV is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
+  "not supported by the advert: Not including an Honours Degree in Information Technology - Computer Science or Information Technology. Add your qualification. Not having 5 to 10 years in business and data analysis. Mention your experience."
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "Capitec is hiring a Data Solutions Analyst in Stellenbosch. The role involves gathering and analysing data requirements to create data warehouse solutions that support business objectives.",
+  "read_first": "You need an Honours Degree in Information Technology - Computer Science or Information Technology. You must have 5 to 10 years in business and data analysis.",
+  "duties": [
+   "Define how data is structured, sourced and stored.",
+   "Work directly with business stakeholders to understand their needs.",
+   "Write user stories with clear acceptance criteria.",
+   "Lead test plans and validate transformation logic.",
+   "Define and maintain data quality rules.",
+   "Build relationships across multiple business areas."
+  ],
+  "requirements": [
+   "Education (Minimum): Honours Degree in Information Technology - Computer Science or Information Technology.",
+   "Knowledge and Experience (Minimum): 5 to 10 years in business and data analysis.",
+   "Knowledge and Experience (Minimum): At least 5 years working across teams.",
+   "Technical skills: Strong SQL skills for data validation, reconciliation and transformation logic.",
+   "Technical skills: Experience with dimensional modelling, star and snowflake schemas, and fact and dimension tables.",
+   "Technical skills: Ability to read and contribute to logical and conceptual data models.",
+   "Technical skills: Document metadata with full traceability.",
+   "Technical skills: Working knowledge of data warehouse and Lakehouse concepts.",
+   "Technical skills: Knowledge of data ingestion, ETL processes, data marts and reporting.",
+   "Ways of working: Comfortable writing user stories and coordinating development and QA teams.",
+   "Ways of working: Experienced in Agile methodologies and project management.",
+   "Ways of working: Confident communicator who works equally well with technical and non-technical stakeholders."
+  ],
+  "documents": [],
+  "about_employer": "Capitec is a financial services company based in Stellenbosch. The role sits within the Client Engagement Insights & Analytics team, which builds the data foundation for client engagement decisions.",
+  "mistakes": [
+   "Not including an Honours Degree in Information Technology - Computer Science or Information Technology. Add your qualification. Not having 5 to 10 years in business and data analysis. Mention your experience."
+  ]
+ }
 }

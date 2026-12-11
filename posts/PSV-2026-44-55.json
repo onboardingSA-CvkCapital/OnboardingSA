@@ -3,27 +3,45 @@
  "hash": "f2eff38d250f6c0c",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Employment and Labour is hiring a Senior Practitioner: Performance Management. The post is based in Pretoria, Gauteng. The role involves managing performance agreements and reviews.",
-  "read_first": "You must have an undergraduate qualification in Human Resources Management or related field. You need 2 years of experience in performance management. You must live in South Africa. You must be able to work in a public service environment.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Mentioning you must live in South Africa. The advert does not say this. Do not assume.",
+  "not supported by the advert: Mentioning you must be able to work in a public service environment. The advert does not say this. Do not assume."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Employment and Labour is hiring a Senior Practitioner: Performance Management. The post is based in Pretoria, Gauteng, and is permanent.",
+  "read_first": "You must have an undergraduate qualification (NQF level 6) in Human Resources Management or related field. You need 2 years’ experience in Performance Management. Priority is given to Persons with disability, Indians and Whites.",
   "duties": [
-   "Coordinate online performance agreements. Coordinate meetings for performance reviews. Manage probation reports. Supervise staff."
+   "Coordinate online performance agreement and performance assessment in the Fund.",
+   "Coordinate logistical activities for Local Performance Review Board Meetings.",
+   "Facilitate the administration of probation reports.",
+   "Supervision of staff."
   ],
   "requirements": [
-   "Undergraduate qualification (NQF level 6) as recognised by SAQA in Human Resources Management/Human Resource Development/Training & Development/Management of Training. 2 years’ functional experience in Performance Management environment. Knowledge of Performance Management Methodology, Principles and Strategies. Knowledge of Digital Acumen/Relevant HRM systems/Learning Systems/Performance systems etc. DEL and Compensation Fund business strategies and goals. Knowledge of Customer Service (Batho Pele Principles). Knowledge of Technical knowledge. Knowledge of Skills Development Act. Knowledge of Basic Conditions of Employment Act. Knowledge of Quality management principles and processes. Knowledge of Public policy and frameworks. Knowledge of PFMA and National Treasury Regulation. Knowledge of LRA, EE Act, SDA & BCEA. Knowledge of COIDA. Knowledge of DPSA Directives. Knowledge of Legislative. Knowledge of Public Service Act. Knowledge of Public Service Regulations. Skill in Data Gathering, Analysis. Skill in Data/Record Management. Skill in Research and Benchmarking. Skill in Project Management. Skill in Coaching and Mentoring. Skill in Conflict Management. Skill in Inspire Commitment. Skill in People Management. Skill in Performance and oversight. Skill in Quality assurance"
+   "Undergraduate qualification (NQF level 6) as recognised by SAQA in Human Resources Management/Human Resource Development/Training & Development/Management of Training. 2 years’ functional experience in Performance Management environment.",
+   "Knowledge of Performance Management Methodology, Principles and Strategies.",
+   "Knowledge of Digital Acumen/Relevant HRM systems/Learning Systems/Performance systems etc.",
+   "DEL and Compensation Fund business strategies and goals.",
+   "Knowledge of Customer Service (Batho Pele Principles).",
+   "Knowledge of Technical knowledge.",
+   "Knowledge of Skills Development Act.",
+   "Knowledge of Basic Conditions of Employment Act.",
+   "Knowledge of Quality management principles and processes.",
+   "Knowledge of Public policy and frameworks.",
+   "Knowledge of PFMA and National Treasury Regulation.",
+   "Knowledge of LRA, EE Act, SDA & BCEA."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is responsible for employment and labour matters in South Africa.",
+  "about_employer": "The Department of Employment and Labour is hiring for a permanent post in the Compensation Fund, Pretoria.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not quoting the reference number. Quote HR 5/1/2/3/48."
+   "Mentioning you must live in South Africa. The advert does not say this. Do not assume. Mentioning you must be able to work in a public service environment. The advert does not say this. Do not assume."
   ]
  }
 }

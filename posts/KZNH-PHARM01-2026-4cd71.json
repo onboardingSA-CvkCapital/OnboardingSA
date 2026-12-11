@@ -3,10 +3,47 @@
  "hash": "6831d53f1cd6bea4",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Pharmacist Assistant (Post-Basic) Grade 1. The post is based in INANDA CHC. The role involves preparing and managing medication for patients and clinics.",
+  "read_first": "Applicants must have a Grade 12 qualification. They must be registered with SAPC as a Pharmacy Assistant (Post Basic) and have current registration as a Pharmacist Assistant (Post Basic) 2026. A driver’s licence is needed. The closing date is 27 December 2026.",
+  "duties": [
+   "Prepack medication for patient use",
+   "Order medication from bulk store",
+   "Prepare documentation for pre-packing",
+   "Clean tablet counters and spatulas",
+   "Manufacture or compound medication under supervision",
+   "Order raw materials from bulk store",
+   "Prepare manufacturing area",
+   "Close prepacking and manufacturing processes",
+   "Issue chronic medications to clinics",
+   "Pack medicines for clinics"
+  ],
+  "requirements": [
+   "Grade 12 qualification",
+   "Registration with SAPC as a Pharmacy Assistant (Post Basic)",
+   "Current registration as a Pharmacist Assistant (Post Basic) 2026",
+   "Unendorsed driver’s licence",
+   "Work staggered and or extended hours",
+   "Report to Pharmacy Manager",
+   "Assist with pharmaceutical services",
+   "Knowledge of mathematics",
+   "Computer literacy"
+  ],
+  "documents": [
+   "Z83 form",
+   "Detailed CV"
+  ],
+  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post in INANDA CHC.",
+  "mistakes": [
+   "Not including the reference number PHARM01/2026. Include it in your application.",
+   "Not using the new Z83 form. Use the new form when applying.",
+   "Not attaching a detailed CV. Include a detailed CV with your application."
+  ]
+ },
+ "draft": null
 }

@@ -3,10 +3,28 @@
  "hash": "d49479533d36f26c",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Reserve Assistant. The post is based in Erfenisdam Nature Reserve (Theunissen).",
+  "read_first": "Applicants must be residents of Theunissen or adjacent Farms. They must have Abet Level 1 - 4.",
+  "duties": [
+   "Maintain infrastructure and equipment. Assist with reserve activities. Support preservation of game and livestock. Support preservation of veldt."
+  ],
+  "requirements": [
+   "Ability to read and write (Abet Level 1 - 4). Must be able to work in a team."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
+  "mistakes": [
+   "Applying without the Z83 form. Use the Z83 form as requested. Applying from outside Theunissen or adjacent Farms. Only residents of Theunissen and adjacent Farms will be considered."
+  ]
+ },
+ "draft": null
 }

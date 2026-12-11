@@ -3,42 +3,47 @@
  "hash": "2d545b17596c827d",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not quoting the reference number. Include LDARD 61/12/2026 or LDARD 62/12/2026.",
+  "not supported by the advert: Not using the new Z83 form. Use the Z83 form as specified.",
+  "not supported by the advert: Not attaching a detailed CV. Include a detailed CV with your application."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring two Administrative Officers for Supply Chain and Asset Management. The posts are based in Mopani District and Vhembe District. The role involves managing assets and supply chain processes.",
-  "read_first": "Applicants must have a Grade 12 and a NQF level 6 qualification in Logistics Management or related field. They must have 2-3 years’ experience in Asset Management. They must use the new Z83 form and attach a detailed CV.",
+  "read_first": "Applicants must have a Grade 12 and an NQF level 6 qualification in Logistics Management or related field. They must have 2-3 years’ experience in asset management. They must use the new Z83 form and attach a detailed CV.",
   "duties": [
-   "Verify assets",
-   "Dispose of assets",
-   "Keep and update asset register",
-   "Maintain asset register and assist with monthly reporting",
-   "Provide stores and warehousing services",
-   "Reconcile asset database monthly and conduct spot checks",
-   "Perform monthly BAG and LOGIS reconciliation",
-   "Manage barcoding of assets",
-   "Conduct interim and annual financial asset counts",
-   "Report asset losses and surpluses"
+   "Verify assets.",
+   "Dispose of assets.",
+   "Keep and update asset register.",
+   "Assist with monthly reporting.",
+   "Provide stores and warehousing services.",
+   "Reconcile asset database monthly.",
+   "Perform BAG and LOGIS reconciliation.",
+   "Barcode assets.",
+   "Conduct financial asset counts.",
+   "Report losses and surpluses."
   ],
   "requirements": [
-   "Grade 12",
-   "NQF level 6 qualification in Logistics Management /Supply Chain Management, Purchasing Management, Public Management/Administration or equivalent tertiary qualification as recognised by SAQA",
-   "At least 2-3 years’ experience in Asset Management and inventory/warehousing",
-   "Knowledge of Treasury Regulations",
-   "Knowledge of PFMA",
-   "Knowledge of LOGIS Report writing",
-   "Communication skills"
+   "Grade 12.",
+   "NQF level 6 qualification in Logistics Management /Supply Chain Management, Purchasing Management, Public Management/Administration or equivalent tertiary qualification as recognised by SAQA.",
+   "At least 2-3 years’ experience in Asset Management and inventory/warehousing.",
+   "Knowledge of Treasury Regulations.",
+   "Knowledge of PFMA.",
+   "Knowledge of LOGIS Report writing.",
+   "Communication skills."
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is looking for Administrative Officers to manage assets and supply chain processes in two districts.",
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is responsible for agricultural and rural development in the province.",
   "mistakes": [
-   "Not quoting the reference number. Quote LDARD 61/12/2026 or LDARD 62/12/2026.",
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-   "Not applying by the closing date. Apply by 21 December 2026 at 16:00 or 00:00."
+   "Not quoting the reference number. Include LDARD 61/12/2026 or LDARD 62/12/2026. Not using the new Z83 form. Use the Z83 form as specified. Not attaching a detailed CV. Include a detailed CV with your application."
   ]
  }
 }

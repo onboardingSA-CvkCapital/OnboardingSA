@@ -3,12 +3,45 @@
  "hash": "9e28c5f237becfa5",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "CV is not in the advert",
-  "SANC is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "FirstRand is hiring a Fiduciary Specialist Assistant in Sandton, Johannesburg. The role involves supporting the fiduciary specialist team with administrative, operational, and sales tasks.",
+  "read_first": "Applicants must have a minimum of a Diploma or Degree in Finance, Investment Management, Law, or Commerce. They need 3+ years’ experience in fiduciary services, trust administration, wealth, investments, or financial services administrative support.",
+  "duties": [
+   "Deliver exceptional client service.",
+   "Build and maintain strong relationships with stakeholders.",
+   "Ensure timely communication with clients.",
+   "Provide end-to-end administrative support.",
+   "Maintain an efficient diary system.",
+   "Follow up on outstanding client documentation.",
+   "Assist with onboarding and maintenance of client services.",
+   "Provide sales support to improve client retention.",
+   "Support preparation of client proposals and reports.",
+   "Facilitate seamless client journeys."
+  ],
+  "requirements": [
+   "Relevant qualification in Finance / Investment Management / Law / Commerce (Minimum: Diploma or Degree preferred). 3+ years’ experience in Fiduciary services / Trust administration / Wealth / Investments OR financial services administrative support role.",
+   "Exposure to client servicing in a regulated environment.",
+   "Basic understanding of Trust structures and fiduciary services.",
+   "Basic understanding of financial and investment products.",
+   "Knowledge of regulatory environment (FAIS, FICA).",
+   "Strong administrative and process management capability.",
+   "Administratively strong, detail-oriented individual with exposure to financial services.",
+   "Strong attention to detail and accuracy.",
+   "Excellent organisational and diary management skills.",
+   "Stakeholder engagement and communication.",
+   "Problem-solving and proactive thinking.",
+   "Ability to work under pressure and meet deadlines."
+  ],
+  "documents": [],
+  "about_employer": "FirstRand is a financial services company based in Johannesburg.",
+  "mistakes": [
+   "Not including a relevant qualification in Finance, Investment Management, Law, or Commerce. Ensure you have a Diploma or Degree in one of these fields. Not having 3+ years’ experience in fiduciary services, trust administration, wealth, investments, or financial services administrative support. Make sure you meet the experience requirement."
+  ]
+ },
+ "draft": null
 }

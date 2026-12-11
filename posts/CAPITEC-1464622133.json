@@ -5,11 +5,46 @@
  "written": "2026-12-11",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "the number 83 is not in the advert",
-  "CV is not in the advert",
-  "Z83 is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
+  "not supported by the advert: Applicants must have a Masters Degree in Information Technology - Computer Science or Engineering - Other. Experience with Python and SQL is required. A clear criminal and credit record is needed."
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "Capitec is hiring a Machine Learning Engineer based in Stellenbosch. The role involves building and supporting platform improvements to help Data Scientists and Decision Scientists work more efficiently.",
+  "read_first": "Applicants must have a Masters Degree in Information Technology - Computer Science or Engineering - Other. Experience with Python and SQL is required. A clear criminal and credit record is needed.",
+  "duties": [
+   "Build platform improvements",
+   "Implement machine learning solutions",
+   "Support delivery of AI strategy",
+   "Collaborate on AI strategy development",
+   "Ensure effective use of AI technologies",
+   "Debug code using metrics, logs and traces",
+   "Deploy predictive models",
+   "Work with big data processing frameworks",
+   "Use cloud environments",
+   "Apply software development best practices"
+  ],
+  "requirements": [
+   "Machine learning and software development experience",
+   "Delivering nonstandard predictive models into a production environment",
+   "Working with Python and SQL",
+   "Experience with modern software development best practices",
+   "Working in cloud environments",
+   "Experience with big data processing frameworks",
+   "Masters Degree in Information Technology - Computer Science or Engineering - Other",
+   "Knowledge of machine learning model life cycle",
+   "Knowledge of machine learning patterns and concepts",
+   "Understanding of distributed systems",
+   "Understand a broad range of data structures and algorithms, and which to use",
+   "Knowledge of engineering and operational excellence best practices"
+  ],
+  "documents": [],
+  "about_employer": "Capitec is a financial services company based in Stellenbosch, Western Cape.",
+  "mistakes": [
+   "Not including the exact qualification name. Use 'Masters Degree in Information Technology - Computer Science or Engineering - Other'.",
+   "Not mentioning the exact criminal and credit record requirement. Include 'Clear criminal and credit record' in the application."
+  ]
+ }
 }

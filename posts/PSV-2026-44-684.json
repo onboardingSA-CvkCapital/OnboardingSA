@@ -3,27 +3,52 @@
  "hash": "9cb2bf90ddb24e44",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring two Deputy Directors for SCM Governance & Compliance. The posts are based in Polokwane and are permanent. The role involves managing compliance and governance in supply chain management.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: A Certificate in Supply Chain Management will be an added advantage.",
+  "not supported by the advert: Use the new Z83 form and attach a detailed CV.",
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting reference numbers. Quote LPT/340 or LPT/343. Not submitting by the closing date. Submit applications by 12 January 2027 at 16H00."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Provincial Treasury (Limpopo) is hiring for two Deputy Director: SCM Governance & Compliance posts. The role is based in Polokwane and is a permanent position.",
   "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Supply Chain Management, Accounting, Financial Management or related field. They must have 5 years’ experience, including 3 years at junior managerial level. A valid driver’s license is required.",
   "duties": [
-   "Manage SCM compliance monitoring systems. Conduct reviews of bid committees and contract awards. Monitor departments for adherence to PFMA and Treasury Regulations. Review compliance reports for accuracy. Evaluate SCM monitoring system performance. Implement performance monitoring frameworks. Monitor SCM framework progress through site visits. Analyse data and compile compliance reports. Propose policy updates based on compliance gaps. Manage SCM capacity building programmes. Deliver training sessions for SCM Practitioners. Monitor CSD RFQ Functionality. Assist with Root Cause Analysis for audit findings. Coordinate SCM Compliance Risk Assessment. Evaluate SCM compliance risk maturity levels. Identify areas for improvement. Develop and implement improvement plans."
+   "Manage SCM Compliance monitoring systems.",
+   "Conduct reviews of bid committees and contract awards.",
+   "Monitor SCM processes for compliance with PFMA and Treasury Regulations.",
+   "Review compliance reports for accuracy.",
+   "Evaluate SCM monitoring system performance.",
+   "Implement performance monitoring frameworks.",
+   "Monitor SCM framework progress through site visits.",
+   "Analyse data and compile compliance reports.",
+   "Propose updates to SCM policies and SOPs.",
+   "Manage SCM Capacity Building programmes."
   ],
   "requirements": [
-   "National Senior Certificate. NQF level 7 qualification in Supply Chain Management/Accounting/Financial Management or related field. Certificate in Supply Chain Management is an added advantage. 5 years’ experience. 3 years’ experience at junior managerial level or Assistant Director level. Valid vehicle driver’s license. Knowledge of PFMA. Knowledge of PPPFA. Knowledge of Treasury Regulations. Knowledge of National & Provincial SCM Policies. Knowledge of relevant case law. Knowledge of Public sector Fraud & Corruption prevention frameworks. Leadership skills. Ability to translate legislative requirements into risk-based compliance strategies. Analytical thinking. High proficiency in data analysis. Skill in identifying red flags. Skill in interpreting complex procurement scenarios. Legal drafting skills. Skill in drafting policies, circulars and legal opinions on SCM matters. Stakeholder management skills. Excellent ability to engage and influence Senior Officials and Auditors."
+   "National Senior Certificate.",
+   "NQF level 7 qualification in Supply Chain Management/Accounting/Financial Management or related field. 5 years’ experience, including 3 years at junior managerial level.",
+   "Valid vehicle driver’s license.",
+   "Knowledge of PFMA.",
+   "Knowledge of PPPFA.",
+   "Knowledge of Treasury Regulations.",
+   "Knowledge of National & Provincial SCM Policies.",
+   "Knowledge of relevant case law.",
+   "Knowledge of Public sector Fraud & Corruption prevention frameworks.",
+   "Leadership skills.",
+   "Ability to translate legislative requirements into risk-based compliance strategies.",
+   "Analytical thinking."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and is looking to fill two Deputy Director positions in SCM Governance & Compliance.",
+  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and is responsible for managing financial and procurement processes in the province.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-   "Not quoting the reference numbers. Quote LPT/340 or LPT/343 when applying.",
-   "Not submitting the application by the closing date. Submit applications by 12 January 2027 at 16H00."
+   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting reference numbers. Quote LPT/340 or LPT/343. Not submitting by the closing date. Submit applications by 12 January 2027 at 16H00."
   ]
  }
 }

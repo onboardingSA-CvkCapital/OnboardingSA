@@ -3,10 +3,39 @@
  "hash": "bb8f7b1364790d0b",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Animal Health Technicians. The role involves controlling animal diseases and supporting veterinary services in various districts across the Free State.",
+  "read_first": "Applicants must have a National Diploma in Animal Health. They must also be registered with the SA Veterinary Council as Animal Health Technician. A valid driver’s licence Code 08 (EB) is required. 1 to 2 years of experience is needed.",
+  "duties": [
+   "Plan disease control measures.",
+   "Administer animal vaccinations.",
+   "Collect and examine disease samples.",
+   "Conduct livestock inspections.",
+   "Participate in disease eradication campaigns.",
+   "Support the State Veterinarian with disease control.",
+   "Enforce animal disease legislation.",
+   "Provide animal health extension services.",
+   "Populate databases and registers.",
+   "Compile monthly and quarterly reports."
+  ],
+  "requirements": [
+   "National Diploma in Animal Health.",
+   "Registration with the SA Veterinary Council as Animal Health Technician.",
+   "Valid driver’s licence Code 08 (EB). 1 to 2 years post-qualification experience."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is responsible for animal health services in the Free State.",
+  "mistakes": [
+   "Not using the Z83 form. Use the Z83 form as specified. Not quoting the reference number AHT/2026. Include the reference number in your application."
+  ]
+ },
+ "draft": null
 }

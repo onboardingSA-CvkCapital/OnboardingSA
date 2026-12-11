@@ -3,10 +3,45 @@
  "hash": "d8bd7a377796a22c",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The National Prosecuting Authority wants a Senior State Advocate in DPP Cape Town. The role involves prosecuting criminal cases and mentoring junior staff.",
+  "read_first": "Applicants must have an LLB and at least 8 years of legal experience. They must also have the right of appearance under section 25(2) of the NPA Act.",
+  "duties": [
+   "Study case dockets.",
+   "Decide on prosecution.",
+   "Conduct criminal proceedings.",
+   "Draft court documents.",
+   "Represent the State in courts.",
+   "Mentor junior staff.",
+   "Check work quality.",
+   "Assess staff performance."
+  ],
+  "requirements": [
+   "An LLB.",
+   "For serving prosecutors seeking promotion any appropriate legal qualification.",
+   "At least 8 years post qualification legal experience in civil and/or criminal litigation. 5 years’ experience in legal practice will be added advantage.",
+   "Demonstrable competency in acting Independently, Professionally, Accountable and with Credibility.",
+   "Right of appearance as contemplated in section 25(2) of the NPA Act, 32 of 1998.",
+   "High level of proficiency in prosecuting/litigating and presenting/arguing cases in court.",
+   "Experience in guiding criminal investigations and giving instructions in law and statutory offences.",
+   "Interpersonal skills.",
+   "Knowledge of and experience in the litigation of the Prevention of Organized Crime Act (POCA) matters.",
+   "Written and verbal communication skills.",
+   "Ability to work independently."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The National Prosecuting Authority is a government body responsible for prosecuting criminal cases.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the correct form as specified. Not quoting the reference number. Include RECRUIT 2026/458 in your email."
+  ]
+ },
+ "draft": null
 }

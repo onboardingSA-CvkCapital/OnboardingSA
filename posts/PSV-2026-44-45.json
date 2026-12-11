@@ -3,27 +3,44 @@
  "hash": "86b62d09ce8c5595",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Electricity and Energy wants a Deputy Director: Supply Chain Management. The post is based in Pretoria, Gauteng. The role involves managing supply chain services and departmental assets.",
-  "read_first": "You need a degree at NQF Level 7 in relevant fields. You must have 3 years of experience as a Junior Management in Supply Chain Management or Stakeholder Management.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form and attach a detailed CV. Not quoting the reference number. Include DEE2026/029 in your application. Missing the required degree. Ensure you have a degree at NQF Level 7 in relevant fields."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Electricity and Energy is hiring a Deputy Director: Supply Chain Management. The post is based in Pretoria and involves managing supply chain operations.",
+  "read_first": "Applicants must have a degree at NQF Level 7 in relevant fields. They must have 3 years’ experience as a Junior Management in Supply Chain Management or Stakeholder Management.",
   "duties": [
-   "Manage demand planning services. Manage acquisition services. Coordinate contract management. Manage logistics. Manage departmental assets. Manage the sub-Directorate."
+   "Manage demand planning services.",
+   "Manage acquisition services.",
+   "Coordinate contract management.",
+   "Manage logistics.",
+   "Manage departmental assets.",
+   "Manage the sub-Directorate."
   ],
   "requirements": [
-   "A Degree/BTech in Supply Chain Management/Procurement/Logistics/Financial Management/Cost Management at NQF Level 7 recognised by the South African Qualification Authority (SAQA). 3 years’ experience as a Junior Management (Assistant Director) in Supply Chain Management or Stakeholder Management. Knowledge of Public Finance Management Act (PFMA), Treasury Regulations, Preferential Procurement Policy Framework Act (PPPFA), Supply Chain Framework, LOGIS SCM workflow (Requisition to orders). Computer skills. Financial Management. Good verbal and written communication. Ability to communicate at all levels. Problem solving. Ability to negotiate. Emotional intelligence. Innovation."
+   "A Degree/BTech in Supply Chain Management/Procurement/Logistics/Financial Management/Cost Management at NQF Level 7 recognised by the South African Qualification Authority (SAQA). 3 years’ experience as a Junior Management (Assistant Director) in Supply Chain Management or Stakeholder Management.",
+   "Knowledge of Public Finance Management Act (PFMA), Treasury Regulations, Preferential Procurement Policy Framework Act (PPPFA), Supply Chain Framework, LOGIS SCM workflow (Requisition to orders).",
+   "Computer skills.",
+   "Financial Management.",
+   "Good verbal and written communication.",
+   "Ability to communicate at all levels.",
+   "Problem solving.",
+   "Ability to negotiate.",
+   "Emotional intelligence.",
+   "Innovation."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Electricity and Energy is based in Pretoria, Gauteng. It is looking for a permanent Deputy Director: Supply Chain Management.",
+  "about_employer": "The Department of Electricity and Energy is based in Pretoria and offers a permanent position.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-   "Not quoting the reference number. Include DEE2026/029 in your application.",
-   "Missing the required degree. Ensure you have a degree at NQF Level 7 in relevant fields."
+   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV. Not quoting the reference number. Include DEE2026/029 in your application. Missing the required degree. Ensure you have a degree at NQF Level 7 in relevant fields."
   ]
  }
 }

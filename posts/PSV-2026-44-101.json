@@ -1,29 +1,54 @@
 {
  "id": "PSV-2026-44-101",
- "hash": "111b70302de1cbb9",
+ "hash": "27ac6599e069e5e2",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is hiring a Chief Artisan Production Grade A (Electrical). The post is based in Groote Schuur Hospital, Observatory. The role involves managing electrical systems and supervising staff.",
-  "read_first": "Applicants must have a trade test certificate in Industrial Electrical Engineering. They must have 10 years of post-qualification experience as Artisan or Artisan Foreman. A valid driver's licence is required.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Mentioning knowledge of financial management systems. Do not include advantages as requirements.",
+  "not supported by the advert: Mentioning that only shortlisted candidates will be required to submit certified documents. Do not include conditions not stated in the advert.",
+  "not supported by the advert: Mentioning that candidates whose appointment promote representativity will receive preference. Do not include preferences not stated in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Higher Education and Training is hiring a State Accountant (Financial Accounting) in East London. The role involves providing financial accounting services and managing staff.",
+  "read_first": "Applicants must have a National Senior Certificate or equivalent, plus a National Diploma or bachelor’s degree in Accounting or a related field. They must have at least 2 to 3 years of relevant experience.",
   "duties": [
-   "Supervise and train staff in the Electrical department. Manage administrative tasks and requisition systems. Switch Hospital MV and assist in incident investigations. Maintain equipment records and evaluate equipment. Draw up tender specifications. Liaise with service providers and negotiate quotations."
+   "Provide payroll and salary administration service.",
+   "Provide expenditure and general payments services.",
+   "Provide cash and revenue management services.",
+   "Provide asset liability and debt management.",
+   "Provide bookkeeping and financial accounting services.",
+   "Supervise human resources/staff.",
+   "Develop staff and compile monthly reports.",
+   "Monitor appointments and salary payments.",
+   "Monitor establishment and implementations of policies.",
+   "Apply applicable financial management legislation, regulations, polices and approved accounting procedures."
   ],
   "requirements": [
-   "Minimum educational qualification: Appropriate trade test certificate in the Industrial Electrical Engineering Environment. Experience: 10 years appropriate post-qualification experience as Artisan/Artisan Foreman. Inherent requirement: A valid driver's licence. Competencies: Knowledge of treasury regulations. Knowledge of HR policies. Knowledge of procedures and practices. Excellent communication skills. Excellent interpersonal skills. Excellent conflict management skills. Excellent computer literacy skills. Knowledge to supervise and manage electrical divisions. Knowledge of the Occupational Health and Safety Act, 1993 and its relevant regulations."
+   "A National Senior Certificate /an equivalent qualification in (NQF level 4) plus an appropriate National Diploma (NQ, Level 6) or bachelor’s degree (NQF Level 7) in Accounting, Financial Management, Accounting Sciences, Cost and Management Accounting or a relevant qualification.",
+   "At least 2 to 3 years' relevant experience in management accounting, budgeting or financial management.",
+   "A valid driver’s license.",
+   "Knowledge of financial functions, practices as well as the ability to capture data, operate computer and collate financial statistics.",
+   "Knowledge of financial accounting procedure, methods and principle established for the processing of specific salary/financial transactions.",
+   "Knowledge of the Public Service financial legislations, procedures and Treasury Regulations (PFMA, DORA, PSA, PSR, PPPFA, Treasury Regulations Financial Manual and applicable public-sector financial management prescripts).",
+   "Computer skills.",
+   "Planning and organizing.",
+   "Good verbal and written communication.",
+   "Ability to perform routine tasks.",
+   "Ability to operate office equipment.",
+   "Flexibility."
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "CV"
   ],
-  "about_employer": "The Department of Health and Wellness (Western Cape) is hiring for a permanent post at Groote Schuur Hospital, Observatory.",
+  "about_employer": "The Department of Higher Education and Training is looking to fill this post in line with its Employment Equity Plan.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form when applying.",
-   "Not attaching a detailed CV. Attach a detailed CV with your application.",
-   "Not including the driver's licence. Include a valid driver's licence with your application."
+   "Mentioning knowledge of financial management systems. Do not include advantages as requirements. Mentioning that only shortlisted candidates will be required to submit certified documents. Do not include conditions not stated in the advert. Mentioning that candidates whose appointment promote representativity will receive preference. Do not include preferences not stated in the advert."
   ]
  }
 }

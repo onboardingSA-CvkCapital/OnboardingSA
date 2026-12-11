@@ -3,32 +3,48 @@
  "hash": "ec40daed9e3d0458",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer in Dipaliseng Municipality. The role involves handling administrative duties for the municipality and its stakeholders.",
-  "read_first": "Applicants must have a National Diploma or Undergraduate NQF Level 6 qualification in Office Administration. They must have 2 years' experience after qualification. A valid driver's license is required.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Mentioning computer literacy. The advert does not state this as a requirement.",
+  "not supported by the advert: Listing certified copies of all qualifications. The advert says shortlisted candidates must bring these, but this is not a requirement.",
+  "not supported by the advert: Mentioning Senior Certificate. The advert says shortlisted candidates must bring this, but it is not a requirement."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer in Dipaliseng Municipality. The role involves handling administrative duties for the Gert Sibande Agricultural District Services.",
+  "read_first": "Applicants must have a Grade 12 and a National Diploma/Undergraduate NQF Level 6 qualification in Office Administration. They must have 2 years' experience post qualification. A valid driver's license is required.",
   "duties": [
-   "Handle administrative duties in the municipality. Manage correspondence between the municipality and its stakeholders. Maintain filing system. Update authorisations database. Keep record of expenditure. Assist with budget compilation. Administer procurement process. Manage payment processes. Support recruitment and selection. Administer performance management. Create training plan. Arrange meetings and workshops. Prepare document packs. Take minutes of meetings. Organise travel arrangements."
+   "Handle administrative duties in the municipality.",
+   "Manage correspondence between the municipality and its stakeholders.",
+   "Maintain filing system.",
+   "Update authorisations database.",
+   "Keep record of expenditure within the directorate.",
+   "Assist with budget compilation and administration.",
+   "Administer procurement process.",
+   "Manage payment processes for the directorate.",
+   "Support recruitment and selection processes.",
+   "Administer performance management processes."
   ],
   "requirements": [
-   "Grade 12 plus a recognised National Diploma or Undergraduate NQF Level 6 qualification in Office Administration. 2 years' experience post qualification in a related field. Good interpersonal skills. Organising and planning skills. Communication skills (written and verbal). Strategic, analytical and creative thinking skills. Understanding of financial management and procurement policies of the department. Ability to work individually and in a team. Ability to collect and interpret information and reports. Ability to work efficiently under extreme pressure. Computer literate (MS Word, MS Excel and MS PowerPoint). Valid driver's license."
+   "Grade 12.",
+   "National Diploma/Undergraduate NQF Level 6 qualification in Office Administration. 2 years' experience post qualification in a related field.",
+   "Valid driver's license."
   ],
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references (telephone numbers and email addresses)",
+   "contactable references",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
    "driver's license"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer in Gert Sibande Agricultural District Services, based in Dipaliseng Municipality.",
+  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring for a permanent post in Dipaliseng Municipality.",
   "mistakes": [
-   "Not including the reference number. Quote DARDLEA/GRT/2026/12/75 when applying.",
-   "Not attaching a detailed CV. Include a detailed CV with your application.",
-   "Not having foreign qualifications evaluated by SAQA. Ensure foreign qualifications are evaluated by SAQA."
+   "Mentioning computer literacy. The advert does not state this as a requirement. Listing certified copies of all qualifications. The advert says shortlisted candidates must bring these, but this is not a requirement. Mentioning Senior Certificate. The advert says shortlisted candidates must bring this, but it is not a requirement."
   ]
  }
 }

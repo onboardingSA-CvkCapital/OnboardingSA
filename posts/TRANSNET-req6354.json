@@ -3,23 +3,29 @@
  "hash": "16f155726c71618b",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 2,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "Transnet is hiring a Function Specialist: Info & Cyber Mngt in Parktown. The role involves managing information and cyber security for Transnet Freight Rail.",
-  "read_first": "Applicant must have a Bachelor’s Degree in Information Technology or Computer Science. Minimum 8 to 10 years experience in information and cyber security. Must have a valid Drivers License Code '08. Must undergo Lifestyle Audit.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Mentioning Lifestyle Audit. The advert does not mention this requirement.",
+  "not supported by the advert: Mentioning Requirement of trust and honesty in the handling of finances as per the National Credit Act Amendment 19. The advert does not mention this requirement."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Transnet is hiring a Function Specialist: Info & Cyber Mngt in Parktown. The role involves managing information and cyber security for Transnet Freight Rail to ensure safe, secure, reliable and resilient operations.",
+  "read_first": "Applicants must have a Bachelor’s Degree or Equivalent in Information Technology and/or Computer Science. They must have 8 to 10 years experience in Information and Cyber Security. A valid Drivers License Code '08 is required. They must be willing to travel.",
   "duties": [
-   "Design and implement information and cyber security strategy",
-   "Set up and manage cyber security operations centre",
-   "Ensure security requirements are met during IT roadmap implementation",
+   "Design and implement information and cyber security strategy for TFR operations",
+   "Establish and manage cyber security operations centre capabilities",
+   "Ensure security requirements are met during IT strategic roadmap implementation",
    "Align IT strategies with security frameworks and policies",
    "Develop and communicate security strategies to stakeholders",
    "Design and implement information and cyber security framework",
+   "Oversee information and cyber security activities",
    "Lead the TFR IT security team",
    "Ensure information systems comply with security policies",
-   "Manage computer security systems like firewalls and anti-virus software",
-   "Manage facility security systems like fire alarms and locks"
+   "Manage computer and facility security systems"
   ],
   "requirements": [
    "Bachelor’s Degree or Equivalent qualification in Information Technology and/or Computer Science",
@@ -27,20 +33,14 @@
    "Certifications (at least one of the certificates issued by a recognized professional organization)",
    "A Certified Information System Security Professional (CISSP) and/or",
    "Certified Information Security Manager (CISM) and /or equivalent certification from a recognised professional organisation is required",
-   "Minimum 8 to 10 years experience in Information and Cyber Security Discipline within IT and business/industry work experience",
-   "Including design and deployment of Information and Cyber security programmes",
-   "Cyber Tools lifecycle management in line with Information and Cyber Security Architecture Strategy and Roadmap",
-   "At least 3 years of experience must be in a leadership position managing multiple large, cross-functional teams or projects",
-   "And influencing senior level management and key stakeholders",
-   "Requirement of trust and honesty in the handling of finances as per the National Credit Act Amendment 19",
-   "Must undergo Lifestyle Audit"
+   "Minimum 8 to 10 years experience in Information and Cyber Security Discipline within IT and business/industry work experience including design and deployment of Information and Cyber security programmes, Cyber Tools lifecycle management in line with Information and Cyber Security Architecture Strategy and Roadmap",
+   "At least 3 years of experience must be in a leadership position managing multiple large, cross-functional teams or projects, and influencing senior level management and key stakeholders"
   ],
   "documents": [],
-  "about_employer": "Transnet is a major transport infrastructure company in South Africa. The role reports to the Head: Governance, Risk, Compliance & Cyb.",
+  "about_employer": "Transnet is a major transport infrastructure company in South Africa responsible for managing freight rail operations.",
   "mistakes": [
-   "Not including the required certifications. Add CISSP or CISM to your application.",
-   "Missing the Lifestyle Audit requirement. Ensure you are prepared to undergo this process.",
-   "Not having a valid Drivers License Code '08. Include this in your application."
+   "Mentioning Lifestyle Audit. The advert does not mention this requirement.",
+   "Mentioning Requirement of trust and honesty in the handling of finances as per the National Credit Act Amendment 19. The advert does not mention this requirement."
   ]
  }
 }

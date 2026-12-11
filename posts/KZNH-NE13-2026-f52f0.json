@@ -3,17 +3,42 @@
  "hash": "f71bbe60d8695217",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Operational Manager Nursing (Neonatal ICU) at NEWCASTLE REGIONAL HOSPITAL. The job involves managing nursing care in the Neonatal ICU and ensuring quality standards are met.",
-  "read_first": "You must have a Diploma or Degree in General Nursing and Midwifery. You need at least 9 years of nursing experience, with 5 years in the specific speciality. You must be registered with the South African Nursing Council.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified. Not quoting the reference number NE13/2026. Include the reference number when applying. Not including the SANC registration number. Add your number at the top of your CV."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Operational Manager Nursing (Neonatal ICU) at NEWCASTLE REGIONAL HOSPITAL. The role involves managing nursing care in the Neonatal ICU and ensuring quality standards are met.",
+  "read_first": "Applicants must have a Matric certificate, a Diploma or Degree in General Nursing plus Midwifery, and at least 9 years of nursing experience. They must also have 5 years of experience in the specific speciality after completing a 1-year Post Basic qualification in Critical Care Nursing Science/Neonatology Nursing Science.",
   "duties": [
-   "Manage and coordinate nursing care in the Neonatal Unit. Participate in Quality improvement Programs and Clinical Audits. Attend Morbidity and Mortality Meetings monthly. Identify and manage risks within the unit. Uphold Batho Pele and Patient’s Right Charter principles. Provide a safe therapeutic environment. Maintain accurate patient records. Participate in staff and patient teaching. Manage discipline and Labour Relation issues. Supervise resource utilization. Implement infection Prevention and Control Protocols. Participate in performance reviews."
+   "Manage and coordinate nursing care in the Neonatal Unit.",
+   "Participate in Quality improvement Programs and Clinical Audits.",
+   "Attend Morbidity and Mortality Meetings Monthly.",
+   "Identify and manage risks within the unit.",
+   "Uphold Batho Pele and Patient’s Right Charter principles.",
+   "Provide a safe therapeutic environment.",
+   "Maintain accurate patient records.",
+   "Participate in staff, student and patient teaching.",
+   "Exercise control over discipline and Labour Relation issues.",
+   "Manage and supervise resources."
   ],
   "requirements": [
-   "Matric certificate (Grade 12/ Standard 10). Diploma / Degree in General Nursing PLUS Midwifery. Minimum of 9 years appropriate experience in nursing after registration with SANC in General Nursing. At least 5 years in the specific speciality after registration. One (1) year Post Basic qualification in Critical Care Nursing Science/ Neonatology Nursing Science. Proof of current SANC receipt 2026. Registration with the South African Nursing Council as a General Nurse and Midwife. Sound knowledge of Labour Relation Act. Knowledge of Batho Pele principles, Patients’ Rights Charter and Code of Conduct. Financial and budgetary knowledge."
+   "Matric certificate (Grade 12/ Standard 10).",
+   "Diploma / Degree in General Nursing PLUS Midwifery.",
+   "A minimum of 9 years appropriate recognizable experience in nursing after registration as a Professional Nurse with the SANC in General Nursing.",
+   "At least 5 years of the period referred to above must be appropriate recognizable experience in the specific speciality after registration in the specific speciality.",
+   "One (1) year Post Basic qualification in Critical Care Nursing Science/ Neonatology Nursing Science.",
+   "Proof of current SANC receipt 2026.",
+   "Registration with the South African Nursing Council as a General Nurse and Midwife.",
+   "SANC rules, regulations and scope of practice.",
+   "Supervisory and analytic thinking skills.",
+   "Good communication and interpersonal skills and ability to function well within the team.",
+   "Sound knowledge of nursing procedures, management and supervision.",
+   "Ability to formulate patient care related policies."
   ],
   "documents": [
    "Z83 form",
@@ -21,9 +46,7 @@
   ],
   "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post at NEWCASTLE REGIONAL HOSPITAL.",
   "mistakes": [
-   "Not including the SANC registration number. Add your number at the top of your CV.",
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not quoting the reference number NE13/2026. Include the reference number when applying."
+   "Not using the new Z83 form. Use the new Z83 form as specified. Not quoting the reference number NE13/2026. Include the reference number when applying. Not including the SANC registration number. Add your number at the top of your CV."
   ]
  }
 }

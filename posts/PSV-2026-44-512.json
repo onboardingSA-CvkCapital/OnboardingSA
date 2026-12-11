@@ -3,10 +3,15 @@
  "hash": "42e3c19026c2e3fd",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring an Admin Officer in Mopani District. The role supports municipal infrastructure delivery programmes.",
   "read_first": "You need a Matric and an undergraduate qualification in Public Admin or related field. You must have at least 1 year experience and a valid driver’s license.",
   "duties": [

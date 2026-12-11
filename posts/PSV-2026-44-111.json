@@ -1,29 +1,52 @@
 {
  "id": "PSV-2026-44-111",
- "hash": "dfc065b992e8275a",
+ "hash": "2b5c1886a273df4d",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of the Local Government (Western Cape) is hiring a Control Engineering Technician (Electrical): Municipal Capital Budget Implementation. The job is based in the Department of the Local Government, Infrastructure Western Cape; Government.",
-  "read_first": "Applicants must have a National Diploma in Electrical Engineering or relevant qualification. They must have at least 6 years' post-qualification experience. They must be registered with the Engineering Council of South Africa (ECSA) as a Professional Engineering Technician.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the reference number 3/1/1/1/2026/427. Quote the reference number at the top of your application."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Land Reform and Rural Development is hiring a Deputy Director for Property Holdings and Disposals in Cape Town. The role involves managing land and property related processes for the department.",
+  "read_first": "Applicants must have a Grade 12 Certificate and a Bachelor's Degree or National Diploma in Real Estates/Property Management/Property Portfolio Management/Town and Regional Planning, LLB/BProc or related equivalent qualification. They must have at least 3 years' experience at junior management level in property management. A valid driver’s Licence is required.",
   "duties": [
-   "Provide technical support to the Chief Engineer. Manage and inspect MIG electrical projects. Design and monitor electrical installations. Support municipal electrical planning. Participate in Renewable Energy Framework strategies. Liaise with energy-related institutions. Manage progress on Free Basic Electricity."
+   "Manage and process Vesting Applications.",
+   "Ensure land use investigations are conducted.",
+   "Provide secretariat services to the Provincial State Land Vesting and Disposal Committee.",
+   "Process vesting applications for DLRRD and other custodians.",
+   "Provide vesting support to state land custodians.",
+   "Manage the disposal of state land.",
+   "Determine the usefulness of immovable assets for service delivery.",
+   "Manage land use inspections on DLRRD land.",
+   "Facilitate disposal of superfluous DLRRD land.",
+   "Process disposal applications on DLRRD land."
   ],
   "requirements": [
-   "A National Diploma in Electrical Engineering or relevant qualification. At least 6 years' post-qualification technical experience in Electrical Engineering. Compulsory registration with the Engineering Council of South Africa (ECSA) as a Professional Engineering Technician. A valid driving license. Knowledge of Electrical practices and interpretation of electrical drawings. Knowledge of HV/MV/LV electrical networks and electrical terminology. Knowledge of SANS. Knowledge of The Building Regulations. Knowledge of The Occupational Health and Safety Act and the Construction Regulations. Good understanding of standard systems and measuring and testing of electrical work. Knowledge of Quality control principles and practices. Knowledge of the Municipal Finance Management Act (MFMA) and Supply Chain Management (SCM) procedures. Knowledge of applicable legislation relevant to municipal electrical infrastructure. Knowledge of Construction contract and engineering law. Knowledge of Renewable Energy and Electrical Master Planning. Skills in Numeracy. Skills in Computer literacy. Skills in Language. Skills in Project Management. Skills in Accounting/finance/Audit. Skills in Communication. Skills in Report and letter writing. Skills in Planning. Skills in Administrative ability. Skills in AutoCAD experience. Skills in Electrical design software packages."
+   "A Grade 12 Certificate.",
+   "A Bachelor's Degree or National Diploma in Real Estates/Property Management/Property Portfolio Management/Town and Regional Planning, LLB/BProc or related equivalent qualification.",
+   "At least 3 years' experience at junior management level in property management.",
+   "A valid driver’s Licence.",
+   "Knowledge of Public Service Regulations.",
+   "Knowledge of Treasury Regulations.",
+   "Knowledge of Public Finance Management Act, 1999 (PFMA).",
+   "Knowledge of Government Immovable Asset Management Act, 2007.",
+   "Knowledge of Provision of Land and Assistance Act, 1993.",
+   "Knowledge of State Land Disposal Act, 1961.",
+   "Knowledge of any other relevant law.",
+   "Skills in project management."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of the Local Government (Western Cape) is based in the Department of the Local Government, Infrastructure Western Cape; Government.",
+  "about_employer": "The Department of Land Reform and Rural Development is based in Western Cape (Cape Town). It is looking for a Deputy Director for Property Holdings and Disposals.",
   "mistakes": [
-   "Not quoting the reference number LG 53/2026. Quote the reference number when applying.",
-   "Not using the new Z83 form. Use the new Z83 form when submitting the application.",
-   "Not attaching a detailed CV. Attach a detailed CV with the application."
+   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the reference number 3/1/1/1/2026/427. Quote the reference number at the top of your application."
   ]
  }
 }

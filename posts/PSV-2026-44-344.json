@@ -3,26 +3,41 @@
  "hash": "01b36f1a72c3763d",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Workstudy Officer in Glen. The role involves supporting the department's planning and performance oversight activities.",
-  "read_first": "Applicants must have a NQF 7 qualification in Organisational Development or business administration with an OD focus. No experience is required.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not quoting the reference number WO/2026. Include the reference number in your application.",
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form.",
+  "not supported by the advert: Not including the NQF 7 qualification in Organisational Development or business administration with an OD focus. Ensure you have the correct qualification."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Workstudy Officer in Glen Planning and Performance Oversight Services. The role involves supporting the development and maintenance of organisational structures and job descriptions.",
+  "read_first": "You must have a NQF 7 qualification in Organisational Development and/or business administration with an OD focus. Applications must be submitted via the e-Recruitment System with reference number WO/2026. Use the new Z83 form.",
   "duties": [
-   "Assist in developing the departmental organogram. Analyse current methods. Make proposals on improved methods. Finalise improved methods. Survey for monitoring and evaluation. Design forms for the department. Conduct office accommodation needs analysis. Conduct investigations on labour saving devices. Develop norms and standards. Develop filling systems. Provide inputs into service delivery models. Evaluate jobs in the department. Collect information on the job. Conduct job analysis interviews. Capture information into the software. Present evaluated jobs to the Quality Assurance Committee. Provide advice on job descriptions. Conduct research on job contents. Benchmark with other departments. Develop draft job descriptions. Consult with role players on job descriptions. Finalise job descriptions. Handle enquiries. Update and maintain the database. Collect information for reports. Obtain approval for evaluated jobs. Conduct information sessions. Disseminate information on evaluated jobs."
+   "Develop and maintain the departmental organogram.",
+   "Analyse current methods.",
+   "Propose improved methods.",
+   "Finalise improved methods.",
+   "Survey for monitoring and evaluation.",
+   "Design forms for the department.",
+   "Conduct office accommodation needs analysis.",
+   "Conduct investigations on labour saving devices.",
+   "Develop norms and standards.",
+   "Develop filling systems."
   ],
   "requirements": [
    "NQF 7 in Organisational Development and /or business administration with an OD focus. No experience required."
   ],
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is based in Glen. It is part of the Free State Provincial government.",
+  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is based in Glen Planning and Performance Oversight Services.",
   "mistakes": [
-   "Applying without the Z83 form. Use the new Z83 form.",
-   "Not quoting the reference number WO/2026. Include the reference number in your application."
+   "Not quoting the reference number WO/2026. Include the reference number in your application. Not using the new Z83 form. Use the new Z83 form. Not including the NQF 7 qualification in Organisational Development or business administration with an OD focus. Ensure you have the correct qualification."
   ]
  }
 }

@@ -3,27 +3,44 @@
  "hash": "d0c39a028e761d5e",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Trade, Industry and Competition is hiring an Assistant Director for Events Management Unit in Pretoria. The role involves managing events and promoting the department's brand through campaigns.",
-  "read_first": "Applicants must have a NQF level 7 qualification. They need 3-5 years’ experience in events or related fields. A valid B/EB Driver’s Licence is required.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Mentioning preference for specific groups. Do not include any preference for race, gender or disability. Sending an application without the reference number. Include the reference number ODG 120 in the subject line of your email."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Trade, Industry and Competition is hiring an Assistant Director for the Events Management Unit in Pretoria. The role involves managing events and promoting the department's brand through communication and campaigns.",
+  "read_first": "Applicants must have a qualification at NQF level 7 in Communications, Events Management, Journalism, Marketing, Public Relations or related field. They must have 3-5 years’ experience in Events, Journalism, Marketing, Public Relations or related environment. A valid B/EB Driver’s Licence is required.",
   "duties": [
-   "Coordinate departmental events. Plan and organise events, workshops, and exhibitions. Ensure compliance with policies. Develop marketing initiatives. Manage performance information. Report monthly progress."
+   "Coordinate and manage all departmental events.",
+   "Plan, organise and coordinate events, workshops, product launches, symposiums, summit conferences, strategic meetings, special projects, public participation and exhibitions.",
+   "Ensure compliance with policies and governance frameworks.",
+   "Facilitate development, review and implementation of policies, procedures, guidelines and operational frameworks.",
+   "Develop and implement marketing, communication and awareness initiatives.",
+   "Manage performance information, human resources, finance and assets.",
+   "Report progress and manage a database."
   ],
   "requirements": [
-   "Qualification at NQF level 7 in Communications/Events Management/Journalism/Marketing/Public Relations or relevant field. 3-5 years’ experience in events or related environment. Computer literate. Valid B/EB Driver’s Licence. Project management and planning skills. Stakeholder management skills. Events administration and reporting skills. People management and administration skills. Communication skills. Ability to work under pressure. Ability to manage logistics. Ability to lead multidisciplinary teams."
+   "Qualification at NQF level 7 in Communications/Events Management/Journalism/Marketing/Public Relations or relevant qualification. 3-5 years’ experience in Events/Journalism/Marketing/Public Relations/Communication or related environment.",
+   "Computer literate.",
+   "Valid B/EB Driver’s Licence.",
+   "Project management and planning/organising skills.",
+   "Stakeholder management and interdepartmental coordination.",
+   "Events Administration and Reporting.",
+   "People Management and Administration.",
+   "Communication (written and verbal) and ability to engage senior management.",
+   "Ability to work under pressure, manage logistics, and lead multidisciplinary teams."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Trade, Industry and Competition is based in Pretoria. It offers an internship with a stipend of R487,197 a year.",
+  "about_employer": "The Department of Trade, Industry and Competition is based in Pretoria and offers an internship position.",
   "mistakes": [
-   "Not including the reference number in the subject line. Add the reference number to the subject line of your email.",
-   "Not using the new Z83 form. Use the new Z83 form when submitting your application.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
+   "Mentioning preference for specific groups. Do not include any preference for race, gender or disability. Sending an application without the reference number. Include the reference number ODG 120 in the subject line of your email."
   ]
  }
 }

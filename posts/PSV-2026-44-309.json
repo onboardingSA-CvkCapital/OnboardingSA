@@ -3,47 +3,44 @@
  "hash": "5df545b276fe9af5",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is looking for a Principal Curator. The post is based in Amathole Museum, Qonce, and involves managing museum collections and engaging with the public.",
-  "read_first": "Applicants must have a Bachelor’s Degree in a relevant field and at least 1 to 2 years’ experience in museums or heritage. A valid driving licence (Code 8) is required.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Valid driving licence (Code 8)"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring a Principal Curator based in Amathole Museum (Qonce). The role involves managing and safeguarding museum collections, conducting research, and engaging with the public.",
+  "read_first": "Applicants must have a National Senior Certificate and a Bachelor’s Degree (NQF Level 7) in Museum Practice, Museum Studies, Archaeology, Cultural Heritage Management, Conservation, History or Anthropology. At least 1 to 2 years’ experience in museums or heritage environments is required.",
   "duties": [
-   "Manage museum collections",
-   "Document and catalogue items",
+   "Manage and safeguard museum collection",
+   "Document and catalogue collection",
    "Preserve and conserve artefacts",
    "Ensure proper storage and handling",
-   "Coordinate access and movement of collections",
-   "Conduct audits and manage risks",
-   "Ensure compliance and prepare reports",
-   "Research collections and publish findings",
-   "Plan and conduct research on collections",
-   "Compile research records and reports"
+   "Coordinate collection access and movement",
+   "Conduct collection audits and risk management",
+   "Ensure compliance and reporting",
+   "Conduct research on museum collections",
+   "Compile accurate research records and reports",
+   "Prepare and submit research findings for publication"
   ],
   "requirements": [
    "National Senior Certificate",
-   "Bachelor’s Degree in Museum Practice/Museum Studies/Archaeology/Cultural Heritage Management/Conservation/History & Anthropology (NQF Level 7) as recognised by SAQA",
-   "At least 1 to 2 years’ experience in museums or heritage environment",
-   "Knowledge of National Heritage Resources Act",
-   "Cultural Institutions Act",
-   "International Council of Museums Code of Ethics",
-   "Core Legal Responsibilities of a Museum Curator",
-   "National Archives and Records of South Africa Act",
-   "Eastern Cape Museum Act",
-   "Government legislations, policies, prescripts, procedures and processes",
-   "Exhibition techniques",
-   "Stylistic and decorative processes and techniques"
+   "Bachelor’s Degree (NQF Level 7) in Museum Practice/Museum Studies/Archaeology/Cultural Heritage Management/Conservation/History & Anthropology",
+   "At least 1 to 2 years’ experience within a Museums and Heritage environment",
+   "Valid driving licence (Code 8)"
   ],
   "documents": [
    "Z83 form",
    "Detailed CV"
   ],
-  "about_employer": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is responsible for managing cultural and heritage resources in the province.",
+  "about_employer": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is based in the Eastern Cape province.",
   "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form and attach it.",
-   "Sending applications to the wrong email address. Do not send applications to recruitment@ecscrac.gov.za.",
-   "Applying after the closing date. Applications received after 21 December 2026 will not be considered."
+   "Mentioning legal knowledge not stated in the advert. Only include what is written.",
+   "Including skills not listed in the advert. Only list what is written.",
+   "Adding a valid driving licence (Code 8) as a requirement. The advert says it is required, so it is correct."
   ]
  }
 }

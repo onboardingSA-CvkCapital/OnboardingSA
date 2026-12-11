@@ -3,27 +3,45 @@
  "hash": "d521364cd8664125",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation wants an Ethics Officer in Pretoria. The job is permanent and pays R338,106 a year.",
-  "read_first": "You need a NQF level 6 qualification or higher in human resources, law or public administration. You must have 2 years’ experience in ethics and integrity management.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not quoting the reference number 211226/22. Quote the reference number 211226/22. Not attaching a detailed CV. Attach a detailed CV."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is hiring an Ethics Officer in Pretoria Head Office. The job involves conducting ethics training, supporting the ethics strategy, and managing financial disclosures.",
+  "read_first": "Applicants must have a NQF level 6 qualification or above in human resources, law or public administration. They must have 2 years’ experience in ethics and integrity management.",
   "duties": [
-   "Conduct advocacy sessions. Implement ethics training plan. Support ethics strategy implementation. Conduct quality control of financial disclosures. Maintain the register. Administer remunerative application process. Maintain the register. Provide helpdesk services to employees."
+   "Conduct ethics training sessions.",
+   "Support the ethics strategy.",
+   "Manage financial disclosures.",
+   "Maintain the register of financial disclosures.",
+   "Administer the online financial disclosure system.",
+   "Provide helpdesk services to employees."
   ],
   "requirements": [
-   "A relevant NQF level 6 qualification or above in human resources, law or public administration. 2 years’ experience in the field of ethics and integrity management environment. Knowledge and experience of administering the online financial disclosure system. Knowledge and experience of administering the register of other remunerative work. Knowledge and experience of administering the PERSAL system. Knowledge of the Public Sector Code of Conduct, PSA Regulations 2016 and related legislations. Knowledge of the Constitutional Values and Principles as they relate to the public services. Problem solving and analysis. People and diversity management. Client orientation and customer focus. Good communication skills both verbal and written. Impeccable personal and professional ethical conduct."
+   "A relevant NQF level 6 qualification or above in human resources, law or public administration. 2 years’ experience in ethics and integrity management environment.",
+   "Knowledge of administering the online financial disclosure system.",
+   "Knowledge of administering the register of other remunerative work.",
+   "Knowledge of administering the PERSAL system.",
+   "Knowledge of the Public Sector Code of Conduct, PSA Regulations 2016 and related legislations.",
+   "Knowledge of the Constitutional Values and Principles as they relate to the public services.",
+   "Problem solving and analysis.",
+   "People and diversity management.",
+   "Client orientation and customer focus.",
+   "Good communication skills both verbal and written.",
+   "Impeccable personal and professional ethical conduct."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is based in Pretoria Head Office. It is looking for an Ethics Officer in the Office of The Director-General Dir: Ethics And Integrity Management.",
+  "about_employer": "The Department of Water and Sanitation is based in Pretoria Head Office. It is a permanent post.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not quoting the reference number 211226/22. Quote the reference number 211226/22.",
-   "Not attaching a detailed CV. Attach a detailed CV."
+   "Not using the new Z83 form. Use the new Z83 form. Not quoting the reference number 211226/22. Quote the reference number 211226/22. Not attaching a detailed CV. Attach a detailed CV."
   ]
  }
 }

@@ -3,27 +3,45 @@
  "hash": "8e842a3ab0531ebd",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
+ "tries": 2,
  "failed": false,
+ "verified": true,
+ "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Employment and Labour is hiring two Accounting Clerk: Financial Control posts in Pretoria. The role involves handling financial control tasks and managing documents.",
-  "read_first": "You need a Grade 12/Matric/National Senior Certificate with Accounting as a passed subject. No experience is required. You must be available for work in Pretoria.",
+  "intro": "The Department of Employment and Labour is hiring an Accounting Clerk: Financial Control in Pretoria. The role involves handling financial control tasks and supporting the department's financial operations.",
+  "read_first": "You must have Grade 12/Matric/National Senior Certificate with Accounting as a passed subject. No experience is required. You must apply using the new Z83 form and quote the reference number GAP-GA-R-.",
   "duties": [
-   "Respond to queries about financial control. Capture BAS documents. Compile financial control reports. Manage stationery. Safeguard documents."
+   "Handle and respond to queries related to Financial Control",
+   "Capture BAS documents for the Department of Employment and Labour",
+   "Compile and analyse Financial Control report documentation",
+   "Manage Stationery",
+   "Safeguard documents in the Financial Control section"
   ],
   "requirements": [
-   "Grade 12/Matric/National Senior Certificate with Accounting as a passed subject. Basic knowledge of transversal systems of Government. Knowledge of Departmental policies. Knowledge of Financial Delegation and Authority. Knowledge of Treasury Regulations. Knowledge of Public Finance Management Act. Knowledge of Batho Pele principles. Computer literacy. Communication skills. Analytical skills. Planning and organisation skills."
+   "Grade 12/Matric/National Senior Certificate with Accounting as a passed subject",
+   "No experience required",
+   "Basic knowledge of transversal systems of Government",
+   "Knowledge of Departmental policies",
+   "Knowledge of Financial Delegation and Authority",
+   "Knowledge of Treasury Regulations",
+   "Knowledge of Public Finance Management Act",
+   "Knowledge of Batho Pele principles",
+   "Computer literacy",
+   "Communication skills (verbal and writing)",
+   "Analytical skills",
+   "Planning and organisation skills"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is based in Pretoria and offers permanent employment.",
+  "about_employer": "The Department of Employment and Labour is based in Pretoria and is responsible for financial control tasks within the department.",
   "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form as instructed.",
    "Not quoting the reference number. Include GAP-GA-R- in your application.",
+   "Not using the Z83 form. Use the new Z83 form as instructed.",
    "Missing the required subject in the certificate. Ensure Accounting is listed as a passed subject."
   ]
- }
+ },
+ "draft": null
 }

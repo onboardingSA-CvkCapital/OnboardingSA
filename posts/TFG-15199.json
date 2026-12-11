@@ -3,11 +3,37 @@
  "hash": "36608c7b8c1c8656",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "CV is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "TFG is hiring an Allocator in the Western Cape. The role involves working with Planners and Buyers to implement the Merchandise Strategy.",
+  "read_first": "You must have a high degree of numeracy. You must be able to work analytically, strategically and in detail.",
+  "duties": [
+   "Set ambitious goals.",
+   "Take focused action to achieve results.",
+   "Hold yourself and others accountable.",
+   "Simplify complex information.",
+   "Develop plans that align with organisational goals.",
+   "Adjust your approach based on the situation."
+  ],
+  "requirements": [
+   "Must have excellent skills with MS Office (Excel at an intermediate level) and/or other Business Intelligence Tools/ Planning Tools.",
+   "Must have analytical processes.",
+   "Must have commercial acumen.",
+   "Must have planning and organising skills.",
+   "Must have policy and procedures knowledge.",
+   "Must have market research and analysis skills.",
+   "Must have supplier management skills.",
+   "Must have strategic eCommerce skills."
+  ],
+  "documents": [],
+  "about_employer": "TFG is hiring an Allocator based in the Western Cape.",
+  "mistakes": [
+   "Listing skills not mentioned in the advert. Only include skills stated. Mentioning requirements that are not in the advert. Only include what is stated."
+  ]
+ },
+ "draft": null
 }

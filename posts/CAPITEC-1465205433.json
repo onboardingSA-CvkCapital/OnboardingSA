@@ -3,10 +3,43 @@
  "hash": "8463798ea09bf918",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "Capitec is hiring a Cloud Engineer II in Stellenbosch, Western Cape. The role involves designing, deploying and maintaining cloud native solutions on SAP BTP.",
+  "read_first": "You must have 4+ years of hands-on SAP BTP experience. You must have proven SAP CPI experience. You must have experience with Cloud Foundry and Kyma Runtime environments. You must have practical CI/CD experience for BTP applications. You must have strong knowledge of authentication and authorisation protocols.",
+  "duties": [
+   "Set up iFlows.",
+   "Handle complex mappings.",
+   "Manage security using SAP CPI.",
+   "Implement integration scenarios using SAP Integration Suite.",
+   "Work across Cloud Foundry and Kyma Runtime environments.",
+   "Apply DevOps tools and methodologies.",
+   "Implement authentication and authorisation technologies.",
+   "Work in an Agile/Scrum environment."
+  ],
+  "requirements": [
+   "You must have 4+ years of meaningful, hands-on SAP BTP / SAP AI Platform experience.",
+   "You must have proven SAP CPI experience: iFlows, complex mappings and security management.",
+   "You must have implementation experience across SAP Integration Suite: CPI, Open Connectors, Event Mesh and API Management.",
+   "You must have hands-on experience with both Cloud Foundry and Kyma Runtime environments.",
+   "You must have practical CI/CD experience for BTP applications.",
+   "You must have strong knowledge of authentication and authorisation protocols and SAP IAS/IPS.",
+   "You must have experience working in an Agile/Scrum environment.",
+   "Preferred certifications: SAP Certified - SAP BTP Administrator.",
+   "Preferred certifications: SAP Certified Associate - Integration Developer.",
+   "Preferred certifications: SAP Certified - Solution Architect - SAP BTP.",
+   "Good to have: SAP UI5 development and Fiori extensibility.",
+   "Good to have: SAP Build Process Automation (RPA and Workflow)."
+  ],
+  "documents": [],
+  "about_employer": "Capitec is building core SAP capability in-house. They don't want to rely on external vendors or contractors.",
+  "mistakes": [
+   "Not having 4+ years of hands-on SAP BTP experience. Include your experience in your application. Not having proven SAP CPI experience. Mention your CPI experience in your application. Not having experience with Cloud Foundry and Kyma Runtime environments. Highlight your experience with these environments in your application."
+  ]
+ },
+ "draft": null
 }

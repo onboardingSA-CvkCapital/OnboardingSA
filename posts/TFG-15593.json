@@ -3,10 +3,41 @@
  "hash": "e932077cd323d6c3",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "TFG is hiring a Store Manager for a full-time position at Westville Pavillion in KwaZulu-Natal. The role involves managing a store and ensuring customer satisfaction.",
+  "read_first": "You must have a Matric certificate. You need at least 3 years of retail experience, including 1 year in a store leadership role.",
+  "duties": [
+   "Drive turnover to meet targets.",
+   "Control expenses.",
+   "Manage stock losses.",
+   "Manage staff including recruitment and performance.",
+   "Execute merchandising strategies.",
+   "Ensure customer satisfaction."
+  ],
+  "requirements": [
+   "A Matric certificate.",
+   "Minimum 3 years retail experience with a minimum of 1 year store leadership experience.",
+   "Builds Customer Loyalty.",
+   "Customer Service Delivery.",
+   "Customer Value Management.",
+   "Customer-Focused Approach.",
+   "Effectively Presents Solutions.",
+   "Initiates Compelling Sales Conversations.",
+   "Knows the Buying Influences.",
+   "Leverages Digital Communications with Customers.",
+   "Manages Resistance.",
+   "Managing the Sales Process."
+  ],
+  "documents": [],
+  "about_employer": "TFG is a company that operates in the retail sector.",
+  "mistakes": [
+   "Not including the Matric certificate in your application. Make sure to include it. Not having 3 years of retail experience. Ensure you meet the experience requirement."
+  ]
+ },
+ "draft": null
 }

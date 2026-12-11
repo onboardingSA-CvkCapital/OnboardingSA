@@ -3,26 +3,47 @@
  "hash": "ab94f00fd4edae8c",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The National Prosecuting Authority wants a Regional Court Prosecutor. The post is permanent and based in several locations across KwaZulu-Natal.",
-  "read_first": "Applicants must have an LLB. They need at least 4 years of legal experience after qualification. A valid driver’s licence is required.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "NPA is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The National Prosecuting Authority is hiring a Regional Court Prosecutor. The job involves prosecuting criminals in regional courts across various locations.",
+  "read_first": "Applicants must have an LLB. They need at least 4 years of legal experience after qualifying. A valid driver’s licence is required.",
   "duties": [
-   "Study case dockets. Decide on criminal proceedings. Draft charge sheets and other documents. Represent the State in courts. Lead witnesses and address the court. Perform administrative duties. Promote community involvement. Follow the Code of Conduct."
+   "Study case dockets.",
+   "Decide on criminal proceedings.",
+   "Draft charge sheets and other documents.",
+   "Represent the State in courts.",
+   "Lead witnesses and address the court.",
+   "Perform administrative duties.",
+   "Promote community involvement.",
+   "Conduct prosecutions in line with NPA policies."
   ],
   "requirements": [
-   "An LLB. Any appropriate legal qualification for serving prosecutors. At least 4 years post qualification legal experience. Demonstrable competency in acting independently, professionally, accountable and with credibility. Ability to act independently or with minimum supervision. Experience in guiding investigations and giving instructions in law and statutory offences in regional court. Good interpersonal skills. Good analytical skills. Good presentation skills. Good project management skills. Valid driver’s licence"
+   "An LLB.",
+   "For serving prosecutors seeking promotion any appropriate legal qualification.",
+   "At least 4 years post qualification legal experience.",
+   "Demonstrable competency in acting Independently, Professionally, Accountable and with Credibility.",
+   "Ability to act independently or with minimum supervision.",
+   "Experience in guiding investigations and giving instructions in law and statutory offences in regional court.",
+   "Good interpersonal skills.",
+   "Good analytical skills.",
+   "Good presentation skills.",
+   "Good project management skills.",
+   "Valid driver’s licence."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The National Prosecuting Authority is the employer. It is part of the National Prosecutions Service.",
+  "about_employer": "The National Prosecuting Authority is responsible for prosecuting criminal cases in South Africa.",
   "mistakes": [
-   "Not quoting the correct reference number. Use Recruit 2026/474, Recruit 2026/475, etc.",
-   "Not using the new Z83 form. Use the new Z83 form as specified."
+   "Mentioning NPA instead of National Prosecuting Authority. Use the full name as stated in the advert. Not using the correct reference numbers. Include the reference numbers when applying."
   ]
  }
 }

@@ -3,17 +3,44 @@
  "hash": "147f3d0e4978fd51",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is looking for a Control Veterinary Public Health Technician. The role involves inspecting and monitoring meat safety and food hygiene in the Gert Sibande District.",
-  "read_first": "Applicants must have a National Diploma or BTech NQF Level 6 in Environmental Health or Animal Health. They must also be registered with the South African Veterinary Council or Health Professions Council of South Africa. A valid driver's license is required. At least 3 years of experience in veterinary public health or related field is needed.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not attaching the SAVC or HPCSA registration certificate. Add your registration certificate with the application.",
+  "not supported by the advert: Not providing contactable references. Include telephone numbers and email addresses in your references.",
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Control Veterinary Public Health Technician. The post is based in Ermelo (Nooitgedacht ADC) and involves inspecting and monitoring meat safety and animal health.",
+  "read_first": "Applicants must have a National Diploma or BTech NQF Level 6 in Environmental Health or Animal Health. They must be registered with the South African Veterinary Council or Health Professions Council of South Africa. They must have at least 3 years' experience in veterinary public health or related field.",
   "duties": [
-   "Inspect export products of animal origin. Monitor abattoir hygiene. Check compliance with national and international standards. Audit cold store hygiene. Provide training to meat inspection staff. Conduct awareness campaigns on meat safety. Coordinate microbiological and zoonotic disease control. Investigate illegal slaughtering. Manage and supervise staff."
+   "Inspect export products of animal origin.",
+   "Monitor abattoir hygiene.",
+   "Audit food establishments.",
+   "Recommend improvements to facilities.",
+   "Implement the Hygiene Assessment System.",
+   "Train meat inspection staff.",
+   "Inspect cold stores.",
+   "Educate the public on meat safety.",
+   "Coordinate disease control programs.",
+   "Investigate illegal slaughtering."
   ],
   "requirements": [
-   "Grade 12 plus a National Diploma or BTech NQF Level 6 in Environmental Health or Animal Health. Registered with South African Veterinary Council as an Animal Health Technician or Health Professions Council of South Africa as an Environmental Health Practitioner. Provide SAVC or HPCSA registration certificate. Valid driver's license (Code B). At least 3 years' work experience in veterinary public health or related field. Sound knowledge of veterinary public health, food safety, and hygiene. Understanding of relevant legislation and regulations. Ability to conduct inspections and monitor compliance. Hygiene Assessment System (HAS) and Hygiene Monitoring System (HMS) knowledge. Project and programme management skills. Good analytical and problem-solving skills. Excellent verbal and written communication. Knowledge of monitoring and evaluation. Computer literacy. Ability to work independently and under pressure. Demonstrate integrity, accountability, and ethical conduct."
+   "Grade 12 plus a recognised National Diploma, BTech NQF Level 6 in Environmental Health or Animal Health.",
+   "Registered with South African Veterinary Council as an Animal Health Technician or with Health Professions Council of South Africa as an Environmental Health Practitioner.",
+   "Copy of SAVC or HPCSA registration certificate must be attached.",
+   "Valid driver's license (Code B as a minimum).",
+   "At least 3 years' work experience in veterinary public health or related field.",
+   "Sound knowledge of veterinary public health.",
+   "Food safety.",
+   "Food hygiene.",
+   "Meat inspection.",
+   "Zoonotic diseases.",
+   "Animal disease control.",
+   "Disease surveillance and prevention of foodborne diseases."
   ],
   "documents": [
    "recent comprehensive CV",
@@ -22,13 +49,12 @@
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
-   "driver's license"
+   "driver's license",
+   "Z83 form"
   ],
   "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is responsible for veterinary public health services in the Gert Sibande District.",
   "mistakes": [
-   "Not including the SAVC or HPCSA registration certificate. Attach your registration certificate with the application.",
-   "Failing to provide contactable references. Include telephone numbers and email addresses in your references.",
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
+   "Not attaching the SAVC or HPCSA registration certificate. Add your registration certificate with the application. Not providing contactable references. Include telephone numbers and email addresses in your references. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
   ]
  }
 }

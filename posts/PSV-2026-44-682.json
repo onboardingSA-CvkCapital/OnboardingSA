@@ -3,27 +3,48 @@
  "hash": "b655091028d02310",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Provincial Treasury (Limpopo) is hiring a Deputy Director Gender Focal Point & Diversity Management. The post is based in Polokwane and involves managing diversity and gender programs.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 6 qualification. They must have 5 years’ experience, including 3 years at junior managerial level. A valid driver’s license is required.",
+  "read_first": "Applicants must have a National Senior Certificate and an NQF level 6 qualification in Social Sciences or related fields. They must have 5 years’ experience, including 3 years at a junior managerial level. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
-   "Manage compliance with Employment Equity. Coordinate diversity management. Mainstream programs for gender and disability. Monitor implementation of international and national gender policies. Organize capacity building sessions."
+   "Manage compliance with Employment Equity and Special Programs."
   ],
+  "Coordinate diversity management programs.": "Mainstream Gender and Disability initiatives.",
+  "Monitor implementation of international and national gender equality instruments.": "Coordinate capacity building workshops.",
+  "Manage special program forums.": "Implement Job ACCESS guidelines for disability inclusion.",
   "requirements": [
-   "National Senior Certificate. NQF level 6 qualification in Social Sciences/Gender Studies/Disability Studies/Development Studies/Public Administration/Public Management. 5 years’ experience. 3 years’ functional experience at junior managerial level. Valid vehicle driver’s license. Knowledge of Employment Equity Act. Knowledge of Gender Equality Strategic Framework. Knowledge of Promotion of Information Act. Knowledge of Public Service Regulations. Negotiation skills. Report writing skills. People management. Financial solving. Planning & organising. Time management. Strategic planning. Policy analysis & development. Good communication skills. Group dynamics. Diversity management. Facilitation skills. Co-ordination skills. Leadership skills. Change & knowledge management."
+   "National Senior Certificate."
   ],
+  "NQF level 6 qualification in Social Sciences/Gender Studies/Disability Studies/Development Studies/Public Administration/Public Management as recognized by SAQA.": "5 years’ experience in the field.",
+  "3 years’ functional experience at junior managerial level/Assistant Director level in Diversity Management/Gender Focal Point (Special Programmes).": "Valid vehicle driver’s license (with exception of persons with disabilities).",
+  "Sound knowledge of government transformation policies and human rights.": "Knowledge of the Employment Equity Act and related legislation.",
+  "Awareness of national and international human rights commemoration days.": "Knowledge of mainstreaming gender and stakeholders’ engagement.",
+  "Knowledge of Job ACCESS implementation guidelines.": "Knowledge of code of practice for managing disability in the workplace.",
+  "Knowledge of Gender Equality Strategic Framework for the Public Service.": "Knowledge of Promotion of Information Act.",
+  "Knowledge of Public Service Regulations and Bargaining Council Resolutions.": "Negotiation skills.",
+  "Report writing skills.": "People management skills.",
+  "Financial solving skills.": "Planning and organising skills.",
+  "Time management skills.": "Strategic planning skills.",
+  "Policy analysis and development skills.": "Good communication skills.",
+  "Group dynamics skills.": "Diversity management skills.",
+  "Facilitation skills.": "Co-ordination skills.",
+  "Leadership skills.": "Change and knowledge management skills.",
   "documents": [
-   "Z83 form",
-   "detailed CV"
+   "Z83 form."
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and offers a permanent position.",
+  "Detailed CV.": "",
+  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and is looking for someone to manage diversity and gender programs.",
   "mistakes": [
-   "Not quoting the reference number LPT/66. Include the reference number in your application.",
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
-  ]
+   "Not quoting the reference number LPT/66. Include the reference number in your application."
+  ],
+  "Not using the new Z83 form. Use the new Z83 form as specified.": "Not attaching a detailed CV. Include a detailed CV with your application."
  }
 }

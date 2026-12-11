@@ -3,10 +3,40 @@
  "hash": "04d249a1a9814be9",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Education (Limpopo) is looking for a Driver: Stores Services. The job is in Limpopo and involves transporting staff and goods.",
+  "read_first": "Applicants must have a Grade 10/AET/ABET qualification. They need 5 years’ driving experience and a valid drivers’ license with PDP.",
+  "duties": [
+   "Transport staff and goods.",
+   "Plan routes.",
+   "Load and unload materials.",
+   "Check vehicle daily.",
+   "Report defects.",
+   "Keep trip and delivery records.",
+   "Verify documents.",
+   "Secure the vehicle.",
+   "Report accidents.",
+   "Follow traffic laws."
+  ],
+  "requirements": [
+   "Grade 10/AET/ABET qualification as recognized by SAQA.",
+   "Grade 12 or equivalent will be an added advantage.",
+   "Valid drivers’ license with PDP. 5 years’ driving experience.",
+   "Driving testing will be done on appointment."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Education (Limpopo) is hiring for a permanent position in the Finance department.",
+  "mistakes": [
+   "Not using the Z83 form. Use the Z83 form when submitting your application. Sending an incomplete CV. Include all relevant details in your CV."
+  ]
+ },
+ "draft": null
 }

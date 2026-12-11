@@ -5,8 +5,38 @@
  "written": "2026-12-11",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "not supported by the advert: Mentioning you live in Pretoria. The advert does not say this.",
+  "not supported by the advert: Mentioning you must work in a government office. The advert does not say this."
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Department of Employment and Labour is hiring Senior Registry Clerk posts. The job is based in Pretoria, Gauteng. The role involves managing records and correspondence.",
+  "read_first": "You must have a Matric Certificate/Grade 12. No experience is required. You must use the new Z83 form and attach a detailed CV.",
+  "duties": [
+   "Manage records and correspondence",
+   "Open and file records according to approved classification",
+   "Process records for archiving and disposal",
+   "Handle incoming and outgoing departmental correspondence"
+  ],
+  "requirements": [
+   "Matric Certificate/Grade 12",
+   "Knowledge of Registry and Records Management",
+   "Knowledge of Batho Pele Principles",
+   "Computer literacy",
+   "Interpersonal relations skills",
+   "Customer relations skills"
+  ],
+  "documents": [
+   "Z83 form",
+   "Detailed CV"
+  ],
+  "about_employer": "The Department of Employment and Labour is a government department based in Pretoria.",
+  "mistakes": [
+   "Mentioning you live in Pretoria. The advert does not say this.",
+   "Mentioning you must work in a government office. The advert does not say this."
+  ]
+ }
 }

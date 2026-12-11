@@ -3,44 +3,47 @@
  "hash": "e52190c479fda6fc",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "Eskom is looking for a Senior Official Tech Lines and Servitudes in Mpumalanga. The role involves managing line maintenance and ensuring reliable electricity supply.",
-  "read_first": "Applicants must have Grade 12 or equivalent. They need 2 years of technical experience. A valid drivers license Code 8 and Advance 4x4 driving is required.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not including the Level 2-line maintenance competency authorization. Add it to your application. Not mentioning the Level 4 (Emergence restoration system lead supervisor) Construction Competency Authorization (CCA). Include it in your qualifications."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Eskom is hiring for a Senior Official Tech Lines and Servitudes role in Mpumalanga. The job involves managing line maintenance and ensuring reliable electricity supply.",
+  "read_first": "Applicants must have Grade 12/NCV4/NSC3/N3 and languages. They need 2 years of related technical experience.",
   "duties": [
-   "Manage line maintenance and repairs",
-   "Ensure safety during operations",
-   "Inspect lines regularly",
-   "Check environmental conditions and fix issues",
-   "Work with stakeholders",
-   "Control budgets and business plans",
-   "Communicate effectively with teams",
-   "Use tools and equipment properly",
-   "Drive a 4x4 vehicle",
-   "Work at heights when needed"
+   "Manage line maintenance and repairs.",
+   "Take responsibility for safety.",
+   "Inspect lines.",
+   "Perform environmental inspections and take action.",
+   "Manage stakeholders.",
+   "Control business plans and budgets.",
+   "Communicate effectively.",
+   "Operate tools and equipment.",
+   "Drive with a Code 8 license and Advance 4x4 driving.",
+   "Work at heights."
   ],
   "requirements": [
-   "Grade 12/NCV4/NSC3/N3 and languages",
-   "Diploma or Certificate in relevant function at NQF 4 with credits 120",
-   "2 years related technical experience",
-   "Drivers license Code 8",
-   "Advance 4x4 driving license",
-   "Computer literate with Microsoft word and excel",
-   "Ability to work at heights",
-   "Level 2-line maintenance competency authorization",
-   "Level 4 (Emergence restoration system lead supervisor) Construction Competency Authorization (CCA)",
-   "Knowledge of occupational hazards and safety precautions",
-   "Considerable knowledge of electrical theory principles",
-   "ORHVS authorization to take plant handover"
+   "Grade 12/NCV4/NSC3/N3 and languages.",
+   "Diploma or certificate in relevant function at NQF 4 with credits 120. 2 years related technical experience.",
+   "Knowledge of transmission network.",
+   "Working knowledge of occupational hazards and safety precautions of line work.",
+   "Considerable knowledge of principles of electrical theory.",
+   "ORHVS authorization to take plant handover.",
+   "Basic knowledge of occupation health safety Act (OHSA).",
+   "Software applications e.g fault analysis lightning system, traveling wave system, transmission information system, advanced fire information system, Phoenix, system application and products plan maintenance.",
+   "Communication skills.",
+   "Operation of listed tools and equipment.",
+   "Code 8 license.",
+   "Advance 4x4 driving."
   ],
   "documents": [],
-  "about_employer": "Eskom is a major electricity provider in South Africa. The job is part of the North-East Grid business unit in Witbank.",
+  "about_employer": "Eskom is a major electricity provider in South Africa, responsible for generating, transmitting, and distributing electricity.",
   "mistakes": [
-   "Forgetting to include the Level 2-line maintenance competency authorization. Include it in your application.",
-   "Not providing the Level 4 Construction Competency Authorization (CCA). Make sure to include it.",
-   "Missing the ORHVS authorization to take plant handover. Add it to your documents."
+   "Not including the Level 2-line maintenance competency authorization. Add it to your application. Not mentioning the Level 4 (Emergence restoration system lead supervisor) Construction Competency Authorization (CCA). Include it in your qualifications."
   ]
  }
 }

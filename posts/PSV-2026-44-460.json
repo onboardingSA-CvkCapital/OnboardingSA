@@ -3,10 +3,39 @@
  "hash": "53ff79434f4e0267",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring Animal Health Assistants. The posts are based in Mopani North, Vhembe Central, Vhembe West and Capricorn South. The job involves supporting animal health and disease control.",
+  "read_first": "Applicants must have a Grade 12 or equivalent NQF Level 4 qualification. No experience is required. A valid driver’s license is needed, except for people with disabilities.",
+  "duties": [
+   "Plan and implement disease control measures.",
+   "Support animal disease control, reproduction and production advancement.",
+   "Collect samples and enforce laws.",
+   "Provide extension services on animal health.",
+   "Do administrative tasks."
+  ],
+  "requirements": [
+   "Grade 12 or equivalent NQF Level 4 qualification as recognized by SAQA.",
+   "No experience required.",
+   "A valid driver’s license (with the exception of people with disabilities).",
+   "Knowledge of Animal Health methodology.",
+   "Communication skills with clients and farmers.",
+   "Resource utilization.",
+   "Basic reporting.",
+   "Basic public speaking."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is hiring for permanent posts in different districts of Limpopo.",
+  "mistakes": [
+   "Not quoting the correct reference number. Check the reference numbers provided in the advert. Not using the Z83 form. Use the Z83 form as specified."
+  ]
+ },
+ "draft": null
 }

@@ -4,9 +4,44 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring cleaners. The job involves cleaning offices, kitchens and restrooms across different districts in Limpopo.",
+  "read_first": "Applicants must have a qualification at NQF level 02 as recognised by SAQA. They must apply using the new Z83 form and attach a detailed CV. They must quote the reference numbers S.4/3/3/15, S.4/3/3/127, S.4/3/3/100, S.4/4/146.",
+  "duties": [
+   "Clean office corridors, elevators and boardrooms",
+   "Dust and wax office furniture",
+   "Sweep, scrub and wax floors",
+   "Vacuum and shampoo floors",
+   "Clean walls",
+   "Clean windows and doors",
+   "Empty and clean bins",
+   "Collect and remove waste papers",
+   "Freshen office areas",
+   "Clean kitchens and restrooms"
+  ],
+  "requirements": [
+   "Qualification at NQF level 02 as recognised by SAQA",
+   "Knowledge of cleaning equipment",
+   "Knowledge of health and safety measures",
+   "Knowledge of working procedures in respect of working environment",
+   "Basic numeracy",
+   "Basic interpersonal relationship",
+   "Basic literacy",
+   "Organising"
+  ],
+  "documents": [
+   "Z83 form",
+   "Detailed CV"
+  ],
+  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for public works, roads and infrastructure in Limpopo.",
+  "mistakes": [
+   "Not quoting the correct reference numbers. Quote S.4/3/3/15, S.4/3/3/127, S.4/3/3/100, S.4/4/146.",
+   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
+  ]
+ },
+ "draft": null
 }

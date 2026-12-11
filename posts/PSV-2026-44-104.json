@@ -1,29 +1,52 @@
 {
  "id": "PSV-2026-44-104",
- "hash": "d47abd3609849f56",
+ "hash": "b475f610697979c1",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is hiring an Administrative Officer: Support Services. The post is based in Worcester Regional Hospital and is permanent.",
-  "read_first": "Applicants must have a Senior Certificate or equivalent. They must have appropriate experience in healthcare support services and supervisory experience. A valid Code B/EB driver’s license is required.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Using the wrong form. Use the new Z83 form as specified. Not attaching a detailed CV. Attach a detailed CV as requested."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Home Affairs is hiring a Deputy Director: Births and Deaths in Tshwane. This is a permanent position that involves managing birth and death registration operations across different locations.",
+  "read_first": "Candidates must have a qualification at NQF level 6 in specific fields. They must have 3 years of experience in an operations environment. A valid drivers’ license is required.",
   "duties": [
-   "Manage support services within the hospital. Oversee transport, registry, switchboard, porters, residence and recreational areas. Manage financial resources and expenditure. Develop human resources. Provide management support and operational coordination. Manage information and records. Ensure compliance with health and safety standards."
+   "Manage birth and death registration operations.",
+   "Develop strategies for service delivery.",
+   "Coordinate operations across different locations.",
+   "Monitor performance targets and service standards.",
+   "Analyse performance trends.",
+   "Improve processes and efficiency.",
+   "Plan and balance workloads.",
+   "Monitor risks and implement solutions.",
+   "Ensure business continuity.",
+   "Provide guidance to provincial managers."
   ],
   "requirements": [
-   "Minimum educational qualification: Senior Certificate or equivalent. Experience: appropriate experience in healthcare support services. Experience: appropriate supervisory experience. Inherent requirement: valid Code B/EB driver’s license. Competencies: computer literacy and knowledge of MS Office and Logis. Competencies: good organizational and administrative skills. Competencies: good decision making and conflict management skills. Competencies: working knowledge of support services management. Competencies: ability to extract, analyse and compile reports from systems"
+   "Qualification in Business Management, Public Management, Public Administration, Operations Management, Management/Administration or Social Science at NQF level 6. 3 years’ experience in Junior Management/Assistant Director level.",
+   "Knowledge of departmental legislation and prescripts.",
+   "Knowledge of Public Service Prescripts and Legislation.",
+   "Knowledge of Public Service Regulations.",
+   "Knowledge of Human Resource Regulatory Framework.",
+   "Knowledge of the Constitution of South Africa.",
+   "Valid drivers’ license.",
+   "Willingness to travel and work extended hours.",
+   "Programme and Project Management.",
+   "People Management and Empowerment.",
+   "Knowledge and Information Management.",
+   "Decision Making and Initiating Action."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health and Wellness (Western Cape) is hiring for a permanent post in Rural Health Services.",
+  "about_employer": "The Department of Home Affairs is responsible for managing birth and death registration operations across South Africa.",
   "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form when applying.",
-   "Not attaching a detailed CV. Include a detailed CV with your application.",
-   "Not including the driver’s license details. Mention your valid Code B/EB driver’s license in your application."
+   "Using the wrong form. Use the new Z83 form as specified. Not attaching a detailed CV. Attach a detailed CV as requested."
   ]
  }
 }

@@ -3,11 +3,50 @@
  "hash": "2f6e85196923d8b6",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "the number 1994 is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Water and Sanitation is hiring a Control Survey Technician Grade A in Port Elizabeth/Gqeberha. The role involves conducting various types of surveys for infrastructure projects.",
+  "read_first": "Applicants must have a National Diploma in Surveying or relevant qualification. They must have 6 years of technical survey experience. A valid code EB driver’s license is required. Applications must use the new Z83 form and include a detailed CV.",
+  "duties": [
+   "Conduct precise engineering surveys for deformation and settlement monitoring.",
+   "Carry out topographic and detailed surveys for design and construction.",
+   "Perform hydrographic surveys for capacity determination.",
+   "Do cadastral surveys to find servitudes and purchase lines.",
+   "Use computer equipment to make maps and reports.",
+   "Work away from the office and travel long distances.",
+   "Plan, perform, supervise, and evaluate different types of surveys.",
+   "Do GPS static and kinematic surveys and process data.",
+   "Train and supervise survey technicians and assistants.",
+   "Write specifications for buying survey equipment and services."
+  ],
+  "requirements": [
+   "A National Diploma in Surveying or relevant qualification. 6 years post qualification Technical Survey experience.",
+   "Professional registration as a Surveyor with the South African Geomatics Council for professional Land Surveyors and Technical Surveyors Act of 1984, (Act 40 of 1984).",
+   "A valid code EB unexpired driver’s license.",
+   "Project Management and planning skills.",
+   "Supervisory skills.",
+   "Financial management skills.",
+   "Interpersonal skills.",
+   "Good written and verbal communication skills.",
+   "Physical fitness.",
+   "Computer literacy skills preferable in MS Excel, MS Word and MS Power Point.",
+   "CAD and survey calculation packages in particular Arc GIS, Model Maker, HYPACK and Trimble business Centre.",
+   "Practical experience in precise engineering surveys, topographic and detailed surveys, hydrographic surveys and cadastral surveys."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Water and Sanitation is responsible for water resource infrastructure operations and maintenance in the Southern Operations area.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form.",
+   "Not attaching a detailed CV. Attach a detailed CV.",
+   "Not quoting the reference number 211226/16. Quote the reference number 211226/16."
+  ]
+ },
+ "draft": null
 }

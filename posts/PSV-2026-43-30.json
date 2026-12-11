@@ -3,27 +3,47 @@
  "hash": "cdafe60721ea6a33",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Employment and Labour wants a Personal Assistant for the Office of the Director ICT. The post is based in Pretoria, Gauteng, and is permanent.",
-  "read_first": "You must have a qualification at NQF level 6 in office management or related field. You need 1 year of experience in office administration or secretariat services.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Assuming you must live in Pretoria. The advert does not state this.",
+  "not supported by the advert: Assuming priority is given to specific groups. The advert does not state this."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Employment and Labour is hiring a Personal Assistant for the Office of the Director ICT. The post is based in Pretoria and is permanent.",
+  "read_first": "Applicants must have a qualification at NQF level 6 in relevant fields. They must have 1 year of experience in office administration or secretariat services.",
   "duties": [
-   "Provide receptionist support to the ICT Directorate. Render secretariat service to the Director ICT. Monitor and maintain the budget for the Director. Facilitate and coordinate logistical needs for the Directorate. Provide management information and records management. Track and monitor projects and tasks within the Directorate."
+   "Provide receptionist support to the Directorate: ICT.",
+   "Render secretariat service to the Director: ICT.",
+   "Monitor and maintain the budget and supply chain for the Director.",
+   "Facilitate and coordinate logistical and resource needs of the Directorate.",
+   "Provide management information and records management services.",
+   "Track and monitor projects and tasks within the Directorate."
   ],
   "requirements": [
-   "Qualification at NQF level 6 as recognised by SAQA in Office Management, Management, Management Assistant, Office Management and Technology, Local Government Management, Administrative Management, Information Management, Information Science, Public Management, Public Administration, Business Administration, Business Management or Bachelor of Administration. 1 year functional experience in office administration or secretariat services. Knowledge of departmental policies and procedures. Knowledge of planning and organizing. Knowledge of administration procedures. Knowledge of Batho Pele Principles. Knowledge of interpersonal relations. Skills in facilitation. Skills in interpersonal relationship. Skills in communication both verbal and written. Skills in computer use. Skills in telephone etiquette. Skills in organizing. Skills in decision making. Skills in analytical thinking. Skills in project management."
+   "A qualification at NQF level 6 as recognised by SAQA in Office Management, Information Management, Information Science, Public Management, Public Administration, Business Administration, or Business Management. 1 year functional experience in office administration or secretariat services.",
+   "Knowledge of departmental policies and procedures.",
+   "Knowledge of planning and organizing.",
+   "Knowledge of administration procedures.",
+   "Knowledge of Batho Pele Principles.",
+   "Knowledge of interpersonal relations.",
+   "Skills in facilitation.",
+   "Skills in interpersonal relationship.",
+   "Skills in communication both verbal and written.",
+   "Skills in computer use.",
+   "Skills in telephone etiquette.",
+   "Skills in organizing."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is based in Pretoria, Gauteng. It is looking for a permanent Personal Assistant for the Office of the Director ICT.",
+  "about_employer": "The Department of Employment and Labour is a government department responsible for employment and labour-related matters.",
   "mistakes": [
-   "Not quoting the reference number HR4/26/12/02HO. Quote the reference number when applying.",
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-   "Not mentioning the closing date. Apply before 11 December 2026 at 16:00 (walk-in) and 23:59 (online)."
+   "Assuming you must live in Pretoria. The advert does not state this. Assuming priority is given to specific groups. The advert does not state this."
   ]
  }
 }

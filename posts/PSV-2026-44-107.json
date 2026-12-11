@@ -1,29 +1,56 @@
 {
  "id": "PSV-2026-44-107",
- "hash": "3ab6ee75e42f3235",
+ "hash": "00cd64dbc96a0526",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is hiring an Administation Clerk Human Resource Management (Personnel Administration) at Tygerberg Hospital, Parow Valley. The role involves handling administrative tasks related to personnel administration.",
-  "read_first": "Applicants must have a Senior Certificate. They need experience in Human Resource Management and PERSAL. They must apply online using the Z83 form.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Mentioning drafting 212 statements or court representation. These are not required. Remove these from your application.",
+  "not supported by the advert: Mentioning knowledge of Public Service Regulations. This is not required. Remove this from your application.",
+  "not supported by the advert: Mentioning knowledge of Departmental Legislation and Prescripts (Civic Services). This is not required. Remove this from your application."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Home Affairs is hiring a Senior Fingerprint Expert: Investigation and Records in Tshwane. The role involves managing fingerprint verification processes and ensuring compliance with procedures.",
+  "read_first": "Candidates must have an undergraduate qualification in Public Management, Administration, or Operations Management at NQF level 6. They must have 2 years’ experience in Civic Services or Customer Service. Willingness to travel and work extended hours is required.",
   "duties": [
-   "Perform administrative duties for personnel administration. Handle appointments, resignations, transfers, and pension administration. Manage salary administration and leave. Distribute payslips and handle debt management. Verify documents and qualifications. Capture transactions on PERSAL. Audit personnel and leave records. Handle personnel enquiries and correspondence. File personnel data, policies, and circulars. Assist with other administrative functions in the Personnel component."
+   "Supervise fingerprint verification processes.",
+   "Ensure correct procedures are followed.",
+   "Prepare files received from front office.",
+   "Investigate and record applications.",
+   "Capture quality data.",
+   "Resolve technical issues.",
+   "Monitor performance against SLA targets.",
+   "Prevent corruption and losses.",
+   "Liaise with stakeholders.",
+   "Manage records."
   ],
   "requirements": [
-   "Minimum educational qualification: Senior Certificate (or equivalent). Appropriate experience in Human Resource Management. Appropriate experience regarding the PERSAL salary system. Good communication skills. Computer literacy (MS Word, Excel, PowerPoint). Basic understanding of Human Resource Management. Knowledge and experience of PERSAL and their relevant functions"
+   "Undergraduate qualification in Public Management, Administration, Public Management, Operations Management at NQF level 6 as recognised by SAQA. 2 years’ experience in Civic Services/Customer Service and basic Investigation and Records environment.",
+   "Knowledge of the verification process.",
+   "Basic knowledge of the Human Resource Regulatory Framework.",
+   "Willingness to travel and work extended hours.",
+   "Service delivery.",
+   "Client and customer orientation.",
+   "Honesty and integrity.",
+   "Client and customer relations.",
+   "Conflict Resolution.",
+   "Problem solving and analysis.",
+   "Report Writing.",
+   "Colour vision and hearing."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health and Wellness (Western Cape) is based in Tygerberg Hospital, Parow Valley.",
+  "about_employer": "The Department of Home Affairs is responsible for managing identity documents and related services in South Africa.",
   "mistakes": [
-   "Not using the Z83 form. Use the Z83 form when applying.",
-   "Not attaching a detailed CV. Include a detailed CV with your application.",
-   "Applying after the closing date. Apply before 17:00 on 21 December 2026."
+   "Mentioning drafting 212 statements or court representation. These are not required. Remove these from your application.",
+   "Mentioning knowledge of Public Service Regulations. This is not required. Remove this from your application.",
+   "Mentioning knowledge of Departmental Legislation and Prescripts (Civic Services). This is not required. Remove this from your application."
   ]
  }
 }

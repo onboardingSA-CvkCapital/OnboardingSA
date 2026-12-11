@@ -3,10 +3,15 @@
  "hash": "bc27d54e69948b91",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
   "intro": "Statistics South Africa is hiring an Assistant Director: Quarterly Employment Statistics. The role is based in Head Office and is a permanent position.",
   "read_first": "Applicants must have a Bachelor’s degree (NQF 7) in Statistics or related field. They must have 3-4 years’ experience in statistics.",
   "duties": [

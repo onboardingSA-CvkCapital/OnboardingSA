@@ -3,10 +3,15 @@
  "hash": "248788604aedbd97",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: timed out"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Mineral and Petroleum Resources wants a Chief Director: Legal Services. This is a permanent job in Gauteng. The role involves providing legal advice and managing legal matters for the department.",
   "read_first": "Applicants must have a Bachelor of Laws (LLB) degree. They must have at least 5 years’ experience at Senior Managerial level. They must also have a driver’s license. Applications must be submitted via the DMPR E-Recruitment System or by post.",
   "duties": [

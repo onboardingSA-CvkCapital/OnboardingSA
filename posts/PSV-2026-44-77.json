@@ -3,30 +3,49 @@
  "hash": "6e569fb203c2f413",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Forestry, Fisheries and the Environment is hiring a Control Environmental Officer Grade A: Chemicals and Waste Information in Pretoria. The role involves managing waste data and environmental reporting systems.",
-  "read_first": "Applicants must have a 4-year degree in Natural Science or related field, plus 6 years’ experience. A valid driver’s license is required. Applicants must live in South Africa.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "the number 18 is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Forestry, Fisheries and the Environment is hiring a Control Environmental Officer Grade A: Chemicals and Waste Information in Pretoria. The role involves managing waste data and reporting for the South African Waste Information System.",
+  "read_first": "Applicants must have a 4 year degree in Natural Science or relevant qualification and 6 years’ post qualification experience. A valid Driver’s license is required. You must live in South Africa. You must be at least 18 years old.",
   "duties": [
-   "Register users on SAWIS. Collect and report waste data. Maintain SAWIS information. Develop waste reports. Coordinate State of Waste Report. Test and improve SAWIC web apps. Verify SAWIS data."
+   "Register users on the South African Waste Information System",
+   "Collect and report waste data",
+   "Maintain and update waste information",
+   "Coordinate the development of the State of Waste Report",
+   "Develop waste data diversion reports",
+   "Test and improve web applications for waste information",
+   "Amend national waste information regulations",
+   "Verify SAWIS data accuracy"
   ],
   "requirements": [
-   "A 4 year degree in Natural Science or relevant qualification as recognised by SAQA. 6 years’ post qualification experience in a related field. Understanding of pollution and waste management policy and legislation. Sound analytical and research skills. Ability to manage activities and projects. Ability to develop and apply policies and legislation. Good interpersonal and leadership skills. Financial management skills. Ability to work independently and in a team. Ability to resolve conflict. Valid Driver’s license. Willingness to travel."
+   "A 4 year degree in Natural Science or relevant qualification as recognised by SAQA",
+   "6 years’ post qualification experience in a related field",
+   "Understanding of policy and legislative framework for pollution and waste management",
+   "Sound analytical and research skills",
+   "Ability to manage and plan activities including projects and policy matters",
+   "Ability to develop, interpret and apply policies, strategies and legislation",
+   "Good interpersonal relations skills",
+   "Stakeholder engagement, Strategic Capability and Leadership skills",
+   "Financial Management, work individually and in a team",
+   "Ability to work independently and efficiently under pressure",
+   "Ability to work with difficult persons and resolve conflict",
+   "A valid Driver’s license and willingness to travel"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV",
-   "certified copies of qualifications",
-   "identity document",
-   "driver’s license"
+   "Detailed CV with at least three (3) contactable references"
   ],
-  "about_employer": "The Department of Forestry, Fisheries and the Environment is an equal opportunity employer. Preference may be given to appointable applicants from underrepresented groups. Persons with disabilities are encouraged to apply.",
+  "about_employer": "The Department of Forestry, Fisheries and the Environment is an equal opportunity, affirmative action employer. Preference may be given to appointable applicants from underrepresented designated groups. Persons with disabilities are encouraged to apply.",
   "mistakes": [
-   "Not completing all sections on the Z83 form. Complete all sections on the online Z83 form.",
-   "Failing to attach a detailed CV. Attach a detailed CV with at least three contactable references.",
-   "Not submitting certified copies of qualifications. Submit certified copies of qualifications on the day of the interview."
+   "Claiming a valid Driver’s license is an advantage. Add your valid Driver’s license to your requirements.",
+   "Attaching a CV without three contactable references. Include at least three contactable references in your CV."
   ]
  }
 }

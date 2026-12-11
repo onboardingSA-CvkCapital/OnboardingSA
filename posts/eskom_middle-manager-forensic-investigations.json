@@ -4,10 +4,37 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "problems": [
-  "CV is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "Eskom is hiring a Middle Manager Forensic Investigations in Sunninghill, Gauteng. The role involves managing and leading a team to deliver forensic and fraud risk services.",
+  "read_first": "Applicants must have a B Degree/B Tech in Forensic investigation/Law/Accounting/Internal audit at NQF Level 7 with 360 credits. They must have 7 years of experience in investigation of crime and knowledge of criminal justice system.",
+  "duties": [
+   "Manage and motivate teams",
+   "Coach and mentor team members",
+   "Develop team members",
+   "Communicate with all levels clearly and professionally",
+   "Facilitate planning and coordination of investigation projects",
+   "Provide guidance during investigations",
+   "Ensure compliance with legislation and department procedures",
+   "Prepare and present concise oral and written reports",
+   "Interview suspects and witnesses",
+   "Negotiate with stakeholders"
+  ],
+  "requirements": [
+   "B Degree/B Tech in Forensic investigation/Law/Accounting/Internal audit at NQF Level 7 with 360 credits",
+   "7 years experience in investigation of crime",
+   "Knowledge of criminal justice system",
+   "Ability to work under immense pressure in dynamic and fast-paced environment of forensics"
+  ],
+  "documents": [],
+  "about_employer": "Eskom is a public utility company responsible for electricity generation, transmission and distribution in South Africa.",
+  "mistakes": [
+   "Mentioning leading investigation project teams as a requirement when it is part of the duties. Include it in the duties section instead.",
+   "Not including the reference number 50078119AW in the post. Add it to the introduction or mention it in the application instructions."
+  ]
+ },
+ "draft": null
 }
