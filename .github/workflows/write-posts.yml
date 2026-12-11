@@ -64,12 +64,13 @@ jobs:
       - name: Write posts
         env:
           MAX_SECONDS: '18000'
+          POSTS_OUT: out
         run: python write_posts.py --shard ${{ matrix.shard }} --shards ${{ strategy.job-total }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: posts-${{ matrix.shard }}
-          path: posts/
+          path: out/
           if-no-files-found: ignore
           retention-days: 3
 

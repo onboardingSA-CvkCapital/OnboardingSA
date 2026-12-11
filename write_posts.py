@@ -18,6 +18,7 @@ import argparse, hashlib, json, os, re, sys, time, urllib.request
 MODEL = os.environ.get("POST_MODEL", "qwen3:8b")
 OLLAMA = os.environ.get("OLLAMA_URL", "http://localhost:11434")
 POSTS = "posts"
+OUT = os.environ.get("POSTS_OUT", POSTS)     # each runner writes only its own new files here
 RETRIES = 2
 MAX_SECONDS = int(os.environ.get("MAX_SECONDS", str(5 * 3600)))   # stop cleanly before GitHub's 6 hour limit
 BANNED = ["exciting", "dynamic", "amazing", "opportunity awaits", "passionate", "thrilled", "fast-paced",
@@ -29,6 +30,7 @@ Facts:
 - Use ONLY facts stated in the advert. Never add pay, dates, benefits, places, years, qualifications or duties that are not in it.
 - Copy every number, date, amount, qualification name, registration body and acronym exactly as the advert writes it.
 - If the advert does not say something, leave it out. Do not guess.
+- Requirements come only from what the advert says applicants must have. Documents that shortlisted candidates must bring later (for example copies of an ID or a driver's licence) are NOT requirements. Never call something required if the advert says it is an advantage.
 
 Style:
 - Plain South African English. Short sentences. Rewrite in your own plain words; do not copy the advert's sentences.
@@ -43,7 +45,7 @@ Return JSON only, with exactly these keys:
 "requirements": up to 12 short lines in plain words. Keep each qualification, number and registration exactly as written.
 "documents": list of the documents the advert asks applicants to send or bring (for example a CV, certified copies, a Z83 form, a licence). Only documents the advert names. Empty list if it names none.
 "about_employer": 1 or 2 sentences about the employer, only from what the advert itself says about the employer. Empty string if it says nothing.
-"mistakes": 2 or 3 specific mistakes an applicant could make with THIS advert, each saying what to do instead. Example: "Sending a CV without the SANC registration number. Add your number at the top of your CV.\""""
+"mistakes": 1 to 3 specific mistakes an applicant could make with THIS advert, each saying what to do instead. Example: "Sending a CV without the SANC registration number. Add your number at the top of your CV.\""""
 
 
 def page_id(jid):
@@ -88,7 +90,13 @@ def tidy(post):
         if isinstance(v, str):
             v = [x.strip(" -*\u2022") for x in v.split("\n") if x.strip(" -*\u2022")]
         if isinstance(v, list):
-            post[k] = [str(x).strip() for x in v if str(x).strip()][:n]
+            items = []
+            for x in v:
+                x = str(x).strip()
+                # one long line holding several sentences becomes one line per sentence
+                parts = re.split(r"(?<=[.;])\s+(?=[A-Z])", x) if k in ("duties", "requirements") and len(x) > 160 else [x]
+                items += [s.strip() for s in parts if s.strip()]
+            post[k] = items[:n]
     return post
 
 
@@ -120,28 +128,55 @@ def check(post, src):
     for w in BANNED:
         if w in low and w not in src.lower():
             probs.append(f'do not use "{w}"')
-    if len(post["mistakes"]) < 2:
-        probs.append('"mistakes" needs 2 or 3 lines')
+
     return probs
 
 
-def write_one(j):
+VERIFY = """You check a job post written from a job advert. List every statement in the POST that the ADVERT does not support,
+or that changes its meaning (for example something called required that the advert calls an advantage, or a document for
+shortlisted candidates presented as a requirement). Return JSON only: {"unsupported": ["...", "..."]}. Empty list if all is supported."""
+
+
+def verify(post, src):
+    """Second pass: the model reads the advert and the post and lists anything the advert does not support."""
+    body = json.dumps({"model": MODEL, "stream": False, "think": False, "format": "json",
+                       "options": {"temperature": 0, "num_ctx": 8192},
+                       "messages": [{"role": "system", "content": VERIFY},
+                                    {"role": "user", "content": "ADVERT:\n" + src + "\n\nPOST:\n" + json.dumps(post, ensure_ascii=False)}]}).encode()
+    req = urllib.request.Request(OLLAMA + "/api/chat", body, {"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=1800) as r:
+        out = json.loads(json.loads(r.read())["message"]["content"])
+    return [f"not supported by the advert: {s}" for s in (out.get("unsupported") or []) if str(s).strip()]
+
+
+def write_one(j, old=None):
     src = advert(j)
-    post, probs, tries = None, ["not written"], 0
+    post, probs, tries, model_error = None, ["not written"], 0, False
     feedback = ""
+    # A post written earlier for this exact advert, not yet meaning-checked: check it before rewriting it.
+    if old and old.get("post") and old.get("hash") == advert_hash(j):
+        try:
+            probs = check(old["post"], src) or verify(old["post"], src)
+            if not probs:
+                return dict(old, verified=True, problems=[])
+            post, feedback = old["post"], "\n".join("- " + p for p in probs)
+        except Exception:
+            pass
     while tries <= RETRIES:
         tries += 1
         try:
             post = tidy(ask(src, feedback))
+            probs = check(post, src) or verify(post, src)
+            model_error = False
         except Exception as e:
-            probs = [f"model error: {str(e)[:200]}"]
+            probs, model_error = [f"model error: {str(e)[:200]}"], True
             continue
-        probs = check(post, src)
         if not probs:
             break
         feedback = "\n".join("- " + p for p in probs)
     return {"id": j["id"], "hash": advert_hash(j), "model": MODEL, "written": time.strftime("%Y-%m-%d"),
-            "tries": tries, "failed": bool(probs), "problems": probs, "post": post if not probs else None}
+            "tries": tries, "failed": bool(probs), "verified": not probs, "model_error": model_error,
+            "problems": probs, "post": post if not probs else None, "draft": post if probs else None}
 
 
 def load(jid):
@@ -154,15 +189,21 @@ def load(jid):
 
 
 def pending(jobs):
-    out = []
+    out, seen = [], set()
     for j in jobs:
+        if j.get("id") in seen:
+            continue                                   # the same id twice in jobs.json: write it once
+        seen.add(j.get("id"))
         if not j.get("id") or j.get("status", "live") != "live":
             continue
         if len(((j.get("responsibilities") or "") + (j.get("requirements") or "")).split()) < 25:
             continue                                   # too little in the advert to write a post from
         old = load(j["id"])
-        if old and old.get("hash") == advert_hash(j) and (not old.get("failed") or old.get("tries", 0) > RETRIES):
-            continue                                   # written for this exact advert (failed ones are not retried nightly)
+        if old and old.get("hash") == advert_hash(j):
+            if old.get("verified"):
+                continue                               # written and checked for this exact advert
+            if old.get("failed") and "draft" in old and not old.get("model_error"):
+                continue                               # failed its checks for this advert; not retried every night
         out.append(j)
     out.sort(key=lambda j: j.get("posted_date") or "", reverse=True)   # newest first
     return out
@@ -185,15 +226,15 @@ def main():
         want = {l.strip() for l in open(a.ids) if l.strip()}
         todo = [j for j in jobs if j.get("id") in want]
     todo = [j for i, j in enumerate(todo) if i % a.shards == a.shard]
-    os.makedirs(POSTS, exist_ok=True)
+    os.makedirs(OUT, exist_ok=True)
     start, done, failed = time.time(), 0, 0
     for j in todo:
         if time.time() - start > MAX_SECONDS:
             print("time budget reached, the rest waits for the next run", file=sys.stderr)
             break
         t0 = time.time()
-        rec = write_one(j)
-        with open(os.path.join(POSTS, page_id(j["id"]) + ".json"), "w", encoding="utf-8") as f:
+        rec = write_one(j, load(j["id"]))
+        with open(os.path.join(OUT, page_id(j["id"]) + ".json"), "w", encoding="utf-8") as f:
             json.dump(rec, f, ensure_ascii=False, indent=1)
         done += 1
         failed += rec["failed"]

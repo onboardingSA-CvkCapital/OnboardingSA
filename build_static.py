@@ -258,7 +258,7 @@ def our_post(j):
     """The OnboardingSA write-up of this advert (write_posts.py), if one passed its checks for this exact advert."""
     from write_posts import load, advert_hash
     rec = load(j.get("id", ""))
-    if rec and not rec.get("failed") and rec.get("post") and rec.get("hash") == advert_hash(j):
+    if rec and rec.get("verified") and rec.get("post") and rec.get("hash") == advert_hash(j):
         return rec["post"]
     return None
 
