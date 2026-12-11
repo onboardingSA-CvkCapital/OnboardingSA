@@ -6,15 +6,14 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "\"requirements\" is missing or empty",
-  "\"mistakes\" is missing or empty"
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Enrolled Nurse- (Grade 1) at PORT SHEPSTONE REGIONAL HOSPITAL. The job involves providing basic clinical nursing care and supporting patient needs in various wards.",
-  "read_first": "Applicants must have a Grade 12 / Matric or Equivalent and a Certificate as an Enrolled Nurse. They must be currently registered with the SANC as Enrolled Nurse and have a current SANC receipt for 2026.",
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Enrolled Nurse- (Grade 1). The job is based in Port Shepstone Regional Hospital, in various wards. The role involves providing basic nursing care and supporting patient treatment.",
+  "read_first": "You must have a Grade 12 / Matric or Equivalent. You must be registered with the SANC as an Enrolled Nurse. You must have a current SANC receipt for 2026.",
   "duties": [
    "Develop and implement basic patient care plans"
   ],

@@ -3,10 +3,42 @@
  "hash": "b429db03c131cd38",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is hiring EMS Station Manager Grade 3 (Shifts) posts. The job involves managing EMS vehicles, equipment and staff at station level.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric. They must have completed the intermediate Life Support (ILS) and be registered with the HPCSA as an Ambulance Emergency Assistant (AEA). They must have 3 years’ experience after registration with the HPCSA as an ILS.",
+  "duties": [
+   "Manage EMS vehicles, equipment and staff at station level.",
+   "Treat patients in accordance with relevant protocols.",
+   "Maintain best clinical practices in accordance with quality standards.",
+   "Abide by standing operational procedures."
+  ],
+  "requirements": [
+   "Qualification and Experience: A National Senior Certificate/Grade 12/Matric.",
+   "Successful completion of the intermediate Life Support (ILS) that allows registration with the HPCSA as an Ambulance Emergency Assistant (AEA). 3 Years’ experience after registration with the HPCSA as an ILS.",
+   "Willingness to do after-hours work and be on call including shift work.",
+   "Computer literacy including MS Outlook, Word, Excel and PowerPoint, Literacy in virtual meeting platforms.",
+   "Valid driver’s license (C1/Code 10) with a Professional Driving Permit for Passengers.",
+   "Knowledge of ILS protocols.",
+   "Understanding of EMS and its line of business.",
+   "Proven managerial and interpersonal skills.",
+   "Good verbal and written communication skills.",
+   "Knowledge of Public Finance Management Act"
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (Limpopo) is hiring for permanent posts.",
+  "mistakes": [
+   "Using the wrong form. Use the new Z83 form.",
+   "Not attaching a detailed CV. Attach a detailed CV.",
+   "Not including the HPCSA registration number. Add your HPCSA registration number to your CV."
+  ]
+ },
+ "draft": null
 }

@@ -6,10 +6,19 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "\"requirements\" is missing or empty",
+  "\"mistakes\" is missing or empty"
  ],
  "post": null,
- "draft": null
+ "draft": {
+  "intro": "Statistics South Africa is hiring a Survey Statistician: Documented International Human Movements. The position is based in Pretoria, Gauteng. The role involves collecting and analysing data on international human movements.",
+  "read_first": "Applicants must have a Bachelor’s degree or equivalent. They must have 1-2 years’ experience in data collection, processing or analysis. They must live in South Africa.",
+  "duties": [
+   "Develop data acquisition tools"
+  ],
+  "Test data acquisition tools”, ": "Facilitate data collection for DIHM statistics",
+  "Analyse DIHM data”, ": "Compile DIHM statistics”, "
+ }
 }

@@ -3,17 +3,14 @@
  "hash": "3f38e87880edf2ee",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (Limpopo) is hiring Personnel Officers. The job involves managing human resources and implementing service conditions at various hospitals and health facilities in Limpopo.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric at NQF level 4. They must also have a valid driver's license unless they are disabled.",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is hiring Personnel Officers. The job is based at several hospitals and health centers in Limpopo. The role involves managing human resources and related administrative tasks.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric at NQF level 4. A NQF level 6 qualification in Human Resource Management/Public Management/Public Admin or equivalent is an added advantage. A valid driver's license is required unless the applicant has a disability.",
   "duties": [
    "Implement human resource administration practices. Implement conditions of services. Manage performance management. Terminate service. Compile statistics."
   ],
@@ -29,9 +26,10 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is hiring for multiple posts across different hospitals and health facilities in the province.",
+  "about_employer": "The Department of Health (Limpopo) is responsible for health services in the province.",
   "mistakes": [
-   "Not including the NQF level 6 qualification in the requirements. Add it to your application. Not including computer literacy details. Mention it in your CV. Not including the driver's license requirement. State you have a valid license unless disabled."
+   "Mentioning computer literacy details in the CV. Include your computer skills in the CV. Submitting a CV without the NQF level 6 qualification. Add the qualification if applicable. Forgetting to include the driver's license or disability status. State whether you have a valid driver's license or have a disability."
   ]
- }
+ },
+ "draft": null
 }

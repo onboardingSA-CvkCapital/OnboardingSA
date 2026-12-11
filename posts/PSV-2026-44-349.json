@@ -3,22 +3,17 @@
  "hash": "36827766376e29dd",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning a valid driver’s licence. The advert does not say a driver’s licence is required.",
-  "not supported by the advert: Applying after the closing date. Apply before 23 December 2026 at 16h00.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Artisan Production Grade A (Diesel Mechanic) in Facilities Management. The job involves maintaining and repairing equipment used in power generation, air conditioning, refrigeration and other systems.",
-  "read_first": "Applicants must have a Diesel Mechanic (Section 26D) Red Seal Trade Certificate or relevant qualification. They must have 3 years’ post trade experience. They must be computer literate.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Artisan Production Grade A (Diesel Mechanic) in Facilities Management. The job involves maintaining and repairing equipment used in facilities management.",
+  "read_first": "Applicants must have a Diesel Mechanic (Section 26D) Red Seal Trade Certificate or relevant qualification. They must have 3 years’ post trade experience. Computer literacy is required.",
   "duties": [
    "Maintain and operate power generators and related equipment.",
-   "Repair air conditioning, refrigeration, water reticulation and wastewater systems.",
+   "Repair airconditioning, refrigeration, water reticulation and wastewater systems.",
    "Replace and repair mechanical pumps and valves.",
    "Fit pipes.",
    "Maintain forklift, telescopic cranes, portable generators and transfer pumps.",
@@ -34,7 +29,7 @@
    "Knowledge of engine management systems.",
    "Experience in operating electronic diagnostic tools.",
    "Ability to interpret results.",
-   "Familiar with good workshop practices.",
+   "Familiarity with good workshop practices.",
    "Correct use of basic workshop tools.",
    "Understanding of current work, health and safety policies.",
    "Experience on refrigeration would be an advantage.",
@@ -46,9 +41,10 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is based in Facilities Management.",
+  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is part of the provincial government and manages facilities related to agriculture, rural development and environmental affairs.",
   "mistakes": [
-   "Mentioning a valid driver’s licence. The advert does not say a driver’s licence is required. Applying after the closing date. Apply before 23 December 2026 at 16h00. Not using the new Z83 form. Use the new Z83 form as specified."
+   "Not quoting the reference number DM/2026. Always include the reference number when applying. Applying after 23 December 2026. Submit your application before the closing date."
   ]
- }
+ },
+ "draft": null
 }

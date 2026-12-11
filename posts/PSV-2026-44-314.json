@@ -3,19 +3,14 @@
  "hash": "5034054e356e235c",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A Diploma/Degree (NQF level 6) in Records Management, Public Administration or Public Management will be an added advantage.",
-  "not supported by the advert: Exposure in the field will be an added advantage.",
-  "not supported by the advert: A valid driving license will be an added advantage."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring a Registry Clerk Asset Management (Production) in Chris Hani District (Komani). The role involves managing registry services and handling mail and correspondence.",
-  "read_first": "Applicants must have a National Senior Certificate. No minimum experience is stated. A valid driving license is an added advantage. Applications must be submitted via e-Recruitment system or by hand delivering to specific addresses.",
+  "read_first": "Applicants must have a National Senior Certificate. A Diploma/Degree (NQF level 6) in Records Management, Public Administration or Public Management is an added advantage. A valid driving license is an added advantage.",
   "duties": [
    "Provide registry counter services",
    "Attend to clients",
@@ -30,6 +25,8 @@
   ],
   "requirements": [
    "National Senior Certificate",
+   "A Diploma/Degree (NQF level 6) in Records Management, Public Administration or Public Management will be an added advantage",
+   "Exposure in the field will be an added advantage",
    "Knowledge of SCM procedures and processes, registry duties, practices as well as the ability to capture data, and operate computer",
    "Working knowledge and understanding of the legislative framework governing the Public Service",
    "Knowledge of storage and retrieval procedures in terms of the working environment",
@@ -40,13 +37,13 @@
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
-  "about_employer": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is based in the Eastern Cape province.",
+  "about_employer": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is responsible for managing sport, recreation, arts and culture services in the Eastern Cape.",
   "mistakes": [
-   "Mentioning a Diploma/Degree (NQF level 6) in Records Management, Public Administration or Public Management. This is an added advantage, not a requirement.",
-   "Mentioning exposure in the field. This is an added advantage, not a requirement.",
-   "Mentioning a valid driving license. This is an added advantage, not a requirement."
+   "Not using the Z83 form. Use the new Z83 form and attach it with your application.",
+   "Sending applications after the closing date. Applications received after 21 December 2026 will not be considered."
   ]
- }
+ },
+ "draft": null
 }

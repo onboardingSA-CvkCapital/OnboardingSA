@@ -3,24 +3,19 @@
  "hash": "d6e1beb87116d6a8",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: No experience is specified.",
-  "not supported by the advert: Applying after 23 December 2026."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Reserve Assistant. The post is based in Sterkfontein Dam Nature Reserve near Harrismith in the Free State. The job involves maintaining reserve infrastructure and supporting conservation efforts.",
-  "read_first": "Applicants must be residents of Harrismith or adjacent farms. They must have Abet Level 1 - 4. No experience is specified.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Reserve Assistant. The post is based in Sterkfontein Dam Nature Reserve, Harrismith. The job involves maintaining infrastructure and supporting reserve management.",
+  "read_first": "Applicants must be residents of Harrismith and adjacent Farms. They must have Abet Level 1 - 4.",
   "duties": [
-   "Maintain buildings, fences and roads.",
-   "Assist with cleaning and gardening.",
-   "Support preservation of game and livestock.",
-   "Support preservation of veldt.",
-   "Develop and manage reserve activities."
+   "Maintain buildings, fences and roads",
+   "Clean and garden reserve areas",
+   "Preserve game and livestock on the reserve",
+   "Preserve veldt on the reserve"
   ],
   "requirements": [
    "Ability to read and write (Abet Level 1 - 4). Must be able to work in a team."
@@ -31,7 +26,9 @@
   ],
   "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
   "mistakes": [
-   "Not quoting the reference number DARDEA 36/12/26. Always include the reference number when applying. Applying after 23 December 2026. Submit applications before the closing date."
+   "Not quoting the reference number DARDEA 36/12/26. Quote the reference number when applying.",
+   "Not using the new Z83 form. Use the new Z83 form when submitting your application."
   ]
- }
+ },
+ "draft": null
 }

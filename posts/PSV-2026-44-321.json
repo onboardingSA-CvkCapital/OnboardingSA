@@ -3,31 +3,28 @@
  "hash": "9551fa6e946f899f",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the Z83 form. Use the Z83 form instead of a regular CV. Not quoting the reference number SP/2026. Include the reference number in your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Scientist Production Grade A - C. The post is based in Gariep Agricultural Training and Development Centre and is permanent.",
-  "read_first": "Applicants must have a Science degree (BSc)(Hon) majoring in Aquaculture. They must also be registered with SACNSP as a Professional Natural Scientist. They must have at least 3 years’ post qualification experience.",
+  "read_first": "Applicants must have a Science degree (BSc)(Hon) majoring in Aquaculture. They must also be registered with SACNSP as a Professional Natural Scientist. They must have at least 3 years’ post qualification natural scientific experience.",
   "duties": [
    "Develop and implement methods for detecting pests.",
    "Identify needs for policies and systems.",
-   "Find gaps and create solutions.",
-   "Monitor and evaluate programmes.",
-   "Provide scientific advice.",
+   "Identify gaps and create interventions.",
+   "Monitor and evaluate programme performance.",
+   "Provide scientific support and advice.",
    "Build relationships with clients.",
-   "Raise awareness about science.",
-   "Share data and information.",
+   "Create awareness of the science system.",
+   "Provide data and information as requested.",
    "Review scientific publications.",
-   "Analyse data and results."
+   "Perform scientific analysis and regulatory functions."
   ],
   "requirements": [
-   "Applicant must have Grade 12 certificate.",
+   "Applicant must have Grade 12 (Matric) certificate.",
    "Science degree (BSc)(Hon) majoring in Aquaculture.",
    "Compulsory registration with South African Council for Natural Scientific Professions (SACNSP) as a Professional Natural Scientist.",
    "At least 3 years’ post qualification natural scientific experience."
@@ -36,9 +33,10 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
+  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is based in Gariep Agricultural Training and Development Centre.",
   "mistakes": [
-   "Not using the Z83 form. Use the Z83 form instead of a regular CV. Not quoting the reference number SP/2026. Include the reference number in your application."
+   "Not quoting the reference number SP/2026. Always include the reference number in your application. Not using the new Z83 form. Use the new Z83 form as specified. Not attaching a detailed CV. Include a detailed CV with your application."
   ]
- }
+ },
+ "draft": null
 }

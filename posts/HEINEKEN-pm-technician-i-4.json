@@ -3,27 +3,22 @@
  "hash": "71f2208559459fc9",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning customer service and being detail oriented. These are not stated in the advert.",
-  "not supported by the advert: Mentioning being a self-starter who needs minimum supervision. These are not stated in the advert.",
-  "not supported by the advert: Mentioning a minimum N6 Mechanical/Electrical Engineering qualification. This is not stated in the advert."
- ],
- "post": null,
- "draft": {
-  "intro": "Heineken is hiring a PM Technician I in Johannesburg, Gauteng. The role involves collecting maintenance information and data from a designated zone and reporting on planned maintenance work.",
-  "read_first": "Applicants must have a minimum N6 qualification. They must have 5-10 years experience in FMCG. Computer literacy is required.",
+ "problems": [],
+ "post": {
+  "intro": "Heineken is hiring a PM Technician I in Johannesburg, Gauteng. The role involves collecting maintenance data and reporting on planned maintenance work.",
+  "read_first": "Applicants must have a minimum N6 Mechanical or Electrical Engineering qualification. They should have 5-10 years experience in FMCG.",
   "duties": [
-   "Collect maintenance information and data from designated zone",
-   "Report on planned maintenance work",
-   "Provide technical and administrative reporting"
+   "Collect maintenance information from designated zones",
+   "Report on technical maintenance work",
+   "Provide administrative maintenance reports"
   ],
   "requirements": [
    "Strong communication, problem-solving and time management skills",
-   "Strong team player with good work ethic",
+   "Be a strong team player with a good work ethic",
    "Self-starter who requires minimum supervision",
    "Customer service and detail oriented",
    "Minimum N6 Mechanical/Electrical Engineering",
@@ -35,9 +30,9 @@
   "documents": [],
   "about_employer": "Heineken Beverages is hiring for this position.",
   "mistakes": [
-   "Mentioning customer service and being detail oriented. These are not stated in the advert.",
-   "Mentioning being a self-starter who needs minimum supervision. These are not stated in the advert.",
-   "Mentioning a minimum N6 Mechanical/Electrical Engineering qualification. This is not stated in the advert."
+   "Not including the Trade Test qualification exactly as stated. Write 'Trade Test (Fitter/ Turner/ Millwright/ Fitter & Turner/Electrician)' as written.",
+   "Not mentioning the SAP benefit. Include 'SAP will be beneficial' in the requirements section."
   ]
- }
+ },
+ "draft": null
 }

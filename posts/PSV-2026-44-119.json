@@ -6,13 +6,15 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: timed out"
+  "not supported by the advert: Mentioning preference for specific groups. Do not include this in your application.",
+  "not supported by the advert: Not using the Z83 form. Always use the new Z83 form when applying.",
+  "not supported by the advert: Failing to attach a detailed CV. Include a detailed CV with your application."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Land Reform and Rural Development is looking for a Senior Project Officer in Mpumalanga (Mbombela). The role involves managing land claims and supporting rural development projects.",
+  "intro": "The Department of Land Reform and Rural Development is hiring a Senior Project Officer in Mpumalanga (Mbombela). The role involves managing land claims and supporting rural development projects.",
   "read_first": "Applicants must have a Bachelor’s Degree or National Diploma in relevant fields. They need at least 2 years’ experience in land reform. A valid driver’s license is required.",
   "duties": [
    "Investigate restitution claims.",
@@ -28,7 +30,7 @@
   ],
   "requirements": [
    "A Grade 12 Certificate.",
-   "Bachelor’s Degree or National Diploma in Agriculture/Development Studies/Social Science/Law (NQF Level 6) or related equivalent.",
+   "Bachelor’s Degree/National Diploma in Agriculture/Development Studies/Social Science/Law (NQF Level 6) or related equivalent qualification.",
    "At least 2 years’ experience in land reform environment.",
    "A valid driver’s license.",
    "Development management knowledge.",
@@ -44,11 +46,11 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Land Reform and Rural Development is based in Mpumalanga (Mbombela). It is looking for a permanent Senior Project Officer.",
+  "about_employer": "The Department of Land Reform and Rural Development is responsible for managing land claims and supporting rural development initiatives.",
   "mistakes": [
-   "Not quoting the reference number 3/1/1/1/2026/413. Include the reference number in your application.",
-   "Not using the new Z83 form. Use the new Z83 form when submitting your application.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
+   "Mentioning preference for specific groups. Do not include this in your application.",
+   "Not using the Z83 form. Always use the new Z83 form when applying.",
+   "Failing to attach a detailed CV. Include a detailed CV with your application."
   ]
  }
 }

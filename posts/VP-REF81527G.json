@@ -3,51 +3,44 @@
  "hash": "0a3d9624ec737cfd",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 83 is not in the advert",
-  "CV is not in the advert",
-  "Z83 is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Valterra Platinum is hiring a Section Engineering Manager in Rustenburg, North West. The role involves managing engineering and maintenance operations to ensure safety, performance, and compliance.",
-  "read_first": "Applicants must have a BSc / BEng / National Diploma in Mechanical or Electrical Engineering. They need 5 to 7 years of post-qualification engineering experience in a legally appointed Engineer role.",
+  "read_first": "Applicants must have a BSc / BEng / National Diploma in Mechanical or Electrical Engineering. They must have 5 to 7 years of post-qualification engineering experience.",
   "duties": [
-   "Provide visible leadership in safety and adherence to company values",
-   "Develop and execute strategic and operational plans",
-   "Direct and monitor engineering, maintenance, and operational plans",
-   "Ensure engineering services, infrastructure, and equipment are fit-for-purpose",
-   "Manage resources to achieve production targets and support project delivery",
-   "Ensure compliance with legal, environmental, and safety requirements",
-   "Adhere to engineering and asset management standards",
-   "Monitor engineering discipline health and develop team members",
-   "Develop and manage engineering and maintenance budgets",
-   "Implement and optimise CMMS and work management systems"
+   "Provide visible leadership in safety and values.",
+   "Develop and execute strategic plans.",
+   "Direct engineering, maintenance, and operational plans.",
+   "Oversee engineering services and infrastructure.",
+   "Manage resources to meet production targets.",
+   "Ensure compliance with legal and safety requirements.",
+   "Maintain engineering standards.",
+   "Monitor team health and develop staff.",
+   "Manage engineering and maintenance budgets.",
+   "Implement strategic initiatives like CMMS."
   ],
   "requirements": [
-   "Expert skill in work execution efficiency",
-   "Proficient skill in stakeholder engagements",
-   "Proficient skills in applying business improvement techniques",
-   "BSc / BEng / National Diploma in Mechanical or Electrical Engineering",
-   "Government Certificate of Competency (GCC) (Factories)",
-   "Government Certificate of Competency (GCC) (Mines and Works) advantageous",
-   "PrEng registration - advantageous",
-   "Project Management qualification - advantageous",
-   "5 to 7 years of post-qualification engineering experience in a legally appointed Engineer role",
-   "Experience in pyro-metallurgical processing environment required",
-   "Top Submerged Lance Converter Plant experience advantageous",
-   "Proven ability in large Capex project management"
+   "BSc / BEng / National Diploma in Mechanical or Electrical Engineering.",
+   "Government Certificate of Competency (GCC) (Factories).",
+   "Government Certificate of Competency (GCC) (Mines and Works) advantageous.",
+   "PrEng registration - advantageous.",
+   "Project Management qualification - advantageous. 5 to 7 years of post-qualification engineering experience.",
+   "Experience in pyro-metallurgical processing environment required.",
+   "Top Submerged Lance Converter Plant experience advantageous.",
+   "Proven ability in large Capex project management.",
+   "Proven ability in minimising Operational and Business Risk.",
+   "Proven ability in protecting and managing capital assets.",
+   "Risk management techniques and critical controls."
   ],
   "documents": [],
-  "about_employer": "Valterra Platinum is a company that prioritises safety, compliance, and operational performance in its engineering and maintenance operations.",
+  "about_employer": "Valterra Platinum is a company that requires compliance with legal, environmental, and safety standards in its operations.",
   "mistakes": [
-   "Mentioning the number 83. The advert does not mention this number.",
-   "Including CV in the documents list. The advert does not ask for a CV.",
-   "Including Z83 in the documents list. The advert does not mention Z83."
+   "Not stating your qualification clearly. Mention your BSc / BEng / National Diploma in Mechanical or Electrical Engineering. Not having 5 to 7 years of post-qualification engineering experience. Ensure your experience meets the requirement."
   ]
- }
+ },
+ "draft": null
 }

@@ -3,14 +3,18 @@
  "hash": "18c8b275747b44dc",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Land Reform and Rural Development is hiring a Registry Clerk in Kimberley, Northern Cape. The role involves handling registry services, managing correspondence and files, and supporting record management.",
-  "read_first": "Applicants must have a Grade 12 Certificate. No experience is required. You must use the new Z83 form and attach a detailed CV.",
+ "problems": [
+  "not supported by the advert: Not using the new Z83 form. Always use the new Z83 form as specified.",
+  "not supported by the advert: Sending a CV without a detailed CV. Attach a detailed CV as specified."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Land Reform and Rural Development is hiring a Registry Clerk in Kimberley, Northern Cape. The role involves handling registry services, mail, and client interactions.",
+  "read_first": "Applicants must have a Grade 12 Certificate. No experience is required. Use the new Z83 form and attach a detailed CV.",
   "duties": [
    "Provide registry counter services",
    "Attend to clients",
@@ -43,8 +47,8 @@
   ],
   "about_employer": "The Department of Land Reform and Rural Development is based in Northern Cape Deeds Registry (Kimberley).",
   "mistakes": [
-   "Using the wrong form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV."
+   "Not using the new Z83 form. Always use the new Z83 form as specified.",
+   "Sending a CV without a detailed CV. Attach a detailed CV as specified."
   ]
  },
  "draft": null

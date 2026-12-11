@@ -3,27 +3,48 @@
  "hash": "955ea8aae65b3da6",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Provincial Treasury (Limpopo) is looking for a Deputy Director: Governance Monitoring and Compliance (Departments). The post is based in Polokwane and is permanent.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Using the wrong form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the reference number. Quote the reference number LPT/394."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Provincial Treasury (Limpopo) is hiring a Deputy Director: Governance Monitoring and Compliance (Departments). The post is based in Polokwane and involves supporting compliance with financial and governance standards.",
   "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Commerce/Accounting/Financial Management/Internal Auditing. They must have 5 years’ experience, including 3 years at junior managerial level. A valid driver’s license is required.",
   "duties": [
-   "Support compliance with PFMA and norms. Manage compliance with legislation. Support governance structures. Manage internal control framework. Coordinate forensic investigations. Manage sub-directorate resources."
+   "Support compliance with PFMA and norms.",
+   "Manage compliance with legislation.",
+   "Provide support to governance structures.",
+   "Manage internal control frameworks.",
+   "Coordinate forensic investigations.",
+   "Manage sub-directorate resources.",
+   "Implement compliance policies.",
+   "Manage resources according to legislation."
   ],
   "requirements": [
-   "National Senior Certificate. NQF level 7 qualification in Commerce/Accounting/Financial Management/Internal Auditing. 5 years’ experience. 3 years’ functional experience at junior managerial level. Valid vehicle driver’s license. Knowledge of managerial functions. Knowledge of finance. Knowledge of human resource matters. Knowledge of planning and organizing. Knowledge of report compilation. Knowledge of department standards. Ability to interpret policy. Analytical and innovative thinking. Report writing skills. Workshop presentation and facilitation. Computer skills in Word, Excel and PowerPoint. Leadership skills. Organizing skills. Project management skills. Conflict management skills. Financial management skills. Strategic management skills. Policy formulation skills. Adaptability during changes. Change and diversity management skills."
+   "National Senior Certificate.",
+   "NQF level 7 qualification in Commerce/Accounting/Financial Management/Internal Auditing as recognized by SAQA. 5 years’ experience. 3 years’ functional experience at junior managerial level/Assistant Director level.",
+   "Valid vehicle driver’s license.",
+   "Knowledge of managerial functions.",
+   "Knowledge of finance.",
+   "Knowledge of human resource matters.",
+   "Knowledge of planning and organizing.",
+   "Knowledge of report compilation.",
+   "Knowledge of department standards/procedures.",
+   "Ability to interpret and apply policy.",
+   "Analytical and innovative thinking.",
+   "Report writing."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and offers a permanent position.",
+  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and offers a permanent position paying R932,292 a year.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not quoting the reference number LPT/394. Quote the reference number LPT/394."
+   "Using the wrong form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the reference number. Quote the reference number LPT/394."
   ]
  }
 }

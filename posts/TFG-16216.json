@@ -4,13 +4,16 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: Not including the Employment Equity Act designation. Add your designation to your application. Not mentioning the required experience in denim categories. Include denim experience in your resume."
+ ],
+ "post": null,
+ "draft": {
   "intro": "TFG is hiring a Senior Buyer: Denim Foschini in the Western Cape. The role involves championing sustainable denim initiatives and monitoring global denim trends.",
-  "read_first": "You must have a degree, diploma, or postgraduate qualification in Fashion, Clothing Management, Retail Buying, Merchandising, Business, or a related discipline. You need at least 7-10 years of retail buying experience, including 3-5 years in a senior buying role.",
+  "read_first": "Applicants must have a degree, diploma, or postgraduate qualification in a relevant field. They need at least 7-10 years of retail buying experience, including 3-5 years in a senior role. Experience in denim categories is required.",
   "duties": [
    "Build and maintain relationships with internal and external partners.",
    "Work with others to achieve shared goals.",
@@ -19,11 +22,11 @@
    "Take accountability for performance targets.",
    "Simplify complex information to resolve problems.",
    "Influence others to support organisational goals.",
-   "Develop plans that align with organisational goals."
+   "Develop plans that align with organisational objectives."
   ],
   "requirements": [
    "Degree, Diploma, or Postgraduate qualification in Fashion, Clothing Management, Retail Buying, Merchandising, Business, or a related discipline.",
-   "Minimum 7-10 years of retail buying experience, with at least 3-5 years in a senior buying role.",
+   "Minimum 7-10 years of retail buying experience, with at least 3-5 years in a senior buying role and significant experience within denim categories.",
    "Proven track record of managing a high-volume, commercially successful denim portfolio.",
    "Extensive knowledge of denim product development, including fabric technologies, fit architecture, washes, finishes, trims, garment construction, and manufacturing processes.",
    "Strong understanding of local and international denim markets, competitors, trends, sourcing landscapes, and consumer behaviour.",
@@ -35,10 +38,9 @@
    "Strategic Supplier & Vendor Management - Ability to build, influence, and manage local and international supplier partnerships, ensuring innovation, quality, speed-to-market, and commercial competitiveness."
   ],
   "documents": [],
-  "about_employer": "TFG is hiring for a Senior Buyer: Denim Foschini role based in the Western Cape.",
+  "about_employer": "TFG is hiring for a Senior Buyer: Denim Foschini role in the Western Cape.",
   "mistakes": [
-   "Not having a relevant qualification. Make sure your qualification is in Fashion, Clothing Management, Retail Buying, Merchandising, Business, or a related discipline. Not having enough retail buying experience. Ensure you have at least 7-10 years of retail buying experience."
+   "Not including the Employment Equity Act designation. Add your designation to your application. Not mentioning the required experience in denim categories. Include denim experience in your resume."
   ]
- },
- "draft": null
+ }
 }

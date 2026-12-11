@@ -3,27 +3,44 @@
  "hash": "4934d617e0a41868",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Employment and Labour wants a Practitioner: Medical Payments in Pretoria. The job is permanent and pays R338,106 a year.",
-  "read_first": "You need an undergraduate degree at NQF Level 6 in Accounting, Finance, Informatics, Business Management, or Health-related fields. You must have 1 year of experience in financial services or claims processing.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: You must live in Gauteng."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Employment and Labour is hiring a Practitioner: Medical Payments in Pretoria. The role involves reviewing medical invoices and managing financial activities.",
+  "read_first": "You must have an undergraduate qualification at NQF Level 6 in Accounting, Finance, or related fields. You need 1 year of experience in financial services or claims processing. You must live in Gauteng.",
   "duties": [
-   "Receive medical invoices in the workflow. Review medical invoices and verify if correctly processed. Conduct financial activities and authorise payments. Manage resources."
+   "Receive medical invoices in the workflow.",
+   "Review medical invoices and verify if they are correctly processed.",
+   "Conduct financial activities and authorise payments.",
+   "Manage resources."
   ],
   "requirements": [
-   "Undergraduate qualification (NQF Level 6) as recognised by SAQA in Accounting/Finance/Informatics/Business Management (or Administration)/Operations Management/Public Administration/Health related qualifications (Nursing, Occupational Therapy/Physiotherapy). 1-year functional experience in financial services /medical aid/claims processing environment. Knowledge of Compensation Fund objectives and business functions. Knowledge of Biology and medical anatomy. Knowledge of Customer service (Batho Pele Principles). Knowledge of Operations systems. Knowledge of Risk awareness. Knowledge of COIDA medical tariffs. Knowledge of Basic Conditions of Employment Act (BCEA). Knowledge of Legislative. Requirements of COIDA. Requirements of Public Service Act. Requirements of PFMA and National Treasury Regulations. Skills in Clinical Excellence and advisory. Skills in Information Analysis and Interpretation. Skills in Financial Account Management. Skills in Digital Acumen/Medical Systems (IT Systems control designs). Skills in Clinical Risk Mitigation. Skills in Clinical Coding. Skills in Quality assurance and improvements."
+   "Undergraduate qualification (NQF Level 6) as recognised by SAQA in Accounting/Finance/Informatics/Business Management (or Administration)/Operations Management/Public Administration/Health related qualifications (Nursing, Occupational Therapy/Physiotherapy). 1-year functional experience in financial services /medical aid/claims processing environment.",
+   "Knowledge of Compensation Fund objectives and business functions.",
+   "Knowledge of Biology and medical anatomy.",
+   "Knowledge of Customer service (Batho Pele Principles).",
+   "Knowledge of Operations systems.",
+   "Knowledge of Risk awareness.",
+   "Knowledge of COIDA medical tariffs.",
+   "Knowledge of Basic Conditions of Employment Act (BCEA).",
+   "Legislative Requirements: COIDA.",
+   "Legislative Requirements: Public Service Act.",
+   "Legislative Requirements: PFMA and National Treasury Regulations.",
+   "Skills in Clinical Excellence and advisory."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is hiring for a permanent position in Pretoria.",
+  "about_employer": "The Department of Employment and Labour is responsible for managing the Compensation Fund in Pretoria.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not quoting the reference number HR 5/1/2/3/53. Quote HR 5/1/2/3/53."
+   "Mistake: Including COIDA in requirements. COIDA is a legislative requirement, not a requirement for the role. Fix: Remove COIDA from requirements. Mistake: Including Public Service Act in requirements. Public Service Act is a legislative requirement, not a requirement for the role. Fix: Remove Public Service Act from requirements. Mistake: Including PFMA and National Treasury Regulations in requirements. PFMA and National Treasury Regulations are legislative requirements, not a requirement for the role. Fix: Remove PFMA and National Treasury Regulations from requirements."
   ]
  },
  "verified": true

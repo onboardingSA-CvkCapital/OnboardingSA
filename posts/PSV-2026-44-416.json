@@ -3,25 +3,33 @@
  "hash": "bdfdb4434de218dc",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring Control Animal Health Technicians. The job involves managing animal health and disease control in different areas of Limpopo.",
-  "read_first": "Applicants must have a Grade 12 and a NQF level 6 Animal Health qualification. They must also be registered with the South African Veterinary Council. A valid driver’s licence is required unless the applicant has a disability. At least 3 years of relevant experience is needed.",
+ "problems": [
+  "not supported by the advert: Mentioning knowledge of the Animal Disease Act, 1984 (Act 35 of 1984). The advert does not mention this.",
+  "not supported by the advert: Mentioning knowledge of the Animal Identification Act, 2002 (Act 6 of 2002). The advert does not mention this.",
+  "not supported by the advert: Mentioning knowledge of the Meat Safety Act, 2000 (Act 40 of 2000). The advert does not mention this.",
+  "not supported by the advert: Mentioning knowledge of international trade and associated legislations. The advert does not mention this.",
+  "not supported by the advert: Mentioning knowledge of difference animal diseases. The advert does not mention this.",
+  "not supported by the advert: Mentioning report writing skills. The advert does not mention this."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring Control Animal Health Technicians. These are permanent posts based in Sekhukhune East, Waterberg East, Vhembe Central and Vhembe Far North. The job involves managing animal health and disease control.",
+  "read_first": "Applicants must have a Grade 12 and a NQF level 6 Animal Health qualification. They must also be registered with the South African Veterinary Council. They need a valid driver’s licence unless they have a disability. They must have at least 3 years of relevant experience.",
   "duties": [
-   "Coordinate animal health services according to the Animal Health Disease Act.",
-   "Manage disease detection and control.",
+   "Coordinate animal health regulatory support services.",
+   "Manage disease detection, prevention, eradication and control.",
    "Support the State Veterinarian with disease control.",
    "Collect samples and enforce laws.",
-   "Provide health advice to animal owners.",
-   "Stay updated on health policies and technologies.",
+   "Provide animal health advice to owners.",
+   "Stay updated on policies and developments.",
    "Do administrative tasks."
   ],
   "requirements": [
-   "Grade 12 plus NQF level 6 in Animal Health as recognised by SAQA.",
+   "Grade 12 plus NQF level 6 Animal Health qualification as recognised by SAQA.",
    "Current registration with South African Veterinary Council as Animal Health Technician.",
    "Valid driver’s licence (with exception of people with disabilities).",
    "At least 3 years relevant experience in Animal Health.",
@@ -31,17 +39,15 @@
    "Thorough knowledge of the Animal Disease Act, 1984 (Act 35 of 1984).",
    "Thorough knowledge of the Animal Identification Act, 2002 (Act 6 of 2002).",
    "Knowledge of the Meat Safety Act, 2000 (Act 40 of 2000).",
-   "Knowledge of international trade and associated legislations"
+   "Knowledge of international trade and associated legislations."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is responsible for animal health and rural development in Limpopo.",
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is hiring for Control Animal Health Technician posts in different districts of Limpopo.",
   "mistakes": [
-   "Not quoting the correct reference number. Use LDARD 09/12/2026, LDARD 10/12/2026, LDARD 11/12/2026, or LDARD 12/12/2026.",
-   "Not using the new Z83 form. Use the new Z83 form as specified."
+   "Mentioning knowledge of the Animal Disease Act, 1984 (Act 35 of 1984). The advert does not mention this. Mentioning knowledge of the Animal Identification Act, 2002 (Act 6 of 2002). The advert does not mention this. Mentioning knowledge of the Meat Safety Act, 2000 (Act 40 of 2000). The advert does not mention this. Mentioning knowledge of international trade and associated legislations. The advert does not mention this. Mentioning knowledge of difference animal diseases. The advert does not mention this. Mentioning report writing skills. The advert does not mention this."
   ]
- },
- "draft": null
+ }
 }

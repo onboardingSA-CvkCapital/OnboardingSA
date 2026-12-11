@@ -3,15 +3,24 @@
  "hash": "b00a585b2beda605",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Protected Areas Clerk. The post is based in Caledon Nature Reserve and involves managing entrance control, handling enquiries and bookings, and safeguarding buildings and equipment.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Manage entrance control to the Reserve.",
+  "not supported by the advert: Handle enquiries and bookings.",
+  "not supported by the advert: Safeguard the building and equipment under their control."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Protected Areas Clerk. The post is based in Caledon Nature Reserve (Smithfield) and is permanent.",
   "read_first": "Applicants must be residents of Smithfield or adjacent Farms. They must have a Senior Certificate or Certificate in Office Administration.",
   "duties": [
-   "Handle revenue according to Treasury Regulations. Manage entrance control to the Reserve. Handle enquiries and bookings. Safeguard the building and equipment under your control."
+   "Handle revenue according to Treasury Regulations."
   ],
+  "Manage entrance control to the Reserve.": "Handle enquiries and bookings.",
+  "Safeguard the building and equipment under their control.": "",
   "requirements": [
    "Have a Senior Certificate or Certificate in Office Administration."
   ],
@@ -19,10 +28,9 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Protected Areas Clerk based in Caledon Nature Reserve.",
+  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
   "mistakes": [
-   "Not quoting the reference number DARDEA 28/11/26. Include the reference number in your application.",
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
+   "Not including the reference number DARDEA 28/11/26. Add the reference number to your application."
   ]
  }
 }

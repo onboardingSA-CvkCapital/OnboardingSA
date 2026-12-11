@@ -3,30 +3,26 @@
  "hash": "b65c99dc8e2c38b2",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number LDARD 109/12/2026. Quote the reference number on the application. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an Engineering Assistant. The post is based in Polokwane and involves supporting engineering work and projects.",
-  "read_first": "Applicants must have a Level 3 qualification as recognised by SAQA. They must have 1-2 years’ experience in Landcare. They must use the new Z83 form and quote the reference number LDARD 109/12/2026.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an Engineering Assistant. The post is based in Polokwane and involves supporting engineering officials with various duties.",
+  "read_first": "Applicants must have a Level 3 qualification and 1-2 years’ experience in Landcare. They must quote the reference number LDARD 109/12/2026 and use the new Z83 form.",
   "duties": [
    "Support engineering officials with engineering duties.",
    "Support engineering officials with training of interns.",
-   "Render support in fieldwork, surveys, workshops and office activities.",
-   "Promote safety in line with statutory and regulatory requirements.",
+   "Help with fieldwork, surveys, workshops and office activities.",
+   "Promote safety as required.",
    "Give inputs for technical design and specification.",
-   "Assist with the implementation, monitoring and evaluation of projects.",
-   "Render support where physical activities are required."
+   "Assist with project implementation, monitoring and evaluation.",
+   "Help with physical activities like repairing borehole pumps and moving equipment."
   ],
   "requirements": [
    "Basic literacy and numeracy/ABET Level 3 qualification as recognised by SAQA. 1-2 years’ experience in Landcare.",
-   "Knowledge of landcare and land use.",
-   "Knowledge of Prescripts and legislation under landcare and landuse.",
+   "Knowledge of landcare and land use, Prescripts and legislation under landcare and landuse.",
    "Organising.",
    "Problem solving.",
    "Customer care.",
@@ -35,15 +31,17 @@
    "Computer literacy e.g Microsoft Office and internet.",
    "Numeracy.",
    "Ability to work under pressure.",
-   "Language proficiency."
+   "Language proficiency.",
+   "Communication."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Polokwane and operates in multiple districts across Limpopo.",
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Polokwane and operates in the Limpopo province.",
   "mistakes": [
-   "Not quoting the reference number LDARD 109/12/2026. Quote the reference number on the application. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
+   "Not quoting the reference number LDARD 109/12/2026. Always quote the reference number on the application. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
   ]
- }
+ },
+ "draft": null
 }

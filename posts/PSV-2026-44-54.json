@@ -4,16 +4,13 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the reference number HR 5/1/2/3/47. Quote the reference number HR 5/1/2/3/47."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Employment and Labour is hiring a Senior Practitioner: Human Resource Development. The post is based in Pretoria, Gauteng. The role involves implementing bursary programs and training interventions.",
-  "read_first": "Applicants must have an undergraduate qualification at NQF level 6 in Human Resources Management or related fields. They must have 2 years of experience in HRD. Priority will be given to persons with disabilities, Indians, and Whites.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Employment and Labour is hiring a Senior Practitioner: Human Resource Development. The post is based in Pretoria, Gauteng, and is permanent.",
+  "read_first": "Applicants must have an undergraduate qualification at NQF level 6 in Human Resources Management or related fields. They must have 2 years’ functional experience in HRD. Priority will be given to persons with disability, Indians and Whites.",
   "duties": [
    "Implement bursary programs for the province and Fund.",
    "Coordinate Compulsory Induction Programmes and departmental orientation.",
@@ -36,11 +33,14 @@
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "CV"
   ],
-  "about_employer": "The Department of Employment and Labour is responsible for employment and labour policies in South Africa.",
+  "about_employer": "The Department of Employment and Labour is responsible for employment and labour-related matters in South Africa.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the reference number HR 5/1/2/3/47. Quote the reference number HR 5/1/2/3/47."
+   "Mentioning priority groups in the application. Do not mention persons with disability, Indians or Whites in your application.",
+   "Sending a CV without the reference number. Add HR 5/1/2/3/47 to your CV.",
+   "Not using the new Z83 form. Use the new Z83 form and attach it with your CV."
   ]
- }
+ },
+ "draft": null
 }

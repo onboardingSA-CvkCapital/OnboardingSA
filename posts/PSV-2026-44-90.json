@@ -4,16 +4,13 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid driver’s license is not required. The Pre-entry Certificate is a minimum entry requirement."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Higher Education and Training is hiring a Director: Application Development and Management in Pretoria. The role involves leading the development and governance of business applications to support service delivery and digital transformation.",
-  "read_first": "Applicants must have a Bachelor’s Degree or Advance Diploma (NQF Level 7) in Information Technology or Computer Science. They must have at least 5 years’ experience in an ICT environment. A valid driver’s license is not required. The Pre-entry Certificate is a minimum entry requirement.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Higher Education and Training is looking for a Director: Application Development and Management in Pretoria. The role involves leading the development and governance of business applications to support digital transformation in the department.",
+  "read_first": "Applicants must have a Bachelor’s Degree or Advance Diploma (NQF Level 7) in Information Technology or Computer Science. They must have at least 5 years’ experience in a managerial role in an ICT environment. A valid driver’s license is required. A Pre-entry certificate into SMS as endorsed by NSG is also needed.",
   "duties": [
    "Lead the development and governance of business applications.",
    "Support service delivery and digital transformation.",
@@ -21,8 +18,8 @@
    "Ensure compliance with ICT governance frameworks.",
    "Manage relationships with internal and external stakeholders.",
    "Oversee ICT contracts and service level agreements.",
-   "Manage the application development team and budget.",
-   "Monitor performance and build capacity."
+   "Manage the budget and resources of the Directorate.",
+   "Monitor team performance and build capacity."
   ],
   "requirements": [
    "An appropriate Bachelor’s Degree/Advance Diploma (NQF Level 7) in Information Technology/Computer Science as recognised by SAQA.",
@@ -39,14 +36,16 @@
    "Skills in Strategic Leadership and Visioning."
   ],
   "documents": [
-   "Z83 form",
-   "detailed CV",
+   "a detailed Curriculum Vitae",
+   "a fully completed and signed Z83 form",
    "certified documents/copies of qualifications",
-   "other relevant documents"
+   "any other document where required"
   ],
   "about_employer": "The Department of Higher Education and Training is responsible for higher education and training in South Africa. It is based in Pretoria and offers permanent employment opportunities.",
   "mistakes": [
-   "Claiming to have a valid driver’s license when none is required. Do not include a driver’s license unless it is a requirement. Listing the Pre-entry certificate as a requirement when it is only a minimum entry requirement. Mention it as a minimum entry requirement, not as a requirement for the post itself."
+   "Including a valid driver’s license in requirements. The advert says it is required, so it is correct.",
+   "Including a Pre-entry certificate into SMS as endorsed by NSG in requirements. The advert says it is required, so it is correct."
   ]
- }
+ },
+ "draft": null
 }

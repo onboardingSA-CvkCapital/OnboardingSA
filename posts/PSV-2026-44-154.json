@@ -3,28 +3,25 @@
  "hash": "4b08b094a7d1cb3f",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning the need to travel extensively and work extended hours. Do not include these details. Sending a CV without the reference number. Include RECRUIT 2026/468 in your email subject line."
- ],
- "post": null,
- "draft": {
-  "intro": "The National Prosecuting Authority is hiring a Deputy Director for Facilities and Office Accommodation Management. The post is based in Pretoria, Gauteng, and is permanent.",
-  "read_first": "Applicants must have a B Degree (NQF level 7) or 3 year Diploma (NQF 6) in a relevant field. They must have at least 3 years’ experience in property, facilities and accommodation management. A valid driver’s licence is required.",
+ "problems": [],
+ "post": {
+  "intro": "The National Prosecuting Authority is hiring a Deputy Director for Facilities and Office Accommodation Management. The post is based in Pretoria and involves managing facilities, office accommodation, and related services.",
+  "read_first": "Applicants must have a B Degree (NQF level 7) or 3 year Diploma (NQF 6) in a relevant field. They must have at least 3 years’ experience in property, facilities and accommodation management. They must have 3 years on a supervisory level or on junior management level. They must have a valid driver’s licence.",
   "duties": [
-   "Provide effective and efficient facilities and office accommodation management.",
-   "Manage day to day maintenance of the buildings and liaise extensively with Provinces.",
+   "Manage day to day maintenance of buildings and liaise with Provinces.",
    "Manage procurement of office accommodation in Head Office and Provincial Offices.",
-   "Manage space planning and allocation of parking facilities.",
-   "Facilitate the implementation of energy efficiency measures.",
-   "Ensure quality of workmanship during construction and renovations through inspections.",
-   "Participate in all stakeholder engagements related to your job requirements.",
-   "Manage lease agreements and other service contracts and service level agreements.",
-   "Facilitate the payments of all invoices received from service providers.",
-   "Oversight and reporting of office accommodation budget allocated."
+   "Manage space planning and parking facilities.",
+   "Facilitate energy efficiency measures.",
+   "Ensure quality of workmanship during construction through inspections.",
+   "Participate in stakeholder engagements.",
+   "Manage lease agreements and service contracts.",
+   "Facilitate payments of invoices.",
+   "Oversight and reporting of office accommodation budget.",
+   "Provide monthly reports on fleet, travel and asset management."
   ],
   "requirements": [
    "An appropriate B Degree (NQF level 7) or 3 year Diploma (NQF 6) in a Built Environment, Property Management, Facilities Management or equivalent.",
@@ -32,6 +29,8 @@
    "At least 3 years’ experience in property, facilities and accommodation Management. 3 years on a supervisory level or on junior management level.",
    "Experience in fleet, travel and asset management environment will serve as an advantage.",
    "Extensive knowledge of all government policies, legislation and procedures applicable to facilities, accommodation management and property management, fleet and travel management as well as the management of assets.",
+   "Reliable and willingness to work in a team.",
+   "Required to travel extensively and able to work extended hours as well as to be accessible at all hours.",
    "Excellent communication and administrative skills.",
    "General computer literacy and knowledge of programs in MS Word, Excel and PowerPoint and Ms Outlook.",
    "Able to do performance and training management of staff.",
@@ -44,7 +43,8 @@
   ],
   "about_employer": "The National Prosecuting Authority is a government body responsible for prosecuting serious crimes in South Africa.",
   "mistakes": [
-   "Mentioning the need to travel extensively and work extended hours. Do not include these details. Sending a CV without the reference number. Include RECRUIT 2026/468 in your email subject line."
+   "Not quoting the reference number RECRUIT 2026/468. Quote the reference number when applying. Sending an incomplete application. Include the Z83 form and detailed CV."
   ]
- }
+ },
+ "draft": null
 }

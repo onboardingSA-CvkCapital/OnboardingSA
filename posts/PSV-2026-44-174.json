@@ -6,18 +6,25 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Mistake: Including a grade twelve (12) certificate or valid driver’s license as a requirement. Do not include these as they are an added advantage.",
-  "not supported by the advert: Mistake: Not including a detailed CV. Do include a detailed CV as it is required by the advert.",
-  "not supported by the advert: Mistake: Not including the Z83 form. Do include the Z83 form as it is required by the advert."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "The Office of the Chief Justice is hiring two Usher Messenger posts in KwaZulu-Natal Division of The High Court Durban. The job involves supporting court operations and assisting with courtroom management.",
-  "read_first": "Applicants must have a grade ten (10)/ABET level three (3) or equivalent qualification as recognised by SAQA. No experience is required. Grade twelve (12) certificate or equivalent qualification at NQF level four (4) and a valid driver’s license are an added advantage.",
+  "intro": "The Office of the Chief Justice is hiring two Usher Messenger posts in KwaZulu-Natal Division of The High Court Durban. The job involves supporting court operations and ensuring order in court rooms.",
+  "read_first": "Applicants must have a grade ten (10)/ABET level three (3) or equivalent qualification. Grade twelve (12) certificate or equivalent qualification at NQF level four (4) and a valid driver’s license are an added advantage. Use the new Z83 form and include the reference number 2026/198/OCJ.",
   "duties": [
-   "Support judges and courtrooms with administrative tasks"
+   "Support judges and court rooms with administrative tasks",
+   "Escort members of the bench to and from court",
+   "Attend judges' chambers with counsel",
+   "Ensure order in court rooms before judges arrive",
+   "Organise the court crew and inform them of starting times",
+   "Maintain silence and order in court rooms",
+   "Check the correctness of motion court rolls",
+   "Generate and distribute copies according to the distribution list",
+   "Maintain court room records",
+   "Check and arrange criminal and civil files"
   ],
   "Escort members of the bench to and from court and attend judges' chambers with counsel”, ": "Maintain order in courtrooms before judges arrive",
   "Organise court crew and inform them of starting times according to the daily court roll”, ": "Maintain silence and order in courtrooms when judges enter or leave",
@@ -25,7 +32,16 @@
   "Report missing files to judges and file or archive documents, registers, etc”, ": "Facilitate smooth-running of courtrooms and assist with scheduling court matters",
   "Arrange representation of cases and negotiate courtroom allocation with judges in busy times”, ": "Collect and distribute court files, sort and check them, keep them safe, and circulate court rolls according to the distribution list",
   "requirements": [
-   "A grade ten (10)/ABET level three (3) or equivalent qualification as recognised by SAQA"
+   "Grade ten (10)/ABET level three (3) or equivalent qualification as recognised by SAQA",
+   "Grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA",
+   "Valid driver’s license (added advantage)",
+   "Skilled in communication (verbal and written)",
+   "Problem solving skills",
+   "Public relation skills",
+   "Monitoring and analytical skills",
+   "Computer literacy",
+   "Planning and organising skills",
+   "Client orientation and customer focus"
   ],
   "No experience required”, ": "Grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA and a valid driver’s license are an added advantage",
   "Knowledge and skills: skilled in communication (verbal and written)”, ": "Problem solving",
@@ -34,9 +50,9 @@
   "Client orientation and customer focus”": "",
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Office of the Chief Justice is part of the judiciary and operates in KwaZulu-Natal Division of The High Court Durban.",
+  "about_employer": "The Office of the Chief Justice is based in KwaZulu-Natal Division of The High Court Durban.",
   "mistakes": [
    "Mistake: Including a grade twelve (12) certificate or valid driver’s license as a requirement. Do not include these as they are an added advantage."
   ],

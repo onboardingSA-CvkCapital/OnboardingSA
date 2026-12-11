@@ -3,28 +3,47 @@
  "hash": "3dde55dbf5c5bead",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Employment and Labour is hiring two Administration Clerk: Wages posts. These are permanent roles in Kimberley and Seshego, Limpopo, involving administrative support for salaries and related matters.",
-  "read_first": "You must have a Senior Certificate. You need 0 to 6 months' administrative experience. You must live in the area where you apply.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: You must live in Kimberley or Seshego.",
+  "not supported by the advert: Knowledge of the VIP System will be an added advantage.",
+  "not supported by the advert: Knowledge of administrative procedures relating to an office.",
+  "not supported by the advert: Knowledge of filing and retrieval of documents.",
+  "not supported by the advert: Ability to operate fax machines and a photocopier.",
+  "not supported by the advert: Data capturing on VIP system.",
+  "not supported by the advert: Skills in planning and organising.",
+  "not supported by the advert: Skills in communication.",
+  "not supported by the advert: Computer literacy.",
+  "not supported by the advert: Not using the Z83 form. Use the new Z83 form and attach it with your CV."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Employment and Labour is hiring two Administration Clerk: Wages posts. The job involves administrative support for salaries and benefits in Supported Employment Enterprises in Kimberley and Seshego.",
+  "read_first": "You must have a Senior Certificate. You must have 0 to 6 months' administrative experience. You must live in Kimberley or Seshego.",
   "duties": [
-   "Administer earnings and deductions from the factories. Administer leaves within the SEE. Monitor the Pension Fund of personnel within the factories. Monitor the Provident Fund within the SEE. Render administrative support services within Salaries."
+   "Administer earnings and deductions from the factories."
   ],
+  "Administer leaves within the SEE.": "Monitor the Pension Fund of personnel within the factories.",
+  "Monitor the Provident Fund within the SEE.": "Render administrative support services within Salaries.",
   "requirements": [
-   "Senior Certificate. 0 to 6 months' administrative experience. Knowledge of administrative procedures relating to an office. Filing and retrieval of documents. Ability to operate fax machines and a photocopier. Data capturing on VIP system. Planning and organising. Communication. Computer literacy"
+   "Senior Certificate."
   ],
+  "0 to 6 months' administrative experience.": "Knowledge of the VIP System will be an added advantage.",
+  "Knowledge of administrative procedures relating to an office.": "Knowledge of filing and retrieval of documents.",
+  "Ability to operate fax machines and a photocopier.": "Data capturing on VIP system.",
+  "Skills in planning and organising.": "Skills in communication.",
+  "Computer literacy.": "",
   "documents": [
-   "Z83 form",
-   "detailed CV"
+   "Z83 form."
   ],
-  "about_employer": "The Department of Employment and Labour is a government department responsible for employment-related matters.",
+  "detailed CV.": "",
+  "about_employer": "The Department of Employment and Labour is a government department responsible for employment and labour-related matters.",
   "mistakes": [
-   "Not quoting the correct reference number. Use HR4/26/10/06 for Kimberley or HR4/26/10/14 for Seshego.",
-   "Not using the new Z83 form. Always use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
-  ]
- },
- "verified": true
+   "Claiming to live in Kimberley or Seshego when you don't. Make sure you actually live in the area where you are applying."
+  ],
+  "Not quoting the reference numbers. Include HR4/26/10/06 or HR4/26/10/14 when applying.": "Not using the Z83 form. Use the new Z83 form and attach it with your CV."
+ }
 }

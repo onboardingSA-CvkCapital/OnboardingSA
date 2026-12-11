@@ -4,45 +4,52 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse. The post is based in Various Institutions within uThukela Health District. The job involves providing nursing care and supporting patient treatment.",
-  "read_first": "You must have a Diploma/Degree in General nursing and Midwife. You must be registered with the S.A.N.C. as a General Nurse and midwife. You must use the Z83 form with your application.",
+ "problems": [
+  "not supported by the advert: Mentioning SANC 2026 registration. Include your SANC registration number without mentioning a year.",
+  "not supported by the advert: Mentioning knowledge of nursing statutes and legal frameworks. Focus on the qualifications listed.",
+  "not supported by the advert: Mentioning ability to create patient policies. Focus on the skills listed.",
+  "not supported by the advert: Mentioning understanding of HR and Financial policies. Focus on the skills listed."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse. The post is based in Various Institutions within uThukela Health District. The job involves providing nursing care and supporting health services.",
+  "read_first": "Applicants must have a Diploma/Degree in General nursing and Midwife. They must be registered with the S.A.N.C. as a General Nurse and midwife. They must be available to work shifts, including night shifts, weekends and public holidays.",
   "duties": [
    "Communicate effectively with patients and colleagues.",
-   "Work with people from different backgrounds.",
-   "Promote proper patient care.",
+   "Work with people of different backgrounds.",
+   "Promote proper treatment and care for patients.",
    "Follow Batho Pele principles.",
-   "Assist with relief duties.",
-   "Keep patient records.",
+   "Assist with relief duties of the supervisor.",
+   "Keep patient records accurate.",
    "Use resources efficiently.",
-   "Supervise nursing plans.",
-   "Follow nursing laws and regulations.",
-   "Work with other healthcare professionals."
+   "Provide supervision for nursing plans.",
+   "Follow nursing and health care laws.",
+   "Maintain good relationships with stakeholders."
   ],
   "requirements": [
-   "Have Matric certificate/Grade 12/ Standard 10.",
+   "Have Matric certificate/Grade 12/Standard 10.",
    "Have Diploma/Degree in General nursing and Midwife.",
    "Be registered with the S.A.N.C. as a General Nurse and midwife.",
-   "Have current registration with the South African Nursing Council receipt (SANC 2026).",
+   "Have current registration with the South African Nursing Council.",
    "Know nursing care processes and procedures.",
    "Know nursing statutes and legal frameworks.",
-   "Have good communication and report writing skills.",
-   "Have skills in facilitation, co-ordination, planning, organizing, decision making, and computer usage.",
-   "Be able to formulate patient related policies.",
-   "Have basic understanding of HR and Financial policies and procedures."
+   "Have good communication skills.",
+   "Be able to write reports.",
+   "Be able to facilitate and coordinate.",
+   "Be able to plan and organize.",
+   "Be able to make decisions.",
+   "Use computers."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is part of the Republic of South Africa's health system.",
+  "about_employer": "The Department of Health (KwaZulu-Natal) is part of the Republic of South Africa. It is responsible for health services in KwaZulu-Natal province.",
   "mistakes": [
-   "Not using the Z83 form. Include the Z83 form with your application."
+   "Mentioning SANC 2026 registration. Include your SANC registration number without mentioning a year. Mentioning knowledge of nursing statutes and legal frameworks. Focus on the qualifications listed. Mentioning ability to create patient policies. Focus on the skills listed. Mentioning understanding of HR and Financial policies. Focus on the skills listed."
   ]
- },
- "draft": null
+ }
 }

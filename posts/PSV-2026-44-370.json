@@ -3,36 +3,28 @@
  "hash": "57b746d2b6086cf3",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning teamwork skills not stated in the advert. Remove references to working in a team.",
-  "not supported by the advert: Not being a resident of Ventersburg or adjacent farms. Apply only if you live there."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Reserve Assistants for Willem Pretorius Nature Reserve. The job involves maintaining infrastructure, supporting conservation efforts and managing reserve activities.",
-  "read_first": "Applicants must be residents of Ventersburg or adjacent farms. They must have Abet Level 1 - 4.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring for a Reserve Assistant post at Willem Pretorius Nature Reserve in Ventersburg. The job involves maintaining reserve infrastructure and supporting conservation efforts.",
+  "read_first": "Applicants must be residents of Ventersburg or adjacent Farms. They must have Abet Level 1 - 4.",
   "duties": [
-   "Maintain buildings, fences and roads",
-   "Clean and garden reserve areas",
-   "Preserve game and livestock on the reserve",
-   "Preserve veldt on the reserve"
+   "Maintain buildings, fences and roads. Assist with cleaning and gardening. Support preservation of game and livestock. Support preservation of veldt."
   ],
   "requirements": [
-   "Ability to read and write (Abet Level 1 - 4)",
-   "Must be able to work in a team"
+   "Ability to read and write (Abet Level 1 - 4). Must be able to work in a team."
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is responsible for managing natural resources and environmental affairs in the province.",
+  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
   "mistakes": [
-   "Mentioning teamwork skills not stated in the advert. Remove references to working in a team.",
-   "Not being a resident of Ventersburg or adjacent farms. Apply only if you live there."
+   "Not quoting the reference number DARDEA 32/12/26. Always include the reference number in your application. Applying from outside Ventersburg or adjacent Farms. Only residents of Ventersburg and adjacent Farms will be considered."
   ]
- }
+ },
+ "draft": null
 }

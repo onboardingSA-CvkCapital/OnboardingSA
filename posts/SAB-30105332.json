@@ -3,48 +3,40 @@
  "hash": "ff4722ac63d70f29",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 83 is not in the advert",
-  "CV is not in the advert",
-  "Z83 is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "SAB is hiring a Condition Monitoring Specialist based in Ibhayi Brewery. The role involves performing diagnostic inspections and monitoring activities on equipment to ensure reliability and minimize downtime.",
-  "read_first": "You must have a diploma or degree in Mechanical Engineering, Electrical Engineering, Mechatronics, or a related field. You need at least 3 to 5 years’ experience in condition monitoring or similar roles.",
+ "problems": [],
+ "post": {
+  "intro": "SAB is hiring a Condition Monitoring Specialist based in Ibhayi Brewery. The role involves performing diagnostic inspections and condition monitoring activities on rotating and critical equipment.",
+  "read_first": "You must have a Diploma or Degree in Mechanical Engineering, Electrical Engineering, Mechatronics, or related field. You need 3 to 5 years’ experience in condition monitoring, predictive maintenance, or reliability engineering.",
   "duties": [
-   "Perform condition monitoring activities on rotating and static equipment.",
-   "Use vibration analysis, thermography, and ultrasound testing.",
-   "Conduct routine inspections to identify equipment deterioration.",
-   "Interpret data and prepare technical reports.",
-   "Support reliability improvement initiatives.",
-   "Collaborate with maintenance and operations teams.",
-   "Maintain asset health records and databases.",
-   "Analyze trends and provide early warnings.",
-   "Generate condition assessment reports.",
-   "Recommend corrective actions."
+   "Perform condition monitoring activities on rotating and static equipment",
+   "Use vibration analysis, thermography, and ultrasound testing",
+   "Conduct oil analysis and motor current analysis",
+   "Do vessel thickness tests",
+   "Develop predictive maintenance programs for critical assets",
+   "Do routine inspections and diagnostic assessments",
+   "Interpret data and prepare technical reports",
+   "Support reliability improvement initiatives",
+   "Collaborate with maintenance and operations teams",
+   "Maintain asset health records and monitoring databases"
   ],
   "requirements": [
-   "Have a diploma or degree in Mechanical Engineering, Electrical Engineering, Mechatronics, or related field.",
-   "Have at least 3 to 5 years’ experience in condition monitoring, predictive maintenance, or reliability engineering.",
-   "Have certification in vibration analysis (e.g., ISO CAT I/II/III) as an advantage.",
-   "Have experience with condition monitoring tools and reliability software.",
-   "Show strong analytical and problem-solving skills.",
-   "Demonstrate excellent communication and report-writing abilities."
+   "Diploma or Degree in Mechanical Engineering, Electrical Engineering, Mechatronics, or related field",
+   "Minimum of 3 to 5 years’ experience in condition monitoring, predictive maintenance, or reliability engineering",
+   "Certification in vibration analysis (e.g., ISO CAT I/II/III) advantageous",
+   "Experience with condition monitoring tools and reliability software",
+   "Strong analytical and problem-solving skills",
+   "Excellent communication and report-writing abilities"
   ],
-  "documents": [
-   "CV",
-   "certified copies",
-   "Z83 form",
-   "licence"
-  ],
-  "about_employer": "SAB is a major employer in the brewing industry with a focus on reliability and operational efficiency.",
+  "documents": [],
+  "about_employer": "SAB is a company that focuses on condition monitoring and reliability initiatives to optimize equipment performance.",
   "mistakes": [
-   "Not listing your diploma or degree. Include your qualification in your application. Not stating your years of experience. Clearly mention how many years you have worked in condition monitoring or similar roles."
+   "Not stating your qualification clearly. Mention your Diploma or Degree in the application.",
+   "Missing the experience requirement. Ensure you have 3 to 5 years’ experience in the field."
   ]
- }
+ },
+ "draft": null
 }

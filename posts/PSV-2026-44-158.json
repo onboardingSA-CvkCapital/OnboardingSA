@@ -3,17 +3,14 @@
  "hash": "26d299db4eeff17d",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the reference number. Quote RECRUIT 2026/470 when applying."
- ],
- "post": null,
- "draft": {
-  "intro": "The National Prosecuting Authority is hiring a Researcher in Pretoria. The post is permanent and involves research and policy work for the NPA.",
-  "read_first": "You need a B-degree (NQF 7) or 3-year Diploma (NQF 6) in Research Management. You must have at least 3 years of relevant experience. A valid driver’s license is required.",
+ "problems": [],
+ "post": {
+  "intro": "The National Prosecuting Authority is hiring 3 Researcher posts in Pretoria. The role involves conducting research and managing policy issues for the NPA.",
+  "read_first": "Applicants must have a B-degree (NQF 7) or 3-year Diploma (NQF 6) in Research Management. Minimum 3 years of relevant experience is required. A valid driver’s license is needed.",
   "duties": [
    "Identify key policy and research issues for the NPA.",
    "Develop systems and processes.",
@@ -22,7 +19,7 @@
    "Create mechanisms for proactive policy service delivery.",
    "Monitor and evaluate policy impact.",
    "Liaise with NPA clients and corporate services.",
-   "Assist with other tasks as needed."
+   "Assist with other unit tasks as needed."
   ],
   "requirements": [
    "An appropriate B-degree (NQF 7) or 3 year Diploma (NQF 6) in Research Management.",
@@ -44,7 +41,8 @@
   ],
   "about_employer": "The National Prosecuting Authority is based in Pretoria and is looking for researchers to support its Strategy, Operations and Compliance division.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the reference number. Quote RECRUIT 2026/470 when applying."
+   "Using the wrong form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the reference number. Quote RECRUIT 2026/470 when applying."
   ]
- }
+ },
+ "draft": null
 }

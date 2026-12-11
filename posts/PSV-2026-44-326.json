@@ -4,30 +4,27 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Applicants must have a NQF level 6 or NQF level 7 qualification. They must also have relevant experience in EPWP or similar environment. A valid driver’s license is required."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Assistant Director: Expanded Public Works Programme (Epwp) in Bloemfontein. The job involves managing and coordinating the EPWP activities in the province.",
-  "read_first": "Applicants must have a NQF level 6 or NQF level 7 qualification. They must also have relevant experience in EPWP or similar environment. A valid driver’s license is required.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Assistant Director for the Expanded Public Works Programme (Epwp). The post is based in Bloemfontein and is permanent.",
+  "read_first": "Applicants must have a NQF level 6 or NQF level 7 qualification. They must have relevant experience in EPWP or similar environment. A valid driver’s license is required.",
   "duties": [
    "Plan and coordinate the Provincial Environment & Culture Sector Committee.",
-   "Compile progress reports and make recommendations.",
-   "Develop and implement a sector plan.",
-   "Review EPWP targets and provide inputs for improvement.",
-   "Conduct site visits and compile reports.",
-   "Provide training and capacity building.",
-   "Attend EPWP forums and meetings.",
-   "Coordinate recruitment of participants.",
+   "Collect and compile progress reports from environmental and cultural departments.",
+   "Help develop and implement a sector plan.",
+   "Review EPWP targets and share them with sector departments.",
+   "Visit project sites to check compliance and report findings.",
+   "Provide training and capacity building to stakeholders.",
+   "Attend local, provincial and national EPWP forums.",
+   "Recruit EPWP participants.",
    "Report projects on the EPWP system.",
    "Manage human, asset and financial resources."
   ],
   "requirements": [
-   "NQF level 6 or NQF level 7 in Project Management/Public Management/Environmental Management/Environmental Science/Nature Conservation.",
+   "An appropriate NQF level 6 or NQF level 7 in Project Management/Public Management/Environmental Management/Environmental Science/Nature Conservation.",
    "Relevant experience within EPWP or similar environment.",
    "Computer literacy.",
    "Valid driver’s license."
@@ -36,9 +33,10 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs in the Free State province.",
+  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is based in Bloemfontein.",
   "mistakes": [
-   "Not using the correct reference number. Quote DARDEA 9/12/26 in your application. Not attaching a Z83 form. Include the form with your application."
+   "Not using the Z83 form. Use the Z83 form as specified. Not quoting the reference number. Include DARDEA 9/12/26 in your application."
   ]
- }
+ },
+ "draft": null
 }

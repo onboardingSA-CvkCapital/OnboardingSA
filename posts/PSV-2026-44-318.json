@@ -3,21 +3,26 @@
  "hash": "f8d66d6c3f33a12f",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring a Mpp School Sport Coordinator. The post is based in Chris Hani District and JOE Gqabi District. The role involves organizing sport and recreation events and supporting school sport programmes.",
-  "read_first": "Applicants must have a National Senior Certificate. A valid driver’s licence is required. Applications must be submitted via the provincial e-recruitment system. Faxed, eMailed, or posted applications will not be accepted.",
+ "problems": [
+  "not supported by the advert: Using the Z83 form without attaching it. Attach the Z83 form with your application.",
+  "not supported by the advert: Not including a valid driver’s licence details. Include your driver’s licence details.",
+  "not supported by the advert: Not quoting the correct reference numbers. Quote DSRAC 21/12/2026 or DSRAC 22/12/2026."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring three Mpp School Sport Coordinator posts. These roles are based in Komani and Maletswai. The job involves organizing sport and recreation events and supporting school sport programmes.",
+  "read_first": "Applicants must have a National Senior Certificate. A valid driver’s licence is required. You must quote reference numbers DSRAC 21/12/2026 or DSRAC 22/12/2026. Applications must be submitted via e-Recruitment system or by hand delivery to specified addresses.",
   "duties": [
    "Organize sport and recreation events",
    "Receive information on sport and recreation for disadvantaged communities",
-   "Promote mass participation of youth in clubs and at-risk youth",
+   "Promote youth participation in clubs and at-risk youth",
    "Collect data on participants with disabilities",
-   "Promote active participation in federations, clubs, and communities",
-   "Collect inputs from IDRP priority nodes, rural and high-crime areas",
+   "Promote active participation in federations, clubs and communities",
+   "Collect inputs from IDRP priority nodes, rural and high crime areas",
    "Compile databases for MPP recreation programmes",
    "Execute Conditional Grant compliance matters",
    "Receive district monthly reports",
@@ -26,16 +31,16 @@
   "requirements": [
    "National Senior Certificate",
    "Diploma/Degree in Sport Management or Human Movement Science or Sport Administration or Recreation and Leisure Studies (added advantage)",
-   "Exposure in sport and recreation with a focus on school sport (added advantage)",
-   "Fair understanding of the MPP Conditional Grant framework",
+   "Exposure in sport and recreation environment with focus on school sport (added advantage)",
+   "Fair understanding of MPP Conditional Grant framework",
    "Good presentation, verbal and writing skills",
    "Willingness to work under pressure",
    "Computer skills",
    "Valid driver’s licence",
-   "Basic knowledge of programme coordination, event organisation, report writing, data management, and administrative procedures for government-funded sport programmes",
+   "Basic knowledge of programme coordination, event organisation, report writing, data management and administrative procedures for government-funded sport programmes",
    "Good interpersonal, organisational and communication skills",
-   "Ability to engage effectively with school principals, educators, sport coordinators, coaches, learners and community sport structures",
-   "Ability to work independently, meet deadlines, coordinate multiple activities, and provide administrative and logistical support during school sport events and competitions"
+   "Ability to engage with school principals, educators, sport coordinators, coaches, learners and community sport structures",
+   "Ability to work independently, meet deadlines, coordinate multiple activities and provide administrative and logistical support during school sport events and competitions"
   ],
   "documents": [
    "Z83 form",
@@ -43,9 +48,9 @@
   ],
   "about_employer": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is responsible for sport, recreation, arts, and culture in the Eastern Cape province.",
   "mistakes": [
-   "Applying via fax, email, or posting. Apply via the provincial e-recruitment system.",
-   "Sending applications to recruitment@ecscrac.gov.za. Your application will be considered lost.",
-   "Not using the new Z83 form. Attach it with your CV."
+   "Using the Z83 form without attaching it. Attach the Z83 form with your application.",
+   "Not including a valid driver’s licence details. Include your driver’s licence details.",
+   "Not quoting the correct reference numbers. Quote DSRAC 21/12/2026 or DSRAC 22/12/2026."
   ]
  },
  "draft": null

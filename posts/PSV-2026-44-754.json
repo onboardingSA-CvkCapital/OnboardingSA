@@ -3,43 +3,44 @@
  "hash": "70ab1a5f649ab697",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administration Clerk in Sekhukhune district. The job involves providing clerical support for roads maintenance and office services.",
-  "read_first": "Applicants must have a qualification at NQF level 04 as recognised by SAQA. They must also have a valid driver’s license, except for applicants with disabilities.",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administration Clerk in Sekhukhune district. The job involves supporting roads maintenance and office administration.",
+  "read_first": "Applicants must have a qualification at NQF level 04 as recognised by SAQA. They must also have a valid driver’s license, except for those with disabilities.",
   "duties": [
-   "Receive documentation for roads maintenance"
+   "Support roads maintenance with administrative tasks",
+   "Receive documents for roads maintenance",
+   "Record and organise correspondence and data",
+   "Store and retrieve information related to roads maintenance",
+   "Update registers and statistics",
+   "Handle routine enquiries",
+   "Make photocopies and send or receive faxes",
+   "Distribute documents to stakeholders",
+   "Maintain the filing system",
+   "Type letters or correspondence when needed"
   ],
-  "Record and organise correspondence and data related to roads maintenance”, ": "Store and retrieve correspondence and data related to roads maintenance",
-  "Update registers and statistics”, ": "Handle routine enquiries",
-  "Make photocopies and receive or send facsimiles”, ": "Distribute documents to stakeholders as needed",
-  "Keep the filing system for the component in order”, ": "Type letters or correspondence when required",
-  "Keep the incoming and outgoing document register”, ": "Liaise with stakeholders for procurement of goods and services”, ",
-  "Keep the asset register for the component”, ": "Maintain a leave register for the component”, ",
-  "Keep personnel records for the component”, ": "Maintain the attendance register for the component”, ",
-  "Forward leave forms to corporate services”, ": "Check subsistence and travel claims and submit for approval",
   "requirements": [
-   "A qualification at NQF level 04 as recognised by SAQA"
+   "Qualification at NQF level 04 as recognised by SAQA",
+   "Valid driver’s license, with the exception of applicants with disabilities",
+   "Knowledge of general administration duties",
+   "Ability to capture data and operate computer",
+   "Basic knowledge of legislative framework governing the Public Service",
+   "Basic knowledge of work procedures in the working environment"
   ],
-  "Valid driver’s license, with the exception of applicants with disabilities”, ": "Knowledge of general administration duties",
-  ":": "Operate computer and collect statistics”, ",
-  "Basic knowledge and understanding of the legislative framework governing the Public Service”, ": "Basic knowledge of work procedures in terms of the working environment",
   "documents": [
    "Z83 form",
    "Detailed CV"
   ],
-  "Detailed CV”": "",
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is based in Sekhukhune district.",
+  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for roads maintenance and infrastructure in the province.",
   "mistakes": [
-   "Not quoting the reference number S.4/3/10/229. Add the reference number to your application."
-  ],
-  "Using an old version of the Z83 form. Use the new Z83 form as specified in the advert.": ""
- }
+   "Not quoting the reference number S.4/3/10/229. Include it in your application.",
+   "Not using the new Z83 form. Use the correct form as specified.",
+   "Not attaching a detailed CV. Include a full CV with your application."
+  ]
+ },
+ "draft": null
 }

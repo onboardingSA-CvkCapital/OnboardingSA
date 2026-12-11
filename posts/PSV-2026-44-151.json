@@ -3,13 +3,17 @@
  "hash": "b72406bf720ac60f",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The National Prosecuting Authority is looking for a Head Control Prosecutor 3. The role is based in several locations across the Western Cape and is a permanent position.",
+ "problems": [
+  "not supported by the advert: Mentioning the need to act independently without constant supervision. Add 'Must be able to act independently without constant supervision and manage court and case flow independently' to the requirements.",
+  "not supported by the advert: Mentioning the need for a valid driver's license. Add 'A valid driver's license' to the requirements."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The National Prosecuting Authority is hiring a Head Control Prosecutor 3. This is a permanent post based in several locations across the Western Cape.",
   "read_first": "Applicants must have an LLB. They must have at least 6 years’ post qualification legal experience. A valid driver's license is required.",
   "duties": [
    "Manage and train prosecutors.",
@@ -25,7 +29,7 @@
    "An LLB.",
    "For serving prosecutors seeking promotion any appropriate legal qualification.",
    "At least 6 years’ post qualification legal experience.",
-   "Demonstrable competency in acting independently, professionally, accountable and with credibility.",
+   "Demonstrable competency in acting Independently, Professionally, Accountable and with Credibility.",
    "Proficiency in prosecuting/litigation, guiding investigation and giving instructions in reasonably complex or more difficult common law and statutory offences in the lower courts.",
    "Proficiently drafting complex charge sheets and other complex court documents.",
    "Must be able to act independently without constant supervision and manage court and case flow independently.",
@@ -39,12 +43,9 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The National Prosecuting Authority is responsible for prosecuting criminal cases in South Africa.",
+  "about_employer": "The National Prosecuting Authority is part of the National Prosecutions Service.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not quoting the correct reference number. Quote the reference number when applying."
+   "Mentioning the need to act independently without constant supervision. Add 'Must be able to act independently without constant supervision and manage court and case flow independently' to the requirements. Mentioning the need for a valid driver's license. Add 'A valid driver's license' to the requirements."
   ]
- },
- "draft": null
+ }
 }

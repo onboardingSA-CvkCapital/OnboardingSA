@@ -8,36 +8,34 @@
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Not including the reference number 3/3/1/110/2026. Include it in your application.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified.",
-  "not supported by the advert: Not quoting the closing date 21 December 2026 at 16:00. Mention the closing date in your application."
+  "JSON is not in the advert"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture is hiring a Personal Assistant in International Relations and Trade. The position is based in Pretoria, Gauteng. The role involves providing secretarial and administrative support to a senior manager.",
-  "read_first": "Applicants must have a National Diploma in Secretarial/Office Administration/Management (NQF6). They must have at least 3 years’ experience in supporting senior management. They must be able to work extended hours.",
+  "intro": "The Department of Agriculture is looking for a Personal Assistant in International Relations and Trade. The role is based in Pretoria, Gauteng. The job involves providing secretarial and administrative support to a senior manager.",
+  "read_first": "Applicants must have a National Diploma in Secretarial/Office Administration/Management (NQF6). They need at least 3 years’ experience in supporting senior management. They must be able to communicate well with people from different backgrounds.",
   "duties": [
    "Provide secretarial and receptionist support to the manager."
   ],
   "Receive and forward telephone calls appropriately while finalising some enquiries.": "Perform advanced typing work.",
   "Ensure office equipment like fax machines and photocopiers are working properly.": "Record the manager's engagements.",
-  "Decide whether to accept, decline or refer meeting requests based on urgency and importance.": "Coordinate with the manager on engagements and provide advice.",
-  "Compile realistic appointment schedules.": "Render administrative support services.",
-  "Ensure information and documents flow effectively between the manager's office and others.": "Keep all documentation secure in line with legislation and policies.",
-  "Compile reports such as progress, monthly and management reports.": "Scrutinise routine submissions and make notes or recommendations for the manager.",
-  "Respond to enquiries from internal and external stakeholders.": "Draft documents as required.",
-  "File documents for the manager and the unit.": "Collect and analyse information requested by the manager.",
-  "Clarify instructions and notes on behalf of the manager.": "Coordinate travel arrangements.",
-  "Prioritise issues in the manager's office.": "Manage the leave register and telephone accounts for the unit.",
-  "Procure standard items like stationery and refreshments for the manager and unit.": "Obtain necessary signatures on documents like procurement advice and salary reports.",
-  "Support the manager with meetings.": "Scrutinise documents to determine actions or information needed for meetings.",
-  "Collect and compile documents for the manager to inform them of contents.": "Record minutes and decisions, communicate to relevant people and follow up on progress.",
-  "Prepare briefing notes for the manager as required.": "Coordinate logistical arrangements for meetings.",
-  "Support the manager with their budget administration.": "Collect and coordinate documents related to the manager's budget.",
-  "Assist the manager in determining funding requirements for MTEF submissions.": "Keep records of expenditure, monitor spending and alert the manager of over- or under-spending.",
-  "Check and correlate BAS reports to ensure correct expenditure allocation.": "Identify the need to move funds between items, consult the manager and compile draft memos.",
-  "Compare MTEF allocation with requested budget and inform the manager of changes.": "Study relevant public service and departmental documents to ensure proper application.",
-  "Stay updated on prescripts, policies and procedures to support the manager effectively.": "Stay informed about procedures and processes in the manager's office.",
+  "Decide whether to accept, decline or refer meeting requests based on urgency and importance.": "Coordinate with the manager on engagements and schedules.",
+  "Prepare administrative support services for the manager.": "Ensure information and documents flow effectively between the manager's office and others.",
+  "Keep all documentation secure in line with legislation and policies.": "Compile reports like progress, monthly and management reports.",
+  "Review routine submissions and make notes or recommendations for the manager.": "Respond to enquiries from internal and external stakeholders.",
+  "Draft documents as needed.": "File documents for the manager and the unit.",
+  "Collect and analyse information requested by the manager.": "Clarify instructions and notes on behalf of the manager.",
+  "Coordinate travel arrangements for the manager.": "Prioritise tasks in the manager's office.",
+  "Manage the leave register and telephone accounts for the unit.": "Procure standard items like stationery and refreshments for the manager and unit.",
+  "Obtain necessary signatures on documents like procurement advice and salary reports.": "Support the manager with meeting arrangements.",
+  "Review documents to determine actions or information needed for meetings.": "Collect and compile all necessary documents for the manager.",
+  "Record minutes and decisions, communicate to relevant people and follow up on progress.": "Prepare briefing notes for the manager as required.",
+  "Coordinate logistical arrangements for meetings.": "Support the manager with budget administration.",
+  "Collect and coordinate documents related to the manager's budget.": "Help the manager determine funding requirements for MTEF submissions.",
+  "Keep records of expenditure, monitor spending and alert the manager of over- or under-spending.": "Check and correlate BAS reports to ensure correct expenditure allocation.",
+  "Identify the need to move funds between items, consult the manager and compile draft memos.": "Compare MTEF allocation with requested budget and inform the manager of changes.",
+  "Study relevant public service and departmental documents to ensure proper understanding.": "Stay updated on prescripts, policies and procedures for the manager's work.",
+  "Stay informed about procedures and processes in the manager's office.": "",
   "requirements": [
    "National Diploma in Secretarial/Office Administration/Management (NQF6)."
   ],
@@ -52,10 +50,10 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture is based in Pretoria, Gauteng.",
+  "about_employer": "The Department of Agriculture is offering an internship in Personal Assistant in International Relations and Trade.",
   "mistakes": [
-   "Not including the reference number 3/3/1/110/2026. Include it in your application."
-  ],
-  "Not using the new Z83 form. Use the new Z83 form as specified.": "Not quoting the closing date 21 December 2026 at 16:00. Mention the closing date in your application."
+   "Mentioning the need to live in Gauteng. The advert does not state this requirement. Do not assume or include it.",
+   "Including 'EE Target: African Male and Persons with disability' in the JSON. This is a note for the employer, not a requirement for applicants. Do not include it in the requirements section."
+  ]
  }
 }

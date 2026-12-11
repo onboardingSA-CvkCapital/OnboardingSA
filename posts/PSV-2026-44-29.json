@@ -3,14 +3,18 @@
  "hash": "8fc521d565ecf1e9",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: Mentioning you must live in Gauteng. The advert does not say this. Do not add extra conditions.",
+  "not supported by the advert: Using the wrong Z83 form. Use the new Z83 form as stated in the advert."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Cooperative Governance is hiring an Accounting Clerk: Financial Management in Pretoria. The role involves handling financial transactions and supporting financial management tasks.",
-  "read_first": "You must have a Senior Certificate or equivalent. No experience is required. You must use the new Z83 form when applying.",
+  "read_first": "Applicants must have a Senior Certificate or equivalent qualification. No experience is required. You must use the new Z83 form and attach a detailed CV.",
   "duties": [
    "Compiling travel agency and virtual credit card invoices for payments",
    "Capturing travel agency payments on BAS",
@@ -39,8 +43,8 @@
   ],
   "about_employer": "The Department of Cooperative Governance is based in Pretoria and offers a permanent position.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form when applying.",
-   "Not quoting the reference number DCOG-AC1. Include the reference number in your application."
+   "Mentioning you must live in Gauteng. The advert does not say this. Do not add extra conditions.",
+   "Using the wrong Z83 form. Use the new Z83 form as stated in the advert."
   ]
  },
  "draft": null

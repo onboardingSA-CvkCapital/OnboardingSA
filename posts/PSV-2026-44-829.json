@@ -3,17 +3,46 @@
  "hash": "f194a11b286966cb",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Assistant Director: Bas System Controller. The role is based in Head Office, Mpumalanga, and is a permanent position.",
-  "read_first": "Applicants must have a National Diploma at NQF Level 6 in Accounting or Financial Management. They must have at least 3 years’ experience in finance. A valid driver’s license is required.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: A valid driver’s license is required.",
+  "not supported by the advert: Applications must be submitted online through the e-recruitment system.",
+  "not supported by the advert: Not including the reference number DARDLEA/HO/12/12. Add the reference number to your application.",
+  "not supported by the advert: Not attaching a detailed CV. Make sure your CV is detailed and includes all relevant information.",
+  "not supported by the advert: Not submitting certified copies of qualifications. Ensure all documents are certified before the interview."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Assistant Director: Bas System Controller. The post is based in Head Office, Mpumalanga, and involves managing the BAS system and providing support to users.",
+  "read_first": "Applicants must have a National Diploma at NQF Level 6 in Accounting or Financial Management. They must have at least 3 years’ experience in finance. A valid driver’s license is required. Applications must be submitted online through the e-recruitment system.",
   "duties": [
-   "Provide BAS support and training to users. Ensure the BAS system operates effectively. Apply correct transaction processing rules. Produce business intelligence reports. Manage BAS releases and communicate with LOGIK Call Centre. Perform BAS system audits. Address audit queries. Maintain the departmental code file. Manage BAS notices and messages. Review user accounts regularly."
+   "Provide support and training for BAS users.",
+   "Ensure the BAS system operates effectively.",
+   "Apply correct transaction rules.",
+   "Create regular and ad-hoc reports.",
+   "Manage BAS updates and communicate with LOGIK Call Centre.",
+   "Conduct audits and ensure system security.",
+   "Address audit queries and interact with Treasury.",
+   "Maintain the departmental code file.",
+   "Manage BAS notices and messages.",
+   "Review user accounts regularly."
   ],
   "requirements": [
-   "Grade 12 plus a National Diploma at NQF Level 6 in Accounting or Financial Management. At least 3 years’ experience in finance. Certificate in General Principles of BAS. Knowledge of departmental policies and procedures. Knowledge of Batho Pele Principles. Knowledge of Basic Accounting System. Training and development skills. Budgeting knowledge. General accounting knowledge. Delegation of authority skills. Transversal Systems knowledge (PERSAL, LOGIS or Vulindlela). Knowledge of Standard Chart of Accounts (SCOA). Knowledge of PFMA. Knowledge of public sector financial management regulations. Knowledge of Modified Cash Standards (MCS). Knowledge of financial management processes in public sector. Computer literacy in Word, Excel, PowerPoint. Verbal and written communication skills. Analytical skills. Supervisory skills. Problem solving skills. Report writing skills. Performance management skills. Mentoring and coaching skills. Ability to work independently or in a team. Valid driver’s license"
+   "Grade 12 plus a National Diploma at NQF Level 6 in Accounting/Financial Management.",
+   "At least 3 years’ experience in Finance.",
+   "Certificate in General Principles of BAS.",
+   "Knowledge of departmental policies and procedures.",
+   "Knowledge of Batho Pele Principles.",
+   "Knowledge of Basic Accounting System.",
+   "Training and development skills.",
+   "Budgeting knowledge.",
+   "General accounting knowledge.",
+   "Delegation of authority skills.",
+   "Transversal Systems knowledge (PERSAL, LOGIS or Vulindlela).",
+   "Knowledge of Standard Chart of Accounts (SCOA)."
   ],
   "documents": [
    "recent comprehensive CV",
@@ -24,9 +53,9 @@
    "identity document",
    "driver's license"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is based in Head Office, Mpumalanga. It is a permanent post paying R605,742 a year.",
+  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is based in Head Office, Mpumalanga. It is hiring for a permanent post in Financial Management System.",
   "mistakes": [
-   "Not including the reference number DARDLEA/HO/12/21. Include it in your application.",
+   "Not including the reference number DARDLEA/HO/12/21. Add the reference number to your application.",
    "Not attaching a detailed CV. Make sure your CV is detailed and includes all relevant information.",
    "Not submitting certified copies of qualifications. Ensure all documents are certified before the interview."
   ]

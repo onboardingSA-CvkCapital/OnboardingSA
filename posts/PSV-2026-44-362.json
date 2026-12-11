@@ -6,38 +6,32 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Have a Certificate in Office Administration.",
-  "not supported by the advert: Use the Z83 form.",
-  "not supported by the advert: Attach a detailed CV.",
-  "not supported by the advert: Applying from outside Ventersburg or adjacent Farms. Only apply if you live in Ventersburg or adjacent Farms."
+  "model error: timed out"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Protected Areas Clerk. The post is based in Willem Pretorius Nature Reserve, Ventersburg, and is permanent.",
-  "read_first": "You must live in Ventersburg or adjacent Farms. You need a Senior Certificate or Certificate in Office Administration.",
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Protected Areas Clerk. The post is based in Willem Pretorius Nature Reserve, Ventersburg, Free State. The role involves managing entrance control, handling enquiries and bookings, and safeguarding buildings and equipment.",
+  "read_first": "Applicants must be residents of Ventersburg or adjacent Farms. Applications must be submitted before 23 December 2026.",
   "duties": [
-   "Handle revenue according to Treasury Regulations."
+   "Manage entrance control to the Reserve",
+   "Handle enquiries and bookings",
+   "Safeguard the building and equipment under control",
+   "Handle revenue according to Treasury Regulations",
+   "Manage the day-to-day operations of the Reserve"
   ],
-  "Manage entrance control to the Reserve.": "Handle enquiries and bookings.",
-  "Safeguard the building and equipment under your control.": "",
   "requirements": [
-   "Have a Senior Certificate."
+   "Senior Certificate or Certificate in Office Administration"
   ],
-  "Have a Certificate in Office Administration.": "Quote the reference number DARDEA 27/11/26.",
-  "Use the Z83 form.": "Attach a detailed CV.",
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
+  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is responsible for managing protected areas and environmental affairs in the province.",
   "mistakes": [
-   "Not quoting the reference number DARDEA 27/11/26. Add the reference number to your application.",
-   "Not using the Z83 form. Use the Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
-  ],
-  "Not using the Z83 form. Use the Z83 form as specified.": "Not attaching a detailed CV. Include a detailed CV with your application.",
-  "Applying from outside Ventersburg or adjacent Farms. Only apply if you live in Ventersburg or adjacent Farms.": ""
+   "Not quoting the reference number DARDEA 27/11/26. Include the reference number in your application.",
+   "Not using the Z83 form. Use the new Z83 form when submitting your application."
+  ]
  }
 }

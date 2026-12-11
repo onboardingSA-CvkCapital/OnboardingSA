@@ -3,27 +3,44 @@
  "hash": "b1c3d04fe1adfe36",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Environmental Officer Production Gr A: Compliance Monitoring posts in Bloemfontein. The role involves compliance monitoring and enforcement activities.",
-  "read_first": "Applicants must have a Bachelors’ Degree in Environmental Science or related field. Minimum 1 year experience in environmental compliance. A valid driver’s license is required.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Experience in handling a Sec 24G application, an EIA application and registered at least as a EAP Candidate with EAPASA will be an added advantage."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Environmental Officer Production Gr A: Compliance Monitoring posts in Bloemfontein. The job involves monitoring compliance with environmental regulations and carrying out inspections and audits.",
+  "read_first": "Applicants must have a Bachelors’ Degree in Environmental Science/Management/Geography/Environmental Law/Nature Conservation or natural resources related course. They must have at least 1 year experience in environmental management compliance and/or enforcement.",
   "duties": [
-   "Plan compliance monitoring activities. Coordinate inspections and audits. Ensure monitoring activities are implemented. Verify reports. Determine legal actions. Investigate complaints and transgressions. Compile administrative notices. Issue environmental fines. Advocate for cooperative governance. Participate in law enforcement operations. Promote environmental awareness. Support EIA decision-making. Attend to emergency incidents."
+   "Plan compliance monitoring activities.",
+   "Coordinate inspections and audits.",
+   "Ensure monitoring activities are implemented.",
+   "Verify reports.",
+   "Determine legal actions.",
+   "Participate in compliance and enforcement activities.",
+   "Investigate complaints and transgressions.",
+   "Compile administrative notices.",
+   "Issue environmental fines.",
+   "Advocate for cooperative governance."
   ],
   "requirements": [
-   "An appropriate Bachelors’ Degree as recognised by SAQA in Environmental Science/Management/Geography/Environmental Law/Nature Conservation or natural resources related course. Minimum 1 year experience in environmental management compliance and/or enforcement. Knowledge of relevant government regulations. Computer literacy. A valid driver’s license. Experience in handling a Sec 24G application. Experience in handling an EIA application. Registered at least as a EAP Candidate with EAPASA."
+   "An appropriate Bachelors’ Degree as recognised by SAQA in Environmental Science/Management/Geography/Environmental Law/Nature Conservation or natural resources related course.",
+   "Minimum 1 year experience in environmental management compliance and/or enforcement.",
+   "Knowledge of relevant government regulations.",
+   "Computer literacy.",
+   "A valid driver’s license.",
+   "Experience in handling a Sec 24G application, an EIA application and registered at least as a EAP Candidate with EAPASA will be an added advantage."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is based in Bloemfontein.",
+  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not quoting the reference number. Quote DARDEA 16/12/26 when applying."
+   "Not quoting the reference number DARDEA 16/12/26. Always include the reference number when applying. Not using the new Z83 form. Use the new Z83 form as specified."
   ]
  }
 }

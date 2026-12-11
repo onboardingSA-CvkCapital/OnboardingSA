@@ -3,42 +3,36 @@
  "hash": "e06aa6d9b1d2408d",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Successful completion of the Senior Management Pre-entry Programme as endorsed by the National School of Government (NSG) must be submitted prior to appointment.",
-  "not supported by the advert: Not submitting the Senior Management Pre-entry Programme certificate. Complete the course and include the certificate with your application.",
-  "not supported by the advert: Not completing the Z83 form correctly. Make sure all sections are filled in properly.",
-  "not supported by the advert: Not attaching a detailed CV. Include a CV with at least three contactable references."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Forestry, Fisheries and the Environment is hiring a Director for Security Vetting & Travel Services in Pretoria. The role involves managing security, vetting and travel services for the department.",
-  "read_first": "Applicants must have an undergraduate qualification (NQF7) in Security Management or related field. They must have at least 5 years’ experience in security, vetting and travel services. They must complete the Senior Management Pre-entry Programme as endorsed by the National School of Government (NSG) before appointment.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Forestry, Fisheries and the Environment is looking for a Director: Security Vetting & Travel Services in Pretoria. The role involves managing security, vetting and travel services for the department.",
+  "read_first": "Applicants must have an undergraduate qualification at NQF7 level in Security Management or related field. They must have at least 5 years of experience in security, vetting and travel services. They must complete the Senior Management Pre-entry Programme before appointment.",
   "duties": [
    "Manage security service in the department.",
    "Manage provision of physical security.",
-   "Monitor the effectiveness of security controls and service delivery standards.",
-   "Ensure effective management of Minimum Information Security Standards.",
-   "Facilitate security awareness, security screening, and compliance programmes.",
+   "Monitor effectiveness of security controls.",
+   "Ensure compliance with minimum information security standards.",
+   "Facilitate security awareness and compliance programmes.",
    "Manage parking in the department.",
-   "Overseer the performance of security service providers and ensure compliance with contractual obligations, service level agreements, and regulatory requirements.",
-   "Develop, implement and monitor security policies and procedures.",
-   "Manage vetting services in the department.",
-   "Develop, implement, and monitor vetting processes, procedures, and controls in line with MISS and relevant security prescripts."
+   "Oversee performance of security service providers.",
+   "Develop and monitor security policies.",
+   "Manage vetting services.",
+   "Facilitate processing of security clearance applications."
   ],
   "requirements": [
-   "Undergraduate qualification (NQF7) in Security Management/Forensic Investigation/Transport Management/Public Management/ Administration or relevant qualification within the related field as recognised by SAQA.",
+   "Undergraduate qualification (NQF7) in Security Management/Forensic Investigation/Transport Management/Public Management or Administration or relevant qualification.",
    "At least 5 years’ experience in security, vetting and travel services at middle/senior managerial level.",
-   "Successful completion of the Senior Management Pre-entry Programme as endorsed by the National School of Government (NSG) must be submitted prior to appointment.",
+   "Successful completion of the Senior Management Pre-entry Programme as endorsed by the National School of Government (NSG).",
    "Knowledge of physical security operation and security risk management.",
-   "Understanding security policies and procedures.",
+   "Understanding of security policies and procedures.",
    "Ability to gather and analyse information.",
    "Knowledge of vetting and personnel security programmes.",
    "Knowledge of travel management.",
-   "Manage contracts and service provider.",
+   "Ability to manage contracts and service providers.",
    "Project and financial management.",
    "Conduct risk assessments, investigations and compliance monitoring.",
    "Ability to develop and apply policies."
@@ -50,9 +44,12 @@
    "identity document",
    "driver’s license"
   ],
-  "about_employer": "The Department of Forestry, Fisheries and the Environment is an equal opportunity, affirmative action employer. Preference may be given to appointable applicants from the underrepresented designated groups in terms of the Department’s equity plan. Persons with disabilities are encouraged to apply.",
+  "about_employer": "The Department of Forestry, Fisheries and the Environment is an equal opportunity, affirmative action employer. Preference may be given to appointable applicants from underrepresented designated groups. Persons with disabilities are encouraged to apply.",
   "mistakes": [
-   "Not submitting the Senior Management Pre-entry Programme certificate. Complete the course and include the certificate with your application. Not completing the Z83 form correctly. Make sure all sections are filled in properly. Not attaching a detailed CV. Include a CV with at least three contactable references."
+   "Not completing all sections on the Z83 form. Complete all sections on the online Z83 form.",
+   "Not attaching a detailed CV. Attach a detailed CV with at least three contactable references.",
+   "Failing to submit the Senior Management Pre-entry Programme certificate. Submit the certificate before appointment."
   ]
- }
+ },
+ "draft": null
 }

@@ -3,18 +3,14 @@
  "hash": "3cdbc79117d4cb97",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z85 form as specified.",
-  "not supported by the advert: Not attaching a detailed CV. Include a detailed CV with your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Water and Sanitation is hiring a Control Environmental Officer Grade A in Mbombela, Mpumalanga. The role involves enforcing water and environmental laws and managing water use authorizations.",
-  "read_first": "You must have a four-year tertiary qualification in Natural Sciences or a relevant field. You need 6 years of experience in environmental and water management. A valid driver’s license is required.",
+  "read_first": "You must have a four-year tertiary qualification in Natural Sciences or a relevant field. You need 6 years of experience in environmental and water management. You must use the new Z83 form and quote reference number 211226/11 when applying.",
   "duties": [
    "Enforce water and environmental laws.",
    "Develop policies and regulations.",
@@ -28,10 +24,9 @@
    "Initiate enforcement actions."
   ],
   "requirements": [
-   "A four-year tertiary qualification (B-Tech degree or relevant) in Natural Sciences or relevant qualification in (1) one of the following fields: Earth Science, Environmental Science or Water Care.",
-   "A valid unexpired driver’s license. 6 years post qualification experience in the environmental and water management field, waste management, industries, urban development and mining.",
+   "A four-year tertiary qualification (B-Tech degree or relevant) in Natural Sciences or relevant qualification in (1) one of the following fields: Earth Science, Environmental Science or Water Care. 6 years post qualification experience in the environmental and water management field, waste management, industries, urban development and mining.",
    "Computer Literacy.",
-   "Clear understanding of the departments role, policies and regulations with respect to water resource management and protection.",
+   "A clear understanding of the departments role, policies and regulations with respect to water resource management and protection.",
    "Knowledge of the National Water Act, 36 of 1998 (NWA), policies and regulations, strategies and relevant environmental legislation.",
    "Understanding the principles of Integrated Water Resource Management and Compliance Monitoring and Enforcement (CME) protocols, Innovative thinking, negotiating and stakeholder engagement skills.",
    "Proven managerial and communication skills.",
@@ -39,13 +34,15 @@
    "A clear understanding of transformation in the Public Service."
   ],
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
   ],
   "about_employer": "The Department of Water and Sanitation is responsible for water and sanitation services management in Mpumalanga.",
   "mistakes": [
+   "Not quoting the reference number 211226/11. Quote the reference number when applying.",
    "Not using the new Z83 form. Use the new Z83 form as specified.",
    "Not attaching a detailed CV. Include a detailed CV with your application."
   ]
- }
+ },
+ "draft": null
 }

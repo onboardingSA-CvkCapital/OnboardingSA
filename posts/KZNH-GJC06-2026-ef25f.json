@@ -1,6 +1,6 @@
 {
  "id": "KZNH-GJC06-2026-ef25f",
- "hash": "6827065e1806bb75",
+ "hash": "515986d4f10d93ed",
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
@@ -8,45 +8,49 @@
  "verified": false,
  "model_error": false,
  "problems": [
-  "HR is not in the advert"
+  "not supported by the advert: Degree/Diploma in Nursing Management will be an advantage.",
+  "not supported by the advert: Proof of computer literacy.",
+  "not supported by the advert: Knowledge of public services policies, act and regulations."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Operational Manager General Stream (Gynae ward) at GJ Crookes Hospital. The role involves managing nursing services and ensuring high-quality care in a maternity and child health setting.",
-  "read_first": "Applicants must have a Grade 12 qualification, a Diploma/ Degree in General Nursing Science and Midwifery, and be registered with SANC as a General Nurse and Midwifery/Accoucheur. They must have at least 7 years of relevant nursing experience after registration.",
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Operational Manager General Stream (Gynae ward) at GJ Crookes Hospital. The role involves managing nursing services and ensuring high-quality care for patients.",
+  "read_first": "Applicants must have a Grade 12 qualification. They must have a Diploma/ Degree in General Nursing Science and Midwifery. They must have at least 7 years of experience in nursing after registration with SANC. They must be registered with SANC as a General Nurse and Midwifery/Accoucheur. They must have proof of current registration with SANC for 2026.",
   "duties": [
-   "Provide efficient nursing management services within legal and professional boundaries.",
-   "Coordinate holistic nursing care according to set standards.",
-   "Perform complex nursing duties requiring interpretation of information.",
-   "Monitor and control human resource needs.",
-   "Supervise staff performance using EPMDS.",
-   "Manage resources effectively and efficiently.",
-   "Participate in policy analysis and implementation.",
-   "Maintain constructive working relationships with stakeholders.",
+   "Provide efficient nursing management service.",
+   "Coordinate holistic nursing care.",
+   "Perform complex nursing duties.",
+   "Monitor human resource needs.",
+   "Supervise staff performance.",
+   "Manage resources effectively.",
+   "Participate in policy development.",
+   "Maintain working relationships.",
    "Ensure a safe working environment.",
-   "Implement MNCWH programs like BANC and VTP."
+   "Implement MNCWH programs."
   ],
   "requirements": [
    "Grade 12 qualification.",
    "Diploma/ Degree in General Nursing Science and Midwifery.",
    "Registration certificate with SANC as a General Nurse and Midwifery/Accoucheur.",
-   "Minimum of 7 years appropriate experience in nursing after registration.",
+   "Minimum of 7 years appropriate experience in nursing after registration with SANC.",
    "Proof of current registration with SANC (2026 receipt).",
-   "Previous and current work experience/certificate of Service endorsed by HR.",
-   "Proof of computer literacy.",
-   "Knowledge of code of conduct, labour relations, conflict management and negotiation skills.",
-   "Skills in planning, organizing, leading and control.",
-   "Ability to interact with diverse stakeholders and health care users.",
+   "Previous and current work experience/certificate of Service endorsed by your Human resource department.",
    "Knowledge of SANC rules and regulations.",
-   "Knowledge of nursing care process and procedures."
+   "Knowledge of nursing care process and procedures.",
+   "Work effectively with people of diverse backgrounds.",
+   "Human resources and financial management skills.",
+   "Basic computer skills.",
+   "Knowledge of Batho Pele principles and patient’s rights charter."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is responsible for healthcare services in the province.",
+  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent position at GJ Crookes Hospital.",
   "mistakes": [
-   "Including advantages as requirements. Remove Degree/Diploma in Nursing Management, Knowledge of public services policies, Knowledge of code of conduct, Skills in planning, organizing, leading and control, Ability to interact with diverse stakeholders, Knowledge of SANC rules and regulations, Knowledge of nursing care process and procedures, Work effectively with diverse people, Human resources and financial management skills, Basic computer skills, Knowledge of Batho Pele principles and patient’s rights charter, Flexibility and ability to work independently and under pressure. Only include what the advert says is required."
+   "Mentioning a Degree/Diploma in Nursing Management. Do not include this as it is an advantage, not a requirement.",
+   "Mentioning proof of computer literacy. Do not include this as it is not stated in the advert.",
+   "Mentioning knowledge of public services policies, act and regulations. Do not include this as it is not stated in the advert."
   ]
  }
 }

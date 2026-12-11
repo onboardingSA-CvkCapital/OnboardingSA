@@ -3,14 +3,17 @@
  "hash": "a81b4d760129363d",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Education (Limpopo) is hiring two Administrative Officers for Assets Management Services in Finance. The role involves managing and tracking assets across different districts.",
-  "read_first": "Applicants must have at least a Matric and NQF level 6 qualification in relevant fields. They must have at least 02 years’ experience in Assets Management Services or a related field.",
+ "problems": [
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Education (Limpopo) is hiring an Administrative Officer: Assets Management Services. The job is in Limpopo and involves managing assets and ensuring compliance with policies.",
+  "read_first": "Applicants must have Matric/Grade 12 and NQF level 6 in Public Administration, Supply Chain Management, Asset Management, Logistics, Financial Management or any relevant qualification. They must have at least 02 years’ experience in Assets Management Services or related field.",
   "duties": [
    "Maintain asset register.",
    "Track asset movement and location.",
@@ -22,14 +25,15 @@
    "Coordinate asset disposal or write-off."
   ],
   "requirements": [
-   "Matric/Grade 12 plus NQF level 6 as recognized by SAQA in Public Administration, Supply Chain Management, Asset Management, Logistics, Financial Management or any relevant qualification.",
+   "Matric/Grade 12.",
+   "NQF level 6 as recognized by SAQA in Public Administration, Supply Chain Management, Asset Management, Logistics, Financial Management or any relevant qualification.",
    "At least 02 years’ experience in Assets Management Services or related field.",
-   "A valid driver’s license with the exception of people with disabilities.",
-   "Knowledge and Skill in Asset Management principles and practices.",
-   "Record-keeping and data management.",
-   "Audit and compliance procedures.",
-   "Maintenance and repair coordination.",
-   "Report writing and communication.",
+   "Valid driver’s license with the exception of people with disabilities.",
+   "Knowledge of Asset Management principles and practices.",
+   "Record-keeping and data management skills.",
+   "Audit and compliance procedures knowledge.",
+   "Maintenance and repair coordination skills.",
+   "Report writing and communication skills.",
    "Analytical and problem-solving skills.",
    "Attention to details and organizational skills."
   ],
@@ -37,10 +41,9 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Education (Limpopo) is hiring for Finance roles in Assets Management Services.",
+  "about_employer": "The Department of Education (Limpopo) is hiring for Finance roles in the province of Limpopo.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as specified. Sending applications after the closing date. Submit applications before 22 January 2027."
+   "Not using the new Z83 form. Use the new Z83 form as specified."
   ]
- },
- "draft": null
+ }
 }

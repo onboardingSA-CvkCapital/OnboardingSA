@@ -4,16 +4,13 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number QADI/PN/01/2026. Quote the reference number when applying. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse Grade 1/2/3 General with. The post is based in QADI CLINIC and is permanent.",
-  "read_first": "Applicants must have a Senior Certificate/National Senior Certificate/Matric. Grade 2 requires TEN years experience. Grade 3 requires TWENTY years experience. Must be registered with SANC. Must use the new Z83 form and attach a detailed CV.",
+  "read_first": "You must have a Senior Certificate/National Senior Certificate/Matric. You must have a Degree/Diploma in General Nursing Science and Midwifery. You must be registered with the South African Nursing Council (SANC) as General Nurse and midwifery. You must quote the reference number QADI/PN/01/2026 when applying. You must use the new Z83 form. You must attach a detailed CV.",
   "duties": [
    "Implement standards for Quality Nursing Care.",
    "Practice Nursing and Health care according to laws and regulations.",
@@ -21,10 +18,10 @@
    "Perform clinical nursing practice according to scope of practice.",
    "Participate in Quality Improvement programmes, Infection Prevention and Control and Occupational health and safety.",
    "Provide direction and supervision for Nursing Care Plans.",
-   "Uphold Batho Pele Principles and patient rights charter.",
-   "Provide a safe, therapeutic environment as per Nursing Act.",
-   "Maintain accurate patient records and statistical information.",
-   "Maintain a constructive working relationship with nursing and other stakeholders."
+   "Uphold Batho Pele Principles and patient rights.",
+   "Provide a safe, therapeutic environment.",
+   "Maintain accurate patient records.",
+   "Ensure accurate statistical information for data management."
   ],
   "requirements": [
    "Senior Certificate/National Senior Certificate/Matric.",
@@ -46,7 +43,8 @@
   ],
   "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post in QADI CLINIC.",
   "mistakes": [
-   "Not quoting the reference number QADI/PN/01/2026. Quote the reference number when applying. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
+   "Not quoting the reference number QADI/PN/01/2026. Quote it when applying. Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV."
   ]
- }
+ },
+ "draft": null
 }

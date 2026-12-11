@@ -1,29 +1,48 @@
 {
  "id": "KZNH-GJC08-2026-91fa6",
- "hash": "25873f2c1a4f13cd",
+ "hash": "006da2fb0085e789",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Operational Manager General Stream (Female Medical Ward) at GJ Crookers Hospital. The role involves managing staff, patient care and hospital operations.",
-  "read_first": "Applicants must have a Grade 12 qualification and a Diploma or Degree in General Nursing Science and Midwifery. They must have at least 7 years of nursing experience and be registered with SANC. They must also have proof of current SANC registration for 2026.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Mentioning a Degree/Diploma in Nursing Management as an advantage. The advert does not state this is required."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Operational Manager General Stream (Female Medical Ward) at GJ Crookers Hospital. The role involves managing staff, patient care and hospital operations.",
+  "read_first": "Applicants must have a Grade 12 qualification and at least 7 years of nursing experience. They must be registered with SANC and have proof of current registration. Applications must include a Z83 form and detailed CV.",
   "duties": [
-   "Ensure staff are supervised and patients are cared for. Supervise service delivery and develop systems for patient care. Maintain good relationships with nursing and stakeholders. Plan and monitor objectives for the institution. Promote patient care and adhere to Batho Pele principles. Implement hospital norms and standards. Manage data and submit it on time. Resolve conflicts and manage absenteeism. Follow IPC practices. Manage resources effectively. Monitor staff performance and create training programs. Attend meetings and workshops. Report PSI and do QIP to prevent issues. Reduce complaints and manage them. Update e-Health system daily. Deputise Assistant Manager Nursing when absent. Work after hours, weekends and public holidays as needed. Coordinate services. Maintain ethics and professionalism. Complete nursing documentation and clinical audits. Manage records as per hospital policies."
+   "Ensure staff are supervised and patients receive proper care",
+   "Develop systems for effective patient care",
+   "Maintain good relationships with nursing staff and stakeholders",
+   "Plan and monitor the implementation of hospital objectives",
+   "Promote patient care and adherence to Batho Pele principles",
+   "Lead the implementation of hospital standards",
+   "Manage data and ensure timely submission",
+   "Resolve conflicts and manage absenteeism",
+   "Ensure adherence to infection control practices",
+   "Manage resources for efficient service delivery"
   ],
   "requirements": [
-   "Grade 12 qualification. Diploma/ Degree in General Nursing Science and Midwifery. Registration certificate with SANC as a General Nurse and Midwifery/ Accoucheur. Minimum of 7 years appropriate experience in nursing after registration with SANC. Proof of current registration with SANC (2026 receipt). Previous and current work experience /certificate of Service endorsed by your Human resource department. Degree/Diploma in Nursing Management will be an advantage. Proof of computer literacy. Knowledge of public services Policies, Act and Regulations. Knowledge of Code of Conduct, Labour Relations, conflict management and negotiation skills. Skills in planning, organizing, leading and control. Ability to interact with diverse stakeholders and health care users. Good verbal, written communication and report writing skills. Facilitation and co-ordinations skills. Ability to work with the team. Knowledge of SANC rules and regulations. Knowledge of nursing care process and procedures. Work effectively, co-operatively, amicable at supervisory level with people of diverse intellectual, cultural and racial differences. Human resources and financial management skills."
+   "Grade 12 qualification",
+   "Diploma/ Degree in General Nursing Science and Midwifery",
+   "Registration certificate with SANC as a General Nurse and Midwifery/ Accoucheur",
+   "Minimum of 7 years appropriate/ recognizable experience in nursing after registration as a Professional Nurse with SANC in general nursing and Midwifery",
+   "Proof of current registration with SANC (2026 receipt)",
+   "Previous and current work experience /certificate of Service endorsed by your Human resource department",
+   "Proof of computer literacy"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post at GJ Crookers Hospital.",
+  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent position at GJ Crookers Hospital.",
   "mistakes": [
-   "Not including the reference number GJC08/2026. Include it in your application.",
-   "Not attaching a detailed CV. Make sure to include a detailed CV with your application.",
-   "Not quoting the closing date. Mention the closing date in your application."
+   "Not including the reference number GJC08/2026. Always include the reference number when applying.",
+   "Mentioning a Degree/Diploma in Nursing Management as an advantage. The advert does not state this is required."
   ]
  },
  "verified": true

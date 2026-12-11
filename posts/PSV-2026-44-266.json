@@ -3,29 +3,33 @@
  "hash": "002d30fff3c522da",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation is hiring an Administration Clerk Production. The post is based in Jericho Dam (Usutu River). The role involves providing administrative support for electrical maintenance activities.",
-  "read_first": "Candidates must have a Senior/Grade 12 certificate or relevant qualification. Preference will be given to those from the geographical area.",
+ "problems": [
+  "not supported by the advert: One (1) to (3) 3 years’ relevant administration experience.",
+  "not supported by the advert: The disclosure of a valid unexpired driver’s license."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is hiring an Administration Clerk Production. The post is based in Jericho Dam (Usutu River). The role involves providing administrative support for electrical maintenance tasks.",
+  "read_first": "Applicants must have a Senior/Grade 12 certificate or relevant qualification. One to three years of relevant administration experience is an added advantage.",
   "duties": [
    "Provide technical administrative support for electrical maintenance.",
    "Coordinate meetings and distribute documents.",
-   "Assist with technical reports.",
-   "Compile and track maintenance plans.",
+   "Assist with typing and compiling technical reports.",
+   "Help with Electrical Maintenance Plans.",
    "Arrange travel and accommodation documents.",
    "Create purchase requisitions and work orders on SAP.",
    "Complete procurement documentation.",
-   "Prepare and update files.",
+   "Prepare, update and archive files.",
    "Perform other tasks related to electrical maintenance.",
    "Update job card information system and upload documents."
   ],
   "requirements": [
    "A Senior/Grade 12 certificate or relevant qualification.",
-   "One (1) to (3) 3 years’ relevant administration experience is an added advantage.",
+   "One (1) to (3) 3 years’ relevant administration experience.",
    "Knowledge of general clerical support services.",
    "Knowledge of office administration and technical data capturing.",
    "Knowledge of PFMA, Treasury Regulations, and relevant public service administration.",
@@ -33,7 +37,7 @@
    "Sound knowledge of word processing and spreadsheet application.",
    "Good interpersonal and organizing skills, and communication skills both verbal and written.",
    "Strong sense of responsibility and ability to work independently and in a team.",
-   "Disclosure of a valid unexpired driver’s license is an added advantage.",
+   "The disclosure of a valid unexpired driver’s license.",
    "Accountability and ethical conduct."
   ],
   "documents": [
@@ -42,7 +46,7 @@
   ],
   "about_employer": "The Department of Water and Sanitation is responsible for water resource infrastructure operations and maintenance.",
   "mistakes": [
-   "Not using the correct reference number. Always include 211226/31 in your application. Submitting an incomplete application. Ensure you include the Z83 form and detailed CV."
+   "Mentioning experience as a requirement. Only state qualifications and skills as required. Including a driver’s license as a requirement. Only state it as an added advantage."
   ]
  },
  "draft": null

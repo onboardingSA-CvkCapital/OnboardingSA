@@ -6,43 +6,42 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Not mentioning banking or finance experience. Include this in your application.",
-  "not supported by the advert: Not providing a criminal and credit record. Ensure you have a clear criminal and credit record."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
   "intro": "Capitec is hiring a Consultant: Quality Assurance and Insights in Johannesburg, Gauteng. The role involves ensuring products and services meet quality standards, identifying areas for improvement, enabling changes with stakeholders, and monitoring the effectiveness of these efforts.",
-  "read_first": "Applicants must have at least 3-5 years of experience in a client service or business support environment, preferably in banking or finance. A clear criminal and credit record is required.",
+  "read_first": "Applicants must have a Grade 12 National Certificate / Vocational. They must have 3-5 years experience in a client service or business support environment, preferably in banking or finance.",
   "duties": [
-   "Ensure products and services meet quality standards.",
-   "Identify areas for improvement.",
-   "Enable necessary changes with stakeholders.",
-   "Monitor the effectiveness of efforts.",
-   "Add value to the process and outcome.",
-   "Use Amazon connect, Sales Force and Speech analytics.",
-   "Collaborate across multiple and diverse teams.",
-   "Manage projects and changes."
+   "Ensure products and services meet quality standards"
   ],
+  "Identify areas for improvement in processes and outcomes”, ": "Enable necessary changes with stakeholders",
+  "Monitor the effectiveness of quality improvements over time”, ": "Collaborate across multiple and diverse teams",
+  "Manage projects and implement changes effectively”, ": "Analyze data to support decision-making",
+  "Interpret results to drive improvements”, ": "Understand and apply quality management systems and tools",
+  "Apply change management methods and practices”": "",
   "requirements": [
-   "Have at least 3-5 years of experience in a client service, business support environment with responsibility for quality assurance, preferably in banking or finance.",
-   "Experience of collaboration across multiple and diverse teams.",
-   "Project and change management experience.",
-   "Have Grade 12 National Certificate / Vocational.",
-   "Have Bachelor's Degree in Business Engineering or Business Administration.",
-   "Have a relevant tertiary qualification in Quality Management.",
-   "Have deep and broad knowledge of the business area and specific domain, function or department.",
-   "Know quality management systems, tools and methodologies.",
-   "Know data analysis and interpretation.",
-   "Know fundamentals of behaviour change.",
-   "Know change management methods, practices and tools.",
-   "Know understanding of requirements, specifications and technical design."
+   "Experience in a client service or business support environment with responsibility for quality assurance"
   ],
-  "documents": [],
-  "about_employer": "Capitec is hiring for a Consultant role in Johannesburg, Gauteng. The role focuses on quality assurance and insights.",
+  "3-5 years experience in banking or finance preferred”, ": "Collaboration experience across multiple and diverse teams",
+  "Project and change management experience required”, ": "Grade 12 National Certificate / Vocational",
+  "Bachelor's Degree in Business Engineering or Business Administration preferred”, ": "A relevant tertiary qualification in Quality Management",
+  "Deep knowledge of the business area and specific domain, function or department”, ": "Knowledge of quality management systems, tools and methodologies",
+  "Data analysis and interpretation skills required”, ": "Understanding of behaviour change fundamentals",
+  "Change management methods, practices and tools knowledge required”, ": "Understanding of requirements, specifications and technical design",
+  "Project management methodology knowledge required”, ": "Understanding of SDLC, testing tools, programming languages preferred”",
+  "documents": [
+   "CV",
+   "Certified copies of documents",
+   "Z83 form"
+  ],
+  "about_employer": "Capitec is a financial services provider based in Johannesburg, Gauteng.",
   "mistakes": [
-   "Not mentioning banking or finance experience. Include this in your application. Not providing a criminal and credit record. Ensure you have a clear criminal and credit record."
-  ]
+   "Not including Grade 12 National Certificate / Vocational. Add it to your application.",
+   "Not mentioning experience in banking or finance. Highlight this in your application."
+  ],
+  "Not mentioning experience in banking or finance. Highlight this in your application.": ""
  }
 }

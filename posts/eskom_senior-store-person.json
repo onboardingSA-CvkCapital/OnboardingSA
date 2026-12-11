@@ -3,36 +3,34 @@
  "hash": "6f69151879d56de5",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Eskom is looking for a Senior Store Person. The role is based in Atlantis, Western Cape. The job involves providing effective warehouse services.",
-  "read_first": "Applicants must have a Grade 12 at NQF Level 4 with 120 Credits. They need at least 2 years of experience in stores and stock management.",
+ "problems": [
+  "not supported by the advert: Including behavioural competencies like Accountable, Proactive, and Integrity. Only include qualifications and experience stated in the advert. Mentioning skills not listed, such as Computer Literacy including SAP. Only include skills the advert specifically names."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Eskom is hiring a Senior Store Person in Atlantis, Western Cape. The role involves providing effective warehouse services at the Ankerlig Power Station.",
+  "read_first": "Applicants must have a NCV4/NSC3/Grade 12 at NQF Level 4 with 120 Credits. They need 2 years of stores and stock management experience.",
   "duties": [
-   "Perform warehouse activities",
-   "Receiving function",
-   "Storage function",
-   "Issuing function",
-   "Conduct preservation activities",
-   "Operate materials handling equipment",
-   "Adhere to OHS act and health and safety regulations",
-   "Perform administrative activities",
-   "Operate the materials handling equipment as and when required",
-   "Apply principles of inventory management"
+   "Perform warehouse activities.",
+   "Receiving function.",
+   "Storage function.",
+   "Issuing function.",
+   "Conduct preservation activities.",
+   "Operate materials handling equipment as and when required.",
+   "Adhere to the OHS act and health and safety regulations.",
+   "Perform administrative activities."
   ],
   "requirements": [
-   "Grade 12 at NQF Level 4 with 120 Credits",
-   "2 Years of Stores and Stock management related experience"
+   "Qualification(s): NCV4/NSC3/Grade 12 at NQF Level 4 with 120 Credits. Related Minimum Experience: 2 Years of Stores and Stock management related experience."
   ],
   "documents": [],
-  "about_employer": "Eskom is a major electricity provider in South Africa.",
+  "about_employer": "Eskom is the employer. The position is in the Generation Business Unit, Peaking Operating Unit.",
   "mistakes": [
-   "Not including the NQF Level 4 and 120 Credits in the application. Mention your qualification clearly.",
-   "Failing to show 2 years of relevant experience. Highlight your work history in stores and stock management."
+   "Including behavioural competencies like Accountable, Proactive, and Integrity. Only include qualifications and experience stated in the advert. Mentioning skills not listed, such as Computer Literacy including SAP. Only include skills the advert specifically names."
   ]
- },
- "draft": null
+ }
 }

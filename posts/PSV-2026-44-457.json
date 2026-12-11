@@ -3,17 +3,14 @@
  "hash": "ce8448f720f549cb",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the reference number. Quote the reference number LDARD 98/12/2026 or LDARD 99/12/2026."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring two Driver/Messenger posts. The posts are based in Sekhukhune District and Madzivhandila College.",
-  "read_first": "Applicants must have a Grade 10 or equivalent qualification. They must have 7-12 months of relevant experience. They must have a valid driver’s license and a PDP.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring two Driver/Messenger posts. The posts are based in Sekhukhune District and Madzivhandila College. The job involves driving and delivering documents.",
+  "read_first": "Applicants must have a Grade 10 or equivalent qualification. They must have 7-12 months of relevant experience. A valid driver’s license and a PDP are required.",
   "duties": [
    "Drive light and medium motor vehicles. Facilitate maintenance on the allocated vehicle. Render a general support function. Collect and deliver documents."
   ],
@@ -31,12 +28,13 @@
    "Communication skills."
   ],
   "documents": [
-   "new Z83 form",
+   "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Limpopo province.",
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is a government department responsible for agriculture and rural development in the province.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the reference number. Quote the reference number LDARD 98/12/2026 or LDARD 99/12/2026."
+   "Not quoting the reference number. Quote LDARD 98/12/2026 or LDARD 99/12/2026. Applying after the closing date. Apply before 21 December 2026 at 16:00 (walk-in) and 00:00 (online)."
   ]
- }
+ },
+ "draft": null
 }

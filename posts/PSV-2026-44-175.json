@@ -3,35 +3,31 @@
  "hash": "a3524dd0fbecac9a",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning a valid driver’s license as required. The advert says it is an added advantage.",
-  "not supported by the advert: Sending an application without the Z83 form. The advert says to use the new Z83 form.",
-  "not supported by the advert: Applying without meeting the minimum qualification. The advert requires a grade ten (10)/ABET level three (3) or equivalent qualification."
- ],
- "post": null,
- "draft": {
-  "intro": "The Office of the Chief Justice is hiring a Security Officer in KwaZulu-Natal Division of the High Court Durban. The role involves managing access control and ensuring the safety of the building and premises.",
-  "read_first": "Applicants must have a grade ten (10)/ABET level three (3) or equivalent qualification. They must have at least 1 year experience in security industry.",
+ "problems": [],
+ "post": {
+  "intro": "The Office of the Chief Justice is hiring a Security Officer in Durban, KwaZulu-Natal. The role involves managing access control and ensuring the safety of the High Court premises.",
+  "read_first": "Applicants must have a grade ten (10)/ABET level three (3) or equivalent qualification. At least 1 year experience in security is required. A valid driver’s license is an added advantage.",
   "duties": [
-   "Check visitors have appointments or the service they require.",
-   "Contact relevant employees to confirm appointments or refer visitors.",
-   "Complete admission control register and issue documents.",
-   "Use walk-through metal detector.",
-   "Prevent unauthorised persons and dangerous objects from entering.",
-   "Report security breaches to supervisor.",
-   "Ensure equipment, documents, and stores do not leave premises unauthorised.",
-   "Monitor movement of equipment, stores, and documents.",
-   "Inspect vehicles entering and leaving.",
-   "Handle documents according to classification."
+   "Check visitors have appointments or the correct service.",
+   "Contact staff to confirm appointments or direct visitors.",
+   "Complete admission control registers.",
+   "Issue admission documents as needed.",
+   "Use metal detectors for access control.",
+   "Prevent unauthorised people and dangerous objects from entering.",
+   "Report security breaches to the supervisor.",
+   "Ensure equipment, documents, and stores do not leave unauthorised.",
+   "Monitor and record all incidents.",
+   "Operate security equipment in the control room."
   ],
   "requirements": [
    "A grade ten (10)/ABET level three (3) or equivalent qualification as recognized by SAQA.",
    "Basic Security Officer’s course, at least Grade C with a valid PSIRA certificate.",
    "At least 1 year experience in security industry is required.",
+   "A valid driver’s license will serve as an added advantage.",
    "Knowledge of the Access to Public Premises and Vehicle Act and other security-related legislation.",
    "Access control procedures.",
    "Control and movement of equipment and stores.",
@@ -46,7 +42,8 @@
   ],
   "about_employer": "The Office of the Chief Justice is part of the judiciary in South Africa.",
   "mistakes": [
-   "Mentioning a valid driver’s license as required. The advert says it is an added advantage. Sending an application without the Z83 form. The advert says to use the new Z83 form. Applying without meeting the minimum qualification. The advert requires a grade ten (10)/ABET level three (3) or equivalent qualification."
+   "Claiming to live in KwaZulu-Natal when you don’t. Do not mention where you live. Sending a CV without the reference number. Add 2026/199/OCJ to your email subject or message."
   ]
- }
+ },
+ "draft": null
 }

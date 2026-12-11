@@ -3,27 +3,46 @@
  "hash": "4d60ab110f852db6",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Deputy Director: Financial Management Services. The post is based in Mopani District and involves managing financial services for the district.",
-  "read_first": "Applicants must have Grade 12 and an undergraduate qualification in Financial Management or equivalent. They must have 3-5 years’ experience in financial management. A valid driver’s license is required unless the applicant has a disability.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not quoting the reference number LDARD 6/12/2026. Quote the reference number on the application. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV. Not specifying the correct address for the district. Apply to the correct address for your district."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Deputy Director: Financial Management Services in Mopani District. The role involves managing financial services and ensuring effective financial management in the district.",
+  "read_first": "Applicants must have a Grade 12 and an undergraduate qualification in Financial Management, Supply Chain Management or equivalent. They must have 3-5 years’ experience in financial management at a junior management level. A valid driver’s license is required, except for people with disabilities.",
   "duties": [
-   "Provide financial management services. Manage financial planning and budgeting. Manage financial revenue and expenditure. Manage supply chain operations. Manage asset and inventory. Use resources according to directives and legislation."
+   "Provide financial management services in the district.",
+   "Manage financial planning, budgeting, and reporting.",
+   "Manage financial revenue, expenditure, and accounting.",
+   "Manage supply chain management.",
+   "Manage assets and inventory.",
+   "Use resources according to directives and legislation."
   ],
   "requirements": [
-   "Grade 12. Undergraduate qualification in Financial Management, Supply Chain Management or equivalent as recognized by SAQA. NQF level 6. 3-5 years’ experience in financial management at junior management level. Valid driver’s license. Knowledge of Public Service Act, Public Service Regulations, Labour Relations Act, Public Finance Management Act, Financial systems: PERSAL, BAS, CSD and LOGIS. Experience with legislation impacting financial management. Proven experience in financial planning, budgeting, reporting, revenue, expenditure management, accounting, supply chain management and assets management. Thorough understanding of policy analysis and development. People Management. Financial Management. Problem Solving. Planning & organizing. Time Management. Policy analysis and development. Good Communication skills. Group dynamics. Diversity management. Facilitation skills. Co-ordination skills. Leadership skills. Responsiveness. Proactiveness. Professionalism. Accuracy. Flexibility. Independent. Co-operative. Team player. Supportive. Willing to work under changing and difficult circumstances."
+   "Grade 12 plus an appropriate undergraduate (NQF level 6) qualification in Financial Management, Supply Chain Management or equivalent qualification as recognized by SAQA.",
+   "At least 3-5 years’ experience Financial Management at junior management position.",
+   "A valid driver’s license (with the exception of people with disabilities).",
+   "Sound and in-depth knowledge of relevant prescripts and understanding of the legislative framework governing the Public Service i.e Public Service Act, Public Service Regulations, Labour Relations Act, Public Finance Management Act, Financial systems: PERSAL, BAS, CSD and LOGIS.",
+   "Experience of and insight into legislation which impacts on financial management.",
+   "Proven extensive experience in financial planning, budgeting, reporting, revenue, expenditure management, accounting, supply chain management and assets management.",
+   "Thorough understanding of policy analysis and development.",
+   "People Management.",
+   "Financial Management.",
+   "Problem Solving.",
+   "Planning & organizing.",
+   "Time Management."
   ],
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Mopani District. It is a permanent post paying R932,292 a year.",
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Mopani District and offers a permanent position paying R932,292 a year.",
   "mistakes": [
-   "Not quoting the reference number LDARD 6/12/2026. Quote the reference number on the application.",
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-   "Not specifying the correct address for the district. Apply to the correct address for your district."
+   "Not quoting the reference number LDARD 6/12/2026. Quote the reference number on the application. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV. Not specifying the correct address for the district. Apply to the correct address for your district."
   ]
  }
 }

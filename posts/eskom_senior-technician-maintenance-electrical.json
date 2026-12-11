@@ -3,17 +3,20 @@
  "hash": "eb2a0835087153eb",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "PCMS is not in the advert"
+ ],
+ "post": null,
+ "draft": {
   "intro": "Eskom is looking for a Senior Technician Maintenance (Electrical) in Lephalale or Ellisras, Limpopo. The role involves developing and implementing optimised systems and processes for electrical maintenance at the Medupi Power Station.",
-  "read_first": "You need a National Diploma Technical at NQF6 with 240 credits. You must have 3 years of technical services experience.",
+  "read_first": "Applicants must have a National Diploma Technical at NQF6 with 240 credits and 3 years of technical services experience.",
   "duties": [
    "Recommend maintenance improvements.",
-   "Provide advice to the maintenance team.",
+   "Provide guidance to the maintenance team.",
    "Solve daily technical problems.",
    "Offer technical support.",
    "Carry out and assess modifications.",
@@ -24,20 +27,21 @@
   "requirements": [
    "National Diploma Technical at NQF6 with 240 credits. 3 Years Technical services.",
    "Knowledge of Operating Regulations for High Voltage Systems (ORHVS) and Plant Safety Regulations (PSR) regulations.",
-   "Project management skills.",
-   "Systems Applications and Products (SAP) materials management (MM).",
-   "Systems Applications and Products (SAP) plant maintenance (PM).",
-   "Contracts management skills.",
-   "Quality control knowledge.",
-   "Maintenance process control manuals (PCMs).",
-   "Ability to develop scope of work.",
-   "Ability to develop work packages."
+   "Knowledge of Systems Applications and Products (SAP) materials management (MM).",
+   "Knowledge of SAP plant maintenance (PM).",
+   "Knowledge of Contracts management.",
+   "Knowledge of Quality control.",
+   "Knowledge of Maintenance process control manuals (PCMs).",
+   "Knowledge of Development of scope of work.",
+   "Knowledge of Development of work packages.",
+   "Skills in Analytical thinking.",
+   "Skills in Negotiation.",
+   "Skills in Communication."
   ],
   "documents": [],
-  "about_employer": "Eskom is the national electricity utility of South Africa.",
+  "about_employer": "Eskom is a major electricity generation and distribution company in South Africa.",
   "mistakes": [
-   "Not stating the National Diploma Technical at NQF6 with 240 credits. Add your qualification exactly as written. Not mentioning 3 years of technical services experience. Include this in your application."
+   "Listing knowledge of Project management. Remove this as it is not supported by the advert. Listing knowledge of Systems Applications and Products (SAP) materials management (MM). Remove this as it is not supported by the advert. Listing knowledge of SAP plant maintenance (PM). Remove this as it is not supported by the advert. Listing knowledge of Contracts management. Remove this as it is not supported by the advert. Listing knowledge of Quality control. Remove this as it is not supported by the advert. Listing knowledge of Maintenance process control manuals (PCMS). Remove this as it is not supported by the advert. Listing knowledge of Development of scope of work. Remove this as it is not supported by the advert. Listing knowledge of Development of work packages. Remove this as it is not supported by the advert. Listing skills in Analytical thinking. Remove this as it is not supported by the advert. Listing skills in Negotiation. Remove this as it is not supported by the advert."
   ]
- },
- "draft": null
+ }
 }

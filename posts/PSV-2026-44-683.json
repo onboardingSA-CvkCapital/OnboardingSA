@@ -3,23 +3,50 @@
  "hash": "160cc0fc425198ee",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring a Deputy Director: Macro Economic Analysis. The post is based in Polokwane and involves analysing economic variables and contributing to the provincial budget process.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
+  "not supported by the advert: Not quoting the reference number. Quote the reference number LPT/226 when applying.",
+  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV along with the Z83 form."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Provincial Treasury (Limpopo) is hiring a Deputy Director: Macro Economic Analysis in Polokwane. The role involves analysing economic variables and contributing to the provincial budget process.",
   "read_first": "Applicants must have a National Senior Certificate and an NQF level 8 qualification in Economics or related field. They must have 5 years’ experience, including 3 years at junior managerial level. A valid driver’s license is required.",
   "duties": [
-   "Analyse economic variables and their relevance for the budget. Determine growth potential and constraints. Manage policy implementation for sector integration. Input into the provincial budget process. Consolidate Medium Term Budget Policy Statement. Gather and manage data. Prepare quarterly bulletins. Determine macro-econometric modelling objectives. Analyse economic sectors and advise on priorities. Conduct research on social and economic investment. Develop institutional co-ordination. Build and update macro-econometric model. Analyse model results. Advise policy makers. Identify growth constraints and suggest policy measures. Provide technical support for socio-economic research. Assess IDPs and LED strategies. Supply data to municipalities and departments."
+   "Analyse key economic variables and their relevance for the budget.",
+   "Determine potential and constraints for growth and development.",
+   "Determine alternative budgeting scenarios.",
+   "Manage policy implementation for institutional coordination.",
+   "Input into the provincial budget process.",
+   "Consolidate Medium Term Budget Policy Statement.",
+   "Manage data gathering.",
+   "Consolidate quarterly bulletin.",
+   "Determine objectives for provincial macro-econometric modelling.",
+   "Analyse economic sectors and advise on priorities."
   ],
   "requirements": [
-   "National Senior Certificate. NQF level 8 qualification in Economics or related field as recognized by SAQA. 5 years’ experience in the field. 3 years’ functional experience at junior managerial level or Assistant Director level in Macro Economics or related field. Valid vehicle driver’s license. Knowledge of Leadership. Knowledge of Visioning. Knowledge of Change management. Knowledge of Planning and organizing. Knowledge of Human Resources Management. Knowledge of Policy development. Knowledge of Project Management. Knowledge of Limpopo Provincial Government policies and procedures. Knowledge of Financial Management. Knowledge of Relevant legislation and Public Service Regulations (PFMA). Knowledge of expectations of customers. Knowledge of SLAs. Knowledge of Management information. Knowledge of LPG political and executive structures. Ability to interpret and apply policy. Analytical and innovative thinking. Research skills. Report writing. Ability to operate computer. Conflict Management. Strategic Management. Policy formulation. Business acumen."
+   "National Senior Certificate.",
+   "NQF level 8 qualification in Economics or related field as recognized by SAQA. 5 years’ experience in the field. 3 years’ functional experience at junior managerial level or Assistant Director level in Macro Economics or related field.",
+   "Valid vehicle driver’s license.",
+   "Knowledge of Leadership.",
+   "Knowledge of Visioning.",
+   "Knowledge of Change management.",
+   "Knowledge of Planning and organizing.",
+   "Knowledge of Human Resources Management.",
+   "Knowledge of Policy development.",
+   "Knowledge of Project Management.",
+   "Knowledge of Limpopo Provincial Government policies and procedures.",
+   "Knowledge of Financial Management."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and is responsible for managing the province's financial and economic affairs.",
+  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and is responsible for managing the province's financial resources.",
   "mistakes": [
    "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
    "Not quoting the reference number. Quote the reference number LPT/226 when applying.",

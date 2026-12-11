@@ -1,0 +1,36 @@
+{
+ "id": "eskom_manager-planning-scheduling",
+ "hash": "e89119478d6fd44f",
+ "model": "qwen3:8b",
+ "written": "2026-12-11",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "the number 83 is not in the advert",
+  "CV is not in the advert",
+  "Z83 is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Eskom is looking for a Manager Planning & Scheduling in Sunninghill, Gauteng. The role involves managing project planning and scheduling to ensure projects are completed on time and within budget.",
+  "read_first": "Applicants must have a B Degree/B Tech/Advanced Diploma in Built Environment/Commerce/Human Sciences at NQF7 with 360 credits. They must have 5 years of experience in planning and scheduling, construction management, or project management in the built environment.",
+  "duties": [
+   "Manage and oversee project planning and scheduling outputs.",
+   "Manage team performance and skills development.",
+   "Lead and report on planning and scheduling data analysis.",
+   "Manage key stakeholder relationships.",
+   "Manage compliance with SHERQ requirements."
+  ],
+  "requirements": [
+   "Qualification: B Degree/B Tech/Advanced Diploma in Built Environment/Commerce/Human Sciences at NQF7 with 360 credits.",
+   "Minimum Experience: 5 Years of planning and scheduling/construction management/project management in the built environment."
+  ],
+  "documents": [],
+  "about_employer": "Eskom is looking for someone to work in the Renewables Technology & Development Business Unit under the Project Controls department.",
+  "mistakes": [
+   "Mentioning the number 83. Do not include numbers not in the advert. Referencing a CV. The advert does not mention a CV. Referencing Z83. The advert does not mention Z83."
+  ]
+ }
+}

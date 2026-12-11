@@ -6,14 +6,14 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Including pay details. The advert does not mention pay. Remove it."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Operational Manager Nursing (Primary Health Care) at NGWELEZANA TERTIARY HOSPITAL. The role involves managing nursing operations and ensuring quality health care services.",
-  "read_first": "Applicants must have a Senior Certificate / Grade 12. They must have a Diploma / Degree in General nursing and be registered with SANC as a Professional Nurse. They must have at least 9 years of experience in nursing after registration, with at least 5 years after obtaining a one-year post-basic qualification.",
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Operational Manager Nursing (Primary Health Care) at NGWELEZANA TERTIARY HOSPITAL. The role involves managing nursing services and ensuring quality care in primary health care.",
+  "read_first": "Applicants must have a Senior Certificate / Grade 12. They need a Diploma / Degree in General nursing with SANC registration. They must have at least 9 years of nursing experience, with 5 years after a one-year post-basic qualification. They must live in KwaZulu-Natal.",
   "duties": [
    "Work with internal and external stakeholders."
   ],

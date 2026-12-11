@@ -6,15 +6,14 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Mentioning experience in managing human and financial resources. The advert does not mention this. Do not include it.",
-  "not supported by the advert: Mentioning experience in managing operational plans and performance management. The advert does not mention this. Do not include it."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Trade, Industry and Competition is hiring for a Deputy Director: Multilaterals post in Pretoria. The role involves developing and reviewing multilateral relations strategy and policy for South Africa’s engagement in international trade and investment issues.",
-  "read_first": "Applicants must have a qualification at NQF level 7 in Economics/International Trade Law or relevant qualification. They must have 3-5 years’ managerial experience in Trade Policy/International Trade in the public or private sector.",
+  "intro": "The Department of Trade, Industry and Competition is looking for a Deputy Director: Multilaterals in Pretoria. The role involves developing and reviewing South Africa’s strategy for engaging with multilateral organisations.",
+  "read_first": "Applicants must have a qualification at NQF level 7 in Economics/International Trade Law or similar. They need 3-5 years’ managerial experience in Trade Policy or International Trade. Preference is given to Coloured females, Coloured males, Indian males, White males and persons with disabilities.",
   "duties": [
    "Conduct research and contribute to multilateral relations policy and strategy development."
   ],

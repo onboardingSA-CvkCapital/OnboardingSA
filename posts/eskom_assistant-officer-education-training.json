@@ -3,17 +3,14 @@
  "hash": "f959cb3fccdb24d0",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the NQF6 level in the qualification. Mention the NQF6 level in the qualification description. Not stating the exact number of credits. Include the exact number of credits in the qualification description."
- ],
- "post": null,
- "draft": {
-  "intro": "Eskom is hiring an Assistant Officer Education & Training in Mpumalanga. The role involves providing technical and non-technical training to ensure employees are competent and meet business needs.",
-  "read_first": "Applicants must have a National Diploma at NQF6 with 240 credits in either a technical field or human resource management. They must have 2 years’ experience in training, coaching, and mentoring.",
+ "problems": [],
+ "post": {
+  "intro": "Eskom is hiring an Assistant Officer Education & Training in Mpumalanga. The role involves providing training and facilitating workshops to support employee development.",
+  "read_first": "Applicants must have a National Diploma in Human Resource Management, Social Sciences, or Education Science at NQF6 with 240 credits, or a Technical National Diploma or Trade National Diploma at NQF6 with 240 credits. They must also have 2 years’ experience in training, coaching, and mentoring.",
   "duties": [
    "Provide training and facilitate workshops.",
    "Perform training and develop assessments and evaluation.",
@@ -27,9 +24,10 @@
    "Related Minimum Experience: 2 years’ experience in the field of training, coaching, and mentoring."
   ],
   "documents": [],
-  "about_employer": "Eskom is a major employer in Mpumalanga, focusing on providing technical and non-technical training to support employee development and business needs.",
+  "about_employer": "Eskom is hiring for a position in the HR - Training department at Arnot Power Station.",
   "mistakes": [
-   "Not including the NQF6 level in the qualification. Mention the NQF6 level in the qualification description. Not stating the exact number of credits. Include the exact number of credits in the qualification description."
+   "Mentioning irrelevant qualifications. Only include the specified diplomas. Not including NQF6 and 240 credits. Add these details to your application."
   ]
- }
+ },
+ "draft": null
 }

@@ -3,14 +3,18 @@
  "hash": "45f86f01b5791684",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation is hiring an Assistant Technical Officer: Geohydrological Services in Bloemfontein, Free State. The job involves monitoring groundwater resources and maintaining equipment and data.",
-  "read_first": "You must have an NQF level 4 qualification with Mathematics/Physical Science. You must have a valid unexpired driver’s license.",
+ "problems": [
+  "not supported by the advert: Assuming you must live in the Free State. The advert does not state this requirement.",
+  "not supported by the advert: Sending a CV without the reference number. Include reference number 211226/36 in your application."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is hiring an Assistant Technical Officer: Geohydrological Services in Bloemfontein, Free State. The role involves monitoring groundwater resources and maintaining field equipment.",
+  "read_first": "Applicants must have an NQF level 4 qualification with Mathematics/Physical Science. They must also disclose a valid unexpired driver’s license.",
   "duties": [
    "Monitor groundwater resources.",
    "Collect and file groundwater level data.",
@@ -27,7 +31,7 @@
    "NQF level 4 qualification (with Mathematics/Physical Science).",
    "Valid unexpired driver’s license.",
    "Computer literate in Microsoft Excel and Word.",
-   "Ability to operate GPS.",
+   "Ability to operate the GPS.",
    "Willingness to travel.",
    "Knowledge of groundwater monitoring instruments.",
    "Knowledge of Occupational Health and Safety Act (OHS).",
@@ -43,7 +47,7 @@
   ],
   "about_employer": "The Department of Water and Sanitation is responsible for water and sanitation services management in the Free State province.",
   "mistakes": [
-   "Claiming to have an NQF level 4 qualification without Mathematics/Physical Science. Make sure your qualification includes Mathematics/Physical Science. Submitting an application without a valid driver’s license. Include a valid unexpired driver’s license in your application."
+   "Assuming you must live in the Free State. The advert does not state this requirement. Sending a CV without the reference number. Include reference number 211226/36 in your application."
   ]
  },
  "draft": null

@@ -3,20 +3,22 @@
  "hash": "942b60c4ca20a07c",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
- "model_error": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
   "intro": "Statistics South Africa is hiring an Assistant Director: Census Content & Population Development. The post is based in Pretoria, Gauteng, and is permanent.",
   "read_first": "Applicants must have a Bachelor’s Degree/NQF 7 in Demography/Population Studies/Economics/Geography. They must have 3-4 years’ experience in Statistics/Population.",
   "duties": [
    "Coordinate the development of Census data collection tools.",
    "Validate Census products.",
    "Review issues from Censuses.",
-   "Conduct process mapping.",
-   "Plan projects.",
+   "Conduct process mapping and project planning.",
    "Supervise staff."
   ],
   "requirements": [
@@ -34,10 +36,9 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "Statistics South Africa is the national statistical office of South Africa.",
+  "about_employer": "Statistics South Africa is the national statistical office responsible for producing official statistics.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not quoting the reference number 07/12/26HO. Quote the reference number 07/12/26HO."
+   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV."
   ]
- },
- "draft": null
+ }
 }

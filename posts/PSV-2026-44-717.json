@@ -3,27 +3,52 @@
  "hash": "2d9b179978779da9",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Mechanical Engineer [grade A-C]. The post is based in Polokwane and involves planning, designing and maintaining mechanical engineering projects.",
-  "read_first": "Applicants must have a qualification at NQF level 07 in Mechanical Engineering. They must have 03-05 years of experience. They must be registered with ECSA as a Professional Engineer. They must have a valid driver’s license, unless they have a disability.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: A valid driver’s license, with the exception of applicants with disabilities."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Mechanical Engineer [grade A-C]. The role involves designing and maintaining mechanical engineering projects in Health Infrastructure Delivery, based in Polokwane.",
+  "read_first": "Applicants must have a qualification at NQF level 07 in Mechanical Engineering. They must have 03-05 years of experience. A valid driver’s license is required, except for applicants with disabilities. They must quote reference number S.4/3/13/3 when applying.",
   "duties": [
-   "Design systems to solve mechanical engineering challenges. Plan and manage mechanical engineering projects. Develop cost-effective solutions. Evaluate technical manuals and procedures. Develop tender specifications. Approve mechanical engineering works. Train and supervise technicians. Manage resources and budgets. Monitor and report on expenditure. Conduct research and development. Liaise with relevant bodies."
+   "Design systems to solve mechanical engineering challenges.",
+   "Plan, design, operate and maintain projects.",
+   "Develop cost-effective solutions.",
+   "Evaluate technical manuals and procedures.",
+   "Develop tender specifications.",
+   "Approve mechanical works.",
+   "Train and supervise technicians.",
+   "Manage resources and budgets.",
+   "Monitor and control expenditure.",
+   "Report on service delivery."
   ],
   "requirements": [
-   "Grade 12/Matric certificate. Qualification at NQF level 07 in Mechanical Engineering as recognised by SAQA. 03-05 years post experience in mechanical engineering. Valid registration with ECSA as a Professional Engineer. Valid driver’s license, unless applicant has a disability. Programme and project management. Engineering design and analysis knowledge. Research and development. Computer-aided engineering applications. Knowledge of legal compliance. Technical report writing. Creating high performance culture. Professional judgment. Networking. Strategic Capability and Leadership. People Management and Empowerment. Financial Management. Change Management. Knowledge Management. Service Delivery Innovation. Problem solving and analysis. Client Orientation and Customer focus. Communication. Creativity. Computer skills. Planning and organizing. Negotiation skills"
+   "Grade 12/Matric certificate.",
+   "Qualification at NQF level 07 in Mechanical Engineering. 03-05 years post experience.",
+   "Valid registration with ECSA as a Professional Engineer.",
+   "Valid driver’s license, except for applicants with disabilities.",
+   "Programme and project management.",
+   "Engineering design and analysis knowledge.",
+   "Research and development.",
+   "Computer-aided engineering applications.",
+   "Knowledge of legal compliance.",
+   "Technical report writing.",
+   "Creating high performance culture.",
+   "Professional judgment."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is based in Polokwane. It is looking for a Mechanical Engineer [grade A-C] in Health Infrastructure Delivery.",
+  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is based in Polokwane and is responsible for Health Infrastructure Delivery.",
   "mistakes": [
-   "Not quoting the reference number S.4/3/13/3. Quote the reference number when applying.",
+   "Not quoting reference number S.4/3/13/3. Quote the reference number when applying.",
    "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-   "Not including the ECSA registration number. Add your ECSA registration number to your CV."
+   "Not mentioning the driver’s license requirement. A valid driver’s license is required, except for applicants with disabilities."
   ]
  }
 }

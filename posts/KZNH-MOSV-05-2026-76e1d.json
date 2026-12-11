@@ -3,34 +3,33 @@
  "hash": "d5be28e49b44fd45",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is looking for an Assistant Director: Facilities. The post is based at Mosvold District Hospital and is permanent.",
-  "read_first": "You must have a Bachelor’s Degree or National Diploma in Public Management or related field. You need three years of supervisory experience in systems management. A valid code 08 or 10 driver’s licence is required.",
+  "read_first": "Applicants must have a Bachelor’s Degree or National Diploma in Public Management or related field. They must have three years of supervisory experience in systems management. A valid code 08 or 10 driver’s licence is required.",
   "duties": [
    "Manage day to day operations of systems unit at the hospital, clinics and mobile clinics.",
-   "Manage cleaning, telecommunications, food services, mortuary services, maintenance, grounds, waste management, registry, patient administration, security, laundry, transport and systems contract management.",
-   "Implement and monitor systems policies.",
-   "Advise management on systems administration and compliance.",
-   "Provide technical advice on operations and equipment maintenance.",
-   "Work with management team on health institution management.",
-   "Ensure PMDS compliance.",
-   "Participate in audits and assessments."
+   "Manage cleaning services.",
+   "Manage telecommunications.",
+   "Manage food services.",
+   "Manage mortuary services.",
+   "Manage maintenance services.",
+   "Manage grounds and gardening services.",
+   "Manage waste management.",
+   "Manage registry services.",
+   "Manage patient administration services."
   ],
   "requirements": [
    "Certified copy of Grade12 or equivalent qualifications.",
    "Bachelor’s Degree/National Diploma in Public Management/Public Administration/Public Health Management.",
-   "Three (3) years supervisory experience in Systems Management environment.",
+   "Three (3) years supervisory experience in the Systems Management environment.",
    "Computer Literacy.",
    "A valid code 08 or 10 driver’s licence.",
-   "Previous and current proof of experience endorsed by Human Resource with complete dates, months and years.",
+   "Previous and current proof of experience endorsed by Human Resource must be attached with complete dates, months and years.",
    "Knowledge of prescripts governing public service.",
    "Knowledge in general administration, management, maintenance services and security services.",
    "Knowledge of relevant acts and regulations including patient fees manual.",
@@ -42,11 +41,12 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent position at Mosvold District Hospital.",
+  "about_employer": "The Department of Health (KwaZulu-Natal) is looking for an Assistant Director: Facilities based at Mosvold District Hospital.",
   "mistakes": [
    "Not including the reference number MOSV 05/2026. Include it in your application.",
-   "Not attaching previous and current proof of experience with complete dates. Include this with full dates, months and years.",
+   "Not attaching previous and current proof of experience with complete dates. Include this with your application.",
    "Not using the new Z83 form. Use the new Z83 form when submitting your application."
   ]
- }
+ },
+ "draft": null
 }

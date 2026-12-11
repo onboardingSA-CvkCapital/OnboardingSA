@@ -5,8 +5,33 @@
  "written": "2026-12-11",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "not supported by the advert: Applicants must live in Soutpan, Brandfort or adjacent farms. No qualifications or experience are mentioned."
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Protected Areas Clerk based in Soetdoring Nature Reserve (Soutpan). The job is a permanent position.",
+  "read_first": "Applicants must live in Soutpan, Brandfort or adjacent farms. No qualifications or experience are mentioned.",
+  "duties": [
+   "Handle revenue according to Treasury Regulations",
+   "Manage entrance control to the Reserve",
+   "Handle enquiries and bookings",
+   "Safeguard the building and equipment under your control"
+  ],
+  "requirements": [
+   "Senior Certificate or Certificate in Office Administration"
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
+  "mistakes": [
+   "Mentioning duties not in the advert. Only include duties from the advert.",
+   "Listing requirements not in the advert. Only include qualifications from the advert.",
+   "Including documents not mentioned. Only list documents the advert asks for."
+  ]
+ }
 }

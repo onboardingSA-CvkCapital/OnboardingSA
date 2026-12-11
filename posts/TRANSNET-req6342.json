@@ -3,28 +3,24 @@
  "hash": "5720a0b1210d3806",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "CV is not in the advert",
-  "SANC is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Transnet is hiring a Young Professional-in-Training - Comm & Media in Durban Central. The role is an internship with Transnet Pipelines.",
-  "read_first": "Applicants must be South African citizens. They must be between 18 and 35 years old. They need 0 to 1 year of work experience after qualification.",
+  "read_first": "Applicants must be South African citizens. They must be between 18 and 35 years old. They must have a Bachelor’s degree or National Diploma in Communications, Public Relations or Media. They must have 0 to 1 year of work experience after qualification.",
   "duties": [
    "Deliver tasks within a work-stream or department.",
    "Shadow staff members.",
    "Attend meetings and workshops.",
    "Communicate with customers about their needs.",
-   "Keep customers updated on their requirements.",
+   "Keep customers updated on progress.",
    "Serve as a contact point for supplier and end user queries.",
    "Provide administrative and research support.",
    "Execute project tasks individually and as part of a team.",
-   "Produce quality work for project solutions."
+   "Produce quality work for client solutions."
   ],
   "requirements": [
    "Bachelor’s degree or National Diploma in Communications, Public Relations or Media.",
@@ -32,15 +28,16 @@
    "Ages between 18 - 35.",
    "Preference to Persons With Disabilities.",
    "Good written and communication skills.",
-   "Knowledge of Microsoft Office: Word, Excel, Outlook, PowerPoint.",
-   "Attention to detail.",
-   "Ability to work well in a team.",
+   "Knowledge of Microsoft Office: Proficient in Word, Excel, Microsoft Outlook, and PowerPoint.",
+   "Attention to details.",
+   "Ability to work well within a team.",
    "Problem solving skills."
   ],
   "documents": [],
-  "about_employer": "Transnet Pipelines is part of Transnet and offers a two-year internship programme for recently qualified graduates.",
+  "about_employer": "Transnet Pipelines is looking for recently qualified graduates for a two-year programme (24 months programme). The programme provides workplace experience through a structured learning programme and organizational support.",
   "mistakes": [
-   "Not including the SANC registration number. Add your number at the top of your CV. Not mentioning the age range. Include your age in your application."
+   "Not being a South African citizen. Be a South African citizen. Not having a Bachelor’s degree or National Diploma in Communications, Public Relations or Media. Have the correct qualification. Not being between 18 and 35 years old. Check your age before applying."
   ]
- }
+ },
+ "draft": null
 }

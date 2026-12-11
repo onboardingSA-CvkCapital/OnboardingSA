@@ -3,40 +3,36 @@
  "hash": "119c58ffa498ae41",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning skills in planning and organising. The advert does not say this is required.",
-  "not supported by the advert: Mentioning skills in policy and procedures. The advert does not say this is required.",
-  "not supported by the advert: Mentioning skills in market research and analysis. The advert does not say this is required."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "TFG is hiring a Buyer I: Totalsports in the Western Cape. The role involves managing the buying process for clothing retail.",
   "read_first": "You must have an integral understanding of the clothing retail cycle and buying process. Knowledge of Excel, Word and email is preferable.",
   "duties": [
-   "Build relationships with internal and external partners",
-   "Work with others to achieve shared goals",
-   "Communicate information clearly and effectively",
-   "Understand and meet customer needs",
-   "Take accountability for performance targets",
-   "Simplify complex information to resolve problems",
-   "Influence others to support organisational goals",
-   "Develop plans that align with organisational goals"
+   "Build relationships with internal and external partners.",
+   "Work with others to achieve shared goals.",
+   "Share information clearly and impactfully.",
+   "Understand and meet customer needs.",
+   "Take accountability for performance targets.",
+   "Simplify complex information to solve problems.",
+   "Influence others to support organisational goals.",
+   "Develop plans that align with organisational goals."
   ],
   "requirements": [
-   "Integral understanding of the clothing retail cycle and buying process",
-   "Good working knowledge of current computer software packages",
-   "Knowledge of Excel, Word and email is preferable"
+   "You need skills in planning and organising.",
+   "You need skills in policy and procedures.",
+   "You need skills in market research and analysis.",
+   "You need skills in supplier management.",
+   "You need skills in global sourcing."
   ],
   "documents": [],
   "about_employer": "TFG is hiring for a Buyer I: Totalsports position in the Western Cape.",
   "mistakes": [
-   "Mentioning skills in planning and organising. The advert does not say this is required.",
-   "Mentioning skills in policy and procedures. The advert does not say this is required.",
-   "Mentioning skills in market research and analysis. The advert does not say this is required."
+   "Mentioning skills not listed in the requirements. Only include skills from the advert. Applying without knowledge of Excel, Word and email. These are preferred skills, not required."
   ]
- }
+ },
+ "draft": null
 }

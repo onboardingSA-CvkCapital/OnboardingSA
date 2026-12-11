@@ -3,33 +3,32 @@
  "hash": "6e569fb203c2f413",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 18 is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Forestry, Fisheries and the Environment is hiring a Control Environmental Officer Grade A: Chemicals and Waste Information in Pretoria. The role involves managing waste data and reporting for the South African Waste Information System.",
-  "read_first": "Applicants must have a 4 year degree in Natural Science or relevant qualification and 6 years’ post qualification experience. A valid Driver’s license is required. You must live in South Africa. You must be at least 18 years old.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Forestry, Fisheries and the Environment is hiring a Control Environmental Officer Grade A: Chemicals and Waste Information in Pretoria. The role involves managing waste information systems and reporting.",
+  "read_first": "Applicants must have a 4 year degree in Natural Science or relevant qualification, plus 6 years’ post qualification experience. A valid Driver’s license is required. Applicants must complete all sections on the online Z83 form and attach a detailed CV with at least three contactable references.",
   "duties": [
-   "Register users on the South African Waste Information System",
+   "Register users on the South African Waste Information System (SAWIS)",
    "Collect and report waste data",
-   "Maintain and update waste information",
+   "Maintain and share SAWIS information",
    "Coordinate the development of the State of Waste Report",
-   "Develop waste data diversion reports",
-   "Test and improve web applications for waste information",
-   "Amend national waste information regulations",
-   "Verify SAWIS data accuracy"
+   "Create waste data diversion reports",
+   "Develop and improve web applications for SAWIC",
+   "Prepare the State of Waste report",
+   "Update national waste information regulations",
+   "Verify SAWIS data",
+   "Work with stakeholders on waste management"
   ],
   "requirements": [
    "A 4 year degree in Natural Science or relevant qualification as recognised by SAQA",
    "6 years’ post qualification experience in a related field",
    "Understanding of policy and legislative framework for pollution and waste management",
    "Sound analytical and research skills",
-   "Ability to manage and plan activities including projects and policy matters",
+   "Ability to manage and plan activities, including projects and policy matters",
    "Ability to develop, interpret and apply policies, strategies and legislation",
    "Good interpersonal relations skills",
    "Stakeholder engagement, Strategic Capability and Leadership skills",
@@ -40,12 +39,14 @@
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV with at least three (3) contactable references"
+   "Detailed CV with at least three contactable references"
   ],
   "about_employer": "The Department of Forestry, Fisheries and the Environment is an equal opportunity, affirmative action employer. Preference may be given to appointable applicants from underrepresented designated groups. Persons with disabilities are encouraged to apply.",
   "mistakes": [
-   "Claiming a valid Driver’s license is an advantage. Add your valid Driver’s license to your requirements.",
-   "Attaching a CV without three contactable references. Include at least three contactable references in your CV."
+   "Not completing all sections on the Z83 form. Complete all sections on the online Z83.",
+   "Not attaching a detailed CV with at least three contactable references. Include at least three contactable references in your CV.",
+   "Not quoting the reference number CWM10/2026. Include the reference number in your application."
   ]
- }
+ },
+ "draft": null
 }

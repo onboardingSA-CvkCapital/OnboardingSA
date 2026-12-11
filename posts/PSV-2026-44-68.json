@@ -3,44 +3,43 @@
  "hash": "8e842a3ab0531ebd",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Employment and Labour is hiring an Accounting Clerk: Financial Control in Pretoria. The role involves handling financial control tasks and supporting the department's financial operations.",
-  "read_first": "You must have Grade 12/Matric/National Senior Certificate with Accounting as a passed subject. No experience is required. You must apply using the new Z83 form and quote the reference number GAP-GA-R-.",
+ "problems": [
+  "not supported by the advert: You must use the new Z83 form. You must quote the reference number GAP-GA-R-.",
+  "not supported by the advert: Not quoting the reference number. Add GAP-GA-R- to your application.",
+  "not supported by the advert: Missing the required subject in the certificate. Ensure Accounting is listed as a passed subject.",
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form and attach it with your application."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Employment and Labour is hiring an Accounting Clerk: Financial Control. The post is based in Pretoria, Gauteng. The role involves handling financial control tasks and managing documents.",
+  "read_first": "Applicants must have Grade 12/Matric/National Senior Certificate with Accounting as a passed subject. No experience is required. You must use the new Z83 form. You must quote the reference number GAP-GA-R-.",
   "duties": [
-   "Handle and respond to queries related to Financial Control",
-   "Capture BAS documents for the Department of Employment and Labour",
-   "Compile and analyse Financial Control report documentation",
-   "Manage Stationery",
-   "Safeguard documents in the Financial Control section"
+   "Respond to queries about Financial Control. Capture BAS documents. Compile Financial Control reports. Manage stationery. Safeguard documents."
   ],
   "requirements": [
-   "Grade 12/Matric/National Senior Certificate with Accounting as a passed subject",
-   "No experience required",
-   "Basic knowledge of transversal systems of Government",
-   "Knowledge of Departmental policies",
-   "Knowledge of Financial Delegation and Authority",
-   "Knowledge of Treasury Regulations",
-   "Knowledge of Public Finance Management Act",
-   "Knowledge of Batho Pele principles",
-   "Computer literacy",
-   "Communication skills (verbal and writing)",
-   "Analytical skills",
-   "Planning and organisation skills"
+   "Grade 12/Matric/National Senior Certificate with Accounting as a passed subject.",
+   "Basic knowledge of transversal systems of Government.",
+   "Knowledge of Departmental policies.",
+   "Knowledge of Financial Delegation and Authority.",
+   "Knowledge of Treasury Regulations.",
+   "Knowledge of Public Finance Management Act.",
+   "Knowledge of Batho Pele principles.",
+   "Computer literacy.",
+   "Communication skills (verbal and writing).",
+   "Analytical skills.",
+   "Planning and organisation skills."
   ],
   "documents": [
    "Z83 form",
    "Detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is based in Pretoria and is responsible for financial control tasks within the department.",
+  "about_employer": "The Department of Employment and Labour is a government department based in Pretoria, Gauteng.",
   "mistakes": [
-   "Not quoting the reference number. Include GAP-GA-R- in your application.",
-   "Not using the Z83 form. Use the new Z83 form as instructed.",
-   "Missing the required subject in the certificate. Ensure Accounting is listed as a passed subject."
+   "Not quoting the reference number. Add GAP-GA-R- to your application. Missing the required subject in the certificate. Ensure Accounting is listed as a passed subject. Not using the new Z83 form. Use the new Z83 form and attach it with your application."
   ]
  },
  "draft": null

@@ -6,14 +6,14 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Claiming to have a valid drivers license when none is required. Check the advert to see what is required. Including the Pre-entry certificate into SMS as endorsed by NSG when it is not required. The advert says it is a minimum entry requirement, not a requirement for the post."
+  "model error: timed out"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Higher Education and Training is hiring a Chief Director for University Planning and Institutional Funding in Pretoria. The role involves managing higher education planning, funding, and policy development.",
-  "read_first": "Applicants must have a bachelor’s degree or advanced diploma (NQF Level 7) in Public Management, Financial Management, Education, or a related field. They must have at least 5 years’ work experience, including 5 years at the Senior Management level (salary level 13). A valid drivers license is required.",
+  "intro": "The Department of Higher Education and Training is looking for a Chief Director: University Planning and Institutional Funding in Pretoria. The role involves managing higher education planning and funding across public institutions.",
+  "read_first": "Applicants must have a bachelor’s degree or advanced diploma at NQF Level 7. They need at least 5 years of experience at Senior Management level. A valid drivers license is required.",
   "duties": [
    "Provide strategic leadership to four Directorates.",
    "Manage programme applications.",

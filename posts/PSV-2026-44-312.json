@@ -3,19 +3,14 @@
  "hash": "2e6ccd8d440e41e3",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the Z83 form. Use the new Z83 form and attach it.",
-  "not supported by the advert: Sending applications to recruitment@ecscrac.gov.za. Do not use this email address as applications will be considered lost.",
-  "not supported by the advert: Applying after 21 December 2026. Applications received after the closing date will not be considered."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring a Librarian (District Office) in Amathole District (KuGompo City). The role involves managing library resources and providing information services.",
-  "read_first": "Applicants must have a National Senior Certificate and a National Diploma (NQF Level 6) or B Tech (NQF Level 7) in Library and Information Science/Studies. They must have at least 1 to 2 years of library experience.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring a Librarian for a District Office in Amathole District. The role involves managing library resources and providing information services.",
+  "read_first": "Applicants must have a National Senior Certificate and a National Diploma (NQF Level 6) or B Tech (NQF Level 7) in Library and Information Science. They must also have at least 1 to 2 years of experience in a library and information service field.",
   "duties": [
    "Select library material",
    "Identify library resource needs",
@@ -23,14 +18,15 @@
    "Pre-select and display library material",
    "Participate in book selection meetings",
    "Allocate books to clients",
-   "Assess collection needs",
+   "Assess the current collection",
    "Identify materials for discarding",
-   "Classify and catalogue material",
-   "Record newly acquired material"
+   "Classify and catalogue library material",
+   "Capture new material on the system"
   ],
   "requirements": [
    "National Senior Certificate",
    "National Diploma (NQF Level 6) or B Tech (NQF Level 7) in Library and Information Science/Studies",
+   "Bachelor of Information Sciences with at least 1 to 2 years working experience in a library and information service field",
    "Knowledge of public service legislation, policies, and prescripts",
    "Basic knowledge of library and information science procedures and processes",
    "Good computer, organising, communication, and report writing skills",
@@ -40,13 +36,14 @@
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
   "about_employer": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is based in Amathole District (KuGompo City).",
   "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form and attach it.",
-   "Sending applications to recruitment@ecscrac.gov.za. Do not use this email address as applications will be considered lost.",
-   "Applying after 21 December 2026. Applications received after the closing date will not be considered."
+   "Not using the Z83 form. Use the new Z83 form and attach it with your application.",
+   "Sending applications to the wrong email address. Do not send applications to recruitment@ecscrac.gov.za as they will be considered lost.",
+   "Applying after the closing date. Applications received after 21 December 2026 will not be considered."
   ]
- }
+ },
+ "draft": null
 }

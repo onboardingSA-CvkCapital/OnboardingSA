@@ -3,52 +3,43 @@
  "hash": "bfdb10efa2da8e0b",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form.",
-  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV.",
-  "not supported by the advert: Not quoting the reference number. Quote HR 5/1/2/3/51."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Employment and Labour is hiring Administration Officer: Employer Assessment Large Accounts posts in Pretoria. These are permanent roles involving assessing and monitoring employer functions for the Compensation Fund.",
-  "read_first": "You must have an undergraduate qualification at NQF level 6 in specific fields. You need 1 year of experience in employer assessment or related areas. You must apply using the new Z83 form and include a detailed CV.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Employment and Labour is hiring Administration Officer: Employer Assessment Large Accounts posts. The job is based in Pretoria, Gauteng, and is a permanent position.",
+  "read_first": "Applicants must have an undergraduate qualification at NQF level 6 in specific fields. They must have at least 1 year of relevant experience.",
   "duties": [
-   "Implement assessments of employer functions."
+   "Implement assessments of employers' functions.",
+   "Monitor assessments according to policies.",
+   "Review assessments and recommend changes.",
+   "Verify correctness of assessments.",
+   "Supervise staff in the Unit."
   ],
-  "Monitor assessments according to policies and procedures.": "Review assessments and recommend revisions.",
-  "Approve credit assessments.": "Verify the correctness of assessment payments.",
-  "Supervise staff in the Unit.": "",
   "requirements": [
-   "Undergraduate qualification (NQF level 6) as recognised by SAQA in Accounting/Accounting Science/Internal Auditing/Financial Management/Financial Accounting/Cost and Management Accounting/Financial Information Systems."
+   "Undergraduate qualification (NQF level 6) in Accounting, Accounting Science, Internal Auditing, Financial Management, Financial Accounting, Cost and Management Accounting, or Financial Information Systems. 1-year functional experience in employer assessment, revenue management, financial management, or health insurance.",
+   "Knowledge of Financial Risk Management and Control.",
+   "Knowledge of Financial Accounts Management.",
+   "Knowledge of Employer Assessment and Auditing.",
+   "Knowledge of Revision of Assessment.",
+   "Knowledge of Financial Compliance and Reporting.",
+   "Knowledge of Monitoring and Assurance.",
+   "Knowledge of Compensation Fund, policies and procedures.",
+   "Knowledge of White paper on Transformation.",
+   "Knowledge of Public Service Regulations (PSR).",
+   "Knowledge of PFMA and National Treasury Regulations.",
+   "Knowledge of Public Service Act (PSA)."
   ],
-  "1-year functional experience in employer assessment, revenue management, financial management or health insurance environment.": "Knowledge of Financial Risk Management and Control.",
-  "Knowledge of Financial Accounts Management.": "Knowledge of Employer Assessment and Auditing.",
-  "Knowledge of Revision of Assessment.": "Knowledge of Financial Compliance and Reporting.",
-  "Knowledge of Monitoring and Assurance.": "Knowledge of Compensation Fund, policies and procedures.",
-  "Knowledge of White paper on Transformation.": "Knowledge of Public Service Regulations (PSR).",
-  "Knowledge of PFMA and National Treasury Regulations.": "Knowledge of Public Service Act (PSA).",
-  "Knowledge of Labour Relation Act.": "Knowledge of Legislative.",
-  "Knowledge of COIDA.": "Skills in Employer Inspections.",
-  "Skills in Enforcements and non-reporting.": "Skills in Employer Audits.",
-  "Skills in Employer Verifications.": "Skills in Coaching and Mentoring.",
-  "Skills in Conflict Management.": "Skills in Critical and Innovative Thinking.",
-  "Skills in Inspire Commitment.": "Skills in People Management.",
-  "Skills in Performance and oversight.": "Skills in Communication.",
-  "Skills in Quality Assurance.": "Skills in Knowledge Management.",
-  "Skills in Risk Management.": "Skills in Service Delivery Innovation.",
-  "Skills in Stakeholder Development & Relations.": "",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is responsible for managing the Compensation Fund and assessing employer functions in Pretoria.",
+  "about_employer": "The Department of Employment and Labour is responsible for employment-related matters and administering the Compensation Fund.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form."
-  ],
-  "Not attaching a detailed CV. Attach a detailed CV.": "Not quoting the reference number. Quote HR 5/1/2/3/51."
- }
+   "Claiming priority for Persons with disability, Indians, or Whites without meeting the criteria. Only apply if you meet the criteria."
+  ]
+ },
+ "draft": null
 }

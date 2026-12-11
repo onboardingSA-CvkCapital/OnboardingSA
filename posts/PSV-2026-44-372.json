@@ -4,18 +4,22 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Reserve Assistant for Seekoeivlei Nature Reserve in Memel. The job involves maintaining infrastructure, assisting with reserve activities and supporting the preservation of game, livestock and veldt.",
-  "read_first": "Applicants must be residents of Memel or adjacent Farms. They must have Abet Level 1 - 4 and be able to work in a team.",
+ "problems": [
+  "not supported by the advert: Only residents of Memel and adjacent Farms will be considered."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Reserve Assistant for Seekoeivlei Nature Reserve in Memel. The job involves maintaining infrastructure, supporting reserve management and helping preserve game, livestock and veldt.",
+  "read_first": "Only residents of Memel and adjacent Farms can apply. Applicants must have Abet Level 1 - 4.",
   "duties": [
    "Maintain buildings, fences and roads",
-   "Help with cleaning and gardening tasks",
-   "Support preservation of game and livestock",
-   "Support preservation of veldt"
+   "Clean and garden reserve areas",
+   "Help preserve game and livestock",
+   "Help preserve veldt",
+   "Assist with reserve activities"
   ],
   "requirements": [
    "Ability to read and write (Abet Level 1 - 4)",
@@ -25,11 +29,10 @@
    "Z83 form",
    "Detailed CV"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is responsible for managing the Seekoeivlei Nature Reserve.",
+  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs in the Free State.",
   "mistakes": [
-   "Not quoting the reference number DARDEA 34/12/26. Include it in your application.",
-   "Not using the Z83 form. Use the new Z83 form when applying.",
-   "Not applying via the e-Recruitment System. Submit applications through the online link provided."
+   "Not quoting the reference number DARDEA 34/12/26. Quote it in your application.",
+   "Not using the new Z83 form. Use the correct form as specified."
   ]
  },
  "draft": null

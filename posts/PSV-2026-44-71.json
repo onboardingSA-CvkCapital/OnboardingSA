@@ -3,23 +3,20 @@
  "hash": "61d8f4c6334c2aaf",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid driver’s licence is required."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Forestry, Fisheries and the Environment is hiring a Chief Director: Environmental Knowledge and Information in Pretoria. The role involves providing leadership in environmental knowledge management and ensuring sustainable development decisions are informed by accurate environmental information.",
-  "read_first": "Applicants must have an undergraduate qualification in Environmental Science or related field at NQF 7. They must have 5 years of senior managerial experience. A valid driver’s licence is required. Applications must be submitted online by 28 December 2026.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Forestry, Fisheries and the Environment is hiring a Chief Director: Environmental Knowledge and Information in Pretoria. The role involves providing leadership in environmental knowledge management and ensuring sustainable development decisions are based on reliable environmental information.",
+  "read_first": "Applicants must have an undergraduate qualification in Environmental Science or related field at NQF 7. They must have 5 years of senior managerial experience. They must complete the Senior Management Pre-entry Programme before appointment.",
   "duties": [
    "Provide leadership in strategic management and coordination of the Chief Directorate.",
    "Ensure spatial information is available for sustainable development.",
-   "Support decision-making with reliable environmental data.",
+   "Support decision-making with up-to-date environmental data.",
    "Improve environmental knowledge management.",
-   "Manage Integrated Environmental Management instruments."
+   "Manage Integrated Environmental Management instruments and training."
   ],
   "requirements": [
    "Undergraduate qualification in Environmental Science/Natural Science or relevant qualification on NQF 7 within the related field as recognised by SAQA. 5 years of experience at a senior managerial level within the relevant field.",
@@ -44,7 +41,8 @@
   ],
   "about_employer": "The Department of Forestry, Fisheries and the Environment is an equal opportunity, affirmative action employer. Preference may be given to appointable applicants from underrepresented designated groups. Persons with disabilities are encouraged to apply.",
   "mistakes": [
-   "Not completing all sections on the Z83 form. Complete all sections on the online Z83. Not attaching a detailed CV. Attach a detailed CV with at least three contactable references."
+   "Not completing all sections on the Z83 form. Complete all sections on the online Z83. Submitting an incomplete CV. Include at least three contactable references in your CV. Failing to submit certified copies of qualifications, identity document and driver’s license. Bring these documents on the day of the interview."
   ]
- }
+ },
+ "draft": null
 }

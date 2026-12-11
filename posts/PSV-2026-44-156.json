@@ -3,28 +3,23 @@
  "hash": "59f6f295e96791b0",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the correct reference number. Quote Recruit 2026/471, Recruit 2026/472, or Recruit 2026/473."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The National Prosecuting Authority is hiring a Head Control Prosecutor 2. The post is based in Heilbron, Ficksburg and Dzanani in the Free State. The role involves managing prosecutors and conducting criminal proceedings.",
-  "read_first": "Applicants must have an LLB. They must have at least 4 years’ post-qualification legal experience. They must use the new Z83 form and attach a detailed CV. They must quote the correct reference number when applying.",
+  "read_first": "Applicants must have an LLB. They must have at least 4 years’ post-qualification legal experience. They must be able to act independently without constant supervision.",
   "duties": [
-   "Manage and train prosecutors.",
-   "Study case dockets.",
-   "Decide on criminal proceedings.",
-   "Prepare cases for court.",
-   "Draft charge sheets and court documents.",
-   "Present the State’s case in court.",
+   "Manage prosecutors and give them guidance.",
+   "Study case dockets and decide on criminal proceedings.",
+   "Handle matters and inquests in regional and district courts.",
+   "Prepare cases for court and draft charge sheets.",
+   "Present the State’s case in court and lead witnesses.",
    "Assist with staff performance assessments.",
-   "Manage court and case flow.",
-   "Handle confidential matters.",
-   "Promote community involvement."
+   "Manage the office of the district court.",
+   "Promote community involvement and customer satisfaction."
   ],
   "requirements": [
    "An LLB.",
@@ -44,9 +39,10 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The National Prosecuting Authority is the body responsible for prosecuting criminal cases in South Africa.",
+  "about_employer": "The National Prosecuting Authority is a national body responsible for prosecuting criminal cases in South Africa.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the correct reference number. Quote Recruit 2026/471, Recruit 2026/472, or Recruit 2026/473."
+   "Using the wrong email address. Apply to the correct email for your location. Not attaching the Z83 form. Include the Z83 form with your application."
   ]
- }
+ },
+ "draft": null
 }

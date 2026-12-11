@@ -3,23 +3,21 @@
  "hash": "a751c2ea13b4a8b8",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Include a detailed CV. Not quoting the reference number. Quote 211226/6 when applying."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Water and Sanitation is hiring a Human Resource Clerk Production in Pretoria Head Office. The role involves providing administrative and clerical support for human resources tasks.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Water and Sanitation is hiring a Human Resource Clerk Production in Pretoria Head Office. The role involves providing administrative support for human resource tasks and managing HR-related queries.",
   "read_first": "Applicants must have a Senior/Grade 12 certificate or relevant qualification. They must use the new Z83 form and attach a detailed CV. They must quote reference number 211226/26 when applying.",
   "duties": [
-   "Provide administrative support for appointments and transfers.",
-   "Handle salary-related enquiries.",
-   "Attend to HR administration enquiries.",
-   "Capture HR transactions on PERSAL.",
-   "Update personal information on PERSAL.",
+   "Provide administrative support for HR tasks.",
+   "Handle appointment and probation processes.",
+   "Manage translations and transfers.",
+   "Assist with salary-related enquiries.",
+   "Support HR administration queries.",
+   "Maintain PERSAL system records.",
    "Draft routine correspondences.",
    "Implement HR policies and guidelines."
   ],
@@ -37,9 +35,11 @@
    "new Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is based in Pretoria Head Office. It is looking for someone to provide administrative and clerical support for human resources tasks.",
+  "about_employer": "The Department of Water and Sanitation is based in Pretoria Head Office. It is looking for a permanent Human Resource Clerk Production.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Include a detailed CV. Not quoting the reference number. Quote 211226/26 when applying."
-  ]
- }
+   "Not using the new Z83 form. Use the new Z83 form."
+  ],
+  "Not attaching a detailed CV. Include a detailed CV.": "Not quoting the reference number. Quote 211226/26 when applying."
+ },
+ "draft": null
 }

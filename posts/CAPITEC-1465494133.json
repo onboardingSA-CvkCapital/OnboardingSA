@@ -1,0 +1,48 @@
+{
+ "id": "CAPITEC-1465494133",
+ "hash": "01e225cb57098eff",
+ "model": "qwen3:8b",
+ "written": "2026-12-11",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "SANC is not in the advert",
+  "CV is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Capitec is hiring an Agent: Credit Rehabilitation in Johannesburg, Gauteng. The role involves providing support to clients and internal teams to optimise client experience and minimise risk.",
+  "read_first": "Applicants must have Grade 12 National Certificate / Vocational. Minimum 0-2 years’ experience in financial services such as banking/insurance, retail, and client service environment. Clear criminal and credit record.",
+  "duties": [
+   "Provide support to clients and internal teams",
+   "Investigate and resolve problems",
+   "Provide educational or sales information",
+   "Work across digital and communication platforms",
+   "Work across functional support areas when required",
+   "Meet set targets and SLAs for service delivery",
+   "Follow clear guidelines and instructions",
+   "Support team effectiveness"
+  ],
+  "requirements": [
+   "Minimum 0-2 years’ experience in financial services such as banking/insurance, retail, and client service environment",
+   "Grade 12 National Certificate / Vocational",
+   "General awareness and understanding of basic service/contact centre skills and knowledge",
+   "General office and information systems",
+   "Client service principles",
+   "Administration Skills",
+   "Attention to Detail",
+   "Communications Skills",
+   "Computer Literacy (MS Word, MS Excel, MS Outlook)",
+   "Problem solving skills",
+   "Clear criminal and credit record"
+  ],
+  "documents": [],
+  "about_employer": "Capitec is hiring for an Agent: Credit Rehabilitation role in Johannesburg, Gauteng.",
+  "mistakes": [
+   "Mentioning SANC registration number. SANC is not in the advert.",
+   "Sending a CV. CV is not in the advert."
+  ]
+ }
+}

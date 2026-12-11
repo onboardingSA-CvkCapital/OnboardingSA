@@ -3,26 +3,23 @@
  "hash": "0b5fb4084153bf6c",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Include the new Z83 form with your application. Sending applications after 22 January 2027. Submit applications before the closing date."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Education (Limpopo) is hiring three Personnel Practitioner: Human Resource Development Services posts. The role involves implementing HRD programs and managing training initiatives.",
-  "read_first": "Applicants must have a Matric/Grade 12 and NQF level 6 qualification in Human Resource Development or related field. They must have at least 2 years of relevant experience. A valid driver’s license is required unless the applicant has a disability.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Education (Limpopo) is hiring three Personnel Practitioner: Human Resource Development Services posts. These are permanent roles in Corporate Management.",
+  "read_first": "Applicants must have a Matric/Grade 12 and a NQF level 6 qualification in Human Resource Development or related fields. They must have at least 2 years of relevant experience. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
    "Implement bursary programs.",
    "Facilitate compulsory induction programs.",
-   "Implement HRD programs.",
+   "Implement Human Resource Development programs.",
    "Implement Workplace Skills Plan programs.",
    "Administer internship programs.",
    "Conduct skills audits.",
    "Identify training needs.",
-   "Maintain HRD database.",
+   "Maintain HRD data base.",
    "Compile training programs.",
    "Coordinate workshops and training."
   ],
@@ -44,9 +41,10 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Education (Limpopo) is a government department responsible for education services in the province.",
+  "about_employer": "The Department of Education (Limpopo) is hiring for permanent posts in Corporate Management.",
   "mistakes": [
-   "Not using the new Z83 form. Include the new Z83 form with your application. Sending applications after 22 January 2027. Submit applications before the closing date."
+   "Not using the new Z83 form. Include the new Z83 form with your application. Sending an incomplete CV. Provide a detailed CV with your application."
   ]
- }
+ },
+ "draft": null
 }

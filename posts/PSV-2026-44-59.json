@@ -6,22 +6,22 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "not supported by the advert: Not quoting the reference number HR4/4/10/5. Add the reference number to your application. Not using the new Z83 form. Use the new Z83 form as specified."
  ],
  "post": null,
  "draft": {
   "intro": "The Department of Employment and Labour is hiring an Administration Officer - Provincial Support in KwaZulu-Natal. The role involves providing administrative support to the Public Employment Services business unit.",
-  "read_first": "You must have a Senior Certificate plus a 3 year relevant tertiary qualification. You must have 2 years functional experience in Public Employment/Administration Services.",
+  "read_first": "Applicants must have a Senior Certificate plus a 3 year relevant tertiary qualification at NQF 6. They must have 2 years functional experience in Public Employment/Administration Services.",
   "duties": [
-   "Provide human resources management support.",
-   "Provide budget administration support.",
-   "Consolidate monthly and quarterly statistics.",
-   "Perform general administrative tasks."
+   "Provide human resources management support for the PES business unit.",
+   "Support the budget administration of the PES business unit.",
+   "Consolidate monthly and quarterly statistics for the PES business unit.",
+   "Perform general administrative functions for the PES business unit."
   ],
   "requirements": [
-   "Senior Certificate. 3 year relevant tertiary qualification at NQF 6 as recognised by SAQA in Public Administration/Public Management/Business Administration. 2 years functional experience in Public Employment/Administration Services.",
+   "Senior Certificate plus a 3 year relevant tertiary qualification at NQF 6 as recognised by SAQA in Public Administration/Public Management/Business Administration. 2 years functional experience in Public Employment/Administration Services.",
    "Knowledge of Social Plan Guidelines.",
    "Knowledge of ILO Conventions.",
    "Knowledge of PEA Regulations.",
@@ -35,9 +35,10 @@
    "Skills in Interpersonal."
   ],
   "documents": [
-   "Z83 form. Detailed CV."
+   "Z83 form",
+   "detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is a government department responsible for employment and labour-related services.",
+  "about_employer": "The Department of Employment and Labour is responsible for managing employment and labour relations in South Africa.",
   "mistakes": [
    "Not quoting the reference number HR4/4/10/5. Add the reference number to your application. Not using the new Z83 form. Use the new Z83 form as specified."
   ]

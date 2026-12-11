@@ -4,29 +4,24 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning registration with the relevant professional council of South Africa as required. It is an added advantage. Do not list it as required.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form.",
-  "not supported by the advert: Not quoting the reference number HO 2026/12/12. Quote the reference number in your application."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Correctional Services is looking for a Regional Head: Facilities Management. The role is based in Limpopo, Mpumalanga and North West region. The post is permanent.",
-  "read_first": "You must have an undergraduate qualification (NQF level 7) in Building Science or equivalent. You need five years of experience in a middle or senior managerial role. You must have a valid driver’s licence. You must be registered with the relevant professional council of South Africa.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Correctional Services is hiring a Regional Head: Facilities Management. The post is based in Limpopo, Mpumalanga and North West region. The role involves managing facilities and ensuring compliance with policies and standards.",
+  "read_first": "Applicants must have an undergraduate qualification in Building Science or equivalent. They must have five years of experience in a managerial role. A valid driver’s licence is required. Registration with a professional council is an added advantage.",
   "duties": [
    "Coordinate policy implementation",
    "Monitor policy effectiveness",
    "Maintain operational effectiveness",
    "Implement maintenance strategies",
    "Assess facility quality regularly",
-   "Ensure proper maintenance is documented",
    "Ensure adherence to OHS Act",
-   "Provide required OHS training",
-   "Update building and maintenance programmes",
-   "Ensure programmes align with departmental goals"
+   "Provide training as required by OHS Act",
+   "Update building and maintenance programme",
+   "Ensure alignment with departmental strategies",
+   "Ensure timely payment for services"
   ],
   "requirements": [
    "Undergraduate qualification (NQF level 7) in Building Science or equivalent",
@@ -38,7 +33,7 @@
    "Valid driver’s licence",
    "Knowledge of South African Criminal Justice System and Correctional Services architecture",
    "Understanding of Public Service Act and Correctional Services Act 111 of 1998",
-   "Programme and project management skills",
+   "Programme and project management competencies",
    "Engineering and operational compliance knowledge",
    "Engineering and operational communication skills"
   ],
@@ -48,9 +43,10 @@
   ],
   "about_employer": "The Department of Correctional Services is responsible for managing correctional services in South Africa.",
   "mistakes": [
-   "Mentioning registration with the relevant professional council of South Africa as required. It is an added advantage. Do not list it as required.",
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not quoting the reference number HO 2026/12/12. Quote the reference number in your application."
+   "Using the wrong form. Use the new Z83 form.",
+   "Not quoting the reference number. Quote HO 2026/12/12.",
+   "Sending applications by email, post or hand delivery. Submit applications online only."
   ]
- }
+ },
+ "draft": null
 }

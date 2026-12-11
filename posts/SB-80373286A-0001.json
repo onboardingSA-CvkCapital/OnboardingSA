@@ -3,42 +3,40 @@
  "hash": "22cd34cf696c0587",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Standard Bank is hiring a Universal Banker in Cape Town, Western Cape. The role involves engaging clients, providing banking solutions and contributing to sales growth.",
-  "read_first": "You must have a National Certificate or equivalent NQF 5 FAIS-aligned qualification. You need 3 to 4 years’ experience in a branch banking or client-facing sales environment.",
+ "problems": [
+  "not supported by the advert: Not stating FAIS Fit and Proper compliance status. Include your compliance status clearly in the application. Not including the National Certificate or equivalent NQF 5 qualification details. Add your qualification details in the application."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Standard Bank is hiring a Universal Banker in Cape Town, Western Cape. The role involves engaging clients, providing banking solutions and contributing to sales growth in a branch banking environment.",
+  "read_first": "Applicants must have a National Certificate or equivalent NQF 5 FAIS-aligned qualification. They must also meet FAIS Fit and Proper requirements.",
   "duties": [
-   "Engage clients to understand their needs and provide banking solutions",
-   "Identify sales opportunities and promote banking products",
-   "Open and manage client accounts following compliance requirements",
-   "Assess client needs and recommend appropriate solutions",
-   "Educate clients on banking processes and their rights",
-   "Maintain accurate records and update management information"
+   "Engage clients to understand their needs and provide banking solutions.",
+   "Identify sales opportunities and promote relevant products.",
+   "Open and manage client accounts according to procedures.",
+   "Assess client needs and provide recommendations.",
+   "Educate clients on banking processes and their rights.",
+   "Maintain accurate records and contribute to a high-performing team."
   ],
   "requirements": [
-   "3 to 4 years’ experience in branch banking, financial services, contact centre sales or client-facing sales",
-   "Proven sales track record with experience in identifying client needs and achieving sales targets",
-   "Strong understanding of banking products and customer acceptance requirements",
-   "Experience working in a regulated environment with compliance to KYC, POPIA and FAIS requirements",
-   "Confident client engagement capability with the ability to build rapport and provide solutions",
-   "National Certificate or equivalent NQF 5 FAIS-aligned qualification in banking, financial services, commerce, sales or client service",
-   "FAIS Fit and Proper requirements",
-   "Checking Things, Examining Information and Following Procedures",
-   "Convincing People, Impressing People and Seizing Opportunities",
-   "Establishing Rapport, Interacting with People and Inviting Feedback",
-   "Developing Expertise, Developing Strategies and Exploring Possibilities",
-   "Generating Ideas, Taking Action, Pursuing Goals and Meeting Timescales"
+   "Minimum 3 to 4 years’ experience in branch banking, financial services, contact centre sales or client-facing sales.",
+   "Proven sales track record with cross-selling and target achievement.",
+   "Strong understanding of banking products and compliance requirements.",
+   "Experience in a regulated environment with adherence to risk, compliance, KYC, POPIA and FAIS.",
+   "Confident client engagement with rapport-building and problem-solving skills.",
+   "National Certificate or equivalent NQF 5 FAIS-aligned qualification.",
+   "Meet FAIS Fit and Proper requirements.",
+   "Behavioural competencies include Checking Things, Convincing People, Establishing Rapport, Developing Expertise, Generating Ideas, Embracing Change.",
+   "Technical competencies include Application & Submission Verification, Banking Process & Procedures, Client Acceptance & Review, Customer Understanding, Processing, Product Knowledge."
   ],
   "documents": [],
-  "about_employer": "Standard Bank is a financial services provider looking for a confident frontline banking professional to join their branch banking environment.",
+  "about_employer": "Standard Bank is a financial services provider looking for a client-focused sales consultant to join their branch banking environment.",
   "mistakes": [
-   "Not including FAIS registration details in the application. Add your FAIS registration number in your application.",
-   "Not having the National Certificate or equivalent NQF 5 qualification. Ensure you have the correct qualification before applying."
+   "Not stating FAIS Fit and Proper compliance status. Include your compliance status clearly in the application. Not including the National Certificate or equivalent NQF 5 qualification details. Add your qualification details in the application."
   ]
- },
- "draft": null
+ }
 }

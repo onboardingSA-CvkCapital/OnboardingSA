@@ -3,20 +3,28 @@
  "hash": "536a186c99e20f14",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 2,
- "failed": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Process controller classification as per DWS regulation will be added advantage"
+ ],
+ "post": null,
+ "draft": {
   "intro": "Rand Water is hiring a Senior Process Control Assistant Monitoring (J Hay Band) in Vereeniging. The role involves checking water quality by collecting and analysing samples during the purification process.",
-  "read_first": "You need Grade 12 or NQF level 4 in Water and Waste Water Treatment Process. You must have 1 year experience in water purification. You must have a valid driver licence and pass RW’s K53 driving test.",
+  "read_first": "Applicants must have Grade 12 or NQF level 4. They need 1 year experience in water purification. A valid driver licence is required.",
   "duties": [
-   "Collect water samples on schedule",
-   "Analyse samples for different parameters",
-   "Record results on log-sheet and LIMS",
+   "Collect and analyse different samples on schedule",
+   "Check raw water quality",
+   "Analyse flocculator samples",
+   "Check sedimentation tank samples",
+   "Test carbonation bay samples",
+   "Check main pipeline samples",
+   "Record results on a log-sheet and LIMS",
    "Report defects observed during shift",
    "Ensure lighting and ventilation are adequate",
-   "Collect samples on time and analyse correctly",
-   "Follow Occupational Health and Safety rules"
+   "Make sure samples are collected and analysed correctly"
   ],
   "requirements": [
    "Grade 12 (National Senior Certificate)/ NQF level 4 or N3 in Water and Waste Water Treatment Process",
@@ -33,11 +41,11 @@
    "Attention to detail"
   ],
   "documents": [],
-  "about_employer": "Rand Water is hiring for a role in Bulk Water Services - Operations.",
+  "about_employer": "Rand Water is a public entity responsible for water supply and wastewater services in Gauteng.",
   "mistakes": [
-   "Forgetting to include the Process controller classification. Mention it in your application.",
-   "Not providing a valid driver licence. Include your licence details in your application.",
-   "Missing the NQF level 4 or N3 qualification. State your qualification clearly."
+   "Not including the Process controller classification in the application. Mention it in the application.",
+   "Not having a valid driver licence. Ensure you have one.",
+   "Not passing RW’s K53 driving test. Prepare for it."
   ]
  },
  "verified": true

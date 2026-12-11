@@ -6,20 +6,18 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "the number 83 is not in the advert",
-  "CV is not in the advert",
-  "Z83 is not in the advert"
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "FirstRand is hiring a Branch Advisor FAIS in Schweizer-Reneke. The role involves helping customers with their banking needs and providing financial advice in line with FAIS and other regulations.",
+  "intro": "FirstRand is hiring a Branch Advisor FAIS in Schweizer-Reneke. The role involves providing customer service, financial advice, and ensuring compliance with FAIS and other regulations.",
   "read_first": "You must have a NQF Level 5 Certificate in Banking, Business Administration, Customer Service, or related fields recognized by FAIS. You need 1 to 3 years of experience in customer-facing roles in financial services.",
   "duties": [
    "Build and manage long-term client relationships.",
    "Provide a positive customer experience.",
-   "Educate customers on the correct banking platform.",
+   "Educate customers on the correct Banking platform.",
    "Connect with customers by following the brand promise.",
    "Analyze customer data and offer financial advice.",
    "Maintain accurate client records.",
@@ -30,7 +28,7 @@
   ],
   "requirements": [
    "Minimum Qualification: NQF Level 5 Certificate in Banking, Business Administration, Customer Service, or related fields recognized by FAIS. 1 to 3 years of experience in customer-facing environments, service delivery, or client support within financial services.",
-   "Strong understanding of FAIS, TCF, and client-centric advice principles.",
+   "Strong understanding of FAIS, T.C.F., and client-centric advice principles.",
    "Proven ability to meet sales, service, and compliance targets.",
    "Client-focused with an ethical approach to advice.",
    "Enjoy solving problems.",
@@ -41,15 +39,10 @@
    "Attention to detail and high compliance awareness.",
    "Ability to work independently and within a team."
   ],
-  "documents": [
-   "CV",
-   "certified copies",
-   "Z83 form",
-   "licence"
-  ],
+  "documents": [],
   "about_employer": "FirstRand is a financial services company that supports the recruitment and advancement of individuals with disabilities.",
   "mistakes": [
-   "Not including the NQF Level 5 Certificate in the application. Add your qualification. Not mentioning FAIS understanding. Include your knowledge of FAIS in your application."
+   "Not including the NQF Level 5 Certificate in Banking, Business Administration, Customer Service, or related fields recognized by FAIS. Make sure to include your qualification. Not mentioning FAIS knowledge. Include your understanding of FAIS, TCF, and client-centric advice principles."
   ]
  }
 }

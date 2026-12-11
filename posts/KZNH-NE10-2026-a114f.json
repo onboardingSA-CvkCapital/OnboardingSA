@@ -3,34 +3,39 @@
  "hash": "70767f6ef52d9c55",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse Speciality (Grade 1-2) (ICU) at NEWCASTLE REGIONAL HOSPITAL. The role involves providing nursing care to critically ill patients and managing resources in an ICU setting.",
-  "read_first": "Applicants must have a Diploma/ degree in General Nursing and registration with the South African Council as a General Nurse and Midwifery. They must have at least 4 years of experience in nursing after registration. A Post Basic qualification in Critical Care Nursing Science is also required.",
+ "problems": [
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified.",
+  "not supported by the advert: Not attaching a detailed CV. Include a detailed CV with your application."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse Speciality (Grade 1-2) (ICU) at NEWCASTLE REGIONAL HOSPITAL. The job involves providing specialised nursing care in an ICU setting.",
+  "read_first": "Applicants must have a Diploma/ degree in General Nursing. They must have one (01) year Post Basic qualification in Critical Care Nursing Science. They must have a minimum of 4 years’ experience in nursing after registration. They must be registered with the South African Council as a General Nurse and Midwifery.",
   "duties": [
-   "Provide nursing care to critically ill patients.",
-   "Monitor ventilated patients.",
-   "Manage resources effectively.",
-   "Assist with staff supervision and patient care.",
-   "Maintain a safe and hygienic environment.",
-   "Complete patient data and partake in research.",
-   "Assist with rosters and leave arrangements.",
+   "Assist in planning and monitoring the specialized unit.",
+   "Provide a safe environment for staff, patients and the public.",
+   "Supervise nursing and housekeeping staff.",
+   "Communicate effectively with patients, relatives and clinicians.",
+   "Assist with duty rosters and leave input.",
    "Keep records and provide statistical information.",
-   "Support staff training and development.",
+   "Assist in staff training needs.",
+   "Help with orientation and induction.",
+   "Complete patient data and partake in research.",
    "Promote quality nursing care."
   ],
   "requirements": [
    "Matric/ Senior Certificate PLUS.",
    "Diploma/ degree in General Nursing.",
    "Registration with the South African Council as a General Nurse and Midwifery.",
+   "Proof of current SANC receipt (2026).",
    "One (01) year Post Basic qualification in Critical Care Nursing Science.",
-   "Minimum of 4 years appropriate experience in nursing after registration.",
+   "Minimum of 4 years’ experience in nursing after registration as a Professional Nurse with SANC in General Nursing.",
    "Certificate of Service from previous and current employer endorsed and stamped by HR.",
-   "Knowledge of nursing care process and procedures.",
+   "Knowledge of nursing care process and procedures, nursing statutes and other relevant legal frameworks.",
    "Good verbal and written communication and report writing skills.",
    "Co-ordination and liaison skills.",
    "Decision making and problem-solving skills.",
@@ -43,7 +48,8 @@
   ],
   "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent position at NEWCASTLE REGIONAL HOSPITAL.",
   "mistakes": [
-   "Including the Certificate of Service from previous and current employer endorsed and stamped by HR. The advert says this is required. Mentioning Proof of current SANC receipt (2026). The advert says this is required. Mentioning Use the new Z83 form and attach a detailed CV. The advert says this is required."
+   "Not using the new Z83 form. Use the new Z83 form as specified.",
+   "Not attaching a detailed CV. Include a detailed CV with your application."
   ]
  },
  "draft": null

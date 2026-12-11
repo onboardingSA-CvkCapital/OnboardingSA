@@ -8,13 +8,13 @@
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A valid driver’s license",
-  "not supported by the advert: Pre-entry certificate into SMS as endorsed by NSG"
+  "not supported by the advert: A valid driver’s license is required. Include it in your application.",
+  "not supported by the advert: Use the new Z83 form. Do not use the old one."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Higher Education and Training is looking for a Director: Information Technology Infrastructure Support and Operations in Pretoria. The role involves leading ICT infrastructure, networks, systems and user support across the Department.",
-  "read_first": "Applicants must have a Bachelor’s Degree or Advanced Diploma (NQF Level 7) in Information Technology or related field. They must have at least 5 years’ experience in a middle or senior managerial role in ICT. They must also have a valid driver’s license.",
+  "intro": "The Department of Higher Education and Training is looking for a Director: Information Technology Infrastructure Support and Operations in Pretoria. The role involves managing ICT infrastructure, networks, systems and user support across the Department.",
+  "read_first": "Applicants must have a Bachelor’s Degree or Advanced Diploma (NQF Level 7) in Information Technology or related field. They must have at least 5 years’ experience in a managerial role. A valid driver’s license is required. The pre-entry certificate into SMS as endorsed by NSG is also required.",
   "duties": [
    "Lead ICT infrastructure strategy and operations"
   ],
@@ -44,8 +44,11 @@
   ],
   "about_employer": "The Department of Higher Education and Training is responsible for higher education and training in South Africa.",
   "mistakes": [
-   "Not completing the Z83 form correctly. Follow the instructions on the DHET website careers page."
+   "Using the old Z83 form instead of the new one. Use the new Z83 form as stated."
   ],
-  "Not attaching a detailed CV. Include a comprehensive CV with your application.": "Not submitting certified documents/copies of qualifications. Only shortlisted candidates will be required to submit these documents."
+  "Not including the pre-entry certificate into SMS as endorsed by NSG. Include it as it is a required qualification.": [
+   "A valid driver’s license is required. Include it in your application.",
+   "Use the new Z83 form. Do not use the old one."
+  ]
  }
 }

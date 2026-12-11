@@ -5,8 +5,39 @@
  "written": "2026-12-11",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "not supported by the advert: Valid driver's licence.",
+  "not supported by the advert: Must be a resident of Limpopo.",
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified. Not including a detailed CV. Include a detailed CV with your application."
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (Limpopo) is hiring a Deputy Director: ICT Infrastructure and Operations. The post is based in Polokwane and involves managing IT infrastructure and supporting enterprise servers.",
+  "read_first": "Applicants must have a National Senior Certificate / Grade 12 / Matric plus NQF level 6. They must also use the new Z83 form and include a detailed CV.",
+  "duties": [
+   "Develop policies and guidelines.",
+   "Manage IT infrastructure maintenance.",
+   "Create database structures.",
+   "Support enterprise servers.",
+   "Handle human and physical resources."
+  ],
+  "requirements": [
+   "National Senior Certificate / Grade 12 / Matric.",
+   "NQF level 6.",
+   "Valid driver's licence.",
+   "Must be a resident of Limpopo.",
+   "Use the new Z83 form.",
+   "Include a detailed CV."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (Limpopo) is based in Polokwane and is looking for someone to manage ICT infrastructure and operations.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form as specified. Not including a detailed CV. Include a detailed CV with your application."
+  ]
+ }
 }

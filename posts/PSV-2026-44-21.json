@@ -3,27 +3,44 @@
  "hash": "1c624be602e7c662",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Cooperative Governance wants a Director: Specialised HR Services in Pretoria. The job is permanent and pays R1,317,384 a year.",
-  "read_first": "You need an undergraduate degree in Work Study, Human Resource Management, Management Services, Industrial Psychology, Labour Relations or equivalent. You must have 5 years of relevant managerial experience. You must have a Driver’s License.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Listing core competencies as requirements. Only include qualifications and experience stated in the advert. Mentioning knowledge of specific laws and systems as requirements. Only include what is stated in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Cooperative Governance is hiring a Director: Specialised HR Services in Pretoria. The role involves managing human resources and supporting organisational development.",
+  "read_first": "Applicants must have an undergraduate qualification in specific fields at NQF Level 7. They must have 5 years of managerial experience. A driver’s license is required. Applications must be sent electronically.",
   "duties": [
-   "Direct organisational design and job evaluation services. Oversee human resource planning. Promote employee health and wellness. Manage gender mainstreaming. Provide labour relations services. Ensure corporate governance."
+   "Direct organisational design and job evaluation services.",
+   "Oversee human resource planning.",
+   "Promote employee health and wellness.",
+   "Manage labour relations.",
+   "Ensure sound corporate governance."
   ],
   "requirements": [
-   "Undergraduate qualification in Work Study/Human Resource Management/Management Services/Industrial Psychology/Labour Relations at NQF Level 7 as recognised by SAQA or equivalent. 5 years of relevant experience in middle/senior managerial level in the relevant field. Proficient in Microsoft Office packages (MS Word, MS PowerPoint, MS Teams, MS Excel and Outlook etc.). Complete Nyukela Senior Management Pre-Entry Programme before appointment. Have a Driver’s License. Show Strategic Capacity and Leadership. Show People Management and Empowerment. Show Programme and Project Management. Show Financial Management. Show Change Management. Show Knowledge Management. Show Service Delivery Innovation. Show Problem Solving and Analysis. Show Client Orientation and Customer Focus. Show Communication. Show knowledge of Public Service Management Framework. Show knowledge of Public Service Act. Show knowledge of Public Service Regulations. Show knowledge of Collective agreements. Show knowledge of Labour Relations Act. Show knowledge of Gender and Disability Mainstreaming. Show knowledge of Employee Health and Wellness. Show knowledge of PERSAL, Evaluate System."
+   "Undergraduate qualification in Work Study/Human Resource Management/Management Services/Industrial Psychology/Labour Relations at NQF Level 7 as recognised by SAQA or equivalent. 5 years of relevant experience in middle/senior managerial level.",
+   "Proficient in Microsoft Office packages.",
+   "Nyukela Senior Management Pre-Entry Programme completed before appointment.",
+   "Driver’s License.",
+   "Knowledge of Public Service Management Framework.",
+   "Knowledge of Public Service Act.",
+   "Knowledge of Public Service Regulations.",
+   "Knowledge of Collective agreements.",
+   "Knowledge of Labour Relations Act.",
+   "Knowledge of Gender and Disability Mainstreaming.",
+   "Knowledge of Employee Health and Wellness."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Cooperative Governance is based in Pretoria. It is looking for a permanent Director: Specialised HR Services.",
+  "about_employer": "The Department of Cooperative Governance is based in Pretoria and offers a permanent position.",
   "mistakes": [
-   "Not completing the Nyukela Senior Management Pre-Entry Programme. Complete it before appointment.",
-   "Not attaching a detailed CV. Include a detailed CV with your application.",
-   "Not using the Z83 form. Use the new Z83 form when submitting your application."
+   "Listing core competencies as requirements. Only include qualifications and experience stated in the advert. Mentioning knowledge of specific laws and systems as requirements. Only include what is stated in the advert."
   ]
  },
  "verified": true

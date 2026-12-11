@@ -3,36 +3,36 @@
  "hash": "85c7e68833626faa",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the National Diploma Technical at NQF6 with 240 credits. Make sure to include it. Not having 3 years technical services experience. Ensure you meet this requirement."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is hiring a Senior Technician Maintenance - Turbine at Medupi Power Station. The role involves developing and implementing optimised systems and processes for turbine maintenance.",
   "read_first": "You must have a National Diploma Technical at NQF6 with 240 credits. You need 3 years of technical services experience.",
   "duties": [
-   "Follow safety regulations.",
-   "Provide technical advice and support.",
-   "Address technical issues.",
-   "Recommend maintenance improvements.",
-   "Manage projects and contracts.",
-   "Ensure equipment and employee safety.",
-   "Develop work packages.",
-   "Evaluate modifications.",
-   "Improve fault finding methods.",
-   "Maintain quality control."
+   "Ensure safety consciousness and professionalism",
+   "Coach and develop team members",
+   "Follow operating regulations for high voltage systems",
+   "Manage projects and contracts",
+   "Control quality and maintenance processes",
+   "Develop scope of work and work packages",
+   "Recommend maintenance improvements",
+   "Provide technical advice and support",
+   "Evaluate modifications and fault finding methods",
+   "Attend to equipment and employee safety"
   ],
   "requirements": [
-   "Have a National Diploma Technical at NQF6 with 240 credits. Have 3 years technical services experience."
+   "National Diploma Technical at NQF6 with 240 credits",
+   "3 years Technical services"
   ],
   "documents": [],
-  "about_employer": "Eskom is hiring for a position at Medupi Power Station.",
+  "about_employer": "Eskom is the employer. The position is at Medupi Power Station in Limpopo.",
   "mistakes": [
-   "Not including the National Diploma Technical at NQF6 with 240 credits. Make sure to include it. Not having 3 years technical services experience. Ensure you meet this requirement."
+   "Not stating the National Diploma Technical at NQF6 with 240 credits. Include this qualification exactly as written.",
+   "Not mentioning 3 years of technical services experience. Include this in your application."
   ]
- }
+ },
+ "draft": null
 }

@@ -3,27 +3,48 @@
  "hash": "d770c8446f4bd451",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring an Assistant Director: Credit Management. The post is based in Polokwane and involves managing credit processes and financial reporting.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Financial Accounting or related field. They must have 3 years of supervisory experience in Expenditure Management. A valid driver’s license is required unless the applicant has a disability.",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Not quoting the reference number LPT/168. Include the reference number in your application.",
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified.",
+  "not supported by the advert: Not attaching a detailed CV. Include a detailed CV with your application."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Provincial Treasury (Limpopo) is hiring an Assistant Director: Credit Management in Polokwane. The role involves managing credit processes and ensuring compliance with financial regulations.",
+  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification. They must have 3 years of supervisory experience in Expenditure Management. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
-   "Develop credit management service. Authorize payments to suppliers and employees. Prepare monthly funds requisition. Compile monthly and quarterly reports. Ensure payments are processed within 30 days. Support audit issues."
+   "Develop credit management services for the department.",
+   "Pre-authorize and final authorize payments to suppliers and employees.",
+   "Prepare monthly funds requisition.",
+   "Compile monthly and quarterly reports.",
+   "Ensure payments are processed within 30 days.",
+   "Support with audit issues."
   ],
   "requirements": [
-   "National Senior Certificate. NQF level 7 qualification in Financial Accounting/Management Accounting/Cost & Management Accounting/Financial Information Systems/Financial Management. 3 years’ supervisory experience in Expenditure Management with LOGIS/BAS and PERSAL. Valid vehicle driver’s license. Knowledge of Managerial functions. Knowledge of Finance, BAS, LOGIS & PERSAL. Knowledge of Human Resource matters. Planning & organising skills. Compilation of reports. Computer skills. Ability to interpret policies. Financial Management. Innovative thinking. Report writing. Ability to operate computer. Leadership. Conflict management."
+   "National Senior Certificate.",
+   "NQF level 7 qualification in Financial Accounting/Management Accounting/Cost & Management Accounting/Financial Information Systems/Financial Management as recognized by SAQA. 3 years’ functional supervisory experience in Expenditure Management with LOGIS/BAS and PERSAL.",
+   "Valid vehicle driver’s license (with exception of persons with disabilities).",
+   "Knowledge of Managerial functions.",
+   "Knowledge of Finance, BAS, LOGIS & PERSAL.",
+   "Knowledge of Human Resource matters.",
+   "Planning & organising skills.",
+   "Compilation of reports.",
+   "Computer skills.",
+   "Ability to interpret policies.",
+   "Financial Management.",
+   "Innovative thinking."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and offers a permanent position in Financial Accounting.",
+  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and offers a permanent position.",
   "mistakes": [
-   "Not quoting the reference number LPT/168. Include the reference number in your application.",
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
+   "Not quoting the reference number LPT/168. Include the reference number in your application. Not using the new Z83 form. Use the new Z83 form as specified. Not attaching a detailed CV. Include a detailed CV with your application."
   ]
  }
 }

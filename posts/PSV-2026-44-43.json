@@ -3,45 +3,46 @@
  "hash": "c7f2456f59e6ad6f",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Using the wrong reference number. Quote DEE2026/027 in your application.",
-  "not supported by the advert: Sending an incomplete application. Include the Z83 form and a detailed CV.",
-  "not supported by the advert: Not quoting the reference number in the email. Make sure to include DEE2026/027 when you apply."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Electricity and Energy is hiring a Director: Legislative Drafting. The post is based in Pretoria, Gauteng. The role involves managing and developing regulatory frameworks for the energy sector.",
-  "read_first": "Applicants must have a Degree in Law at NQF level 7. They must have 5 years of experience in a middle or senior managerial role in policy development. A Pre-entry SMS certificate (Nyukela) is required.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Electricity and Energy is looking for a Director: Legislative Drafting. The post is based in Pretoria, Gauteng. The role involves managing and developing regulatory frameworks for the energy sector.",
+  "read_first": "Applicants must have a Degree in Law at NQF level 7. They must also have a Pre-entry SMS certificate (Nyukela) and 5 years of managerial experience in policy development.",
   "duties": [
-   "Manage and plan strategic regulatory directions for energy sector policy initiatives."
+   "Manage strategic regulatory directions for energy sector policy initiatives.",
+   "Analyse and evaluate existing legislation and regulatory frameworks.",
+   "Lead consultative processes with government and industry stakeholders.",
+   "Provide policy advice to senior officials.",
+   "Liaise with local and international bodies for legislation harmonisation.",
+   "Manage the Directorate."
   ],
-  "Analyse and evaluate existing legislation and regulatory frameworks.": "Lead consultative processes with government and industry stakeholders on energy sector regulations.",
-  "Provide support and advice to senior officials on policy-related matters.": "Liaise with local and international bodies to promote legislation harmonisation.",
-  "Manage the Directorate.": "",
   "requirements": [
-   "A Degree in Law (B Proc, BCom Law, LLB) at NQF level 7 recognised by SAQA."
+   "A Degree in Law (B Proc, BCom Law, LLB) at NQF level 7 recognised by SAQA.",
+   "A Pre-entry SMS certificate (Nyukela). 5 years of experience at a middle/senior managerial level in policy development field.",
+   "Knowledge of Policy Development Process.",
+   "Knowledge of energy sector.",
+   "Knowledge of Project Management.",
+   "Knowledge of Financial Management.",
+   "Knowledge of Departmental policies and procedures.",
+   "Knowledge of other government departmental policies and procedures (especially economic cluster).",
+   "Skills in Leadership.",
+   "Skills in Management.",
+   "Skills in Planning and Organising.",
+   "Skills in Project Management."
   ],
-  "A Pre-entry SMS certificate (Nyukela).": "5 years of experience at a middle/senior managerial level in policy development field.",
-  "Knowledge of Policy Development Process.": "Knowledge of the energy sector.",
-  "Knowledge of Project Management.": "Knowledge of Financial Management.",
-  "Knowledge of Departmental policies and procedures.": "Knowledge of other government departmental policies and procedures (especially economic cluster).",
-  "Skills in Leadership.": "Skills in Management.",
-  "Skills in Planning and Organising.": "Skills in Project Management.",
-  "Skills in Communication (Verbal and Written).": "Skills in Policy analysis and Development.",
-  "Skills in Computer and Presentation skills.": "Skills in Interpersonal and Language skills.",
-  "Thinking Demand: Analytical, Innovative, Creativity, Decision reasoning/Making.": "",
   "documents": [
-   "Z83 form"
+   "Z83 form",
+   "detailed CV"
   ],
-  "detailed CV": "",
-  "about_employer": "The Department of Electricity and Energy is responsible for managing electricity and energy policy in South Africa.",
+  "about_employer": "The Department of Electricity and Energy is responsible for energy sector policy and regulation.",
   "mistakes": [
-   "Using the wrong reference number. Quote DEE2026/027 in your application."
-  ],
-  "Sending an incomplete application. Include the Z83 form and a detailed CV.": "Not quoting the reference number in the email. Make sure to include DEE2026/027 when you apply."
- }
+   "Not using the new Z83 form. Use the new Z83 form.",
+   "Not attaching a detailed CV. Attach a detailed CV.",
+   "Not quoting the reference number DEE2026/027. Quote DEE2026/027 in your application."
+  ]
+ },
+ "draft": null
 }

@@ -3,19 +3,25 @@
  "hash": "335c16c8e8d2b186",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning the need to be registered with the NPA. The advert does not state this requirement. Do not assume registration is needed unless stated."
- ],
- "post": null,
- "draft": {
-  "intro": "The National Prosecuting Authority is hiring a State Advocate for DPP Limpopo in Polokwane. The role involves prosecuting criminal cases and representing the State in court.",
-  "read_first": "Applicants must have an LLB and at least 5 years’ post qualification legal experience. They must also have the right of appearance under section 25(2) of the NPA Act, 32 of 1998.",
+ "problems": [],
+ "post": {
+  "intro": "The National Prosecuting Authority is hiring a State Advocate for DPP Limpopo in Polokwane. This is a permanent position involving legal work in criminal cases.",
+  "read_first": "Applicants must have an LLB and at least 5 years’ post qualification legal experience. They must use the new Z83 form and include the reference number RECRUIT 2026/467 in their email subject line.",
   "duties": [
-   "Study and guide the investigations in case dockets."
+   "Study case dockets.",
+   "Decide to start criminal proceedings.",
+   "Draft court documents.",
+   "Represent the State in courts.",
+   "Prepare cases for court.",
+   "Present the State’s case.",
+   "Argue cases in court.",
+   "Attend to legal representations.",
+   "Appear in court for criminal matters.",
+   "Follow NPA code of conduct."
   ],
   "Decide on the institution of and conduct criminal proceedings.": "Draft charge sheets, indictments and other court documents.",
   "Represent the State in all courts.": "Prepare a case for court, including the acquisition of additional evidence and draft charge sheets and indictments.",
@@ -23,7 +29,17 @@
   "Appear in court in motion application pertaining to criminal matters and in general conduct prosecution on behalf of the state.": "Perform all duties related thereto in accordance with the code of conduct policy and directives of the NPA.",
   "Promote partner integration, community involvement and customer satisfaction in conjunction with partners in the criminal justice system.": "requirements",
   "requirements": [
-   "An LLB."
+   "An LLB.",
+   "For serving prosecutors seeking promotion any appropriate legal qualification.",
+   "Right of appearance as contemplated in section 25(2) of the NPA Act, 32 of 1998.",
+   "At least 5 years’ post qualification legal experience.",
+   "Demonstrable competency in acting independently, professionally, accountably, and with Credibility.",
+   "High level of proficiency in prosecuting/litigating and presenting/arguing cases in court.",
+   "Experience in guiding criminal investigations and giving instructions in law and statutory offences.",
+   "Interpersonal skills.",
+   "Knowledge of and or experience in prosecution/litigation of the Prevention of Organised Crime Act (POCA) matters.",
+   "Written and verbal communication skills.",
+   "Ability to work independently."
   ],
   "For serving prosecutors seeking promotion any appropriate legal qualification.": "Right of appearance as contemplated in section 25(2) of the NPA Act, 32 of 1998.",
   "At least 5 years’ post qualification legal experience.": "Demonstrable competency in acting independently, professionally, accountably, and with Credibility.",
@@ -34,9 +50,10 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The National Prosecuting Authority is responsible for prosecuting criminal cases and representing the State in court.",
+  "about_employer": "The National Prosecuting Authority is responsible for prosecuting criminal cases in South Africa.",
   "mistakes": [
-   "Mentioning the need to be registered with the NPA. The advert does not state this requirement. Do not assume registration is needed unless stated."
+   "Not including the reference number RECRUIT 2026/467 in the email subject line. Add the reference number to your email subject line. Sending a CV without the reference number. Include the reference number in your email subject line."
   ]
- }
+ },
+ "draft": null
 }

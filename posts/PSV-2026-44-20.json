@@ -6,28 +6,21 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Nyukela Senior Management Pre-Entry Programme must be completed before appointment.",
-  "not supported by the advert: Not completing the Nyukela Senior Management Pre-Entry Programme. Complete the programme before applying.",
-  "not supported by the advert: Not quoting the reference number. Include D-IKM/01 in your application.",
-  "not supported by the advert: Not using the Z83 form. Use the new Z83 form with your application."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Cooperative Governance is looking for a Director: Information and Knowledge Management in Pretoria. The role involves managing knowledge strategies and processes for the department and its provinces.",
-  "read_first": "You must have an Undergraduate qualification in Information Science or equivalent at NQF Level 7. You need 5 years of managerial experience. A valid driver’s license is required. You must quote the reference number D-IKM/01.",
+  "intro": "The Department of Cooperative Governance is hiring a Director: Information and Knowledge Management in Pretoria. The role involves managing knowledge strategies and processes for the department and municipalities.",
+  "read_first": "Applicants must have an Undergraduate qualification at NQF Level 7 in Information Science or equivalent. They must have 5 years of managerial experience. A valid driver’s license is required. Applications must be sent to dcog21@tttrecruitment.co.za with reference number D-IKM/01.",
   "duties": [
-   "Oversee the development of knowledge management strategy.",
-   "Oversee the development of knowledge management processes.",
-   "Oversee the development of knowledge management frameworks.",
-   "Oversee coordination of case studies and best practices.",
+   "Oversee development of knowledge management strategy.",
+   "Oversee development of knowledge management processes.",
+   "Oversee monitoring of knowledge management frameworks.",
+   "Oversee coordination of case studies documentation.",
    "Oversee facilitation of knowledge sharing.",
-   "Monitor knowledge management guidelines.",
-   "Support information sharing activities.",
-   "Develop tools for knowledge management.",
-   "Coordinate documentation of lessons learned.",
-   "Ensure knowledge management is implemented across provinces."
+   "Support information sharing activities."
   ],
   "requirements": [
    "Undergraduate qualification in Information Science/Information Systems/Knowledge Management or equivalent at NQF Level 7 as recognised by SAQA. 5 years relevant experience at middle/senior managerial level.",
@@ -47,7 +40,7 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Cooperative Governance is based in Pretoria. It is looking for a permanent Director: Information and Knowledge Management.",
+  "about_employer": "The Department of Cooperative Governance is based in Pretoria and is looking for a Director to manage knowledge strategies and processes.",
   "mistakes": [
    "Not completing the Nyukela Senior Management Pre-Entry Programme. Complete the programme before applying. Not quoting the reference number. Include D-IKM/01 in your application. Not using the Z83 form. Use the new Z83 form with your application."
   ]

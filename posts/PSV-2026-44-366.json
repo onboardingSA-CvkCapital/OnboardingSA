@@ -3,10 +3,40 @@
  "hash": "5b02389e9192ce29",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Driver/Messenger. The post is based in Thabo Mofutsanyana District Qwa Qwa and involves delivering and collecting mail, parcels and documents.",
+  "read_first": "Applicants must have a NQF3 (Grade 10) or ability to read and write. They must have a valid Driver’s License with PDP and 7 to 12 months relevant driving experience.",
+  "duties": [
+   "Deliver mail, files, documents and parcels to addresses",
+   "Collect mail, files, documents and parcels from addressor",
+   "Record contents and physical addresses in the delivery book/register",
+   "Ensure recipient signs on the delivery book/register",
+   "Sort and arrange correspondence in the registry",
+   "Collect, distribute and circulate correspondences (mail, parcels, documents and files)",
+   "Record and control correspondence register",
+   "Sort mail, files, documents and parcels",
+   "Ensure items to collect are sealed and addressed",
+   "Drive light and medium motor vehicles to transport passengers and deliver other items (mail and documents)"
+  ],
+  "requirements": [
+   "NQF3 (Grade 10) or ability to read and write",
+   "Valid Driver’s License with PDP",
+   "7 to 12 months relevant driving experience"
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is based in Thabo Mofutsanyana District Qwa Qwa.",
+  "mistakes": [
+   "Not using the correct reference number. Quote DM/DC19 when applying.",
+   "Not using the Z83 form. Use the new Z83 form as instructed."
+  ]
+ },
+ "draft": null
 }

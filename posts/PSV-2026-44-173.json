@@ -3,25 +3,30 @@
  "hash": "8429847f17f11255",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Office of the Chief Justice is hiring a Messenger in Bloemfontein. The job involves delivering and handling mail for the Supreme Court of Appeal.",
+ "problems": [
+  "not supported by the advert: Grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA and a Public Driver’s Permit (PDP) will serve as an added advantage.",
+  "not supported by the advert: documents: [\"Z83 form\", \"detailed CV\"]",
+  "not supported by the advert: mistakes: [\"Not using the Z83 form. Use the new Z83 form as instructed. Not attaching a detailed CV. Include a detailed CV with your application.\"]"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Office of the Chief Justice is hiring a Messenger in Bloemfontein. The role involves handling post, delivering mail, and supporting court operations.",
   "read_first": "You must have a grade ten or equivalent qualification. You need a valid driver’s license. Preference is given to candidates who meet Employment Equity goals.",
   "duties": [
-   "Handle post and deliver mail.",
-   "Collect mail from the Post Office.",
-   "Distribute letters to Judges and staff.",
-   "Update electronic registers.",
-   "Complete waybills for courier services.",
+   "Handle post, deliver and collect mail.",
+   "Distribute letters to and from judges.",
+   "Record mail in registers.",
+   "Complete waybills for couriers.",
    "Seal parcels properly.",
    "Contact couriers for collection.",
    "Drive inside and outside Bloemfontein.",
-   "Take Judges’ vehicles to merchants and car wash.",
-   "Keep track of license discs and fuel cards."
+   "Take judges’ vehicles to merchants.",
+   "Keep track of license discs and fuel cards.",
+   "Submit weekly flight schedules."
   ],
   "requirements": [
    "A grade ten (10)/ABET level three (3) or equivalent qualification as recognised by SAQA.",
@@ -38,8 +43,7 @@
   ],
   "about_employer": "The Office of the Chief Justice is based in the Supreme Court of Appeal Bloemfontein.",
   "mistakes": [
-   "Using the wrong form. Use the new Z83 form.",
-   "Not quoting the reference number. Include 2026/197/OCJ in your application."
+   "Not using the Z83 form. Use the new Z83 form as instructed. Not attaching a detailed CV. Include a detailed CV with your application."
   ]
  },
  "draft": null

@@ -6,11 +6,9 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Not quoting the reference number LDARD 7/12/2026. Quote the reference number on the application.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-  "not supported by the advert: Not including the PERSAL Training Certificate. Include the PERSAL Training Certificate in your application."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {

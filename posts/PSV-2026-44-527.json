@@ -3,10 +3,42 @@
  "hash": "66191e3eed20bf07",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Education (Limpopo) is hiring 7 Senior Administrative Officer: Security and Facilities Management posts. These are permanent roles in Limpopo, focusing on security and facilities management across various districts and offices.",
+  "read_first": "Applicants must have a Matric/Grade 12 and NQF level 6 qualification in Financial/Risk Management or Security Management. They must have 3 to 5 years of relevant experience. A valid driver’s license is required unless the applicant has a disability.",
+  "duties": [
+   "Monitor access control to prevent unauthorized entry.",
+   "Authorize equipment, documents, and stores moving in or out.",
+   "Monitor and support during emergencies.",
+   "Perform administrative and related functions.",
+   "Administer key control systems.",
+   "Identify risks and threats to security.",
+   "Provide information to investigating officers about incidents.",
+   "Report faulty equipment or systems.",
+   "Administer control room operations to protect assets.",
+   "Review footages upon request through proper procedures."
+  ],
+  "requirements": [
+   "Matric/Grade 12 plus NQF level 6 qualification as recognized by SAQA in Financial/Risk Management/Security Management or related qualification.",
+   "Grade-B PSIRA certificate will be an added advantage.",
+   "At least 3 - 5 years relevant experience in Security & Facilities Management or related field.",
+   "A valid driver’s license except for people with disabilities.",
+   "Knowledge of Criminal Procedure Act, Minimum Information Security Standard, Control of Access to Public Premises and Vehicles Act, Computer literacy, and Occupational Health and Safety Act [OHS].",
+   "Must be willing to undergo security vetting."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Education (Limpopo) is responsible for managing education services across the province, including security and facilities management in various districts and offices.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form as specified. Not quoting the reference number. Include the reference number LDOE 06/09/2026 in your application."
+  ]
+ },
+ "draft": null
 }
