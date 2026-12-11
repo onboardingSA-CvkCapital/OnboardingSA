@@ -1,0 +1,91 @@
+"""Check every page of the built site. Prints each problem and exits with an error if any are found,
+so the GitHub run turns red and GitHub emails the owner.
+
+Checks:
+  1. every internal link and image points to a file that exists
+  2. every job page has a title, an employer, an apply or advert link, and valid JobPosting structured data
+  3. every sitemap URL exists and is indexable; no noindex page is in the sitemap
+  4. ads appear only on guides and the Z83 tool
+  5. no em or en dashes in page text
+  6. nothing links to apply.html (not public yet)
+  7. job pages built from a post show every post section
+"""
+import glob, html, json, os, re, sys
+
+SITE = "https://www.onboardingsa.co.za"
+AD_OK = re.compile(r"^(guide-[\w-]+|z83)\.html$")
+problems = []
+
+
+def bad(page, msg):
+    problems.append(f"{page}: {msg}")
+
+
+pages = sorted(glob.glob("*.html") + glob.glob("jobs/*.html") + glob.glob("employers/*.html"))
+texts = {p: open(p, encoding="utf-8").read() for p in pages}
+
+for p, t in texts.items():
+    base = os.path.dirname(p)
+    for ref in re.findall(r'(?:href|src)="([^"]+)"', t):
+        if "${" in ref or re.match(r"^(https?:|mailto:|tel:|javascript:|#|data:)", ref):
+            continue
+        clean = ref.split("#")[0].split("?")[0]
+        path = os.path.normpath(clean.lstrip("/") if clean.startswith("/") else os.path.join(base, clean))
+        if clean.endswith("/"):
+            path = os.path.join(path, "index.html")
+        if path in ("", "."):
+            continue
+        if not os.path.exists(path):
+            bad(p, f"broken link {ref}")
+        if path.endswith("apply.html"):
+            bad(p, "links to apply.html")
+    body = re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>", " ", t)
+    visible = html.unescape(re.sub(r"<[^>]+>", " ", body))
+    if "—" in visible or "–" in visible:
+        bad(p, "contains an em or en dash")
+    has_ads = "adsbygoogle" in t
+    if has_ads and not AD_OK.match(os.path.basename(p)) or (has_ads and "/" in p):
+        bad(p, "carries ads but is not a guide or the Z83 tool")
+
+for p in glob.glob("jobs/*.html"):
+    t = texts[p]
+    if "noindex" in t[:4000] and "<h1" not in t:
+        continue
+    if not re.search(r"<h1[^>]*>\s*\S", t):
+        bad(p, "no job title")
+    if 'class="apply"' not in t:
+        bad(p, "no apply or official advert link")
+    m = re.search(r'<script type="application/ld\+json">(.*?)</script>', t, re.S)
+    if not m:
+        bad(p, "no structured data")
+    else:
+        try:
+            d = json.loads(m.group(1))
+            for k in ("title", "datePosted", "hiringOrganization", "description"):
+                if not d.get(k):
+                    bad(p, f"structured data missing {k}")
+            if d.get("@type") != "JobPosting":
+                bad(p, "structured data is not a JobPosting")
+        except ValueError:
+            bad(p, "structured data is not valid JSON")
+    if "Read this first:" in t:
+        for h in ("What the role involves", "Minimum requirements", "Common application mistakes"):
+            if h not in t:
+                bad(p, f"post is missing the section {h}")
+
+try:
+    sm = open("sitemap.xml", encoding="utf-8").read()
+except OSError:
+    sm = ""
+    bad("sitemap.xml", "missing")
+for u in re.findall(r"<loc>([^<]+)</loc>", sm):
+    path = u.replace(SITE, "").lstrip("/") or "index.html"
+    if not os.path.exists(path):
+        bad("sitemap.xml", f"lists a missing page {u}")
+    elif 'name="robots" content="noindex' in texts.get(path, ""):
+        bad("sitemap.xml", f"lists a noindex page {u}")
+
+for line in problems[:300]:
+    print(line)
+print(f"Checked {len(pages)} pages: {len(problems)} problems.")
+sys.exit(1 if problems else 0)

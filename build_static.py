@@ -251,7 +251,25 @@ FOOT = """    </div>
 
 ALL_JOBS = []
 
+APPLY_LINE = re.compile(r"^(How to apply|Reference number to quote|Closing date)\b", re.I)
+
+
+def our_post(j):
+    """The OnboardingSA write-up of this advert (write_posts.py), if one passed its checks for this exact advert."""
+    from write_posts import load, advert_hash
+    rec = load(j.get("id", ""))
+    if rec and not rec.get("failed") and rec.get("post") and rec.get("hash") == advert_hash(j):
+        return rec["post"]
+    return None
+
+
+def apply_lines(j):
+    """The advert's own application instructions, kept word for word: addresses and references must be exact."""
+    return [l.strip() for l in (j.get("about_role") or "").split("\n") if APPLY_LINE.match(l.strip())]
+
+
 def render(j):
+    post=our_post(j)
     title=esc(j.get("job_title"))
     employer=esc(j.get("employer"))
     jid=j.get("id","")
@@ -284,7 +302,9 @@ def render(j):
     schema={
         "@context":"https://schema.org/","@type":"JobPosting",
         "title":j.get("job_title",""),
-        "description":(j.get("about_role","")+" "+j.get("responsibilities","")+" "+j.get("requirements","")).strip() or j.get("job_title",""),
+        "description":(" ".join([post["intro"], post["read_first"], "Duties: "+"; ".join(post["duties"]),
+                                 "Requirements: "+"; ".join(post["requirements"])]+apply_lines(j)) if post else
+                       (j.get("about_role","")+" "+j.get("responsibilities","")+" "+j.get("requirements","")).strip()) or j.get("job_title",""),
         "datePosted":j.get("posted_date","") or TODAY_ISO,
         "validThrough":j.get("closing_date","") or None,
         "employmentType":emptype_schema(j.get("employment_type","")),
@@ -299,7 +319,10 @@ def render(j):
     schema_json=json.dumps(schema, ensure_ascii=False)
 
     # thin pages (little unique content) get noindex and are left out of the sitemap
-    unique_words=len((f"{j.get('about_role','')} {j.get('responsibilities','')} {j.get('requirements','')}").split())
+    if post:
+        unique_words=len(" ".join([post["intro"], post["read_first"]]+post["duties"]+post["requirements"]).split())
+    else:
+        unique_words=len((f"{j.get('about_role','')} {j.get('responsibilities','')} {j.get('requirements','')}").split())
     is_thin = unique_words < THIN_WORDS or not (to_list(j.get("responsibilities")) or to_list(j.get("requirements")))
     robots = '<meta name="robots" content="noindex,follow">\n' if is_thin else ''
 
@@ -340,7 +363,20 @@ def render(j):
                  f'OnboardingSA never charges you and never collects your application.</p>') if apply_url else ""
 
     sections=""
-    if j.get("about_role"):
+    if post:
+        sections+=(f'<div class="section"><p>{esc(post["intro"])}</p>'
+                   f'<p><strong>Read this first:</strong> {esc(post["read_first"])}</p></div>')
+        sections+='<div class="section"><h2>What the role involves</h2><ul>'+li_items(post["duties"])+'</ul></div>'
+        sections+='<div class="section"><h2>Minimum requirements</h2><ul>'+li_items(post["requirements"])+'</ul></div>'
+        how=apply_lines(j)
+        if how:
+            sections+='<div class="section"><h2>How to apply</h2>'+"".join(f'<p>{esc(l)}</p>' for l in how)+'</div>'
+        if post.get("documents"):
+            sections+='<div class="section"><h2>Documents to prepare</h2><ul>'+li_items(post["documents"])+'</ul></div>'
+        sections+='<div class="section"><h2>Common application mistakes</h2><ul>'+li_items(post["mistakes"])+'</ul></div>'
+        if post.get("about_employer"):
+            sections+=f'<div class="section"><h2>About {employer}</h2><p>{esc(post["about_employer"])}</p></div>'
+    elif j.get("about_role"):
         sections+=f'<div class="section"><h2>About the role</h2><p>{esc(j.get("about_role"))}</p></div>'
     resp=to_list(j.get("responsibilities"))
     if resp:

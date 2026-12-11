@@ -1,0 +1,206 @@
+"""Write each job as an OnboardingSA post with a local open model (Qwen3 8B through Ollama on the GitHub runner).
+
+No API key and no cost: the model runs on the runner itself. Each post is saved in posts/<page id>.json with a
+hash of the advert it was written from, so it is written once and rewritten only when the advert changes.
+
+Every post must pass check() before it is saved as usable: each number, each acronym and each email address in
+the post must appear in the advert, and banned hype words and dashes are not allowed. A post that fails is sent
+back to the model with the problems listed, up to RETRIES times. If it still fails, it is saved with
+"failed": true and the page keeps showing the employer's advert.
+
+Usage:
+  python write_posts.py --shard 3 --shards 20          # write pending posts for shard 3 of 20
+  python write_posts.py --ids pilot_ids.txt            # write only these job ids
+  python write_posts.py --pending                      # print how many posts are pending
+"""
+import argparse, hashlib, json, os, re, sys, time, urllib.request
+
+MODEL = os.environ.get("POST_MODEL", "qwen3:8b")
+OLLAMA = os.environ.get("OLLAMA_URL", "http://localhost:11434")
+POSTS = "posts"
+RETRIES = 2
+MAX_SECONDS = int(os.environ.get("MAX_SECONDS", str(5 * 3600)))   # stop cleanly before GitHub's 6 hour limit
+BANNED = ["exciting", "dynamic", "amazing", "opportunity awaits", "passionate", "thrilled", "fast-paced",
+          "look no further", "dream job", "don't miss", "—", "–"]
+
+RULES = """You rewrite one South African job advert into a short, clear post for job seekers.
+
+Facts:
+- Use ONLY facts stated in the advert. Never add pay, dates, benefits, places, years, qualifications or duties that are not in it.
+- Copy every number, date, amount, qualification name, registration body and acronym exactly as the advert writes it.
+- If the advert does not say something, leave it out. Do not guess.
+
+Style:
+- Plain South African English. Short sentences. Rewrite in your own plain words; do not copy the advert's sentences.
+- No hype words: exciting, dynamic, amazing, opportunity awaits, passionate, thrilled, fast-paced.
+- Never use the characters — or –.
+- Write about the employer in the third person, for example "Heineken asks for..." or "The advert says...".
+
+Return JSON only, with exactly these keys:
+"intro": 2 sentences. Who is hiring, for which post, where, and what the job is about.
+"read_first": 1 or 2 sentences with the conditions that decide who can apply: minimum qualification, years of experience, licence, registration, where you must live, age. If the advert contradicts itself, say so plainly.
+"duties": up to 10 short action lines in plain words, each starting with a verb.
+"requirements": up to 12 short lines in plain words. Keep each qualification, number and registration exactly as written.
+"documents": list of the documents the advert asks applicants to send or bring (for example a CV, certified copies, a Z83 form, a licence). Only documents the advert names. Empty list if it names none.
+"about_employer": 1 or 2 sentences about the employer, only from what the advert itself says about the employer. Empty string if it says nothing.
+"mistakes": 2 or 3 specific mistakes an applicant could make with THIS advert, each saying what to do instead. Example: "Sending a CV without the SANC registration number. Add your number at the top of your CV.\""""
+
+
+def page_id(jid):
+    return re.sub(r"[^A-Za-z0-9_\-]", "-", jid)
+
+
+def advert(j):
+    head = "\n".join(f"{k}: {j.get(k) or ''}" for k in
+                     ("job_title", "employer", "location", "province", "employment_type", "salary", "closing_date"))
+    return (head + "\n\nABOUT:\n" + (j.get("about_role") or "") + "\n\nDUTIES:\n" + (j.get("responsibilities") or "")
+            + "\n\nREQUIREMENTS:\n" + (j.get("requirements") or ""))
+
+
+def advert_hash(j):
+    return hashlib.sha1(advert(j).encode("utf-8")).hexdigest()[:16]
+
+
+def ask(text, feedback=""):
+    msgs = [{"role": "system", "content": RULES}, {"role": "user", "content": "ADVERT:\n" + text}]
+    if feedback:
+        msgs.append({"role": "user", "content": "Your last answer had these problems. Fix them and return the full JSON again:\n" + feedback})
+    body = json.dumps({"model": MODEL, "stream": False, "think": False, "format": "json",
+                       "options": {"temperature": 0.2, "num_ctx": 8192}, "messages": msgs}).encode()
+    req = urllib.request.Request(OLLAMA + "/api/chat", body, {"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=1800) as r:
+        return json.loads(json.loads(r.read())["message"]["content"])
+
+
+def _norm(s):
+    return re.sub(r"[\s,]", "", s.lower())
+
+
+LIMITS = {"duties": 10, "requirements": 12, "mistakes": 3, "documents": 8}
+
+
+def tidy(post):
+    """Lists sent as one string become lists; long lists are cut to the limits."""
+    if not isinstance(post, dict):
+        return {}
+    for k, n in LIMITS.items():
+        v = post.get(k)
+        if isinstance(v, str):
+            v = [x.strip(" -*\u2022") for x in v.split("\n") if x.strip(" -*\u2022")]
+        if isinstance(v, list):
+            post[k] = [str(x).strip() for x in v if str(x).strip()][:n]
+    return post
+
+
+def check(post, src):
+    """Problems that make a post unusable. Empty list means it passed."""
+    probs = []
+    need = {"intro": str, "read_first": str, "duties": list, "requirements": list, "mistakes": list}
+    for k, t in need.items():
+        if not isinstance(post.get(k), t) or not post.get(k):
+            probs.append(f'"{k}" is missing or empty')
+    if probs:
+        return probs
+    post.setdefault("documents", [])
+    post.setdefault("about_employer", "")
+    if not isinstance(post["documents"], list) or not isinstance(post["about_employer"], str):
+        return ['"documents" must be a list and "about_employer" a string']
+    text = json.dumps(post, ensure_ascii=False)
+    nsrc = _norm(src)
+    for n in set(re.findall(r"\d[\d,\s]*\d|\d", text)):
+        if _norm(n) not in nsrc:
+            probs.append(f"the number {n.strip()} is not in the advert")
+    for a in set(re.findall(r"\b[A-Z][A-Z0-9]{1,6}\b", text)):
+        if a not in src:
+            probs.append(f"{a} is not in the advert")
+    for e in set(re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", text)):
+        if e.lower() not in src.lower():
+            probs.append(f"the email {e} is not in the advert")
+    low = text.lower()
+    for w in BANNED:
+        if w in low and w not in src.lower():
+            probs.append(f'do not use "{w}"')
+    if len(post["mistakes"]) < 2:
+        probs.append('"mistakes" needs 2 or 3 lines')
+    return probs
+
+
+def write_one(j):
+    src = advert(j)
+    post, probs, tries = None, ["not written"], 0
+    feedback = ""
+    while tries <= RETRIES:
+        tries += 1
+        try:
+            post = tidy(ask(src, feedback))
+        except Exception as e:
+            probs = [f"model error: {str(e)[:200]}"]
+            continue
+        probs = check(post, src)
+        if not probs:
+            break
+        feedback = "\n".join("- " + p for p in probs)
+    return {"id": j["id"], "hash": advert_hash(j), "model": MODEL, "written": time.strftime("%Y-%m-%d"),
+            "tries": tries, "failed": bool(probs), "problems": probs, "post": post if not probs else None}
+
+
+def load(jid):
+    p = os.path.join(POSTS, page_id(jid) + ".json")
+    try:
+        with open(p, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return None
+
+
+def pending(jobs):
+    out = []
+    for j in jobs:
+        if not j.get("id") or j.get("status", "live") != "live":
+            continue
+        if len(((j.get("responsibilities") or "") + (j.get("requirements") or "")).split()) < 25:
+            continue                                   # too little in the advert to write a post from
+        old = load(j["id"])
+        if old and old.get("hash") == advert_hash(j) and (not old.get("failed") or old.get("tries", 0) > RETRIES):
+            continue                                   # written for this exact advert (failed ones are not retried nightly)
+        out.append(j)
+    out.sort(key=lambda j: j.get("posted_date") or "", reverse=True)   # newest first
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--shard", type=int, default=0)
+    ap.add_argument("--shards", type=int, default=1)
+    ap.add_argument("--ids")
+    ap.add_argument("--pending", action="store_true")
+    a = ap.parse_args()
+    with open("jobs.json", encoding="utf-8") as f:
+        jobs = json.load(f)
+    todo = pending(jobs)
+    if a.pending:
+        print(len(todo))
+        return
+    if a.ids:
+        want = {l.strip() for l in open(a.ids) if l.strip()}
+        todo = [j for j in jobs if j.get("id") in want]
+    todo = [j for i, j in enumerate(todo) if i % a.shards == a.shard]
+    os.makedirs(POSTS, exist_ok=True)
+    start, done, failed = time.time(), 0, 0
+    for j in todo:
+        if time.time() - start > MAX_SECONDS:
+            print("time budget reached, the rest waits for the next run", file=sys.stderr)
+            break
+        t0 = time.time()
+        rec = write_one(j)
+        with open(os.path.join(POSTS, page_id(j["id"]) + ".json"), "w", encoding="utf-8") as f:
+            json.dump(rec, f, ensure_ascii=False, indent=1)
+        done += 1
+        failed += rec["failed"]
+        print(f'{j["id"]} {round(time.time() - t0)}s tries={rec["tries"]} {"FAILED " + "; ".join(rec["problems"]) if rec["failed"] else "ok"}',
+              file=sys.stderr, flush=True)
+    print(f"Shard {a.shard}/{a.shards}: {done} written, {failed} failed checks, {len(todo) - done} left.", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

@@ -121,3 +121,6 @@ jobs:
             git pull --rebase -X theirs || { git rebase --abort; exit 1; }
             sleep 5
           done
+
+      - name: Check every page
+        run: python audit_site.py

@@ -1,0 +1,103 @@
+name: Write job posts
+
+# After the nightly scrape, write an OnboardingSA post for every new or changed advert.
+# The model (Qwen3 8B) runs on GitHub's own runners through Ollama: no API key, no cost.
+# Up to 20 runners work side by side; each stops before GitHub's 6 hour limit and the rest waits for the next run.
+
+on:
+  workflow_run:
+    workflows: ["Daily job scrape"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: write-posts
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.plan.outputs.shards }}
+      count: ${{ steps.plan.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - id: plan
+        run: |
+          n=$(python write_posts.py --pending)
+          s=$(( (n + 99) / 100 )); [ $s -gt 20 ] && s=20
+          echo "count=$n" >> $GITHUB_OUTPUT
+          echo "shards=$(python -c "import json;print(json.dumps(list(range($s))))")" >> $GITHUB_OUTPUT
+          echo "$n posts pending, $s runners"
+
+  write:
+    needs: plan
+    if: needs.plan.outputs.count != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/cache@v4
+        with:
+          path: ~/.ollama/models
+          key: ollama-qwen3-8b
+      - name: Start the model
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          (OLLAMA_MODELS=$HOME/.ollama/models ollama serve > /tmp/ollama.log 2>&1 &)
+          for i in $(seq 1 30); do curl -s localhost:11434 >/dev/null && break; sleep 2; done
+          OLLAMA_MODELS=$HOME/.ollama/models ollama pull qwen3:8b
+      - name: Write posts
+        env:
+          MAX_SECONDS: '18000'
+        run: python write_posts.py --shard ${{ matrix.shard }} --shards ${{ strategy.job-total }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: posts-${{ matrix.shard }}
+          path: posts/
+          if-no-files-found: ignore
+          retention-days: 3
+
+  publish:
+    needs: [plan, write]
+    if: always() && needs.plan.outputs.count != '0'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: posts-*
+          path: posts/
+          merge-multiple: true
+      - name: Rebuild pages with the new posts
+        run: |
+          python build_static.py
+          python build_employers.py
+          python build_guides.py
+          python audit_site.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add posts jobs employers sitemap.xml *.html
+          git diff --cached --quiet && exit 0
+          git commit -m "Write job posts"
+          for i in 1 2 3; do git push && break; git pull --rebase -X theirs || { git rebase --abort; exit 1; }; sleep 5; done
