@@ -17,6 +17,7 @@ import argparse, hashlib, json, os, re, sys, time, urllib.request
 
 MODEL = os.environ.get("POST_MODEL", "qwen3:8b")
 OLLAMA = os.environ.get("OLLAMA_URL", "http://localhost:11434")
+RULES_VERSION = 2   # raise when the checks change, so earlier failures are checked again under the new rules
 POSTS = "posts"
 OUT = os.environ.get("POSTS_OUT", POSTS)     # each runner writes only its own new files here
 RETRIES = 2
@@ -137,12 +138,18 @@ or that changes its meaning (for example something called required that the adve
 shortlisted candidates presented as a requirement). Return JSON only: {"unsupported": ["...", "..."]}. Empty list if all is supported."""
 
 
+def facts_only(post):
+    """The parts of a post that state facts. "mistakes" is our advice, not a claim about the advert, so it is not
+    sent to the meaning check (the checker kept flagging advice as "not in the advert")."""
+    return {k: v for k, v in post.items() if k != "mistakes"}
+
+
 def verify(post, src):
     """Second pass: the model reads the advert and the post and lists anything the advert does not support."""
     body = json.dumps({"model": MODEL, "stream": False, "think": False, "format": "json",
                        "options": {"temperature": 0, "num_ctx": 8192},
                        "messages": [{"role": "system", "content": VERIFY},
-                                    {"role": "user", "content": "ADVERT:\n" + src + "\n\nPOST:\n" + json.dumps(post, ensure_ascii=False)}]}).encode()
+                                    {"role": "user", "content": "ADVERT:\n" + src + "\n\nPOST:\n" + json.dumps(facts_only(post), ensure_ascii=False)}]}).encode()
     req = urllib.request.Request(OLLAMA + "/api/chat", body, {"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=1800) as r:
         out = json.loads(json.loads(r.read())["message"]["content"])
@@ -154,12 +161,14 @@ def write_one(j, old=None):
     post, probs, tries, model_error = None, ["not written"], 0, False
     feedback = ""
     # A post written earlier for this exact advert, not yet meaning-checked: check it before rewriting it.
-    if old and old.get("post") and old.get("hash") == advert_hash(j):
+    prev = old and old.get("hash") == advert_hash(j) and (old.get("post") or old.get("draft"))
+    if prev:
         try:
-            probs = check(old["post"], src) or verify(old["post"], src)
+            prev = tidy(prev)
+            probs = check(prev, src) or verify(prev, src)
             if not probs:
-                return dict(old, verified=True, problems=[])
-            post, feedback = old["post"], "\n".join("- " + p for p in probs)
+                return dict(old, post=prev, draft=None, verified=True, failed=False, problems=[], rules=RULES_VERSION)
+            post, feedback = prev, "\n".join("- " + p for p in probs)
         except Exception:
             pass
     while tries <= RETRIES:
@@ -176,7 +185,8 @@ def write_one(j, old=None):
         feedback = "\n".join("- " + p for p in probs)
     return {"id": j["id"], "hash": advert_hash(j), "model": MODEL, "written": time.strftime("%Y-%m-%d"),
             "tries": tries, "failed": bool(probs), "verified": not probs, "model_error": model_error,
-            "problems": probs, "post": post if not probs else None, "draft": post if probs else None}
+            "problems": probs, "post": post if not probs else None, "draft": post if probs else None,
+            "rules": RULES_VERSION}
 
 
 def load(jid):
@@ -202,7 +212,7 @@ def pending(jobs):
         if old and old.get("hash") == advert_hash(j):
             if old.get("verified"):
                 continue                               # written and checked for this exact advert
-            if old.get("failed") and "draft" in old and not old.get("model_error"):
+            if old.get("failed") and not old.get("model_error") and old.get("rules", 1) >= RULES_VERSION:
                 continue                               # failed its checks for this advert; not retried every night
         out.append(j)
     out.sort(key=lambda j: j.get("posted_date") or "", reverse=True)   # newest first

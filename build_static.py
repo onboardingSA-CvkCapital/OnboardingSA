@@ -259,7 +259,8 @@ def our_post(j):
     from write_posts import load, advert_hash
     rec = load(j.get("id", ""))
     if rec and rec.get("verified") and rec.get("post") and rec.get("hash") == advert_hash(j):
-        return rec["post"]
+        from write_posts import tidy
+        return tidy(dict(rec["post"]))
     return None
 
 
