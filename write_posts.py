@@ -17,7 +17,7 @@ import argparse, hashlib, json, os, re, sys, time, urllib.request
 
 MODEL = os.environ.get("POST_MODEL", "qwen3:8b")
 OLLAMA = os.environ.get("OLLAMA_URL", "http://localhost:11434")
-RULES_VERSION = 2   # raise when the checks change, so earlier failures are checked again under the new rules
+RULES_VERSION = 3   # raise when the checks change, so earlier failures are checked again under the new rules
 POSTS = "posts"
 OUT = os.environ.get("POSTS_OUT", POSTS)     # each runner writes only its own new files here
 RETRIES = 2
@@ -114,7 +114,8 @@ def check(post, src):
     post.setdefault("about_employer", "")
     if not isinstance(post["documents"], list) or not isinstance(post["about_employer"], str):
         return ['"documents" must be a list and "about_employer" a string']
-    text = json.dumps(post, ensure_ascii=False)
+    # Advice in "mistakes" may name everyday things (CV, ID, Z83) the advert never spells out.
+    text = re.sub(r"\b(Z83|CV|CVs|ID)\b", " ", json.dumps(facts_only(post), ensure_ascii=False))
     nsrc = _norm(src)
     for n in set(re.findall(r"\d[\d,\s]*\d|\d", text)):
         if _norm(n) not in nsrc:
