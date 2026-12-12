@@ -48,10 +48,16 @@ def _same_post_fixed_title(r, live, col):
     hits = []
     for n, row in live:
         if (_norm(g(row, "employer")) != _norm(r.get("employer")) or _norm(g(row, "location")) != _norm(r.get("location"))
-                or _ref_stem(g(row, "reference_no")) != _ref_stem(r.get("reference_no"))):
+                or (_ref_stem(g(row, "reference_no")) != _ref_stem(r.get("reference_no"))
+                    and not (r.get("reference_no", "").startswith(g(row, "reference_no")) and re.match(r"^\d : ", g(row, "job_title"))))):
             continue
         old = _tcmp(g(row, "job_title"))
         stem = _CUT.sub("", old)
+        # Rows from before the 4-digit post number fix: "PSV-2026-44-108" + "9 : Food Service Aid" is "PSV-2026-44-1089".
+        lost = re.match(r"^(\d) : (.*)$", old)
+        if lost and r.get("reference_no", "") == g(row, "reference_no") + lost.group(1) and lost.group(2) == new:
+            hits.append((n, row))
+            continue
         if old == new or (stem != old and stem and new.startswith(stem)):
             hits.append((n, row))
     return hits[0] if len(hits) == 1 else None

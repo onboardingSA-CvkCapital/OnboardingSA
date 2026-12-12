@@ -69,7 +69,7 @@ for p in glob.glob("jobs/*.html"):
         except ValueError:
             bad(p, "structured data is not valid JSON")
     if "Read this first:" in t:
-        for h in ("What the role involves", "Minimum requirements", "Common application mistakes"):
+        for h in ("What the role involves", "Minimum requirements"):
             if h not in t:
                 bad(p, f"post is missing the section {h}")
 

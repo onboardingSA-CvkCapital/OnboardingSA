@@ -260,7 +260,11 @@ def our_post(j):
     rec = load(j.get("id", ""))
     if rec and rec.get("verified") and rec.get("post") and rec.get("hash") == advert_hash(j):
         from write_posts import tidy
-        return tidy(dict(rec["post"]))
+        post = tidy(dict(rec["post"]))
+        # Only when the advert itself lists requirements and duties: with nothing to go on, the model invents them.
+        if len((j.get("requirements") or "").split()) < 15 or len(post.get("duties") or []) < 2:
+            return None
+        return post
     return None
 
 
@@ -374,15 +378,14 @@ def render(j):
             sections+='<div class="section"><h2>How to apply</h2>'+"".join(f'<p>{esc(l)}</p>' for l in how)+'</div>'
         if post.get("documents"):
             sections+='<div class="section"><h2>Documents to prepare</h2><ul>'+li_items(post["documents"])+'</ul></div>'
-        sections+='<div class="section"><h2>Common application mistakes</h2><ul>'+li_items(post["mistakes"])+'</ul></div>'
-        if post.get("about_employer"):
-            sections+=f'<div class="section"><h2>About {employer}</h2><p>{esc(post["about_employer"])}</p></div>'
+        # "Common application mistakes" and "About the employer" are not shown: in checks the model wrote
+        # nonsense advice and invented company facts (for example AECI "in construction and manufacturing").
     elif j.get("about_role"):
         sections+=f'<div class="section"><h2>About the role</h2><p>{esc(j.get("about_role"))}</p></div>'
-    resp=to_list(j.get("responsibilities"))
+    resp=[] if post else to_list(j.get("responsibilities"))   # the post already covers the duties
     if resp:
         sections+='<div class="section"><h2>Responsibilities</h2><ul>'+li_items(resp)+'</ul></div>'
-    reqs=to_list(j.get("requirements"))
+    reqs=[] if post else to_list(j.get("requirements"))
     if reqs:
         sections+='<div class="section"><h2>Requirements</h2><ul>'+li_items(reqs)+'</ul></div>'
 

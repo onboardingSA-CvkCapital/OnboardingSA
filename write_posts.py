@@ -41,12 +41,10 @@ Style:
 
 Return JSON only, with exactly these keys:
 "intro": 2 sentences. Who is hiring, for which post, where, and what the job is about.
-"read_first": 1 or 2 sentences with the conditions that decide who can apply: minimum qualification, years of experience, licence, registration, where you must live, age. If the advert contradicts itself, say so plainly.
+"read_first": 1 or 2 sentences with the conditions that decide who can apply: minimum qualification, years of experience, compulsory registration, licence, where you must live, age. Include every compulsory registration. If the advert contradicts itself, say so plainly.
 "duties": up to 10 short action lines in plain words, each starting with a verb.
 "requirements": up to 12 short lines in plain words. Keep each qualification, number and registration exactly as written.
-"documents": list of the documents the advert asks applicants to send or bring (for example a CV, certified copies, a Z83 form, a licence). Only documents the advert names. Empty list if it names none.
-"about_employer": 1 or 2 sentences about the employer, only from what the advert itself says about the employer. Empty string if it says nothing.
-"mistakes": 1 to 3 specific mistakes an applicant could make with THIS advert, each saying what to do instead. Example: "Sending a CV without the SANC registration number. Add your number at the top of your CV.\""""
+"documents": list of the documents the advert asks applicants to send or bring (for example a CV, certified copies, a Z83 form, a licence). Only documents the advert names. Empty list if it names none."""
 
 
 def page_id(jid):
@@ -104,7 +102,7 @@ def tidy(post):
 def check(post, src):
     """Problems that make a post unusable. Empty list means it passed."""
     probs = []
-    need = {"intro": str, "read_first": str, "duties": list, "requirements": list, "mistakes": list}
+    need = {"intro": str, "read_first": str, "duties": list, "requirements": list}
     for k, t in need.items():
         if not isinstance(post.get(k), t) or not post.get(k):
             probs.append(f'"{k}" is missing or empty')

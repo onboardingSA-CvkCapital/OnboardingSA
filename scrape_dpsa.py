@@ -71,7 +71,7 @@ FIELD_LABELS = {
 LABEL_RE = re.compile(r"^\s*(" + "|".join(sorted(map(re.escape, FIELD_LABELS), key=len, reverse=True))
                       + r")\s*:\s?(.*)$")
 BARE_LABEL_RE = re.compile(r"^\s*(ENQUIRIES|APPLICATIONS|CLOSING DATE|FOR ATTENTION)\s+(?=[A-Z0-9(])(.*)$")
-POST_RE = re.compile(r"^\s*POST\s+(\d{1,2})\s*/\s*(\d{1,3})\s*:?\s*(.*)$")
+POST_RE = re.compile(r"^\s*POST\s+(\d{1,2})\s*/\s*(\d{1,4})\s*:?\s*(.*)$")   # post numbers reach 4 digits (44/1089)
 ANNEX_RE = re.compile(r"^\s*ANNEXURE\s+([A-Z]{1,2})\s*$")
 PROVADMIN_RE = re.compile(r"^\s*PROVINCIAL ADMINISTRATION\s*:\s*([A-Z][A-Z \-]+?)\s*$")
 PAGE_NO_RE = re.compile(r"^\s*\d{1,3}\s*$")
