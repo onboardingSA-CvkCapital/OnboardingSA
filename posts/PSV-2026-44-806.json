@@ -2,11 +2,46 @@
  "id": "PSV-2026-44-806",
  "hash": "cdcf301e5924df47",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "not supported by the advert: Applicants must have a NQF level 1 or 2 qualification. No experience is required. No registration is needed."
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Food Aide. The post is based in Polokwane and is permanent.",
+  "read_first": "Applicants must have a NQF level 1 or 2 qualification. No experience is required. No registration is needed.",
+  "duties": [
+   "Clean kitchen utensils and equipment",
+   "Keep stock of kitchen utensils and equipment",
+   "Apply hygiene and safety measures",
+   "Maintain quality control measures of all food provided",
+   "Remove garbage disposal",
+   "Prepare food, snack, and beverages",
+   "Setup and convey crockery, cutlery, and equipment to dining areas",
+   "Serve food and beverages",
+   "Report waste and losses"
+  ],
+  "requirements": [
+   "NQF level 1 or 2 (Abet level 2 certificate or equivalent)",
+   "Knowledge",
+   "Core And Process",
+   "Competencies: Knowledge: Knowledge and understanding of household cleaning chemicals",
+   "Skills: Good communication skills",
+   "Skills: Time management",
+   "Skills: Numerical skills",
+   "Skills: Organising skills",
+   "Skills: Ability to operate general household equipment",
+   "Personal Attributes: Ability to work under pressure"
+  ],
+  "documents": [
+   "Z83 form",
+   "Detailed CV"
+  ],
+  "about_employer": ""
+ },
+ "rules": 3
 }

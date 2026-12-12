@@ -2,18 +2,47 @@
  "id": "PSV-2026-44-817",
  "hash": "e3ba9190abfae639",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: A valid driver's license is required.",
+  "not supported by the advert: At least 3 years in middle management in veterinary services.",
+  "not supported by the advert: certified copies of all qualifications",
+  "not supported by the advert: Senior Certificate",
+  "not supported by the advert: identity document",
+  "not supported by the advert: driver's license"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Deputy Director: Veterinary Clinical Services. The post is based in Head Office Mbombela and involves managing veterinary clinical services and related operations.",
-  "read_first": "Applicants must have a Grade 12 and a recognised Bachelor of Veterinary Science or related qualification. They must be currently registered with the South African Veterinary Council. At least 3 years in middle management is preferred.",
+  "read_first": "Applicants must have a Grade 12 and a recognised Bachelor of Veterinary Science (BVSc/BVMCh) or related qualification at NQF Level 8. They must also be currently registered with the South African Veterinary Council (SAVC). A valid driver's license is required.",
   "duties": [
-   "Manage veterinary clinical services. Coordinate diagnosis, treatment, prevention and control of animal diseases. Develop and implement strategic plans. Provide technical guidance to veterinary staff. Monitor financial resources and procurement. Manage human resources and staff development. Create policies and clinical guidelines. Build partnerships with stakeholders. Evaluate programmes and prepare reports."
+   "Manage veterinary clinical services, including disease diagnosis and treatment.",
+   "Develop and monitor veterinary programmes and service targets.",
+   "Provide technical guidance to veterinary staff.",
+   "Oversee disease surveillance and biosecurity.",
+   "Manage financial resources and procurement.",
+   "Handle human resources and staff training.",
+   "Create policies to improve service delivery.",
+   "Build partnerships with government and other organisations.",
+   "Evaluate programmes and prepare reports for senior management."
   ],
   "requirements": [
-   "Grade 12. Recognised Bachelor of Veterinary Science (BVSc/BVMCh) or related qualification. Current registration with South African Veterinary Council (SAVC). At least 3 years in middle management. Sound knowledge of veterinary clinical services. Animal health. Disease diagnosis. Treatment. Prevention and control. Veterinary public health. Animal welfare. Biosecurity. Relevant veterinary legislation. Knowledge of Public Service Act. Public Service Regulations. Public Finance Management Act (PFMA). Government procurement prescripts. Departmental policies. Leadership skills. Strategic planning. Programme management. Financial and administrative management. Analytical skills. Problem-solving. Decision-making. Planning. Organising. Communication skills. Report writing. Presentation. Negotiation. Conflict management. Stakeholder engagement. Computer literacy. Ability to work under pressure. Manage priorities. Meet deadlines. Demonstrate integrity. Accountability. Professionalism. Ethical conduct. Valid driver's license."
+   "Grade 12.",
+   "Recognised Bachelor of Veterinary Science (BVSc/BVMCh) or related qualification at NQF Level 8.",
+   "Current registration with South African Veterinary Council (SAVC).",
+   "At least 3 years in middle management in veterinary services.",
+   "Sound knowledge of veterinary clinical services, animal health, disease diagnosis, treatment, prevention and control.",
+   "Knowledge of veterinary public health and animal welfare.",
+   "Understanding of biosecurity and veterinary legislation.",
+   "Knowledge of Public Service Act, Public Service Regulations, Public Finance Management Act (PFMA), government procurement prescripts and departmental policies.",
+   "Strong leadership, strategic planning, programme management, financial and administrative skills.",
+   "Excellent analytical, problem-solving, decision-making, planning and organising skills.",
+   "Good verbal and written communication, report writing, presentation, negotiation, conflict management and stakeholder engagement skills.",
+   "Computer literacy."
   ],
   "documents": [
    "recent comprehensive CV",
@@ -24,11 +53,7 @@
    "identity document",
    "driver's license"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is responsible for managing veterinary clinical services in the province.",
-  "mistakes": [
-   "Not including the reference number. Quote DARDLEA/HO/2026/12/9 when applying.",
-   "Failing to attach a detailed CV. Include all relevant work experience and qualifications.",
-   "Not having foreign qualifications evaluated by SAQA. Ensure all qualifications are evaluated before applying."
-  ]
- }
+  "about_employer": ""
+ },
+ "rules": 3
 }

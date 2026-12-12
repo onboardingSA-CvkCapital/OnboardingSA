@@ -2,18 +2,44 @@
  "id": "PSV-2026-44-896",
  "hash": "4bd94b8636b73dcd",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Groundsman in Thembisile Hani Municipality. The job involves maintaining gardens, lawns, trees and outdoor areas.",
-  "read_first": "Applicants must have Grade 10 or ABET Level 4 or equivalent. Experience is an added advantage. A driver's license is required. Applications must be submitted online.",
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: A driver's license is an advantage.",
+  "not supported by the advert: Shortlisted candidates must bring certified copies of qualifications, identity document and driver's license on the day of the interview."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Groundsman in Thembisile Hani Municipality. The job involves maintaining gardens, lawns, trees and outdoor areas to keep them clean and presentable.",
+  "read_first": "Applicants must have Grade 10/ABET Level 4 or equivalent. A driver's license is an advantage. Shortlisted candidates must bring certified copies of qualifications, identity document and driver's license on the day of the interview.",
   "duties": [
-   "Maintain gardens, lawns, trees and outdoor areas. Mow lawns and trim grass and hedges. Prune trees and shrubs. Plant and water vegetation. Remove weeds and garden waste. Sweep pathways. Operate gardening tools and equipment. Assist with irrigation and pest control. Ensure safe use of materials and equipment. Report hazards and maintenance issues. Keep working areas clean and safe. Perform general maintenance tasks. Monitor outdoor facilities. Maintain records as needed."
+   "Maintain gardens, lawns, trees and outdoor areas.",
+   "Mow lawns and trim grass and hedges.",
+   "Prune trees and shrubs.",
+   "Plant and water vegetation.",
+   "Remove weeds and garden waste.",
+   "Sweep pathways.",
+   "Operate and maintain gardening tools.",
+   "Assist with irrigation and pest control.",
+   "Ensure proper use and storage of materials.",
+   "Follow occupational health and safety rules."
   ],
   "requirements": [
-   "Grade 10 or ABET Level 4 or equivalent. Knowledge of Batho Pele Principles. Knowledge of gardening. Knowledge of landscaping. Knowledge of grounds maintenance. Knowledge of lawn care and outdoor maintenance. Ability to operate and maintain gardening tools and equipment. Basic knowledge of occupational health and safety. Basic knowledge of waste management. Basic knowledge of pest and weed control. Ability to handle gardening equipment and chemicals. Good communication skills. Good interpersonal skills. Good teamwork skills. Good planning skills. Good organising skills. Good problem-solving skills. Ability to follow instructions. Ability to work independently. Ability to work under pressure. Ability to perform physically demanding tasks. Must maintain a clean and safe working environment. Must demonstrate reliability. Must demonstrate punctuality. Must demonstrate accountability. Must show a strong work ethic."
+   "Grade 10/ABET Level 4 or equivalent.",
+   "Knowledge of Batho Pele Principles.",
+   "Knowledge of gardening.",
+   "Knowledge of landscaping.",
+   "Knowledge of grounds maintenance.",
+   "Knowledge of lawn care and general outdoor maintenance.",
+   "Ability to operate and maintain gardening tools and equipment, including lawnmowers and brush cutters.",
+   "Basic knowledge of occupational health and safety, waste management, pest and weed control, and safe handling of gardening equipment and chemicals.",
+   "Good communication, interpersonal, teamwork, planning, organising and problem-solving skills.",
+   "Ability to follow instructions, work independently and under pressure.",
+   "Ability to perform physically demanding tasks.",
+   "Ability to maintain a clean, neat and safe working environment."
   ],
   "documents": [
    "recent comprehensive CV",
@@ -24,11 +50,7 @@
    "identity document",
    "driver's license"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring for a permanent position in Thembisile Hani Municipality.",
-  "mistakes": [
-   "Not including the reference number. Quote DARDLEA/NKA/2026/12/102.",
-   "Not attaching a detailed CV. Include a comprehensive CV with all relevant details.",
-   "Not submitting certified copies of qualifications. Provide certified copies of all qualifications and documents on the day of the interview."
-  ]
- }
+  "about_employer": ""
+ },
+ "rules": 3
 }

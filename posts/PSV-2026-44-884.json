@@ -4,17 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number DARDLEA/EHN/2026/12/90. Include it in your application.",
-  "not supported by the advert: Failing to submit contactable references with telephone numbers and email addresses. Include telephone numbers and email addresses.",
-  "not supported by the advert: Not including contactable references in the CV. Include telephone numbers and email addresses.",
-  "not supported by the advert: Failing to submit certified copies of qualifications on interview day. Bring them with you."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Cleaner in Thulamahashe. The job involves cleaning different areas within the working environment.",
   "read_first": "Applicants must have Grade 10/ABET Level 4 or related. Experience in cleaning is an advantage. You must submit contactable references with telephone numbers and email addresses.",
   "duties": [
@@ -53,5 +47,7 @@
   "mistakes": [
    "Not quoting the reference number DARDLEA/EHN/2026/12/90. Include it in your application. Failing to submit contactable references with telephone numbers and email addresses. Include telephone numbers and email addresses. Not including contactable references in the CV. Include telephone numbers and email addresses. Failing to submit certified copies of qualifications on interview day. Bring them with you."
   ]
- }
+ },
+ "draft": null,
+ "rules": 3
 }

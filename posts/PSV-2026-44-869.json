@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Must be computer literate (MS Word, MS Excel and MS PowerPoint)"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer in Dipaliseng Municipality. The role involves handling administrative duties for the Gert Sibande Agricultural District Services.",
   "read_first": "Applicants must have a Grade 12 and a National Diploma or Undergraduate NQF Level 6 qualification in Office Administration. They must have 2 years' experience post qualification. A valid driver's license is required.",
   "duties": [
@@ -52,5 +49,7 @@
   "mistakes": [
    "Not quoting the reference number DARDLEA/GRT/2026/12/75. Quote the reference number when applying. Not attaching a detailed CV. Include a detailed CV with the application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 3
 }

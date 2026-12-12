@@ -2,13 +2,22 @@
  "id": "PSV-2026-44-928",
  "hash": "c02607c861008623",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 2,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is hiring two Secretary to the Director posts. The role involves providing administrative and secretarial support to managers in the department.",
-  "read_first": "Applicants must have Grade 12 or equivalent. No specific years of experience are mentioned. No licence or registration is required. Applicants must live in the North West province.",
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: No specific years of experience are mentioned",
+  "not supported by the advert: No compulsory registration is required",
+  "not supported by the advert: No licence is needed",
+  "not supported by the advert: No mention of where applicants must live",
+  "not supported by the advert: No age requirement is stated"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is hiring two Secretary to the Director posts. The posts are based at the Head Office in Mmabatho and involve providing administrative and secretarial support to managers.",
+  "read_first": "Applicants must have Grade 12 or equivalent qualifications. No specific years of experience are mentioned. No compulsory registration is required. No licence is needed. No mention of where applicants must live. No age requirement is stated.",
   "duties": [
    "Provide and maintain access and security of information and document",
    "Manage incoming and outgoing information of the office",
@@ -38,11 +47,7 @@
    "application form Z83",
    "CV"
   ],
-  "about_employer": "The Department of Arts, Culture, Sports and Recreation (North West) is based in the North West province.",
-  "mistakes": [
-   "Not quoting the reference number in the subject line. Quote the reference number 2026/ACSR76/NW or 2026/ACSR77/NW.",
-   "Sending documents other than PDF format. Only send PDF documents.",
-   "Including more than one post in a single application. Apply for each post separately."
-  ]
- }
+  "about_employer": ""
+ },
+ "rules": 3
 }

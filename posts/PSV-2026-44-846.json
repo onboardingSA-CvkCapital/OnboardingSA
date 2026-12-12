@@ -2,11 +2,60 @@
  "id": "PSV-2026-44-846",
  "hash": "ca35420e9f0249d9",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "not supported by the advert: Valid driver's license is required.",
+  "not supported by the advert: Knowledge of extension methodology.",
+  "not supported by the advert: Compulsory registration with SACNASP.",
+  "not supported by the advert: Knowledge of project planning and implementation process.",
+  "not supported by the advert: Communication skills.",
+  "not supported by the advert: Report writing skills.",
+  "not supported by the advert: certified copies of all qualifications",
+  "not supported by the advert: Senior Certificate",
+  "not supported by the advert: identity document",
+  "not supported by the advert: driver's license"
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Agricultural Advisor: Crop Production. The post is based in Bushbuckridge North Municipality, Mpumalanga. The role involves advising farmers on crop production and irrigation.",
+  "read_first": "Applicants must have a Grade 12 and a 4-year BSc Degree in Agriculture or Post Graduate Diploma in Agriculture NQF Level 8. They must have at least 2 years of experience in extension and advisory services. They must be registered with SACNASP. A valid driver's license is required.",
+  "duties": [
+   "Give advice to farmers on crop production and irrigation.",
+   "Advise on efficient use of soil and water.",
+   "Supervise officials and coordinate departmental activities.",
+   "Support farmers through CASP, Land Care, ILIMA/LETSEMA.",
+   "Promote best farming practices and technologies.",
+   "Provide practical advice.",
+   "Coordinate agricultural activities.",
+   "Transfer farming skills to farms, feedlots and abattoirs.",
+   "Undertake new tasks under senior staff guidance.",
+   "Stay updated on policies and technologies."
+  ],
+  "requirements": [
+   "Grade 12. 4-year BSc Degree in Agriculture or Post Graduate Diploma in Agriculture NQF Level 8.",
+   "At least 2 years working experience in extension and advisory services.",
+   "Registered with SACNASP.",
+   "Knowledge of extension methodology.",
+   "Compulsory registration with SACNASP.",
+   "Knowledge of project planning and implementation process.",
+   "Communication skills.",
+   "Report writing skills.",
+   "Valid driver's license."
+  ],
+  "documents": [
+   "recent comprehensive CV",
+   "ID",
+   "contactable references",
+   "certified copies of all qualifications",
+   "Senior Certificate",
+   "identity document",
+   "driver's license"
+  ],
+  "about_employer": ""
+ },
+ "rules": 3
 }

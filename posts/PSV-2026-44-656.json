@@ -4,37 +4,33 @@
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
- "draft": {
-  "intro": "The Office of the Premier (Limpopo) is hiring a Deputy Director: Conditions of Service in Polokwane. The job involves managing leave matters and other related processes.",
-  "read_first": "Applicants must have a National Senior Certificate and an undergraduate qualification in Human Resource Management or related field. They must have 5 years’ experience, including 3 years at Assistant Director Level. A valid driver’s license is required unless the applicant has a disability.",
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Office of the Premier (Limpopo) is looking for a Deputy Director: Conditions of Service in Polokwane. The role involves managing processes related to leave, overtime, housing allowances, pensions and resettlement costs.",
+  "read_first": "Applicants must have a National Senior Certificate and 5 years’ experience in Human Resource Management, with 3 years at Assistant Director Level or equivalent. They must also have a PERSAL Certificate. A valid driver’s license is required except for people with disability.",
   "duties": [
    "Manage leave matters."
   ],
-  "Manage processes of recognition of long service and payment of leave gratuity.": "Manage process of overtime payments.",
-  "Manage process of housing allowances, state guarantee.": "Manage process of pension claims.",
-  "Manage process of resettlement costs.": "Manage processes related to long service recognition and leave gratuity payments.",
+  "Manage recognition of long service and payment of leave gratuity.": "Manage overtime payments.",
+  "Manage housing allowances and state guarantee.": "Manage pension claims.",
+  "Manage resettlement costs.": "Manage processes for leave gratuity.",
+  "Manage processes for overtime payments.": "Manage processes for housing allowances.",
+  "Manage processes for pension claims.": "Manage processes for resettlement costs.",
   "requirements": [
    "A National Senior Certificate."
   ],
-  "An undergraduate qualification (NQF level 6) in Human Resource Management/Public Management/Public Administration or equivalent qualification in the related field/area as recognized by the South African Qualification Authority (SAQA).": "5 years’ experience in Human Resource Management of which 3 years’ must have been at an Assistant Director Level or equivalent level of responsibility.",
+  "An undergraduate qualification (NQF level 6) in Human Resource Management/Public Management/Public Administration or equivalent qualification in the related field/area as recognized by the South African Qualification Authority (SAQA).": "5 years’ experience in Human Resource Management, with 3 years’ at Assistant Director Level or equivalent level of responsibility.",
   "PERSAL Certificate/results.": "A valid driver’s license except for people with disability.",
   "documents": [
    "Curriculum Vitae (CV) in PDF",
    "Z83 application form",
    "PERSAL Certificate/results"
   ],
-  "about_employer": "The Office of the Premier (Limpopo) is based in Polokwane and offers a permanent position.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as instructed."
-  ],
-  "Sending a CV without PERSAL Certificate/results. Include PERSAL Certificate/results with your application.": "Not attaching a detailed CV. Attach a detailed CV as specified."
+  "about_employer": ""
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

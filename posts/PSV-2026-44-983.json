@@ -2,23 +2,23 @@
  "id": "PSV-2026-44-983",
  "hash": "b8d94bb16e3ad3f9",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not quoting the reference number. Quote EADP 32/2026. Not applying online. Apply via the provided links."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
   "intro": "The Department of the Environmental Affairs and Development Planning (Western Cape) is hiring an Administrative Officer: Office Administration. The post is permanent and based in the Western Cape Government.",
-  "read_first": "You must have a qualification at NQF level 6 or higher. You must have at least 1 year of relevant experience. You must apply online via the provided links. You must quote the reference number EADP 32/2026.",
+  "read_first": "Applicants must have a relevant qualification at NQF level 6 or higher. They must have at least 1 year of relevant experience. Applications must be submitted online via the provided links. The reference number EADP 32/2026 must be quoted.",
   "duties": [
    "Provide general administrative support.",
    "Support databases and information management.",
-   "Offer logistics and secretariat services.",
-   "Assist with financial administration.",
+   "Offer logistics and secretariat services to stakeholders.",
+   "Support financial administration.",
    "Perform supervisory functions."
   ],
   "requirements": [
@@ -39,9 +39,7 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of the Environmental Affairs and Development Planning (Western Cape) is part of the Western Cape Government.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not quoting the reference number. Quote EADP 32/2026. Not applying online. Apply via the provided links."
-  ]
- }
+  "about_employer": ""
+ },
+ "rules": 3
 }

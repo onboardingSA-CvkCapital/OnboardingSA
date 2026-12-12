@@ -6,11 +6,55 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "not supported by the advert: Registration with Health Profession Council of South Africa.",
+  "not supported by the advert: Extensive knowledge of Human Resource Management in the Public Service.",
+  "not supported by the advert: Knowledge of employment legislation.",
+  "not supported by the advert: Knowledge of Public Service Regulatory Frameworks.",
+  "not supported by the advert: Knowledge of Public Service Act.",
+  "not supported by the advert: Knowledge of Public Service Regulations.",
+  "not supported by the advert: Knowledge of Public Finance Management Act.",
+  "not supported by the advert: Knowledge of Labour Relations Act."
  ],
  "post": null,
- "draft": null,
- "rules": 2
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Assistant Director: Transversal Services in Ehlanzeni North District. The job is based in Ehlanzeni North District and is a permanent position.",
+  "read_first": "Applicants must have a Grade 12 and a recognised Undergraduate NQF Level 7 in Psychology or Social Work. They must be registered with the South African Council for Social Service Professions or Health Profession Council of South Africa. At least 3 years’ experience in an Employee Health and Wellness environment is required.",
+  "duties": [
+   "Provide psychological support to employees.",
+   "Facilitate special programmes.",
+   "Coordinate gender and transformation.",
+   "Facilitate EHWP programmes.",
+   "Compile content for healthy lifestyle awareness.",
+   "Coordinate safety, health, environment, risk and quality.",
+   "Facilitate diversity and change management.",
+   "Handle daily administration."
+  ],
+  "requirements": [
+   "Grade 12.",
+   "Recognised Undergraduate NQF Level 7 in Psychology/Social Work as recognised by South African Qualifications Authority (SAQA).",
+   "Registration with South African Council for Social Service Professions.",
+   "Registration with Health Profession Council of South Africa.",
+   "At least 3 years’ experience in Employee Health and Wellness environment.",
+   "Extensive knowledge of Human Resource Management in the Public Service.",
+   "Knowledge of employment legislation.",
+   "Knowledge of Public Service Regulatory Frameworks.",
+   "Knowledge of Public Service Act.",
+   "Knowledge of Public Service Regulations.",
+   "Knowledge of Public Finance Management Act.",
+   "Knowledge of Labour Relations Act."
+  ],
+  "documents": [
+   "recent comprehensive CV",
+   "ID",
+   "contactable references",
+   "certified copies of all qualifications",
+   "Senior Certificate",
+   "identity document",
+   "driver's license"
+  ],
+  "about_employer": ""
+ },
+ "rules": 3
 }

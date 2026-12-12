@@ -2,18 +2,43 @@
  "id": "PSV-2026-44-882",
  "hash": "be93966935d0920a",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a General Foreman in ElukwatinI EC. The role involves managing tasks related to environmental services and general maintenance.",
-  "read_first": "Applicants must have Grade 12 or equivalent. At least 3 years' experience in ground or nursery management is needed. A valid driver's license is required.",
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Driver's license Code EC is required."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a General Foreman in ElukwatinI EC. The job involves managing tasks related to environmental empowerment services.",
+  "read_first": "Applicants must have Grade 12 or equivalent. They need at least 3 years' experience in ground or nursery management. A valid driver's license Code EC is required. A PDP valid public driver's permit is an added advantage.",
   "duties": [
-   "Manage stock control. Keep the centre and infrastructure neat. Supervise and motivate assistants. Promote team spirit. Provide training to subordinates. Improve own and colleagues' skills. Follow ethical standards. Plan and organise work schedules. Manage nursery and gardens. Liaise with communities. Assist with cleaning operations."
+   "Help with administrative tasks and manage stock.",
+   "Keep the centre and infrastructure clean.",
+   "Supervise general assistants and manage subordinates.",
+   "Encourage team spirit.",
+   "Provide training to subordinates.",
+   "Improve own and colleagues' knowledge.",
+   "Follow good ethical standards.",
+   "Plan and organise work schedules.",
+   "Work overtime when needed.",
+   "Manage the nursery and gardens."
   ],
   "requirements": [
-   "Grade 12 or equivalent qualification. At least 3 years' appropriate experience in ground and or nursery management. Valid driver's license Code EC. Valid public driver's permit PDP. Knowledge of environmental work field and techniques. Knowledge of related work fields and non-line functional matter. Manual labour skills. Good written communication skills. Ability to communicate at all levels. Problem solving skills. Decision making skills. Ability to work under pressure. Basic knowledge on management of nursery."
+   "Grade 12 or equivalent qualification.",
+   "At least 3 years' appropriate experience in ground/and or nursery management.",
+   "Driver's license Code EC.",
+   "PDP valid public driver's permit will be an added advantage.",
+   "Knowledge and understanding of environmental work field and techniques.",
+   "Knowledge of related work fields and non-line functional matter as well as manual labour skills.",
+   "Good written communication skills.",
+   "Ability to communicate at all levels.",
+   "Problem solving skills.",
+   "Decision making skills.",
+   "Ability to work under pressure.",
+   "Knowledge on basic general construction."
   ],
   "documents": [
    "recent comprehensive CV",
@@ -24,11 +49,7 @@
    "identity document",
    "driver's license"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is based in ElukwatinI EC. It is hiring for a permanent position.",
-  "mistakes": [
-   "Not including the reference number. Quote DARDLEA/GRT/2026/12/88 when applying.",
-   "Not attaching a detailed CV. Include a detailed CV with the application.",
-   "Not having foreign qualifications evaluated by SAQA. Evaluate foreign qualifications before applying."
-  ]
- }
+  "about_employer": ""
+ },
+ "rules": 3
 }

@@ -3,14 +3,42 @@
  "hash": "f81224f9bdef7458",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Driver/Messenger in Polokwane. The role involves supporting the HOD with driving and messenger duties.",
+  "read_first": "Applicants must have a NQF Level 3/Grade 10 certificate or equivalent. They must also have a valid driver’s license. Experience in driving and messenger functions is required.",
+  "duties": [
+   "Deliver messages and documents.",
+   "Sort and arrange correspondence.",
+   "Collect and distribute letters.",
+   "Circulate official documents.",
+   "Provide driving services.",
+   "Support registry functions."
+  ],
+  "requirements": [
+   "NQF Level 3/Grade 10 certificate or Equivalent Qualifications.",
+   "Valid driver’s license.",
+   "Knowledge of procedures to operate the motor vehicle e. g procedures to obtain trip authorities.",
+   "Complete the logbooks of the vehicle.",
+   "Obtain consumables (e. g petrol) and obtain services (fixing a flat tyre).",
+   "Knowledge of the prescripts for the correct utilization of the motor vehicle e. g how and for what purposes can the motor vehicle be utilized, what are the requirements for the storage of the vehicle.",
+   "Knowledge of the procedure to ensure that the motor vehicle is maintained properly.",
+   "Knowledge of the procedures to perform messenger functions and routine office support functions like registry functions and making of photocopies.",
+   "Time management.",
+   "Good Communication Skills.",
+   "Good Organizational skills.",
+   "Good People skills."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": ""
+ },
  "draft": null,
  "rules": 3
 }

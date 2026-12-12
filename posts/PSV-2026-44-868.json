@@ -2,11 +2,54 @@
  "id": "PSV-2026-44-868",
  "hash": "840454232af3bd4b",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "not supported by the advert: A valid driver's license is required."
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Personnel Practitioner: Service Conditions. The post is based in Head Office, Mpumalanga, and is permanent.",
+  "read_first": "Applicants must have a Grade 12 and a National Diploma NQF Level 6 in Human Resource Management/Public Administration/Public Management. They must have at least 2 years' relevant experience. A valid driver's license is required.",
+  "duties": [
+   "Provide for Service Conditions and Employee Benefits.",
+   "Administer Service Terminations.",
+   "Capture service terminations on PERSAL.",
+   "Complete pension forms.",
+   "Follow-up on pension claims.",
+   "Advise deceased family on funeral benefit.",
+   "Capture transactions like housing and allowances.",
+   "Implement leave transactions.",
+   "Ensure correct codes on PERSAL and E-leave.",
+   "Ensure leave applications follow policies."
+  ],
+  "requirements": [
+   "Grade 12.",
+   "National Diploma NQF Level 6 in Human Resource Management/Public Administration/Public Management.",
+   "At least 2 years' relevant experience.",
+   "Knowledge of Public Service Act.",
+   "Knowledge of Public Service Regulations.",
+   "Knowledge of Labour Relations Act.",
+   "Knowledge of Basic Conditions of Employment Act.",
+   "Knowledge of Public Finance Management Act.",
+   "Knowledge of Employment Equity Act.",
+   "Knowledge of Policy on Incapacity Leave and Ill Health Retirement.",
+   "Knowledge of Promotion of Access to Information Act (PAIA).",
+   "Knowledge of Promotion of Administrative Justice Act (PAJA)."
+  ],
+  "documents": [
+   "recent comprehensive CV",
+   "ID",
+   "contactable references",
+   "certified copies of all qualifications",
+   "Senior Certificate",
+   "identity document",
+   "driver's license"
+  ],
+  "about_employer": ""
+ },
+ "rules": 3
 }

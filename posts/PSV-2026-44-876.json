@@ -2,25 +2,28 @@
  "id": "PSV-2026-44-876",
  "hash": "fa43bdc92b6e7071",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": false,
  "verified": true,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Secretary: Chief Financial Officer (CFO) in Head Office. The role involves providing secretarial and administrative support to the CFO.",
-  "read_first": "Applicants must have a Grade 12 and a recognised Secretarial Diploma/Certificate NQF Level 5 or related qualification. Experience in secretarial/administrative support is required. A driver's license is an added advantage.",
+ "problems": [
+  "not supported by the advert: A driver's license is an added advantage."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Secretary: Chief Financial Officer (CFO) in Head Office. The role involves supporting the CFO with administrative tasks and office management.",
+  "read_first": "Applicants must have Grade 12 and a recognised Secretarial Diploma/Certificate NQF Level 5 or related qualification. Experience in secretarial/administrative support is required. A driver's license is an added advantage.",
   "duties": [
    "Manage office administration functions in the Directorate",
    "Provide secretarial/receptionist support to the CFO",
    "Compile schedules of appointments",
-   "Provide administrative support services in the Office of the CFO",
+   "Offer administrative support in the Office of the CFO",
    "Support the CFO with meetings",
-   "Record minutes and communicate to relevant role-players",
-   "Coordinate logistical arrangements for meetings",
-   "Support the CFO with office budget administration",
-   "Collect and coordinate documents related to the CFO’s budget",
+   "Record minutes and communicate to relevant people",
+   "Coordinate logistical arrangements for meetings when needed",
+   "Administer the Office Budget for the CFO",
+   "Collect and organise documents related to the CFO’s budget",
    "Stay updated on policies and procedures for Senior Manager work"
   ],
   "requirements": [
@@ -37,21 +40,15 @@
    "Willingness to occasionally work after hours when needed"
   ],
   "documents": [
-   "Recent comprehensive CV",
+   "recent comprehensive CV",
    "ID",
-   "Contactable references (telephone numbers and email addresses must be indicated)",
-   "Certified copies of all qualifications",
+   "contactable references (telephone numbers and email addresses must be indicated)",
+   "certified copies of all qualifications",
    "Senior Certificate",
-   "Identity document",
-   "Driver's license"
+   "identity document",
+   "driver's license"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is based in Head Office and offers a permanent post.",
-  "mistakes": [
-   "Including a driver's license in requirements. It is an added advantage, not a requirement.",
-   "Sending a CV without the reference number. Include DARDLEA/HO/2026/12/82 in your application.",
-   "Not attaching a detailed CV. The advert asks for a detailed CV to be included."
-  ]
+  "about_employer": ""
  },
- "draft": null,
  "rules": 3
 }

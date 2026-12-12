@@ -3,17 +3,14 @@
  "hash": "d193068a17ec381c",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid driver’s License (except for persons with disabilities)."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Sport Promotion Officer: Recreation. The post is based in Mopani District, Limpopo. The role involves supporting sport and recreation structures and programmes in schools, wards and local areas.",
-  "read_first": "Applicants must have a Grade 12 certificate or equivalent qualification. They must have at least 2 years’ experience in a sport environment. A valid driver’s license is required, except for persons with disabilities.",
+  "read_first": "Applicants must have a NQF level 4/Grade 12 certificate or equivalent. They must have at least 2 years’ experience in a sport environment. A valid driver’s license is required, except for persons with disabilities. They must be registered with SAQA.",
   "duties": [
    "Coordinate sport and recreation structures in schools, wards and local areas.",
    "Support federations, clubs and school sport structures.",
@@ -27,18 +24,12 @@
    "Promote sports and skills management."
   ],
   "requirements": [
-   "Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education.",
-   "Undergraduate Qualification (NQF level 06/07) in Sport Management / Sport Administration or equivalent qualification related to the field as recognized by SAQA.",
+   "NQF level 4/Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education.",
+   "Undergraduate Qualification (NQF level 06/07) in Sport Management /Sport Administration or equivalent qualification related to the field as recognized by SAQA.",
    "At least 2 years’ experience in Sport Environment.",
    "A valid driver’s License (except for persons with disabilities).",
-   "Knowledge of relevant legislations governing Sport and Recreation Services.",
-   "Knowledge of Public Service Act and legislative frameworks.",
-   "Problem solving.",
-   "Leadership.",
-   "Conflict resolution.",
-   "Project management.",
-   "Planning.",
-   "Organising."
+   "Knowledge of relevant legislations governing Sport and Recreation Services, Public Service Act and legislative frameworks.",
+   "Problem solving, leadership, conflict resolution, project management, planning and organising, computer literacy, report writing and good communication."
   ],
   "documents": [
    "Z83 form",
@@ -46,5 +37,6 @@
   ],
   "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Control Veterinary Technologist in Ermelo. The job involves managing quality control and ensuring the lab runs smoothly.",
   "read_first": "Applicants must have a National Diploma or BTech NQF Level 6 in Veterinary Technology. They must be registered with the South African Veterinary Council. They must have at least 5 years' lab experience and a valid driver’s license.",
   "duties": [
@@ -52,5 +49,6 @@
    "Not including the SAVC registration number in the application. Add your registration number at the top of your CV. Not attaching certified copies of qualifications. Make sure to include all required documents in your application."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

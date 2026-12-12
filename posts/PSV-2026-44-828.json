@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not attaching the SAVC or HPCSA registration certificate. Add your registration certificate with the application.",
-  "not supported by the advert: Not providing contactable references. Include telephone numbers and email addresses in your references.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Control Veterinary Public Health Technician. The post is based in Ermelo (Nooitgedacht ADC) and involves inspecting and monitoring meat safety and animal health.",
   "read_first": "Applicants must have a National Diploma or BTech NQF Level 6 in Environmental Health or Animal Health. They must be registered with the South African Veterinary Council or Health Professions Council of South Africa. They must have at least 3 years' experience in veterinary public health or related field.",
   "duties": [
@@ -56,5 +51,7 @@
   "mistakes": [
    "Not attaching the SAVC or HPCSA registration certificate. Add your registration certificate with the application. Not providing contactable references. Include telephone numbers and email addresses in your references. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
   ]
- }
+ },
+ "draft": null,
+ "rules": 3
 }

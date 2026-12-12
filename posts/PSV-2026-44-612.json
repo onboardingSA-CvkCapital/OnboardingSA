@@ -3,19 +3,16 @@
  "hash": "13f8d6cac3b1dfed",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "not supported by the advert: Knowledge And: computer and PACS Knowledge."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (Limpopo) is hiring Diagnostic Radiographer: Grade 1-2 )(shift) posts. The posts are based in Mankweng Hospital and Letaba Hospital. The job involves providing professional services to patients and ensuring the smooth running of the department.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus a qualification that allows registration with the HPCSA as a Diagnostic Radiographer. They must also be currently registered with the HPCSA. Experience for Grade 1 is less than 10 years after registration with the HPCSA. A valid driver’s license is required unless the applicant has a disability.",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is hiring Diagnostic Radiographer: Grade 1-2 )(shift) posts. The posts are based in Mankweng Hospital and Letaba Hospital. The job involves providing professional radiography services to patients.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus a qualification that allows registration with the HPCSA as a Diagnostic Radiographer. They must also be currently registered with the HPCSA. For Grade 1, they need less than 10 years’ experience after registration with the HPCSA.",
   "duties": [
-   "Run the department smoothly. Provide care to patients. Ensure patient safety. Produce high-quality images. Maintain equipment. Keep records. Update statistics."
+   "Take care of patients and ensure their safety. Produce high-quality images. Maintain equipment and records. Keep statistics up to date."
   ],
   "requirements": [
    "Qualification and Experience: A National Senior Certificate/Grade 12/Matric plus appropriate qualification that allows a registration with the HPCSA as a Diagnostic Radiographer.",
@@ -23,13 +20,13 @@
    "Experience for Grade 1 (Minimum Notch): Less than 10 years’ appropriate/recognisable experience after registration with the Health Professions Council (HPCS) as Diagnostic Radiographer.",
    "Willingness and ability to work shifts/flexi hours [including night duty, weekends and public holidays].",
    "Willingness to work extra hours on short notice.",
-   "Valid driver’s license except for people with disabilities.",
-   "Knowledge And: computer and PACS Knowledge.",
    "Skills: Thorough knowledge of Diagnostic Radiography techniques and protocols.",
    "Ability to work independently and in a team.",
    "Comprehensive knowledge of radiation protection, quality assurance and equipment safety.",
    "An understanding of public service procedures.",
-   "Report writing skills."
+   "Report writing skills.",
+   "Good interpersonal relations.",
+   "Computer literacy."
   ],
   "documents": [
    "Z83 form",
@@ -37,5 +34,6 @@
   ],
   "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

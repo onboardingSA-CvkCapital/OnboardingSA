@@ -2,11 +2,39 @@
  "id": "PSV-2026-44-963",
  "hash": "69da42383c1e8735",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture (Western Cape) is hiring two Administration Clerk: Garden Route posts. The job is based in the Department of Agriculture, Infrastructure Western Cape Government.",
+  "read_first": "Applicants must have a Senior Certificate (Grade 12 or equivalent qualification). No experience is mentioned.",
+  "duties": [
+   "Provide secretarial support to the district/satellite office.",
+   "Provide logistical support for project and district meetings.",
+   "Provide administrative support to the office.",
+   "Manage assets and supply chain within the district.",
+   "Provide logistical support for workshops and events."
+  ],
+  "requirements": [
+   "Senior Certificate (Grade 12 or equivalent qualification).",
+   "Knowledge of clerical duties and practices.",
+   "Knowledge of data capture and computer operation.",
+   "Knowledge of legislative framework governing the Public Service.",
+   "Knowledge of working procedures in the working environment.",
+   "Computer literacy in MS Office Package (Word, Excel, PowerPoint).",
+   "Communication skills (written and verbal).",
+   "Planning and organisation skills.",
+   "Ability to work independently and as part of a team."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": ""
+ },
+ "draft": null,
+ "rules": 3
 }

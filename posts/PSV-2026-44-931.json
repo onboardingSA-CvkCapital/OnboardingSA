@@ -2,11 +2,36 @@
  "id": "PSV-2026-44-931",
  "hash": "21f972faa4c8793a",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is looking for a General Assistant: Library. The post is based in Mmabatho, North West. The role involves supporting community libraries and managing library materials.",
+  "read_first": "Applicants must have an ABET literacy qualification. No specific years of experience are mentioned. No compulsory registration is required. No specific licence is needed. No mention of where you must live. No age requirement is stated.",
+  "duties": [
+   "Provide library material and other book formats to community libraries",
+   "Monitor and support community libraries",
+   "Perform assets control",
+   "Perform administration duties",
+   "Allocate new books"
+  ],
+  "requirements": [
+   "An ABET literacy qualification",
+   "General working experience",
+   "Good listening skills",
+   "Good interpersonal relations",
+   "The ability to read and write",
+   "The ability to work under pressure"
+  ],
+  "documents": [
+   "application form Z83",
+   "CV"
+  ],
+  "about_employer": ""
+ },
+ "draft": null,
+ "rules": 3
 }

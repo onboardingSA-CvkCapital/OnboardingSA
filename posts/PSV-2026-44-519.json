@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring two Admin Clerk: Fleet Services posts in Polokwane. The job involves managing subsidized transport and parking within the department.",
   "read_first": "Applicants must have Grade 12/Matric/NQF level 4 as recognized by SAQA. They must also have a valid driver’s license, except for persons with disability.",
   "duties": [
@@ -31,7 +28,10 @@
   "Knowledge of public service regulations 2001 as amended”, ": "Communication skills”, ",
   "Negotiating skills”, ": "Facilitation skills”, ",
   "Report writing”, ": "Co-operation skills”, ",
-  "Liaison skills”, ": "Networking”"
+  "Liaison skills”, ": "Networking”",
+  "documents": [],
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

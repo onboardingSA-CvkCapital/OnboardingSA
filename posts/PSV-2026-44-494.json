@@ -4,13 +4,44 @@
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring an Assistant Director: Housing Finance and Contractual Payments in Polokwane. The role involves managing financial and contractual payments for housing projects.",
+  "read_first": "Applicants must have Matric and an undergraduate qualification (NQF Level 6) in Accounting or Financial Management. They must have at least 3 years of relevant supervisory experience and a valid driver’s license, unless they have a disability. No mention of age or place of residence.",
+  "duties": [
+   "Coordinate conditional grants.",
+   "Administer conditional grants.",
+   "Authorize beneficiaries reports on HSS.",
+   "Generate beneficiaries reports on HSS.",
+   "Monitor payments claim in BAS.",
+   "Process payments claim in BAS.",
+   "Reconcile payments between HSS and BAS.",
+   "Keep records of vouchers.",
+   "Ensure audit trail is clear."
+  ],
+  "requirements": [
+   "Matric plus an undergraduate qualification (NQF Level 6) in Accounting/Financial Management or related as recognized by SAQA.",
+   "Minimum 3 years relevant experience at supervisory level.",
+   "Valid driver’s license (with exception of person with disability).",
+   "Core and Process.",
+   "Sound and in-depth knowledge of relevant prescripts.",
+   "Application of the legislative framework governing the public service e.g PFMA.",
+   "Application of the legislative framework governing the public service e.g PPPFA.",
+   "Application of the legislative framework governing the public service e.g Treasury regulation.",
+   "Application of the legislative framework governing the public service e.g Batho Pele principles.",
+   "Application of the legislative framework governing the public service e.g DORA.",
+   "Application of the legislative framework governing the public service e.g Public Service Act.",
+   "Computer literacy and delegation of authority."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": ""
+ },
  "draft": null,
  "rules": 3
 }

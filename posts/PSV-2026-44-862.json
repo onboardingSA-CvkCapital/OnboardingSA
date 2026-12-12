@@ -2,18 +2,59 @@
  "id": "PSV-2026-44-862",
  "hash": "283ca84517b404b4",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a State Accountant: Budget Management. The post is based in Head Office, Mpumalanga and involves budget compliance and financial reporting.",
-  "read_first": "Applicants must have a National Diploma or Undergraduate qualification at NQF Level 6. They must have at least 2 years’ experience in a similar field.",
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: A valid driver’s license is compulsory.",
+  "not supported by the advert: Foreign qualifications must be evaluated by SAQA.",
+  "not supported by the advert: Communicate financial management procedures.",
+  "not supported by the advert: Handle transfers and virements.",
+  "not supported by the advert: Provide support for budget approval.",
+  "not supported by the advert: Deal with additional re-allocation.",
+  "not supported by the advert: Report on budgetary matters.",
+  "not supported by the advert: Knowledge and understanding of legislative framework governing Public Service.",
+  "not supported by the advert: PFMA.",
+  "not supported by the advert: National Treasury MTEF guidelines and Treasury Regulations.",
+  "not supported by the advert: Financial Management communication.",
+  "not supported by the advert: Reporting procedures.",
+  "not supported by the advert: Computer Literacy.",
+  "not supported by the advert: Knowledge of BAS will be an added advantage.",
+  "not supported by the advert: certified copies of all qualifications",
+  "not supported by the advert: Senior Certificate",
+  "not supported by the advert: identity document",
+  "not supported by the advert: driver's license"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a State Accountant: Budget Management. The post is based in Head Office, Mpumalanga, and is permanent.",
+  "read_first": "Applicants must have a Grade 12 plus a recognised National Diploma or Undergraduate qualification NQF Level 6. They must have at least 2 years’ experience in the same or related field. A valid driver’s license is compulsory. Foreign qualifications must be evaluated by SAQA.",
   "duties": [
-   "Provide budget compliance support to management. Monitor and report on expenditure trends. Capture budget on the BAS system. Prepare budget reports. Support the budget preparation process. Handle transfers and virements. Provide support for budget approval. Track additional re-allocation requests."
+   "Provide budget compliance support to management.",
+   "Monitor and report on expenditure trends.",
+   "Capture budget on the BAS system.",
+   "Prepare budget reports.",
+   "Support the budget preparation process.",
+   "Handle transfers and virements.",
+   "Provide support for budget approval.",
+   "Deal with additional re-allocation.",
+   "Report on budgetary matters.",
+   "Communicate financial management procedures."
   ],
   "requirements": [
-   "Grade 12 plus a recognised National Diploma or Undergraduate qualification at NQF Level 6. Qualification in Financial Management is an added advantage. At least 2 years’ experience in the same or related field. Knowledge of legislative framework governing Public Service. Knowledge of PFMA. Knowledge of National Treasury MTEF guidelines and Treasury Regulations. Financial Management communication skills. Reporting procedures knowledge. Computer Literacy. Knowledge of BAS is an added advantage. Valid driver’s license."
+   "Grade 12 plus a recognised National Diploma/Undergraduate qualification NQF Level 6 as recognised by South African Qualifications Authority (SAQA).",
+   "A qualification in Financial Management will be an added advantage.",
+   "At least 2 years’ experience in the same or related field.",
+   "Knowledge and understanding of legislative framework governing Public Service.",
+   "PFMA.",
+   "National Treasury MTEF guidelines and Treasury Regulations.",
+   "Financial Management communication.",
+   "Reporting procedures.",
+   "Computer Literacy.",
+   "Knowledge of BAS will be an added advantage.",
+   "A valid driver’s license."
   ],
   "documents": [
    "recent comprehensive CV",
@@ -24,11 +65,7 @@
    "identity document",
    "driver's license"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring for a permanent post in Management Accounting Services.",
-  "mistakes": [
-   "Not quoting the reference number. Quote DARDLEA/HO/2026/12/68.",
-   "Not attaching a detailed CV. Include a comprehensive CV with contactable references.",
-   "Not submitting certified copies of qualifications. Provide certified copies of all qualifications and the Senior Certificate."
-  ]
- }
+  "about_employer": ""
+ },
+ "rules": 3
 }
