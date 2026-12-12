@@ -2,30 +2,26 @@
  "id": "PSV-2026-44-739",
  "hash": "ed38b6bcfae36394",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number S.4/3/9/82. Quote the reference number S.4/3/9/82 in your application.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administrative Officer: Acquisition Management: Infrastructure. The post is based in Polokwane and involves managing the acquisition of goods and services.",
-  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 in Financial Management/Supply Chain Management/Logistics. They must have at least 03 years’ experience in Supply Chain environment. A valid driver’s license is required, except for applicants with disabilities.",
+  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 in Financial Management/Supply Chain Management/Logistics. They must have at least 03 years’ experience in a Supply Chain environment.",
   "duties": [
-   "Collect requests for bids and quotations.",
-   "Check specifications for goods and services.",
-   "Make bid invitation documents for the provincial Treasury.",
-   "Receive quotations.",
-   "Open bids and quotations.",
-   "Record received bids and quotations.",
-   "Prepare submissions for BAC members.",
-   "Arrange logistics for BAC meetings.",
-   "Support BAC meetings.",
-   "Evaluate bids and quotations."
+   "Prepare bids invitation documents.",
+   "Receive quotation.",
+   "Facilitate opening of bids and quotations.",
+   "Register received bids and quotation documents.",
+   "Prepare submission to appoint member of the BAC.",
+   "Conduct clearance of appointed members.",
+   "Provide logistical arrangements for BAC meetings.",
+   "Implement bids evaluation policy processes.",
+   "Register received bids and quotation documents for evaluation.",
+   "Prepare appointment letters for BEC members."
   ],
   "requirements": [
    "Grade 12/Matric.",
@@ -43,12 +39,13 @@
   ],
   "documents": [
    "Z83 form",
-   "CV"
+   "detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is based in Polokwane and handles infrastructure and road projects in Limpopo.",
+  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is based in Polokwane.",
   "mistakes": [
-   "Not quoting the reference number S.4/3/9/82. Quote the reference number S.4/3/9/82 in your application.",
-   "Not using the new Z83 form. Use the new Z83 form as specified."
+   "Not quoting the reference number S.4/3/9/82. Always include the reference number in your application. Not using the new Z83 form. Use the new Z83 form as specified."
   ]
- }
+ },
+ "draft": null,
+ "rules": 3
 }

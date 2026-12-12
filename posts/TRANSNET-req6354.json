@@ -2,27 +2,23 @@
  "id": "TRANSNET-req6354",
  "hash": "16f155726c71618b",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Certified Information System Security Professional (CISSP) and/or",
-  "not supported by the advert: Certified Information Security Manager (CISM) and /or equivalent certification from a recognised professional organisation is required"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Transnet is hiring a Function Specialist: Info & Cyber Mngt in Parktown. The role involves managing information and cyber security for Transnet Freight Rail.",
-  "read_first": "Applicants must have a Bachelor’s Degree in Information Technology or Computer Science. They need 8 to 10 years of experience in information and cyber security. A valid Drivers License Code '08 is required.",
+  "read_first": "Applicants must have a Bachelor’s Degree or Equivalent in Information Technology and/or Computer Science. They must have 8 to 10 years experience in Information and Cyber Security. A valid Drivers License Code '08 is required. They must be willing to travel.",
   "duties": [
    "Design and implement information and cyber security strategy for TFR operations",
    "Set up and manage cyber security operations centre capabilities",
    "Ensure security requirements are met during IT strategic roadmap implementation",
    "Align IT strategies with security frameworks and policies",
    "Develop and communicate security strategies to stakeholders",
-   "Design and implement information and cyber security frameworks",
-   "Manage the TFR IT security team and their activities",
+   "Design and implement information and cyber security framework",
+   "Lead TFR IT security team and manage their work",
    "Ensure information systems comply with security policies",
    "Manage computer security systems like firewalls and anti-virus software",
    "Manage facility security systems like fire alarms and intruder detection systems"
@@ -31,22 +27,24 @@
    "Bachelor’s Degree or Equivalent qualification in Information Technology and/or Computer Science",
    "Post-Graduate qualification an added advantage",
    "Certifications (at least one of the certificates issued by a recognized professional organization)",
-   "Certified Information System Security Professional (CISSP) and/or",
-   "Certified Information Security Manager (CISM) and /or equivalent certification from a recognised professional organisation is required",
+   "Certified Information System Security Professional (CISSP) and/or Certified Information Security Manager (CISM) and /or equivalent certification from a recognised professional organisation is required",
    "Minimum 8 to 10 years experience in Information and Cyber Security Discipline within IT and business/industry work experience",
    "At least 3 years of experience must be in a leadership position managing multiple large, cross-functional teams or projects",
    "Requirement of trust and honesty in the handling of finances as per the National Credit Act Amendment 19",
    "Must undergo Lifestyle Audit",
    "Valid Drivers License Code '08",
-   "Willing to Travel"
+   "Willing to Travel",
+   "Strategy & Sustainability: Strategic Thinking",
+   "Strategy & Sustainability: Commercial awareness"
   ],
   "documents": [],
-  "about_employer": "Transnet is a major transport infrastructure company in South Africa.",
+  "about_employer": "Transnet is a major infrastructure company in South Africa responsible for freight rail operations.",
   "mistakes": [
-   "Not including the Lifestyle Audit requirement in the application. Mention it in the application notes.",
-   "Not mentioning the requirement of trust and honesty in the handling of finances. Include it in the application notes.",
-   "Not including the Drivers License Code '08 in the application. Add it to the application notes."
+   "Not including the National Credit Act Amendment 19 in the application. Mention it in the application.",
+   "Not providing the required certifications. Include CISSP, CISM or equivalent certification.",
+   "Not stating the need for a Lifestyle Audit. Mention it in the application."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

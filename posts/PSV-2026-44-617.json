@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as instructed. Not attaching a detailed CV. Attach a detailed CV as requested."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (Limpopo) is hiring Admin Officer: Patient Administration posts. These are permanent roles at several hospitals in Limpopo. The job involves managing patient information and ensuring accurate billing.",
   "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus NQF level 6 qualification. They must have at least 3 years’ experience in Patient Administration or related fields. A valid driver's license is required unless the applicant has a disability.",
   "duties": [
@@ -47,5 +44,7 @@
   "mistakes": [
    "Not using the new Z83 form. Use the new Z83 form as instructed. Not attaching a detailed CV. Attach a detailed CV as requested."
   ]
- }
+ },
+ "draft": null,
+ "rules": 3
 }

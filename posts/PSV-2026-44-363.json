@@ -2,37 +2,30 @@
  "id": "PSV-2026-44-363",
  "hash": "b00a585b2beda605",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Use the new Z83 form."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Protected Areas Clerk. The post is based in Caledon Nature Reserve and involves managing entrance control and handling enquiries.",
-  "read_first": "Applicants must be residents of Smithfield or adjacent Farms. They need a Senior Certificate or Certificate in Office Administration.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Protected Areas Clerk. The post is based in Caledon Nature Reserve and involves managing the reserve's operations.",
+  "read_first": "Applicants must be residents of Smithfield or adjacent farms. A Senior Certificate or Certificate in Office Administration is required.",
   "duties": [
-   "Handle revenue according to Treasury Regulations."
+   "Manage entrance control to the Reserve. Handle enquiries and bookings. Safeguard the building and equipment. Handle revenue according to Treasury Regulations."
   ],
-  "Manage entrance control to the Reserve.": "Handle enquiries and bookings.",
-  "Safeguard the building and equipment under control.": "",
   "requirements": [
-   "Have a Senior Certificate or Certificate in Office Administration."
+   "Senior Certificate or Certificate in Office Administration."
   ],
-  "Use the new Z83 form.": "Attach a detailed CV.",
-  "Quote the reference number DARDEA 28/11/26 when applying.": "",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
   "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form instead."
-  ],
-  "Not attaching a detailed CV. Attach a detailed CV instead.": "Not quoting the reference number. Quote the reference number DARDEA 28/11/26 when applying."
+   "Mentioning the salary in the application. Do not include salary details. Submitting the application after the closing date. Apply before 16h00 on 23 December 2026."
+  ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

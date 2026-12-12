@@ -2,36 +2,23 @@
  "id": "PSV-2026-44-438",
  "hash": "2d672a28c83ac97c",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Grade 12",
-  "not supported by the advert: NQF level 6 qualification in Logistics Management/Transport Management/Transport Economics/Public Management/Administration or equivalent tertiary qualification as recognised by SAQA",
-  "not supported by the advert: At least 1-2 years’ experience in Transport Management",
-  "not supported by the advert: Knowledge of relevant prescripts",
-  "not supported by the advert: Application of fleet management services",
-  "not supported by the advert: Understanding of legislative framework governing the Public Service",
-  "not supported by the advert: Experience of legislation impacting fleet management",
-  "not supported by the advert: Proven management competencies and experience",
-  "not supported by the advert: Action-oriented and results-driven",
-  "not supported by the advert: Ability to work in a highly pressured environment",
-  "not supported by the advert: Driven by urgency to meet deadlines",
-  "not supported by the advert: Client-focused on Fleet strategist"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring two Administrative Officers for Supply Chain and Asset Management. The posts are based in Mopani District and Sekhukhune District. The role involves managing vehicle provisioning, payments, inspections, and fleet systems.",
-  "read_first": "Applicants must have a Grade 12 qualification and at least 1-2 years’ experience in Transport Management. They must apply by 21 December 2026 at 16:00 (walk-in) or 00:00 (online).",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring two Administrative Officers for Supply Chain and Asset Management posts. The roles are based in Mopani District and Sekhukhune District. The job involves managing vehicle provisioning, payments, maintenance, inspections, and fleet systems.",
+  "read_first": "Applicants must have a Grade 12 and an NQF level 6 qualification in Logistics Management, Transport Management, Transport Economics, Public Management, Administration, or an equivalent tertiary qualification. They must have at least 1-2 years of experience in Transport Management.",
   "duties": [
    "Provision vehicles",
-   "Manage vehicle payments and maintenance",
+   "Manage vehicle payments",
+   "Handle vehicle maintenance",
    "Inspect vehicles",
-   "Control fleet systems",
-   "Manage human and physical resources",
-   "Follow relevant directives and legislation"
+   "Manage fleet control systems",
+   "Use human and physical resources",
+   "Follow relevant directives and laws"
   ],
   "requirements": [
    "Grade 12",
@@ -51,12 +38,13 @@
    "Z83 form",
    "Detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is responsible for agricultural and rural development in the province.",
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is responsible for managing agricultural and rural development initiatives in the province.",
   "mistakes": [
-   "Mentioning Grade 12 qualification. The advert says Grade 12 is required.",
-   "Listing NQF level 6 qualifications. The advert says NQF level 6 qualifications are required.",
-   "Including knowledge of relevant prescripts. The advert says knowledge of relevant prescripts is required."
+   "Mentioning Grade 12. The advert says Grade 12 is required.",
+   "Listing NQF level 6 qualifications in specific fields. The advert says these qualifications are required.",
+   "Including 1-2 years of Transport Management experience. The advert says this is required."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

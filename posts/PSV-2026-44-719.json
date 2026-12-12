@@ -4,51 +4,48 @@
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Valid driver’s license, with the exception of applicants with disabilities."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring two Civil/ Structural Engineer [grade A-C] posts. The job is based in Polokwane and involves planning, designing and managing civil engineering projects.",
-  "read_first": "Applicants must have a qualification at NQF level 07 in Civil Engineering. They must have 03 years’ experience in Civil Engineering. A valid driver’s license is required, unless the applicant has a disability. They must apply through the e-recruitment website or by hand delivering the application to the specified addresses.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring Civil/ Structural Engineer [grade A-C] posts. The job is based in Polokwane and involves designing and managing civil engineering projects.",
+  "read_first": "Applicants must have a qualification at NQF level 07 in Civil Engineering. They must have 03 years’ experience. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
-   "Design systems to solve civil engineering challenges",
-   "Plan and manage civil engineering projects",
-   "Develop cost-effective solutions according to standards",
-   "Evaluate technical manuals and procedures",
-   "Develop tender specifications for civil projects",
-   "Approve civil engineering works according to standards",
-   "Train and develop technicians and engineers",
-   "Supervise civil engineering work",
-   "Administer performance management",
-   "Manage resources and prepare budget inputs"
+   "Design systems to solve civil engineering challenges.",
+   "Plan, design, operate and maintain projects.",
+   "Develop cost-effective solutions.",
+   "Evaluate technical manuals and procedures.",
+   "Develop tender specifications.",
+   "Approve civil engineering works.",
+   "Train technicians and engineers.",
+   "Supervise civil engineering work.",
+   "Manage resources and budgets.",
+   "Monitor expenditure."
   ],
   "requirements": [
-   "Grade 12/Matric certificate",
-   "Qualification at NQF level 07 in Civil Engineering",
-   "03 years’ experience in Civil Engineering",
-   "Valid registration with ECSA as Professional Engineer",
-   "Valid driver’s license, unless applicant has a disability",
-   "Programme and project management skills",
-   "Engineering design and analysis knowledge",
-   "Research and development skills",
-   "Computer-aided engineering applications knowledge",
-   "Knowledge of legal compliance",
-   "Technical report writing skills",
-   "Creating high performance culture skills"
+   "Grade 12/Matric certificate.",
+   "Qualification at NQF level 07 in Civil Engineering as recognised by SAQA. 03 years’ experience in Civil Engineering.",
+   "Valid registration with ECSA as Professional Engineer.",
+   "Valid driver’s license, with the exception of applicants with disabilities.",
+   "Programme and project management.",
+   "Engineering design and analysis knowledge.",
+   "Research and development.",
+   "Computer-aided engineering applications.",
+   "Knowledge of legal compliance.",
+   "Technical report writing.",
+   "Creating high performance culture.",
+   "Professional judgment."
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for infrastructure delivery in health and education sectors.",
+  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for infrastructure delivery in health and education.",
   "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form as specified.",
-   "Not including the reference number S.4/3/13/6. Quote the reference number when applying."
+   "Not using the Z83 form. Use the Z83 form as specified. Not attaching a detailed CV. Attach a detailed CV as requested."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

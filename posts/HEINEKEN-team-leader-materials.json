@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "CV is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Heineken is hiring a Team Leader Materials in Stellenbosch. The role is in the Planning Procurement & Logistics Department.",
   "read_first": "You need a Diploma in logistics, supply chain or operations management. You must have 2 to 3 years’ experience in FMCG environment at Team Leader / Supervisory level. You must have your own reliable transport.",
   "duties": [
@@ -45,5 +42,6 @@
    "Mentioning IR knowledge as an advantage instead of a requirement. The advert says it is an advantage, not a requirement. Not including the CV in the documents list. The advert does not mention a CV."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

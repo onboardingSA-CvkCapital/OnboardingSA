@@ -2,48 +2,60 @@
  "id": "TFG-15444",
  "hash": "2629b00e1df40b56",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Mentioning strategic leadership skills. Include strategic leadership skills. Mentioning stakeholder management skills. Include stakeholder management skills. Mentioning production planning and industrial engineering knowledge. Include production planning and industrial engineering knowledge. Mentioning technical knowledge of textile processes. Include technical knowledge of textile processes. Mentioning quality management skills. Include quality management skills. Mentioning financial skills including budgeting and cost control. Include financial skills including budgeting and cost control."
+  "not supported by the advert: Have 8 to 10 years’ experience in manufacturing.",
+  "not supported by the advert: Have 5 years’ experience in clothing or textile manufacturing.",
+  "not supported by the advert: Have senior leadership experience.",
+  "not supported by the advert: Have experience leading multi-site operations.",
+  "not supported by the advert: Have experience working with retail or supply chain.",
+  "not supported by the advert: Have experience negotiating with trade unions.",
+  "not supported by the advert: Have exposure to government industrial programmes.",
+  "not supported by the advert: Have strategic leadership skills.",
+  "not supported by the advert: Have stakeholder management skills.",
+  "not supported by the advert: Have production planning and industrial engineering knowledge.",
+  "not supported by the advert: Have technical knowledge of operations and textile processes.",
+  "not supported by the advert: Have quality management and continuous improvement skills."
  ],
  "post": null,
  "draft": {
   "intro": "TFG is hiring a Head of Manufacturing Operations in the Eastern Cape. The role involves managing manufacturing operations and ensuring compliance with health and safety regulations.",
-  "read_first": "Applicants must have a National Diploma or Degree in a relevant field. They need 8 to 10 years’ experience in manufacturing, including 5 years in clothing or textile manufacturing.",
+  "read_first": "You must have a National Diploma or Degree in a relevant field. You need 8 to 10 years’ experience in manufacturing and 5 years’ experience in clothing or textile manufacturing.",
   "duties": [
    "Take accountability for health and safety.",
    "Develop and lead a team.",
    "Build relationships with facilities and transport providers.",
    "Ensure compliance with laws.",
    "Make informed decisions.",
-   "Inspire team members.",
-   "Manage complex situations.",
+   "Motivate team members.",
+   "Hold others accountable for targets.",
+   "Simplify complex information.",
    "Understand organisational processes.",
-   "Adapt to different situations.",
-   "Think strategically for long-term goals."
+   "Adapt to different situations."
   ],
   "requirements": [
    "Have 8 to 10 years’ experience in manufacturing.",
-   "Have at least 5 years’ experience in clothing or textile manufacturing.",
-   "Have proven experience leading multi-site operations.",
+   "Have 5 years’ experience in clothing or textile manufacturing.",
+   "Have senior leadership experience.",
+   "Have experience leading multi-site operations.",
    "Have experience working with retail or supply chain.",
    "Have experience negotiating with trade unions.",
    "Have exposure to government industrial programmes.",
    "Have strategic leadership skills.",
-   "Have stakeholder management and influencing skills.",
+   "Have stakeholder management skills.",
    "Have production planning and industrial engineering knowledge.",
    "Have technical knowledge of operations and textile processes.",
-   "Have quality management skills.",
-   "Have financial skills including budgeting and cost control."
+   "Have quality management and continuous improvement skills."
   ],
   "documents": [],
-  "about_employer": "TFG is looking for a Head of Manufacturing Operations based in the Eastern Cape.",
+  "about_employer": "TFG is hiring for a manufacturing role in the Eastern Cape.",
   "mistakes": [
-   "Mentioning strategic leadership skills. Include strategic leadership skills. Mentioning stakeholder management skills. Include stakeholder management skills. Mentioning production planning and industrial engineering knowledge. Include production planning and industrial engineering knowledge. Mentioning technical knowledge of textile processes. Include technical knowledge of textile processes. Mentioning quality management skills. Include quality management skills. Mentioning financial skills including budgeting and cost control. Include financial skills including budgeting and cost control."
+   "Mentioning senior leadership experience. Do not include it. Mentioning quality management skills. Do not include it. Mentioning financial skills including budgeting and cost control. Do not include it. Mentioning governance and risk management skills. Do not include it. Mentioning knowledge of health and safety legislation. Do not include it. Mentioning knowledge of OHS Act and compliance. Do not include it. Mentioning knowledge of labour relations. Do not include it."
   ]
- }
+ },
+ "rules": 3
 }

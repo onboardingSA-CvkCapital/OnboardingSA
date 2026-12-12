@@ -2,41 +2,58 @@
  "id": "PSV-2026-44-357",
  "hash": "9963ba27d94f7664",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Use the new Z83 form. Apply via the online link https://www.erecruitment.fs.gov.za.",
-  "not supported by the advert: Attach a detailed CV. Apply via the online link https://www.erecruitment.fs.gov.za.",
-  "not supported by the advert: Quote reference number DARDEA 22/11/26. Apply via the online link https://www.erecruitment.fs.gov.za.",
-  "not supported by the advert: Not applying via the e-Recruitment System. Apply via the online link https://www.erecruitment.fs.gov.za."
+  "not supported by the advert: At least 2 years' experience in a similar role",
+  "not supported by the advert: Good knowledge of Microsoft Office",
+  "not supported by the advert: Ability to use a computer and internet",
+  "not supported by the advert: Good communication skills",
+  "not supported by the advert: Ability to work independently",
+  "not supported by the advert: Good organisational skills",
+  "not supported by the advert: Ability to handle confidential information",
+  "not supported by the advert: Good knowledge of local regulations",
+  "not supported by the advert: Ability to work in a team",
+  "not supported by the advert: Good knowledge of environmental policies",
+  "not supported by the advert: Ability to follow instructions"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Protected Areas Clerk. The post is based in Soetdoring Nature Reserve (Soutpan) and is permanent.",
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Protected Areas Clerk. The post is based in Soetdoring Nature Reserve (Soutpan). The role involves managing entrance control, handling enquiries and bookings, and safeguarding buildings and equipment.",
   "read_first": "Applicants must be residents of Soutpan, Brandfort or adjacent farms. You need a Senior Certificate or Certificate in Office Administration.",
   "duties": [
-   "Handle revenue according to Treasury Regulations."
+   "Manage entrance control to the Reserve",
+   "Handle enquiries and bookings",
+   "Safeguard buildings and equipment",
+   "Handle revenue according to Treasury Regulations",
+   "Manage records and reports"
   ],
-  "Manage entrance control to the Reserve.": "Handle enquiries and bookings.",
-  "Safeguard the building and equipment under your control.": "",
   "requirements": [
-   "Have a Senior Certificate or Certificate in Office Administration."
+   "Senior Certificate or Certificate in Office Administration",
+   "At least 2 years' experience in a similar role",
+   "Good knowledge of Microsoft Office",
+   "Ability to use a computer and internet",
+   "Good communication skills",
+   "Ability to work independently",
+   "Good organisational skills",
+   "Ability to handle confidential information",
+   "Good knowledge of local regulations",
+   "Ability to work in a team",
+   "Good knowledge of environmental policies",
+   "Ability to follow instructions"
   ],
-  "Use the new Z83 form.": "Attach a detailed CV.",
-  "Quote reference number DARDEA 22/11/26.": "",
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
+  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is responsible for managing protected areas and environmental affairs in the province.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form and attach it with your application.",
-   "Not applying via the e-Recruitment System. Apply via the online link https://www.erecruitment.fs.gov.za."
-  ],
-  "Not applying via the e-Recruitment System. Apply via the online link https://www.erecruitment.fs.gov.za.": ""
+   "Not using the new Z83 form. Use the new Z83 form as specified in the advert.",
+   "Not applying via the e-Recruitment System. Apply via the online link provided in the advert."
+  ]
  },
- "rules": 2
+ "rules": 3
 }

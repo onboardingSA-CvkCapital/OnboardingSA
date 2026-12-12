@@ -2,61 +2,58 @@
  "id": "sasol_1464755433",
  "hash": "d1aa85b76c4b7457",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "the number 35, 3, 18 is not in the advert",
-  "the number 83 is not in the advert",
-  "Z83 is not in the advert",
-  "NSC is not in the advert",
-  "CV is not in the advert"
+  "NSC is not in the advert"
  ],
  "post": null,
  "draft": {
   "intro": "Sasol is looking for a Junior Chemical Plant Operator in Secunda, Mpumalanga. The role involves coordinating and directing maintenance and repair services for a specific process within a production line.",
-  "read_first": "Applicants must have a National Senior Certificate (NSC) with a pass in Mathematics and Science. They must have at least 1 year of relevant experience. A valid driver's licence is required.",
+  "read_first": "Applicants must have a NSC pass with Mathematics and Science. They must have at least 1 year of relevant experience. A valid driver's licence is required.",
   "duties": [
    "Provide feedback to supervisor on work progress",
    "Participate in risk assessments to improve safety",
    "Maintain good housekeeping and follow waste disposal procedures",
    "Work independently",
-   "Understand the business, its drives and KPIs",
-   "Apply and maintain safety in the workplace",
+   "Understand the business, its drives, and KPIs",
+   "Apply and maintain safety in the working environment",
    "Participate in shift handover meetings",
-   "Identify training needs and include them in PDP with group leader's approval",
+   "Identify training needs and include them in PDP with group leader approval",
    "Conduct on-the-job coaching of learners SME",
    "Present on specific plant equipment"
   ],
   "requirements": [
-   "NSC with a pass in Mathematics and Science",
+   "NSC pass with Mathematics and Science",
    "At least 1 year of relevant experience",
    "Valid driver's licence",
    "Basic computer literacy",
    "Ability to work independently",
    "Good communication skills",
-   "Team player",
-   "Ability to follow safety procedures",
+   "Ability to work in a team",
    "Understanding of plant operations",
-   "Willingness to learn and develop",
+   "Knowledge of safety procedures",
+   "Ability to follow instructions",
    "Ability to work under pressure",
-   "Good organisational skills"
+   "Willingness to learn and develop"
   ],
   "documents": [
    "CV",
-   "Certified copies of NSC",
+   "Certified copies of ID",
    "Driver's licence",
+   "NSC certificate",
    "Proof of relevant experience",
    "Z83 form"
   ],
   "about_employer": "Sasol is a leading global chemical company with operations in Secunda, Mpumalanga.",
   "mistakes": [
-   "Mentioning NSC without specifying the subjects. Include Mathematics and Science in your NSC details.",
-   "Including numbers like 35, 3, 18, and 83 that are not in the advert. Remove any numbers not mentioned.",
-   "Adding benefits or details not in the advert. Only include what is stated."
+   "Not including the NSC pass with Mathematics and Science. Ensure you have this qualification.",
+   "Failing to mention the valid driver's licence. Include it in your application.",
+   "Not providing proof of relevant experience. Make sure to include this in your documents."
   ]
  },
- "rules": 2
+ "rules": 3
 }

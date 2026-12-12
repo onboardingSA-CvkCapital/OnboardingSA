@@ -2,54 +2,58 @@
  "id": "KZNH-PSH31-2026-fd6ef",
  "hash": "797ea81e69d18182",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "not supported by the advert: Experience in sterilisation, decontamination and safe handling/reprocessing of medical equipment is advantageous",
+  "not supported by the advert: Experience in antimicrobial stewardship, laboratory liaison and management of antimicrobial resistance data is advantageous",
+  "not supported by the advert: Experience in preparing formal reports, presentations, audit findings and recommendations for senior management",
+  "not supported by the advert: Experience in developing or reviewing IPC policies, procedures, guidelines, standard operating procedures and training materials",
+  "not supported by the advert: Experience in emergency preparedness and response to communicable disease threats, epidemics or pandemics is advantageous"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Clinical Programme Coordinator - Infection Control. The post is based at PORT SHEPSTONE REGIONAL HOSPITAL and involves managing infection control programmes and ensuring compliance with health regulations.",
-  "read_first": "Applicants must have a Diploma / Degree in General Nursing and Midwifery and be registered with the SANC as a General Nurse and Midwife or Accoucher. They must have at least 7 years’ experience as a professional nurse and midwife. A valid unendorsed Code B Driver’s license and computer certificate are required.",
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Clinical Programme Coordinator - Infection Control. The post is based at PORT SHEPSTONE REGIONAL HOSPITAL and involves managing infection control programmes and ensuring compliance with infection prevention standards.",
+  "read_first": "Applicants must have a Diploma or Degree in General Nursing and Midwifery. They must be registered with the SANC as a General Nurse and Midwife or Accoucher. They must have at least 7 years’ experience as a professional nurse and midwife. They must have a valid unendorsed Code B Driver’s license. They must have a current SANC receipt for 2026.",
   "duties": [
-   "Coordinate infection control programmes.",
-   "Maintain an annual infection control plan.",
-   "Support the IPC Committee.",
-   "Ensure policies and guidelines are followed.",
-   "Provide regular reports to management.",
-   "Conduct healthcare-associated infection surveillance.",
-   "Monitor infection trends and hotspots.",
-   "Analyse data and initiate corrective actions.",
-   "Provide monthly/quarterly reports.",
-   "Ensure early detection of outbreaks."
+   "Coordinate implementation of the hospital infection prevention and control programme",
+   "Maintain an annual infection prevention and control plan",
+   "Support an effective infection prevention and control committee",
+   "Ensure policies and guidelines are implemented",
+   "Provide regular reports to hospital management",
+   "Conduct healthcare-associated infection surveillance",
+   "Monitor infection trends and hotspots",
+   "Analyse data and initiate corrective interventions",
+   "Provide monthly and quarterly surveillance reports",
+   "Ensure early detection and notification of infections"
   ],
   "requirements": [
-   "Grade 12 / Matric Certificate or equivalent.",
-   "Diploma / Degree in General Nursing and Midwifery.",
-   "Registration with the SANC as a General Nurse and Midwife or Accoucher.",
-   "At least 7 years’ experience as a professional nurse and midwife.",
-   "Current SANC receipt for 2026.",
-   "Computer certificate.",
-   "Valid unendorsed Code B Driver’s license.",
-   "Knowledge of infection control procedures, protocols, quality assurance standards.",
-   "Knowledge of infection control practice, norms and standards.",
-   "Sound verbal and written communication skills.",
-   "Knowledge of public service policies, acts and regulations.",
-   "Knowledge of SANC acts, rules and regulations."
+   "Grade 12 / Matric Certificate or equivalent",
+   "Diploma / Degree in General Nursing and Midwifery",
+   "Registration with the SANC as a General Nurse and Midwife or Accoucher",
+   "At least 7 years’ experience as a professional nurse and midwife",
+   "Current SANC receipt for 2026",
+   "Computer certificate",
+   "Valid unendorsed Code B Driver’s license",
+   "Good communication, leadership and interpersonal skills",
+   "Knowledge of infection control procedures, protocols, quality assurance standards and protocols",
+   "Knowledge of infection control practice, norms and standards",
+   "Sound verbal, written communication skills",
+   "Knowledge of Public Service Policies, Acts and Regulations"
   ],
   "documents": [
-   "Z83 form",
+   "Detailed application for employment (Z83)",
    "Curriculum Vitae"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is responsible for healthcare services in the province. The post is based at PORT SHEPSTONE REGIONAL HOSPITAL.",
+  "about_employer": "The Department of Health (KwaZulu-Natal) is responsible for healthcare services in the province.",
   "mistakes": [
-   "Mentioning experience in sterilisation, decontamination and safe handling/reprocessing of medical equipment as advantageous. The advert does not state this is an advantage. Do not include it.",
-   "Mentioning experience in antimicrobial stewardship, laboratory liaison and management of antimicrobial resistance data as advantageous. The advert does not state this is an advantage. Do not include it.",
-   "Mentioning experience in preparing formal reports, presentations, audit findings and recommendations for senior management as advantageous. The advert does not state this is an advantage. Do not include it."
+   "Mentioning experience in sterilisation, decontamination and safe handling/reprocessing of medical equipment as advantageous. This is not stated in the advert. Do not include it.",
+   "Mentioning experience in antimicrobial stewardship, laboratory liaison and management of antimicrobial resistance data as advantageous. This is not stated in the advert. Do not include it.",
+   "Mentioning experience in preparing formal reports, presentations, audit findings and recommendations for senior management as advantageous. This is not stated in the advert. Do not include it."
   ]
  },
- "rules": 2
+ "rules": 3
 }

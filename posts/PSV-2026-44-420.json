@@ -2,48 +2,38 @@
  "id": "PSV-2026-44-420",
  "hash": "1de5f886adfbfa89",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "SANC is not in the advert"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an Assistant Director: Human Resource Services. The post is based in Waterberg District and involves managing human resources and related services.",
-  "read_first": "Applicants must have a Grade 12 and an undergraduate qualification in Human Resource Management or related field. They must have 3-5 years’ experience in human resource management. A valid driver’s license is required, except for people with disabilities.",
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an Assistant Director: Human Resource Services in Waterberg District. The role involves managing human resources and related services for the department.",
+  "read_first": "Applicants must have Grade 12 and an undergraduate qualification in Human Resource Management, Public Management/Administration or equivalent. They must have 3-5 years’ experience in human resource management. A valid driver’s license is required, except for people with disabilities.",
   "duties": [
    "Facilitate Human Resource Provisioning"
   ],
   "Facilitate Conditions of Service”, ": "Facilitate Human Resource Planning”, ",
-  "Manage and utilise resources (financial, human and physical) in accordance with relevant directives and Legislation”,": "",
+  "Manage and utilise resources (financial, human and physical) in accordance with relevant directives and Legislation”": "",
   "requirements": [
    "Grade 12 plus an appropriate undergraduate (NQF level 6) qualification in Human Resource Management, Public Management/Administration or equivalent qualification as recognized by SAQA"
   ],
   "At least 3-5 years’ experience in human resource management at supervisory/junior level”, ": "PERSAL Training Certificate”, ",
-  "A valid driver’s license (with the exception of people with disabilities”)”, ": "Sound and indepth knowledge of relevant prescripts and understanding of the legislative framework governing the Public Service, i.e. Public Service Act, Public Service Regulations, Labour Relations Act, Public Finance Management Act, Basic Conditions of Employment Act”, ",
-  "Experience of, and insight into legislation which impacts on corporate services”, ": "Proven extensive experience in corporate services practices”, ",
-  "Thorough understanding of policy analysis and development”, ": "Leadership & Management skills”, ",
-  "Interpersonal relations”, ": "Communications skills”, ",
-  "Conflict management skills”, ": "Policy analyzing and interpretation skills”, ",
-  "Report writing skills”, ": "Presentation skills”, ",
-  "Innovative and creative thinker”, ": "Management principles”, ",
-  "Labour Relations skills”, ": "Analytical thinker”, ",
-  "Honest”, ": "Very Intelligent”, ",
-  "Team player”, ": "Client-focused HR strategist”, ",
-  "Independent”": "",
+  "A valid driver’s license (with the exception of people with disabilities”)”": "",
   "documents": [
-   "new Z83 form",
+   "Z83 form",
    "detailed CV"
   ],
   "detailed CV”": "",
   "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Waterberg District and is responsible for agriculture and rural development in the province.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
+   "Not quoting the reference number LDARD. Quote the reference number LDARD on the application form."
   ],
-  "Not quoting the reference number LDARD. Quote the reference number LDARD on the application.": ""
+  "Sending a CV without the SANC registration number. Add your number at the top of your CV.": ""
  },
- "rules": 2
+ "rules": 3
 }

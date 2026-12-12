@@ -3,47 +3,47 @@
  "hash": "7dd2045b056f95b8",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Applicants must have a National Senior Certificate. They must have 2 years of experience in internal or external auditing. A valid driver’s license is required unless the applicant has a disability."
- ],
- "post": null,
- "draft": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring for two internships as Internal Auditors focused on Risk Based & Fraud Auditing. The role is based in Polokwane, Limpopo. The intern will provide internal audit services to Limpopo Provincial Departments.",
-  "read_first": "Applicants must have a National Senior Certificate. They must have 2 years of experience in internal or external auditing. A valid driver’s license is required unless the applicant has a disability.",
+ "problems": [],
+ "post": {
+  "intro": "The Provincial Treasury (Limpopo) is hiring for an Internal Auditor: Risk Based & Fraud Auditing internship. The position is based in Polokwane, Limpopo. The intern will provide internal audit services to Limpopo Provincial Departments.",
+  "read_first": "Applicants must have a National Senior Certificate and 2 years of experience in internal or external auditing. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
-   "Provide internal audit services to Limpopo Provincial Departments.",
+   "Provide internal audit services to all Limpopo Provincial Departments.",
    "Provide inputs to the draft annual plans.",
    "Prepare the planning and implementation of individual projects.",
    "Execute approved audit projects.",
-   "Prepare exception reports for individual projects.",
-   "Manage leave, performance appraisals, and project hours."
+   "Prepare outcome reports for individual projects.",
+   "Manage leave, performance appraisals and project hours."
   ],
   "requirements": [
-   "National Senior Certificate. 2 years functional experience in internal/external auditing or related field.",
+   "A National Senior Certificate.",
+   "NQF level 6 qualification in Internal Auditing or related field as recognized by SAQA. 2 years functional experience in Internal/External Auditing or related field.",
    "Valid vehicle driver’s license (with exception of persons with disabilities).",
-   "Sound knowledge of relevant prescripts.",
-   "Understanding of legislative framework governing the Public Service such as PFMA, Treasury Regulations, King Report, Public Service Act, Audit Management System, Professional Standards.",
+   "Sound and in-depth knowledge of relevant prescripts.",
+   "Understanding of the legislative framework governing the Public Service such as: PFMA, Treasury Regulations, King Report, Public Service Act, Audit Management System, Professional Standards.",
    "Communication skills.",
-   "Report writing skills.",
+   "Report Writing skills.",
    "Presentation skills.",
    "Problem solving skills.",
-   "Time management.",
+   "Time Management.",
    "Analytical skills.",
-   "Interviewing skills.",
-   "Leadership skills."
+   "Interviewing skills."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is offering internships in Internal Audit services based in Polokwane.",
+  "about_employer": "The Provincial Treasury (Limpopo) is offering 2 internships in Internal Auditor: Risk Based & Fraud Auditing in Shared Internal Audit Services.",
   "mistakes": [
-   "Mentioning a National Senior Certificate without stating it is required. The advert says it is required, so include it. Mentioning an NQF level 6 qualification in Internal Auditing or related field as recognized by SAQA without stating it is required. The advert says it is required, so include it. Mentioning 2 years functional experience in internal/external auditing or related field without stating it is required. The advert says it is required, so include it."
+   "Not using the new Z83 form. Use the new Z83 form and attach it with your application.",
+   "Not quoting the reference numbers. Quote LPT/525 and LPT/526 when applying.",
+   "Not attaching a detailed CV. Attach a detailed CV with your application."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

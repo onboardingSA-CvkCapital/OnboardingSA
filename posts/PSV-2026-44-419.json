@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number LDARD. Always include the reference number on your application. Not using the new Z83 form. Use the Z83 form as specified."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an Assistant Director: Purchasing Management. The post is based in Polokwane and involves managing purchasing processes.",
   "read_first": "Applicants must have a Grade 12 and a NQF Level 6 qualification in Logistics Management or related field. They must have 3-5 years of experience in Supply Chain Management. A valid driver's license is required unless the applicant has a disability.",
   "duties": [
@@ -41,5 +38,7 @@
   "mistakes": [
    "Not quoting the reference number LDARD. Always include the reference number on your application. Not using the new Z83 form. Use the Z83 form as specified."
   ]
- }
+ },
+ "draft": null,
+ "rules": 3
 }

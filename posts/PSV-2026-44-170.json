@@ -3,17 +3,14 @@
  "hash": "5c2f7ccb481ecf13",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
- "draft": {
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
   "intro": "The Office of the Chief Justice is hiring a Supply Chain Management Clerk in Labour And Labour Appeals Court Cape Town. The role involves managing procurement processes and ensuring accurate financial records.",
-  "read_first": "Applicants must have a Grade twelve (12) certificate or equivalent qualification at NQQ level four (4) as recognised by SAQA. A National Diploma in Supply Chain Management or equivalent qualification with 360 credits as recognised by SAQA is an added advantage.",
+  "read_first": "Applicants must have a Grade twelve (12) certificate or equivalent qualification at NQF level four (4). A National Diploma in Supply Chain Management or equivalent qualification with 360 credits is an added advantage.",
   "duties": [
    "Verify invoices for quantity, price, VAT, item description and supplier details.",
    "Capture correct information on Logis.",
@@ -42,11 +39,13 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Office of the Chief Justice is the employer. The advert says nothing about the employer.",
+  "about_employer": "The Office of the Chief Justice is the employer. The advert says nothing about the employer beyond this.",
   "mistakes": [
-   "Including 1 year experience in Supply Chain Management as a requirement. Only include experience levels stated as required or advantages in the advert.",
-   "Including a valid driver’s as a requirement. Only include items stated as required or advantages in the advert."
+   "Not using the new Z83 form. Use the new Z83 form.",
+   "Not attaching a detailed CV. Attach a detailed CV.",
+   "Not quoting the reference number 2026/195/OCJ. Quote the reference number 2026/195/OCJ."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

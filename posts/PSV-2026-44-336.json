@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 85 is not in the advert",
-  "Z85 is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Biodiversity Officer Production Grade A. The post is based in Sterkfonteindam Nature Reserve, Harrismith, and is permanent.",
   "read_first": "Applicants must have a Bachelor’s degree or Diploma in Nature Conservation, Environmental Science, Management, Wildlife Management, Geography or Natural Sciences. A valid driver’s license is required.",
   "duties": [
@@ -41,5 +37,6 @@
    "Using the wrong reference number. Use DARDEA instead of Z85. Submitting the wrong form. Use the Z83 form instead of Z85."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

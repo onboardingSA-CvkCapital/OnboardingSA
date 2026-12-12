@@ -2,18 +2,18 @@
  "id": "SB-80444179A-0002",
  "hash": "64aefd31ef6bdfa3",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "CV is not in the advert"
+  "not supported by the advert: Experience in lending, credit processes, financial analysis and client reviews will be advantageous."
  ],
  "post": null,
  "draft": {
   "intro": "Standard Bank is hiring a Private Banking Relationship Banker in Cape Town, Western Cape. The role involves building relationships with clients and offering tailored financial solutions.",
-  "read_first": "Applicants must have a Bachelor of Commerce, Advanced Diploma or equivalent NQF 7 or higher qualification in Finance, Business Commerce, Accounting or a related field. They must also have 2 to 4 years’ experience in private banking or relationship management.",
+  "read_first": "Applicants must have a Bachelor of Commerce, Advanced Diploma or equivalent NQF 7 or higher qualification in Finance, Business Commerce, Accounting or a related field. They must also have 2 to 4 years’ experience in the financial services industry.",
   "duties": [
    "Build and maintain relationships with clients.",
    "Drive portfolio growth through retention and sales.",
@@ -30,10 +30,10 @@
    "Bachelor of Commerce, Advanced Diploma or equivalent NQF 7 or higher qualification in Finance, Business Commerce, Accounting or a related field."
   ],
   "documents": [],
-  "about_employer": "Standard Bank is a financial services provider looking to hire a Private Banking Relationship Banker for a full-time position in Cape Town.",
+  "about_employer": "Standard Bank is hiring for a Private Banking Relationship Banker role in Cape Town, Western Cape.",
   "mistakes": [
-   "Not including FAIS registration number in CV. Add your FAIS registration number at the top of your CV. Submitting documents not mentioned in the advert. Only include documents the advert asks for."
+   "Including experience in lending, credit processes, financial analysis and client reviews as a requirement. This is an advantage, not a requirement. Remove it from your application. Mentioning qualifications that are not stated in the advert. Only include the stated qualifications."
   ]
  },
- "rules": 2
+ "rules": 3
 }

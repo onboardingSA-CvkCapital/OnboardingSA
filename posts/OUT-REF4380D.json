@@ -2,21 +2,15 @@
  "id": "OUT-REF4380D",
  "hash": "94f5d34b44718c0e",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Must have your own reliable vehicle with uninterrupted access to the vehicle",
-  "not supported by the advert: Must have a valid code B driver’s license",
-  "not supported by the advert: Must have 3 years of external sales experience in a face-to-face selling environment",
-  "not supported by the advert: Experience in lead generation, cold calling, relationship management and opening doors is required"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "OUTsurance is hiring an OUTsurance Broker in Gqeberha, Eastern Cape. The role involves growing the business insurance portfolio by selling personal and commercial lines of short-term insurance.",
-  "read_first": "Applicants must have completed Matric or National Senior Certificate. They must have their own reliable vehicle with uninterrupted access to it. They must have a valid code B driver’s license. They must have 3 years of external sales experience in a face-to-face selling environment. Experience in lead generation, cold calling, relationship management and opening doors is required.",
+  "read_first": "Applicants must have completed Matric or National Senior Certificate. They must have 3 years of external sales experience in a face-to-face selling environment. They must also have experience in lead generation, cold calling, relationship management and opening doors.",
   "duties": [
    "Sell personal lines of insurance",
    "Sell commercial lines of insurance",
@@ -24,7 +18,7 @@
    "Canvass for new business sales",
    "Work closely with the Commercial team",
    "Report to the OUTsurance Broker Regional Manager",
-   "Work independently as well as part of a team",
+   "Work independently and as part of a team",
    "Provide and accept feedback",
    "Manage relationships with clients",
    "Present and facilitate sales pitches"
@@ -34,22 +28,23 @@
    "Own reliable vehicle with uninterrupted access to the vehicle",
    "Valid code B driver’s license",
    "3 years of external sales experience in a face-to-face selling environment",
-   "Experience in lead generation",
-   "Experience in cold calling",
-   "Experience in relationship management",
-   "Experience in opening doors",
+   "Experience in lead generation, cold calling, relationship management and opening doors",
    "FAIS credits/Full Insurance Qualifications (depending on Date of first appointment - DOFA)",
    "RE5 (depending on Date of first appointment - DOFA)",
    "Self-starter and entrepreneur mindset",
-   "Strong Business Acumen"
+   "Strong Business Acumen",
+   "Communication (verbal and written) in English",
+   "Analytical, Numerical & mathematical skills",
+   "Team supervisory skills"
   ],
   "documents": [],
   "about_employer": "OUTsurance is a company that has grown its business product offering significantly over the years, leading to the development of the OUTsurance Broker Tied Agent Model.",
   "mistakes": [
-   "Mentioning FAIS credits or Full Insurance Qualifications without stating they are required. Only state they are required.",
-   "Mentioning RE5 without stating it is required. Only state it is required.",
-   "Mentioning experience in lead generation, cold calling, relationship management and opening doors without stating they are required. Only state they are required."
+   "Mentioning a vehicle without uninterrupted access. Write only 'Own reliable vehicle'.",
+   "Mentioning a code B driver’s license. Write only 'Valid code B driver’s license'.",
+   "Mentioning 3 years of external sales experience in a face-to-face selling environment. Write only '3 years of external sales experience in a face-to-face selling environment'."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

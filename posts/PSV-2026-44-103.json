@@ -2,56 +2,65 @@
  "id": "PSV-2026-44-103",
  "hash": "d22912c980dbf1c6",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: timed out"
+  "not supported by the advert: A senior certificate (Grade 12) or National Senior Certificate",
+  "not supported by the advert: Undergraduate National Diploma in Financial Management, Financial Accounting, Accounting or Public Finance (added advantage)",
+  "not supported by the advert: Knowledge of Public sector financial administration (added advantage)",
+  "not supported by the advert: Basic accounting principles (added advantage)",
+  "not supported by the advert: Understanding of PFMA (added advantage)",
+  "not supported by the advert: Basic financial functions and practices (added advantage)",
+  "not supported by the advert: Ability to capture data and operate computer (added, advantage)",
+  "not supported by the advert: Knowledge of financial systems (PERS, BAS, LOGIS and related Management prescripts) (added advantage)",
+  "not supported by the advert: Knowledge of Public Service financial legislations (PFMA, DORA, PSA, PSR, PPPFA, Financial Manual) (added advantage)",
+  "not supported by the advert: Computerized financial systems knowledge (added advantage)",
+  "not supported by the advert: Financial administration skills (added advantage)",
+  "not supported by the advert: Numerical and data capturing skills (added advantage)"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Higher Education and Training is hiring a Finance Clerk in East London. The role involves handling financial documents and supporting financial operations.",
-  "read_first": "Applicants must have a senior certificate. No specific years of experience are mentioned.",
+  "intro": "The Department of Higher Education and Training is hiring a Finance Clerk in East London. The role involves processing financial documents and supporting financial administration.",
+  "read_first": "Applicants must have a senior certificate. They must have at least three contactable references. Applications must include a completed Z83 form and a CV.",
   "duties": [
-   "Receive and process financial documents and transactions",
-   "Capture financial transactions on the relevant financial system",
-   "Process payments, journals and other financial transactions",
-   "Maintain proper filing and safekeeping of financial records",
-   "Provide expenditure administration support",
-   "Receive and verify invoices, claims and payment requests",
-   "Check invoices against supporting documentation and approved authorizations",
-   "Assist with processing and monitoring of supplier payments",
-   "Maintain expenditure-related records and registers",
-   "Provide revenue and receipt administration support"
+   "Receive and process financial documents",
+   "Capture financial transactions",
+   "Process payments and journals",
+   "Maintain financial records",
+   "Provide expenditure support",
+   "Verify invoices and payment requests",
+   "Check invoices against documentation",
+   "Assist with supplier payments",
+   "Maintain expenditure records",
+   "Provide revenue support"
   ],
   "requirements": [
    "A senior certificate (Grade 12) or National Senior Certificate",
-   "An undergraduate National Diploma in Financial Management, Financial Accounting, Accounting or Public Finance",
-   "Knowledge of Public sector financial administration",
-   "Basic accounting principle",
-   "Understanding of PFMA",
-   "Basic knowledge of financial functions, practices",
-   "Ability to capture data",
-   "Ability to operate computer and collate financial statistics",
-   "Knowledge of basic financial operating systems (PERSAL, BAS, LOGIS and related Management prescripts)",
-   "Knowledge of Public Service financial legislations, procedures and treasury regulations (PFMA, DORA, PSA, PSR, PPPFA, Financial Manual)",
-   "Computerized financial systems",
-   "Financial administration"
+   "Undergraduate National Diploma in Financial Management, Financial Accounting, Accounting or Public Finance (added advantage)",
+   "Knowledge of Public sector financial administration (added advantage)",
+   "Basic accounting principles (added advantage)",
+   "Understanding of PFMA (added advantage)",
+   "Basic financial functions and practices (added advantage)",
+   "Ability to capture data and operate computer (added, advantage)",
+   "Knowledge of financial systems (PERSAL, BAS, LOGIS and related Management prescripts) (added advantage)",
+   "Knowledge of Public Service financial legislations (PFMA, DORA, PSA, PSR, PPPFA, Financial Manual) (added advantage)",
+   "Computerized financial systems knowledge (added advantage)",
+   "Financial administration skills (added advantage)",
+   "Numerical and data capturing skills (added advantage)"
   ],
   "documents": [
    "Z83 form",
-   "CV",
-   "Certified copies of qualifications",
-   "Other relevant documents"
+   "CV"
   ],
-  "about_employer": "The Department of Higher Education and Training is hiring for a permanent post in East London.",
+  "about_employer": "The Department of Higher Education and Training is looking to fill posts in line with its Employment Equity Plan.",
   "mistakes": [
-   "Mentioning a senior certificate as a requirement. The advert does not say it is required. Only state that a senior certificate is needed.",
-   "Including certified copies of qualifications. The advert says shortlisted candidates must bring these, not that they are required.",
-   "Listing other relevant documents. The advert says shortlisted candidates must bring these, not that they are required."
+   "Including qualifications not stated in the advert. Only include qualifications mentioned.",
+   "Adding skills or knowledge not listed as requirements. Only include what is stated.",
+   "Omitting the reference number. Always quote the reference number when applying."
   ]
  },
- "rules": 2
+ "rules": 3
 }

@@ -2,44 +2,43 @@
  "id": "PSV-2026-44-206",
  "hash": "25410828e8af7c97",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Mentioning the Z83 form as a requirement instead of a condition for the application. Say 'Use the new Z83 form and attach a detailed CV.' is part of the application process, not a requirement for the role itself.",
-  "not supported by the advert: Mentioning the Z83 form as a requirement instead of a condition for the application. Say 'Use the new Z83 form and attach a detailed CV.' is part of the application process, not a requirement for the role itself."
+  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV as requested."
  ],
  "post": null,
  "draft": {
-  "intro": "The National Treasury is hiring for a Deputy Director: G20 internship in Pretoria. The role involves supporting South Africa's positions on G20 agenda items and managing G20 processes.",
-  "read_first": "Applicants must have a Grade 12 and a National Diploma in Economics or Development Economics. They also need at least 4 years’ experience, including 2 years at Assistant Director level or equivalent.",
+  "intro": "The National Treasury is hiring for a Deputy Director: G20 internship in Pretoria. The role involves supporting South Africa's participation in G20 economic policy and international cooperation.",
+  "read_first": "Applicants must have a Grade 12 and a National Diploma in Economics or Development Economics. A Bachelor’s Degree is an advantage. At least 4 years’ experience is required, including 2 years at Assistant Director level or equivalent.",
   "duties": [
-   "Coordinate with government departments and agencies to support G20 agenda items."
+   "Coordinate with government departments and agencies to support South Africa's G20 positions."
   ],
-  "Facilitate stakeholder engagement between National Treasury and G20 members to support collaboration on priorities.": "Coordinate consultations with Germany and CwA Partners on the CwA annual programme and AAG activities.",
-  "Engage with African Union and AfDB to advance G20 legacy initiatives and promote Africa's development priorities.": "Conduct research and policy analysis on economic and development issues under consideration in the G20 Finance Track.",
-  "Monitor global policy developments and assess their implications for South Africa.": "Support the development of South Africa's policy positions by preparing briefs, reports, and briefing materials.",
-  "Analyse G20 meeting outcomes and assess their policy, economic, and development implications for South Africa and Africa.": "Provide technical support to advance national objectives and strengthen Africa’s voice in the G20.",
-  "Coordinate the development and implementation of the CwA Annual Work Programme and AAG agenda in consultation with stakeholders.": "Coordinate preparation and submission of correspondence and briefing materials for G20 technical meetings.",
-  "Monitor and respond to correspondence from G20 Presidency, member countries, and international organisations.": "Provide briefing materials and policy inputs to support the Minister of Finance and South African delegations.",
-  "Maintain records of G20 engagements and decisions for continuity and effective participation.": "Support benchmarking and research initiatives with international institutions to inform South Africa's positions in the G20.",
-  "Monitor and analyse global trends and policy developments relevant to the G20 Finance Track.": "Engage with stakeholders, experts, and partner institutions to identify emerging issues and opportunities influencing the G20 agenda.",
-  "Provide research findings and recommendations to support stakeholder engagement and strategic planning related to G20 priorities.": "requirements",
+  "Facilitate information sharing between National Treasury and G20 stakeholders to support collaboration on priorities.": "Coordinate consultations with Germany and CwA Partners on the CwA annual programme and AAG activities.",
+  "Engage with African Union and AfDB to advance G20 legacy initiatives and Africa's development priorities.": "Conduct research and policy analysis on economic and development issues under the G20 Finance Track.",
+  "Monitor global policy developments and assess their implications for South Africa.": "Support development of South Africa's policy positions by preparing briefs, reports, and briefing materials.",
+  "Analyse G20 meeting outcomes and assess their implications for South Africa and Africa.": "Provide technical support to advance national objectives and strengthen Africa's voice in G20.",
+  "Coordinate development and implementation of CwA Annual Work Programme and AAG agenda.": "Prepare and submit briefing materials for G20 technical meetings and ministerial engagements.",
+  "Maintain records of G20 engagements and decisions for continuity and effective participation.": "Support benchmarking and research initiatives with international institutions to inform G20 positions.",
+  "Monitor global trends and policy developments relevant to G20 Finance Track.": "Engage with stakeholders and experts to identify issues influencing G20 agenda and South Africa's participation.",
+  "Provide research findings and recommendations to support decision-making on G20 priorities.": "requirements",
   "requirements": [
    "A Grade 12 is required coupled with a minimum National Diploma (equivalent to NQF level 6) in Economics or Development Economics and a Bachelor’s Degree (equivalent to NQF level 7) will be added advantage."
   ],
-  "At least 4 years’ experience is required, of which 2 years should be at an Assistant Director level or equivalent.": "Knowledge of policy analysis, policy formulation and drafting of briefing notes and policy documents, Proven knowledge and experience of benchmarking and research with recognised institutions.",
+  "At least 4 years’ experience is required, of which 2 years should be at an Assistant Director level or equivalent, obtained within a recognised institution.": "Knowledge of policy analysis, policy formulation and drafting of briefing notes and policy documents.",
+  "Proven knowledge and experience of benchmarking and research with recognised institutions.": "documents",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
   "about_employer": "The National Treasury is offering an internship in Pretoria for the Deputy Director: G20 role.",
   "mistakes": [
-   "Mentioning policy analysis and drafting briefing notes as required instead of as an advantage. Say 'Knowledge of policy analysis, policy formulation and drafting of briefing notes and policy documents, Proven knowledge and experience of benchmarking and research with recognised institutions.' is part of the requirements, not an advantage."
+   "Not using the new Z83 form. Use the new Z83 form as specified."
   ],
-  "Mentioning the Z83 form as a requirement instead of a condition for the application. Say 'Use the new Z83 form and attach a detailed CV.' is part of the application process, not a requirement for the role itself.": "Mentioning the Z83 form as a requirement instead of a condition for the application. Say 'Use the new Z83 form and attach a detailed CV.' is part of the application process, not a requirement for the role itself."
+  "Not attaching a detailed CV. Attach a detailed CV as requested.": "requirements"
  },
- "rules": 2
+ "rules": 3
 }

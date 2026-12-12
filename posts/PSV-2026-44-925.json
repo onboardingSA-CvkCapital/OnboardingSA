@@ -2,11 +2,44 @@
  "id": "PSV-2026-44-925",
  "hash": "14656da1a8f646f7",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is hiring a Sport Promotion Officer. The post is permanent and based in the North West province.",
+  "read_first": "Applicants must have a Grade 12 Certificate. They must have a National Diploma (NQF level 6) or Bachelor’s degree (NQF level 7) in Sport Management or equivalent. They must have three years of relevant experience.",
+  "duties": [
+   "Coordinate sport and recreation structures in schools, wards and local areas.",
+   "Facilitate capacity development programmes in sport.",
+   "Implement sport and recreation programmes for development.",
+   "Monitor compliance with transformational policies.",
+   "Render administrative support for implemented programmes.",
+   "Mentor and support CDOs."
+  ],
+  "requirements": [
+   "Grade 12 Certificate.",
+   "Appropriate 3 year National Diploma (NQF level 6) or Bachelor’s degree (NQF level 7) in Sport Management or equivalent.",
+   "Computer literacy.",
+   "Knowledge of sport and recreation activities.",
+   "Experience in federations, sports and recreation transformation charter, sport and recreation legislation framework.",
+   "Knowledge of programmes.",
+   "Honesty, loyalty and commitment.",
+   "Innovative.",
+   "Good interpersonal relations.",
+   "Conflict management, negotiation, coordination and communication skills."
+  ],
+  "documents": [
+   "application form Z83",
+   "CV"
+  ],
+  "about_employer": "The Department of Arts, Culture, Sports and Recreation (North West) is responsible for sport and recreation in the North West province.",
+  "mistakes": [
+   "Not including the reference number in the subject line. Quote the reference number 2026/ACSR73/NW. Not combining the Z83 form and CV into one PDF. Attach them as one document only."
+  ]
+ },
+ "draft": null,
+ "rules": 3
 }

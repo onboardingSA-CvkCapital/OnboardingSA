@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Capitec is hiring a Consultant: Quality Assurance and Insights in Johannesburg, Gauteng. The role involves ensuring products and services meet quality standards, identifying improvements, enabling changes with stakeholders, and monitoring effectiveness to add value.",
   "read_first": "Applicants must have a Grade 12 National Certificate / Vocational. Minimum 3-5 years experience in a client service or business support environment with quality assurance responsibilities. A clear criminal and credit record is required.",
   "duties": [
@@ -46,5 +43,6 @@
    "Mentioning the number 83 in the application. The advert does not mention the number 83."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

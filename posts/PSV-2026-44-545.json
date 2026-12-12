@@ -4,50 +4,48 @@
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid driver’s license with the exception of people with disabilities."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Education (Limpopo) is hiring State Accountant: Financial Management and Reporting posts. The job involves financial planning, budgeting, and reporting for the department.",
-  "read_first": "Applicants must have a Matric/Grade 12 plus NQF Level 6 qualification in Accounting or related fields. They must have at least 2 years of relevant experience in public sector or corporate finance. A valid driver’s license is required unless the applicant has a disability.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Education (Limpopo) is hiring State Accountant: Financial Management and Reporting posts. These are permanent roles in Finance. The job involves financial planning, budgeting, and reporting.",
+  "read_first": "You must have a Matric/Grade 12 plus NQF Level 6 qualification in Accounting, Cost and Management Accounting, Financial Management, or Internal Auditing. You need at least 2 years of relevant experience in public sector or corporate finance/accounting. You must have a valid driver’s license unless you have a disability.",
   "duties": [
-   "Consolidate budget planning and reporting.",
-   "Check strategic budget documents.",
-   "Verify financial information for business plans.",
-   "Support financial planning processes.",
-   "Supervise budget preparation.",
-   "Consolidate budget data for MTEF.",
-   "Prepare AENE and ENE reports.",
-   "Check monthly cash flow against estimates.",
-   "Prepare adjustment estimates.",
-   "Monitor accounting system for adjustments."
+   "Consolidate budget planning, monitoring, and reporting",
+   "Verify strategic budget documents for performance planning",
+   "Check financial information for business and project plans",
+   "Prepare supporting information for financial planning",
+   "Supervise the budget preparation process",
+   "Consolidate budget information for the Medium-Term Expenditure Framework (MTEF)",
+   "Prepare Adjusted Estimates of National/Provincial Expenditures (AENE) and Estimates of National/Provincial expenditure (ENE) in compliance with National Treasury guidelines",
+   "Check monthly cash flow and adjusted cash flow against expenditure estimates",
+   "Prepare, consult, and implement the adjustment estimates process",
+   "Monitor recording of adjustment on the accounting system and review supporting documentation"
   ],
   "requirements": [
-   "Matric/Grade 12 plus NQF Level 6 qualification recognized by SAQA in Accounting, Cost and Management Accounting, Financial Management, or Internal Auditing.",
-   "At least 2 years of relevant functional experience in a public sector or corporate finance/accounting environment.",
-   "Public sector accounting systems (BAS/LOGIS.",
-   "A valid driver’s license with the exception of people with disabilities.",
-   "Knowledge of PFMA, Treasury Regulations.",
-   "Knowledge of BAS, PERSAL.",
-   "Knowledge of Financial Administration.",
-   "Computer literacy: Ms word, PowerPoint, Excel and Outlook.",
-   "Ability to compile report.",
-   "Strong communication skills (written and verbal).",
-   "Good interpersonal skills.",
-   "Problem solving skills."
+   "Matric/Grade 12 plus NQF Level 6 qualification recognized by SAQA in Accounting, Cost and Management Accounting, Financial Management, or Internal Auditing",
+   "At least 2 years of relevant functional experience in a public sector or corporate finance/accounting environment",
+   "Public sector accounting systems (BAS/LOGIS)",
+   "A valid driver’s license with the exception of people with disabilities",
+   "Knowledge of PFMA, Treasury Regulations",
+   "Knowledge of BAS, PERSAL",
+   "Computer literacy: Ms word, PowerPoint, Excel and Outlook",
+   "Ability to compile report",
+   "Strong communication skills (written and verbal), good interpersonal skills, problem solving skills, planning and organizational skills",
+   "Good record"
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Education (Limpopo) is hiring for finance-related roles in the public sector.",
+  "about_employer": "The Department of Education (Limpopo) is hiring 3 State Accountant: Financial Management and Reporting posts in Finance.",
   "mistakes": [
-   "Not using the Z83 form. Use the Z83 form as specified. Sending applications after the closing date. Submit applications before 22 January 2027."
+   "Including duties not mentioned in the advert. Only include duties stated in the advert.",
+   "Adding qualifications or skills not mentioned in the advert. Only include requirements stated in the advert.",
+   "Not attaching a detailed CV. Attach a detailed CV as requested."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

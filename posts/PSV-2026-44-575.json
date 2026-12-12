@@ -2,11 +2,51 @@
  "id": "PSV-2026-44-575",
  "hash": "56ff09a4126913e1",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "not supported by the advert: Valid driver's license except for people with disabilities"
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (Limpopo) is looking for a Director: Corporate Services. The post is based in Pietersburg Hospital and is permanent.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus a qualification at NQF level 7. They must have at least 5 years’ experience in middle/senior management. A valid driver's license is required unless the applicant has a disability.",
+  "duties": [
+   "Provide strategic leadership and direction.",
+   "Monitor and evaluate performance.",
+   "Manage Human Resource Management and Development.",
+   "Provide Government Information and Communication Technology Services.",
+   "Manage Employee Relations and People Management Services.",
+   "Manage security and work environment services.",
+   "Manage records management.",
+   "Provide Employee Health and Wellness Program.",
+   "Manage resources including Physical, Human and Financial."
+  ],
+  "requirements": [
+   "Qualification and Experience: National Senior Certificate/Grade 12/Matric plus appropriate undergraduate qualification at NQF level 7 as recognized by SAQA.",
+   "At least 5 years’ experience at middle/senior management level within Corporate Services.",
+   "Computer literacy including MS Outlook, Word, Excel and PowerPoint.",
+   "Literacy in virtual meeting platforms.",
+   "Valid driver's license except for people with disabilities.",
+   "Knowledge And Skills: Knowledge of Public Finance Management Act (PFMA) and related regulations and policies.",
+   "E.g.",
+   "Public Service Act 1994.",
+   "Public Service Regulations 2016.",
+   "Employment Equity Act.",
+   "Basic Conditions of Employment Act.",
+   "Code of Remuneration (CORE) and Bargaining Council Resolutions related to Human Resource Administration Services."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (Limpopo) is looking for a Director: Corporate Services based in Pietersburg Hospital.",
+  "mistakes": [
+   "Mentioning IT skills. The advert does not mention IT. Include only what is stated. Mentioning the salary. The advert does not state the salary. Do not include it. Mentioning the closing date. The advert does not state the closing date. Do not include it."
+  ]
+ },
+ "rules": 3
 }

@@ -2,28 +2,52 @@
  "id": "PSV-2026-44-756",
  "hash": "d35be050632ab58e",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring Road Works Foreman posts. The job involves supporting and supervising road construction and maintenance work.",
-  "read_first": "Applicants must have a NQF level 04 qualification. They must have 03 years of road works maintenance experience. A valid drivers license is required, except for disabled applicants.",
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Valid drivers license, with the exception of applicants with disabilities."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring 7 Road Works Foreman posts. The job involves supporting and supervising road construction and maintenance work across several districts in Limpopo.",
+  "read_first": "Applicants must have a qualification at NQF level 04 as recognised by SAQA. They must have 03 years of road works maintenance experience.",
   "duties": [
-   "Construct culverts and side drains. Erect and maintain steel guardrail and gabions. Build road earth and layer works. Clean roads, sidewalks and resting areas. Surface and patch potholes. Install road fencing and lay pipes. Set road markings and signs. Install road signs and block work areas. Supervise road construction and maintenance. Apply safety and precautionary measures. Conduct inspections. Control tools, supplies and equipment. Allocate tasks and oversee work. Maintain equipment. Coordinate the blading program."
+   "Construct culverts and side drains.",
+   "Erect and maintain steel guardrail and gabions.",
+   "Build road earth and layer works.",
+   "Clean and maintain roads, sidewalks and resting areas.",
+   "Surface and patch potholes.",
+   "Install road fencing and lay pipes.",
+   "Set road markings and signs.",
+   "Install road signs and barricade work areas.",
+   "Supervise road construction and maintenance activities.",
+   "Apply safety and precautionary measures."
   ],
   "requirements": [
-   "Qualification at NQF level 04 as recognised by SAQA. 03 years road works maintenance experience. Valid drivers license, with the exception of applicants with disabilities. Knowledge of relevant Acts and regulations. Knowledge of Road maintenance Manual. Knowledge of Roads operating machinery. Knowledge of Health and safety measures. Knowledge of Roads production procedures and processes. Problem solving and analysis. Decision making. Team leadership. Creativity. Financial management. Customer focus and responsiveness. Communication. People management. Planning and organising. Conflict management"
+   "A qualification at NQF level 04 as recognised by SAQA. 03 years road works maintenance experience.",
+   "Valid drivers license, with the exception of applicants with disabilities.",
+   "Knowledge of relevant Acts and regulations.",
+   "Knowledge of Road maintenance Manual.",
+   "Knowledge of Roads operating machinery.",
+   "Knowledge of Health and safety measures.",
+   "Knowledge of Roads production procedures and processes.",
+   "Problem solving and analysis.",
+   "Decision making.",
+   "Team leadership.",
+   "Creativity.",
+   "Financial management."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring 7 Road Works Foreman posts in Logistics & Asset Management.",
+  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for roads maintenance and infrastructure in Limpopo.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not quoting the reference numbers. Quote the reference numbers S.4/3/10/211, S.4/3/10/209, S.4/3/10/218, S.4/3/10/219, S.4/3/10/233, S.4/3/10/234, S.4/3/10/205.",
-   "Not including the NQF level 04 qualification. Include your qualification at NQF level 04 as recognised by SAQA."
+   "Not quoting the correct reference numbers. Quote all reference numbers listed in the advert. Not using the new Z83 form. Use the new Z83 form as specified."
   ]
- }
+ },
+ "rules": 3
 }

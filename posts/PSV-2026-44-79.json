@@ -2,7 +2,7 @@
  "id": "PSV-2026-44-79",
  "hash": "d1371d15284ca93f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
@@ -32,29 +32,30 @@
   "intro": "The Department of Forestry, Fisheries and the Environment is hiring an IT Support Specialist in Pretoria. The role involves providing technical support for IT systems and networks.",
   "read_first": "Applicants must have a National Diploma (NQF6) in Information Technology or relevant qualification. They must have at least 3 years’ experience in ICT environment.",
   "duties": [
-   "Provide LAN and desktop operations support.",
-   "Install and configure Windows and IOS environments.",
-   "Support users accessing departmental systems.",
-   "Maintain LAN connectivity.",
-   "Monitor network connectivity.",
-   "Support remote sites.",
-   "Assist with desktop management policies.",
-   "Provide end-user support for video conferencing.",
-   "Support departmental systems like BAS and PERSAL."
+   "Provide LAN and desktop operations, administration and technical support services",
+   "Install, configure, troubleshoot and maintain Windows and IOS environments",
+   "Installation and configuration of Printers and scanners",
+   "Support users in accessing departmental systems, email, internet, intranet, EDMS and remote/mobile technologies",
+   "Maintain LAN connectivity, including cabling, switches, wireless connectivity and other network devices",
+   "Monitor, test and report on network connectivity",
+   "Provide support to Departmental remote sites",
+   "Support service providers and vendors in resolving hardware and software related issues",
+   "Assist with the development, implementation and enforcement of desktop management standards",
+   "Provide end-user support and guidance on operating systems, applications and video conferencing facilities"
   ],
   "requirements": [
-   "National Diploma (NQF6) in Information Technology or relevant qualification recognized by SAQA.",
-   "At least 3 years’ experience in ICT environment.",
-   "Knowledge of Information Technology, laptop tracking solutions, Microsoft Intune, Video conferencing systems, Microsoft 365 suite, administrative procedure, financial Management, project Management, monitoring and control, Public Service Act, SITA Act, departmental procedures and policies, ICT Governance and compliance, and contract Management.",
-   "Advanced desktop support skills and tablet device support.",
-   "Video conferencing skills.",
-   "Coordination skills.",
-   "Planning and organising skills.",
-   "Communication skills (written and spoken).",
-   "Good interpersonal relations skills and Report writing skills.",
-   "Ability to collect and interpret information.",
-   "Ability to gather and analyse information.",
-   "Ability to contribute and apply policies and procedures."
+   "National Diploma (NQF6) in Information Technology or relevant qualification recognized by SAQA",
+   "At least 3 years’ experience in ICT environment",
+   "Adequate experience in providing LAN and Desktop support services",
+   "Knowledge of Information Technology, laptop tracking solutions, Microsoft Intune, Video conferencing systems, Microsoft 365 suite, administrative procedure, financial Management, project Management, monitoring and control, Public Service Act, SITA Act, departmental procedures and policies, ICT Governance and compliance, and contract Management",
+   "Advanced desktop support skills and tablet device support",
+   "Video conferencing skills",
+   "Coordination skills",
+   "Planning and organising skills",
+   "Communication skills (written and spoken)",
+   "Good interpersonal relations skills and Report writing skills",
+   "Ability to collect and interpret information",
+   "Ability to gather and analyse information"
   ],
   "documents": [
    "Z83 form",
@@ -62,10 +63,10 @@
   ],
   "about_employer": "The Department of Forestry, Fisheries and the Environment is a government department based in Pretoria.",
   "mistakes": [
-   "Mentioning ITIL, Prince2 or COBIT as an added advantage. These are not required.",
-   "Including requirements for certified copies of qualifications, identity document and driver’s license. These are for shortlisted candidates, not requirements.",
-   "Mentioning responsibility for foreign qualifications evaluation. This is not a requirement for applicants."
+   "Mentioning ITIL, Prince2 or COBIT certification. These are advantages, not requirements.",
+   "Including details about security vetting and screening. These are not requirements for the job itself.",
+   "Adding information about psychometric assessments and pre-entry assessments. These are part of the selection process, not job requirements."
   ]
  },
- "rules": 2
+ "rules": 3
 }

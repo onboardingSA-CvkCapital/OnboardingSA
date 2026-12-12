@@ -2,7 +2,7 @@
  "id": "eskom_assistant-officer-customer-relations",
  "hash": "54c0923a75eb3178",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
@@ -15,18 +15,28 @@
   "intro": "Eskom is looking for an Assistant Officer Customer Relations in Pinetown, KwaZulu-Natal. The role involves managing customer relations and promoting awareness about Eskom Transmission business.",
   "read_first": "Applicants must have a National Diploma in Marketing, Finance, Commerce, Engineering, Social Science, Business Management, or Customer Services at NQF 6 with 240 Credits. They must have at least 3 years of experience in Lines & Servitudes Inspections, especially in communications and public administration.",
   "duties": [
-   "Manage customer relations"
+   "Deal with customers and promote safety awareness."
   ],
-  "Promote public awareness about Eskom Transmission business”, ": 2026,
+  "Communicate with internal customers and stakeholders.": "Manage customer and stakeholder relationships.",
+  "Promote respect for Eskom assets and safety practices.": "Liaise between the Transmission Grid and external parties.",
+  "Provide information on electricity supply safety.": "Negotiate with stakeholders and the public.",
+  "Promote public awareness on Eskom services.": "Support internal and external communication efforts.",
+  "Handle customer complaints and inquiries.": "",
   "requirements": [
-   "National Diploma in Marketing/Finance/Commerce/Engineering/Social Science/Business Management/Customer Services at NQF 6 with 240 Credits"
+   "National Diploma in Marketing, Finance, Commerce, Engineering, Social Science, Business Management, or Customer Services at NQF 6 with 240 Credits."
   ],
-  "3 Years Lines & Servitudes Inspections dealing with various stakeholders especially in communications and public administration”  ": "",
-  "documents": [],
-  "about_employer": "Eskom is a major electricity utility in South Africa responsible for transmitting electricity across the country.",
+  "3 Years Lines & Servitudes Inspections dealing with various stakeholders especially in communications and public administration.": "",
+  "documents": [
+   "CV",
+   "certified copies",
+   "Z83 form",
+   "Driver’s licence"
+  ],
+  "about_employer": "Eskom is a major electricity provider in South Africa responsible for transmitting electricity across the country.",
   "mistakes": [
-   "Not including the National Diploma qualification. Make sure to state your qualification exactly as written. Not mentioning the 3 years of experience. Include your experience in Lines & Servitudes Inspections."
-  ]
+   "Not including the NQF 6 level in the qualification. Mention it clearly in the CV."
+  ],
+  "Failing to include the 3 years of experience in Lines & Servitudes Inspections. Highlight this in the application.": "Not providing a certified copy of the Driver’s licence. Include it with the application documents."
  },
- "rules": 2
+ "rules": 3
 }

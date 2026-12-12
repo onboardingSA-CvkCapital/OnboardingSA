@@ -2,30 +2,29 @@
  "id": "PSV-2026-44-03",
  "hash": "80d4a4e6ff63bae2",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Use the new Z83 form and attach a detailed CV.",
-  "not supported by the advert: Note: EE Target: African Male, Coloured Male, Indian Male and Coloured Female, White Female and Persons with disability."
+  "not supported by the advert: A valid driver’s license is required."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture is hiring a Senior Farm Manager in Stellenbosch, Western Cape. The role involves managing natural resources, crop production, and livestock on farms.",
+  "intro": "The Department of Agriculture is hiring a Senior Farm Manager in Stellenbosch, Western Cape. The role involves managing natural resources, crop production and livestock on farms.",
   "read_first": "Applicants must have a National Diploma in Agriculture (NQF6). They must have at least 2 years’ experience. A valid driver’s license is required.",
   "duties": [
    "Manage natural resources through veld management systems.",
    "Implement soil conservation methods.",
    "Provide sufficient water supply.",
    "Manage crop production systems.",
-   "Ensure environmental compliance.",
+   "Maintain environmental compliance.",
    "Handle day-to-day agricultural activities.",
    "Implement livestock and horticulture programs.",
    "Cultivate land and manage farm waste.",
-   "Arrange demonstrations for open days and learners.",
-   "Support research and training by providing resources."
+   "Arrange material for demonstrations.",
+   "Support research or training."
   ],
   "requirements": [
    "National Diploma in Agriculture (NQF6).",
@@ -44,10 +43,10 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture is based in Stellenbosch, Western Cape. It is looking for a Senior Farm Manager for a permanent position.",
+  "about_employer": "The Department of Agriculture is based in Stellenbosch, Western Cape. It is looking for a Senior Farm Manager for Inspection and Quarantine Services.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as specified in the advert."
+   "Mentioning the EE Target in the application. Do not include this information. Attaching a CV without the Z83 form. Use the Z83 form and attach a detailed CV."
   ]
  },
- "rules": 2
+ "rules": 3
 }

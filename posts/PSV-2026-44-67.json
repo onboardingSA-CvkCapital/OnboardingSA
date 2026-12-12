@@ -2,42 +2,43 @@
  "id": "PSV-2026-44-67",
  "hash": "c571c1a0510a2081",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: You must live in Gauteng.",
-  "not supported by the advert: You must be able to work in Pretoria."
+  "not supported by the advert: Use the new Z83 form and attach a detailed CV.",
+  "not supported by the advert: Note: EE targets-Priority will be given to African Females, Coloureds Females, Indians Males and Females and White Males and People with disability."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Employment and Labour is hiring Senior Registry Clerk posts in Pretoria. The job involves managing records and correspondence.",
-  "read_first": "You must have a Matric Certificate. No experience is needed. You must live in Gauteng. You must be able to work in Pretoria.",
+  "intro": "The Department of Employment and Labour is hiring Senior Registry Clerk posts. The job is based in Pretoria, Gauteng. The role involves managing records and correspondence.",
+  "read_first": "Applicants must have a Matric Certificate/Grade 12. No experience is required. You must use the new Z83 form and attach a detailed CV.",
   "duties": [
-   "Open and file records according to approved classification.",
-   "Process records for archiving and disposal.",
-   "Handle incoming and outgoing departmental correspondence.",
-   "Render effective registry services."
+   "Manage records and correspondence",
+   "Open and file documents according to approved classification",
+   "Process records for archiving and disposal",
+   "Handle incoming and outgoing departmental correspondence"
   ],
   "requirements": [
-   "Matric Certificate/Grade 12.",
-   "No experience required.",
-   "Knowledge of Registry and Records Management.",
-   "Knowledge of Batho Pele Principles.",
-   "Computer literacy.",
-   "Interpersonal relations.",
-   "Customer Relations."
+   "Matric Certificate/Grade 12",
+   "No experience required",
+   "Knowledge of Registry and Records Management",
+   "Knowledge of Batho Pele Principles",
+   "Computer literacy",
+   "Interpersonal relations",
+   "Customer Relations"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is based in Pretoria. It is a government department.",
+  "about_employer": "The Department of Employment and Labour is a government department based in Pretoria.",
   "mistakes": [
-   "Mentioning registry services in duties. Remove this phrase as it is not supported by the advert."
+   "Mentioning you live in Pretoria. The advert does not say this is required.",
+   "Mentioning a walk-in on 21 December 2026. The advert does not say this is required."
   ]
  },
- "rules": 2
+ "rules": 3
 }

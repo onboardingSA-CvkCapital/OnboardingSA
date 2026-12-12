@@ -2,15 +2,50 @@
  "id": "PSV-2026-44-501",
  "hash": "e62fee153b400a79",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Senior Admin Officer: Institutional Support Services. The post is based in Waterberg District and is permanent.",
+  "read_first": "Applicants must have Matric and an undergraduate qualification in Public Administration or related field. Minimum 2 years’ experience is required. A valid driver’s license is needed unless the applicant has a disability.",
+  "duties": [
+   "Provide administrative services to Traditional Councils.",
+   "Administer financial services of Traditional Councils.",
+   "Facilitate events of Traditional Councils.",
+   "Handle installations and funerals.",
+   "Support Traditional Council operations.",
+   "Manage correspondence.",
+   "Prepare reports.",
+   "Coordinate with stakeholders.",
+   "Attend meetings.",
+   "Maintain records."
+  ],
+  "requirements": [
+   "Matric plus an undergraduate qualification (NQF Level 6) in Public Administration or related as recognized by SAQA.",
+   "Minimum 2 years’ relevant experience.",
+   "Valid driver’s license (with exception of person with disability).",
+   "Core And Process.",
+   "Sound and in-depth knowledge of relevant prescripts.",
+   "Application of the legislative framework governing the public service e.g Public Service Act.",
+   "Labour Relation Act.",
+   "Traditional and Khoi-San Leadership Act no.3 of 2019.",
+   "Limpopo Traditional Leadership and Institutions Act 6 of 2005 and its regulations.",
+   "Customary Initiation Act (act no.2 of 2021) and its regulations.",
+   "Limpopo House of Traditional Leaders.",
+   "PFMA, etc."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is responsible for co-operative governance, human settlements and traditional affairs in the province.",
+  "mistakes": [
+   "Not quoting the reference number COGHSTA 75/26. Always include the reference number in your application. Not using the new Z83 form. Use the new Z83 form as specified."
+  ]
+ },
  "draft": null,
- "rules": 2
+ "rules": 3
 }

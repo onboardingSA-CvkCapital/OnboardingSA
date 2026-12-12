@@ -2,18 +2,17 @@
  "id": "PSV-2026-44-872",
  "hash": "3a059d5c7fb456ff",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Mentioning Grade 12 as a requirement. The advert does not state Grade 12 is required. Only mention the National Diploma or Undergraduate NQF Level 6 qualification.",
-  "not supported by the advert: Sending an incomplete CV. The advert says a detailed CV must be attached. Make sure your CV includes all relevant details."
+  "not supported by the advert: Grade 12."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer in Bushbuckridge North Municipality. The role involves handling administrative duties for the municipality and its stakeholders.",
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer in Bushbuckridge North Municipality. The job involves handling administrative duties for the municipality and its stakeholders.",
   "read_first": "Applicants must have a National Diploma or Undergraduate NQF Level 6 qualification in Office Administration. They must have 2 years' experience after qualification. A valid driver's license is required.",
   "duties": [
    "Handle administrative duties in the municipality.",
@@ -50,9 +49,10 @@
    "identity document",
    "driver's license"
   ],
-  "about_employer": "The employer is the Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga).",
+  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring for a permanent post in Bushbuckridge North Municipality.",
   "mistakes": [
-   "Mentioning Grade 12 as a requirement. The advert does not state Grade 12 is required. Only mention the National Diploma or Undergraduate NQF Level 6 qualification. Sending an incomplete CV. The advert says a detailed CV must be attached. Make sure your CV includes all relevant details."
+   "Not including Grade 12 in the requirements. Add Grade 12 to the requirements section. Not quoting the reference number. Include the reference number DARDLEA/EHN/2026/12/78 in the application."
   ]
- }
+ },
+ "rules": 3
 }

@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 83 is not in the advert",
-  "Z83 is not in the advert",
-  "CV is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is looking for a Manager Planning & Scheduling in Sunninghill, Gauteng. The role involves managing project planning and scheduling to ensure projects are completed on time and within budget.",
   "read_first": "You must have a B Degree/B Tech/Advanced Diploma in Built Environment/Commerce/Human Sciences at NQF7 with 360 credits. You need 5 years of experience in planning and scheduling, construction management, or project management in the built environment.",
   "duties": [
@@ -33,5 +28,6 @@
    "Mentioning the number 83 or Z83 form. Do not include these. Mentioning a CV. The advert does not ask for a CV."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

@@ -2,17 +2,13 @@
  "id": "CAPITEC-1464925233",
  "hash": "24e75c24b9b5d386",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "SANC is not in the advert",
-  "CV is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Capitec is hiring a Manager: Product Design in Stellenbosch. The role involves leading a UX design team to shape the digital banking experience for millions of South Africans.",
   "read_first": "You must have a Bachelor's Degree in User Experience / User Design or Psychology. You need 8+ years UX experience with 3+ years in management/leadership roles.",
   "duties": [
@@ -26,24 +22,25 @@
    "Manage people and leadership practices."
   ],
   "requirements": [
-   "Bachelor's Degree in User Experience / User Design or Psychology.",
-   "Masters Degree in User Experience / User Design or Psychology. 8+ years UX experience with 3+ years in management/leadership roles.",
+   "Bachelor's Degree in User Experience / User Design or Psychology. 8+ years UX experience with 3+ years in management/leadership roles.",
    "Proven track record of building and leading UX teams.",
    "Practical and effective experience of general operational and tactical management and providing strategic input.",
    "Experience with budget management and resource planning.",
-   "Deep knowledge and understanding of people management and leadership principles and practices. 10+ years UX experience with 5+ years in senior management.",
-   "Experience in organisational transformation and change management.",
-   "Track record of successful UX program implementation at enterprise level.",
+   "Deep knowledge and understanding of people management and leadership principles and practices.",
    "Analytical Skills.",
    "Change Management Skills.",
    "Commercial Thinking Skills.",
-   "Communications Skills."
+   "Communications Skills.",
+   "Decision making skills.",
+   "Interpersonal & Relationship management Skills.",
+   "Leadership Skills."
   ],
   "documents": [],
   "about_employer": "Capitec is growing its Product Design team and looking for experienced leaders to help shape the digital banking experience for millions of South Africans.",
   "mistakes": [
-   "Not including the SANC registration number if applicable. Add your number at the top of your CV. Sending a CV without the required qualifications. Make sure you have a Bachelor's Degree in User Experience / User Design or Psychology."
+   "Mentioning a Masters Degree in User Experience / User Design or Psychology. The advert does not mention this as a requirement. Sending a CV without the required qualifications. Make sure your CV shows you have a Bachelor's Degree in User Experience / User Design or Psychology. Applying without 8+ years UX experience with 3+ years in management/leadership roles. Ensure your experience meets the minimum requirements."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

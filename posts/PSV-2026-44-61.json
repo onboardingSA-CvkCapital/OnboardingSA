@@ -2,22 +2,21 @@
  "id": "PSV-2026-44-61",
  "hash": "9feb79e1d644a48f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: You must live in Gauteng.",
-  "not supported by the advert: You must quote the reference number HR 5/1/1/3/52."
+  "not supported by the advert: Priority will be given to persons with disability, Indians and Whites"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Employment and Labour is hiring a Practitioner: HR Operations in Pretoria. The role involves managing recruitment, updating records, and supervising staff.",
-  "read_first": "You must have an undergraduate degree in Human Resource Management or Personnel Management. You need 1 year of experience in recruitment. You must live in Gauteng. You must quote the reference number HR 5/1/1/3/52.",
+  "intro": "The Department of Employment and Labour is hiring a Practitioner: HR Operations in Pretoria. The role involves managing recruitment, updating records and supervising staff.",
+  "read_first": "You must have an undergraduate qualification in Human Resource Management or Personnel Management. You must have 1 year of experience in recruitment and selection. Priority will be given to persons with disability, Indians and Whites.",
   "duties": [
    "Manage recruitment and selection processes.",
-   "Update statistics for entrants in the CF.",
+   "Update records with statistics on entrants.",
    "Monitor transactions uploaded by subordinates.",
    "Place employees in the CF.",
    "Supervise staff."
@@ -40,10 +39,10 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is hiring for a permanent position in the Compensation Fund in Pretoria.",
+  "about_employer": "The Department of Employment and Labour is hiring for a permanent position in the Compensation Fund, Pretoria.",
   "mistakes": [
-   "Not attaching a detailed CV. Attach a detailed CV with your application. Missing the reference number. Quote HR 5/1/1/3/52 in your application."
+   "Not using the Z83 form. Use the new Z83 form as instructed. Not attaching a detailed CV. Include a detailed CV with your application."
   ]
  },
- "rules": 2
+ "rules": 3
 }

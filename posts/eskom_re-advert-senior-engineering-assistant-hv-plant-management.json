@@ -2,51 +2,36 @@
  "id": "eskom_re-advert-senior-engineering-assistant-hv-plant-management",
  "hash": "2f84613702697aea",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Certificate to execute maintenance according to HV plant verification requirements.",
-  "not supported by the advert: Planning procedures.",
-  "not supported by the advert: Operating procedures.",
-  "not supported by the advert: Switchgear maintenance according to HV plant certification requirements.",
-  "not supported by the advert: Work site requirements.",
-  "not supported by the advert: Operating Regulations for High Voltage Systems (ORHVS) and Occupational Health and Safety (OHS) Act."
- ],
- "post": null,
- "draft": {
-  "intro": "Eskom is looking for a Senior Engineering Assistant in HV Plant Management. The role is based in South Africa and involves maintaining and managing high voltage plant and associated equipment.",
+ "problems": [],
+ "post": {
+  "intro": "Eskom is hiring a Senior Engineering Assistant for HV Plant Management. The role is based in South Africa. The job involves maintaining and managing high voltage plant and associated equipment.",
   "read_first": "Applicants must have a Trade Certificate Electrical (Light Current/ Heavy Current) at NQF4 with 120 credits. They must have 3 years of electrical experience.",
   "duties": [
-   "Execute maintenance on HV plant.",
-   "Provide operating service to HV plant.",
-   "Ensure compliance with safety, health and environmental policies.",
-   "Provide repairs and breakdown service.",
-   "Provide mentoring and coaching.",
-   "Provide advisory services.",
-   "Provide documentation and configuration management."
+   "Execute maintenance tasks",
+   "Provide operating service to HV plant",
+   "Ensure compliance with safety, health and environmental policies",
+   "Provide repairs and breakdown service",
+   "Provide mentoring and coaching",
+   "Provide advisory services",
+   "Provide documentation and configuration management"
   ],
   "requirements": [
-   "Have a Trade Certificate Electrical (Light Current/ Heavy Current) at NQF4 with 120 credits.",
-   "Have 3 years Electrical experience.",
-   "Certificate to execute maintenance according to HV plant verification requirements.",
-   "Planning procedures.",
-   "Operating procedures.",
-   "Switchgear maintenance according to HV plant certification requirements.",
-   "Work site requirements.",
-   "Operating Regulations for High Voltage Systems (ORHVS) and Occupational Health and Safety (OHS) Act.",
-   "Be organised and planning.",
-   "Be computer literate.",
-   "Be analytical.",
-   "Be communicative."
+   "Trade Certificate Electrical (Light Current/ Heavy Current) at NQF4 with 120 credits",
+   "3 years Electrical experience"
   ],
   "documents": [],
-  "about_employer": "Eskom is looking for a Senior Engineering Assistant in HV Plant Management. The role is based in South Africa and involves maintaining and managing high voltage plant and associated equipment.",
+  "about_employer": "Eskom is a major electricity provider in South Africa.",
   "mistakes": [
-   "Not having the Trade Certificate Electrical (Light Current/ Heavy Current) at NQF4 with 120 credits. Include your certificate details in your application. Not having 3 years of electrical experience. Mention your experience in your application."
+   "Mentioning knowledge of HV plant verification requirements. The advert does not state this is required.",
+   "Mentioning knowledge of switchgear maintenance certification requirements. The advert does not state this is required.",
+   "Mentioning knowledge of work site requirements. The advert does not state this is required."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

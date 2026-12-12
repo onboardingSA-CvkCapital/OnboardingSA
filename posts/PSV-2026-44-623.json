@@ -3,47 +3,49 @@
  "hash": "9544372d3b4eef31",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Registration with the HPCSA as Paramedic (CCA) and proof of current registration.",
-  "not supported by the advert: Registration with the HPCSA as Paramedic (CCA or NDip) or ECP and proof of current registration. 7 years’ experience after registration as Paramedic (CCA). 7 years’ experience after registration as Paramedic (NDip). 14 years’ experience after registration as Paramedic (CCA). 7 years’ experience after registration as Paramedic (NDip)."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (Limpopo) is hiring an EMS Advanced Life Support (Paramedic) (Shift). This is a permanent post in Limpopo.",
-  "read_first": "Applicants must have registration with the HPCSA as a Paramedic (CCA) or Paramedic (NDip) or ECP. They must have a valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is looking for an EMS Advanced Life Support (Paramedic) (Shift). This is a permanent position in Limpopo. The role involves providing emergency medical care and transporting patients to hospitals.",
+  "read_first": "Applicants must have a Critical Care Assistant (CCA) qualification or a recognized National Diploma that allows registration with the HPCSA as a Paramedic. They must also have a valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers.",
   "duties": [
    "Treat patients according to ALS protocols and transport them to hospitals.",
-   "Maintain clinical practice standards and update CPD as required.",
-   "Change and replenish surgical supplies and medical gases.",
-   "Check allocated vehicle and equipment.",
-   "Report equipment loss or damage to the Shift Leader.",
-   "Use government equipment with care and keep the vehicle clean.",
+   "Maintain clinical standards through CPD.",
+   "Replace surgical supplies and medical gases.",
+   "Check vehicle and equipment before use.",
+   "Report equipment loss or damage.",
+   "Use government property carefully.",
    "Complete paperwork before ending your shift.",
-   "Follow Standard Operational Procedure and EMS policies.",
-   "Perform overtime duties as per EMS policy.",
-   "Provide training to BLS and ILS staff."
+   "Follow EMS policies and procedures.",
+   "Do overtime work as needed.",
+   "Train BLS and ILS staff."
   ],
   "requirements": [
-   "Registration with the HPCSA as Paramedic (CCA) and proof of current registration.",
-   "Registration with the HPCSA as Paramedic (CCA or NDip) or ECP and proof of current registration. 7 years’ experience after registration as Paramedic (CCA). 7 years’ experience after registration as Paramedic (NDip). 14 years’ experience after registration as Paramedic (CCA). 7 years’ experience after registration as Paramedic (NDip).",
+   "Grade 1: Complete Critical Care Assistant (CCA) qualification for Paramedic registration with HPCSA.",
+   "Registration with HPCSA as Paramedic (CCA) and proof of current registration.",
+   "No experience needed after registration.",
+   "Grade 2: Complete Critical Care Assistant (CCA) qualification or National Diploma for Paramedic registration with HPCSA.",
+   "Registration with HPCSA as Paramedic (CCA) or National Diploma and proof of current registration. 7 years’ experience after registration as Paramedic (CCA).",
+   "Grade 3: Complete Critical Care Assistant (CCA) qualification or National Diploma for Paramedic registration with HPCSA or a B Tech degree/Bachelor of Health in EMC for ECP registration with HPCSA.",
+   "Registration with HPCSA as Paramedic (CCA or NDip) or ECP and proof of current registration. 14 years’ experience after registration as Paramedic (CCA). 7 years’ experience after registration as Paramedic (NDip).",
    "Valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers.",
-   "Broad knowledge of EMS regulations and related policies.",
-   "Knowledge of health-related Acts, Regulations and Guidelines.",
-   "Knowledge of legislative framework governing the Public Service including Skills Development Act.",
-   "Good Communication, Report writing, Facilitation, Co-ordination, Liaison, Interpersonal, Leadership, Analytical, Planning and Organizing, Change and Knowledge Skills."
+   "Knowledge of EMS regulations and related policies.",
+   "Knowledge of health Acts, Regulations, and Guidelines.",
+   "Knowledge of the legislative framework for the Public Service including Skills Development Act.",
+   "Good communication, report writing, facilitation, coordination, liaison, interpersonal, leadership, analytical, planning, organizing, change, and knowledge skills."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is looking for an EMS Advanced Life Support (Paramedic) (Shift) in Limpopo.",
+  "about_employer": "The Department of Health (Limpopo) is responsible for health services in the province.",
   "mistakes": [
-   "Mentioning Grade 1, Grade 2, or Grade 3. The advert does not use these grades. Sending a CV without the HPCSA registration number. Add your number at the top of your CV. Not using the Z83 form. Use the Z83 form as specified."
+   "Mistake: Mentioning registration with HPCSA as Paramedic (CCA) and proof of current registration. Fix: Only include registration with HPCSA as Paramedic (CCA) or NDip or ECP and proof of current registration. Mistake: Including experience requirements not stated in the advert. Fix: Only include experience requirements as stated in the advert."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

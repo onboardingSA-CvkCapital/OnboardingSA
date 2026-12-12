@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "SANC is not in the advert",
-  "CV is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "AECI is hiring a Production Manager in Burgersdorp, Eastern Cape. The role involves leading daily manufacturing operations and ensuring safe, efficient, and compliant production.",
   "read_first": "Applicants must have a National Diploma or Degree in Production Management, Operations Management, Engineering, or a related field. Minimum 5 years' experience in a manufacturing environment and 3 years' experience managing production teams.",
   "duties": [
@@ -48,5 +44,6 @@
    "Including a CV. The advert does not mention sending a CV."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

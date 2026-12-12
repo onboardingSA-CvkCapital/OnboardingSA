@@ -2,54 +2,44 @@
  "id": "PSV-2026-44-92",
  "hash": "62b89b817e788c9d",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "not supported by the advert: Implement and maintain security measures at departmental premises and private residences of the Minister."
  ],
  "post": null,
  "draft": {
   "intro": "The Department of Higher Education and Training is looking for a Director: Security Management in Pretoria. The role involves managing security policies, risk assessments, and ensuring compliance with security standards.",
-  "read_first": "Applicants must have a NQF Level 7 qualification in Security Management or related field. They must have at least 5 years’ experience at a middle/Senior Managerial level in Security Management. A valid driver’s license is required.",
+  "read_first": "Applicants must have a NQF Level 7 qualification in Security Management or related field. They must also have Grade A PSIRA registration. A valid driver’s license is required.",
   "duties": [
-   "Manage security policies and procedures.",
-   "Review and update security policies.",
-   "Align security policies with national directives.",
-   "Advise senior management on security implications.",
-   "Monitor compliance with security requirements.",
-   "Conduct security risk assessments.",
-   "Identify and assess security risks.",
-   "Develop security consistency plans.",
-   "Coordinate security risk mitigation measures.",
-   "Manage physical security and access control."
+   "Manage security policies and procedures."
   ],
+  "Implement and maintain security measures at departmental premises and private residences of the Minister.": "",
   "requirements": [
-   "NQF Level 7 qualification in Security Management/Security Risk Management/Policing/Criminal Justice as recognised by SAQA or a related field as recognised by SAQA.",
-   "Grade A PSIRA registered.",
-   "State Security Agency, Security Management Advisory Course.",
-   "Vetting course.",
-   "At least 5 years’ of experience at a middle/Senior Managerial level in Security Management.",
-   "Knowledge of Public Service Regulations.",
-   "Knowledge of Security laws.",
-   "Knowledge of Controlling institutions protocol and State Security Agency.",
-   "Knowledge of Investigation principles and processes.",
-   "Knowledge of Data base management.",
-   "Knowledge of Anti-corruption legislation.",
-   "Knowledge of BSCEA."
+   "NQF Level 7 qualification in Security Management/Security Risk Management/Policing/Criminal Justice or related field as recognised by SAQA."
   ],
+  "Grade A PSIRA registered.": "",
+  "State Security Agency, Security Management Advisory Course.": "",
+  "Vetting course.": "",
+  "At least 5 years’ of experience at a middle/Senior Managerial level in Security Management.": "",
+  "Knowledge of Public Service Regulations, Security laws, Controlling institutions protocol and State Security Agency, Investigation principles and processes, Data base management, Anti-corruption legislation, BSCEA, MISS, Protection of Information Act, Criminal Procedure Act, Intelligence Act, and policies and implementation strategies.": "",
+  "Skills in decision-making, financial management, conflict management, time and people management, professionalism, client orientation, dedication and integrity.": "",
+  "Pre-entry certificate into SMS as endorsed by NSG.": "",
+  "A valid driver’s license.": "",
   "documents": [
-   "Z83 form",
-   "CV",
-   "certified documents/copies of qualifications",
-   "other relevant documents"
+   "a detailed Curriculum Vitae",
+   "a fully completed and signed Z83 form",
+   "certified documents/copies of qualifications and other relevant documents"
   ],
-  "about_employer": "The Department of Higher Education and Training is a government department based in Pretoria. It is committed to equal opportunities and affirmative action employment.",
+  "about_employer": "The Department of Higher Education and Training is a government department based in Pretoria.",
   "mistakes": [
-   "Not quoting the reference number DHET15/12/2026. Always include the reference number in your application. Applying after the closing date of 24 December 2026. Applications received after the closing date will not be considered. Not attaching a detailed CV. Use the new Z83 form and attach a detailed CV."
-  ]
+   "Not quoting the reference number DHET15/12/2026. Quote the reference number in your application."
+  ],
+  "Not using the new Z83 form. Use the new Z83 form as instructed.": "",
+  "Not attaching a detailed CV. Include a detailed Curriculum Vitae with your application.": ""
  },
- "rules": 2
+ "rules": 3
 }

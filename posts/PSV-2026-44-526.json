@@ -2,31 +2,27 @@
  "id": "PSV-2026-44-526",
  "hash": "49c548b8ff7a0a02",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: The post is based in Capricorn South and is permanent."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Education (Limpopo) is hiring a Senior Administrative Office: Purchases and Stores in Finance. The post is based in Capricorn South and is permanent.",
-  "read_first": "Applicants must have Matric/Grade 12 and NQF level 6 in commerce, supply chain management, logistics or a relevant field. They must have at least 03-05 years of experience in a finance environment.",
+  "read_first": "Applicants must have Matric/Grade 12 plus NQF level 6 in commerce/supply chain management/logistics or relevant field. They must have at least 03-05 years of experience in finance. A valid driver’s licence is required unless the applicant has a disability.",
   "duties": [
    "Prepare purchase orders.",
-   "Obtain quotations from suppliers.",
+   "Obtain supplier quotations.",
    "Compare prices and recommend suppliers.",
-   "Keep records of incoming and outgoing materials.",
+   "Keep records of materials.",
    "Monitor stock levels.",
-   "Conduct physical checks on stock.",
-   "Report any discrepancies.",
-   "Prepare monthly reports on purchases and stock balances."
+   "Conduct stock checks.",
+   "Report discrepancies.",
+   "Prepare monthly reports on purchases and stock."
   ],
   "requirements": [
-   "Matric/Grade 12.",
-   "NQF level 6 in commerce/supply chain management/logistics or relevant qualification.",
+   "Matric/Grade 12 plus NQF level 6 as recognized by SAQA in commerce/supply chain management/logistics or relevant qualification.",
    "At least 03-05 years relevant experience in finance environment.",
    "Valid driver’s licence except for people with disabilities.",
    "Knowledge of PFMA, Treasury Regulations.",
@@ -42,10 +38,11 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Education (Limpopo) is based in Limpopo.",
+  "about_employer": "The employer is the Department of Education (Limpopo).",
   "mistakes": [
-   "Not quoting the reference number LDOE 13/10/2026. Always quote the reference number when applying. Sending applications after 22 January 2027. Applications received after the closing date will not be considered."
+   "Not quoting the reference number LDOE 13/10/2026. Always include the reference number in your application. Not using the new Z83 form. Use the new Z83 form as specified."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

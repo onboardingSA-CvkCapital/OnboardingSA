@@ -2,47 +2,71 @@
  "id": "PSV-2026-44-98",
  "hash": "f3c6119becdd8c3a",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-  "not supported by the advert: Not completing the competency exercise. All shortlisted candidates will be required to complete a relevant competency exercise."
+  "not supported by the advert: A fully completed and signed Z83 form and a detailed Curriculum Vitae will be considered.",
+  "not supported by the advert: Only shortlisted candidates will be required to submit certified documents/copies of qualifications and other relevant documents to support the application on or before the day of the interviews.",
+  "not supported by the advert: All shortlisted candidates for SMS posts will be subjected to a technical exercise that intends to test relevant technical elements of the job, the logistics of which will be communicated by the Department.",
+  "not supported by the advert: The successful candidate(s) will be required to undergo a Competency Assessment.",
+  "not supported by the advert: All shortlisted candidates, including the SMS, shall undertake two pre-entry assessments.",
+  "not supported by the advert: One will be a practical exercise to determine a candidate’s suitability based on the post’s technical and generic requirements and the other must be an integrity (ethical conduct) assessment.",
+  "not supported by the advert: Selection panels shall score both technical exercises as an additional criterion in the interview process.",
+  "not supported by the advert: All shortlisted candidates for SMS posts will be subjected to a technical exercise and interview.",
+  "not supported by the advert: Following the technical exercise and interview, a maximum of three (3) SMS candidates will undergo psychometric assessments to assess cognitive capabilities, behavioural preferences, emotional intelligence, and integrity.",
+  "not supported by the advert: One of the minimum entry requirements for the SMS position is the Pre-entry Certificate.",
+  "not supported by the advert: No appointment will occur without successfully completing the pre-entry certificate and submission thereof.",
+  "not supported by the advert: The candidate(s) will be required to sign an annual performance agreement, disclose his/her financial interests, and be subjected to security clearance.",
+  "not supported by the advert: If you have not been contacted within three (3) months of the closing date of this advertisement, please accept that your application was unsuccessful.",
+  "not supported by the advert: Suitable candidates will be subjected to personnel suitability checks (criminal record check, citizenship verification, qualification/study verification, and previous employment verification).",
+  "not supported by the advert: Applications received after the closing date will not be considered.",
+  "not supported by the advert: DHET is committed to providing equal opportunities and practising affirmative action employment. It is our intention to promote equity in terms of (race, gender, and disability) through the filling of this post with a candidate whose transfer/ promotion/ appointment will promote representativity in line with the numeric targets as contained in our Employment Equity plan."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Higher Education and Training is hiring a Principal for a TVET College in the Northern Cape. The role involves managing the college's operations, governance, and academic programs.",
-  "read_first": "Applicants must have a Bachelor’s Degree (NQF Level 7) in Education, Public, or Business Administration. They must have at least 5 years’ experience in middle management and 5 years’ experience in middle/senior managerial roles. A valid driver’s license is required.",
+  "intro": "The Department of Higher Education and Training is hiring a Principal for a TVET College in the Northern Cape. The role involves managing the college's operations, governance, and curriculum.",
+  "read_first": "Applicants must have a Bachelor’s Degree (NQF Level 7) in Education, Public, or Business Administration. They must have at least 5 years’ experience at middle management level and 5 years’ experience at middle/senior managerial level.",
   "duties": [
-   "Drive college governance frameworks and systems."
+   "Manage college governance frameworks and systems",
+   "Build an effective management team",
+   "Act as the college's accounting officer",
+   "Establish human resource and stakeholder engagement systems",
+   "Create a platform for management decision-making",
+   "Develop and deliver vocational curricula",
+   "Operationalise business partnerships for student placements",
+   "Manage a student support and governance framework",
+   "Lead college infrastructure and estate management",
+   "Facilitate programme articulation and upward progression"
   ],
-  "Build an effective management team for the college mandate.": "Fulfil the role of accounting officer for financial and supply chain management.",
-  "Establish human resource and stakeholder engagement systems.": "Create a platform for management decision-making.",
-  "Lead vocational and occupational curriculum development.": "Operationalise business partnerships for student placements.",
-  "Establish a student management framework for support and governance.": "Manage college infrastructure and estate.",
-  "Facilitate programme articulation and upward progression.": "Complete a competency exercise as required.",
   "requirements": [
-   "An appropriate Bachelor’s Degree (NQF Level 7) in Education/Public/Business Administration or related qualification."
+   "Bachelor’s Degree (NQF Level 7) in Education/Public/Business Administration or related qualification",
+   "Postgraduate qualification in Post Schooling Education and Training sector (added advantage)",
+   "Valid driver’s license",
+   "At least 5 years’ relevant experience at middle management level",
+   "At least 5 years’ experience at middle/senior managerial level",
+   "Successful completion of the Nyukela Public Service SMS Pre-entry Programmed as endorsed by NSG",
+   "Extensive experience in college/education institution management, strategy management, education management, human resource management, and development",
+   "Proven management skills in strategic, operational, and financial management plans",
+   "Relevant work experience in training and development or related environment",
+   "Ability to design internal systems for organisational governance, financial management, and control",
+   "Proven computer literacy in advanced MS Word, MS Excel, and MS PowerPoint",
+   "Proven report writing and presentation skills"
   ],
-  "A relevant postgraduate qualification in the Post Schooling Education and Training sector will be an added advantage.": "Willingness to travel and a valid driver’s license.",
-  "At least 5 years’ relevant experience at the middle management level in Post School Education and Training sector and 5 years’ experience at middle/senior managerial level.": "Successful completion of the Nyukela Public Service SMS Pre-entry Programmed as endorsed by NSG.",
-  "Extensive experience in college/education institution management, strategy management, education management, human resource management, and development.": "Proven management skills in strategic, operational, and financial management plans and projects.",
-  "Relevant work experience in training and development or a related environment.": "Ability to design internal systems and controls for organisational governance, financial management, and control.",
-  "Proven computer literacy in advanced MS Word, MS Excel, and MS PowerPoint.": "Proven report writing and presentation skills.",
-  "Sound knowledge of the public TVET college sector and its regulatory and legislative framework.": "Knowledge of education and institutional management principles, methodologies, and procedures.",
-  "Knowledge of governance and public sector management reporting requirements.": "Strategic capability and leadership, client orientation and customer focus, financial management, people management and empowerment, communication, and stakeholder management.",
   "documents": [
-   "a detailed CV",
-   "a fully completed and signed Z83 form",
-   "certified documents/copies of qualifications and other relevant documents"
+   "CV",
+   "Z83 form",
+   "Supporting documents (where required)",
+   "Certified copies of qualifications",
+   "Other relevant documents"
   ],
-  "about_employer": "The Department of Higher Education and Training is responsible for managing TVET Colleges and promoting education and training in South Africa.",
+  "about_employer": "The Department of Higher Education and Training is responsible for managing TVET Colleges in South Africa.",
   "mistakes": [
-   "Failing to submit the Pre-entry Certificate. Complete and submit the Pre-entry Certificate as required."
-  ],
-  "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.": "Not completing the competency exercise. All shortlisted candidates will be required to complete a relevant competency exercise."
+   "Not completing the competency exercise. All shortlisted candidates will be required to complete a relevant competency exercise.",
+   "Not submitting certified documents. Only shortlisted candidates will be required to submit certified documents/copies of qualifications and other relevant documents to support the application on or before the day of the interviews."
+  ]
  },
- "rules": 2
+ "rules": 3
 }

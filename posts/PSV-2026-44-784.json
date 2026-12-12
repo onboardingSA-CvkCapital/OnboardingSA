@@ -3,25 +3,22 @@
  "hash": "3e5e4e9fd81beb15",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid driver’s License (except for persons with disabilities)."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring an Assistant Director: Recreation Promotion. The post is based in Polokwane and involves promoting mass participation in recreation.",
-  "read_first": "Applicants must have a NQF level 4 certificate or grade 12. They must have at least 3 years of supervisory experience. A valid driver’s license is required unless the applicant is a person with disabilities.",
+  "read_first": "Applicants must have a NQF level 4 certificate or grade 12. They must have at least 3 years of supervisory experience in sport and recreation services. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
    "Promote mass participation in recreation.",
-   "Coordinate Mass Participation Programmes.",
+   "Coordinate mass participation programmes.",
    "Make provision for accessible recreational opportunities.",
-   "Monitor participation of specific target groups.",
+   "Monitor participation of target groups.",
    "Identify training needs.",
-   "Conduct performance assessment of subordinated.",
-   "Evaluate and monitor performance of coordinators.",
+   "Conduct performance assessments.",
+   "Evaluate and monitor performance.",
    "Facilitate training through service providers.",
    "Implement sustainable recreational programmes.",
    "Coordinate and monitor recreational programmes."
@@ -43,8 +40,9 @@
   ],
   "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is an equal opportunity, affirmative action employer with clear employment equity targets.",
   "mistakes": [
-   "Not using the Z83 form. Attach the form with your application. Not quoting the reference number DSAC 2026/13. Include it in your application to be considered."
+   "Not using the new Z83 form. Use the new Z83 form as specified. Not attaching a detailed CV. Include a detailed CV with your application."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

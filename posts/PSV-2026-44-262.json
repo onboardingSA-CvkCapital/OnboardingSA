@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 231226 is not in the advert",
-  "the number 85 is not in the advert",
-  "Z85 is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Water and Sanitation is hiring a Human Resource Clerk Production in Gqeberha/Port Elizabeth. The role involves managing HR administration and supporting line managers.",
   "read_first": "Applicants must have a Senior/Grade 12 Certificate. They must apply online using the new Z83 form.",
   "duties": [
@@ -44,5 +39,6 @@
    "Using the wrong reference number. Use 211226/27 instead of 231226. Mentioning Z85 instead of Z83. Use the new Z83 form as specified."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 83 is not in the advert",
-  "Z83 is not in the advert",
-  "CV is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Standard Bank is hiring a Universal Banker LMI in Vredendal, Western Cape. The role involves supporting clients and contributing to branch and Local Market objectives.",
   "read_first": "Applicants must have at least 3 to 4 years’ experience in branch banking or a related field. A NQF Level 5 FAIS-aligned qualification is required. FAIS Representative status is needed, or the ability to work under supervision. A valid driver’s licence is advantageous.",
   "duties": [
@@ -40,5 +35,6 @@
    "Mentioning a CV in the application. The advert does not mention a CV. Mentioning Z83 form in the application. The advert does not mention a Z83 form. Mentioning the number 83 in the application. The advert does not mention the number 83."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

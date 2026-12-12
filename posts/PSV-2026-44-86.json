@@ -2,23 +2,23 @@
  "id": "PSV-2026-44-86",
  "hash": "1ad8ba3c255dac4f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A valid drivers license is required."
+  "not supported by the advert: A valid drivers license is needed."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Higher Education and Training is hiring a Chief Director for Information Technology and Business System Management. This is a permanent position in Corporate Services.",
-  "read_first": "Applicants must have a bachelor’s degree or advanced diploma in Information Technology or related field. They must have at least 5 years of relevant experience at senior management level. A valid drivers license is required.",
+  "intro": "The Department of Higher Education and Training is hiring a Chief Director for Information Technology and Business System Management. The post is permanent and based nationally.",
+  "read_first": "Applicants must have a bachelor’s degree or advanced diploma in Information Technology or related field. They must have at least 5 years of relevant experience, including 5 years at senior management level. A valid drivers license is needed.",
   "duties": [
    "Manage ICT services for the department.",
    "Develop and implement IT systems.",
    "Manage information security and records.",
-   "Manage application development.",
+   "Handle application development.",
    "Manage IT service agreements.",
    "Oversee ICT research and advisory.",
    "Represent the department on the Government Information Technology Council.",
@@ -26,7 +26,7 @@
    "Provide advice on information security."
   ],
   "requirements": [
-   "An appropriate bachelor’s degree or advanced diploma (NQF Level 7) in Information Technology/Computer Science/Information Systems as recognised by SAQA or related qualification.",
+   "An appropriate bachelor’s degree/Advanced diploma (NQF Level 7) in Information Technology/Computer Science/Information Systems as recognised by SAQA or related qualification.",
    "At least 5 years’ work experience, with at least 5 years of relevant experience at the Senior Management level (salary level 13) in an Information Technology and business systems management environment.",
    "In-depth knowledge of ICT legislation.",
    "Knowledge of policies and governance frameworks.",
@@ -34,21 +34,24 @@
    "Knowledge of cloud computing and enterprise networking.",
    "Knowledge of systems development life cycle (SDLC).",
    "Knowledge of enterprise architecture and application management.",
-   "Knowledge of information security management frameworks (ISO27001, COBIT, ITIL, NIST).",
-   "Knowledge of records management legislation.",
+   "Knowledge of information security management frameworks (ISO27001,COBIT,ITIL,NIST).",
+   "Knowledge and records management legislation.",
    "Knowledge of policies and best practices.",
    "Knowledge of digital transformation trends."
   ],
   "documents": [
+   "a comprehensive CV",
    "a detailed Curriculum Vitae",
    "a fully completed and signed Z83 form",
    "certified documents/copies of qualifications",
    "other relevant documents"
   ],
-  "about_employer": "The Department of Higher Education and Training is looking for a Chief Director to manage IT and business systems in Corporate Services.",
+  "about_employer": "The Department of Higher Education and Training is looking for a Chief Director to manage IT and business systems across the department and its entities.",
   "mistakes": [
-   "Mistake: Including a valid drivers license in requirements. The advert says it is required, but it is not stated as a requirement. Fix: Do not include a drivers license in requirements unless the advert clearly states it is required. Mistake: Mentioning certified documents/copies of qualifications. The advert says shortlisted candidates must bring these, not that they are required. Fix: Do not list certified documents/copies of qualifications as requirements. Only list what the advert says is required."
+   "Not quoting the reference number DHET03/12/2026. Quote the reference number when applying.",
+   "Not using the new Z83 form. Use the new Z83 form as specified.",
+   "Not attaching a detailed CV. Include a detailed CV with your application."
   ]
  },
- "rules": 2
+ "rules": 3
 }

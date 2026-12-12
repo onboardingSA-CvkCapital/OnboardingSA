@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Laboratory Assistant. The post is based in Makhado Laboratory and is permanent.",
   "read_first": "Applicants must have Grade 12 with science and maths as recommendation or an equivalent appropriate qualification NQF Level 4 as recognized by SAQA. No experience is required.",
   "duties": [
@@ -41,5 +38,7 @@
   "mistakes": [
    "Not quoting the reference number LDARD 103/12/2026. Add the reference number on your application. Not using the Z83 form. Use the new Z83 form as specified."
   ]
- }
+ },
+ "draft": null,
+ "rules": 3
 }

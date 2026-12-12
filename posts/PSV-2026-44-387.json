@@ -2,17 +2,13 @@
  "id": "PSV-2026-44-387",
  "hash": "a54c2b79f90b3fbf",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: You must have Grade 12.",
-  "not supported by the advert: You must be registered with the SANC as an Enrolled Nurse.",
-  "not supported by the advert: You must have a Driver’s license.",
-  "not supported by the advert: You must have at least 10 years’ experience in nursing after registration with the SANC for Grade 2, or at least 20 years’ experience for Grade 3.",
-  "not supported by the advert: Driver’s license. 3 years’ experience in working with youth with severe emotional and behavioural challenges will be an added advantage."
+  "not supported by the advert: You must have Grade 12. You must be registered with the SANC as an Enrolled Nurse. You must have a Driver’s license. You must have at least 10 years’ experience in nursing after registration with the SANC for Grade 2, or at least 20 years’ experience for Grade 3."
  ],
  "post": null,
  "draft": {
@@ -23,13 +19,13 @@
    "Perform clinical nursing practice according to nursing standards.",
    "Promote quality nursing care as directed.",
    "Communicate with patients, supervisors and other clinicians.",
-   "Work as part of a multidisciplinary team.",
+   "Work with a multidisciplinary team.",
    "Work effectively with people of diverse backgrounds.",
    "Show concern for patients and respond to their needs."
   ],
   "requirements": [
    "Grade 12.",
-   "Qualification that allows registration with the SANC as an Enrolled Nurse.",
+   "Qualification that allows registration with the SANC as Staff Nurse.",
    "Registration with the SANC as an Enrolled Nurse.",
    "Driver’s license. 3 years’ experience in working with youth with severe emotional and behavioural challenges will be an added advantage.",
    "SN 1: None.",
@@ -42,7 +38,8 @@
   ],
   "about_employer": "The Department of Education (Free State) is hiring for a permanent post at Jimmie Roos Special School in Dewetsdorp.",
   "mistakes": [
-   "Mentioning registration with the SANC as a Staff Nurse instead of an Enrolled Nurse. Use the correct SANC registration type. Mentioning experience in working with youth with severe emotional and behavioural challenges as an advantage. The advert does not say this is required. Mentioning 3 years’ experience in working with youth with severe emotional and behavioural challenges. The advert does not say this is required."
+   "Not quoting the reference number PS15/2026/02. Always include the reference number when applying. Applying after the closing date of 08 January 2027. Apply before the closing date. Not using the new Z83 form. Use the new Z83 form as instructed."
   ]
- }
+ },
+ "rules": 3
 }

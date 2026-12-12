@@ -2,30 +2,24 @@
  "id": "TFG-16234",
  "hash": "f8e39955a2682685",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "SANC is not in the advert",
-  "CV is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "TFG is hiring a Field Visual Merchandise Manager in Gauteng. The role involves training and developing employees to achieve visual standards for JD Sports.",
   "read_first": "Applicants must have a Higher Certificate or Diploma in Fashion, Marketing, Retail Management or Business. Preference is given to candidates from designated groups.",
   "duties": [
-   "Train and develop field and store employees.",
-   "Achieve required visual standards.",
-   "Apply market insights to drive objectives.",
-   "Work effectively with others.",
-   "Communicate ideas clearly.",
-   "Set goals and take action to deliver results.",
-   "Take accountability for performance.",
-   "Simplify complex information.",
+   "Apply market insights to drive business goals.",
+   "Work with others to achieve shared goals.",
+   "Communicate ideas clearly and impactfully.",
+   "Set goals and take action to achieve results.",
+   "Take accountability for performance targets.",
+   "Simplify complex information to solve problems.",
    "Understand organisational dynamics.",
-   "Develop plans aligned to goals."
+   "Develop plans that align with business goals."
   ],
   "requirements": [
    "Knowledge of Branding and Positioning.",
@@ -39,10 +33,11 @@
    "Knowledge of Marketing Digital Literacy."
   ],
   "documents": [],
-  "about_employer": "TFG is hiring for a role in Gauteng for JD Sports.",
+  "about_employer": "TFG is hiring for a Field Visual Merchandise Manager role in Gauteng for JD Sports.",
   "mistakes": [
-   "Mentioning SANC registration number is not required. Do not include it. Sending a CV is not required. Do not include it."
+   "Mentioning qualifications not stated in the advert. Only include qualifications listed in the advert. Mentioning benefits not stated in the advert. Do not add pay, dates, or benefits not mentioned."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

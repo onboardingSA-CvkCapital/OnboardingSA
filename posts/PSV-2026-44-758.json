@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring two Registry Clerk posts. The job involves managing records and providing registry services in Mopani and Capricorn district.",
   "read_first": "Applicants must have a qualification at NQF level 04 as recognised by SAQA.",
   "duties": [
@@ -43,5 +40,7 @@
    "Not using the new Z83 form. Use the new Z83 form.",
    "Not attaching a detailed CV. Attach a detailed CV."
   ]
- }
+ },
+ "draft": null,
+ "rules": 3
 }

@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "SANC is not in the advert",
-  "CV is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is looking for a Senior Advisor Technical Performance Reporting in Sunninghill, Gauteng. The role involves creating reports, dashboards, and scorecards for Generation business plant performance.",
   "read_first": "Applicants must have a B Degree/B Tech/National Higher Diploma Technical at NQF 7 with 360 credits. They need 5 years of experience in data analysis and statistical modelling, business and process management improvement.",
   "duties": [
@@ -39,5 +35,6 @@
    "Including a CV when the advert does not ask for one. Do not add a CV unless specified."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

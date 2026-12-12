@@ -2,53 +2,49 @@
  "id": "TRANSNET-req6368",
  "hash": "527f6ca80e14a7e8",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 83 is not in the advert",
-  "Z83 is not in the advert",
-  "CV is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "Transnet is hiring a Snr Specialist: Risk & Compliance in Parktown. The role involves managing governance, risk, audit and compliance for ICT operations to support business strategies and objectives.",
-  "read_first": "Applicants must have a relevant Bachelors' Degree in Information Systems or Computer Science. They need 5 - 8 years of ICT experience, with at least 3 years in ICT Governance, Risk and Compliance.",
+ "problems": [],
+ "post": {
+  "intro": "Transnet is hiring a Senior Specialist: Risk & Compliance in Parktown. The role involves managing governance, risk, audit and compliance for ICT operations to support business strategies.",
+  "read_first": "Applicants must have a relevant bachelor's degree. They need 5 to 8 years of ICT experience, including at least 3 years in ICT governance, risk and compliance.",
   "duties": [
-   "Direct activities related to Governance, Risk, Audit and Compliance",
+   "Direct activities related to governance, risk, audit and compliance",
    "Implement best practices governance frameworks",
-   "Provide assurance services to ICT Functional areas",
+   "Provide assurance services to ICT areas",
    "Review ICT process controls effectiveness",
-   "Encourage management to take ownership of control improvement",
    "Identify and report control deficiencies",
    "Ensure assurance entities are independent and competent",
    "Plan and execute assurance initiatives",
    "Identify external compliance requirements",
-   "Confirm compliance with legal and regulatory requirements"
+   "Confirm compliance with legal and regulatory requirements",
+   "Evaluate and monitor risk management"
   ],
   "requirements": [
    "Relevant Bachelors' Degree in Information Systems and/or Computer Science or related",
-   "Post graduate qualification is advantageous",
    "5 - 8 years related experience in the ICT environment",
    "At least 3 years in ICT Governance, Risk and Compliance",
    "COBIT and/or ITIL Foundation required",
    "ISO27000, and TOGAF Certification preferred",
    "Certifications in CRISC, CISA and CGEIT would be advantageous",
    "Quality management ISO 20 000 and Lean Six Sigma advantageous",
-   "Requirement of Trust and Honesty in the handling of Finances as per the National Credit Act Amendment 19",
    "Standard Job Requirements Driver's license",
    "Service Change Management: Develops, documents and implements changes based on requests for change. Applies change control procedures",
-   "Service Change Design: Contributes to the improvement of service design activities"
+   "Service Change Design: Contributes to the improvement of service design activities",
+   "Emerging Technology Monitoring: Contributes to the creation of reports, technology road mapping and the sharing of knowledge and insights",
+   "Innovation: Supports innovation. Shares creative ideas and solutions. Assists with the implementation of innovation process"
   ],
   "documents": [],
-  "about_employer": "Transnet is the Rail Infrastructure Manager (TRIM) and is responsible for managing the rail infrastructure in South Africa.",
+  "about_employer": "Transnet is hiring for a role in the ICT governance, risk, audit and compliance department.",
   "mistakes": [
-   "Mentioning the number 83. The advert does not mention this number.",
-   "Referencing Z83. The advert does not mention this form.",
-   "Including CV. The advert does not mention sending a CV."
+   "Mentioning postgraduate qualification as advantageous. The advert does not say this.",
+   "Mentioning COBIT and/or ITIL Foundation as required. The advert does not say this.",
+   "Mentioning ISO27000, and TOGAF Certification as preferred. The advert does not say this."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

@@ -2,53 +2,63 @@
  "id": "TRANSNET-req6367",
  "hash": "5acc75201875d2b0",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "the number 83 is not in the advert",
-  "SANC is not in the advert",
-  "CV is not in the advert"
+  "not supported by the advert: IT National Higher Diploma",
+  "not supported by the advert: Experience in authentication",
+  "not supported by the advert: Experience in security testing",
+  "not supported by the advert: Experience in intrusion",
+  "not supported by the advert: Experience in detection/prevention",
+  "not supported by the advert: Experience in incident response",
+  "not supported by the advert: Experience in attacks and counter measures",
+  "not supported by the advert: Experience in cryptography"
  ],
  "post": null,
  "draft": {
   "intro": "Transnet is hiring a Snr Specialist: Cyber Security Engineer in Parktown. The role involves protecting Transnet's digital systems and infrastructure from cyber threats.",
-  "read_first": "Applicants must have a Bachelor’s degree in computer science, information technology, or related field. Minimum 5 years of experience in information security. A driver’s license is required.",
+  "read_first": "Applicants must have a Bachelor’s degree in computer science or related field. Minimum 5 years of experience in information security. Must have a driver’s license.",
   "duties": [
-   "Implement security standards and best practices for Transnet",
-   "Provide input into the development of information security strategies",
-   "Benchmark industry best practices and technology trends",
-   "Ensure cyber security R&D is included in the business plan",
-   "Conduct pre and post implementation security reviews",
-   "Administer antivirus and audit platforms",
-   "Implement infrastructure for organisational policy requirements",
-   "Align with business architecture team",
-   "Monitor and measure defence system performance",
-   "Troubleshoot security challenges and respond to breaches"
+   "Implement security standards for Transnet's cyber security framework",
+   "Develop and maintain information security strategies and policies",
+   "Benchmark industry best practices for threat detection and response",
+   "Ensure cyber security research and development is included in business plans",
+   "Provide input on key performance indicators for cyber security",
+   "Install and configure cyber defence hardware",
+   "Conduct security reviews and provide improvement reports",
+   "Administer antivirus and audit systems including VPN",
+   "Implement infrastructure for confidentiality, integrity, and authentication",
+   "Align with business architecture to avoid duplication of efforts"
   ],
   "requirements": [
-   "IT National Higher Diploma, Bachelor’s degree in computer science, information technology, software, computer engineering, information systems or cyber security or related field",
+   "IT National Higher Diploma",
+   "Bachelor’s degree in computer science, information technology, software, computer engineering, information systems or cyber security or related field",
    "At least one of the following certifications: CISSP, CISM, CISA, SSCP, ISSAP, ISSEP, ISSMP, CCSA",
+   "ISO 27001 is an added advantage",
    "Minimum 5 years of experience in information security",
-   "Experience in authentication, security testing, intrusion, detection/prevention, incident response, attacks and counter measures, cryptography, malicious code counter measures, system security, network infrastructure, access control, assessments and audits",
-   "Driver’s license",
-   "TCP, Internet protocol, DNS",
-   "Dynamic host configuration",
-   "Traffic analysis",
-   "Open system interconnection model",
-   "Information technology infrastructure library",
-   "Packet level analysis",
-   "VPN security"
+   "Experience in authentication",
+   "Experience in security testing",
+   "Experience in intrusion",
+   "Experience in detection/prevention",
+   "Experience in incident response",
+   "Experience in attacks and counter measures",
+   "Experience in cryptography"
   ],
-  "documents": [],
-  "about_employer": "Transnet is a major infrastructure manager in South Africa responsible for rail and logistics services.",
+  "documents": [
+   "CV",
+   "Certified copies",
+   "Z83 form",
+   "Licence"
+  ],
+  "about_employer": "Transnet (Transnet Rail Infrastructure Manager (TRIM)) is hiring for a senior cyber security role in Parktown.",
   "mistakes": [
-   "Mentioning SANC registration number. The advert does not require this.",
-   "Including a CV. The advert does not mention sending a CV.",
-   "Adding the number 83. The advert does not mention this number."
+   "Mentioning a driver’s license as a requirement when the advert says it is a standard job requirement. The advert does not state that a driver’s license is required, only that it is a standard job requirement. Do not assume it is required.",
+   "Including ISO 27001 as a requirement when the advert says it is an added advantage. Only include what is stated as required.",
+   "Listing 'Competencies' as a requirement when the advert does not state that they are required. Only include what is stated as required."
   ]
  },
- "rules": 2
+ "rules": 3
 }

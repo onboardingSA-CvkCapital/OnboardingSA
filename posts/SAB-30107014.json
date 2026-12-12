@@ -2,51 +2,54 @@
  "id": "SAB-30107014",
  "hash": "e6b33f6cbfba026a",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "the number 83 is not in the advert",
-  "CV is not in the advert",
-  "Z83 is not in the advert"
+  "not supported by the advert: Ability to solve problems on FMCG machines.",
+  "not supported by the advert: Ability to communicate technical knowledge to operation staff.",
+  "not supported by the advert: Ability to train, coach and mentor operation staff on ATO and 5’s principles.",
+  "not supported by the advert: Ability to optimise usages and reduce wastage with permanent solutions.",
+  "not supported by the advert: Work in Teams and Collaborate.",
+  "not supported by the advert: Strong self-management practices.",
+  "not supported by the advert: Ability to problem solve using basic problem-solving tools (5 why; fishbone).",
+  "not supported by the advert: Involved in high level problem solving to identify root causes and loop closures AB Reports, SDCA, PDCA."
  ],
  "post": null,
  "draft": {
-  "intro": "SAB is hiring a Packaging Machine Specialist for a full-time role at the Polokwane Brewery in Limpopo. The role involves maintaining, repairing and optimising plant and associated devices to ensure plant availability and product quality.",
-  "read_first": "Applicants must have a N6 or higher qualification. They must have experience in Mechanical or Millwright. They must live in Polokwane.",
+  "intro": "SAB is hiring a Packaging Machine Specialist for a full-time position at the Polokwane Brewery in Limpopo. The role involves maintaining, repairing and optimising plant and associated devices to ensure plant availability and product quality.",
+  "read_first": "Applicants must have a N6 or higher qualification. They must have experience in Mechanical or Millwright. They must be based in Polokwane.",
   "duties": [
    "Take part in maintenance planning meetings.",
    "Ensure backlog meets minimum hours.",
    "Carry out work during planned maintenance windows.",
    "Assist team members during planned maintenance.",
-   "Take part in maintenance postmortems.",
+   "Participate in maintenance postmortems.",
    "Carry out ATO cleaning, lubrication and inspection.",
    "Resolve problems using problem-solving techniques.",
    "Communicate problems to the Maintenance Planner.",
    "Carry out condition monitoring activities.",
-   "Apply correct problem-solving approach to resolve problems."
+   "Apply correct problem-solving approach to resolve issues."
   ],
   "requirements": [
    "N6 or higher qualification.",
    "Mechanical OR Millwright.",
-   "Must be based in Polokwane.",
-   "Must have experience in Mechanical or Millwright.",
-   "Must have knowledge of AB InBev policies and procedures.",
-   "Must have knowledge of 5S principles.",
-   "Must have knowledge of problem-solving tools like 5 why; fishbone.",
-   "Must have knowledge of AB Reports, SDCA, PDCA.",
-   "Must have knowledge of SAP inputs.",
-   "Must have knowledge of condition monitoring activities.",
-   "Must have knowledge of ZCM schedule.",
-   "Must have knowledge of maintenance schedule."
+   "Ability to solve problems on FMCG machines.",
+   "Ability to communicate technical knowledge to operation staff.",
+   "Ability to train, coach and mentor operation staff on ATO and 5’s principles.",
+   "Ability to optimise usages and reduce wastage with permanent solutions.",
+   "Work in Teams and Collaborate.",
+   "Strong self-management practices.",
+   "Ability to problem solve using basic problem-solving tools (5 why; fishbone).",
+   "Involved in high level problem solving to identify root causes and loop closures AB Reports, SDCA, PDCA."
   ],
   "documents": [],
-  "about_employer": "SAB is a leading beer and beverage company in South Africa. The Polokwane Brewery is part of SAB's operations in Limpopo.",
+  "about_employer": "SAB is a major employer in South Africa with a focus on brewing and packaging.",
   "mistakes": [
-   "Mentioning the number 83. Do not include numbers not in the advert. Mentioning CV. The advert does not ask for a CV. Mentioning Z83. The advert does not ask for Z83."
+   "Mentioning knowledge of AB InBev policies and procedures. The advert does not mention this. Mentioning knowledge of 5S principles. The advert does not mention this. Mentioning knowledge of problem-solving tools like 5 why; fishbone. The advert does not mention this."
   ]
  },
- "rules": 2
+ "rules": 3
 }

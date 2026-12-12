@@ -2,53 +2,47 @@
  "id": "SB-80405582A-0001",
  "hash": "c32ab7538fbc7883",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 83 is not in the advert",
-  "Z83 is not in the advert",
-  "CV is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Standard Bank is hiring a Team Assistant in George, Western Cape. The role involves providing administrative and secretarial support to senior leaders and their teams.",
-  "read_first": "You must have a secondary/high school qualification. You need 3-4 years of experience in supporting senior leaders. You must live in George.",
+  "read_first": "You need a secondary school qualification. You must have 3-4 years of experience supporting senior leaders. Experience managing an Executive office is required.",
   "duties": [
-   "Support senior leaders and their teams",
-   "Provide business administrative support",
-   "Handle secretarial functions",
-   "Manage SharePoint permissions",
-   "Handle procurement tasks",
-   "Organize travel arrangements",
-   "Manage resource schedules",
-   "Coordinate meetings and workshops",
-   "Compile Exco reporting dashboards",
-   "Perform related administrative tasks"
+   "Support senior leaders and their teams.",
+   "Provide secretarial functions.",
+   "Manage SharePoint permissions.",
+   "Handle procurement tasks.",
+   "Organize travel arrangements.",
+   "Schedule resources.",
+   "Coordinate meetings and workshops.",
+   "Compile Exco reporting dashboards.",
+   "Perform expense processing.",
+   "Manage diary and meeting logistics."
   ],
   "requirements": [
-   "3-4 years experience in supporting senior leaders",
-   "3-4 years experience managing an Executive office",
-   "Experience with logistics, procurement, and technology support",
-   "Type of Qualification: Secondary/High school/A levels/Matric",
-   "Behavioural Competencies: Adopting Practical Approaches",
-   "Behavioural Competencies: Checking Things",
-   "Behavioural Competencies: Documenting Facts",
-   "Behavioural Competencies: Establishing Rapport",
-   "Behavioural Competencies: Examining Information",
-   "Behavioural Competencies: Following Procedures",
-   "Behavioural Competencies: Interacting with People",
-   "Behavioural Competencies: Managing Tasks"
+   "Have 3-4 years of experience supporting senior leaders and their teams.",
+   "Have 3-4 years of experience managing the operational aspects of an Executive office.",
+   "Have secondary school qualification.",
+   "Adopt practical approaches.",
+   "Check things.",
+   "Document facts.",
+   "Establish rapport.",
+   "Examine information.",
+   "Follow procedures.",
+   "Interact with people.",
+   "Manage tasks.",
+   "Meet timescales."
   ],
   "documents": [],
-  "about_employer": "Standard Bank is a financial services company based in South Africa.",
+  "about_employer": "Standard Bank is a financial services company based in George, Western Cape.",
   "mistakes": [
-   "Mentioning the number 83. The advert does not mention this number.",
-   "Referencing Z83. The advert does not mention this form.",
-   "Including CV. The advert does not mention sending a CV."
+   "Mentioning 3-5 years of experience managing an Executive office. Only state 3-4 years as required. Saying you must live in George. The advert does not mention this. Mentioning 3-4 years of experience supporting senior leaders. The advert says this is required. Mentioning 3-4 years of experience managing an Executive office. The advert says this is required."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

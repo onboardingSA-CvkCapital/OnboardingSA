@@ -2,13 +2,13 @@
  "id": "PSV-2026-44-201",
  "hash": "2f84fd6e283192dc",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Preference is given to Coloured males, Coloured females and White males."
+  "model error: timed out"
  ],
  "post": null,
  "draft": {
@@ -49,5 +49,5 @@
    "Not including the reference number in the subject line. Add the reference number CMSB-106 to the subject line of your email. Submitting an incomplete application. Ensure your application includes the Z83 form and a detailed CV."
   ]
  },
- "rules": 2
+ "rules": 3
 }

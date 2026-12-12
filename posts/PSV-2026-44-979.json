@@ -3,49 +3,38 @@
  "hash": "51bc5109ef8c1ea9",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of the Environmental Affairs and Development Planning (Western Cape) is hiring an Environmental Officer (Specialised Production): Integrated Planning. The role involves environmental planning research, policy reform, and stakeholder interaction.",
-  "read_first": "Applicants must have at least a BSC Honours or equivalent 4-year Tertiary Degree in Environmental Management or related field. A valid (Code B) driving license is required. People with disabilities that restrict driving abilities may also apply if they have reasonable access to transport.",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of the Environmental Affairs and Development Planning (Western Cape) is hiring an Environmental Officer (Specialised Production): Integrated Planning. The post is based in the Western Cape Government and involves environmental planning research and analysis.",
+  "read_first": "You must have a BSC Honours or equivalent 4-year Tertiary Degree (min NQF 8) in Environmental Management/Natural Science/Geographical sciences/Conservation Biology as recognized by (SAQA) or related field. You must have a valid (Code B) driving license.",
   "duties": [
-   "Undertake environmental planning research and analysis.",
-   "Participate in policy and legislative reform.",
-   "Provide strategic advice.",
-   "Engage in intergovernmental and stakeholder interaction.",
-   "Raise awareness and build capacity.",
-   "Participate in forums for policy coordination.",
-   "Develop Environmental Management Frameworks.",
-   "Develop Environmental Management Instruments."
+   "Undertake research focused on policy pertinent to the Department’s functions",
+   "Participate in policy and legislative reform in environmental management and planning",
+   "Provide strategic advice",
+   "Undertake awareness-raising and capacity building",
+   "Participate in forums specific to environmental planning and policy coordination",
+   "Assist with the development of Environmental Management Frameworks (EMFs) in terms of the EMF Regulations, 2010",
+   "Assist with the development of Environmental Management Instruments in terms of the National Environmental Management Act, 1998 (Act No. 107 of 1998)"
   ],
   "requirements": [
-   "At least BSC Honours or equivalent 4-year Tertiary Degree (min NQF 8) in Environmental Management/Natural Science/Geographical sciences/Conservation Biology as recognized by (SAQA) or related field.",
-   "A valid (Code B) driving license.",
-   "People with disabilities that restrict driving abilities, but who have reasonable access to transport, may also apply.",
-   "Knowledge of development planning and environmental legislation.",
-   "Knowledge of integrated planning processes.",
-   "Knowledge of policy and law reform and policy formulation.",
-   "Knowledge of government administrative processes and procedures.",
-   "Knowledge of project management.",
-   "Interpersonal and written and verbal communication.",
-   "Policy formulation and drafting.",
-   "Research.",
-   "Planning."
+   "At least BSC Honours or equivalent 4-year Tertiary Degree (min NQF 8) in Environmental Management/Natural Science/Geographical sciences/Conservation Biology as recognized by (SAQA) or related field",
+   "A valid (Code B) driving license"
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of the Environmental Affairs and Development Planning (Western Cape) is part of the Cape Government.",
+  "about_employer": "The Department of the Environmental Affairs and Development Planning (Western Cape) is part of the Western Cape Government.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form and attach it with your application. Not quoting the reference number EADP 40/2026. Include the reference number in your application."
+   "Mentioning knowledge of development planning and environmental legislation. The advert does not say this is required. Do not include it.",
+   "Mentioning knowledge of integrated planning processes. The advert does not say this is required. Do not include it.",
+   "Mentioning knowledge of policy and law reform and policy formulation. The advert does not say this is required. Do not include it."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

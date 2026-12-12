@@ -2,11 +2,35 @@
  "id": "PSV-2026-44-947",
  "hash": "6b0e3969afd0ce69",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Office of the Premier (North West) is hiring a Personnel Practitioner: Pmds in Mmabatho. The job involves providing effective and efficient personnel administration to the PMDS component.",
+  "read_first": "Applicants must have a three-year tertiary qualification in Public Administration or related field at NQF level 6. They must also have knowledge of PMDS and its implementation.",
+  "duties": [
+   "Facilitate the implementation of PMDS in the Office.",
+   "Coordinate the implementation of Probation.",
+   "Render general support to the implementation of PMDS Policy and Directives.",
+   "Maintain the performance management database."
+  ],
+  "requirements": [
+   "Three-year tertiary qualification in Public Administration/Human Resource Management/Human Resource Development at NQF level 6.",
+   "Knowledge of PMDS and its implementation.",
+   "Skills and competencies include departmental PMDS Plan, implementation of all PMDS Action Plans, reporting of all PMDS Action Plans, coordination of Moderating Committees, facilitation of information sessions for PMDS policies, self-management, analytical skills, sound judgement and attention to details, managing personal and career development in a responsible manner, good communication skills, report writing skills, planning and organising, facilitation skills, coordination skills, conflict resolution, problem solving skills, ability to interpret and apply Policies and Directives."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Office of the Premier (North West) is based in Mmabatho and offers a permanent position.",
+  "mistakes": [
+   "Including a Driver’s License in requirements. The advert does not mention it as a requirement. Including the Introduction to Persal System Certificate in requirements. The advert does not mention it as a requirement."
+  ]
+ },
+ "draft": null,
+ "rules": 3
 }

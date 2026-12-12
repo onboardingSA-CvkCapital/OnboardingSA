@@ -2,24 +2,29 @@
  "id": "PSV-2026-44-48",
  "hash": "30c096a7dd034831",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Priority will be given to Persons with disability, Indians and Whites"
+  "not supported by the advert: Knowledge of Legislative requirements.",
+  "not supported by the advert: Knowledge of Public Service Act.",
+  "not supported by the advert: Knowledge of Public Service Regulations.",
+  "not supported by the advert: Knowledge of Treasury Regulations.",
+  "not supported by the advert: Knowledge of Monitoring and Evaluation frameworks.",
+  "not supported by the advert: Skills in Strategic Capability Leadership."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Employment and Labour is hiring a Director: Financial Control in Pretoria. The role involves managing financial systems and providing financial advice.",
-  "read_first": "Applicants must have an undergraduate degree in Accounting or Financial Management. They must have 5 years of managerial experience. Priority will be given to Persons with disability, Indians and Whites.",
+  "intro": "The Department of Employment and Labour is hiring a Director: Financial Control in Pretoria. The role involves managing financial systems and providing financial advice for the Compensation Fund.",
+  "read_first": "Applicants must have an undergraduate degree in Accounting or Financial Management at NQF level 7. They must have 5 years’ experience in a financial management environment.",
   "duties": [
-   "Manage accounts payable system.",
+   "Manage accounts payable system for the Fund.",
    "Oversee bank reconciliation services.",
    "Manage departmental budget control.",
-   "Provide financial management advice.",
-   "Manage resources in the Directorate."
+   "Provide financial management and advice.",
+   "Manage resources within the Directorate."
   ],
   "requirements": [
    "Undergraduate qualification (NQF level 7) in Accounting or Financial Management. 5 years’ experience at middle/senior managerial level in a financial management environment.",
@@ -39,10 +44,10 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is hiring for a permanent position in Pretoria.",
+  "about_employer": "The Department of Employment and Labour is hiring for a permanent position in the Compensation Fund, Pretoria.",
   "mistakes": [
-   "Mentioning priority groups in the requirements section. Move the note about priority groups to the 'read_first' section. Sending a CV without the reference number. Include the reference number HR 5/1/1/2/42 in the CV."
+   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV. Not quoting the reference number HR 5/1/2/3/42. Include the reference number when applying."
   ]
  },
- "rules": 2
+ "rules": 3
 }

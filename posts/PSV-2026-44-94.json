@@ -2,52 +2,56 @@
  "id": "PSV-2026-44-94",
  "hash": "5e30aef717f860fe",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
   "not supported by the advert: A valid driver’s license is required.",
-  "not supported by the advert: certified documents/copies of qualifications"
+  "not supported by the advert: supporting documents",
+  "not supported by the advert: certified documents/copies of qualifications",
+  "not supported by the advert: other relevant documents"
  ],
  "post": null,
  "draft": {
   "intro": "The Department of Higher Education and Training is looking for a Director: Human Resource Development and Performance Management in Pretoria. The role involves managing human resources, performance management, and training to support the department’s goals.",
   "read_first": "Applicants must have a NQF Level 7 qualification in a relevant field. They must have at least 5 years of experience in a middle or senior managerial role in the public service. A valid driver’s license is required.",
   "duties": [
-   "Provide strategic leadership for HRD and performance management.",
+   "Provide strategic leadership for human resource development and performance management.",
    "Manage learning and development programmes.",
-   "Oversee the implementation of the Workplace Skills Plan.",
+   "Oversee the implementation of the Workplace Skills Plan and Annual Training report.",
    "Manage employee performance and talent management.",
-   "Ensure HRD governance and compliance.",
-   "Manage stakeholder relations.",
-   "Coordinate submissions to SETA and other bodies.",
+   "Ensure HRD governance, compliance and reporting.",
+   "Manage stakeholder relations and service delivery.",
+   "Coordinate submissions to SETA and other oversight bodies.",
    "Manage resources and lead the directorate.",
-   "Develop the Annual Performance Plan and budget.",
-   "Manage strategic and operational risks."
+   "Develop and manage the Annual Performance Plan and budget.",
+   "Manage strategic and operational risks within the Directorate."
   ],
   "requirements": [
-   "An appropriate NQF Level 7 qualification in Human Resource Development/Human Resource Management/Public Administration/Business Administration/Industrial Psychology/Education/Public Management or a related field.",
-   "At least 5 years’ experience at a middle/Senior Managerial level in HR/Human Capital in the public service.",
-   "JE course, HR planning courses, PMDS and Training course and Change Management are an added advantage.",
+   "An appropriate NQF Level 7 qualification in Human Resource Development/Human Resource Management/Public Administration/Business Administration/Industrial Psychology/Education/Public Management or a related field as recognised by SAQA.",
+   "At least 5 years’ of experience at a middle/Senior Managerial level in Human Resource/Human Capital in the public service environment.",
+   "JE course, HR planning courses, PMDS and Training course and Change Management will be an added advantage.",
    "Experience in strategic management, budgeting, contract management and governance.",
-   "Knowledge of Public Service Regulations 2016, PFMA and Treasury Regulations, Labour Relation Practice 1995, Policies and implantation strategies, Human resource management/OD and change management Directorate and resolutions, Organisational Design and job evaluation, Financial management and strategic planning and human resource management.",
+   "Knowledge of Public Service Regulations 2016, PFMA and Treasury Regulations, Labour Relation Practice 1995, Policies and implantation strategies, Human resource management/OD and change management Directorate and resolutions, Organisational Design (Structuring) and job evaluation, Financial management and strategic planning and human resource management.",
    "Professional, client oriented, dedicated and loyal values.",
    "Preentry certificate into SMS as endorsed by NSG.",
    "A valid driver’s license."
   ],
   "documents": [
-   "a detailed Curriculum Vitae",
+   "a detailed CV",
    "a fully completed and signed Z83 form",
+   "supporting documents",
    "certified documents/copies of qualifications",
    "other relevant documents"
   ],
-  "about_employer": "The Department of Higher Education and Training is a government department based in Pretoria, Gauteng. It is responsible for managing higher education and training in South Africa.",
+  "about_employer": "The Department of Higher Education and Training is looking for a Director to manage human resource development and performance management in Pretoria.",
   "mistakes": [
-   "Not completing the Z83 form correctly. Use the new Z83 form and follow the instructions on the DHET website.",
-   "Failing to include the Preentry certificate. Ensure you have completed the SMS Pre-entry Programme and include the certificate with your application."
+   "Including JE course, HR planning courses, PMDS and Training course and Change Management as requirements. These are advantages, not requirements.",
+   "Mentioning that only shortlisted candidates will be required to submit certified documents. This is not a requirement for applicants to include in their initial application.",
+   "Mentioning a Competency Assessment. This is not a requirement for applicants to include in their initial application."
   ]
  },
- "rules": 2
+ "rules": 3
 }

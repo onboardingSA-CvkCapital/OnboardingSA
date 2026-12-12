@@ -2,7 +2,7 @@
  "id": "PSV-2026-44-889",
  "hash": "add17b71189bbe9b",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
@@ -21,7 +21,8 @@
    "Maintain cleaning materials.",
    "Report defects to supervisor.",
    "Request cleaning supplies.",
-   "Keep areas hygienic.",
+   "Keep areas tidy.",
+   "Advise supervisor on special needs.",
    "Perform other duties as assigned."
   ],
   "requirements": [
@@ -33,7 +34,7 @@
    "Know cleaning chemicals and equipment.",
    "Good personal and organisational skills.",
    "Communication and problem-solving skills.",
-   "Ability to work in a team and independently.",
+   "Can work in a team and independently.",
    "Knowledge of Batho Pele Principles."
   ],
   "documents": [
@@ -44,9 +45,10 @@
    "driver's license",
    "Z83 form"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Cleaner in Nkangala District Agricultural District Services.",
+  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is based in Thembisile Hani Municipality. It is hiring for a permanent Cleaner post.",
   "mistakes": [
    "Not quoting the reference number DARDLEA/NKA/2026/12/95. Always include the reference number in your application. Not using the new Z83 form. Use the new Z83 form as instructed."
   ]
- }
+ },
+ "rules": 3
 }

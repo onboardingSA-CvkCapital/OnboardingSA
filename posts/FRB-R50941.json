@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 83 is not in the advert",
-  "Z83 is not in the advert",
-  "CV is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "FirstRand is hiring a Fiduciary Specialist Assistant in Johannesburg. The role involves providing administrative, operational, and sales support to the Fiduciary Specialist team.",
   "read_first": "Applicants must have a minimum of a Diploma or Degree in Finance, Investment Management, Law, or Commerce. They need 3+ years’ experience in fiduciary services, trust administration, wealth, investments, or financial services administrative support.",
   "duties": [
@@ -48,5 +43,6 @@
    "Mentioning the number 83. Do not include numbers not in the advert. Referencing Z83. Do not include documents not mentioned. Mentioning CV. Do not assume applicants need to send a CV unless it is stated."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

@@ -2,33 +2,45 @@
  "id": "PSV-2026-44-110",
  "hash": "a1f59c0488fa0cb2",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A Bachelor’s Degree or Advanced Diploma in relevant fields. They need at least 5 years of managerial experience. A valid driver’s licence is required."
+  "not supported by the advert: A Grade 12 Certificate.",
+  "not supported by the advert: A Bachelor’s Degree or Advanced Diploma in Business Administration/Public Management/Public Administration/Project Management/Bachelor of Arts in Sociology/Anthropology/Community Development Studies (NQF level 7) or related equivalent qualification.",
+  "not supported by the advert: A Nyukela certificate (Pre-entry Certificate to the SMS).",
+  "not supported by the advert: At least 5 years of experience at middle/senior managerial level.",
+  "not supported by the advert: Experience in the implementation and management of projects.",
+  "not supported by the advert: A valid driver’s licence.",
+  "not supported by the advert: A thorough understanding of project management.",
+  "not supported by the advert: Understanding of corporate governance principles.",
+  "not supported by the advert: Ability to implement performance management and monitoring systems.",
+  "not supported by the advert: Knowledge of government systems.",
+  "not supported by the advert: Ability to think conceptually when analysing data and designing concepts to modify corporate policies, procedures and processes.",
+  "not supported by the advert: Project management."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Land Reform and Rural Development is looking for a District Director based in Western Cape. The role involves managing land reform and rural development projects in Cape Town and Clanwilliam.",
-  "read_first": "Applicants must have a Bachelor’s Degree or Advanced Diploma in relevant fields. They need at least 5 years of managerial experience. A valid driver’s licence is required.",
+  "intro": "The Department of Land Reform and Rural Development is looking for a District Director based in Western Cape. The role involves managing land reform and rural development projects in the area.",
+  "read_first": "Applicants must have a Grade 12 Certificate and a Bachelor’s Degree or Advanced Diploma in Business Administration/Public Management/Public Administration/Project Management/Bachelor of Arts in Sociology/Anthropology/Community Development Studies (NQF level 7) or related equivalent qualification. They must also have a Nyukela certificate (Pre-entry Certificate to the SMS). They must have at least 5 years of experience at middle/senior managerial level and experience in the implementation and management of projects.",
   "duties": [
-   "Provide capacity building services.",
-   "Support the National Rural Youth Service Corps.",
+   "Provide capacity building and NARYSEC services.",
+   "Provide NARYSEC support services.",
    "Facilitate community development.",
-   "Coordinate NARYSEC projects.",
+   "Facilitate NARYSEC project implementation.",
+   "Facilitate youth programmes and skills development.",
    "Reduce household poverty.",
    "Provide strategic land acquisition services.",
-   "Procure service providers.",
-   "Coordinate land acquisition projects.",
-   "Facilitate poverty reduction and cooperatives.",
-   "Promote rural businesses."
+   "Implement land acquisition projects.",
+   "Procure service providers for project proposals.",
+   "Coordinate land acquisition implementation."
   ],
   "requirements": [
+   "A Grade 12 Certificate.",
    "A Bachelor’s Degree or Advanced Diploma in Business Administration/Public Management/Public Administration/Project Management/Bachelor of Arts in Sociology/Anthropology/Community Development Studies (NQF level 7) or related equivalent qualification.",
-   "A Nyukela certificate (Pre-entry Certificate to the SMS) submitted prior to appointment.",
+   "A Nyukela certificate (Pre-entry Certificate to the SMS).",
    "At least 5 years of experience at middle/senior managerial level.",
    "Experience in the implementation and management of projects.",
    "A valid driver’s licence.",
@@ -36,18 +48,19 @@
    "Understanding of corporate governance principles.",
    "Ability to implement performance management and monitoring systems.",
    "Knowledge of government systems.",
-   "Ability to think conceptually when analysing data designing concepts to modify corporate policies, procedures and processes.",
-   "Project management.",
-   "Coaching and mentoring (though leadership)."
+   "Ability to think conceptually when analysing data and designing concepts to modify corporate policies, procedures and processes.",
+   "Project management."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Land Reform and Rural Development is responsible for land reform and rural development projects in the Western Cape.",
+  "about_employer": "The Department of Land Reform and Rural Development is responsible for managing land reform and rural development initiatives in South Africa.",
   "mistakes": [
-   "Not including the Nyukela certificate in the application. Include the certificate with your application. Not quoting the reference number. Make sure to include the reference number 3/1/1/1/2026/424 in your application."
+   "Not including the Nyukela certificate (Pre-entry Certificate to the SMS) in the application. Include the certificate with your application.",
+   "Not quoting the reference number 3/1/1/1/2026/424. Make sure to include the reference number in your application.",
+   "Not using the new Z83 form. Use the new Z83 form when submitting your application."
   ]
  },
- "rules": 2
+ "rules": 3
 }

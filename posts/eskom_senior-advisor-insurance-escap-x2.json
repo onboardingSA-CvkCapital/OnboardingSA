@@ -1,13 +1,39 @@
 {
  "id": "eskom_senior-advisor-insurance-escap-x2",
- "hash": "a534e8de425b0331",
+ "hash": "3acb8d479f5a1fb6",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "CV is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "Eskom is hiring two Senior Advisors Insurance (ESCAP) in Sunninghill, Gauteng. The role involves managing insurance claims and providing advice on policy terms and conditions.",
+  "read_first": "Applicants must have a B Degree/B Tech in Commerce/Sciences/Law/Business at NQF7 with 360 credits or be a Fellow of the Insurance Institute of South Africa. They need 4 years of short term insurance experience.",
+  "duties": [
+   "Administer insurance claims.",
+   "Provide technical insurance advice.",
+   "Manage stakeholder relationships.",
+   "Interpret insurance policies.",
+   "Oversee claims management.",
+   "Report on claims statistics.",
+   "Ensure compliance with regulations.",
+   "Communicate with internal and external stakeholders.",
+   "Conduct research on insurance matters.",
+   "Maintain accurate records of claims."
+  ],
+  "requirements": [
+   "Qualification(s): B Degree/B Tech in Commerce/Sciences/Law/Business at NQF7 with 360 credits.",
+   "OR Fellow of the Insurance Institute of South Africa.",
+   "Related Experience: 4 years - Short term insurance experience."
+  ],
+  "documents": [],
+  "about_employer": "Eskom is a state-owned utility company responsible for electricity generation, transmission, and distribution in South Africa.",
+  "mistakes": [
+   "Not including the NQF7 qualification level. Mention the NQF7 level in your application. Not providing the required 4 years of short term insurance experience. Include this in your application."
+  ]
+ },
+ "draft": null,
+ "rules": 3
 }

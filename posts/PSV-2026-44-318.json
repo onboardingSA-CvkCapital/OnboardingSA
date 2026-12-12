@@ -2,18 +2,18 @@
  "id": "PSV-2026-44-318",
  "hash": "f8d66d6c3f33a12f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "the number 65 is not in the advert"
+  "not supported by the advert: You must live in the Eastern Cape."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring a Mpp School Sport Coordinator. The post is based in Chris Hani District (Komani) and JOE Gqabi District (Maletswai). The role involves organizing sport and recreation events and supporting school sport programmes.",
-  "read_first": "Applicants must have a National Senior Certificate. A valid driver’s licence is required. You must live in the Eastern Cape. You must be between 18 and 65 years old.",
+  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring a Mpp School Sport Coordinator. The post is based in Chris Hani District and JOE Gqabi District. The role involves organizing sport and recreation events and supporting school sport programmes.",
+  "read_first": "Applicants must have a National Senior Certificate. A valid driver’s licence is required. You must live in the Eastern Cape. The closing date is 21 December 2026.",
   "duties": [
    "Organize sport and recreation events",
    "Receive information on sport and recreation for disadvantaged communities",
@@ -22,19 +22,23 @@
    "Promote active participation in federations, clubs and communities",
    "Collect inputs from IDRP priority nodes, rural and high crime areas",
    "Compile databases for MPP recreation programmes",
-   "Help with Conditional Grant compliance matters",
+   "Execute Conditional Grant compliance matters",
    "Receive district monthly reports",
-   "Check evidence validity"
+   "Check validity of submitted evidence"
   ],
   "requirements": [
    "National Senior Certificate",
-   "Valid driver’s licence",
-   "Basic knowledge of programme coordination, event organisation, report writing, data management and administrative procedures relating to government-funded sport programmes",
-   "Good interpersonal, organisational and communication skills",
-   "Ability to engage effectively with school principals, educators, sport coordinators, coaches, learners and community sport structures",
+   "A valid driver’s licence",
    "Good presentation, verbal and writing skills",
    "Willingness to work under pressure",
-   "Computer skills"
+   "Computer skills",
+   "Basic knowledge of programme coordination, event organisation, report writing, data management and administrative procedures relating to government-funded sport programmes",
+   "Good interpersonal, organisational and communication skills",
+   "Ability to engage with school principals, educators, sport coordinators, coaches, learners and community sport structures",
+   "Ability to work independently",
+   "Ability to meet programme deadlines",
+   "Ability to coordinate multiple activities",
+   "Ability to provide administrative and logistical support during school sport events and competitions"
   ],
   "documents": [
    "Z83 form",
@@ -42,10 +46,10 @@
   ],
   "about_employer": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is responsible for sport, recreation, arts and culture in the Eastern Cape province.",
   "mistakes": [
-   "Including an added advantage qualification. Only state what is required.",
-   "Including an added advantage about exposure in sport and recreation. Only state what is required.",
-   "Including an added advantage about understanding the MPP Conditional Grant framework. Only state what is required."
+   "Not using the Z83 form. Use the new Z83 form and attach it with your CV.",
+   "Sending applications after the closing date. Applications received after 21 December 2026 will not be considered.",
+   "Sending applications via fax, email or post. Faxed, eMailed or posted applications will not be accepted."
   ]
  },
- "rules": 2
+ "rules": 3
 }

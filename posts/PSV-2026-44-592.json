@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 85 is not in the advert",
-  "Z85 is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (Limpopo) is hiring Operational Manager (PHC) (Pn-B3) posts. These are permanent roles at clinics across the Capricorn and Vhembe districts. The job involves managing nursing care and clinic operations.",
   "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus a Basic R425 qualification. They must have at least 9 years of nursing experience after registration with the SANC. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
@@ -44,5 +40,7 @@
   "mistakes": [
    "Not using the Z83 form. Use the Z85 form as specified. Not attaching a detailed CV. Include a detailed CV with your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 3
 }

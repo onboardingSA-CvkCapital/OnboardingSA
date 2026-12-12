@@ -2,11 +2,53 @@
  "id": "PSV-2026-44-776",
  "hash": "72f25abbb400b385",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "not supported by the advert: Knowledge: Problem Solving and Analysis.",
+  "not supported by the advert: Client Orientation and Customer Focus.",
+  "not supported by the advert: Communication Time Management.",
+  "not supported by the advert: Skills: Analysis Defensive Reading, writing and arithmetic.",
+  "not supported by the advert: Personal Attributes: Observant Participants knowledge."
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Deputy Director: Sport and Recreation in Capricorn District. The role involves coordinating sport and recreation programs across different areas.",
+  "read_first": "Applicants must have a Diploma or Bachelor’s Degree in Sport Management or related field. They must have at least three to five years of experience in Sport and Recreation, with three years at Assistant Director level. A valid driver’s license is required.",
+  "duties": [
+   "Coordinate school sport programs.",
+   "Organise sporting events.",
+   "Organise school events.",
+   "Coordinate registration of schools for leagues.",
+   "Support school sport structure.",
+   "Coordinate recreation programs.",
+   "Organise recreation events.",
+   "Coordinate recreation council activities.",
+   "Co-ordinate elderly recreation activities.",
+   "Institute recreation council in Municipalities."
+  ],
+  "requirements": [
+   "NQF level 4/Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education.",
+   "Diploma /Bachelor’s Degree NQF level 06/07 in Sport Management/Sport Administration or equivalent qualification related to the field as recognised by SAQA.",
+   "A valid driver’s license (except for persons with disabilities).",
+   "At least three (3) - 5 years of experience in Sport and Recreation, of which 3 years must be at an Assistant Director level (Junior Management).",
+   "Knowledge: Problem Solving and Analysis.",
+   "Client Orientation and Customer Focus.",
+   "Communication Time Management.",
+   "Skills: Analysis Defensive Reading, writing and arithmetic.",
+   "Personal Attributes: Observant Participants knowledge."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is an equal opportunity, affirmative action employer with clear employment equity targets.",
+  "mistakes": [
+   "Mentioning the salary. Do not include salary details. Using the wrong reference number. Use DSAC 2026/05. Not using the Z83 form. Attach the Z83 form."
+  ]
+ },
+ "rules": 3
 }

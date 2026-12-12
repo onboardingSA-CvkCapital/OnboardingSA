@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is looking for an Operational Manager (Speciality) -Primary Health Care. The post is based in Mfundo Arnold Lushaba CHC and is permanent.",
   "read_first": "Applicants must have a National Senior Certificate / Matric or equivalent. They must have a Basic R425 qualification, which is a Diploma/ Degree in Nursing or equivalent. They must be registered with South African Nursing Council (SANC) for 2026. They must have a minimum of 9 years of experience in nursing after registration. They must have 1 Year post basic qualification in Clinical Nursing Science, Health Assessment, Treatment and Care (PHC).",
   "duties": [
@@ -49,5 +46,6 @@
    "Including a Certificate of Service from previous employers. The advert does not mention this requirement. Including verification of employment from current employer. The advert does not mention this requirement. Including an evaluation certificate from SAQA for foreign qualifications. The advert does not mention this requirement. Mentioning that only shortlisted candidates will need to submit certified copies. The advert does not mention this requirement."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

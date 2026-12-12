@@ -2,46 +2,42 @@
  "id": "PSV-2026-44-439",
  "hash": "c6df7af90696870d",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Mentioning HIV/AIDS services. Do not mention HIV/AIDS services.",
-  "not supported by the advert: Mentioning health productivity management services. Do not mention health productivity management services.",
-  "not supported by the advert: Mentioning environment and special program services. Do not mention environment and special program services.",
-  "not supported by the advert: Mentioning safety and health services. Do not mention safety and health services.",
-  "not supported by the advert: Mentioning report writing. Do not mention report writing.",
-  "not supported by the advert: Mentioning communication skills. Do not mention communication skills."
+  "not supported by the advert: Grade 12."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an Administrative Officer: Hrd and Transformation Services. The post is based in Sekhukhune District, Limpopo, and involves administrative support for HRD and Transformation Services.",
-  "read_first": "Applicants must have a Grade 12 certificate and at least 03 years’ experience in HRD or Transformation Services. They must use the new Z83 form and attach a detailed CV.",
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an Administrative Officer: Hrd and Transformation Services in Sekhukhune District. The role involves providing various administrative and support services.",
+  "read_first": "Applicants must have a NQF level 6 qualification in Human Resource Management, Human Resource Development, Management of Training, Public Management/Administration or equivalent. They must have at least 03 years’ experience in HRD or Transformation Services or PMDS.",
   "duties": [
-   "Provide HRD services.",
-   "Provide Transformation Services.",
+   "Provide safety, health, environment and special program services.",
+   "Provide HIV/AIDS, HAST and health productivity management services.",
    "Provide service delivery improvement services.",
    "Provide Performance Management and Development System Services.",
    "Provide Human Resource Training and Development Services."
   ],
   "requirements": [
    "Grade 12.",
-   "NQF level 6 qualifications in Human Resource Management/Human Resource Development, Management of Training, Public Management/Administration or equivalent tertiary qualification as recognised by SAQA.",
+   "NQF level 6 qualification in Human Resource Management/Human Resource Development, Management of Training, Public Management/Administration or equivalent tertiary qualification as recognised by SAQA.",
    "At least 03 years’ experience in HRD or Transformation Services or PMDS.",
    "Knowledge of Public Service Regulations.",
    "Knowledge of Public Service Act.",
-   "Use the new Z83 form.",
-   "Attach a detailed CV."
+   "Skills and Competencies: Report writing.",
+   "Skills and Competencies: Communication skills."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Sekhukhune District and provides administrative support for HRD and Transformation Services.",
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Sekhukhune District.",
   "mistakes": [
-   "Mentioning HIV/AIDS services. Do not mention HIV/AIDS services. Mentioning health productivity management services. Do not mention health productivity management services. Mentioning environment and special program services. Do not mention environment and special program services. Mentioning safety and health services. Do not mention safety and health services. Mentioning report writing. Do not mention report writing. Mentioning communication skills. Do not mention communication skills."
+   "Not including Grade 12. Add Grade 12 to your application. Not including Knowledge of Public Service Regulations. Add this to your application. Not including Knowledge of Public Service Act. Add this to your application. Not including Skills and Competencies: Report writing. Add this to your application. Not including Skills and Competencies: Communication skills. Add this to your application."
   ]
- }
+ },
+ "rules": 3
 }

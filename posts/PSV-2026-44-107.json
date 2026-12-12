@@ -2,64 +2,50 @@
  "id": "PSV-2026-44-107",
  "hash": "00cd64dbc96a0526",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Willingness to travel and work extended hours.",
-  "not supported by the advert: Service delivery.",
-  "not supported by the advert: Client and customer orientation.",
-  "not supported by the advert: Honesty and integrity.",
-  "not supported by the advert: Client and customer relations.",
-  "not supported by the advert: Conflict Resolution.",
-  "not supported by the advert: Problem solving and analysis.",
-  "not supported by the advert: Report Writing.",
-  "not supported by the advert: Colour vision and hearing.",
-  "not supported by the advert: Basic Ability to understand and follow camera scripts.",
-  "not supported by the advert: Physical strength to carry heavy equipment and stamina."
+  "not supported by the advert: Drafting of 212 statements and court representation"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Home Affairs is hiring a Senior Fingerprint Expert: Investigation and Records in Tshwane. The role involves managing fingerprint verification and related administrative tasks.",
-  "read_first": "Applicants must have an undergraduate qualification in Public Management, Administration, or Operations Management at NQF level 6. They must have 2 years’ experience in Civic Services or Customer Service. They must be willing to travel and work extended hours.",
+  "intro": "The Department of Home Affairs is hiring a Senior Fingerprint Expert: Investigation and Records in Tshwane. The role involves managing fingerprint verification and investigation processes.",
+  "read_first": "You must have an undergraduate qualification in Public Management, Administration, or Operations Management at NQF level 6. You need 2 years’ experience in Civic Services or Customer Service. You must be willing to travel and work extended hours.",
   "duties": [
-   "Supervise fingerprint verification processes.",
-   "Ensure correct procedures are followed.",
-   "Prepare files received from front office.",
-   "Investigate and record applications.",
-   "Capture quality data.",
-   "Resolve employee issues.",
-   "Monitor performance against SLA targets.",
-   "Prevent corruption and losses.",
-   "Liaise with stakeholders.",
-   "Manage records."
+   "Supervise fingerprint verification and investigation processes",
+   "Ensure correct procedures are followed for investigation and records",
+   "Prepare files received from front office",
+   "Investigate and record applications according to requirements",
+   "Capture quality data for applications",
+   "Resolve technical issues and escalate complex matters",
+   "Monitor performance between front office and unit",
+   "Implement measures to prevent corruption",
+   "Liaise with stakeholders for service delivery",
+   "Manage filing and disposal of undelivered documents"
   ],
   "requirements": [
-   "Undergraduate qualification in Public Management, Administration, Public Management, Operations Management at NQF level 6 as recognised by SAQA. 2 years’ experience in Civic Services/Customer Service and basic Investigation and Records environment.",
-   "Willingness to travel and work extended hours.",
-   "Service delivery.",
-   "Client and customer orientation.",
-   "Honesty and integrity.",
-   "Client and customer relations.",
-   "Conflict Resolution.",
-   "Problem solving and analysis.",
-   "Report Writing.",
-   "Colour vision and hearing.",
-   "Basic Ability to understand and follow camera scripts.",
-   "Physical strength to carry heavy equipment and stamina."
+   "Undergraduate qualification in Public Management, Administration, Public Management, Operations Management at NQF level 6 as recognised by SAQA",
+   "2 years’ experience in Civic Services/Customer Service and basic Investigation and Records environment",
+   "Drafting of 212 statements and court representation",
+   "Basic Knowledge of Public Service Regulations",
+   "Knowledge of Departmental Legislation and Prescripts (Civic Services)",
+   "Knowledge and understanding of the verification process",
+   "Basic knowledge of the Human Resource Regulatory Framework",
+   "Willingness to travel and work extended hours"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
   "about_employer": "The Department of Home Affairs is responsible for managing identity documents and related services in South Africa.",
   "mistakes": [
-   "Mentioning drafting of 212 statements and court representation. This is not required. Do not include it.",
-   "Mentioning basic knowledge of Public Service Regulations. This is not required. Do not include it.",
-   "Mentioning knowledge of Departmental Legislation and Prescripts (Civic Services). This is not required. Do not include it."
+   "Mentioning Service delivery. The advert does not mention this. Do not include it.",
+   "Mentioning Client and customer orientation. The advert does not mention this. Do not include it.",
+   "Mentioning Honesty and integrity. The advert does not mention this. Do not include it."
   ]
  },
- "rules": 2
+ "rules": 3
 }

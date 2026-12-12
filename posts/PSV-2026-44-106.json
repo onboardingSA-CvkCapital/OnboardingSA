@@ -2,41 +2,49 @@
  "id": "PSV-2026-44-106",
  "hash": "c466a2902e6f23d0",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Support branches with plan formulation and review plans for compliance and relevance."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Home Affairs is hiring a Deputy Director: Planning Support in Tshwane. This is a permanent position in the Strategic Planning department.",
-  "read_first": "You must have an undergraduate degree at NQF level 6 in Strategic Management, Public Management, Public Administration, Business or Commerce Management, or Social Sciences. You need 3 years of experience in Junior Management or Assistant Director level in Strategic Planning.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Home Affairs is hiring a Deputy Director: Planning Support in Tshwane. This is a permanent position based in the Head Office.",
+  "read_first": "You must have an undergraduate degree in Strategic Management, Public Management, Public Administration, Business or Commerce Management, or Social Sciences at NQF level 6. You need 3 years of experience in Junior Management or Assistant Director level. A valid drivers’ license is an added advantage.",
   "duties": [
-   "Provide expert advice on strategic planning."
+   "Provide guidance to branches on plan formulation",
+   "Review branch plans for compliance and relevance",
+   "Identify areas needing support for plan development",
+   "Create guideline documents for planning processes",
+   "Manage stakeholders to gain support for planning",
+   "Ensure alignment between strategic planning and financial management",
+   "Check that plans match departmental commitments and resource allocations",
+   "Provide budgeting advice during plan development",
+   "Analyse financial data for target setting and plan quality",
+   "Facilitate discussions on target affordability with stakeholders"
   ],
-  "Support branches with plan formulation and review plans for compliance and relevance.": "",
   "requirements": [
-   "Undergraduate degree in Strategic Management, Public Management, Public Administration, Business or Commerce Management/Management-related field or Social Sciences at NQF level 6 as recognized by SAQA."
+   "Undergraduate qualification in Strategic Management, Public Management, Public Administration, Business or Commerce Management/Management-related field or Social Sciences within these specified fields at NQF level 6 as recognized by SAQA",
+   "Post graduate degree is an added advantage",
+   "3 Years’ experience in Junior Management/Assistant Director level in a Strategic Planning environment is required",
+   "Knowledge and understanding of all departmental legislations and prescripts",
+   "Knowledge and understanding of Public Service Prescripts and Legislations",
+   "Knowledge and understanding of the Constitution of the Republic of South Africa",
+   "Knowledge of the Public Finance Management Act",
+   "Valid drivers’ license is an added advantage",
+   "Willingness to travel and work extended hours"
   ],
-  "Post graduate degree is an added advantage.": "",
-  "3 Years’ experience in Junior Management/Assistant Director level in a Strategic Planning environment is required.": "",
-  "Knowledge and understanding of all departmental legislations and prescripts.": "",
-  "Knowledge and understanding of Public Service Prescripts and Legislations.": "",
-  "Knowledge and understanding of the Constitution of the Republic of South Africa.": "",
-  "Knowledge of the Public Finance Management Act.": "",
-  "Valid drivers’ license is an added advantage.": "",
-  "Willingness to travel and work extended hours.": "",
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Home Affairs is based in Tshwane and is looking for a Deputy Director: Planning Support for a permanent position.",
+  "about_employer": "The Department of Home Affairs is responsible for managing national identity, immigration, and related services in South Africa.",
   "mistakes": [
-   "Mentioning a valid drivers’ license as an advantage instead of a requirement. The advert does not say it is required, so do not claim it is needed."
+   "Mentioning skills like strategic capability and leadership. The advert does not say these are required. Only state skills that are required.",
+   "Including competencies like client orientation and customer focus. The advert does not say these are required. Only state skills that are required.",
+   "Listing financial management, interpretation and analytical skills as required. The advert does not say these are required. Only state skills that are required."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

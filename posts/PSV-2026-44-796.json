@@ -2,7 +2,7 @@
  "id": "PSV-2026-44-796",
  "hash": "42d6ffb009e13eb8",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
@@ -11,5 +11,43 @@
   "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
- "draft": null
+ "draft": {
+  "intro": "The Department of Sport, Arts and Culture in Limpopo is hiring librarians. The job involves managing library operations and providing information services to the community.",
+  "read_first": "Applicants must have a Grade 12 certificate or equivalent. They need at least 2 years of library experience. A valid driver's license is required unless the applicant has a disability.",
+  "duties": [
+   "Promote library services.",
+   "Classify and catalogue materials.",
+   "Provide reference and information services.",
+   "Develop a new library.",
+   "Offer professional library services.",
+   "Identify maintenance needs.",
+   "Manage daily library operations.",
+   "Market library services.",
+   "Facilitate book clubs.",
+   "Perform administrative tasks."
+  ],
+  "requirements": [
+   "NQF level 4/Grade 12 certificate or equivalent.",
+   "Undergraduate qualification in Library & information Studies/Science or related field at NQF level 06/07.",
+   "At least 2 years experience in library environment.",
+   "Valid driver's license (except for persons with disabilities).",
+   "Knowledge of Batho Pele principles, Public Service Regulations, policies, and procedures.",
+   "Administration procedures including norms and standards.",
+   "Basic numeracy.",
+   "Organizing and planning.",
+   "Computer literacy.",
+   "Basic interpersonal relations.",
+   "Problem solving.",
+   "Maintaining discipline."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Sport, Arts and Culture in Limpopo is an equal opportunity employer with employment equity targets.",
+  "mistakes": [
+   "Not using the new Z83 form. Include the Z83 form with your application. Applying without a detailed CV. Attach a detailed CV with your application."
+  ]
+ },
+ "rules": 3
 }

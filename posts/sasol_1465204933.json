@@ -2,35 +2,27 @@
  "id": "sasol_1465204933",
  "hash": "6743de33b3f73310",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "the number 21 is not in the advert",
   "the number 5 is not in the advert",
-  "the number 55 is not in the advert",
-  "the number 5, 21 is not in the advert",
-  "the number 83 is not in the advert",
-  "Z83 is not in the advert",
-  "SAICE is not in the advert",
-  "ECSA is not in the advert",
-  "CV is not in the advert",
-  "SAIMM is not in the advert"
+  "ECSA is not in the advert"
  ],
  "post": null,
  "draft": {
-  "intro": "Sasol is looking for a Section Engineer in Secunda, Mpumalanga. The role involves validating excavation design methods and supporting mine design to ensure coal mine stability.",
+  "intro": "Sasol is looking for a Section Engineer in Secunda, Mpumalanga. The role involves ensuring the stability of coal mines and supporting mine design in line with health and safety regulations.",
   "read_first": "Applicants must have a degree in engineering. They must have at least 5 years of relevant experience. A valid driver's licence is required.",
   "duties": [
-   "Provide expert advice on safety, cost and production balance.",
+   "Provide expert advice on safety, cost and production.",
    "Ensure no failures of excavations.",
    "Create systems that embed safe practices.",
-   "Train specialists and operating personnel on rock mass risks.",
+   "Train specialists and operating personnel.",
    "Simplify complex concepts into practical training material.",
    "Ensure long term stability of critical structures.",
-   "Identify and introduce best practices for mine design.",
+   "Identify and introduce best practices.",
    "Remain competitive compared to competitors.",
    "Establish long term solutions.",
    "Manage the annual Rock Engineering budget."
@@ -39,16 +31,26 @@
    "A degree in engineering.",
    "At least 5 years of relevant experience.",
    "Valid driver's licence.",
-   "Must be based in Secunda.",
-   "Must be between 21 and 55 years old.",
-   "Must have a valid driver's licence.",
-   "Must have a valid driver's licence."
+   "Registration with the Engineering Council of South Africa (ECSA).",
+   "Knowledge of mine health and safety act.",
+   "Experience in excavation design.",
+   "Experience in mine stability.",
+   "Experience in rock engineering.",
+   "Experience in pillar design.",
+   "Experience in mining methods.",
+   "Experience in support design.",
+   "Experience in monitoring methods."
   ],
-  "documents": [],
-  "about_employer": "Sasol is a company involved in coal mining and related activities.",
+  "documents": [
+   "CV",
+   "certified copies",
+   "Z83 form",
+   "licence"
+  ],
+  "about_employer": "Sasol is a leading company in the coal mining industry. The employer is focused on mine design and safety compliance.",
   "mistakes": [
-   "Mentioning SAICE, ECSA, SAIMM or Z83. Do not include these as they are not in the advert. Mentioning CV. Do not include as it is not in the advert. Mentioning the number 5, 21 or 83. Do not include as they are not in the advert."
+   "Mentioning the number 5 without confirming it is in the advert. Check the advert for exact numbers. Sending a CV without the ECSA registration number. Add your number at the top of your CV."
   ]
  },
- "rules": 2
+ "rules": 3
 }

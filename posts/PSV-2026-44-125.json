@@ -2,27 +2,27 @@
  "id": "PSV-2026-44-125",
  "hash": "073c216de763d731",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
   "not supported by the advert: Honours Degree is an added advantage.",
-  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
+  "not supported by the advert: Applications must be submitted via the DMPR E-Recruitment System or by post.",
+  "not supported by the advert: Driver’s license is required."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Mineral and Petroleum Resources is hiring a Chief Director: Human Resources. The post is based in Pretoria, Gauteng. The role involves providing strategic direction to advance the department’s missions and objectives.",
-  "read_first": "Applicants must have a Bachelor’s Degree in HRM, Industrial Organisational Psychology, Public Management, Public Administration, Labour Relations, Human Resource Development, Operations Management, or Business Administration at NQF 7 level. Minimum 5 years’ experience at Senior Managerial level in Human Capital is required.",
+  "intro": "The Department of Mineral and Petroleum Resources is hiring a Chief Director: Human Resources. The post is based in Pretoria and involves providing strategic leadership in HR administration and labour relations.",
+  "read_first": "Applicants must have a Bachelor’s Degree in HRM or related field at NQF 7. They must have at least 5 years’ experience at Senior Managerial level in Human Capital. A driver’s license is required. Applications must be submitted via the DMPR E-Recruitment System or by post.",
   "duties": [
-   "Provide strategic direction to advance the DMPR’s missions and objectives.",
-   "Ensure strategic leadership in HR administration.",
-   "Ensure strategic direction in organisational development and change management.",
-   "Ensure strategic leadership in labour relations.",
-   "Oversee HRD strategies and programmes.",
+   "Provide strategic direction for the DMPR’s missions and objectives.",
+   "Ensure HR practices and policies are compliant with organisational goals.",
+   "Provide leadership in labour relations to ensure legal compliance.",
    "Oversee HR planning and policy development.",
-   "Institutionalise PMDS by cascading strategic plans.",
+   "Coordinate HR information and intelligence.",
+   "Promote the HR function in the Department.",
    "Manage the Chief Directorate."
   ],
   "requirements": [
@@ -30,14 +30,14 @@
    "Honours Degree is an added advantage.",
    "Driver’s license.",
    "Minimum 5 years’ experience at Senior Managerial level in Human Capital.",
-   "Knowledge of Public Service Act, Public Service Regulations, Basic Condition of Employment Act, Labour Relations Act, Skills Development Act, HRD Strategic Framework, Employment Equity, recruitment and selection.",
+   "Knowledge of Public Service Act, Public Service Regulations, Basic Condition of Employment Act, Labour Relations Act, Skills Development Act and HRD Strategic Framework, Employment Equity, recruitment and selection.",
    "Knowledge of Human Resource Development.",
    "Knowledge of DMPR policies.",
-   "Knowledge of functions.",
-   "Knowledge of projects.",
-   "Knowledge of policy development and strategic planning.",
-   "Knowledge of financial management.",
-   "Knowledge of project management."
+   "Knowledge of Functions.",
+   "Knowledge of Projects. policy development strategic planning.",
+   "Knowledge of Financial management.",
+   "Knowledge of project management and National Economic and development strategic.",
+   "Communication skills (Verbal and written)."
   ],
   "documents": [
    "Z83 form",
@@ -45,8 +45,8 @@
   ],
   "about_employer": "The Department of Mineral and Petroleum Resources is a government department based in Pretoria, Gauteng.",
   "mistakes": [
-   "Mentioning Honours Degree as a requirement instead of stating it is an added advantage. Not using the new Z83 form or attaching a detailed CV."
+   "Mentioning duties not in the advert, such as ensuring effective HR practices and policy compliance. Add only what is stated. Mentioning knowledge of Functions and Projects. policy development strategic planning. Only include what is listed. Mentioning knowledge of Financial management and project management. Only include what is listed."
   ]
  },
- "rules": 2
+ "rules": 3
 }

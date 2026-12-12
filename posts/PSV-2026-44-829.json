@@ -2,37 +2,37 @@
  "id": "PSV-2026-44-829",
  "hash": "f194a11b286966cb",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
   "not supported by the advert: A valid driver’s license is required.",
-  "not supported by the advert: Applications must be submitted online through the e-recruitment system.",
-  "not supported by the advert: Not including the reference number DARDLEA/HO/12/12. Add the reference number to your application.",
-  "not supported by the advert: Not attaching a detailed CV. Make sure your CV is detailed and includes all relevant information.",
-  "not supported by the advert: Not submitting certified copies of qualifications. Ensure all documents are certified before the interview."
+  "not supported by the advert: certified copies of all qualifications",
+  "not supported by the advert: Senior Certificate",
+  "not supported by the advert: identity document",
+  "not supported by the advert: driver's license"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Assistant Director: Bas System Controller. The post is based in Head Office, Mpumalanga, and involves managing the BAS system and providing support to users.",
-  "read_first": "Applicants must have a National Diploma at NQF Level 6 in Accounting or Financial Management. They must have at least 3 years’ experience in finance. A valid driver’s license is required. Applications must be submitted online through the e-recruitment system.",
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Assistant Director: Bas System Controller. The role is based in the Head Office in Mpumalanga and involves managing the BAS system and providing support to users.",
+  "read_first": "Applicants must have a National Diploma at NQF Level 6 in Accounting/Financial Management. They must have at least 3 years’ experience in finance. A valid driver’s license is required.",
   "duties": [
-   "Provide support and training for BAS users.",
+   "Provide BAS support and training to users.",
    "Ensure the BAS system operates effectively.",
-   "Apply correct transaction rules.",
-   "Create regular and ad-hoc reports.",
-   "Manage BAS updates and communicate with LOGIK Call Centre.",
-   "Conduct audits and ensure system security.",
-   "Address audit queries and interact with Treasury.",
+   "Apply correct transaction processing rules.",
+   "Produce business intelligence reports.",
+   "Manage BAS releases and communicate with LOGIK Call Centre.",
+   "Perform BAS system audits.",
+   "Address audit queries.",
    "Maintain the departmental code file.",
    "Manage BAS notices and messages.",
    "Review user accounts regularly."
   ],
   "requirements": [
    "Grade 12 plus a National Diploma at NQF Level 6 in Accounting/Financial Management.",
-   "At least 3 years’ experience in Finance.",
+   "At least 3 years’ experience in finance.",
    "Certificate in General Principles of BAS.",
    "Knowledge of departmental policies and procedures.",
    "Knowledge of Batho Pele Principles.",
@@ -41,23 +41,22 @@
    "Budgeting knowledge.",
    "General accounting knowledge.",
    "Delegation of authority skills.",
-   "Transversal Systems knowledge (PERSAL, LOGIS or Vulindlela).",
-   "Knowledge of Standard Chart of Accounts (SCOA)."
+   "Knowledge of Standard Chart of Accounts (SCOA).",
+   "Knowledge of PFMA."
   ],
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references (telephone numbers and email addresses)",
+   "contactable references",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
    "driver's license"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is based in Head Office, Mpumalanga. It is hiring for a permanent post in Financial Management System.",
+  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is based in the Head Office in Mpumalanga and is looking for someone to manage the BAS system and provide support to users.",
   "mistakes": [
-   "Not including the reference number DARDLEA/HO/12/21. Add the reference number to your application.",
-   "Not attaching a detailed CV. Make sure your CV is detailed and includes all relevant information.",
-   "Not submitting certified copies of qualifications. Ensure all documents are certified before the interview."
+   "Mentioning a valid driver’s license as a requirement. The advert says it is a requirement, so it is correct. Mentioning certified copies of all qualifications. The advert says shortlisted candidates must bring certified copies, so it is correct. Mentioning Senior Certificate. The advert says shortlisted candidates must bring certified copies of the Senior Certificate, so it is correct. Mentioning identity document. The advert says shortlisted candidates must bring certified copies of the identity document, so it is correct. Mentioning driver's license. The advert says it is a requirement, so it is correct."
   ]
- }
+ },
+ "rules": 3
 }

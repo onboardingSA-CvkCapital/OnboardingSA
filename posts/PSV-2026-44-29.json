@@ -2,49 +2,43 @@
  "id": "PSV-2026-44-29",
  "hash": "8fc521d565ecf1e9",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Senior certificate with accounting will be an added advantage"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Cooperative Governance is hiring an Accounting Clerk: Financial Management in Pretoria. The role involves handling financial transactions and supporting financial management tasks.",
-  "read_first": "Applicants must have a Senior Certificate or equivalent qualification. No experience is required. You must use the new Z83 form and attach a detailed CV.",
+  "read_first": "Applicants must have a Senior Certificate or equivalent. No experience is required. You must be able to use Microsoft Office packages.",
   "duties": [
-   "Compiling travel agency and virtual credit card invoices for payments",
-   "Capturing travel agency payments on BAS",
-   "Compiling and processing normal BAS sundry payment transactions",
-   "Compiling and capturing journals on BAS",
-   "Capturing municipal grants transfer payments on BAS using the payment schedule",
-   "Reconciling creditors’ payments"
+   "Compile travel agency and virtual credit card invoices for payments",
+   "Capture travel agency payments on BAS",
+   "Compile and process normal BAS sundry payment transactions",
+   "Compile and capture journals on BAS",
+   "Capture municipal grants transfer payments on BAS using the payment schedule",
+   "Reconcile creditors’ payments"
   ],
   "requirements": [
    "Senior Certificate or equivalent qualification",
    "Proficient in Microsoft Office packages (MS Word, MS PowerPoint, MS Teams, MS Excel land Outlook etc.)",
-   "Senior certificate with accounting will be an added advantage",
    "Basic Accounting System (BAS)",
-   "Quality of Work",
-   "Initiative",
-   "Interpersonal Relations",
-   "Planning and Execution",
-   "Reliability",
-   "Communication",
-   "Teamwork",
-   "Public sector financial budgeting arrangements and processes"
+   "Public sector financial budgeting arrangements and processes",
+   "Principles of public finance, cost accounting, fiscal policy and public administration",
+   "Public sector accounting practices and procedures",
+   "Financial analysis to support service delivery requirement",
+   "Transversal systems of Government (Basic Accounting Services)"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
   "about_employer": "The Department of Cooperative Governance is based in Pretoria and offers a permanent position.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Attach a detailed CV as requested."
+   "Mentioning Basic Accounting System (BAS) as a requirement when the advert does not specify it as a requirement. The advert says it is part of the requirements but does not state it is required. Do not assume it is required.",
+   "Not including the reference number DCOG-AC1 in the email. Always include the reference number when applying."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

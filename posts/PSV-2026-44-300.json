@@ -2,28 +2,28 @@
  "id": "PSV-2026-44-300",
  "hash": "bbb97b18eb414365",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Registration with ECSA as a Candidate Engineer, Candidate Technologist or Candidate Technician eligible to register as a professional within 6 months after employment to the post."
+  "not supported by the advert: Added advantage: Registration with ECSA as a Professional Engineer, Professional Technologist or Professional Technician, qualification in NQF 7 Programme and Project Management."
  ],
  "post": null,
  "draft": {
   "intro": "The Department of Cooperative Governance & Traditional Affairs (Eastern Cape) is hiring an Engineer Production Grade A: Municipal Infrastructure Services. The post is based in Sarah Baartman DSC and involves managing municipal infrastructure projects and supporting local government planning.",
-  "read_first": "Applicants must have a National Senior Certificate and a B-Tech Degree in Civil Engineering. They must have at least 3 years’ experience as a Control Industrial Technician in a government department or as a Project Manager in a municipality. A driver’s licence with Code EB is required.",
+  "read_first": "Applicants must have a National Senior Certificate and a B-Tech Degree in Civil Engineering. They must have at least 3 years’ experience as a Control Industrial Technician in a government department or as a Project Manager in a municipality.",
   "duties": [
    "Present the Annual Performance Plan and Technical Indicator Descriptions in strategic planning sessions.",
-   "Support the development of Municipal Infrastructure Master Plans and other planning documents.",
-   "Generate monthly Municipal Infrastructure Grant reports.",
-   "Facilitate training for municipalities.",
-   "Monitor and analyse grant performance.",
-   "Report on capital infrastructure projects.",
-   "Coordinate municipal audits and evaluations.",
-   "Conduct site assessments for Traditional Councils.",
-   "Manage disaster relief grant projects.",
+   "Represent COGTA in municipalities’ planning sessions.",
+   "Verify and generate monthly Municipal Infrastructure Grant reports.",
+   "Facilitate MIG-MIS training for municipalities.",
+   "Monitor and analyse the RAS Project Tracker.",
+   "Monitor and report on capital infrastructure projects.",
+   "Facilitate municipal Pre-DAC and DAC project evaluations.",
+   "Conduct TC site condition assessments.",
+   "Conduct disaster site condition assessments.",
    "Generate monthly grant expenditure reports."
   ],
   "requirements": [
@@ -39,8 +39,8 @@
   ],
   "about_employer": "The Department of Cooperative Governance & Traditional Affairs (Eastern Cape) is responsible for municipal infrastructure services and supports local government planning and development.",
   "mistakes": [
-   "Not using the Z83 form. Use the Z83 form and attach a detailed CV. Submitting applications after the closing date. Applications received after 21 December 2026 will not be considered."
+   "Mentioning registration with ECSA as a Professional Engineer, Professional Technologist or Professional Technician. Do not include this as it is an advantage, not a requirement. Saying MS Word, MS Excel and MS PowerPoint are compulsory and advanced. Do not add this as it is not stated in the advert. Mentioning a driver’s licence with Code EB. Do not include this as it is not stated in the advert."
   ]
  },
- "rules": 2
+ "rules": 3
 }

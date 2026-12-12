@@ -2,11 +2,46 @@
  "id": "PSV-2026-44-803",
  "hash": "f8fd37e69c2b5b4a",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is looking for a Driver/Messenger in Vhembe District. The role involves driving and delivering items, as well as some clerical tasks.",
+  "read_first": "Applicants must have a Grade 12 certificate or equivalent. They need at least 1 to 2 years’ driving experience. A valid driver’s licence and PDP are required.",
+  "duties": [
+   "Drive vehicles to transport people and deliver items.",
+   "Maintain vehicles and report problems.",
+   "Keep records of vehicle use and goods.",
+   "Collect and deliver documents in the office.",
+   "Copy and fax documents.",
+   "Assist with registry tasks."
+  ],
+  "requirements": [
+   "NQF level 4 or Grade 12 certificate or equivalent.",
+   "At least 1-2 years’ driving experience.",
+   "Valid driver’s licence and PDP.",
+   "Knowledge of procedures to operate a motor vehicle.",
+   "Complete motor vehicle logbooks.",
+   "Obtain consumables and basic services.",
+   "Knowledge of prescripts for motor vehicle use.",
+   "Knowledge of motor and retrieval procedures.",
+   "Knowledge of work in registry.",
+   "Computer operating skills.",
+   "Language skills.",
+   "Planning and organisation skills."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is an equal opportunity employer.",
+  "mistakes": [
+   "Not using the E-Recruitment system. Apply through the correct link instead. Not attaching a Z83 form. Include the form with your application."
+  ]
+ },
+ "draft": null,
+ "rules": 3
 }

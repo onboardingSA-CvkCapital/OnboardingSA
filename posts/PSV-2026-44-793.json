@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning knowledge of BAS. Do not include knowledge unless the advert says so. Mentioning knowledge of PFMA. Do not include knowledge unless the advert says so. Mentioning knowledge of Batho Pele Principles. Do not include knowledge unless the advert says so. Mentioning knowledge of Public Service Act. Do not include knowledge unless the advert says so. Mentioning Computer Literacy and Treasury Regulation. Do not include knowledge unless the advert says so. Mentioning Ability to operate Computer. Do not include skills unless the advert says so. Mentioning Problem Solving. Do not include skills unless the advert says so. Mentioning Organising. Do not include skills unless the advert says so."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a State Accountant: Credit Management. The role is based in Polokwane and involves handling payments and ensuring they meet set standards.",
   "read_first": "Applicants must have a NQF level 4/Grade 12 certificate or equivalent. They must have at least 2 years’ experience in Finance Management. A valid driver's license is required, except for persons with disabilities.",
   "duties": [
@@ -40,5 +37,7 @@
   "mistakes": [
    "Mentioning knowledge of BAS. Do not include knowledge unless the advert says so. Mentioning knowledge of PFMA. Do not include knowledge unless the advert says so. Mentioning knowledge of Batho Pele Principles. Do not include knowledge unless the advert says so. Mentioning knowledge of Public Service Act. Do not include knowledge unless the advert says so. Mentioning Computer Literacy and Treasury Regulation. Do not include knowledge unless the advert says so. Mentioning Ability to operate Computer. Do not include skills unless the advert says so. Mentioning Problem Solving. Do not include skills unless the advert says so. Mentioning Organising. Do not include skills unless the advert says so."
   ]
- }
+ },
+ "draft": null,
+ "rules": 3
 }

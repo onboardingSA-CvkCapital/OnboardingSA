@@ -2,49 +2,50 @@
  "id": "SB-80458482A-0001",
  "hash": "ac66613af3500284",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "CV is not in the advert"
+  "not supported by the advert: You need at least a Diploma or Advanced Certificate (NQF6 FAIS recognised qualification) in Banking, Finance, Business Management or a related field. You must have FAIS Representative status."
  ],
  "post": null,
  "draft": {
-  "intro": "Standard Bank is hiring a Branch Team Leader (Flexi Branch) in Cape Town, Western Cape. The role involves overseeing a team of Universal Bankers for a Point/s of Representation (POR/s) to drive sales and service objectives.",
-  "read_first": "You need a Diploma or Advanced Certificate (NQF6 FAIS recognised qualification) in Banking, Finance, Business Management or a related field. You must have FAIS Representative status.",
+  "intro": "Standard Bank is hiring a Branch Team Leader (Flexi Branch) in Cape Town, Western Cape. The role involves overseeing a team of Universal Bankers to deliver on sales, service and client experience objectives.",
+  "read_first": "You need at least a Diploma or Advanced Certificate (NQF6 FAIS recognised qualification) in Banking, Finance, Business Management or a related field. You must have FAIS Representative status.",
   "duties": [
-   "Oversee a team of Universal Bankers.",
-   "Drive sales and service objectives.",
-   "Ensure client experience meets standards.",
-   "Deliver on product and operational requirements.",
-   "Support team performance.",
-   "Coach and develop team members.",
-   "Manage people processes.",
-   "Ensure compliance with risk controls.",
-   "Handle cash and banking processes.",
-   "Maintain branch operations."
+   "Oversee a team of Universal Bankers",
+   "Deliver on sales objectives",
+   "Deliver on service objectives",
+   "Deliver on client experience objectives",
+   "Manage team performance",
+   "Coach and develop team members",
+   "Support people processes",
+   "Work with Human Capital",
+   "Ensure compliance with risk controls",
+   "Handle cash and banking processes"
   ],
   "requirements": [
-   "Minimum Experience: 3 to 4 years’ experience in a frontline banking environment.",
-   "Proven experience leading or coordinating a frontline team.",
-   "Experience managing team performance, coaching and development.",
-   "Strong working knowledge of branch operations, risk controls, compliance requirements, cash handling and banking processes.",
-   "Diploma or Advanced Certificate (NQF6 FAIS recognised qualification) in Banking, Finance, Business Management or a related field.",
-   "FAIS Representative status.",
-   "Behavioural Competencies: Adopting Practical Approaches.",
-   "Articulating Information.",
-   "Challenging Ideas.",
-   "Conving People.",
-   "Directing People.",
-   "Exploring Possibilities."
+   "3 to 4 years’ experience in a frontline banking environment",
+   "Strong exposure to sales, service delivery and client engagement",
+   "Proven experience leading or coordinating a frontline team",
+   "Experience managing team performance",
+   "Diploma or Advanced Certificate (NQF6 FAIS recognised qualification) in Banking, Finance, Business Management or a related field",
+   "FAIS Representative status",
+   "Adopting Practical Approaches",
+   "Articulating Information",
+   "Challenging Ideas",
+   "Convincing People",
+   "Directing People",
+   "Exploring Possibilities"
   ],
   "documents": [],
-  "about_employer": "Standard Bank is a financial services provider operating in South Africa.",
+  "about_employer": "Standard Bank is a financial services provider.",
   "mistakes": [
-   "Not including FAIS Representative status on CV. Add your FAIS number at the top of your CV. Missing NQF6 qualification details. Write exactly as stated in the advert."
+   "Not including FAIS Representative status on CV. Add your FAIS Representative status at the top of your CV.",
+   "Not including NQF6 FAIS recognised qualification on CV. Add your qualification details at the top of your CV."
   ]
  },
- "rules": 2
+ "rules": 3
 }

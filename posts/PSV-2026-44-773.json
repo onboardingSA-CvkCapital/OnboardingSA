@@ -3,28 +3,25 @@
  "hash": "6a369d9c7b7e0b55",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: They must live in Limpopo."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Chief Director: Sport and Recreation. The post is based in Polokwane and involves providing leadership and strategic direction for sport and recreation services in the province.",
-  "read_first": "Applicants must have a Bachelor’s Degree or Advanced Diploma in Sport Management or related field. They must have at least 5 years' experience in senior management. A valid driver’s license is required. They must live in Limpopo.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Chief Director: Sport and Recreation. The post is based in Polokwane and involves leading sport and recreation services in the province.",
+  "read_first": "Applicants must have a Bachelor’s Degree or Advanced Diploma in Sport Management or related field. They must have at least 5 years' experience in senior management. A valid driver’s license is required.",
   "duties": [
-   "Provide leadership and strategic direction for sport and recreation services.",
-   "Coordinate and monitor the implementation of strategic plans.",
+   "Provide leadership and strategic direction for sport and recreation.",
+   "Coordinate and monitor implementation of strategic plans.",
    "Manage sport and recreation services.",
-   "Develop provincial sport and recreation strategies.",
-   "Oversee the School Sport Programme.",
-   "Strengthen pathways for learners to progress through competitions.",
-   "Ensure sport clubs are developed and sustained.",
+   "Develop programmes for mass participation and talent development.",
+   "Lead development of provincial sport and recreation strategies.",
+   "Oversee school sport programmes.",
+   "Strengthen pathways for learners to progress in sport.",
+   "Ensure sport clubs are established and sustainable.",
    "Develop recreation programmes for communities.",
-   "Coordinate upgrading of sport and recreation facilities.",
-   "Develop best practice manuals."
+   "Coordinate upgrading of sport and recreation facilities."
   ],
   "requirements": [
    "NQF level 4/grade 12 certificate or equivalent qualification.",
@@ -44,10 +41,11 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is an equal opportunity, affirmative action employer with clear employment equity targets.",
+  "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is based in Polokwane and is responsible for sport and recreation services in the province.",
   "mistakes": [
-   "Claiming to live in Limpopo when they do not. Make sure you live in Limpopo. Applying without the SMS pre-entry (Nyukela) certificate. Include the certificate when you apply."
+   "Claiming residency in Limpopo when not living there. Make sure you live in Limpopo. Applying without the Z83 form. Include the Z83 form with your application."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

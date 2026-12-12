@@ -2,36 +2,38 @@
  "id": "PSV-2026-44-703",
  "hash": "cca9bac81ad4e4b8",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Listing skills not mentioned in the advert, such as knowledge of managerial functions. Only include qualifications and experience stated. Mentioning skills like financial management or strategic management that are not in the advert. Stick to the requirements given. Including abilities like conflict management or project management that are not required. Only list what the advert says."
- ],
- "post": null,
- "draft": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring two Customer Care Officer posts. The job is based in Polokwane and involves providing customer care services.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 6 qualification in Public Administration/Public Management/Media Studies. They must have 2 years of functional experience in these fields.",
+ "problems": [],
+ "post": {
+  "intro": "The Provincial Treasury (Limpopo) is hiring two Customer Care Officers for a permanent post at their Head Office in Polokwane. The role involves providing customer care services and supporting corporate communication.",
+  "read_first": "Applicants must have a National Senior Certificate and an NQF level 6 qualification in Public Administration/Public Management/Media Studies. They must have at least 2 years of functional experience in a related field.",
   "duties": [
-   "Render customer care services.",
-   "Provide customer reception.",
-   "Handle booking of boardrooms.",
-   "Provide suggestion box and complaint register.",
-   "Provide support to corporate communication."
+   "Provide customer care services",
+   "Offer customer reception",
+   "Book boardrooms",
+   "Manage suggestion box and complaint register",
+   "Support corporate communication"
   ],
   "requirements": [
-   "National Senior Certificate.",
-   "NQF level 6 qualification in Public Administration/Public Management/Media Studies as recognized by SAQA. 2 years functional experience in Public Administration/Public Management/Media Studies."
+   "National Senior Certificate",
+   "NQF level 6 qualification in Public Administration/Public Management/Media Studies as recognized by SAQA",
+   "2 years functional experience in Public Administration/Public Management/Media Studies"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
   "about_employer": "The Provincial Treasury (Limpopo) is part of the Directorate Communication Services.",
   "mistakes": [
-   "Listing skills not mentioned in the advert, such as knowledge of managerial functions. Only include qualifications and experience stated. Mentioning skills like financial management or strategic management that are not in the advert. Stick to the requirements given. Including abilities like conflict management or project management that are not required. Only list what the advert says."
+   "Mentioning knowledge of Managerial functions. The advert does not require this.",
+   "Mentioning knowledge of Finance. The advert does not require this.",
+   "Mentioning knowledge of Planning. The advert does not require this."
   ]
- }
+ },
+ "draft": null,
+ "rules": 3
 }

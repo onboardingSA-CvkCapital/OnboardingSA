@@ -2,30 +2,34 @@
  "id": "PSV-2026-44-612",
  "hash": "13f8d6cac3b1dfed",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Valid driver’s license except for people with disabilities include computer and PACS Knowledge And."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health (Limpopo) is hiring Diagnostic Radiographer: Grade 1-2 )(shift) posts. The posts are based in Mankweng Hospital and Letaba Hospital. The job involves providing professional services to patients and ensuring the smooth running of the department.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus a qualification that allows registration with the HPCSA as a Diagnostic Radiographer. They must have less than 10 years’ experience after registration with the HPCSA. They must have a valid driver’s license unless they have a disability.",
+  "intro": "The Department of Health (Limpopo) is hiring Diagnostic Radiographer: Grade 1-2 )(shift) posts. The posts are based in Mankweng Hospital and Letaba Hospital. The job involves providing professional radiography services to patients.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus a qualification that allows registration with the HPCSA as a Diagnostic Radiographer. They must have less than 10 years’ experience after registration with the HPCSA. They must be willing to work shifts, including night duty, weekends and public holidays.",
   "duties": [
-   "Take care of patients and ensure their safety. Produce high-quality images. Maintain equipment, records, and statistics. Ensure the department runs smoothly."
+   "Run the department smoothly. Provide care to patients. Ensure patient safety. Produce high-quality images. Maintain equipment. Keep records. Update statistics."
   ],
   "requirements": [
-   "A National Senior Certificate/Grade 12/Matric plus appropriate qualification that allows a registration with the HPCSA as a Diagnostic Radiographer.",
+   "Qualification and Experience: National Senior Certificate/Grade 12/Matric plus appropriate qualification that allows registration with the HPCSA as a Diagnostic Radiographer.",
    "Current registration with HPCSA as a Diagnostic Radiographer.",
    "Experience for Grade 1 (Minimum Notch): Less than 10 years’ appropriate/recognisable experience after registration with the Health Professions Council (HPCS) as Diagnostic Radiographer.",
    "Willingness and ability to work shifts/flexi hours [including night duty, weekends and public holidays].",
    "Willingness to work extra hours on short notice.",
-   "Valid driver’s license except for people with disabilities.",
-   "Computer literacy.",
-   "Knowledge of Patient Archiving and Communication Systems and Radiology Information Systems in Regional and tertiary hospitals."
+   "Valid driver’s license.",
+   "Computer and PACS Knowledge.",
+   "Skills: Thorough knowledge of Diagnostic Radiography techniques and protocols.",
+   "Ability to work independently and in a team.",
+   "Comprehensive knowledge of radiation protection, quality assurance and equipment safety.",
+   "Understanding of public service procedures.",
+   "Report writing skills."
   ],
   "documents": [
    "Z83 form",
@@ -33,8 +37,8 @@
   ],
   "about_employer": "The Department of Health (Limpopo) is responsible for providing healthcare services in the Limpopo province.",
   "mistakes": [
-   "Including 'computer and PACS Knowledge And' in the requirements. Remove 'Knowledge And' and write 'Knowledge of PACS'."
+   "Mentioning a valid driver’s license for people with disabilities. Remove the exception for people with disabilities. Attaching a detailed CV without using the new Z83 form. Use the new Z83 form and attach a detailed CV."
   ]
  },
- "rules": 2
+ "rules": 3
 }

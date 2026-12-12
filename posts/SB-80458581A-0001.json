@@ -2,7 +2,7 @@
  "id": "SB-80458581A-0001",
  "hash": "70c45ceaf4245182",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
@@ -41,12 +41,12 @@
    "Integrated Marketing Measurement"
   ],
   "documents": [],
-  "about_employer": "Standard Bank is a financial services provider based in Johannesburg, Gauteng.",
+  "about_employer": "Standard Bank is a financial services company based in Johannesburg, Gauteng.",
   "mistakes": [
-   "Mentioning a salary. The advert does not state a salary.",
-   "Including a closing date. The advert does not provide a closing date.",
-   "Listing qualifications not stated in the advert. The advert does not mention specific qualifications beyond the degree and field of study."
+   "Not including the required field of study. Add 'Business Commerce, Marketing, Finance and Engineering' to your qualification details.",
+   "Not mentioning the required experience levels. Include 1-2 years in business solutions marketing and 3-4 years with large global organisations.",
+   "Not specifying the type of qualification. State 'First Degree, BCom, MBA' in your application."
   ]
  },
- "rules": 2
+ "rules": 3
 }

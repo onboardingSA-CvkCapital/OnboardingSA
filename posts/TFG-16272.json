@@ -2,23 +2,46 @@
  "id": "TFG-16272",
  "hash": "eed00dff4795f720",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "\"requirements\" is missing or empty",
-  "\"mistakes\" is missing or empty"
+  "model error: timed out"
  ],
  "post": null,
  "draft": {
   "intro": "TFG is hiring a Store Manager based in Lephalale, Limpopo. The role involves managing a store and ensuring customer satisfaction.",
-  "read_first": "You must have a Matric certificate. You need at least 3 years retail experience and 1 year store leadership experience.",
+  "read_first": "Applicants must have a Matric certificate and at least 3 years retail experience, including 1 year in store leadership.",
   "duties": [
    "Drive turnover to meet targets"
   ],
-  "Control expenses within the store budget”, ": "requirements”: "
+  "Control expenses within the store budget”, ": "Manage stock losses to keep shrinkage within company standards",
+  "Manage staff through recruitment, development, and performance reviews”, ": "Implement in-store merchandising strategies",
+  "Ensure customer satisfaction through good service and meeting customer needs”, ": "Execute customer service strategies to fulfill customer demands",
+  "requirements": [
+   "A Matric certificate"
+  ],
+  "Minimum 3 years retail experience with a minimum of 1 year store leadership experience”, ": "Builds Customer Loyalty",
+  "Customer Service Delivery”, ": "Customer Value Management",
+  "Customer-Focused Approach”, ": "Effectively Presents Solutions",
+  "Initiates Compelling Sales Conversations”, ": "Knows the Buying Influences",
+  "Leverages Digital Communications with Customers”, ": "Manages Resistance",
+  "Managing the Sales Process”, ": "Navigates Customer Challenges",
+  "Negotiation & Selling”, ": "Planning & Organizing",
+  "Policy & procedures”, ": "Strategic Sales Planning",
+  "Leadership”, ": "Action Oriented - readily takes on new challenges and opportunities with a sense of urgency and eagerness”, ",
+  "Builds Networks - establishes and nurtures internal and external relationships in order to create robust, and mutually beneficial, partnerships”, ": "Customer Focus - understands, anticipates, and meets the needs and expectations of customers”, ",
+  "Directs work - effectively plans, organises and directs the activities of individuals or teams to achieve desired outcomes”, ": "Drives Engagement - inspires, motivates and empowers individuals to go above and beyond for the benefit of the team and the organisation”, ",
+  "Ensures Accountability - takes accountability and ensures others are held to account on agreed upon performance targets”, ": "Optimizes Work Processes - assesses and improves the efficiency, effectiveness, and quality of various work processes”, ",
+  "Values differences - recognises, respects, and appreciates the diverse values, beliefs, and perspectives of others”, ": "Preference will be given, but not limited to candidates from designated groups in terms of the Employment Equity Act",
+  "documents": [],
+  "about_employer": "TFG (@home) is hiring for a Store Manager position in Lephalale, Limpopo.",
+  "mistakes": [
+   "Not including the Matric certificate in the application. Make sure to include it."
+  ],
+  "Failing to mention retail experience with store leadership. Highlight this in your application.": "Not showing customer-focused behaviors. Demonstrate how you understand and meet customer needs."
  },
- "rules": 2
+ "rules": 3
 }

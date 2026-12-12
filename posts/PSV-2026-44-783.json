@@ -2,11 +2,42 @@
  "id": "PSV-2026-44-783",
  "hash": "49bd4b9f687d6785",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Chief Language Practitioner based in Head Office. The role involves planning and coordinating terminology projects, producing source and target language content, and supervising team members.",
+  "read_first": "Applicants must have a NQF level 4/grade 12 certificate or equivalent. They must have at least 3 years supervisory experience in Language Services at salary level 7/8. A valid driver’s License is required, except for persons with disabilities.",
+  "duties": [
+   "Plan and coordinate terminology projects.",
+   "Participate in demarcating the scope of the project.",
+   "Compile an action plan and break down the budget.",
+   "Allocate work internally.",
+   "Disseminate source language text to collaborators.",
+   "Edit and proofread source language content.",
+   "Submit draft source language content to subject specialists and linguists.",
+   "Edit target language equivalents by consulting sources.",
+   "Attend terminology meetings and give linguistic guidance.",
+   "Edit and proofread target language content."
+  ],
+  "requirements": [
+   "NQF level 4/grade 12 certificate or equivalent qualification from a recognized institution of basic Education.",
+   "Undergraduate Qualification (NQF level 06/07) in Language Practice, Applied Linguistics, Linguistics, Applied Language Studies or equivalent qualification related to the field as recognized by SAQA.",
+   "At least 3 Years Supervisory experience in Language Services at salary level 7/8.",
+   "A valid driver’s License (except for persons with disabilities)."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is an equal opportunity, affirmative action employer with clear employment equity targets.",
+  "mistakes": [
+   "Including Knowledge: Teamwork. Remove this as it is not in the advert. Including Quality of work. Remove this as it is not in the advert. Including Communication and quality of work. Remove this as it is not in the advert. Including Honesty. Remove this as it is not in the advert. Including Integrity, and Professionalism. Remove this as it is not in the advert. Including Quality of work and Professionalism. Remove this as it is not in the advert. Including Skills: Collaboration. Remove this as it is not in the advert. Including Problem solving Communication. Remove this as it is not in the advert."
+  ]
+ },
+ "draft": null,
+ "rules": 3
 }

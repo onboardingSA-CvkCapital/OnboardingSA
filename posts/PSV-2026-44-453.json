@@ -2,53 +2,52 @@
  "id": "PSV-2026-44-453",
  "hash": "1cf9b5b1632fa4f8",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Relevant appropriate tertiary qualification recognised by SAQA will be an added advantage.",
-  "not supported by the advert: Exposure in the field will be an added advantage.",
-  "not supported by the advert: Knowledge of registry duties, practices as well as the ability to capture data, and operate computer.",
-  "not supported by the advert: Knowledge of storage and retrieval procedures in terms of the working environment.",
-  "not supported by the advert: Job Knowledge.",
-  "not supported by the advert: Interpersonal relations.",
-  "not supported by the advert: Teamwork.",
-  "not supported by the advert: Planning and organisation.",
-  "not supported by the advert: Good verbal and written communication skill.",
-  "not supported by the advert: detailed CV."
+  "not supported by the advert: Applicants must have a Grade 12 qualification. No specific years of experience are mentioned."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring Registry Clerks. The job is based in Vhembe District, Sekhukhune District, and Mopani District. The role involves providing registry services and managing documents.",
-  "read_first": "Applicants must have a Grade 12 or equivalent qualification. No specific years of experience are mentioned. No licence or registration is required. There is no mention of where you must live or an age requirement.",
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring Registry Clerks. The job involves providing registry services and managing records in different districts across Limpopo.",
+  "read_first": "Applicants must have a Grade 12 qualification. No specific years of experience are mentioned.",
   "duties": [
-   "Provide registry services."
+   "Provide registry services",
+   "Handle incoming and outgoing correspondence",
+   "Manage filing and record management",
+   "Process documents for archiving or disposal",
+   "Operate office machines for registry tasks",
+   "Offer counter services at the registry",
+   "Maintain effective record management",
+   "Support the registry function with computer use"
   ],
-  "Provide registry counter services.": "Handle incoming and outgoing correspondence.",
-  "Render an effective filing and record management service.": "Operate office machines in relation to the registry function.",
-  "Process documents for archiving and/disposal.": "",
   "requirements": [
-   "Grade 12 or equivalent qualification."
+   "Grade 12 or equivalent qualification",
+   "Relevant appropriate tertiary qualification recognised by SAQA will be an added advantage",
+   "Exposure in the field will be an added advantage",
+   "Knowledge of registry duties, practices as well as the ability to capture data, and operate computer",
+   "Working knowledge and understanding of the legislative framework governing the Public Service",
+   "Knowledge of storage and retrieval procedures in terms of the working environment",
+   "Understanding of the work in registry",
+   "Communication",
+   "Job Knowledge",
+   "Interpersonal relations",
+   "Flexibility",
+   "Teamwork"
   ],
-  "Relevant appropriate tertiary qualification recognised by SAQA will be an added advantage.": "Exposure in the field will be an added advantage.",
-  "Knowledge of registry duties, practices as well as the ability to capture data, and operate computer.": "Working knowledge and understanding of the legislative framework governing the Public Service.",
-  "Knowledge of storage and retrieval procedures in terms of the working environment.": "Understanding of the work in registry.",
-  "Job Knowledge.": "Communication.",
-  "Interpersonal relations.": "Flexibility.",
-  "Teamwork.": "Computer.",
-  "Planning and organisation.": "Language.",
-  "Good verbal and written communication skill.": "",
   "documents": [
-   "Z83 form."
+   "Z83 form",
+   "Detailed CV"
   ],
-  "detailed CV.": "",
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is responsible for agriculture and rural development in the province.",
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is responsible for agriculture and rural development in Limpopo.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as specified in the advert."
-  ],
-  "Sending a CV without the reference number. Add the reference number to your application.": "Not quoting the correct reference number. Use LDARD 90/12/2026, LDARD 91/12/2026, or LDARD 92/12/2026."
+   "Including tertiary qualifications or field exposure as requirements. These are advantages, not requirements. Remove them from your application.",
+   "Mentioning skills like communication, teamwork, and planning as requirements. These are not stated as required in the advert. Focus only on what is listed.",
+   "Adding the SAQA-recognised tertiary qualification as a requirement. It is an advantage, not a requirement. Do not include it unless specified."
+  ]
  },
- "rules": 2
+ "rules": 3
 }

@@ -2,33 +2,55 @@
  "id": "PSV-2026-44-903",
  "hash": "1b2a5b33fd7cea3a",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a General Assistant in Pilgrim’s Rest EC. The role involves general support tasks like cleaning, maintenance, and moving equipment.",
-  "read_first": "Applicants must have Grade 10 or ABET Level 4. Relevant work experience is an advantage. A driver's license is required. Applications must be submitted online.",
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a General Assistant in Pilgrim’s Rest EC. The role involves providing general support services in cleaning, maintenance, and administrative tasks.",
+  "read_first": "Applicants must have Grade 10 or ABET Level 4. Relevant work experience is an added advantage. A driver's license is required. Certified copies of qualifications, ID, and driver's license must be submitted before the interview.",
   "duties": [
-   "Clean and maintain buildings and areas. Assist with gardening and basic maintenance. Load and unload goods. Move furniture and equipment. Collect and distribute departmental items. Assist with receiving and storing supplies. Prepare venues for meetings. Maintain tools and equipment. Handle departmental property properly. Follow health and safety rules. Report faults and hazards. Perform other duties as assigned."
+   "Clean and maintain buildings and surrounding areas.",
+   "Assist with gardening and basic maintenance.",
+   "Load and offload goods.",
+   "Move furniture and equipment.",
+   "Collect and distribute departmental items.",
+   "Assist with receiving, packing, and storing supplies.",
+   "Prepare venues for meetings and events.",
+   "Maintain tools and equipment.",
+   "Handle departmental property properly.",
+   "Follow occupational health and safety requirements."
   ],
   "requirements": [
-   "Grade 10 or ABET Level 4. Relevant work experience in support, cleaning, maintenance, gardening or manual labour is an advantage. Basic knowledge of general support services. Cleaning skills. Maintenance and safe use of tools and equipment. Good communication, teamwork, planning, organisation and time management skills. Ability to follow instructions, work independently and under pressure. Perform physically demanding tasks. Adapt to various duties. Knowledge of occupational health and safety requirements. Problem-solving skills and attention to detail. Honest, reliable, punctual, accountable and willing to learn."
+   "Grade 10 or ABET Level 4.",
+   "Relevant work experience in general support, cleaning, maintenance, gardening, or manual labour is an added advantage.",
+   "Basic knowledge of general support services.",
+   "Cleaning.",
+   "Maintenance and safe use of tools and equipment.",
+   "Good communication, interpersonal, teamwork, planning, organising, and time management skills.",
+   "Ability to follow instructions, work independently and under pressure.",
+   "Perform physically demanding tasks.",
+   "Adapt to various duties.",
+   "Knowledge of occupational health and safety requirements.",
+   "Good problem-solving skills and attention to detail.",
+   "Must demonstrate honesty, reliability, punctuality, accountability, and a willingness to learn."
   ],
   "documents": [
-   "recent comprehensive CV",
+   "CV",
    "ID",
-   "contactable references",
    "certified copies of all qualifications",
    "Senior Certificate",
-   "identity document",
    "driver's license"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring for a permanent position in the Ehlanzeni North District Environmental Empowerment Services.",
+  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is based in Pilgrim’s Rest EC. It is hiring for a permanent General Assistant role.",
   "mistakes": [
-   "Not including the reference number. Quote DARDLEA/EHN/2026/12/109 in your application.",
-   "Not attaching a detailed CV. Include a comprehensive CV with all relevant details.",
-   "Not submitting certified copies of qualifications. Provide certified copies of all qualifications and documents on the interview day."
+   "Not including the reference number DARDLEA/EHN/2026/12/109 in the application. Quote the reference number when applying. Submitting an incomplete CV without contactable references. Include telephone numbers and email addresses in your CV."
   ]
- }
+ },
+ "rules": 3
 }

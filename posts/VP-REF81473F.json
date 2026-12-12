@@ -2,35 +2,32 @@
  "id": "VP-REF81473F",
  "hash": "f646d4182df00f1b",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "CV is not in the advert",
-  "SANC is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "Valterra Platinum is hiring a People & Organisation Advisor in Johannesburg, Gauteng. The role is full-time and involves supporting the operational management team with people and organisation functions.",
-  "read_first": "Applicants must have a Bachelor’s Degree or Advanced Diploma in Human Resources management or Industrial Psychology. They must have 3 to 5 years of HR generalist experience. A valid EB/Code 08 driver’s licence is required.",
+ "problems": [],
+ "post": {
+  "intro": "Valterra Platinum is hiring a People & Organisation Advisor in Johannesburg, Gauteng. The role supports the Operational Management Team by ensuring the People and Organisation function is effective.",
+  "read_first": "Applicants must have a Bachelor’s Degree or Advanced Diploma in Human Resources management or Industrial Psychology. They must have 3 to 5 years of Human Resources experience.",
   "duties": [
-   "Provide advice and support on people and organisation matters.",
-   "Support line managers and employees with disciplinary and grievances processes.",
-   "Implement talent management and performance management processes.",
+   "Provide advice and support to employees and line managers on people & organisation matters.",
+   "Support line managers and employees with Employee Relations advice.",
+   "Ensure effective implementation of Talent Management and performance management processes.",
    "Provide talent sourcing support for recruitment.",
-   "Support operational blueprints and prevent unplanned labour issues.",
+   "Support implementation of operational blueprints.",
    "Track and monitor labour unavailability and provide reports.",
-   "Support Team + Process planning and implementation.",
-   "Manage onboarding and off-boarding processes.",
+   "Support planning and implementation of Team + Process.",
+   "Implement Onboarding and off-boarding processes.",
    "Maintain accurate employee data for reporting.",
-   "Promote a culture aligned with company values and diversity."
+   "Implement a culture aligned with company values and diversity."
   ],
   "requirements": [
-   "Bachelor’s Degree/Advanced Diploma in Human Resources management or Industrial Psychology.",
+   "Qualifications: Bachelor’s Degree/Advanced Diploma in Human Resources management or Industrial Psychology.",
    "Post Graduate Degree Human Resources management or Industrial Psychology (Advantageous).",
-   "Valid EB/Code 08 driver’s licence. 3 - 5 Human Resources experience.",
+   "Valid EB/Code 08 driver’s licence.",
+   "Experience: 3 - 5 Human Resources experience.",
    "HR generalist experience essential.",
    "Experience in mining or related environment advantageous.",
    "Computer literate for role including SAP HR.",
@@ -38,14 +35,14 @@
    "Proficient in Talent Management processes and implementation.",
    "Proficient in interpreting and understanding of SA transformation legislation.",
    "Good understanding of diversity and inclusion.",
-   "Advanced analytical and reporting skills.",
-   "Proficient in communication and interpersonal skills."
+   "Advanced analytical and reporting skills."
   ],
   "documents": [],
-  "about_employer": "Valterra Platinum is a company that values a purpose-driven, high-performing culture that is inclusive and promotes diversity.",
+  "about_employer": "Valterra Platinum is hiring for a People & Organisation Advisor role in Johannesburg, Gauteng.",
   "mistakes": [
-   "Not including the SANC registration number in the CV. Add your number at the top of your CV. Not mentioning mining or related experience. Highlight this in your application. Not providing a valid EB/Code 08 driver’s licence. Ensure you include this in your application."
+   "Not including the EB/Code 08 driver’s licence in the application. Add the licence to your application. Not stating the 3 to 5 years of Human Resources experience. Include this in your application."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

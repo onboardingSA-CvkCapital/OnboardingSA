@@ -2,7 +2,7 @@
  "id": "PSV-2026-44-64",
  "hash": "eb1fe1845ce3be01",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
@@ -12,26 +12,37 @@
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Employment and Labour is hiring Employer Assessment Clerk posts. These are permanent roles based in Pretoria, Gauteng. The job involves handling employer assessments and general administration.",
-  "read_first": "Applicants must have a grade 12 with Accounting as a passed subject. No experience is required. Priority will be given to persons with disability, Indians and Whites.",
+  "intro": "The Department of Employment and Labour is hiring Employer Assessment Clerk posts in Pretoria. These are permanent roles that involve handling employer assessments and general administration.",
+  "read_first": "You need a grade 12 with Accounting as a passed subject. No experience is required. Priority will be given to persons with disability, Indians and Whites.",
   "duties": [
-   "Handle employer assessment process",
-   "Render revisions to the assessment process",
-   "Perform general administration functions"
+   "Handle employer assessment process"
   ],
+  "Render revisions to the assessment process”, ": "Perform general administration functions",
   "requirements": [
    "A grade 12 with Accounting as a passed subject"
   ],
+  "No Experience”, ": "Knowledge of Financial Management”, ",
+  "Knowledge of Financial Risk Management and Control”, ": "Knowledge of Financial Accounts Management”, ",
+  "Knowledge of Employer Assessment and Auditing”, ": "Knowledge of Revision of Assessment”, ",
+  "Knowledge of Financial Compliance and Reporting”, ": "Knowledge of Monitoring and Assurance”, ",
+  "Knowledge of Compensation Fund, policies and procedures”, ": "Knowledge of White paper transformation”, ",
+  "Knowledge of Public Service Regulations (PSR”, ": "Knowledge of PFMA and National Treasury Regulations”, ",
+  "Knowledge of Public Service Act (PSA”, ": "Knowledge of Labour Relation Act”, ",
+  "Knowledge of Legislative”, ": "Knowledge of COIDA”, ",
+  "Skills in Employer Inspections”, ": "Skills in Enforcements and non-reporting”, ",
+  "Skills in Employer Audits”, ": "Skills in Employer Verifications”, ",
+  "Skills in Conflict Management”, ": "Skills in Critical and Innovative Thinking”, ",
+  "Skills in Communication”, ": "Skills in Quality Assurance”, ",
+  "Skills in Knowledge Management”, ": "Skills in Risk Management”, ",
+  "Skills in Service Delivery Innovation”, ": "Skills in Stakeholder Development & Relations",
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is hiring for Employer Assessment Clerk posts in Pretoria, Gauteng.",
+  "about_employer": "The Department of Employment and Labour is hiring for Employer Assessment Clerk posts in Pretoria.",
   "mistakes": [
-   "Including knowledge areas not mentioned in the advert. Only include what is stated.",
-   "Adding qualifications or experience not required. The advert says no experience is needed.",
-   "Including documents not requested. Only include Z83 form and detailed CV."
+   "Mentioning knowledge of Financial Management, Financial Risk Management and Control, Financial Accounts Management, Employer Assessment and Auditing, Revision of Assessment, Financial Compliance and Reporting, Monitoring and Assurance, Compensation Fund, policies and procedures, White paper transformation, Public Service Regulations (PSR), PFMA and National Treasury Regulations, Public Service Act (PSA), Labour Relation Act, Legislative or COIDA. These are not supported by the advert."
   ]
  },
- "rules": 2
+ "rules": 3
 }

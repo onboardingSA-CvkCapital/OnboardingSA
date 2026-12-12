@@ -2,13 +2,13 @@
  "id": "PSV-2026-44-02",
  "hash": "7c19bd0e10022e78",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": true,
  "problems": [
-  "model error: timed out"
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
@@ -51,5 +51,5 @@
    "Mentioning knowledge of good governance and Batho-Pele principles. The advert does not say this is required. Remove it."
   ]
  },
- "rules": 2
+ "rules": 3
 }

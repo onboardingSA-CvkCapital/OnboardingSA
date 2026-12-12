@@ -2,37 +2,41 @@
  "id": "PSV-2026-44-319",
  "hash": "c1c823f513f0332e",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A valid (Code 8) driving license is required.",
-  "not supported by the advert: You must be prepared to work after hours."
+  "not supported by the advert: Persons with disabilities are encouraged to apply."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring a General Assistant. The post is based in OR Tambo District (Mthatha), Eastern Cape. The role involves supporting administrative and cleaning tasks in the district and at the Mthatha Museum.",
-  "read_first": "Applicants must have Abet Level 4 or grade 10. A valid (Code 8) driving license is required. You must be prepared to work after hours.",
+  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is looking for a General Assistant. The post is based in OR Tambo District (Mthatha), Eastern Cape. The role involves supporting with cleaning, administrative tasks, and general maintenance.",
+  "read_first": "Applicants must have Abet Level 4 or grade 10. No experience is required. A valid (Code 8) driving license is an advantage. You must be prepared to work after hours. Persons with disabilities are encouraged to apply.",
   "duties": [
    "Receive, load, and offload goods in the district",
    "Take stock and verify assets",
    "Deliver documents to provincial office and other departments",
    "Photocopy documents",
-   "Collect delivery items and correspondence from offices",
-   "Ferry officials to events like workshops and meetings",
-   "Collect and deliver mail to the registry office",
+   "Collect delivery items and correspondence from various offices",
+   "Ferry officials to departmental events",
+   "Collect and deliver mail to registry office",
    "Paste notices on district notice boards",
-   "Provide cleaning services for offices, boardrooms, and walkways",
+   "Provide cleaning services for offices and walkways",
    "Prepare venues for functions and meetings"
   ],
   "requirements": [
    "Abet Level 4 or grade 10",
-   "A valid (Code 8) driving license",
+   "National Senior Certificate will be an added advantage",
+   "No experience required",
+   "Exposure to the environment will be an added advantage",
    "Prepared to work after hours",
    "Basic knowledge of work procedures in terms of the working environment",
-   "Interpersonal relations and communication skills"
+   "Interpersonal relations and communication skills",
+   "A valid (Code 8) driving license",
+   "Previous experience in cleaning, housekeeping or general maintenance will be an added advantage",
+   "Willingness to work in a museum environment, including areas where historical and archaeological collections are stored"
   ],
   "documents": [
    "Z83 form",
@@ -40,10 +44,9 @@
   ],
   "about_employer": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is responsible for managing sports, recreation, arts, and culture in the Eastern Cape province.",
   "mistakes": [
-   "Including the National Senior Certificate as an added advantage. The advert does not mention this.",
-   "Including exposure to the environment as an added advantage. The advert does not mention this.",
-   "Including previous experience in cleaning, housekeeping, or general maintenance as an added advantage. The advert does not mention this."
+   "Claiming a valid (Code 8) driving license is required. It is stated as an advantage. Add 'will be an added advantage' instead.",
+   "Stating you must be prepared to work after hours. This is not stated as a requirement. Remove it or rephrase."
   ]
  },
- "rules": 2
+ "rules": 3
 }

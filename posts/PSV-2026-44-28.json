@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: In-depth knowledge of: Public Finance Management Act."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Cooperative Governance is hiring a Senior SCM Practitioner: Acquisition Management in Pretoria. The role involves managing procurement processes and supporting bid committees.",
   "read_first": "Applicants must have a 3-Year National Diploma or Bachelor’s Degree in Logistics/Purchasing and Supply Chain Management or equivalent qualification at NQF 6/7. They must have 2-3 years’ experience in a related field.",
   "duties": [
@@ -36,5 +33,6 @@
    "Mentioning in-depth knowledge of Preferential Procurement Policy Framework Act. The advert does not mention this, so do not include it."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

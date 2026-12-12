@@ -2,45 +2,35 @@
  "id": "TFG-16082",
  "hash": "b2cde4888c7e1853",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": true,
  "problems": [
-  "model error: timed out"
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "TFG is hiring a Store Manager for Malekane Mall in Limpopo. The role involves managing a store and ensuring targets are met.",
-  "read_first": "Applicants must have a Matric certificate and at least 3 years retail experience, including 1 year in store leadership.",
+  "intro": "TFG is hiring a Store Manager for Malekane Mall in Limpopo. The role involves managing the store to meet targets and ensure good customer service.",
+  "read_first": "Applicants must have a Matric certificate and at least 3 years of retail experience, including 1 year in store leadership.",
   "duties": [
    "Drive turnover to meet targets"
   ],
-  "Control expenses to reduce costs”, ": "Manage stock losses to keep shrinkage within company standards",
-  "Manage staff through recruitment, development, relations and performance reviews”, ": "Implement in-store merchandising strategies",
-  "Ensure customer satisfaction by delivering service standards”, ": "Meet customer demands promptly",
+  "Control expenses within the store budget”, ": "",
   "requirements": [
    "A Matric certificate"
   ],
-  "Minimum 3 years retail experience with a minimum of 1 year store leadership experience”, ": "Builds Customer Loyalty",
-  "Customer Service Delivery”, ": "Customer Value Management",
-  "Customer-Focused Approach”, ": "Effectively Presents Solutions”, ",
-  "Initiates Compelling Sales Conversations”, ": "Knows the Buying Influences”, ",
-  "Leverages Digital Communications with Customers”, ": "Manages Resistance”, ",
-  "Managing the Sales Process”, ": "Navigates Customer Challenges”, ",
-  "Negotiation & Selling”, ": "Planning & Organizing”, ",
-  "Policy & procedures”, ": "Strategic Sales Planning”, ",
-  "Leadership”, ": "Action Oriented - readily takes on new challenges and opportunities with a sense of urgency and eagerness”, ",
-  "Builds Networks - establishes and nurtures internal and external relationships in order to create robust, and mutually beneficial, partnerships”, ": "Customer Focus - understands, anticipates, and meets the needs and expectations of customers”, ",
-  "Directs work - effectively plans, organises and directs the activities of individuals or teams to achieve desired outcomes”, ": "Drives Engagement - inspires, motivates and empowers individuals to go above and beyond for the benefit of the team and the organisation”, ",
-  "Ensures Accountability - takes accountability and ensures others are held to account on agreed upon performance targets”, ": "Optimizes Work Processes - assesses and improves the efficiency, effectiveness, and quality of various work processes”, ",
-  "Values differences - recognises, respects, and appreciates the diverse values, beliefs, and perspectives of others”": "",
+  "Minimum 3 years retail experience with a minimum of 1 year store leadership experience”, ": "",
   "documents": [],
-  "about_employer": "TFG (Sterns) is a retail company operating in Malekane Mall, Limpopo.",
+  "about_employer": "TFG (Sterns) is a company based in Malekane Mall, Limpopo.",
   "mistakes": [
-   "Mentioning preference for designated groups. The advert says preference is given but does not require it. Do not assume it is a requirement."
-  ]
+   "Mentioning 'documents' in the requirements section when the advert does not mention any documents. Remove the 'documents' entry from the requirements section."
+  ],
+  "Mentioning 'Manage stock losses to keep shrinkage within company standards' instead of 'Managing stock losses to ensure shrinkage is in line with the Company standard'. Use the exact wording from the advert instead.": "",
+  "Controlling expenses”, ": "",
+  "Mentioning 'Execute in-store merchandising strategies' instead of 'Executing in-store merchandising strategy and standards'. Use the exact wording from the advert instead.": "",
+  "Mentioning 'Meet customer demands through effective service delivery' instead of 'Ensure customer satisfaction by executing our customer service strategy and fulfilling the demands of our customers'. Use the exact wording from the advert instead.": ""
  },
- "rules": 2
+ "rules": 3
 }

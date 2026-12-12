@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 83 is not in the advert",
-  "Z83 is not in the advert",
-  "CV is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "FirstRand is hiring an External Sales and Service Advisor Lead OBR in Randfontein. The role involves driving sales performance and building customer relationships.",
   "read_first": "You must have completed a FSCA recognized FAIS relevant NQF Level 5 Qualification or high qualification. You must have completed First Level Regulatory Examination.",
   "duties": [
@@ -48,5 +43,6 @@
    "Mentioning a CV. The advert does not mention a CV. Mentioning Z83. The advert does not mention Z83. Mentioning the number 83. The advert does not mention the number 83."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

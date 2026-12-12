@@ -2,44 +2,39 @@
  "id": "eskom_officer-environmental-management",
  "hash": "b1e6802c5f722bf7",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "the number 83 is not in the advert",
-  "CV is not in the advert",
-  "Z83 is not in the advert"
+  "not supported by the advert: Not mentioning the Eskom Graduate in Training Programme completion. Include this if applicable.",
+  "not supported by the advert: Not linking technical and legal aspects related to environmental compliance issues. Ensure you demonstrate this knowledge."
  ],
  "post": null,
  "draft": {
   "intro": "Eskom is hiring an Officer Environmental Management in Kimberley, Northern Cape. The role involves managing environmental compliance and implementing environmental management systems.",
-  "read_first": "Applicants must have a B Degree/Advanced Diploma in Natural Science/Environmental Management at NQF7 with 360 credits. They must have 2 years of relevant experience or have completed the Eskom/Eskom subsidiaries Graduate in Training Programme in Environment Management.",
+  "read_first": "Applicants must have a B Degree or Advanced Diploma in Natural Science or Environmental Management at NQF7 with 360 credits. They must have 2 years of relevant experience or have completed the Eskom Graduate in Training Programme in Environment Management.",
   "duties": [
-   "Support the implementation of ISO 14001 environmental management system procedures."
+   "Support the implementation of ISO 14001 environmental management system."
   ],
   "Ensure compliance with legislative and governance requirements in business areas.": "Execute the process to obtain environmental approvals for authorisation, waste, water usage, atmospheric emission licenses and tree cutting permits.",
   "Implement and monitor environmental management plans.": "Perform environmental investigations.",
-  "Link technical and legal aspects related to environmental compliance issues.": "Environmental management systems (ISO 14001).",
-  "Write effective and professional reports.": "Interact with and mobilise stakeholders.",
-  "Demonstrate strong communication and conflict resolution skills.": "Apply analytical and logical thinking to gather and analyse information.",
+  "Provide support in environmental impact assessments.": "Design and test solutions to problems and formulate plans.",
+  "Write effective and professional reports.": "Interact with stakeholders and mobilise them.",
   "requirements": [
    "B Degree/Advanced Diploma in Natural Science/Environmental Management at NQF7 with 360 credits."
   ],
-  "2 years of relevant experience and/or successful completion of the Eskom/Eskom subsidiaries Graduate in Training Programme in Environment Management.": "Strong drive to learn.",
-  "Integrity.": "Safety consciousness.",
-  "Professionalism.": "Honesty.",
-  "Trustworthiness.": "Entrepreneurial mind-set.",
-  "Self-starter.": "Deliver on expectations.",
-  "Results and delivery focused.": "Work as part of a team.",
-  "Environmental impact assessments.": "Approval processes for statutory environmental approvals applicable to the designated business area.",
+  "2 years of relevant experience and/or successful completion of the Eskom/Eskom subsidiaries Graduate in Training Programme in Environment Management.": "Link technical and legal aspects related to environmental compliance issues.",
+  "Environmental management systems (ISO 14001).": "Environmental impact assessments.",
+  "Approval processes for statutory environmental approvals applicable to the designated business area.": "e. g. environmental authorisation, waste management, water usage, atmospheric emission licenses, tree cutting permits.",
   "Environmental risk and due diligence assessments.": "Environmental law.",
   "Environmental auditing.": "Environmental incident investigations.",
-  "Eskom business policies, procedures and directives.": "Strong communication.",
+  "Eskom business policies, procedures and directives.": "Design and test solutions to problems and formulate plans.",
+  "Environmental national, provincial, local by-law statutory/legislative requirements.": "Strong communication.",
   "Diversity management.": "Apply analytical and logical thinking.",
   "Gather and analyse information.": "Attention to detail.",
-  "Conflict resolution and negotiation.": "Should demonstrate in practice the ability to interact with and mobilise stakeholders.",
+  "Conflict resolution and negotiation.": "Demonstrate in practice the ability to interact with and mobilise stakeholders.",
   "Presentation.": "Multi-disciplinary problem solving.",
   "documents": [
    "CV",
@@ -48,9 +43,9 @@
   ],
   "about_employer": "Eskom is a major electricity generation and distribution company in South Africa.",
   "mistakes": [
-   "Not mentioning the 2 years of experience or the Graduate in Training Programme. Include this information in your application materials."
+   "Not sending a CV with certified copies and a Z83 form. Include these documents with your application."
   ],
-  "Not including the NQF7 level and 360 credits in the qualification. Add these details to your application.": "Not sending a CV with certified copies and a Z83 form. Include these documents with your application."
+  "Not mentioning the Eskom Graduate in Training Programme completion. Include this if applicable.": "Not linking technical and legal aspects related to environmental compliance issues. Ensure you demonstrate this knowledge."
  },
- "rules": 2
+ "rules": 3
 }

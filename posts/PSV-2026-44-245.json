@@ -2,33 +2,30 @@
  "id": "PSV-2026-44-245",
  "hash": "280828c4a7ef0239",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "IT is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Water and Sanitation is hiring a Deputy Director: Corporate Support Services in Kimberley, Northern Cape. The role involves managing corporate support services and ensuring compliance with policies and procedures.",
   "read_first": "Applicants must have a NQF level 7 qualification in Public Administration or related field. They must have 5 years management experience at Assistant Director level. A valid unexpired driver’s license is required.",
   "duties": [
-   "Oversee corporate support services functions like HR, IT, communication, and security.",
-   "Lead development and implementation of the operational plan.",
-   "Compile monthly, quarterly, and annual reports.",
+   "Oversee HR Management, Information Technology, Communication, Auxiliary Services, Employee Health and Wellness, Occupational Health and Safety, Safety and Security, and Labour Relations.",
+   "Lead development and implementation of Corporate Support Services Operational Plan.",
+   "Compile and submit monthly, quarterly, and annual reports for the component.",
    "Manage budget and procurement processes.",
-   "Support the Provincial Head on events and business continuity.",
+   "Support the Provincial Head on event, information and business continuity management.",
    "Analyse policies and recommend amendments.",
-   "Manage the audit process.",
-   "Ensure policy implementation and compliance.",
-   "Build business partnerships with line management.",
+   "Manage audit process.",
+   "Ensure implementation of policies and compliance.",
+   "Ensure Corporate Services forms business partnership with line management.",
    "Manage and supervise human resources."
   ],
   "requirements": [
    "A relevant NQF level 7 qualification in Public Administration/Public Management/Human Resource Management/Industrial Psychology. 5 years management experience in corporate support environment at Assistant Director level.",
-   "Disclosure of a valid unexpired driver’s license.",
+   "The disclosure of a valid unexpired driver’s license.",
    "Knowledge of policy development and implementation.",
    "Knowledge of Administration processes.",
    "Knowledge of human Resource Management.",
@@ -44,10 +41,11 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is responsible for water and sanitation service management in the Northern Cape province.",
+  "about_employer": "The Department of Water and Sanitation is looking for a Deputy Director to manage corporate support services in the Northern Cape.",
   "mistakes": [
-   "Mentioning IT in duties. The advert does not mention IT, so do not include it. Sending a CV without the reference number. Include the reference number 211226/10 in your application."
+   "Mentioning IT skills as a requirement. The advert does not mention IT as a requirement. Including competencies as requirements. The advert lists competencies but does not say they are requirements. Using 'IT' instead of 'Information Technology'. The advert uses 'Information Technology' not 'IT'."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

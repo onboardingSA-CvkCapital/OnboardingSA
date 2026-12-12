@@ -2,55 +2,51 @@
  "id": "KZNH-UMZIN-06-2026-b6c79",
  "hash": "1fd71c77e13cd4d1",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Proof of previous and / or Current Employment verified, signed and stamped by HR Department/ Employer.",
-  "not supported by the advert: Attach Proof of previous and / or Current Employment verified, signed and stamped by HR Department/ Employer.",
-  "not supported by the advert: Aclear understating of challenges facing the Public Sector.",
-  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Clinical Programme Coordinator for Healthy lifestyle, School Health and Oral Health. The post is based in UMZINYATHI HEALTH DISTRICT OFFICE and involves managing health programmes for learners, educators and school communities.",
-  "read_first": "Applicants must have a B Degree or National Diploma in Nursing. They must have at least 7 years of nursing experience after registration with SANC. A valid Driver's License - Code 8 plus is required.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Clinical Programme Coordinator - Healthy lifestyle, School Health and Oral Health. The post is based in UMZINYATHI HEALTH DISTRICT OFFICE and is permanent.",
+  "read_first": "You must have a B Degree or National Diploma in Nursing. You need at least 7 years of nursing experience after registration with SANC. You must have a valid Driver's License - Code 8.",
   "duties": [
-   "Provide leadership for School Health, healthy lifestyle and Oral Health programmes.",
+   "Provide leadership for School Health, healthy lifestyle, and oral health programmes.",
    "Develop the District School Health Plan.",
    "Coordinate the Integrated School Health Programme.",
    "Align programme priorities with Annual Performance Plans.",
    "Review programmes and engage stakeholders.",
    "Guide school health teams.",
    "Screen learners in priority grades.",
-   "Strengthen health screenings for vision, hearing, oral health and nutrition.",
+   "Strengthen health screenings for vision, hearing, oral health, nutrition, and growth.",
    "Identify learners needing referrals.",
    "Support health campaigns in schools."
   ],
   "requirements": [
    "Grade 12/Mattic certificate.",
    "B Degree or National Diploma in Nursing.",
-   "Minimum of 7 years nursing experience after registration with SANC.",
+   "Minimum 7 years nursing experience after registration with SANC in General Nursing.",
    "Current Registration with SANC.",
-   "Valid Driver's License - Code 8 plus.",
+   "Valid Driver's License - Code 8.",
    "Proof of Computer Literacy - Ms Office (Word, Excel, Outlook & PowerPoint).",
-   "Primary Health Care Experience in School Health.",
+   "Attach verified employment proof.",
+   "Primary Health Care experience in School Health.",
    "Experience in Health Promotion.",
-   "Project Management.",
-   "Excellent management, facilitation, communication and interpersonal skills.",
-   "Report writing abilities.",
-   "Computer Skills."
+   "Empathy and counseling skills.",
+   "Ability to make independent decisions.",
+   "Ability to prioritize and comply with timeframes."
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "detailed CV",
+   "proof of previous or current employment verified and stamped by HR Department/ Employer"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is looking for someone to manage health programmes in the UMZINYATHI HEALTH DISTRICT OFFICE.",
+  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post in UMZINYATHI HEALTH DISTRICT OFFICE.",
   "mistakes": [
-   "Sending a CV without the SANC registration number. Add your number at the top of your CV. Not using the Z83 form. Use the new Z83 form as specified."
+   "Mentioning Project Management. Do not include skills not in the advert. Mentioning Excellent management, facilitation, communication and interpersonal skills. Do not include skills not in the advert. Mentioning Report writing abilities. Do not include skills not in the advert. Mentioning Computer Skills. Do not include skills not in the advert."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

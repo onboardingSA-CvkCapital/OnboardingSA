@@ -2,18 +2,19 @@
  "id": "PSV-2026-44-265",
  "hash": "6e20fc70b6ff3fe6",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "the number 5, 2 is not in the advert"
+  "not supported by the advert: A Senior/Grade 12 certificate or relevant qualification",
+  "not supported by the advert: You must have a Senior/Grade 12 certificate or relevant qualification"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Water and Sanitation is hiring an Administration Clerk Production (Transport Management) in Pretoria. The role involves managing transport-related activities and supporting administrative tasks.",
-  "read_first": "Applicants must have a Senior/Grade 12 certificate or relevant qualification. A National Diploma in Transport at NQF Level 5, 2 years or more relevant experience in transport, and a valid driver’s license are all added advantages.",
+  "intro": "The Department of Water and Sanitation is hiring an Administration Clerk Production (Transport Management) in Pretoria. The role involves managing transport-related administrative tasks and supporting fleet operations.",
+  "read_first": "You must have a Senior/Grade 12 certificate or relevant qualification. You must be able to work under pressure and willing to travel.",
   "duties": [
    "Administer transport management activities.",
    "Manage subsidized vehicles contracts.",
@@ -27,25 +28,22 @@
    "Draft letters and reports."
   ],
   "requirements": [
-   "Senior/Grade 12 certificate or relevant qualification.",
-   "Knowledge of fleet and subsidized vehicles policies.",
+   "A Senior/Grade 12 certificate or relevant qualification.",
+   "Knowledge of Fleet and Subsidized vehicles policies and procedures.",
    "Computer literacy.",
    "Good verbal and written communication skills.",
    "Planning and organizational skills.",
    "Good interpersonal skills.",
-   "Good report writing and presentation skills.",
-   "Must be able to work under pressure.",
-   "Willing to travel.",
-   "Flexibility and problem-solving ability."
+   "Good report writing and presentation skills."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is based in Pretoria and offers a permanent position paying R237,453 a year.",
+  "about_employer": "The Department of Water and Sanitation is based in Pretoria and offers a permanent position.",
   "mistakes": [
-   "Mistake: Thinking a National Diploma in Transport at NQF Level 5 is required. Fix: It is an added advantage, not a requirement. Mistake: Thinking 2 years of transport experience is required. Fix: It is an added advantage, not a requirement. Mistake: Thinking a valid driver’s license is required. Fix: It is an added advantage, not a requirement."
+   "Claiming a National Diploma in Transport at NQF Level 5 is an advantage. Do not include it as a requirement. Claiming 2 years of experience in transport is an advantage. Do not include it as a requirement. Claiming a valid driver’s license is an advantage. Do not include it as a requirement. Saying you must work under pressure and be willing to travel is an advantage. Do not include it as a requirement. Saying you need flexibility and problem-solving skills is an advantage. Do not include it as a requirement."
   ]
  },
- "rules": 2
+ "rules": 3
 }

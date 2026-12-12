@@ -2,18 +2,15 @@
  "id": "eskom_re-advert-manager-standard-projects-technical-northern-portf",
  "hash": "8e4869087976bbff",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: The advert says nothing about the employer."
- ],
- "post": null,
- "draft": {
-  "intro": "Eskom is looking for a Manager Standard Projects Technical - Northern Portfolio. The role involves managing projects efficiently and ensuring they meet cost, quality and time targets. The position is based in Megawatt Park, Sunninghill.",
-  "read_first": "Applicants must have a B-Degree/ B Tech/ Advanced Diploma in Built Environment/ Commerce/ Human Sciences at NQF7 with 360 credits. They must have 5 years’ experience in Project Management or Construction management in the built environment.",
+ "problems": [],
+ "post": {
+  "intro": "Eskom is looking for a Manager Standard Projects Technical - Northern Portfolio. The role is based in International and involves managing engineering and technology projects efficiently.",
+  "read_first": "Applicants must have a B-Degree/ B Tech/ Advanced Diploma in Built Environment/ Commerce/ Human Sciences at NQF7 with 360 credits. They must have 5 years’ experience in Project Management/ Construction management in built environment.",
   "duties": [
    "Monitor projects and control cost, time and quality.",
    "Develop a project plan from concept to completion.",
@@ -28,10 +25,11 @@
    "Experience: 5 years’ experience in Project Management/ Construction management in built environment."
   ],
   "documents": [],
-  "about_employer": "Eskom is the national electricity utility of South Africa. The advert says nothing about the employer.",
+  "about_employer": "",
   "mistakes": [
-   "Not including the NQF7 level in the qualification. Add the NQF7 level in your qualification. Not mentioning the 360 credits. Include the 360 credits in your qualification."
+   "Not including the required qualification in the application. Make sure to include your qualification details. Not having the correct experience in Project Management/ Construction management in built environment. Ensure your experience matches the requirement."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

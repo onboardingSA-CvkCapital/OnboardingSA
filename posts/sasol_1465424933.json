@@ -2,29 +2,25 @@
  "id": "sasol_1465424933",
  "hash": "05ef604a2672614a",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "SANC is not in the advert",
-  "CV is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "Sasol is looking for a QA/QC Inspector in Secunda, Mpumalanga. The role involves ensuring quality control and inspection of PSV’s and related equipment.",
+ "problems": [],
+ "post": {
+  "intro": "Sasol is looking for a QA/QC Inspector in Secunda, Mpumalanga. The role involves ensuring quality control and inspection of technical work according to specifications.",
   "read_first": "Applicants must have a Matric/N3 with Maths and Science. They must also have NQF4 (Mechanical). At least 4 years of relevant experience is required.",
   "duties": [
    "Inspect all refurbishment PSV’s for quality",
-   "Check quality of jobs and clarify scope of work",
+   "Control quality of jobs and clarify scope",
    "Report all non-conformances",
-   "Maintain final store by sequencing, storing and stacking",
+   "Maintain final store with proper sequencing and storage",
    "Work with Inspection Department Inspectors",
    "Package and deliver PSV’s",
-   "Talk to clients about required jobs",
-   "Do office administration",
-   "Communicate effectively with others",
+   "Negotiate with clients about required jobs",
+   "Perform office administration tasks",
+   "Communicate effectively with team and clients",
    "Train subordinates and junior staff"
   ],
   "requirements": [
@@ -33,18 +29,19 @@
    "Diploma in quality management (wish)",
    "Computer Literate (minimum SAP, Excel and Word Experience)",
    "+4 years relevant experience",
-   "At least have an experience (PSV’s and Level glasses)",
+   "Experience with PSV’s and Level glasses",
    "Knowledge of Sasol specification",
    "SAP system experience",
    "Material and spares identification experience",
-   "Sound knowledge and understanding of Valves shop and needs of customer"
+   "Sound knowledge of Valves shop and customer needs"
   ],
   "documents": [],
-  "about_employer": "Sasol is a major employer in South Africa, known for its work in the energy and chemical industries.",
+  "about_employer": "Sasol is a major employer in South Africa, known for its operations in the energy and chemical sectors.",
   "mistakes": [
-   "Not including the SANC registration number. Add your number at the top of your CV.",
-   "Not sending a CV. Include your CV with your application."
+   "Mentioning 'At least have an experience (PSV’s and Level glasses)' is not supported by the advert. Remove this phrase.",
+   "Using 'must' and 'wish' for qualifications may confuse applicants. Clarify the requirements as stated."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

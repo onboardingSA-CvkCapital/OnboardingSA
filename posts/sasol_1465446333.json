@@ -2,51 +2,54 @@
  "id": "sasol_1465446333",
  "hash": "132f732badcd0028",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "the number 5 is not in the advert",
-  "the number 83 is not in the advert",
-  "ID is not in the advert"
+  "the number 5 is not in the advert"
  ],
  "post": null,
  "draft": {
   "intro": "Sasol is looking for a Logistics and Marketing Support Manager in Secunda, Mpumalanga. The role involves managing marketing activities to strengthen the brand and increase sales.",
   "read_first": "Applicants must have a degree in Marketing or a related field. They must have at least 5 years of experience in marketing. A valid driver's licence is required.",
   "duties": [
-   "Formulate a Mobility Solutions Sponsorship strategy.",
-   "Conduct research to determine exposure and awareness levels.",
-   "Ensure sponsorship properties are designed and managed according to set principles.",
-   "Develop and revise sponsorship responses.",
-   "Revisit objectives to check synergy with sponsorship properties.",
-   "Manage key sponsorship stakeholder relationships.",
-   "Monitor team performance for Sponsorship Practitioner.",
-   "Conduct research to determine the fit of Sponsorship Platforms.",
-   "Manage the full scope of service within budget.",
-   "Share knowledge with Group Brand & Sponsorship colleagues."
+   "Develop a Mobility Solutions Sponsorship strategy aligned with brand marketing goals",
+   "Research exposure and awareness levels to measure ROI and business impact",
+   "Design, plan, and manage sponsorship properties according to set principles and objectives",
+   "Create and update sponsorship responses through research and development",
+   "Review sponsorship objectives to ensure alignment with recommended properties",
+   "Manage relationships with key sponsorship stakeholders and contracts",
+   "Perform performance management for the Sponsorship Practitioner team",
+   "Research and develop sponsorship platforms to meet business objectives",
+   "Manage sponsorship activities within budget and coordinate with business units",
+   "Share knowledge and collaborate with Group Brand & Sponsorship colleagues"
   ],
   "requirements": [
-   "A degree in Marketing or a related field.",
-   "At least 5 years of experience in marketing.",
-   "A valid driver's licence.",
-   "Knowledge of brand marketing objectives.",
-   "Experience in creating and implementing profitable plans.",
-   "Ability to manage promotions and advertising activities.",
-   "Understanding of brand identity.",
-   "Experience in sponsorship research and development.",
-   "Experience in managing sponsorship contracts.",
-   "Experience in performance management.",
-   "Experience in coordinating with business units.",
-   "Experience in participating in communications forums."
+   "Degree in Marketing or related field",
+   "At least 5 years' experience in marketing",
+   "Valid driver's licence",
+   "Knowledge of brand marketing objectives",
+   "Ability to manage sponsorship stakeholder relationships",
+   "Experience in performance management",
+   "Research and development skills for sponsorship platforms",
+   "Budget management skills for sponsorship activities",
+   "Coordination skills with business units",
+   "Knowledge sharing and collaboration skills",
+   "Participation in Sasol wide communications forums"
   ],
-  "documents": [],
-  "about_employer": "Sasol is a company that focuses on developing, positioning, and promoting its products to boost sales and strengthen its brand.",
+  "documents": [
+   "CV",
+   "Certified copies of documents",
+   "Z83 form"
+  ],
+  "about_employer": "Sasol is a leading company in the energy and chemical industry with a focus on sustainable solutions.",
   "mistakes": [
-   "Mentioning ID number. Do not include ID details. Mentioning number 5. The advert does not mention a number 5. Mentioning number 83. The advert does not mention a number 83."
+   "Mentioning a degree not stated in the advert. Only state the degree as written.",
+   "Including a number not in the advert. Remove any numbers not specified.",
+   "Adding extra details not in the advert. Only include what is stated."
   ]
  },
- "rules": 2
+ "rules": 3
 }

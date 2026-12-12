@@ -4,30 +4,27 @@
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Preference will be given to African males, African females, White males and persons with disabilities."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Trade, Industry and Competition is looking for a Director: Strategic Partnership and Customer Care in Cape Town. The role involves building strategic partnerships and managing customer care to support economic growth.",
-  "read_first": "Applicants must have a qualification at NQF level 7 in Economics/Commerce or a relevant field. They must have 5 years of managerial experience in economic, industrial or trade environments.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Trade, Industry and Competition is looking for a Director: Strategic Partnership and Customer Care. The post is based in Cape Town Office, Western Cape. The role involves building strategic partnerships and managing customer care to support the DTIC’s incentive schemes.",
+  "read_first": "Applicants must have a qualification at NQF level 7 in Economics/Commerce or a relevant field. They must have 5 years’ experience in middle or senior management. Preference is given to African males, African females, White males and persons with disabilities.",
   "duties": [
    "Establish and manage strategic partnerships with key stakeholders.",
    "Create and maintain structured platforms for engagement between the DTIC and other bodies.",
    "Develop and execute a stakeholder engagement plan.",
    "Coordinate joint programmes to improve industrial competitiveness.",
    "Design, implement and oversee a customer care framework.",
-   "Establish clear service standards and turnaround times for customer queries.",
-   "Design, implement and oversee an end-to-end customer care framework.",
-   "Establish clear service standards and turnaround times for customer queries.",
+   "Establish clear service standards and turnaround times.",
+   "Design, implement and oversee a customer care framework.",
+   "Establish clear service standards and turnaround times.",
    "Direct customer feedback mechanisms to measure satisfaction.",
    "Ensure digital channels are updated with accurate information."
   ],
   "requirements": [
-   "Qualification at NQF level 7 as recognised by the SAQA in Economics/Commerce or relevant qualification. 5 years’ experience at middle/senior managerial level in an economic, industrial or trade environment in the public/private sector.",
+   "A qualification at NQF level 7 as recognised by the SAQA in Economics/Commerce or relevant qualification. 5 years’ experience at middle/senior managerial level in an economic, industrial or trade environment in the public/private sector.",
    "Computer Literacy (Microsoft Office Package), Project Management.",
    "Experience in strategic capability and leadership skills, project management, financial management, change management, people management and empowerment.",
    "Communication skills (verbal and written) and competent communicator, presentation skills, planning and organising, analytical and thinking skills, client orientation and customer focus.",
@@ -39,10 +36,12 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Trade, Industry and Competition is based in Cape Town and offers a permanent position paying R1,317,384 a year.",
+  "about_employer": "The Department of Trade, Industry and Competition is a government department responsible for promoting economic growth, industrial competitiveness, and job creation.",
   "mistakes": [
-   "Mentioning preference for certain groups in the application. Do not mention any preference in the application. Sending an incomplete application without the reference number. Include the reference number in the subject line of your email."
+   "Not including the reference number in the subject line. Add the reference number to the subject line of your email.",
+   "Not using the new Z83 form. Use the new Z83 form and attach it with your application."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

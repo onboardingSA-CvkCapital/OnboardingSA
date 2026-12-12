@@ -2,50 +2,54 @@
  "id": "KZNH-PSH-32-2026-77400",
  "hash": "c9ad55ed4b46ac6e",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Failing to use the Z83 form. Use the new Z83 form and attach it with your CV."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Enrolled Nurse- (Grade 1) at PORT SHEPSTONE REGIONAL HOSPITAL. The job involves providing basic clinical nursing care and supporting patient treatment in various wards.",
-  "read_first": "Applicants must have a Grade 12 / Matric or Equivalent. They must also have a Certificate as an Enrolled Nurse and be currently registered with the SANC as Enrolled Nurse. Current SANC receipt for 2026 is required.",
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Enrolled Nurse- (Grade 1). The post is based at PORT SHEPSTONE REGIONAL HOSPITAL- (VARIOUS WARDS). The job involves providing nursing care and supporting patient treatment.",
+  "read_first": "You must have a Grade 12 / Matric or Equivalent. You must be registered with the SANC as an Enrolled Nurse. You must have a current SANC receipt for 2026. You must live in KwaZulu-Natal.",
   "duties": [
-   "Develop and implement basic patient care plans"
+   "Develop patient care plans",
+   "Provide nursing care",
+   "Use resources effectively",
+   "Maintain professional standards",
+   "Check patient vital signs",
+   "Keep patients clean and comfortable",
+   "Watch for patient reactions to treatment",
+   "Help with wound healing and skin protection",
+   "Prepare for ward procedures",
+   "Care for dying and deceased patients"
   ],
-  "Provide basic clinical nursing care to patients and monitor their vital signs and reactions to treatments and medication”, ": "Maintain professional growth and ethical standards",
-  "Promote and maintain hygiene, comfort, and reassurance for patients”, ": "Supervise and maintain fluid balance, oxygen, and sensory functions of patients”, ",
-  "Promote healing of wounds, fractures, and skin protection”, ": "Prepare for and assist with ward-specific procedures”, ",
-  "Care for dying and deceased patients”, ": "Direct relatives or friends to the appropriate person for enquiries”, ",
-  "Assist the charge sister to provide a safe and therapeutic environment”, ": "Provide nursing assistance to medical and other nursing professionals”, ",
-  "Communicate with colleagues and patients to deliver quality, holistic care”, ": "Coordinate, organise, and control activities, personnel, and equipment under supervision”, ",
-  "Identify development needs of self and co-workers and communicate for training”, ": "Maintain client satisfaction through quality service and nursing care”, ",
-  "Provide health education based on knowledge and practice”, ": "Utilise equipment proficiently and promote its safekeeping and recording”, ",
-  "Maintain accurate patient records and statistics”": "",
   "requirements": [
-   "No Experience Required"
+   "No Experience Required",
+   "Grade 12 / Matric or Equivalent",
+   "Certificate as an Enrolled Nurse",
+   "Current registration with the SANC as Enrolled Nurse",
+   "Current SANC receipt for 2026",
+   "Knowledge of Nursing care procedure",
+   "Nursing statutes and other relevant framework such as, Nursing Act, Occupational Health and Safety Act",
+   "Patient right charter, Batho Pele Principle, Public service regulations, Labour relations Act, Disciplinary code of Conduct and Procedure and Grievance Procedure",
+   "Basic communication and writing skills",
+   "Basic writing skills",
+   "Ability to function as part of the team",
+   "Basic interpersonal skills"
   ],
-  "Other Benefits: 13th Cheque, Medical Aid (optional) and Housing Allowance (employee must meet prescribed requirements)”, ": "Grade 12 / Matric or Equivalent”, ",
-  "Certificate as an Enrolled Nurse”, ": "Current registration with the SANC as Enrolled Nurse”, ",
-  "Current SANC receipt for 2026”, ": "Knowledge of nursing care procedures”, ",
-  "Nursing statutes and other relevant frameworks such as Nursing Act, Occupational Health and Safety Act”, ": "Patient Right Charter, Batho Pele Principle, Public Service Regulations, Labour Relations Act, Disciplinary Code of Conduct and Procedure and Grievance Procedure”, ",
-  "Basic communication and writing skills”, ": "Basic writing skills”, ",
-  "Ability to function as part of a team”, ": "Basic interpersonal skills”, ",
-  "Elementary facilitation skills”": "",
   "documents": [
    "Detailed application for employment (Z83)",
    "Curriculum Vitae"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is responsible for providing healthcare services in the province.",
+  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post at PORT SHEPSTONE REGIONAL HOSPITAL.",
   "mistakes": [
-   "Not including the SANC registration number on the CV. Add your SANC registration number at the top of your CV.",
-   "Failing to use the Z83 form. Use the new Z83 form and attach it with your CV."
-  ],
-  "Failing to use the Z83 form. Use the new Z83 form and attach it with your CV.": ""
+   "Sending a CV without the SANC registration number. Add your number at the top of your CV.",
+   "Not including the reference number PSH 32/2026. Make sure to quote it in your application.",
+   "Not using the Z83 form. Always use the new Z83 form when applying."
+  ]
  },
- "rules": 2
+ "rules": 3
 }

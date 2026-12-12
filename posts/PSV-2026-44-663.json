@@ -2,12 +2,39 @@
  "id": "PSV-2026-44-663",
  "hash": "7cc116c0cfcecfd1",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "ZIP is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Office of the Premier (Limpopo) is hiring a State Accountant: Budget Planning in Polokwane. The job involves assisting with budget planning and related financial tasks.",
+  "read_first": "Applicants must have a National Senior Certificate and an undergraduate qualification in Financial Management or equivalent. They must have 2 years’ experience in Financial or Budget Management.",
+  "duties": [
+   "Assist in budget planning",
+   "Distribute monthly expenditure reports",
+   "Distribute monthly commitment reports",
+   "Complete cash flow activities"
+  ],
+  "requirements": [
+   "National Senior Certificate",
+   "Undergraduate qualification (NQF 6) in Financial Management",
+   "Equivalent qualification in the relevant field/area as recognized by SAQA",
+   "2 years’ experience in Financial/Budget Management"
+  ],
+  "documents": [
+   "Curriculum Vitae (CV) in PDF",
+   "Z83 application form",
+   "Certified copies"
+  ],
+  "about_employer": "The Office of the Premier (Limpopo) is based in Polokwane and offers a permanent position.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form.",
+   "Sending documents in formats other than PDF. Only send CVs in PDF.",
+   "Not quoting the reference number. Quote OTP: 11/26/15 when applying."
+  ]
+ },
+ "draft": null,
+ "rules": 3
 }

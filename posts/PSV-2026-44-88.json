@@ -2,28 +2,25 @@
  "id": "PSV-2026-44-88",
  "hash": "4045a981c3379d2a",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A valid driver’s license is needed.",
-  "not supported by the advert: Candidates must have completed the Pre-entry Certificate for SMS as endorsed by NSG.",
-  "not supported by the advert: certified documents/copies of qualifications",
-  "not supported by the advert: other relevant documents"
+  "not supported by the advert: A valid driver’s license is essential.",
+  "not supported by the advert: Pre-entry certificate into SMS as endorsed by NSG."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Higher Education and Training is looking for a Director: Cet Student Resourcing and Support in Pretoria. The role involves leading student support services and managing resources for community education and training.",
-  "read_first": "Applicants must have a Bachelor’s Degree or Advanced Diploma at NQF Level 7 in Education or related field. They must have at least 5 years of managerial experience. A valid driver’s license is needed. Candidates must have completed the Pre-entry Certificate for SMS as endorsed by NSG.",
+  "intro": "The Department of Higher Education and Training is hiring a Director: Cet Student Resourcing and Support in Pretoria. The role involves providing leadership in supporting students and managing resources for community education and training.",
+  "read_first": "Applicants must have a Bachelor’s Degree or Advanced Diploma (NQF Level 7) in Education or related field. They must have at least 5 years of managerial experience in student resourcing and support. A valid driver’s license is essential.",
   "duties": [
-   "Provide leadership in student support services.",
-   "Develop and monitor policies for community and student support.",
+   "Provide leadership in supporting students.",
+   "Develop and monitor policies for student and community support.",
    "Maintain relationships with disability organizations and publishers.",
    "Evaluate textbooks and manage a national catalogue.",
-   "Introduce learning resources in CET colleges.",
-   "Develop training programs for support services.",
+   "Assess learning resources and develop training programs.",
    "Create guidelines for support structures.",
    "Manage human resources, finances, and assets."
   ],
@@ -31,27 +28,24 @@
    "An appropriate Bachelor’s Degree/Advanced Diploma (NQF Level 7) in Education/Education Management/Public Management or related qualification.",
    "At least 5 years’ of experience at a middle/Senior Managerial level in Student Resourcing and Support environment.",
    "Knowledge of DHET’s strategic vision and priorities.",
-   "Thorough knowledge of legislation, policies and strategies governing student and community support services in CET Colleges in South Africa.",
+   "Thorough knowledge of legislation, policies and strategies governing student and community support services in CET Colleges.",
    "Understanding and knowledge of prescripts and legal frameworks applicable to the CET sector.",
    "Excellent project management, problem-solving, financial management, proposal, and report writing skills.",
    "Computer skills.",
-   "Ability to work under pressure and willingness to work extended hours.",
-   "Skills in teamwork, communication, leadership, and financial management.",
-   "Willingness to work irregular hours and travel extensively.",
+   "Ability to work under pressure.",
    "A valid driver’s license.",
    "Pre-entry certificate into SMS as endorsed by NSG."
   ],
   "documents": [
-   "a detailed Curriculum Vitae",
-   "a fully completed and signed Z83 form",
-   "certified documents/copies of qualifications",
-   "other relevant documents"
+   "New Z83 form",
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Higher Education and Training is responsible for higher education and training in South Africa.",
+  "about_employer": "The Department of Higher Education and Training is responsible for education, training development and assessment in South Africa.",
   "mistakes": [
-   "Mentioning a valid driver’s license as essential. The advert says it is needed, not essential. Remove the word 'essential'.",
-   "Including the Pre-entry Certificate as a requirement. The advert says it is a minimum entry requirement, not a requirement. Remove the word 'requirement'."
+   "Including details about the Z83 form and CV that are not in the advert. Only mention the new Z83 form and attach a detailed CV.",
+   "Mentioning that only shortlisted candidates will submit certified documents. The advert does not say this.",
+   "Including information about preference for candidates promoting representativity. The advert does not say this."
   ]
  },
- "rules": 2
+ "rules": 3
 }

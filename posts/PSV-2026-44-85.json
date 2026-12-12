@@ -2,14 +2,13 @@
  "id": "PSV-2026-44-85",
  "hash": "7414a11e963c27bf",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: A valid drivers license is required.",
-  "not supported by the advert: certified documents/copies of qualifications and other relevant documents"
+  "model error: timed out"
  ],
  "post": null,
  "draft": {
@@ -51,5 +50,5 @@
    "Mentioning a valid drivers license as a requirement when the advert says it is a requirement. Include it in the requirements section. Mentioning certified documents/copies of qualifications when the advert says shortlisted candidates will be required to submit them. Do not include them in the requirements section."
   ]
  },
- "rules": 2
+ "rules": 3
 }

@@ -2,13 +2,13 @@
  "id": "KZNH-MOSV09-2026-786c0",
  "hash": "0fd75abf08dbe502",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": true,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "model error: timed out"
  ],
  "post": null,
  "draft": {
@@ -48,5 +48,5 @@
   "documents": [],
   "about_employer": ""
  },
- "rules": 2
+ "rules": 3
 }

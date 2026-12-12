@@ -2,18 +2,20 @@
  "id": "PSV-2026-44-441",
  "hash": "6c74997619454e22",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Grade 12."
+  "not supported by the advert: Grade 12.",
+  "not supported by the advert: Valid driver’s licence (with exception of people with disabilities).",
+  "not supported by the advert: Knowledge of PFMA."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an Administrative Officer: Facilities and Record Management in Sekhukhune District. The role involves managing facilities and records in a government department.",
-  "read_first": "Applicants must have a NQF level 6 qualification in Public Management/Administration, Facilities Management or equivalent. They must have 2-3 years’ experience in facilities management. A valid driver’s licence is required unless the applicant has a disability.",
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an Administrative Officer: Facilities and Record Management in Sekhukhune District. The role involves managing office facilities and records.",
+  "read_first": "Applicants must have a NQF level 6 qualification in Public Management/Administration, Facilities Management Qualification or equivalent. They must have 2-3 years’ experience in facilities management.",
   "duties": [
    "Provide office accommodation.",
    "Develop and maintain rental accommodation database.",
@@ -27,25 +29,25 @@
   "requirements": [
    "Grade 12.",
    "NQF level 6 qualification in Public Management/Administration.",
-   "Facilities Management Qualification or equivalent as recognised by SAQA. 2-3 years’ experience in facilities management environment.",
+   "Facilities Management Qualification or equivalent qualification as recognised by SAQA. 2-3 years’ experience in facilities management environment.",
    "Valid driver’s licence (with exception of people with disabilities).",
    "Strong organizational skills.",
    "Communication skills.",
    "Interpersonal skills.",
    "Experience with technology and software.",
-   "Knowledge of working procedure in terms of the working government.",
+   "Knowledge of PFMA.",
+   "Computer proficiency.",
    "Problem-solving skills.",
-   "Customer service skills.",
-   "Knowledge of the PFMA."
+   "Customer service skills."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Sekhukhune District and is looking for an Administrative Officer: Facilities and Record Management.",
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Sekhukhune District.",
   "mistakes": [
-   "Not including Grade 12 in the requirements. Add Grade 12 to the requirements section. Not using the correct reference number. Include LDARD 68/12/2026 when applying."
+   "Not including Grade 12. Add Grade 12 to your application. Not including a valid driver’s licence. Include a valid driver’s licence unless you are disabled. Not including knowledge of PFMA. Add knowledge of PFMA to your application."
   ]
  },
- "rules": 2
+ "rules": 3
 }

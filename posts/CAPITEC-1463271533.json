@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "SANC is not in the advert",
-  "CV is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Capitec is hiring a Software Development Manager in Stellenbosch. The role involves leading technical teams to develop and maintain cash-device technology platforms for banking and financial services.",
   "read_first": "Applicants must have a Bachelor's Degree in Commerce or Information Technology - Computer Science. They must be willing to work in Stellenbosch. Experience in banking, fintech, payments, financial services or another high-volume transaction-processing environment is required.",
   "duties": [
@@ -48,5 +44,6 @@
    "Sending a CV without a clear criminal and credit record. Ensure your application includes proof of a clear criminal and credit record."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

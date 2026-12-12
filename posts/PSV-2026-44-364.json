@@ -2,46 +2,40 @@
  "id": "PSV-2026-44-364",
  "hash": "ba94c5f7e4e8e146",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Fight fires on the farm premises.(): Clean ditches and maintain drainage systems.",
-  "not supported by the advert: Build and repair fences around farmland.(): Perform basic vehicle maintenance tasks.",
-  "not supported by the advert: Keep a monthly logbook of vehicle kilometres and report defects to the Mechanical Workshop.(): Assist with fuel and oil dispensing and receiving.",
-  "not supported by the advert: Operate specialised machinery like harvesters and excavators.(): ",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified.",
-  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV as requested."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Tractor Driver Operator. The post is based in Glen Farm and involves operating tractors and other machinery for farming activities.",
-  "read_first": "Applicants must have a Basic education (literacy and numeracy - ABET level 2). They must have 1 Year appropriate experience. A valid driver’s license (Code EC1 with PDP) is required.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Tractor Driver Operator in Glen Farm. The job involves operating tractors and other machinery to carry out farming activities.",
+  "read_first": "Applicants must have ABET level 2 education. They must have a valid driver’s license (Code EC1 with PDP). They must have at least 1 year of relevant experience.",
   "duties": [
-   "Operate a tractor with various implements to assist with land cultivation."
+   "Operate a tractor with various implements to assist with farming activities.",
+   "Cultivate land.",
+   "Plant crops.",
+   "Till soil.",
+   "Harvest crops.",
+   "Transport goods.",
+   "Mow lawns.",
+   "Apply pesticides.",
+   "Apply chemical manure or fertilizer.",
+   "Irrigate and maintain equipment."
   ],
-  "Plant crops and harvest produce.": "Till the soil and prepare fields for planting.",
-  "Transport goods across the farm.": "Mow lawns and maintain grass areas.",
-  "Apply pesticides and fertilizers to crops.": "Irrigate and maintain farm equipment.",
-  "Fight fires on the farm premises.": "Clean ditches and maintain drainage systems.",
-  "Build and repair fences around farmland.": "Perform basic vehicle maintenance tasks.",
-  "Keep a monthly logbook of vehicle kilometres and report defects to the Mechanical Workshop.": "Assist with fuel and oil dispensing and receiving.",
-  "Operate specialised machinery like harvesters and excavators.": "",
   "requirements": [
-   "Basic education (literacy and numeracy - ABET level 2)."
+   "Basic education (literacy and numeracy - ABET level 2). Valid driver’s license (Code EC1 with PDP). 1 Year appropriate experience."
   ],
-  "Valid driver’s license (Code EC1 with PDP).": "1 Year appropriate experience.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is responsible for agricultural and environmental affairs in the province.",
+  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
   "mistakes": [
-   "Not quoting the reference number TD/FARM. Quote the reference number TD/FARM when applying."
-  ],
-  "Not using the new Z83 form. Use the new Z83 form as specified.": "Not attaching a detailed CV. Attach a detailed CV as requested."
+   "Not using the new Z83 form. Use the new Z83 form as specified.",
+   "Not attaching a detailed CV. Attach a detailed CV as requested."
+  ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

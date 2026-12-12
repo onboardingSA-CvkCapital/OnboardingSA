@@ -2,14 +2,13 @@
  "id": "PSV-2026-44-472",
  "hash": "7e7c13614474765b",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Using unsupported terms like 'sound knowledge of relevant prescripts'. Remove these. ",
-  "not supported by the advert: Including legislative framework knowledge as a competency. This is not stated in the advert."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
@@ -35,5 +34,5 @@
   ],
   "Using unsupported terms like 'sound knowledge of relevant prescripts'. Remove these.": "Including legislative framework knowledge as a competency. This is not stated in the advert."
  },
- "rules": 2
+ "rules": 3
 }

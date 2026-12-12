@@ -2,48 +2,40 @@
  "id": "KZNH-NGWE-07-2026-6155e",
  "hash": "1ed06091e9248a12",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Grade 01.",
-  "not supported by the advert: No experience required.",
-  "not supported by the advert: Grade 02.",
-  "not supported by the advert: A minimum of five (05 years relevant experience after registration with Health Profession Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry.",
-  "not supported by the advert: Grade 03.",
-  "not supported by the advert: A minimum of ten (10) years relevant experience after registration with the Health Profession Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Medical Specialist Grade 1, 2 &3 for Ngwelezane Hospital. The role involves providing specialist care to patients and managing clinical and administrative tasks.",
-  "read_first": "Applicants must have a Senior Certificate / Grade 12. They must be registered with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry. Experience requirements vary: Grade 01 needs no experience, Grade 02 needs none, and Grade 03 needs at least ten years of relevant experience.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Medical Specialist Grade 1, 2 &3. The post is based in Ngwelezane Hospital, KwaZulu-Natal. The role involves providing specialist care and managing patient treatment.",
+  "read_first": "Applicants must have a Senior Certificate / Grade 12. They must have a tertiary qualification in Health Science (MBChB). They must be registered with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry. They must have relevant experience as specified for each grade.",
   "duties": [
-   "Provide specialist care to patients requiring services within your specific domain.",
-   "Provide specialist care in the outpatient clinics.",
-   "Provide after-hours coverage in Psychiatry and ensure continuous clinical support to junior staff.",
-   "Undertake training of undergraduate and post graduate medical students and support relevant clinical research, clinical trials and CPD activities.",
-   "Conduct specialist regular ward rounds and administer expert interventions that will expedite the management of patient care.",
-   "Provide outreach to surrounding District Hospitals that refers patients to Ngwelezana Hospital.",
-   "Active participation in quality improvement programs including clinical audits and continuous professional development activities in Ngwelezana Hospital and Region 4.",
-   "Assist with the setting of protocols for management of patients, equipment and other relevant procedures.",
-   "Ensure equipment is maintained and functional at all times.",
-   "Attend to administrative matters as pertains to unit."
+   "Provide specialist care to patients.",
+   "Provide specialist care in outpatient clinics.",
+   "Provide after-hours coverage in Psychiatry.",
+   "Undertake training of medical students.",
+   "Conduct regular ward rounds.",
+   "Provide outreach to District Hospitals.",
+   "Participate in quality improvement programs.",
+   "Set protocols for patient management.",
+   "Ensure equipment is functional.",
+   "Attend to administrative matters."
   ],
   "requirements": [
    "Senior Certificate / Grade 12.",
-   "Appropriate qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry.",
-   "Appropriate tertiary qualification in the Health Science (MBChB).",
+   "Appropriate qualification for registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry.",
+   "Appropriate tertiary qualification in Health Science (MBChB).",
    "Initial and current registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry.",
-   "Proof of current and previous working experience endorsed by Human Resource department (certificate of service).",
-   "Applicants must submit confirmation letter of relevant experience from their supervisors in an official letterhead of the employer when they apply.",
-   "Grade 01.",
-   "No experience required.",
-   "Grade 02.",
-   "A minimum of five (05 years relevant experience after registration with Health Profession Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry.",
-   "Grade 03.",
-   "A minimum of ten (10) years relevant experience after registration with the Health Profession Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry."
+   "Proof of current and previous working experience.",
+   "Confirmation letter of relevant experience from supervisor.",
+   "A minimum of five (05) years relevant experience after registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry.",
+   "Sound clinical concept within the specific domain.",
+   "Ability to work in multidisciplinary team.",
+   "Teaching and supervisory skills.",
+   "Ability to diagnose and manage most common psychiatry conditions, including emergencies.",
+   "Good verbal and written communication skills."
   ],
   "documents": [
    "Z83 form",
@@ -51,8 +43,11 @@
   ],
   "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post at Ngwelezane Hospital.",
   "mistakes": [
-   "Not quoting the reference number NGWE 07/2026. Always include the reference number when applying. Not using the new Z83 form. Use the new Z83 form as specified. Not attaching a detailed CV. Include a detailed CV with your application."
+   "Mentioning Grade 01. The advert does not mention Grade 01. Remove it.",
+   "Mentioning 'No experience required'. The advert does not say this. Remove it.",
+   "Mentioning Grade 02. The advert does not mention Grade 02. Remove it."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

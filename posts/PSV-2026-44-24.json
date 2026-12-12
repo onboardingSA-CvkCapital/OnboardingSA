@@ -2,17 +2,17 @@
  "id": "PSV-2026-44-24",
  "hash": "af14390ebadb1544",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "HR is not in the advert"
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Cooperative Governance is looking for a Deputy Director: Recruitment and Selection in Pretoria. The role involves managing recruitment and selection processes and human resource strategies.",
+  "intro": "The Department of Cooperative Governance is hiring a Deputy Director: Recruitment and Selection in Pretoria. The role involves managing recruitment and selection processes and human resource strategies.",
   "read_first": "Applicants must have a 3-Year National Diploma or Bachelor’s Degree in Human Resources Management/Public Administration/Public Management at NQF Level 6/7. They must have 3-5 years’ experience in HR recruitment and selection.",
   "duties": [
    "Manage recruitment and selection processes.",
@@ -40,8 +40,8 @@
   ],
   "about_employer": "The Department of Cooperative Governance is based in Pretoria and offers a permanent position.",
   "mistakes": [
-   "Not including the reference number DD- RS/04 in the email. Quote the reference number when applying. Not using the new Z83 form. Use the new Z83 form as instructed."
+   "Not quoting the reference number DD- RS/04. Quote the reference number in your email. Sending an application without the Z83 form. Use the new Z83 form and attach it."
   ]
  },
- "rules": 2
+ "rules": 3
 }

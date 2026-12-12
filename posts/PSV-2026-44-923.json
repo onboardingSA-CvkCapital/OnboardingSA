@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "ZIP is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is hiring a Principal Language Practitioner based in Bojanala District Office. The role involves managing language-related activities and supporting translation and terminology work.",
   "read_first": "Applicants must have a Grade 12 Certificate and a National Diploma (NQF level 6) or Bachelor’s Degree (NQF level 7) in Social Sciences or Management. They must have at least two to three years of relevant experience.",
   "duties": [
@@ -43,5 +40,7 @@
   "mistakes": [
    "Attaching ZIP files instead of PDF. Use PDF format only. Sending multiple attachments instead of one. Combine Z83 and CV into one PDF file."
   ]
- }
+ },
+ "draft": null,
+ "rules": 3
 }

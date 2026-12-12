@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "SANC is not in the advert",
-  "CV is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is looking for a Middle Manager Loss Control in Sunninghill, Gauteng. The role involves leading investigations to ensure accountability and compliance.",
   "read_first": "Applicants must have a Bachelor’s Degree in Law or Commerce. They need seven years’ experience in a commercial environment.",
   "duties": [
@@ -36,5 +32,6 @@
    "Not including the SANC registration number. The advert does not mention a CV, so do not include it."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

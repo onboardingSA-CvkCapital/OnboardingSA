@@ -2,11 +2,44 @@
  "id": "PSV-2026-44-801",
  "hash": "32436b09fcf07fa9",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "not supported by the advert: You must live in Limpopo."
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring Library Assistants. The posts are in Vhembe and Waterberg districts. The job involves supporting library operations and services.",
+  "read_first": "Applicants must have a Grade 12 certificate or equivalent. No experience is mentioned. A valid driver’s licence is required unless the applicant has a disability. You must live in Limpopo.",
+  "duties": [
+   "Provide clerical support in the library",
+   "Support library administration tasks",
+   "Computerise library materials",
+   "Support awareness and collection development",
+   "Prepare library materials for shelving",
+   "Help manage the library's daily operations",
+   "Sort, shelf and organise library materials",
+   "Help track library assets",
+   "Assist users in finding reading and research materials",
+   "Help with counter, phone and email enquiries"
+  ],
+  "requirements": [
+   "NQF level 4/Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education",
+   "Undergraduate Qualification (NQF level 06/07) in Library and Information Studies/Library and Information Science or equivalent qualification related to the field as recognised by SAQA will be an added advantage",
+   "A valid driver’s licence (except for people with disabilities)"
+  ],
+  "documents": [
+   "Z83 form",
+   "Detailed CV"
+  ],
+  "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is an equal opportunity employer with employment equity targets.",
+  "mistakes": [
+   "Not quoting the correct reference numbers. Quote DSAC 2026/40, DSAC 2026/41, DSAC 2026/42 Vleifontein Library, DSAC 2026/43",
+   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV"
+  ]
+ },
+ "rules": 3
 }

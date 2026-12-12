@@ -6,30 +6,32 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Administer fleet management services”, "
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring two Admin Clerk: Fleet Services posts in Polokwane. The job involves managing subsidized transport and parking services within the department.",
-  "read_first": "Applicants must have Grade 12/Matric/NQF level 4 as recognized by SAQA. They must also have a valid driver’s license, except for persons with disability. Use the new Z83 form when applying.",
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring two Admin Clerk: Fleet Services posts in Polokwane. The job involves managing subsidized transport and parking within the department.",
+  "read_first": "Applicants must have Grade 12/Matric/NQF level 4 as recognized by SAQA. They must also have a valid driver’s license, except for persons with disability.",
   "duties": [
-   "Administer subsidized transport services"
+   "Administer subsidized transport"
   ],
-  "Administer fleet management services”, ": "",
+  "Administer parking within the department”, ": "Manage transport management services",
+  "Follow transport circulars”, ": "Apply public finance management act”, ",
+  "Apply public service act 1994”, ": "Apply public service regulations 2001 as amended”, ",
+  "Write reports”, ": "Communicate with others”, ",
+  "Negotiate with stakeholders”": "",
   "requirements": [
    "Grade 12 /Matric/NQF level 4 as recognized by SAQA"
   ],
-  "Valid driver’s license (with exception of person with disability)”, ": ", ",
-  "documents": [
-   "Z83 form",
-   "detailed CV"
-  ],
-  "about_employer": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is based in Polokwane.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as specified in the advert."
-  ]
+  "Valid driver’s license (with exception of person with disability)”, ": "Core and Process”, ",
+  "Knowledge of transport management”, ": "Knowledge of transport circulars”, ",
+  "Knowledge of public finance management act”, ": "Knowledge of public service act 1994”, ",
+  "Knowledge of public service regulations 2001 as amended”, ": "Communication skills”, ",
+  "Negotiating skills”, ": "Facilitation skills”, ",
+  "Report writing”, ": "Co-operation skills”, ",
+  "Liaison skills”, ": "Networking”"
  },
- "rules": 2
+ "rules": 3
 }

@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Valid driver’s license, with the exception of applicants with disabilities."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Deputy Project Manager in Inspectorate. The post is based in Waterberg District and involves managing road and drainage inspections.",
   "read_first": "Applicants must have a Grade 12/Matric certificate and a qualification at NQF level 6 in Civil Engineering or Survey Engineering. They must have 03 years of relevant experience in roads inspection at lower managerial level.",
   "duties": [
@@ -49,5 +46,6 @@
    "Not quoting the reference number S.4/3/10/57. Quote the reference number when applying. Not using the new Z83 form. Use the new Z83 form as instructed."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

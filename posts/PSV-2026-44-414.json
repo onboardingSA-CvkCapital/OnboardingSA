@@ -2,47 +2,58 @@
  "id": "PSV-2026-44-414",
  "hash": "8f0164e578a85f63",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Valid driver’s licence (with the exception of people with disabilities)."
+  "not supported by the advert: Coordinate the conducting of Human Resource Assessment.",
+  "not supported by the advert: Coordinate the development and implementation of Employment Equity Plan.",
+  "not supported by the advert: Supervise subordinates and utilise resources in accordance with relevant directives and Legislation.",
+  "not supported by the advert: Grade 12.",
+  "not supported by the advert: NQF level 6 qualification in Human Resource Management, Public Management or equivalent as recognised by SAQA.",
+  "not supported by the advert: Sound and in-depth knowledge of relevant prescripts and understanding of the legislative framework governing the Public Service i.e Public Service Act, Public Service Regulations, Labour Relations Act, Public Finance Management Act",
+  "not supported by the advert: Presentation Skills.",
+  "not supported by the advert: Communication Skills.",
+  "not supported by the advert: Negotiation Skills.",
+  "not supported by the advert: Time Management.",
+  "not supported by the advert: Interpersonal skills.",
+  "not supported by the advert: Attention to details.",
+  "not supported by the advert: Initiative.",
+  "not supported by the advert: Willingness to learn."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is looking for a Deputy Director: Human Resource Planning & Information. The role is based in Polokwane and involves managing human resource planning and information for the department.",
-  "read_first": "Applicants must have a Grade 12 and a NQF level 6 qualification in Human Resource Management, Public Management or equivalent. They must have 3-5 years of experience in a junior management position. A valid driver’s licence is required, except for people with disabilities.",
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Deputy Director: Human Resource Planning & Information. The post is based in Polokwane and involves managing human resource planning and information for the department.",
+  "read_first": "Applicants must have a Grade 12 and a NQF level 6 qualification in Human Resource Management, Public Management or equivalent. They must have 3-5 years of relevant experience in a junior management position.",
   "duties": [
-   "Develop and review the Human Resource Plan.",
-   "Conduct Human Resource Assessment.",
-   "Develop and implement the Employment Equity Plan.",
-   "Carry out employee satisfaction surveys and exit interviews.",
-   "Supervise subordinates and use resources according to directives and legislation."
+   "Coordinate the development and review of Human Resource Plan."
   ],
+  "Coordinate the conducting of Human Resource Assessment.": "Coordinate the development and implementation of Employment Equity Plan.",
+  "Coordinate employee satisfaction survey and exit interviews.": "Supervise subordinates and utilise resources in accordance with relevant directives and Legislation.",
   "requirements": [
-   "Grade 12 and NQF level 6 qualification in Human Resource Management, Public Management or equivalent as recognised by SAQA.",
-   "At least 3-5 years relevant experience in junior management position.",
-   "PERSAL Training Certificate.",
-   "Valid driver’s licence (with the exception of people with disabilities).",
-   "Sound knowledge of Public Service Act, Public Service Regulations, Labour Relations Act, Public Finance Management Act.",
-   "Computer Literacy.",
-   "Report Writing Skills.",
-   "Problem Solving Skills.",
-   "Creativity and Innovation.",
-   "Computer Skills.",
-   "Teamwork skills.",
-   "Enthusiasm and personal drive."
+   "Grade 12."
   ],
+  "NQF level 6 qualification in Human Resource Management, Public Management or equivalent as recognised by SAQA.": "At least 3-5 years relevant experience in junior management position.",
+  "PERSAL Training Certificate.": "A valid driver’s licence (with the exception of people with disabilities).",
+  "Sound and in-depth knowledge of relevant prescripts and understanding of the legislative framework governing the Public Service i.e Public Service Act, Public Service Regulations, Labour Relations Act, Public Finance Management Act": "Computer Literacy.",
+  "Presentation Skills.": "Report Writing Skills.",
+  "Communication Skills.": "Problem Solving Skills.",
+  "Negotiation Skills.": "Creativity and Innovation.",
+  "Time Management.": "Computer Skills.",
+  "Interpersonal skills.": "Teamwork skills.",
+  "Attention to details.": "Enthusiasm and personal drive.",
+  "Initiative.": "Management and organizational skills.",
+  "Willingness to learn.": "Leadership Skills",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
   "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Polokwane and is responsible for agriculture and rural development in the province.",
   "mistakes": [
-   "Claiming to live in Limpopo. The advert does not say this. Mentioning Human Resource Assessment. The advert says to coordinate the conducting of Human Resource Assessment. Mentioning Employment Equity Plan. The advert says to coordinate the development and implementation of Employment Equity Plan. Mentioning using resources in accordance with directives and legislation. The advert says to supervise subordinates and utilise resources in accordance with relevant directives and legislation. Mentioning Computer Literacy. The advert says Computer Literacy is required. Mentioning Report Writing Skills. The advert says Report Writing Skills is required. Mentioning Problem Solving Skills. The advert says Problem Solving Skills is required. Mentioning Creativity and Innovation. The advert says Creativity and Innovation is required. Mentioning Computer Skills. The advert says Computer Skills is required. Mentioning Teamwork skills. The advert says Teamwork skills is required. Mentioning Enthusiasm and personal drive. The advert says Enthusiasm and personal drive is required. Mentioning Management and organizational skills. The advert says Management and organizational skills is required. Mentioning Leadership Skills. The advert says Leadership Skills is required."
+   "Mentioning Grade 12 as a requirement. The advert does not state Grade 12 is required. It only mentions it as part of the qualification. Remove it from the requirements section."
   ]
  },
- "rules": 2
+ "rules": 3
 }

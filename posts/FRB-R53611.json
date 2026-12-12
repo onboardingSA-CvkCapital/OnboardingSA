@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 83 is not in the advert",
-  "Z83 is not in the advert",
-  "CV is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "FirstRand is hiring a Banking Advisor Wealth in Cape Town. The role involves managing private wealth clients and supporting sales and service activities.",
   "read_first": "Applicants must have a NQF7 Degree in Finance, Economics or Accounting. They must have 2 - 3 years’ experience in a banking or financial sales/service role.",
   "duties": [
@@ -40,5 +35,6 @@
    "Mentioning a CV in the application. The advert does not mention a CV. Mentioning Z83 form. The advert does not mention a Z83 form. Mentioning the number 83. The advert does not mention the number 83."
   ]
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

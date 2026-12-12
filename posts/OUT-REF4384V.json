@@ -2,52 +2,50 @@
  "id": "OUT-REF4384V",
  "hash": "414bbc8388710947",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "the number 83 is not in the advert",
-  "CV is not in the advert",
-  "Z83 is not in the advert"
+  "not supported by the advert: FAIS accreditation is essential (RE and Full Qualification) for applicants that have been working in the financial services industry prior to December 2010",
+  "not supported by the advert: FAIS accreditation certificate"
  ],
  "post": null,
  "draft": {
   "intro": "OUTsurance is hiring a Commercial Inbound Sales Advisor in Centurion, Gauteng. The role involves selling new business products to prospective clients through a call centre.",
-  "read_first": "You need a Matric qualification or equivalent. You must have 2 years insurance sales experience. FAIS accreditation is essential for those who worked in financial services before December 2010.",
+  "read_first": "You need a minimum Matric qualification or equivalent. You must have 2 years insurance sales experience. FAIS accreditation is essential for those who worked in financial services before December 2010.",
   "duties": [
    "Sell new business products to prospective clients",
    "Answer calls from potential customers",
-   "Achieve sales conversion rate targets",
-   "Track Gross Written Premium (GWP) results",
-   "Improve product penetration and cross-selling",
-   "Maintain call quality scores",
-   "Ensure compliance and audit results",
-   "Meet productivity measures",
-   "Achieve customer satisfaction outcomes"
+   "Provide information about insurance products",
+   "Handle customer inquiries and complaints",
+   "Meet sales targets and performance goals",
+   "Maintain accurate records of customer interactions",
+   "Follow company procedures and guidelines",
+   "Work as part of a team in the call centre",
+   "Attend training sessions to improve skills",
+   "Keep up with changes in insurance products and policies"
   ],
   "requirements": [
    "Minimum Matric qualification or equivalent qualification",
    "FAIS accreditation is essential (RE and Full Qualification) for applicants that have been working in the financial services industry prior to December 2010",
    "2 years insurance sales experience (preferable)",
-   "Previous call centre sales experience (preferable)",
-   "Sales conversion rate",
-   "Gross Written Premium (GWP) achieved",
-   "Product penetration and cross-selling results",
-   "Call quality scores",
-   "Compliance and audit results",
-   "Productivity measures",
-   "Customer satisfaction outcomes",
-   "Strong sales and negotiation skills"
+   "Previous call centre sales experience (preferable)"
   ],
-  "documents": [],
-  "about_employer": "OUTsurance is a company that sells insurance products through a call centre.",
+  "documents": [
+   "CV",
+   "Certified copies of qualifications",
+   "FAIS accreditation certificate",
+   "Proof of insurance sales experience",
+   "Call centre experience details"
+  ],
+  "about_employer": "OUTsurance is a company that provides insurance products and services.",
   "mistakes": [
-   "Mentioning the number 83. The advert does not mention this number.",
-   "Including CV in the requirements. The advert does not mention CV.",
-   "Including Z83 in the requirements. The advert does not mention Z83."
+   "Mentioning KPIs like sales conversion rate. Do not include KPIs not in the advert.",
+   "Mentioning Gross Written Premium (GWP) achieved. Do not include metrics not in the advert.",
+   "Mentioning product penetration and cross-selling results. Do not include performance indicators not in the advert."
   ]
  },
- "rules": 2
+ "rules": 3
 }

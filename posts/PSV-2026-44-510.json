@@ -2,23 +2,41 @@
  "id": "PSV-2026-44-510",
  "hash": "3c94dfad85341e66",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "\"requirements\" is missing or empty",
-  "\"mistakes\" is missing or empty"
+  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV as requested."
  ],
  "post": null,
  "draft": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring an Admin Officer: Secretariat of the House of Traditional Leaders in Polokwane. The role involves supporting the House of Traditional Leaders through administrative and secretarial duties.",
-  "read_first": "Applicants must have Matric plus an undergraduate qualification (NQF Level 6) in Public Management/Office Admin or related. At least 1 year relevant experience and a valid driver’s license is required (exception for persons with disability).",
+  "read_first": "Applicants must have Matric plus an undergraduate qualification (NQF Level 6) in Public Management/Office Admin or related. At least 1 year relevant experience and a valid driver’s license is required. Persons with disability may apply without a driver’s license.",
   "duties": [
    "Render house procedures during the official sitting"
   ],
-  "Facilitate communication services of the Provincial House”, ": "Render secretariat services of Portfolio Committees”, "
+  "Facilitate communication services of the Provincial House”, ": "Render secretariat services of Portfolio Committees",
+  "Provide logistical support for the House”, ": "Keep and maintain records of the activities of the House",
+  "requirements": [
+   "Matric plus an undergraduate qualification (NQF Level 6) in Public Management/Office Admin or related as recognized by SAQA"
+  ],
+  "At least 1 year relevant experience and valid driver’s license (with exception of person with disability)”, ": "Core And Process”, ",
+  "Competencies: Sound and in-depth knowledge of relevant prescripts”, ": "Application of the legislative framework governing the public service e.g. the Constitution of the RSA”, ",
+  "Framework Act 41”, ": "Limpopo House of Traditional Leaders Act”, ",
+  "Act No. 5 of 2005”, ": "Limpopo Traditional Leadership and Institutions Act”, ",
+  "Act No.6 of 2005”, ": "Circumcision Act, and Rules and Orders of the House”, ",
+  "Skills & Competencies: Organizing and Planning skills, Strategic Planning and Capacity building, Research and Analytical skills, Performance monitoring, Presentation skills, People management skills, Time management, Communication, both formal, and informal, Report writing skills”": "",
+  "documents": [
+   "Z83 form"
+  ],
+  "detailed CV”": "",
+  "about_employer": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is based in Polokwane and is responsible for Traditional Affairs.",
+  "mistakes": [
+   "Not quoting the reference number COGHSTA 84/26. Include the reference number in your application."
+  ],
+  "Not attaching a detailed CV. Attach a detailed CV as requested.": ""
  },
- "rules": 2
+ "rules": 3
 }

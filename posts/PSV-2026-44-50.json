@@ -2,7 +2,7 @@
  "id": "PSV-2026-44-50",
  "hash": "297c15c4d3681e6f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
@@ -13,11 +13,12 @@
  "post": null,
  "draft": {
   "intro": "The Department of Employment and Labour is hiring a Director: Financial Reporting. The post is based in Pretoria, Gauteng. The role involves managing financial reporting and compliance.",
-  "read_first": "Applicants must have an undergraduate qualification in Accounting/Finance/Business Management or Administration at NQF level 7. They must have 5 years of managerial experience. Priority will be given to Persons with disability, Indians and Whites.",
+  "read_first": "Applicants must have an undergraduate qualification in Accounting/Finance/Business Management or Administration at NQF level 7. They must have 5 years’ experience in financial management. Priority will be given to Persons with disability, Indians and Whites.",
   "duties": [
    "Manage the implementation of legislative prescripts and policies.",
    "Manage financial system operations.",
-   "Ensure compliance with statutory requirements and audit.",
+   "Ensure accurate financial reporting.",
+   "Manage compliance with statutory requirements.",
    "Manage resources in the Directorate."
   ],
   "requirements": [
@@ -27,21 +28,21 @@
    "Knowledge of relevant stakeholders.",
    "Knowledge of financial management models processes and techniques.",
    "Knowledge of data and records management.",
-   "Knowledge of customer service (Batho Pele Principles).",
-   "Knowledge of fund governance and risk management.",
-   "Knowledge of budgeting and financial management.",
+   "Knowledge of Customer Service (Batho Pele Principles).",
+   "Knowledge of Fund Governance and Risk Management.",
+   "Knowledge of Budgeting and Financial Management.",
    "Knowledge of COIDA.",
-   "Knowledge of public service regulation.",
-   "Knowledge of public service act."
+   "Knowledge of Public Service Regulation.",
+   "Knowledge of Public Service Act."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is hiring for a permanent post in Pretoria, Gauteng.",
+  "about_employer": "The Department of Employment and Labour is hiring for a permanent position in Pretoria, Gauteng.",
   "mistakes": [
-   "Mentioning priority groups in the requirements section. Move the note about priority groups to the 'read_first' section. Using 'NQF level 7' without explaining it. Add a brief explanation in the requirements section."
+   "Mentioning priority groups in the requirements section. Move this to the read_first section. Sending a CV without the reference number. Include HR 5/1/1/2/3/44 in the CV. Applying after the closing date. Submit applications by 21 December 2026 at 16:00 (walk-in) and 23:59 (online)."
   ]
  },
- "rules": 2
+ "rules": 3
 }

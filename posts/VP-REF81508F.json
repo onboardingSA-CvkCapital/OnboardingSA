@@ -2,25 +2,25 @@
  "id": "VP-REF81508F",
  "hash": "1dc015ce66928b65",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "CV is not in the advert",
-  "ID is not in the advert"
+  "not supported by the advert: Certificate of competency for specific locomotive classes.",
+  "not supported by the advert: Certificate of competency for train handling (Advantageous). 2 years’ experience on heavy vehicles (EC). 2 years’ operating a surface locomotive experience (Advantageous)."
  ],
  "post": null,
  "draft": {
   "intro": "Valterra Platinum is hiring a Transport Controller in Thabazimbi, Limpopo. The role involves organizing, planning, and monitoring the performance of Central logistics drivers.",
-  "read_first": "You need Grade 12. You must have 2 years’ experience on heavy vehicles (EC). You must have a valid driver’s license.",
+  "read_first": "Applicants must have Grade 12. They must have 2 years’ experience on heavy vehicles (EC). They must have a valid driver’s license.",
   "duties": [
    "Check road worthy certificates.",
    "Check public driving permits.",
    "Organize vehicle services.",
    "Inspect vehicles daily using check lists.",
-   "Monitor and organize mine transport logistics."
+   "Monitor mine transport logistics movements."
   ],
   "requirements": [
    "Grade 12.",
@@ -33,14 +33,13 @@
    "Valid driver’s license.",
    "Administrative procedures.",
    "Communication protocol.",
-   "Yard and Siding Layout and Working.",
-   "Administrative procedures."
+   "Yard and Siding Layout and Working."
   ],
   "documents": [],
-  "about_employer": "Valterra Platinum is hiring for a Transport Controller role in Thabazimbi, Limpopo.",
+  "about_employer": "Valterra Platinum is hiring a Transport Controller based in Thabazimbi, Limpopo.",
   "mistakes": [
-   "Mentioning a CV. The advert does not mention a CV. Mentioning documents like ID or driver’s licence. The advert does not ask for these. Mentioning salary or benefits. The advert does not mention salary or benefits."
+   "Including administrative procedures as a requirement. Remove it. Including communication protocol as a requirement. Remove it. Including yard and siding layout and working as a requirement. Remove it."
   ]
  },
- "rules": 2
+ "rules": 3
 }

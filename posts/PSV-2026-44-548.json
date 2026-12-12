@@ -2,14 +2,42 @@
  "id": "PSV-2026-44-548",
  "hash": "e826b122f21594c7",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "not supported by the advert: A valid driver’s license with the exception of people with disabilities"
  ],
  "post": null,
- "draft": null
+ "draft": {
+  "intro": "The Department of Education (Limpopo) is hiring an Administrative Officer: Fleet Management Services. The post is based in Capricorn North and Waterberg, Limpopo. The role involves managing official transport and fleet administration.",
+  "read_first": "Applicants must have a Matric/Grade 12 and NQF level 6 qualification in Public Administration, Supply Chain Management, Asset Management, Logistics, Financial Management or related field. They must have at least 2 years’ experience in Finance Fleet Management Services or related field. A valid driver’s license is required, except for people with disabilities.",
+  "duties": [
+   "Facilitate the provisioning of official transport"
+  ],
+  "Coordinate the utilization of official transport”, ": "Manage compliance to vehicle maintenance protocol and legislation”, ",
+  "Maintain sound fleet administrative processes and systems”, ": "Supervision of staff",
+  "requirements": [
+   "Matric/Grade 12 plus NQF level 6 as recognized by SAQA in Public Administration, Supply Chain Management, Asset Management, Logistics, Financial Management or relevant qualification"
+  ],
+  "At least 02 years’ experience in Finance Fleet Management Services or related field”, ": "A valid driver’s license with the exception of people with disabilities”, ",
+  "Knowledge & Skills Customer Service (Batho Pele Principles)”, ": "Knowledge of the city(ies) drive/messenger functions will be performed”, ",
+  "Legislative requirements: National Road Transport Act, Public Finance Management Act”, ": "Communication (Written and verbal)”, ",
+  "Decision making”, ": "Continuous improvement”, ",
+  "Customer focus and Responsiveness”, ": "Managing inter-personal conflict ad resolving problems”, ",
+  "Planning and organizing”": "",
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Education (Limpopo) is hiring for Finance-based positions in Capricorn North and Waterberg.",
+  "mistakes": [
+   "Including Knowledge & Skills Customer Service (Batho Pele Principles) in requirements. The advert does not say this is required. Only include what is stated as required.",
+   "Not using the new Z83 form. Use the new Z83 form as stated in the advert.",
+   "Not attaching a detailed CV. Attach a detailed CV as requested."
+  ]
+ },
+ "rules": 3
 }

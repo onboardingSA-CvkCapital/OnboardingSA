@@ -2,52 +2,55 @@
  "id": "PSV-2026-44-169",
  "hash": "6c9410f3061d3521",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: timed out"
+  "not supported by the advert: Not using the Z83 form. Use the new Z83 form as specified in the advert.",
+  "not supported by the advert: Sending an application after the closing date of 21 December 2026. Apply before this date."
  ],
  "post": null,
  "draft": {
   "intro": "The Office of the Chief Justice is hiring two Law Researcher posts in Gauteng Division of The High Court Johannesburg. The role involves supporting Judges and Court officials with legal research and analysis.",
   "read_first": "Applicants must have a degree in LLB at NQF level eight (8) with 480 credits. They must have at least 3 years’ experience in the related field.",
   "duties": [
-   "Support legal research for Judges and Court officials.",
-   "Research legal issues, statutes, rules, regulations, and case law.",
-   "Analyse and apply complex legal principles.",
-   "Prepare legal opinions.",
-   "Support Judges in preparing hearings and trials.",
-   "Retrieve legal material from all sources.",
-   "Provide analysis of relevant material.",
-   "Review legal issues and arguments.",
-   "Prepare legal memos.",
-   "Support drafting of judgments."
+   "Support legal research for Judges and Court officials"
   ],
+  "Provide research on legal issues, statutes, rules, regulations, and case law”, ": "Analyse and apply complex legal principles",
+  "Prepare summaries for Judges”, ": "Research and retrieve legal material from various sources”, ",
+  "Analyse relevant material and provide thorough reports”, ": "Prepare legal opinions for Judges”, ",
+  "Support analysis of legal arguments submitted by litigants”, ": "Evaluate arguments and research case law to provide recommendations”, ",
+  "Review legal issues and arguments in the form of legal memos”, ": "Prepare comprehensive memoranda on legal research outcomes”, ",
+  "Support drafting of clear and comprehensive judgments”, ": "Assist with reviewing and proofreading draft judgments for clarity and accuracy”, ",
+  "Proofread judgments, articles, speeches, and conference papers for spelling and grammar”, ": "Quality assure references and footnotes in judgments and legal articles”, ",
+  "Correct mistakes using track changes for Judges to accept or decline changes”, ": "Ensure Judges are up to date on recent legal developments”, ",
+  "Quality assure knowledge of legal developments, legislation, and case law”, ": "Support monitoring of legal journals for Judges”, ",
+  "Ensure Judges have access to the latest legal information”, ": "Keep up to date with recent developments in relevant areas of law”",
   "requirements": [
-   "A degree in LLB at NQF level eight (8) with 480 credits as recognised by SAQA.",
-   "At least 3 years’ experience in the related field.",
-   "Knowledge of Basic Conditions of Employment Act and related Labour laws and Departmental Policies.",
-   "Knowledge of Labour Relations Act 66 of 1995.",
-   "Knowledge of Labour and Labour Appeal Court Rules and Practice Manual.",
-   "Knowledge of Employment Equity Act.",
-   "Knowledge of Practice Manual of the Court.",
-   "Sound understanding of South African law and judicial system.",
-   "Interpretation and application of the law and Batho Pele Principles.",
-   "Skilled in communication (verbal and written), problem solving and decision-making, research and analytical, report writing and editing, financial management, strategic, analytical, presentation, planning and organising.",
-   "Computer literacy with (Word, PowerPoint & Excel).",
-   "Applied strategic thinking."
+   "A degree in LLB at NQF level eight (8) with 480 credits as recognised by SAQA"
   ],
+  "At least 3 years’ experience in the related field”, ": "Knowledge of Basic Conditions of Employment Act and related Labour laws and Departmental Policies”, ",
+  "Knowledge of Labour Relations Act 66 of 1995”, ": "Knowledge of Labour and Labour Appeal Court Rules and Practice Manual”, ",
+  "Knowledge of Employment Equity Act”, ": "Knowledge of Practice Manual of the Court”, ",
+  "Sound understanding of South African law and judicial system”, ": "Interpretation and application of the law and Batho Pele Principles”, ",
+  "Skilled in communication (verbal and written), problem solving and decision-making, research and analytical, report writing and editing, financial management, strategic, analytical, presentation, planning and organising”, ": "Computer literacy with (Word, PowerPoint & Excel)”, ",
+  "Applied strategic thinking”, ": "Budgeting and financial management”, ",
+  "Communication and information management”, ": "Customer focus and responsiveness”, ",
+  "Developing others”, ": "Diversity management”, ",
+  "Impact and influence”, ": "Managing interpersonal conflict and resolving problems”, ",
+  "Networking and building bonds”, ": "Planning and organising”, ",
+  "Problem solving and decision making”, ": "Project management and team leadership”",
   "documents": [
-   "Z83 form",
-   "detailed CV"
+   "Z83 form"
   ],
-  "about_employer": "The Office of the Chief Justice is based in Gauteng Division of The High Court Johannesburg. It offers permanent employment.",
+  "CV”": "",
+  "about_employer": "The Office of the Chief Justice is part of the judiciary and provides support to Judges and Court officials.",
   "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form as specified. Not quoting the reference number. Include the reference number 2026/194/OCJ in your application."
-  ]
+   "Mentioning Superior Court or litigation experience or a driver’s license as required. These are advantages, not requirements. Do not include them in your application."
+  ],
+  "Not using the Z83 form. Use the new Z83 form as specified in the advert.": "Sending an application after the closing date of 21 December 2026. Apply before this date."
  },
- "rules": 2
+ "rules": 3
 }

@@ -2,17 +2,18 @@
  "id": "PSV-2026-44-135",
  "hash": "f140007f8d125655",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: timed out"
+  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV as requested.",
+  "not supported by the advert: Not including the Nyukela Certificate. Include the Nyukela Certificate if you have it."
  ],
  "post": null,
  "draft": {
-  "intro": "The National Prosecuting Authority is hiring a Director: Administration. The post is based in DPP Mmabatho and DPP Bloemfontein in the Free State. The role involves managing finance, human resources, information, security and general administration.",
+  "intro": "The National Prosecuting Authority is hiring a Director: Administration. The post is based in DPP Mmabatho and DPP Bloemfontein in the Free State. The role involves managing finance, human resources, information and security.",
   "read_first": "Applicants must have a qualification at NQF level 7 in Finance/Public Administration/Management or equivalent. They must have at least 5 years of relevant managerial experience. A valid driver’s license is required.",
   "duties": [
    "Manage Finance and Supply Chain"
@@ -41,12 +42,15 @@
   "documents": [
    "Z83 form"
   ],
-  "detailed CV”, ": "certified copies of documents (if required)",
-  "about_employer": "The National Prosecuting Authority is a national prosecuting authority responsible for prosecuting serious crimes in South Africa.",
+  "detailed CV”, ": "certified copies of documents (if required)”, ",
+  "Nyukela Certificate (if applicable)”, ": "driver’s license (if applicable)",
+  "about_employer": "The National Prosecuting Authority is a national institution responsible for prosecuting serious crimes in South Africa.",
   "mistakes": [
-   "Using the wrong reference number. Use Recruit 2026/446 or Recruit 2026/447."
+   "Not using the new Z83 form. Use the new Z83 form as specified."
   ],
-  "Not attaching a Z83 form. Use the new Z80 form as specified in the advert.": "- Not including the Nyukela Certificate. Include it in your application."
+  "Not attaching a detailed CV. Attach a detailed CV as requested.": [
+   "Not including the Nyukela Certificate. Include the Nyukela Certificate if you have it."
+  ]
  },
- "rules": 2
+ "rules": 3
 }

@@ -2,51 +2,45 @@
  "id": "PSV-2026-44-240",
  "hash": "358b6b6f4a62edc3",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: The role involves managing facilities, travel, fleet and other related services."
+  "model error: timed out"
  ],
  "post": null,
  "draft": {
   "intro": "The Department of Water and Sanitation is hiring a Director: Facilities Management in Pretoria Head Office. The role involves managing facilities, travel, fleet and other related services.",
-  "read_first": "Applicants must have a NQF level 7 qualification in Public Administration/Public Management/Logistics/Operations Management Business Administration/Business Management. They must have 5 years of experience in a facilities management environment. A valid driver’s license is required.",
+  "read_first": "Applicants must have a NQF level 7 qualification in relevant fields. They must have 5 years of managerial experience. A valid driver’s license is required.",
   "duties": [
-   "Oversee the development and implementation of Facilities, Travel and Fleet Management Policies and Strategies.",
-   "Provide strategic leadership and business planning for the directorate.",
-   "Manage Procurement and Maintenance of Fleet, Management of Travel Services and Payments.",
-   "Manage Contracts and procurement processes.",
-   "Manage building Maintenance, renovations and payment of properties and municipal services.",
-   "Manage cell phones and switchboard.",
-   "Interact with stakeholders and manage customers.",
-   "Report on directorate performance, audit and risk.",
-   "Manage the directorate budget and human resource."
+   "Oversee the development and implementation of Facilities, Travel and Fleet Management Policies and Strategies."
   ],
+  "Provide strategic leadership and business planning for the directorate.', ": "Manage Procurement and Maintenance of Fleet, Management of Travel Services and Payments.",
+  "Manage Contracts and procurement processes, Management of building Maintenance, renovations and payment of properties and municipal services.', ": "Manage cell phones and switchboard.",
+  "Interact with stakeholders and manage customers.', ": "Report on the directorate performance, audit and risk.",
+  "Manage the directorate budget and human resource.', ": "Manage the directorate budget and human resource.",
   "requirements": [
-   "A relevant NQF level 7 qualification in Public Administration/Public Management /Logistics/Operations Management Business Administration/Business Management. 5 years of experience at a middle/Senior managerial level in a facilities management environment.",
-   "Successful completion of the Pre-entry Certificate for the Senior Management Service (SMS) as endorsed by the National School of Government.",
-   "Disclosure of a valid unexpired driver’s license.",
-   "Understanding of programme and project management.",
-   "Knowledge of financial management.",
-   "Good communication, presentations, report writing and networking skills.",
-   "People management and empowerment.",
-   "Knowledge management.",
-   "Strategic capability and leadership.",
-   "Knowledge of financial management, GIAMA, OHSA, POPIA, and National Road Traffic Act.",
-   "Contract Management, Public Private Partnership (PPP) projects and procedures.",
-   "Public Service Regulations, Batho Pele Principles."
+   "A relevant NQF level 7 qualification in Public Administration/Public Management /Logistics/Operations Management Business Administration/Business Management."
   ],
+  "5 years of experience at a middle/Senior managerial level in a facilities management environment, including Office Accommodation, Fleet and travel services, and telecommunications.', ": "Successful completion of the Pre-entry Certificate for the Senior Management Service (SMS) as endorsed by the National School of Government.",
+  "The disclosure of a valid unexpired driver’s license.', ": "Understanding of programme and project management.",
+  "Knowledge of financial management.', ": "Good communication, presentations, report writing and networking skills.",
+  "People management and empowerment.', ": "Knowledge management.",
+  "Strategic capability and leadership.', ": "Knowledge of financial management, GIAMA, OHSA, POPIA, and National Road Traffic Act.",
+  "Contract Management, Public Private Partnership (PPP) projects and procedures.', ": "Public Service Regulations, Batho Pele Principles.",
+  "National Travel guideline, Fleet Management Policies and Procedures.', ": "Knowledge of financial management, GIAMA, OHSA, POPIA, and National Road Traffic Act.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is based in Pretoria Head Office. It is hiring for a permanent post.",
+  "about_employer": "The Department of Water and Sanitation is based in Pretoria Head Office.",
   "mistakes": [
-   "Mentioning the salary. Do not include salary details. Sending an application without the reference number. Include 211226/05 in your application. Not using the Z83 form. Use the new Z83 form as instructed."
+   "Mentioning the salary. The advert does not say anything about pay.",
+   "Mentioning the closing date. The advert says the closing date is 21 December 2026.",
+   "Mentioning the reference number. The advert does not say to include it."
   ]
  },
- "rules": 2
+ "rules": 3
 }

@@ -2,11 +2,51 @@
  "id": "PSV-2026-44-634",
  "hash": "3d66cb39441521bb",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "not supported by the advert: A NQF level 6 qualification in Transport Management/Logistics/Purchasing Management or equivalent is an added advantage.",
+  "not supported by the advert: A valid driver's license is required except for people with disabilities."
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (Limpopo) is hiring an Admin Clerk: Transport Management. The role involves managing vehicle logs, scheduling maintenance, and handling fleet-related administrative tasks.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric. A NQF level 6 qualification in Transport Management/Logistics/Purchasing Management or equivalent is an added advantage. A valid driver's license is required except for people with disabilities.",
+  "duties": [
+   "Issue daily vehicle log sheets.",
+   "Receive and check log sheets for accuracy.",
+   "Schedule vehicle maintenance.",
+   "Follow up on service provider progress.",
+   "Conduct vehicle inspections before and after trips.",
+   "Handle fleet enquiries and bookings.",
+   "Verify fuel and travel claims.",
+   "Compile transport invoices for payment.",
+   "Assist with transport scheme documentation.",
+   "Track fleet asset movements."
+  ],
+  "requirements": [
+   "A National Senior Certificate/Grade 12/Matric.",
+   "NQF level 6 qualification in Transport Management/Logistics/Purchasing Management or equivalent qualification at NQF level 6 as recognized by SAQA will be an added advantage.",
+   "Computer literacy including MS Outlook, Word, Excel and PowerPoint.",
+   "Literacy in virtual meeting platforms.",
+   "Valid driver's license except for people with disabilities.",
+   "Basic knowledge of supply chain duties and practices.",
+   "Ability to capture data.",
+   "Operate computer and collect statistics.",
+   "Basic knowledge of legislative frameworks governing public service.",
+   "Basic knowledge of working procedures in terms of the working environment."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (Limpopo) is a government department responsible for health services in the province.",
+  "mistakes": [
+   "Not including the NQF level 6 qualification in the requirements. Add it. Not using the Z83 form. Use it. Not attaching a detailed CV. Attach one."
+  ]
+ },
+ "rules": 3
 }
