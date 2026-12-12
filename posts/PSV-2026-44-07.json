@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Valid drivers license (B & C1) is required."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Civilian Secretariat for Police Service is hiring a Director: Oversight Entity in Pretoria. The role involves managing oversight entities and ensuring compliance with legislation and governance frameworks.",
   "read_first": "Applicants must have an undergraduate qualification in Law at NQF level 7 as recognised by SAQA. They must have 5 years of experience at middle/senior managerial level. A valid drivers license (B & C1) is required.",
   "duties": [
@@ -49,5 +46,7 @@
    "Not including the reference number CSP/16/2026 in the email. Add the reference number when emailing.",
    "Not using the Z83 form. Use the new Z83 form as specified."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

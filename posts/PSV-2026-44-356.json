@@ -3,28 +3,25 @@
  "hash": "fb9c8a572b26bd43",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A certificate in Office Administration or related qualifications as recognised by SAQA will be an added advantage."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Administrative Clerk posts. The job involves clerical and administrative support across several nature reserves in the Free State.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Administrative Clerk posts. The role involves providing clerical and administrative support across several nature reserves in the Free State.",
   "read_first": "Applicants must have a Grade 12 Certificate. No specific years of experience are mentioned.",
   "duties": [
-   "Record and organize correspondence and data.",
+   "Record, organize, store, capture and retrieve correspondence and data.",
    "Update registers and statistics.",
    "Handle routine enquiries.",
-   "Maintain the filling system.",
+   "Maintain the filling system for the Reserve.",
    "Liaise with stakeholders for procurement.",
    "Request quotations.",
    "Complete procurement forms.",
-   "Keep asset register.",
+   "Keep asset register of the Reserve.",
    "Maintain personnel records.",
-   "Update expenditure records."
+   "Keep attendance register of the Reserve."
   ],
   "requirements": [
    "A Grade 12 Certificate.",
@@ -38,7 +35,9 @@
   ],
   "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is responsible for managing nature reserves in the Free State.",
   "mistakes": [
-   "Not specifying which centre applied for. Make sure to clearly state the centre on the application. Not using the new Z83 form. Use the new Z83 form as instructed."
+   "Not specifying which centre applied for. Make sure to clearly state the centre on the application. Not using the Z83 form. Use the new Z83 form as instructed."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

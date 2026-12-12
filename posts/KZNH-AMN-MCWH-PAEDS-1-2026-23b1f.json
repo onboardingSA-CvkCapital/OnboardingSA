@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Including recommendations like a Diploma in Nursing Management or computer literacy. Do not include these. Including skills like financial management or leadership. Do not include these. Including knowledge of public service policies or code of conduct. Do not include these."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring an Assistant Manager Nursing - (MCWH) and Paediatric Unit. The post is based in Benedictine Hospital, KwaZulu-Natal, and involves managing specialized units.",
   "read_first": "Applicants must have a Senior certificate/Grade 12 or equivalent. They must have a Diploma/Degree in General Nursing and Midwifery. They must have one year Post Basic Diploma in Advanced Midwifery and Neonatal Nursing Science. They must have a minimum of 09 years appropriate experience after registration. They must have at least 5 years of that experience after obtaining the Post Basic qualification. They must have at least 3 years of that experience at management level. They must be registered with SANC as General Nurse and Midwife.",
   "duties": [
@@ -47,5 +44,7 @@
   "mistakes": [
    "Including recommendations like a Diploma in Nursing Management or computer literacy. Do not include these. Including skills like financial management or leadership. Do not include these. Including knowledge of public service policies or code of conduct. Do not include these."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

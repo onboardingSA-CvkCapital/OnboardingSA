@@ -6,15 +6,14 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: valid driver’s license",
-  "not supported by the advert: detailed CV”, "
+  "model error: timed out"
  ],
  "post": null,
  "draft": {
   "intro": "The National Prosecuting Authority is hiring a Director: Administration. The post is based in DPP Mmabatho and DPP Bloemfontein in the Free State. The role involves managing finance, human resources, information, security and general administration.",
-  "read_first": "You must have a qualification at NQF level 7 in Finance/Public Administration/Management or equivalent. You need at least 5 years of relevant managerial experience. A valid driver’s license is required.",
+  "read_first": "Applicants must have a qualification at NQF level 7 in Finance/Public Administration/Management or equivalent. They must have at least 5 years of relevant managerial experience. A valid driver’s license is required.",
   "duties": [
    "Manage Finance and Supply Chain"
   ],
@@ -42,10 +41,12 @@
   "documents": [
    "Z83 form"
   ],
-  "detailed CV”, ": "valid driver’s license",
-  "about_employer": "The National Prosecuting Authority is part of National Prosecuting Services.",
+  "detailed CV”, ": "certified copies of documents (if required)",
+  "about_employer": "The National Prosecuting Authority is a national prosecuting authority responsible for prosecuting serious crimes in South Africa.",
   "mistakes": [
-   "Sending a CV without a valid driver’s license. Include your valid driver’s license with your application."
-  ]
- }
+   "Using the wrong reference number. Use Recruit 2026/446 or Recruit 2026/447."
+  ],
+  "Not attaching a Z83 form. Use the new Z80 form as specified in the advert.": "- Not including the Nyukela Certificate. Include it in your application."
+ },
+ "rules": 2
 }

@@ -2,18 +2,17 @@
  "id": "PSV-2026-44-496",
  "hash": "32623a8f5ade7d83",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV.",
-  "not supported by the advert: Not quoting the reference number COGHSTA 70/26. Quote the reference number COGHSTA 70/26."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring an Assistant Director: Fleet Services in Polokwane. The job involves managing fleet services for government vehicles.",
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring an Assistant Director: Fleet Services in Polokwane. The role involves managing the fleet of government vehicles and related services.",
   "read_first": "Applicants must have a Matric and an undergraduate qualification in Supply Chain Management or related field. They must have at least 3 years of supervisory experience and a valid driver’s license.",
   "duties": [
    "Coordinate the procurement of new vehicles for government owned and subsidised vehicles"
@@ -26,21 +25,18 @@
   "Minimum (3) years relevant experience at supervisory level and valid driver’s license (with exception of person with disability)”, ": "Core And Process”, ",
   "Competencies: Sound and in-depth Knowledge of a variety of work ranges and procedures such as: Transport Management”, ": "Transport Circulars”, ",
   "Public Finance Management Act”, ": "Public Service Act 1994”, ",
-  "Public Service Regulations 2001 as amended”, ": "Skills & Competencies: Communication skills”, ",
-  "Negotiating skills”, ": "Facilitation skills”, ",
-  "Report writing”, ": "Cooperation skills”, ",
-  "Liaison skills”, ": "Networking",
+  "Public Service Regulations 2001 as amended”, ": "Skills & Competencies: Communication skills, Negotiating skills, Facilitation skills, Report writing, Cooperation skills, Liaison skills, Networking",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is based in Polokwane and is looking for a permanent Assistant Director: Fleet Services.",
+  "about_employer": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is based in Polokwane and is part of the provincial government.",
   "mistakes": [
-   "Not attaching a detailed CV. Attach a detailed CV."
+   "Not using the new Z83 form. Use the new Z83 form and attach it with your application."
   ],
-  "Not quoting the reference number COGHSTA 70/26. Quote the reference number COGHSTA 70/26.": [
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not quoting the reference number COGHSTA 70/26. Quote the reference number COGHSTA 70/26."
+  "Not quoting the reference number. Include the reference number COGHSTA 70/26 in your application.": [
+   "Not quoting the reference number. Include the reference number COGHSTA 70/26 in your application."
   ]
- }
+ },
+ "rules": 2
 }

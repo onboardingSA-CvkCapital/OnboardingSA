@@ -6,16 +6,14 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Claiming knowledge of BSCEA when it is not mentioned. Do not include this.",
-  "not supported by the advert: Stating 5 years’ experience in Security Management when the advert does not mention experience. Do not include this.",
-  "not supported by the advert: Saying a valid driver’s license is required when the advert says it is needed. Do not include this."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Higher Education and Training is hiring a Director: Security Management in Pretoria. The role involves managing security policies, risk assessments, and ensuring compliance with security standards.",
-  "read_first": "Applicants must have a NQF Level 7 qualification in Security Management or related field. They must also be Grade A PSIRA registered. A valid driver’s license is needed.",
+  "intro": "The Department of Higher Education and Training is looking for a Director: Security Management in Pretoria. The role involves managing security policies, risk assessments, and ensuring compliance with security standards.",
+  "read_first": "Applicants must have a NQF Level 7 qualification in Security Management or related field. They must have at least 5 years’ experience at a middle/Senior Managerial level in Security Management. A valid driver’s license is required.",
   "duties": [
    "Manage security policies and procedures.",
    "Review and update security policies.",
@@ -40,19 +38,18 @@
    "Knowledge of Investigation principles and processes.",
    "Knowledge of Data base management.",
    "Knowledge of Anti-corruption legislation.",
-   "Knowledge of Protection of Information Act."
+   "Knowledge of BSCEA."
   ],
   "documents": [
-   "CV",
    "Z83 form",
+   "CV",
    "certified documents/copies of qualifications",
    "other relevant documents"
   ],
-  "about_employer": "The Department of Higher Education and Training is looking for a Director: Security Management to manage security policies and ensure compliance with security standards.",
+  "about_employer": "The Department of Higher Education and Training is a government department based in Pretoria. It is committed to equal opportunities and affirmative action employment.",
   "mistakes": [
-   "Claiming knowledge of BSCEA when it is not mentioned. Do not include this.",
-   "Stating 5 years’ experience in Security Management when the advert does not mention experience. Do not include this.",
-   "Saying a valid driver’s license is required when the advert says it is needed. Do not include this."
+   "Not quoting the reference number DHET15/12/2026. Always include the reference number in your application. Applying after the closing date of 24 December 2026. Applications received after the closing date will not be considered. Not attaching a detailed CV. Use the new Z83 form and attach a detailed CV."
   ]
- }
+ },
+ "rules": 2
 }

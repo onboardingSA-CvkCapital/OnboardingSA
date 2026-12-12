@@ -2,25 +2,19 @@
  "id": "PSV-2026-44-623",
  "hash": "9544372d3b4eef31",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Successful completion of Critical Care Assistant (CCA) qualification or recognized National Diploma that allows registration with HPCSA as a Paramedic.",
-  "not supported by the advert: Registration with HPCSA as a Paramedic with CCA or National Diploma and proof of current registration. 7 years’ experience required after registration with HPCSA as Paramedic (CCA). 14 years’ experience required after registration with HPCSA as Paramedic (CCA).",
-  "not supported by the advert: Valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers.",
-  "not supported by the advert: Broad knowledge of EMS regulations and related policies.",
-  "not supported by the advert: Knowledge of health-related Acts, Regulations and Guidelines.",
-  "not supported by the advert: Knowledge of legislative framework governing the Public Service including Skills Development Act.",
-  "not supported by the advert: Good Communication, Report writing, Facilitation, Co-ordination, Liaison, Interpersonal, Leadership, Analytical, Planning and Organizing, Change and Knowledge Skills.",
-  "not supported by the advert: Not using the Z83 form. Use the new Z83 form when submitting your application. Not including the HPCSA registration number in the CV. Add your registration number at the top of your CV. Applying without a valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers. Get the correct license before applying."
+  "not supported by the advert: Registration with the HPCSA as Paramedic (CCA) and proof of current registration.",
+  "not supported by the advert: Registration with the HPCSA as Paramedic (CCA or NDip) or ECP and proof of current registration. 7 years’ experience after registration as Paramedic (CCA). 7 years’ experience after registration as Paramedic (NDip). 14 years’ experience after registration as Paramedic (CCA). 7 years’ experience after registration as Paramedic (NDip)."
  ],
  "post": null,
  "draft": {
   "intro": "The Department of Health (Limpopo) is hiring an EMS Advanced Life Support (Paramedic) (Shift). This is a permanent post in Limpopo.",
-  "read_first": "Applicants must have completed the Critical Care Assistant (CCA) qualification and be registered with the HPCSA as a Paramedic. They must have a valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers.",
+  "read_first": "Applicants must have registration with the HPCSA as a Paramedic (CCA) or Paramedic (NDip) or ECP. They must have a valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers.",
   "duties": [
    "Treat patients according to ALS protocols and transport them to hospitals.",
    "Maintain clinical practice standards and update CPD as required.",
@@ -34,12 +28,8 @@
    "Provide training to BLS and ILS staff."
   ],
   "requirements": [
-   "Successful completion of Critical Care Assistant (CCA) qualification that allows registration with the HPCSA as a Paramedic.",
    "Registration with the HPCSA as Paramedic (CCA) and proof of current registration.",
-   "Valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers.",
-   "Successful completion of Critical Care Assistant (CCA) qualification or recognized National Diploma that allows registration with HPCSA as a Paramedic.",
-   "Registration with HPCSA as a Paramedic with CCA or National Diploma and proof of current registration. 7 years’ experience required after registration with HPCSA as Paramedic (CCA). 14 years’ experience required after registration with HPCSA as Paramedic (CCA).",
-   "Inherent requirements: Willingness to do after hours work and be on call including shift work.",
+   "Registration with the HPCSA as Paramedic (CCA or NDip) or ECP and proof of current registration. 7 years’ experience after registration as Paramedic (CCA). 7 years’ experience after registration as Paramedic (NDip). 14 years’ experience after registration as Paramedic (CCA). 7 years’ experience after registration as Paramedic (NDip).",
    "Valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers.",
    "Broad knowledge of EMS regulations and related policies.",
    "Knowledge of health-related Acts, Regulations and Guidelines.",
@@ -50,9 +40,10 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is responsible for health services in the province.",
+  "about_employer": "The Department of Health (Limpopo) is looking for an EMS Advanced Life Support (Paramedic) (Shift) in Limpopo.",
   "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form when submitting your application. Not including the HPCSA registration number in the CV. Add your registration number at the top of your CV. Applying without a valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers. Get the correct license before applying."
+   "Mentioning Grade 1, Grade 2, or Grade 3. The advert does not use these grades. Sending a CV without the HPCSA registration number. Add your number at the top of your CV. Not using the Z83 form. Use the Z83 form as specified."
   ]
- }
+ },
+ "rules": 2
 }

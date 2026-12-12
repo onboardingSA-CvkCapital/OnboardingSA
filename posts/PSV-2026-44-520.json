@@ -2,7 +2,7 @@
  "id": "PSV-2026-44-520",
  "hash": "9dc5dc32af17c189",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
@@ -15,10 +15,25 @@
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring two Registry Clerk: General Records posts in Polokwane. The job involves managing records and providing registry services.",
   "read_first": "You must have a Grade 12 / Matric / NQF level 4 qualification as recognized by SAQA. You need a valid driver’s license unless you are a person with disability. You must live in Limpopo.",
   "duties": [
-   "Provide registry counter services. Handle incoming and outgoing correspondence. Manage filing and record management. Operate office machines for registry tasks. Process documents for archiving or disposal."
+   "Provide registry counter services.",
+   "Handle incoming and outgoing correspondence.",
+   "Manage filing and record management.",
+   "Operate office machines for registry tasks.",
+   "Process documents for archiving or disposal."
   ],
   "requirements": [
-   "Grade 12 / Matric / NQF level 4 as recognized by SAQA. Valid driver’s license (with exception of person with disability). Core And Process. Knowledge of registry duties. Practices as well as ability to capture data and operate computer. Working knowledge of legislative framework governing public service. Knowledge of storage and retrieval procedures. Understanding of work in registry. Skills in computer use. Planning and organization. Language skills. Good verbal and written communication skills."
+   "Grade 12 / Matric / NQF level 4 as recognized by SAQA.",
+   "Valid driver’s license (with exception of person with disability).",
+   "Core And Process.",
+   "Knowledge of registry duties.",
+   "Practices as well as ability to capture data and operate computer.",
+   "Working knowledge of legislative framework governing public service.",
+   "Knowledge of storage and retrieval procedures.",
+   "Understanding of work in registry.",
+   "Skills in computer use.",
+   "Planning and organization.",
+   "Language skills.",
+   "Good verbal and written communication skills."
   ],
   "documents": [
    "Z83 form",
@@ -30,5 +45,6 @@
    "Not using the new Z83 form. Use the correct form as specified.",
    "Not attaching a detailed CV. Include a CV with your application."
   ]
- }
+ },
+ "rules": 2
 }

@@ -2,28 +2,52 @@
  "id": "PSV-2026-44-908",
  "hash": "e40dbfe583ebd6e3",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is hiring three Director: District Directors posts. The job involves managing district operations, planning, and reporting for arts, culture, sport, recreation, and library services.",
-  "read_first": "Applicants must have a Grade12 Certificate and a Degree/Advanced Diploma/B-Tech at NQF Level 7 in Social Science, Management or Administration. They must have at least 5 years of relevant experience. A valid driver license is required.",
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: An SMS pre-entry programme must be REF NO: 2026/ACSR50/NW and a Nyukela Certificate be obtained and submitted before an appointment can be considered."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is hiring three Director: District Directors. The job involves managing district services and planning for arts, culture, sport, recreation and library services.",
+  "read_first": "Applicants must have a Grade12 Certificate and a Degree/Advanced Diploma/B-Tech at NQF Level 7 in Social Science, Management or Administration. They must have at least 5 years relevant experience at Middle/Senior Management level and a valid driver license.",
   "duties": [
-   "Develop and implement the district strategic plan. Manage the district budget. Monitor and report on district performance. Liaise with stakeholders. Coordinate services through service points and facilities. Participate in DDM activities. Attend IGR forum meetings. Collate performance reports. Implement performance management systems."
+   "Develop and implement the district strategic plan, annual performance plans and annual operational plans.",
+   "Manage the district budget according to PFMA and Treasury Regulations.",
+   "Monitor and report on district performance for all programmes.",
+   "Liaise with stakeholders in the district.",
+   "Coordinate services through service points, libraries, museums and recreation centres.",
+   "Manage service points and facilities in the district.",
+   "Participate in District Development Model activities.",
+   "Attend IGR forum meetings and report to the Accounting Officer.",
+   "Prepare monthly, quarterly and annual reports.",
+   "Implement the Performance Management and Development System."
   ],
   "requirements": [
-   "Grade12 Certificate. Degree/Advanced Diploma/B-Tech at NQF Level 7 in Social Science, Management or Administration. Postgraduate qualification in Administration/Management (added advantage). At least 5 years relevant experience. Valid driver license. SMS pre-entry programme REF NO: 2026/ACSR50/NW. Nyukela Certificate. Knowledge of government legislation and policies. Financial and people management skills. Communication skills. Problem-solving skills. Report writing. Presentation skills. Computer literacy."
+   "Grade12 Certificate.",
+   "Degree/Advanced Diploma/B-Tech at NQF Level 7 (as recognised by SAQA) in Social Science, Management or Administration.",
+   "A Postgraduate qualification in Administration/Management will serve as an added advantage.",
+   "At least 5 years relevant experience at Middle/Senior Management level.",
+   "A valid driver license.",
+   "An SMS pre-entry programme must be REF NO: 2026/ACSR50/NW and a Nyukela Certificate be obtained and submitted before an appointment can be considered.",
+   "Knowledge of government legislation, policies, provincial and national plan of action.",
+   "Knowledge of financial and people management skills.",
+   "Ability to inspire staff and communicate effectively.",
+   "Change management and knowledge management skills.",
+   "Program management and service delivery innovation.",
+   "Problem solving and analytic skills."
   ],
   "documents": [
-   "application form Z83",
+   "Z83 form",
    "CV"
   ],
-  "about_employer": "The Department of Arts, Culture, Sports and Recreation (North West) is responsible for arts, culture, sport, recreation, and library services in the North West province.",
+  "about_employer": "The Department of Arts, Culture, Sports and Recreation (North West) is responsible for managing arts, culture, sport, recreation and library services in the North West province.",
   "mistakes": [
-   "Not quoting the reference number. Quote the reference number in the subject line.",
-   "Not attaching the Z83 form with the CV. Combine the Z83 form and CV into one PDF document.",
-   "Sending documents in formats other than PDF. Only accept PDF documents."
+   "Mentioning a Postgraduate qualification in Administration/Management. The advert says this is an added advantage, not a requirement. Mentioning the SMS pre-entry programme and Nyukela Certificate. The advert says these must be obtained and submitted before an appointment can be considered, but they are not listed as requirements. Mentioning the new Z83 form and attaching a detailed CV. The advert says to use the new Z83 form and attach a detailed CV, but this is not a requirement, it's a guideline."
   ]
- }
+ },
+ "rules": 2
 }

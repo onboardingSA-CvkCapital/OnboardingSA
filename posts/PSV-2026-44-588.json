@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (Limpopo) is hiring a Deputy Director: Supply Chain Management. The post is based in Vhembe district, Limpopo. The role involves managing supply chain processes and ensuring compliance with regulations.",
   "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus a National Diploma/Bachelor's Degree or equivalent in Supply Chain Management/Financial Management/Accounting/Internal auditing at NQF level 6 or above. They must have at least 5 years relevant experience, including 3 years at a supervisory level.",
   "duties": [
@@ -44,5 +41,7 @@
   "mistakes": [
    "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

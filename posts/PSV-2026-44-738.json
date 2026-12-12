@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form.",
-  "not supported by the advert: Not quoting the reference number. Quote S.4/3/8/98.",
-  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administrative Officer: Security Management. The post is based in Polokwane and involves managing security awareness and risk programmes.",
   "read_first": "Applicants must have Grade 12/Matric and a NQF level 6 Security Management qualification. They must have at least 03 years’ experience in Security Management. A valid PSIRA security Grade A/B is required. A valid firearm competency is needed. A valid driver’s license is required, except for applicants with disabilities.",
   "duties": [
@@ -52,5 +47,7 @@
    "Not quoting the reference number. Quote S.4/3/8/98.",
    "Not attaching a detailed CV. Attach a detailed CV."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

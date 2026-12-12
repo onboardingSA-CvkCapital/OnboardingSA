@@ -2,11 +2,45 @@
  "id": "PSV-2026-44-745",
  "hash": "48d631cfbf9c48d0",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Property Inspector in Capricorn district. The job involves inspecting properties for rental purposes and monitoring lease agreements.",
+  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF Level 6 in Property Management/Real Estate. They must also have 03 years’ experience in property management or real estate.",
+  "duties": [
+   "Inspect property for rental purposes.",
+   "Conduct regular inspections.",
+   "Verify provincial properties.",
+   "Conduct property inspections before handing over to occupants.",
+   "Inspect properties on termination of rental.",
+   "Compile reports on physical conditions.",
+   "Monitor adherence to lease terms.",
+   "Investigate property complaints.",
+   "Open job cards for tenants.",
+   "Conduct space audit."
+  ],
+  "requirements": [
+   "Grade 12/Matric.",
+   "Qualification at NQF Level 6 in Property Management/Real Estate. 03 years’ experience in property management/real estate.",
+   "Valid driver’s license, with the exception of applicants with disabilities.",
+   "Written communication.",
+   "Ability to act with tact and discretion.",
+   "Good grooming and presentation.",
+   "Investigation skills."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is based in Capricorn district.",
+  "mistakes": [
+   "Not quoting the reference number S.4/3/3/135. Always include the reference number when applying. Not using the new Z83 form. Use the new Z83 form as specified."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

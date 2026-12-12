@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning valid driver’s license. The advert says it is an exception for people with disability. Include this in your application.",
-  "not supported by the advert: Mentioning compulsory registration with SACPCMP on appointment. The advert says this is required on appointment. Include this in your application.",
-  "not supported by the advert: Mentioning sound knowledge of project management. The advert says this is a competency. Include this in your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Chief Construction Project Manager: Municipal Infrastructure Delivery in Capricorn District. The role involves managing and supporting municipalities in implementing infrastructure projects.",
   "read_first": "Applicants must have a Matric and an undergraduate qualification (NQF Level 6) in any Built Environment field. They must also have at least 6 years’ experience as a registered Professional Construction Project Manager with the SACPCMP.",
   "duties": [
@@ -47,5 +42,7 @@
    "Mentioning compulsory registration with SACPCMP on appointment. The advert says this is required on appointment. Include this in your application.",
    "Mentioning sound knowledge of project management. The advert says this is a competency. Include this in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

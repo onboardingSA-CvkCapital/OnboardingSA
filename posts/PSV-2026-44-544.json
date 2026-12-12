@@ -2,40 +2,48 @@
  "id": "PSV-2026-44-544",
  "hash": "5457b65fd1c45cef",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "not supported by the advert: Implement data Quality Audits.",
+  "not supported by the advert: Prepare statistical reports.",
+  "not supported by the advert: Manage the learner unit record information and tracking system.",
+  "not supported by the advert: Carry out and perform other tasks allocated by management.",
+  "not supported by the advert: At least 02 years functional experience in an Information Technology environment.",
+  "not supported by the advert: Knowledge of PFMA, Treasury Regulations.",
+  "not supported by the advert: Knowledge of IT.",
+  "not supported by the advert: Ability to compile report.",
+  "not supported by the advert: Good record keeping"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Education (Limpopo) is hiring 4 Administrative Officer: Emis posts. These posts are permanent and involve implementing education information policies and managing data systems.",
-  "read_first": "Applicants must have Matric/Grade 12 and NQF Level 6 in Information Technology or related fields. They must have at least 2 years of experience in IT. A valid driver’s licence is required unless the applicant has a disability.",
+  "intro": "The Department of Education (Limpopo) is hiring 4 Administrative Officer: Emis posts. These are permanent roles in Institutional Management Governance & Support.",
+  "read_first": "You need a Matric/Grade 12 plus NQF Level 6 qualification in Information Technology/Information System/Computer Sciences/Statistics or equivalent. You must have a valid driver’s licence unless you have a disability.",
   "duties": [
-   "Implement the Education Information Policy"
+   "Implement the Education Information Policy."
   ],
-  "Implement data Quality Audits”, ": "Implement policy on data management",
-  "Prepare statistical reports”, ": "Maintain the business intelligence tool”, ",
-  "Manage the learner unit record information and tracking system”, ": "Carry out and perform other tasks allocated by management",
+  "Implement data Quality Audits.": "Implement policy on data management.",
+  "Prepare statistical reports.": "Maintain the business intelligence tool.",
+  "Manage the learner unit record information and tracking system.": "Carry out and perform other tasks allocated by management.",
   "requirements": [
-   "Matric/Grade 12 plus NQF Level 6 as recognized by SAQA in Information Technology/Information System/Computer Sciences/Statistics or equivalent qualification"
+   "Matric/Grade 12 plus NQF Level 6 as recognized by SAQA in Information Technology/Information System/Computer Sciences/Statistics or equivalent qualification."
   ],
-  "At least 02 years functional experience in an Information Technology environment”, ": "A valid driver’s licence except for people with disabilities”, ",
-  "Knowledge of PFMA, Treasury Regulations”, ": "Knowledge of Data Management”, ",
-  "Knowledge of IT”, ": "Computer literacy: Ms word, PowerPoint, Excel and Outlook”, ",
-  "Ability to compile report”, ": "Strong communication skills, (written and verbal), good interpersonal skills, problem-solving skills, planning and organizational skills”, ",
-  "Good record keeping”": "",
+  "At least 02 years functional experience in an Information Technology environment.": "A valid driver’s licence except for people with disabilities.",
+  "Knowledge of PFMA, Treasury Regulations.": "Knowledge of Data Management.",
+  "Knowledge of IT.": "Computer literacy: Ms word, PowerPoint, Excel and Outlook.",
+  "Ability to compile report.": "Strong communication skills, (written and verbal), good interpersonal skills, problem-solving skills, planning and organizational skills.",
+  "Good record keeping": "",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
   "about_employer": "The Department of Education (Limpopo) is hiring for posts in Institutional Management Governance & Support.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form."
-  ],
-  "Not attaching a detailed CV. Attach a detailed CV.": ""
- }
+   "Writing about data Quality Audits, data management, statistical reports, business intelligence tools, learner unit records or other tasks. Do not add these. Mention only what the advert says. Sending a CV without the NQF Level 6 qualification. Add your qualification as stated in the advert. Sending a CV without the Z83 form. Include the Z83 form as requested."
+  ]
+ },
+ "rules": 2
 }

@@ -2,31 +2,29 @@
  "id": "PSV-2026-44-190",
  "hash": "db263af00b0c816c",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Mentioning preference for African males, African females, White males and persons with disabilities. The advert says preference is given to these groups, but this is not a requirement.",
-  "not supported by the advert: Not including the reference number in the subject line of the email. The reference number must appear in the subject-line of the email.",
-  "not supported by the advert: Not using the new Z83 form. The advert says to use the new Z83 form and attach a detailed CV."
+  "not supported by the advert: Preference will be given to African males, African females, White males and persons with disabilities."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Trade, Industry and Competition is looking for a Director: Strategic Partnership and Customer Care. The post is based in Cape Town Office, Western Cape. The role involves building strategic partnerships and managing customer care to support the DTIC’s incentive schemes.",
-  "read_first": "Applicants must have a qualification at NQF level 7 in Economics/Commerce or a relevant field. They must have 5 years’ experience in middle or senior management. Preference is given to African males, African females, White males and persons with disabilities.",
+  "intro": "The Department of Trade, Industry and Competition is looking for a Director: Strategic Partnership and Customer Care in Cape Town. The role involves building strategic partnerships and managing customer care to support economic growth.",
+  "read_first": "Applicants must have a qualification at NQF level 7 in Economics/Commerce or a relevant field. They must have 5 years of managerial experience in economic, industrial or trade environments.",
   "duties": [
    "Establish and manage strategic partnerships with key stakeholders.",
-   "Create and maintain structured platforms for engagement between the DTIC, other government tiers, and the private sector.",
-   "Develop and execute a comprehensive stakeholder engagement plan.",
+   "Create and maintain structured platforms for engagement between the DTIC and other bodies.",
+   "Develop and execute a stakeholder engagement plan.",
    "Coordinate joint programmes to improve industrial competitiveness.",
-   "Design, implement, and oversee a customer care framework.",
+   "Design, implement and oversee a customer care framework.",
    "Establish clear service standards and turnaround times for customer queries.",
    "Design, implement and oversee an end-to-end customer care framework.",
    "Establish clear service standards and turnaround times for customer queries.",
    "Direct customer feedback mechanisms to measure satisfaction.",
-   "Ensure digital and online channels are updated with accurate information."
+   "Ensure digital channels are updated with accurate information."
   ],
   "requirements": [
    "Qualification at NQF level 7 as recognised by the SAQA in Economics/Commerce or relevant qualification. 5 years’ experience at middle/senior managerial level in an economic, industrial or trade environment in the public/private sector.",
@@ -41,11 +39,10 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Trade, Industry and Competition is based in Cape Town Office, Western Cape. It is looking for a permanent Director: Strategic Partnership and Customer Care.",
+  "about_employer": "The Department of Trade, Industry and Competition is based in Cape Town and offers a permanent position paying R1,317,384 a year.",
   "mistakes": [
-   "Mentioning preference for African males, African females, White males and persons with disabilities. The advert says preference is given to these groups, but this is not a requirement.",
-   "Not including the reference number in the subject line of the email. The reference number must appear in the subject-line of the email.",
-   "Not using the new Z83 form. The advert says to use the new Z83 form and attach a detailed CV."
+   "Mentioning preference for certain groups in the application. Do not mention any preference in the application. Sending an incomplete application without the reference number. Include the reference number in the subject line of your email."
   ]
- }
+ },
+ "rules": 2
 }

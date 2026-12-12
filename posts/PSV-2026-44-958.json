@@ -2,11 +2,48 @@
  "id": "PSV-2026-44-958",
  "hash": "a29b489124f0da13",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture (Western Cape) is hiring an Agricultural Advisor for the Cape Metropole (Atlantis) area. The post is based in the Department of Agriculture, Infrastructure Western Cape Government and is permanent.",
+  "read_first": "You must have a 4 year qualification (NQF level 8) in Agriculture or equivalent. You must have a valid code B driving license. You must be registered with SACNASP or any other recognised professional body.",
+  "duties": [
+   "Provide support to producers through Extension and Advisory Services.",
+   "Offer advice on Food Security and development projects.",
+   "Give scientific and technical advice to clients.",
+   "Plan and advise on agriculture projects.",
+   "Support Government funded projects.",
+   "Promote sustainable agricultural production.",
+   "Conduct research activities.",
+   "Do administrative tasks."
+  ],
+  "requirements": [
+   "Have a 4 year qualification (NQF level 8) in Agriculture or equivalent.",
+   "Be registered with SACNASP or any other recognised professional body.",
+   "Have a valid code B driving license.",
+   "Know crop and livestock production.",
+   "Know agricultural extension methodology.",
+   "Know national acts and guidelines.",
+   "Be numerate.",
+   "Be fluent in language.",
+   "Be able to communicate effectively.",
+   "Be able to write reports.",
+   "Use computers.",
+   "Work well with others."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Agriculture (Western Cape) is looking for someone to provide agricultural support and advice in the Cape Metropole (Atlantis) area.",
+  "mistakes": [
+   "Mistake: Not quoting the reference number AGR 83/2026. Include the reference number in your application. Mistake: Not using the new Z83 form. Use the new Z83 form when applying. Mistake: Not attaching a detailed CV. Include a detailed CV with your application."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

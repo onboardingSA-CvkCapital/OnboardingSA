@@ -4,31 +4,50 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Chief Director for Human Resource Management and Development. The post is based in Polokwane and is permanent.",
-  "read_first": "Applicants must have Matric and an undergraduate qualification in Human Resource Management or related field. They must have at least 5 years’ experience in senior managerial roles. A valid driver’s license is required unless the applicant is a person with disability.",
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Chief Director for Human Resource Management and Development. The post is based in Polokwane, Limpopo, and is permanent.",
+  "read_first": "Applicants must have a Matric and an undergraduate qualification (NQF Level 7) in Human Resource Management/Labour Relations or related field. They must have at least 5 years’ experience at senior managerial level in Human Resource or Labour Relations. A valid driver’s license is required, except for persons with disability.",
   "duties": [
-   "Provide leadership and strategic direction. Oversee human resource administration. Render strategic human resource services. Facilitate talent management and retention strategies. Oversee training and development. Facilitate employee performance management. Provide labour relations services. Provide organisational development and planning. Manage financial, human and physical resources."
+   "Provide leadership and strategic direction to the Chief Directorate",
+   "Oversee human resource administration and employee wellness",
+   "Render strategic human resource services",
+   "Champion the development and implementation of the human resource strategy",
+   "Facilitate the development and implementation of talent management and retention strategy",
+   "Oversee training and development interventions for the Department",
+   "Facilitate employee performance management and employee relations systems",
+   "Provide labour relations services",
+   "Provide organisational development and human resource planning",
+   "Manage financial, human and physical resources"
   ],
   "requirements": [
-   "Matric plus an undergraduate qualification (NQF Level 7) in Human Resource Management/Labour Relations or related as recognized by SAQA. At least 5 years’ experience at senior managerial level within Human Resource or Labour Relations environment. Valid driver’s license (with exception of person with disability). SMS Pre-Entry (Nyukela) Certificate. Core And Process. Extensive work experience in Human Resources functions. Sound knowledge of Human Resources legislation. Proven experience in policy development and stakeholder management. Application of Public Service Act, Labour Relation Act, PFMA, and Treasury Regulations. Verbal and Written skills. Computer Literacy. Knowledge of Government Planning and Delivery Cycle. Strategic capability and leadership. Programme and project management. Financial management. Change management. Knowledge management. Service delivery innovation. Problem solving and analysis. People management and empowerment. Client orientation and customer focus. Service delivery and problem-solving. Communication Skills"
+   "Matric plus an undergraduate qualification (NQF Level 7) in Human Resource Management/Labour Relations or related as recognized by SAQA",
+   "At least 5 years’ experience at senior managerial level within the Human Resource or Labour Relations environment",
+   "Valid driver’s license (with exception of person with disability)",
+   "SMS Pre-Entry (Nyukela) Certificate prior to appointment",
+   "Core And Process",
+   "Extensive work experience in a complete range of Human Resources functions",
+   "Sound and in-depth knowledge and experience of the Human Resources legislation and regulatory framework",
+   "Proven experience, skills in policy development, implementation, stakeholder management",
+   "Application of the legislative framework governing the public service eg, Public Service Act, Labour Relation Act, PFMA, and Treasury Regulations",
+   "Verbal and Written",
+   "Computer Literacy",
+   "Knowledge of Government Planning and Delivery Cycle"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
   "about_employer": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is based in Polokwane.",
   "mistakes": [
-   "Not quoting the reference number COGHSTA 44/26. Quote the reference number in your application.",
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
+   "Not including the reference number COGHSTA 44/26 in the application. Include the reference number in your application.",
+   "Not using the new Z83 form. Use the new Z83 form and attach it with your application.",
+   "Not quoting the closing date of 30 December 2026. Make sure to apply before the closing date."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

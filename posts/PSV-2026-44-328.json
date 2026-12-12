@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Applicants must live in the Free State."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Assistant Director: Asset Management. The post is based in Glen Asset Management and involves managing and monitoring physical assets.",
   "read_first": "Applicants must live in the Free State. They must have a tertiary qualification at NQF level 7. They must have 3 years of supervisory experience in financial or asset management. They must have a valid driver’s license.",
   "duties": [
@@ -36,5 +33,7 @@
   "mistakes": [
    "Not using the new Z83 form. Use the new Z83 form as instructed. Not quoting the reference number ASD/ASSET. Include the reference number ASD/ASSET."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

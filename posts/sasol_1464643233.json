@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the Blasting Certificate for Fiery Mines. Include it in your application.",
-  "not supported by the advert: Not providing the Gas testing Certificate, Competant A, First Aid. Make sure to include these.",
-  "not supported by the advert: Not mentioning the valid red Ticket. Ensure it is included in your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Sasol is looking for a Shiftboss in Secunda, Mpumalanga. The role involves coaching and guiding personnel to create high performance teams that meet targets related to mining operations and activities in a safe manner.",
   "read_first": "Applicants must have a National Senior Certificate or N3 Certificate with Mathematics, Physical Science and English. They must have 6+ years of relevant experience. A valid RSA Drivers' license is required.",
   "duties": [
@@ -43,5 +38,7 @@
    "Not providing the Gas testing Certificate, Competant A, First Aid. Make sure to include these.",
    "Not mentioning the valid red Ticket. Ensure it is included in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

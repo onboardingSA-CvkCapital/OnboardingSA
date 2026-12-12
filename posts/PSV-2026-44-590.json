@@ -2,14 +2,46 @@
  "id": "PSV-2026-44-590",
  "hash": "b6ee2ea3ed1f10df",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": null
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is hiring an Assistant Manager: Nursing (Speciality) (Pn - B4) at Pietersburg Hospital. The role involves providing nursing services and managing nursing operations in a hospital setting.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus Basic R425 qualification. They must have at least 10 years of nursing experience after registration, with 6 years in a specialty and 3 years at management level.",
+  "duties": [
+   "Provide nursing services for in-patient care, outpatient care, chronic inpatient, outpatient services, occupational services, infection and quality assurance services.",
+   "Implement the nursing plan for clinical practices and quality of practice.",
+   "Practice nursing and health care according to laws and regulations.",
+   "Maintain a constructive working relationship with nursing and other stakeholders.",
+   "Use human and physical resources effectively.",
+   "Promote care for ethics and professionalism."
+  ],
+  "requirements": [
+   "Qualification and Experience: A National Senior Certificate/Grade 12/Matric plus Basic R425 qualification i.e. diploma/degree in nursing or equivalent qualification that allows registration with the South African Nursing Council [SANC] as a Professional Nurse.",
+   "Post basic qualification with a duration of at least 1 year accredited with the SANC.",
+   "Current registration with the South African Nursing Council as a Professional Nurse.",
+   "At least 10 years appropriate/recognizable experience in nursing after registration as Professional Nurse with the South African Nursing Council [SANC] in General Nursing.",
+   "At least 6 years of the period referred to above must be appropriate/recognizable experience after obtaining the 1-year post-basic qualification in the relevant specialty.",
+   "At least 3 years of the period referred to above must be appropriate/recognizable experience at management level.",
+   "Computer literacy including MS Outlook, Word, Excel and PowerPoint, Literacy in virtual meeting platforms.",
+   "Knowledge And Skills: Knowledge of the application of relevant statutes and policies governing the public service and nursing profession.",
+   "Knowledge of the Performance Management and Development System.",
+   "Knowledge of the Public Finance Management Act [PFMA] and Treasury Regulations.",
+   "Understanding the application of Batho - Pele principles, Patients’ Rights charter and quality assurance system.",
+   "Well-developed communication, presentation, negotiation, and research skills."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (Limpopo) is a government department responsible for health services in the Limpopo province.",
+  "mistakes": [
+   "Including willingness to do after-hours work and be on call. Do not mention this as it is not in the advert. Including a valid driver’s license except for people with disabilities. Do not mention this as it is not in the advert. Including knowledge of relevant statutes and policies. Do not mention this as it is not in the advert."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

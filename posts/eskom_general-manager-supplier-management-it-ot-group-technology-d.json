@@ -3,47 +3,37 @@
  "hash": "31a51358922c7b3f",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "Eskom is looking for a General Manager Supplier Management IT/ OT. The role is based in Sunninghill, Gauteng. The job involves managing procurement and supply chain processes for IT and OT across the organisation.",
-  "read_first": "Applicants must have a B Degree, B Tech or Advanced Diploma at NQF7 with 360 credits. They must have 10 years of experience in IT and OT supplier and contract management in large and complex industries.",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "Eskom is hiring a General Manager Supplier Management IT/OT in Sunninghill, Gauteng. The role involves managing procurement and supply chain processes for IT and OT across the organisation.",
+  "read_first": "Applicants must have a B Degree, B Tech or Advanced Diploma in Information Technology, Computer Science, Engineering or Business Administration at NQF7 with 360 credits. They must have 10 years' experience in IT and OT supplier and contract management in large and complex industries.",
   "duties": [
-   "Provide strategic leadership.",
-   "Oversee procurement and supply chain processes.",
+   "Manage procurement and supply chain processes.",
    "Define the technology strategic supplier landscape.",
    "Plan the consolidation and rationalization of suppliers.",
-   "Manage contracts for IT and OT.",
-   "Engage with stakeholders.",
-   "Design penalty clauses.",
+   "Oversee IT and OT contracts.",
    "Create service level agreements.",
-   "Assess supplier viability.",
-   "Evaluate organisational risk."
+   "Assess supplier viability and organisation risk.",
+   "Engage stakeholders.",
+   "Manage contracts and modifications.",
+   "Apply contract law and penalty clauses.",
+   "Conduct risk analysis."
   ],
   "requirements": [
    "B Degree in Information Technology/ Computer Science/ Engineering/ Business Administration at NQF7 with 360 credits.",
    "B Tech in Information Technology/ Computer Science/ Engineering/ Business Administration at NQF7 with 360 credits.",
-   "Advanced Diploma in Information Technology/ Computer Science/ Engineering/ Business Administration at NQF7 with 360 credits. 10 Year’s extensive experience in IT and OT supplier and contract management in large and complex industries.",
-   "Integrity.",
-   "Honesty.",
-   "Trustworthiness.",
-   "Professionalism.",
-   "Accountability.",
-   "General management and expertise.",
-   "Build effective relationships.",
-   "Deliver on expectations.",
-   "Coaching and mentoring."
+   "Advanced Diploma in Information Technology/ Computer Science/ Engineering/ Business Administration at NQF7 with 360 credits. 10 Year’s extensive experience in IT and OT supplier and contract management in large and complex industries."
   ],
   "documents": [],
-  "about_employer": "Eskom is a major electricity generation and distribution company in South Africa.",
+  "about_employer": "Eskom is a large organisation with a Supplier Management Business Unit based in Sunninghill.",
   "mistakes": [
-   "Not including NQF7 in qualification details. Add NQF7 to your qualification details. Not mentioning 360 credits. Include 360 credits in your application."
+   "Including qualifications not listed in the advert. Only include B Degree, B Tech or Advanced Diploma in Information Technology, Computer Science, Engineering or Business Administration at NQF7 with 360 credits. Mentioning behavioural traits like Integrity, Honesty or Trustworthiness. These are not requirements. Including skills like Coaching and mentoring. These are not requirements."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

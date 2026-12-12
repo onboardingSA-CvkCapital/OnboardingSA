@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the reference number HR 5/1/2/3/43. Quote the reference number HR 5/1/2/3/43."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Employment and Labour is hiring a Director: Supply Chain Management. The post is based in Pretoria and involves managing supply chain processes for the Compensation Fund.",
   "read_first": "Applicants must have an undergraduate qualification (NQF level 7) in relevant fields. They must have 5 years’ experience in a managerial role. They must use the new Z83 form and attach a detailed CV. They must quote the reference number HR 5/1/2/3/43.",
   "duties": [
@@ -34,5 +31,7 @@
   "mistakes": [
    "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the reference number HR 5/1/2/3/43. Quote the reference number HR 5/1/2/3/43."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

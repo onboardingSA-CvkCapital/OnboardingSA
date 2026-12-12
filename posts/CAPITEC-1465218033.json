@@ -3,47 +3,38 @@
  "hash": "299f61ccfabbd7a9",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 83 is not in the advert",
-  "CV is not in the advert",
-  "Z83 is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "Capitec is hiring a Software Engineer: Back-End III in Sandton. The role involves building and operating agentic AI systems within a regulated banking environment.",
-  "read_first": "You must have Grade 12 National Certificate / Vocational. You must have experience with AI agents and AWS infrastructure.",
+ "problems": [],
+ "post": {
+  "intro": "Capitec is hiring a Software Engineer: Back-End III in Sandton. The role involves designing and building AI systems for a regulated banking environment.",
+  "read_first": "You must have a Grade 12 National Certificate / Vocational. A tertiary qualification in Information Technology is preferred. You must be based in Gauteng.",
   "duties": [
-   "Design and build agent-based AI systems for production.",
-   "Own AWS infrastructure, data pipelines and observability.",
-   "Design evaluation frameworks for agentic systems.",
-   "Help shape engineering standards for AI systems.",
-   "Engage with business stakeholders and present demos to leadership."
+   "Design and build AI systems for production.",
+   "Own AWS infrastructure and data pipelines.",
+   "Design evaluation frameworks for observability.",
+   "Help shape engineering standards.",
+   "Engage with business stakeholders and present demos."
   ],
   "requirements": [
-   "Hands-on experience building AI agents with prompt engineering, RAG, tool-use and agent orchestration.",
+   "Hands-on experience with agentic AI, prompt engineering, RAG, tool-use and agent orchestration.",
    "Strong Python skills with production experience.",
-   "Production experience with EKS, RDS, MSK/Kafka, IAM policies and cost optimisation.",
-   "Production Terraform experience with module design, state management and CI/CD.",
-   "Data engineering experience with batch and streaming pipelines, PostgreSQL or similar.",
-   "Microservices, RESTful APIs and event-driven design patterns.",
-   "Docker and Kubernetes experience with deployment models and troubleshooting.",
+   "Production experience with AWS EKS, RDS, MSK/Kafka, IAM policies and cost optimisation.",
+   "Production Terraform experience with module design, state management and CI/CD integration.",
+   "Batch and streaming pipelines experience with PostgreSQL or similar.",
+   "Microservices, RESTful APIs and event-driven design patterns experience.",
+   "Docker and Kubernetes deployment, resource management and troubleshooting.",
    "Structured logging, metrics, tracing and alert design for LLM systems.",
-   "Working knowledge of cloud security and compliance with POPIA, data residency and auditability.",
-   "Experience with evaluation methodology, LLM gateway tools, durable workflow orchestration and LLM platforms like AWS Bedrock or Azure AI Foundry."
+   "Working knowledge of cloud security and compliance with POPIA, data residency and auditability."
   ],
-  "documents": [
-   "CV",
-   "certified copies",
-   "Z83 form",
-   "licence"
-  ],
-  "about_employer": "Capitec is a regulated banking environment operating agentic AI systems.",
+  "documents": [],
+  "about_employer": "Capitec is a regulated banking environment operating agentic AI systems in production.",
   "mistakes": [
-   "Mentioning experience with frameworks not listed in the advert. Only include experience with Google ADK, LangGraph, Python, AWS tools and Terraform. Sending a CV without a Grade 12 National Certificate / Vocational. Include your qualification in your CV."
+   "Mentioning a tertiary qualification not listed as essential or advantageous. Only state what is required. Not providing specific details about an AI agent you've built. Include the exact details asked in the application instructions."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

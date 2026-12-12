@@ -2,33 +2,33 @@
  "id": "PSV-2026-44-675",
  "hash": "e56ea0283478d84b",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Mentioning qualifications not stated in the advert. Only include National Senior Certificate and NQF level 7 qualification in Supply Chain Management/Financial Management. Mentioning experience not stated in the advert. Only include 5 years’ working experience at a middle/senior managerial level in Supply Chain Management environment. Mentioning competencies not stated in the advert. Only include the competencies listed in the advert."
+  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
  ],
  "post": null,
  "draft": {
-  "intro": "The Provincial Treasury (Limpopo) is looking for a Director: Transversal Contract Management. The role is based in Polokwane and involves managing contracts for provincial departments and public entities.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Supply Chain Management or Financial Management. They must have 5 years’ experience in a middle or senior managerial role in Supply Chain Management.",
+  "intro": "The Provincial Treasury (Limpopo) is hiring a Director: Transversal Contract Management. The role is based in Polokwane and involves managing contracts for provincial departments and public entities.",
+  "read_first": "Applicants must have a National Senior Certificate plus an NQF level 7 qualification in Supply Chain Management or Financial Management. They must have 5 years of middle or senior managerial experience in Supply Chain Management. A valid driver's licence is required unless the applicant has a disability.",
   "duties": [
-   "Manage new Transversal Contracts for provincial departments and public entities.",
-   "Facilitate Transversal Contracts on their behalf.",
+   "Manage new Transversal Contract arrangements.",
+   "Facilitate Transversal Contracts for provincial departments.",
    "Identify commodities for central facilitation.",
-   "Develop business cases for new commodities.",
+   "Develop business cases for commodities.",
    "Negotiate bulk procurement prices.",
    "Manage bid committee nominations.",
-   "Develop Bid Specifications.",
+   "Develop bid specifications.",
    "Manage bid advertisements.",
-   "Manage Bid Evaluation Reports.",
-   "Manage Bid Adjudication Reports."
+   "Manage bid evaluation reports.",
+   "Manage bid adjudication reports."
   ],
   "requirements": [
    "National Senior Certificate.",
-   "NQF level 7 qualification in Supply Chain Management/Financial Management as recognized by SAQA. 5 years’ working experience at a middle/senior managerial level in Supply Chain Management environment.",
+   "NQF level 7 qualification in Supply Chain Management or Financial Management. 5 years’ working experience at middle/senior managerial level in Supply Chain Management environment.",
    "Valid vehicle driver’s license (with exception of persons with disabilities).",
    "Strategic Capability and Leadership.",
    "People Management and Empowerment.",
@@ -44,9 +44,10 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is responsible for managing financial and administrative matters for the province.",
+  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and is responsible for managing financial and procurement processes for provincial departments and public entities.",
   "mistakes": [
-   "Mentioning qualifications not stated in the advert. Only include National Senior Certificate and NQF level 7 qualification in Supply Chain Management/Financial Management. Mentioning experience not stated in the advert. Only include 5 years’ working experience at a middle/senior managerial level in Supply Chain Management environment. Mentioning competencies not stated in the advert. Only include the competencies listed in the advert."
+   "Including duties not mentioned in the advert. Remove all actions not listed in the DUTIES section. Including requirements not mentioned in the advert. Remove all competencies and qualifications not listed in the REQUIREMENTS section."
   ]
- }
+ },
+ "rules": 2
 }

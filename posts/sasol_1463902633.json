@@ -3,17 +3,14 @@
  "hash": "c954cd5bc9ed71d2",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "CV is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Sasol is looking for a Senior Miner in Secunda, Mpumalanga. The role involves managing mining activities and ensuring safety and productivity in the section.",
-  "read_first": "Applicants must have a National Senior Certificate or N3 with Mathematics, English, or Business English. They also need an Occupational Trade Qualification, specifically the Blasting Certificate for Fiery Mines.",
+  "read_first": "Applicants must have a National Senior Certificate or N3 with Mathematics, English, or Business English. They must also have an Occupational Trade Qualification, specifically the Blasting Certificate for Fiery Mines.",
   "duties": [
    "Manage crew to meet production targets",
    "Manage safety, health and environmental issues in section",
@@ -29,16 +26,17 @@
   "requirements": [
    "National Senior Certificate",
    "N3 with Mathematics",
-   "English or Business English",
+   "English / Business English",
    "Occupational Trade Qualification",
    "Blasting Certificate for Fiery Mines"
   ],
   "documents": [],
-  "about_employer": "Sasol is a major employer in the energy sector, focusing on the production of fuels and chemicals.",
+  "about_employer": "Sasol is a major employer in the energy and chemicals sector.",
   "mistakes": [
-   "Not including the Blasting Certificate for Fiery Mines in the qualifications. Include it in your application.",
-   "Missing the N3 with Mathematics requirement. Ensure you have this on your CV.",
-   "Not stating English or Business English. Make sure to include this in your application."
+   "Not including the Blasting Certificate for Fiery Mines in the application. Include it in your application.",
+   "Not providing the correct qualifications as stated. Make sure to list all required qualifications accurately."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

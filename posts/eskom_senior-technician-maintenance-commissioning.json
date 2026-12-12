@@ -2,44 +2,32 @@
  "id": "eskom_senior-technician-maintenance-commissioning",
  "hash": "5981c6f78f228a7f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "the number 83 is not in the advert",
-  "Z83 is not in the advert",
-  "CV is not in the advert"
+  "model error: timed out"
  ],
  "post": null,
  "draft": {
   "intro": "Eskom is looking for a Senior Technician Maintenance & Commissioning. The role is based in Ermelo, Mpumalanga. The job involves leading and executing maintenance and commissioning projects.",
   "read_first": "Applicants must have a National Diploma OR National N Diploma Electrical Engineering (Heavy/Light Current) at NQF Level 6 with 240 credits. They must have 3 years of related experience.",
   "duties": [
-   "Perform maintenance and commissioning activities"
+   "Perform maintenance and commissioning activities.",
+   "Perform operational supervision.",
+   "Plan and co-ordinate maintenance and commissioning activities.",
+   "Build and maintain client relationships."
   ],
-  "Perform operational supervision”, ": "Plan and co-ordinate maintenance and commissioning activities”, ",
-  "Build and maintain client relationships”, ": "Lead and organize projects from planning to final commissioning”, ",
-  "Supervise teams during maintenance tasks”, ": "Ensure safety and quality standards are met”, ",
-  "Communicate with clients and internal teams”, ": "Manage budgets and control costs”, ",
-  "Solve problems under pressure”": "",
   "requirements": [
-   "National Diploma OR National N Diploma Electrical Engineering (Heavy/Light Current) at NQF Level 6 with 240 credits"
+   "National Diploma OR National N Diploma Electrical Engineering (Heavy/Light Current) at NQF Level 6 with 240 credits. 3 years related experience. None."
   ],
-  "3 years related experience”, ": "Valid Code B driver’s license”, ",
-  "Professional registration: None”": "",
-  "documents": [
-   "CV",
-   "certified copies of qualifications",
-   "Z83 form",
-   "valid Code B driver’s license"
-  ],
-  "about_employer": "Eskom is looking for a Senior Technician to join their team at Camden Power Station in Ermelo, Mpumalanga.",
+  "documents": [],
+  "about_employer": "Eskom is looking for a dynamic Senior Technician to join their team. The position is part of the Generation Engineering Business Unit in PTM Engineering.",
   "mistakes": [
-   "Not including the NQF Level 6 and 240 credits in the qualification. Add both in your application.",
-   "Not mentioning the 3 years of related experience. Highlight this in your application."
-  ],
-  "Not mentioning the 3 years of related experience. Highlight this in your application.": ""
- }
+   "Mentioning the number 83. Do not include numbers not in the advert. Referencing a CV. The advert does not mention a CV. Referencing Z83. The advert does not mention Z83."
+  ]
+ },
+ "rules": 2
 }

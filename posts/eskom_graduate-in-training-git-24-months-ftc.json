@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning experience when none is required. Do not include any experience in your application.",
-  "not supported by the advert: Sending documents not mentioned. Only send what the advert asks for."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is looking for a Graduate in Training (GIT) for a 24 Months FTC position in Sunninghill, Gauteng. The role is part of the People Operations/Learning, Skills Development and Transformation/Talent Acquisitions/Eskom Academy of Learning business unit.",
   "read_first": "Applicants must have a qualification at NQF 7 with 360 Credits. No experience is required.",
   "duties": [
@@ -35,5 +31,7 @@
   "mistakes": [
    "Mentioning experience when none is required. Do not include any experience in your application. Sending documents not mentioned. Only send what the advert asks for."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

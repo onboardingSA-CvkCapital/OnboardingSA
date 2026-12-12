@@ -2,33 +2,30 @@
  "id": "PSV-2026-44-359",
  "hash": "63b1b355e921aa4b",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning Treasury Regulations in duties. Do not add details not in the advert. Referencing the wrong reference number. Use DARDEA 24/11/26 instead."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Protected Areas Clerk. The post is based in Maria Moroka Nature Reserve, Thaba Nchu. The role involves managing the reserve and its facilities.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Protected Areas Clerk. The post is based in Maria Moroka Nature Reserve, Thaba Nchu, and is permanent.",
   "read_first": "Applicants must be residents of Thaba Nchu or adjacent farms. They must have a Senior Certificate or Certificate in Office Administration.",
   "duties": [
-   "Handle revenue according to policies. Manage entrance control. Handle enquiries and bookings. Safeguard the building and equipment."
+   "Manage entrance control. Handle revenue according to Treasury Regulations. Answer enquiries. Take bookings. Keep buildings and equipment secure."
   ],
   "requirements": [
-   "Senior Certificate or Certificate in Office Administration.",
-   "Must be a resident of Thaba Nchu or adjacent farms.",
-   "Use the reference number DARDEA 24/11/26 when applying."
+   "Senior Certificate. Certificate in Office Administration. Must be a resident of Thaba Nchu or adjacent farms."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs in the Free State.",
+  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
   "mistakes": [
-   "Mentioning Treasury Regulations in duties. Do not add details not in the advert. Referencing the wrong reference number. Use DARDEA 24/11/26 instead."
+   "Mistake: Mentioning duties not in the advert. Do not add extra duties. Mistake: Writing about requirements not in the advert. Only include what is stated. Mistake: Using incorrect wording for residency. Write 'Only residents of Thaba Nchu and adjacent farms will be considered.'"
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -4,21 +4,18 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number HR4/4/10/5. Add the reference number to your application. Not using the new Z83 form. Use the new Z83 form as specified."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Employment and Labour is hiring an Administration Officer - Provincial Support in KwaZulu-Natal. The role involves providing administrative support to the Public Employment Services business unit.",
-  "read_first": "Applicants must have a Senior Certificate plus a 3 year relevant tertiary qualification at NQF 6. They must have 2 years functional experience in Public Employment/Administration Services.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Employment and Labour is hiring an Administration Officer - Provincial Support in KwaZulu-Natal. The role involves providing administrative and human resources support to the Public Employment Services unit.",
+  "read_first": "Applicants must have a Senior Certificate plus a 3 year relevant tertiary qualification at NQF 6. They must have 2 years functional experience in Public Employment or Administration Services.",
   "duties": [
-   "Provide human resources management support for the PES business unit.",
-   "Support the budget administration of the PES business unit.",
-   "Consolidate monthly and quarterly statistics for the PES business unit.",
-   "Perform general administrative functions for the PES business unit."
+   "Provide human resources management support to the PES unit.",
+   "Support budget administration for the PES unit.",
+   "Consolidate monthly and quarterly statistics for the PES unit.",
+   "Perform general administrative tasks for the PES unit."
   ],
   "requirements": [
    "Senior Certificate plus a 3 year relevant tertiary qualification at NQF 6 as recognised by SAQA in Public Administration/Public Management/Business Administration. 2 years functional experience in Public Employment/Administration Services.",
@@ -38,9 +35,11 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is responsible for managing employment and labour relations in South Africa.",
+  "about_employer": "The Department of Employment and Labour is responsible for employment-related services and policies in South Africa.",
   "mistakes": [
-   "Not quoting the reference number HR4/4/10/5. Add the reference number to your application. Not using the new Z83 form. Use the new Z83 form as specified."
+   "Not quoting the reference number HR4/4/10/5. Always include the reference number when applying. Not using the new Z83 form. Use the new Z83 form as specified."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

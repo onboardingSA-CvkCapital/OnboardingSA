@@ -2,11 +2,44 @@
  "id": "PSV-2026-44-638",
  "hash": "a373668dc2d4f96d",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is looking for Dental Assistant Grade 1 workers. The posts are based in Malamulele Hospital, Elim Hospital, Mankweng Hospital and Philadelphia Hospital. The job involves providing dental therapy services in hospital and community settings.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus a qualification that allows registration with the HPCSA as a Dental Assistant. They must be currently registered with the HPCSA as a Dental Assistant.",
+  "duties": [
+   "Render dental therapy services.",
+   "Prepare sterile packs for dentists.",
+   "Sterilize equipment.",
+   "Unpack equipment.",
+   "Follow health protocols.",
+   "Adhere to hospital and departmental rules."
+  ],
+  "requirements": [
+   "Qualification and Competencies: National Senior Certificate/Grade 12/Matric plus an appropriate qualification.",
+   "Current registration with the Health Professions Council of South Africa (HPCSA) as Dental Assistant.",
+   "Sound knowledge of general Dental Therapy principles.",
+   "Sound knowledge and application of clinical theory, practice and ethics.",
+   "Adhere to provincial, hospital, and departmental policies, procedures and regulations.",
+   "Knowledge of public service legislation, PFMA, policies, and procedures.",
+   "Good verbal and written communication skills.",
+   "Ability to work independently and in a multidisciplinary context.",
+   "Demonstrate effective interpersonal skills, strategic planning, organizational skills, leadership qualities, and supervisory skills.",
+   "Ability to work under pressure."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (Limpopo) is hiring for permanent posts in hospitals across the province.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form as instructed. Not attaching a detailed CV. Include a detailed CV with your application."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

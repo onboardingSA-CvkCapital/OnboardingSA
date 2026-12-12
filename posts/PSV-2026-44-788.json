@@ -2,11 +2,52 @@
  "id": "PSV-2026-44-788",
  "hash": "71ac4ff0decb8167",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is looking for an Assistant Director: Credit Management. The post is based in Polokwane and involves managing credit and financial processes.",
+  "read_first": "Applicants must have a Grade 12 certificate or equivalent. They must have at least 3 years of supervisory experience in financial and management accounting at salary level 07/08. A valid driver’s license is required, except for persons with disabilities.",
+  "duties": [
+   "Monitor receipt and verification of supplier invoices and supporting documents.",
+   "Ensure invoices are correctly recorded and processed within prescribed timeframes.",
+   "Review and authorize creditor payment transactions in accordance with delegated authority.",
+   "Monitor compliance with the 30-day payment requirement.",
+   "Resolve supplier payment queries and discrepancies.",
+   "Ensure safekeeping and proper filing of payment documentation.",
+   "Maintain an accurate supplier accounts database.",
+   "Oversee the review and reconciliation of supplier statements against departmental records.",
+   "Investigate discrepancies, duplicate invoices, unmatched payments and outstanding balances.",
+   "Coordinate communication with suppliers regarding account enquiries, payment status and disputed transactions."
+  ],
+  "requirements": [
+   "NQF level 4/Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education.",
+   "An undergraduate Qualification (NQF level 06/07) in Financial Accounting/Financial Management or equivalent qualification related to the field as recognized by SAQA.",
+   "At least 3 experience on supervisory level in Financial & Management Accounting at salary level 07/08.",
+   "A valid driver’s License (except for persons with disabilities).",
+   "Knowledge of Public Finance Management Act (PFMA).",
+   "Knowledge of Treasury Regulations.",
+   "Knowledge of Supply Chain Management Framework.",
+   "Knowledge of Financial Administration Procedures.",
+   "Knowledge of Creditor Management Processes.",
+   "Knowledge of Travel and Subsistence Policies.",
+   "Knowledge of Basic Accounting Principles.",
+   "Knowledge of Records Management Practices and BAS and related financial systems."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is an equal opportunity, affirmative action employer with clear employment equity targets.",
+  "mistakes": [
+   "Not quoting the reference number DSAC 2026/17. Quote the reference number when applying.",
+   "Not using the new Z83 form. Use the new Z83 form as specified.",
+   "Not attaching a detailed CV. Include a detailed CV with your application."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Using the old Z83 form instead of the new one. Use the new Z83 form as specified. Not attaching a detailed CV. Include a detailed CV with your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (Limpopo) is hiring Admin Officer: Supply Chain Management posts. These are permanent roles in various districts and hospitals across Limpopo.",
   "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus NQF level 6 qualification. They must have at least 3 years’ experience in a Supply Chain Management environment.",
   "duties": [
@@ -48,5 +45,7 @@
   "mistakes": [
    "Using the old Z83 form instead of the new one. Use the new Z83 form as specified. Not attaching a detailed CV. Include a detailed CV with your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

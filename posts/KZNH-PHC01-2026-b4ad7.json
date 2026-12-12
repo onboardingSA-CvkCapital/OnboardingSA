@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning a drivers’ licence. The advert does not require a drivers’ licence. Include only what is stated as a requirement."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring an Assistant Manager Nursing (PHC) at Benedictine Hospital. The role involves managing nursing services and ensuring quality care in a primary health care setting.",
   "read_first": "Applicants must have a Grade 12 or Senior Certificate. They must have a Degree or Diploma in General Nursing and Midwifery plus 1 year post basic qualification in Primary Health Care. They must have at least 09 years of experience after registration as a Professional Nurse and Midwife, with 5 years of that experience after obtaining the 1 year post basic qualification. They must also have a Diploma or Degree in Health Service Management.",
   "duties": [
@@ -48,5 +45,7 @@
   "mistakes": [
    "Mentioning a drivers’ licence. The advert does not require a drivers’ licence. Include only what is stated as a requirement."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

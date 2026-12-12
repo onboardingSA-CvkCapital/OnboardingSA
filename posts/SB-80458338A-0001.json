@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not stating 3 - 5 years of banking experience. Mention your banking experience clearly.",
-  "not supported by the advert: Not stating 2 years of lending-specific experience. Include this in your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Standard Bank is hiring an Investment Banking Associate in Cape Town, Western Cape. The role involves assisting with Real Estate Finance transactions and delivering structured debt solutions.",
   "read_first": "Applicants must have 3 - 5 years of banking experience and 2 years of lending-specific experience in an Analyst capacity. Knowledge of the Western Cape real estate market and clients is required.",
   "duties": [
@@ -47,5 +43,7 @@
    "Not stating 3 - 5 years of banking experience. Mention your banking experience clearly.",
    "Not stating 2 years of lending-specific experience. Include this in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

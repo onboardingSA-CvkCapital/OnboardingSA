@@ -2,55 +2,49 @@
  "id": "CAPITEC-1461814433",
  "hash": "f92a7c332eaf1bac",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 83 is not in the advert",
-  "CV is not in the advert",
-  "Z83 is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Capitec is hiring a Software Engineer: Front-End II in Stellenbosch. The role involves building web and mobile experiences for entrepreneurs and merchants.",
-  "read_first": "You need 3+ years of front-end software development experience. A relevant tertiary qualification in IT is required. You must have strong web development skills, including JavaScript or TypeScript and a modern front-end framework.",
+  "read_first": "You need 3+ years of front-end software development experience. A relevant tertiary qualification in IT is required. You must have experience with JavaScript or TypeScript and a modern front-end framework.",
   "duties": [
-   "Design and build front-end applications for web and mobile.",
-   "Turn requirements into solutions that balance client value with security and performance.",
-   "Work with UX designers to create responsive interfaces.",
-   "Integrate front-end applications with APIs and backend services.",
-   "Write reusable code and share code changes with the product team.",
-   "Write automated tests and follow secure coding practices.",
-   "Investigate and fix bugs.",
-   "Respond to monitoring events and take part in standby for integrations.",
-   "Help with stability and load testing.",
-   "Use AI tooling to speed up development and testing."
+   "Design, build, test, deploy, maintain and enhance front-end applications for web and mobile",
+   "Turn requirements from BAs and Product Owners into solutions that balance client value with security, performance, resilience and cost",
+   "Work with UX designers to build intuitive interfaces that are responsive across devices and screen sizes",
+   "Integrate front-end applications with APIs and backend services, working with other engineers and architects",
+   "Write reusable code and libraries, and share the impact of code changes with the product team",
+   "Write automated tests and contribute to CI/CD, following secure coding practices",
+   "Investigate and fix bugs, from minor issues to escalations",
+   "Respond to monitoring and alerting events, and take part in first- and second-level standby for integrations between internal systems and external providers",
+   "Help with stability and load testing, and maintain and upgrade existing solutions",
+   "Use AI tooling to speed up development and testing, and review its output critically"
   ],
   "requirements": [
-   "3+ years of front-end software development experience.",
-   "Strong web development skills, including JavaScript (or TypeScript) and a modern front-end framework.",
-   "Experience with component-based architecture and state management.",
-   "Solid experience integrating with REST APIs, including authentication, async handling and error handling.",
-   "Good grasp of responsive design, mobile-first development, accessibility, browser compatibility and performance optimisation.",
-   "Experience with front-end build tools, package managers and design patterns.",
-   "Working knowledge of version control, automated testing practices and CI/CD.",
-   "Awareness of secure coding practices.",
-   "Strong analytical and problem-solving skills, with attention to detail.",
-   "Clear communication, and confidence working with business, UX and technical colleagues.",
-   "The ability to work independently, take ownership and ask for help when needed.",
-   "A relevant tertiary qualification in IT."
+   "Grade 12 National Certificate / Vocational",
+   "A relevant tertiary qualification in Information Technology",
+   "3+ years of front-end software development experience, including project delivery and implementation",
+   "Strong web development skills, including JavaScript (or TypeScript) and a modern front-end framework",
+   "Experience with component-based architecture and state management",
+   "Solid experience integrating with REST APIs, including authentication, async handling and error handling",
+   "Good grasp of responsive design, mobile-first development, accessibility, browser compatibility and performance optimisation",
+   "Experience with front-end build tools, package managers and design patterns",
+   "Working knowledge of version control, automated testing practices and CI/CD",
+   "Awareness of secure coding practices",
+   "Strong analytical and problem-solving skills, with attention to detail",
+   "Clear communication, and confidence working with business, UX and technical colleagues"
   ],
-  "documents": [
-   "CV",
-   "certified copies",
-   "Z83 form",
-   "licence"
-  ],
-  "about_employer": "Capitec is a financial services company that provides banking solutions to entrepreneurs and merchants.",
+  "documents": [],
+  "about_employer": "Capitec is a financial services company that builds web and mobile experiences for entrepreneurs and merchants.",
   "mistakes": [
-   "Mentioning Kotlin or cross platform web technologies. Focus on front-end development skills instead. Listing requirements as needed instead of required. Only include what the advert says is required. Including a relevant tertiary qualification as an ideal or preferred qualification. State it as a requirement instead."
+   "Mentioning Kotlin or Android development. The advert does not require it.",
+   "Mentioning payments, fintech, card machine/POS or other transactional systems. The advert does not require it.",
+   "Mentioning experience investigating issues using logs and monitoring tools. The advert does not require it."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

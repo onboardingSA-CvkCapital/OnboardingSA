@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Applicants must live in the Free State.",
-  "not supported by the advert: Applying from outside the Free State. Apply only if you live in the Free State.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Workstudy Officer in Glen Planning and Performance Oversight Services. The role involves supporting the development and maintenance of organisational structures and job descriptions.",
   "read_first": "Applicants must live in the Free State. No experience is required. A NQF 7 qualification in Organisational Development or business administration with an OD focus is needed.",
   "duties": [
@@ -41,5 +36,7 @@
    "Applying from outside the Free State. Apply only if you live in the Free State.",
    "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

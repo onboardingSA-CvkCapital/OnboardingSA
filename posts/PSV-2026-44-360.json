@@ -4,25 +4,22 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number DARDEA 25/11/26. Always include the reference number when applying.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified in the advert.",
-  "not supported by the advert: Applying from outside Fauresmith or adjacent farms. Only residents of Fauresmith and adjacent farms will be considered."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Protected Areas Clerk. The post is based in Kalk Fontein Nature Reserve, Fauresmith, and is permanent.",
-  "read_first": "Only residents of Fauresmith and adjacent farms can apply. The advert says applicants must live there.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Protected Areas Clerk. The post is based in Kalk Fontein Nature Reserve, Fauresmith. The role involves managing entrance control, handling enquiries and bookings, and safeguarding the building and equipment.",
+  "read_first": "Applicants must be residents of Fauresmith or adjacent farms. They must have a Senior Certificate or Certificate in Office Administration.",
   "duties": [
-   "Handle revenue according to Treasury Regulations."
+   "Handle revenue according to Treasury Regulations",
+   "Manage entrance control to the Reserve",
+   "Handle enquiries and bookings",
+   "Safeguard the building and equipment under control"
   ],
-  "Manage entrance control to the Reserve.": "Handle enquiries and bookings.",
-  "Safeguard the building and equipment under control.": "",
   "requirements": [
-   "Have a Senior Certificate or Certificate in Office Administration."
+   "Senior Certificate",
+   "Certificate in Office Administration"
   ],
   "documents": [
    "Z83 form",
@@ -30,8 +27,10 @@
   ],
   "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
   "mistakes": [
-   "Not quoting the reference number DARDEA 25/11/26. Always include the reference number when applying."
-  ],
-  "Not using the new Z83 form. Use the new Z83 form as specified in the advert.": "Applying from outside Fauresmith or adjacent farms. Only residents of Fauresmith and adjacent farms will be considered."
- }
+   "Not quoting the reference number DARDEA 25/11/26. Quote the reference number when applying.",
+   "Not using the new Z83 form. Use the new Z83 form when submitting your application."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

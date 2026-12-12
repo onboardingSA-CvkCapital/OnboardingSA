@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not mentioning JSE-listed company experience. Include this in your application.",
-  "not supported by the advert: Not stating multinational group experience. Highlight this in your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "TFG is hiring a Company Secretary Administrator in the Western Cape. The role involves managing corporate documentation and supporting company secretarial practices.",
   "read_first": "You must have experience within a JSE-listed company. You must have experience supporting a multinational group with multiple subsidiaries.",
   "duties": [
@@ -46,5 +42,7 @@
   "mistakes": [
    "Not mentioning JSE-listed company experience. Include this in your application. Not stating multinational group experience. Highlight this in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

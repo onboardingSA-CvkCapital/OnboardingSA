@@ -2,18 +2,52 @@
  "id": "PSV-2026-44-731",
  "hash": "ad30621248147273",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring Artisan Foreman Grade A posts. The job involves supervising and producing designs, maintaining equipment, and managing staff.",
-  "read_first": "Applicants must have a Trade Test Certificate recognised by SAQA. They must have 5 years of postqualification experience. A valid driver’s license is required unless the applicant has a disability.",
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Team leadership.",
+  "not supported by the advert: Technical analysis.",
+  "not supported by the advert: Computer aided technical applications.",
+  "not supported by the advert: Legal compliance.",
+  "not supported by the advert: Technical report writing.",
+  "not supported by the advert: Production, process knowledge and skills.",
+  "not supported by the advert: Problem solving and analysis.",
+  "not supported by the advert: Decision making.",
+  "not supported by the advert: Teamwork.",
+  "not supported by the advert: Creativity."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring 4 Artisan Foreman Grade A posts. The job involves supervising and producing designs, maintaining equipment, and managing staff.",
+  "read_first": "Applicants must have a Trade Test Certificate recognised by SAQA. They need 5 years of postqualification experience as an Artisan. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
-   "Supervise and produce designs. Produce objects with materials and equipment. Quality assure produced objects. Inspect equipment for faults. Repair equipment according to standards. Test repaired equipment against specifications. Service equipment according to schedule. Quality assure serviced equipment. Update register of faults. Obtain quotations and purchase materials. Compile and submit reports. Provide inputs to operational plans. Ensure safety standards are followed. Supervise and mentor staff. Plan resources and schedule work. Maintain expertise through research. Develop skills with new technologies."
+   "Supervise and produce designs according to client specifications.",
+   "Produce objects with materials and equipment according to job specifications.",
+   "Quality assure produced objects.",
+   "Inspect equipment for technical faults.",
+   "Repair equipment according to standards.",
+   "Test repaired equipment against specifications.",
+   "Service equipment according to schedule.",
+   "Quality assure serviced equipment.",
+   "Update register of maintained and repaired faults.",
+   "Obtain quotations and purchase required equipment and materials."
   ],
   "requirements": [
-   "Appropriate Trade Test Certificate as recognised by SAQA. 5 years of postqualification experience as an Artisan. Valid driver’s license with the exception of people with disabilities. Team leadership. Technical analysis. Computer aided technical applications. Legal compliance. Technical report writing. Production, process knowledge and skills. Problem solving and analysis. Decision making. Teamwork. Creativity. Self-Management. Customer focus and responsiveness. Communication. Computer skills. Planning and organising. Conflict management."
+   "Appropriate Trade Test Certificate as recognised by SAQA. 5 years of postqualification experience as an Artisan.",
+   "Valid driver’s license with the exception of people with disabilities.",
+   "Team leadership.",
+   "Technical analysis.",
+   "Computer aided technical applications.",
+   "Legal compliance.",
+   "Technical report writing.",
+   "Production, process knowledge and skills.",
+   "Problem solving and analysis.",
+   "Decision making.",
+   "Teamwork.",
+   "Creativity."
   ],
   "documents": [
    "Z83 form",
@@ -21,9 +55,10 @@
   ],
   "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for building maintenance in various districts across Limpopo.",
   "mistakes": [
-   "Not quoting the reference numbers. Quote S.4/3/2/17, S.4/3/2/63, S.4/3/2/15.",
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-   "Not applying through the correct website. Apply through https://erecruitment.limpopo.gov.za."
+   "Mentioning Team leadership. The advert does not say this is required. Remove it.",
+   "Mentioning Technical analysis. The advert does not say this is required. Remove it.",
+   "Mentioning Computer aided technical applications. The advert does not say this is required. Remove it."
   ]
- }
+ },
+ "rules": 2
 }

@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the NQF8 level in the qualification. Mention BSc/B Eng in Engineering at NQF8.",
-  "not supported by the advert: Not stating the ECSA registration. Include being registered with the Engineering Council of South Africa (ECSA) as a professional engineer.",
-  "not supported by the advert: Not specifying the 4 years of related technical experience. Include four years of related technical experience engineering related technologies."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is hiring a Senior Engineer Prof Engineering in Sunninghill, Gauteng. The role involves developing and supporting planning strategies, processes, standards, specifications, and designs.",
   "read_first": "Applicants must have a BSc/B Eng in Engineering at NQF8 with 480 credits. They must be registered with the Engineering Council of South Africa (ECSA) as a professional engineer. Four years of related technical experience in engineering related technologies is required.",
   "duties": [
@@ -36,5 +31,7 @@
   "mistakes": [
    "Not including the NQF8 level in the qualification. Mention BSc/B Eng in Engineering at NQF8. Not stating the ECSA registration. Include being registered with the Engineering Council of South Africa (ECSA) as a professional engineer. Not specifying the 4 years of related technical experience. Include four years of related technical experience engineering related technologies."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -3,17 +3,14 @@
  "hash": "bbb3c69120b5afab",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Including preference for youth and persons with disability in the application. Do not add this information as it is not a requirement. Mentioning specific groups like Coloureds, Indians and Whites. Do not include this as it is not a requirement."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Civilian Secretariat for Police Service is hiring two Accounting Clerk posts in Pretoria. The job involves handling financial transactions, processing invoices, and supporting salary administration.",
-  "read_first": "Applicants must have a Grade 12 certificate or equivalent. No specific years of experience are mentioned. No licence or registration is required. No mention of where you must live or age.",
+  "read_first": "Applicants must have a Grade 12 certificate or equivalent. No specific years of experience are mentioned.",
   "duties": [
    "Record financial transactions.",
    "Check invoices for correctness.",
@@ -30,9 +27,9 @@
    "Grade 12 certificate or equivalent.",
    "Basic knowledge of financial functions.",
    "Ability to capture data and collate financial stats.",
-   "Basic knowledge of public financial legislations, procedures and treasury regulations.",
-   "Knowledge of basic financial operating systems like PERSAL, BAS, LOGIS etc.",
-   "Knowledge of working procedures in terms of the working environment and understanding of legislative framework governing the Public Service.",
+   "Basic knowledge of public financial legislations.",
+   "Knowledge of basic financial operating systems like PERSAL, BAS, LOGIS.",
+   "Knowledge of working procedures in the public service.",
    "Computer literacy.",
    "Planning and organizing skills.",
    "Interpersonal skills.",
@@ -46,7 +43,9 @@
   ],
   "about_employer": "The Department of Civilian Secretariat for Police Service is based in Pretoria and offers permanent employment.",
   "mistakes": [
-   "Including preference for youth and persons with disability in the application. Do not add this information as it is not a requirement. Mentioning specific groups like Coloureds, Indians and Whites. Do not include this as it is not a requirement."
+   "Including preference for youth and persons with disability in the application. Do not mention this in your application. Sending a CV without the reference number. Add CSP/24/2026 to your CV."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

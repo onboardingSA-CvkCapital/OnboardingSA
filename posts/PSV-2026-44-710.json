@@ -2,36 +2,30 @@
  "id": "PSV-2026-44-710",
  "hash": "712cd7f6a8197d63",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Applicants must have a NQF Level 7 qualification in Quantity Survey recognized by SAQA. They must have 6 years of post-qualification experience. A valid driver’s license is required, with the exception of applicants with disabilities. Applications must include the reference number S.4/3/12/7.",
-  "not supported by the advert: Not quoting the reference number S.4/3/12/7. Include the reference number in the application.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified.",
-  "not supported by the advert: Not attaching a detailed CV. Include a detailed CV with the application."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Chief Quantity Surveyor Grade A. The post is based in Polokwane and involves managing quantity survey operations and financial management in infrastructure projects.",
-  "read_first": "Applicants must have a NQF Level 7 qualification in Quantity Survey recognized by SAQA. They must have 6 years of post-qualification experience. A valid driver’s license is required, except for applicants with disabilities. Applications must include the reference number S.4/3/12/7.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Chief Quantity Surveyor Grade A. The post is based in Polokwane and involves managing quantity survey operations and financial management.",
+  "read_first": "Applicants must have a NQF Level 7 qualification in Quantity Survey recognized by SAQA. They must have 6 years of post-qualification experience. A valid driver’s license is required, except for applicants with disabilities.",
   "duties": [
-   "Review quantity survey procedures for final approvals.",
-   "Coordinate quantity survey efforts across disciplines.",
-   "Maintain quantity survey operational effectiveness.",
-   "Manage quantity survey strategy execution.",
-   "Set quantity survey standards and service levels.",
+   "Review quantity survey procedures.",
+   "Coordinate quantity survey efforts.",
+   "Maintain quantity survey effectiveness.",
+   "Manage quantity survey strategy.",
+   "Set quantity survey standards.",
    "Monitor quantity survey efficiencies.",
-   "Ensure funds are available to meet MTEF objectives.",
-   "Manage capital project portfolios.",
+   "Manage funds for MTEF objectives.",
+   "Manage capital project portfolio.",
    "Manage commercial value of projects.",
    "Compile innovation proposals."
   ],
   "requirements": [
    "Grade 12/Matric certificate.",
-   "Qualification at NQF Level 7 in Quantity Survey as recognized by SAQA. 6 years’ post-qualification Quantity Survey experience.",
+   "Qualification at NQF Level 7 in Quantity Survey recognized by SAQA. 6 years’ Quantity Survey post qualification experience.",
    "Compulsory registration with SACQSP as a Professional Quantity Surveyor.",
    "Valid driver’s license, with the exception of applicants with disabilities.",
    "Strategic capability and leadership.",
@@ -44,14 +38,14 @@
    "Communication."
   ],
   "documents": [
-   "new Z83 form",
+   "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for infrastructure delivery in the province.",
+  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is based in Polokwane and is responsible for infrastructure delivery in the province.",
   "mistakes": [
-   "Not quoting the reference number S.4/3/12/7. Include the reference number in the application.",
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with the application."
+   "Not including the reference number S.4/3/12/7. Add the reference number to your application. Applying without a detailed CV. Include a detailed CV with your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -2,11 +2,41 @@
  "id": "PSV-2026-44-564",
  "hash": "0f2a7bad22455fcc",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Education (Limpopo) is hiring 6 Accounting Clerk: Financial Administration posts. These are permanent roles in Finance across several districts in Limpopo.",
+  "read_first": "Applicants must have a Matric/Grade 12/NQF 4 qualification. No specific years of experience are mentioned.",
+  "duties": [
+   "Provide support for financial administration and reporting. Verify financial vouchers and invoices before payments are made."
+  ],
+  "requirements": [
+   "Matric/Grade 12/NQF 4 level qualification as recognized by SAQA.",
+   "Qualification in Finance is an added advantage.",
+   "Knowledge of Finance policies, legislations and Treasury Regulations.",
+   "Report writing skills.",
+   "Good communication skills (verbal and written).",
+   "Good organizing skills.",
+   "Functional computer literacy (Ms word, PowerPoint, Excel and Outlook).",
+   "Treasury Regulations knowledge.",
+   "Computer literacy.",
+   "Communication skills (written and verbal).",
+   "Planning and Organizing skills.",
+   "Interpersonal skills."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Education (Limpopo) is hiring for Finance roles across several districts in Limpopo.",
+  "mistakes": [
+   "Not quoting the correct reference numbers. Include all reference numbers when applying. Sending an application after the closing date. Submit applications before 22 January 2027."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

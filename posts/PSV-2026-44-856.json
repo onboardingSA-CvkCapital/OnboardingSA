@@ -2,32 +2,29 @@
  "id": "PSV-2026-44-856",
  "hash": "f6592b06cd0430d4",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "DIP is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Veterinary Nurse in Marapyane Vet Office. The role involves providing animal health care and supporting veterinary services in the area.",
-  "read_first": "Applicants must have a National Diploma NQF Level 6 in Veterinary Nursing or equivalent. A valid Code B driver's license is required. Applications must be submitted online through the e-recruitment system.",
+  "read_first": "Applicants must have a National Diploma NQF Level 6 in Veterinary Nursing or equivalent. They must have a valid Code B driver's license. A Code 10 driver's license and PdP is an added advantage.",
   "duties": [
-   "Provide animal health care including deworming and treatment of minor cases.",
-   "DIP companion animals.",
-   "Assist veterinarians with anaesthesia and postoperative monitoring.",
+   "Provide primary animal health care including deworming and treatment of minor cases.",
+   "Dip companion animals.",
+   "Support animal welfare.",
+   "Assist in veterinary clinical diagnostic and mobile services.",
+   "Aid clinical and community state veterinarians with anaesthesia and postoperative monitoring.",
    "Organise and participate in sterilisation campaigns.",
-   "Prepare operating theatres and consulting rooms.",
+   "Sterilise surgical equipment.",
+   "Prepare consulting rooms and operating theatres.",
    "Keep records and manage stock control.",
-   "Liaise with clients and stakeholders.",
-   "Support livestock projects.",
-   "Implement animal welfare programmes.",
-   "Collect and bank revenue."
+   "Liaise with clients and stakeholders."
   ],
   "requirements": [
-   "Grade 12 plus a National Diploma NQF Level 6 in Veterinary Nursing or equivalent qualification.",
+   "Grade 12 plus a recognised National Diploma NQF Level 6 in Veterinary Nursing or equivalent qualification.",
    "SAVC registration (attach copy and proof of up-to-date registration).",
    "Knowledge of veterinary nursing principles, animal health and welfare, animal handling and restraint, veterinary clinical procedures, sample collection and handling, infection prevention and control, sterilisation and biosecurity measures.",
    "Knowledge of relevant veterinary legislation and occupational health and safety requirements.",
@@ -36,8 +33,9 @@
    "Ability to work independently and under pressure.",
    "Demonstrate compassion towards animals.",
    "Maintain confidentiality and uphold professional and ethical standards.",
-   "Basic computer literacy with Microsoft 365: Word, Excel, Outlook, PowerPoint.",
-   "A valid Code B driver's license."
+   "Basic computer literacy (Microsoft 365: Word, Excel, Outlook, PowerPoint).",
+   "A valid Code B driver's license.",
+   "A Code 10 driver's license and PdP is an added advantage."
   ],
   "documents": [
    "recent comprehensive CV",
@@ -46,11 +44,14 @@
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
-   "driver's license"
+   "driver's license",
+   "Z83 form"
   ],
-  "about_employer": "The employer is the Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga).",
+  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is responsible for veterinary services in the Nkangala District.",
   "mistakes": [
-   "Mentioning a Code 10 driver's license and PdP as an added advantage. The advert does not mention these as requirements. Only a Code B driver's license is required."
+   "Not including the SAVC registration number in the CV. Add your registration number at the top of your CV. Not attaching a detailed CV. Make sure your CV is comprehensive and includes all relevant details."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

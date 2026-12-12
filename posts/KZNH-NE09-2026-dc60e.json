@@ -3,27 +3,22 @@
  "hash": "98d83a52daa534cc",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Bea team leader",
-  "not supported by the advert: Certificate of Service (Proof of Work Experience) from previous and current employer endorsed and stamped by HR must be attached.",
-  "not supported by the advert: Proof of current SANC receipt (2026)."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse Speciality (Grade 1-2) (Paediatrics) at NEWCASTLE REGIONAL HOSPITAL. The role involves providing nursing care to patients in a paediatric specialty unit.",
-  "read_first": "Applicants must have a Diploma or degree in General Nursing. They must have at least 4 years of experience as a registered nurse. They must have a Post Basic qualification in Child Nursing Science or Neonatology Nursing Science.",
+  "read_first": "Applicants must have a Diploma or degree in General Nursing. They must be registered with the South African Council as a General Nurse and Midwifery. They must have one year of Post Basic qualification in Child Nursing Science or Neonatology Nursing Science. They must have at least 4 years of experience as a Professional Nurse with SANC.",
   "duties": [
    "Provide nursing care to patients.",
    "Assist in planning and organizing the specialty unit.",
    "Manage resources effectively.",
-   "Plan and organize work for support staff.",
-   "Advocate for patients' needs.",
+   "Plan and organize work for yourself and support staff.",
+   "Show concern for patients and advocate for their needs.",
    "Work with a multi-disciplinary team.",
-   "Communicate with patients and colleagues.",
+   "Communicate effectively with patients, relatives, and colleagues.",
    "Follow national and professional guidelines.",
    "Help shape nursing policies.",
    "Support staff training and development."
@@ -34,23 +29,24 @@
    "Registration with the South African Council as a General Nurse and Midwifery.",
    "Proof of current SANC receipt (2026).",
    "One (01) year Post Basic qualification in Child Nursing Science/ Neonatology Nursing Science.",
-   "Minimum of 4 years experience as a Professional Nurse with SANC in General Nursing.",
-   "Certificate of Service (Proof of Work Experience) from previous and current employer endorsed and stamped by HR must be attached.",
+   "Minimum of 4 years appropriate / recognizable experience in nursing after registration as a Professional Nurse with SANC in General Nursing.",
+   "Certificate of Service (Proof of Work Experience) from previous and current employer endorsed and stamped by HR.",
    "Knowledge of nursing care process and procedures, and other legal frameworks.",
    "Good verbal, written communication and report writing skills.",
    "Decision making and problem-solving skills.",
    "Conflict management and negotiation skills.",
-   "Bea team leader."
+   "Knowledge of EPOC."
   ],
   "documents": [
    "Z83 form",
    "detailed CV",
    "Certificate of Service (Proof of Work Experience) from previous and current employer endorsed and stamped by HR"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is looking for a Professional Nurse Speciality (Grade 1-2) (Paediatrics) to work at NEWCASTLE REGIONAL HOSPITAL.",
+  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post at NEWCASTLE REGIONAL HOSPITAL.",
   "mistakes": [
-   "Including the Certificate of Service (Proof of Work Experience) from previous and current employer endorsed and stamped by HR must be attached. The advert does not mention this requirement. Remove it.",
-   "Mentioning Proof of current SANC receipt (2026). The advert does not mention this requirement. Remove it."
+   "Mentioning 'Bea team leader' which is not in the advert. Remove this from your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -3,41 +3,44 @@
  "hash": "06ff06a6d5abb46a",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 20261221 is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Water and Sanitation is hiring a General Stores Assistant in Potchefstroom. The job involves managing stock, ensuring safe storage, and supporting operations.",
-  "read_first": "You must have a relevant NQF Level 1. You need 1 year experience in a store’s or warehouse environment. Preference is given to candidates from the geographical area.",
+  "read_first": "You must have a NQF Level 1 qualification. You need 1 year experience in a store or warehouse. A valid driver’s license is an added advantage.",
   "duties": [
-   "Receive and distribute stock and materials.",
-   "Manage stock issuing and control.",
-   "Maintain accurate documentation and reporting.",
-   "Ensure safe and organised storage.",
-   "Coordinate stock logistics and support operations."
+   "Receive and distribute stock and materials",
+   "Manage stock issuing and control",
+   "Maintain accurate documentation and reporting",
+   "Ensure safe and organised storage",
+   "Coordinate stock logistics and support operations"
   ],
   "requirements": [
-   "A relevant NQF Level 1.",
-   "A Senior/Grade 12 certificate is an added advantage. 1 year experience in a store’s/warehouse environment.",
-   "Knowledge of health and safety procedures.",
-   "Knowledge of stores maintenance, receiving and issuing practices.",
-   "Basic understanding of Government legislation.",
-   "Good written and verbal communication skills.",
-   "Ability to work under supervision.",
-   "Independently, in a team and under pressure.",
-   "A valid driver’s license is an added advantage."
+   "A relevant NQF Level 1",
+   "A Senior/Grade 12 certificate will serve as an added advantage",
+   "1 year experience in a store’s/warehouse environment",
+   "Knowledge of health and safety procedures",
+   "Knowledge of stores maintenance, receiving and issuing practices",
+   "Basic understanding of Government legislation",
+   "Good written and verbal communication skills",
+   "Ability to work under supervision",
+   "Independently, in a team and under pressure",
+   "A valid driver’s license will be added advantage"
   ],
   "documents": [
-   "A detailed CV. A Z83 form."
+   "Z83 form",
+   "detailed CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is based in Potchefstroom and is hiring for a permanent position.",
+  "about_employer": "The Department of Water and Sanitation is looking for someone to work in Infrastructure Management: Central Operation Cd: Water Resource Infrastructure Operations and Maintenance Dir: Operations Central Div: Maintenance.",
   "mistakes": [
-   "Mentioning a Senior/Grade 12 certificate as a requirement. It is an added advantage. Mentioning a valid driver’s license as a requirement. It is an added advantage. Not including the reference number 20261221 in the application. Include it in the application."
+   "Using the wrong reference number. Use 211226/38.",
+   "Not attaching a detailed CV. Include your CV with the application.",
+   "Not using the new Z83 form. Use the new Z83 form when applying."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

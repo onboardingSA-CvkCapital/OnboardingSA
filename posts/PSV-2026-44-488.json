@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number COGHSTA 62/26. Quote the reference number when applying. Not using the new Z83 form. Use the new Z3 form when submitting your application. Not attaching a detailed CV. Attach a detailed CV with your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Town & Regional Planner: Strategic Spatial Development. The post is based in Mopani District, Limpopo, and involves planning for sustainable human settlements and spatial development.",
   "read_first": "Applicants must have Matric plus an undergraduate qualification (NQF 7) in Urban/Town and Regional Planning or related. They must have 3 years post qualification experience. They must have a valid driver’s license. They must be compulsorily registered with SACPLAN as a professional Town and Regional Planner.",
   "duties": [
@@ -43,5 +40,7 @@
   "mistakes": [
    "Not quoting the reference number COGHSTA 62/26. Quote the reference number when applying. Not using the new Z83 form. Use the new Z83 form when submitting your application. Not attaching a detailed CV. Attach a detailed CV with your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

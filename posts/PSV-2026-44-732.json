@@ -2,53 +2,48 @@
  "id": "PSV-2026-44-732",
  "hash": "30094fadb6fdca24",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Mentioning Grade 12/Matric certificate. Ignore it.",
-  "not supported by the advert: Sending a CV without the reference number S.4/3/9/24. Add it to your CV.",
-  "not supported by the advert: Applying after the closing date of 30 December 2026 at 16h30. Apply before this date."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administrative Officer: Immovable Assets Register. The post is based in Polokwane and involves managing and updating immovable asset records.",
-  "read_first": "Applicants must have a qualification at NQF Level 6 in Real Estate, BSc Property Studies /Property Valuation as recognized by SAQA. They must have 2 years’ experience in Property Management environment. A valid driver’s license is required, except for applicants with disabilities.",
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administrative Officer: Immovable Assets Register. The post is based in Polokwane and involves managing and updating the immovable asset register for the department.",
+  "read_first": "Applicants must have a Grade 12/Matric certificate and a qualification at NQF Level 6 in Real Estate, BSc Property Studies /Property Valuation as recognized by SAQA. They must have 2 years’ experience in Property Management environment. A valid driver’s license is required, except for applicants with disabilities.",
   "duties": [
-   "Update the immovable asset register on all changes in terms of information.",
-   "Collect information and documentation required to update the immovable asset register.",
-   "Extract and analyze data from the Immovable Asset Register for the Annual Financial Statements.",
-   "Facilitate the submission of all documents pertaining to property according to the Asset System and Plans.",
-   "Verify the alignment between leases contracts and information captured on the immovable asset register.",
-   "Update immovable asset register in terms of disposals.",
-   "Conduct physical verification of Provincial Immovable assets.",
-   "Facilitate the provision of Immovable Asset Management System.",
-   "Implement the immovable asset register system.",
-   "Report failure of system."
+   "Update the immovable asset register on all changes in terms of information including changes based on condition assessments"
   ],
+  "Collect information and documentation required to update the immovable asset register”, ": "Extract data from the Immovable Asset Register for the Annual Financial Statements",
+  "Facilitate the submission of all documents pertaining to property according to the Asset System and Plans”, ": "Verify the alignment between leases contracts and information captured on the immovable asset register”, ",
+  "Update the immovable asset register in terms of disposals”, ": "Conduct physical verification of Provincial Immovable assets”, ",
+  "Facilitate the provision of Immovable Asset Management System”, ": "Implement the immovable asset register system”, ",
+  "Report failure of system”": "",
   "requirements": [
-   "Qualification at NQF Level 6 in Real Estate, BSc Property Studies /Property Valuation as recognized by SAQA. 2 years’ experience in Property Management environment.",
-   "Valid driver’s license, with the exception of applicants with disabilities.",
-   "Knowledge of relevant Public Service Acts, regulations and frameworks.",
-   "Knowledge and understanding of policy analysis and interpretation.",
-   "Government Immovable Asset Management Act of 2007.",
-   "Provincial Infrastructure Delivery Management System.",
-   "Provincial Land Administration Act, 1998.",
-   "Spatial Planning and Land Use Management Act, 2013.",
-   "Property valuation.",
-   "Strategic capability and leadership.",
-   "Problem solving and analysis.",
-   "Decision making."
+   "Grade 12/Matric certificate"
   ],
+  "Qualification at NQF Level 6 in Real Estate, BSc Property Studies /Property Valuation as recognized by SAQA”, ": "2 years’ experience in Property Management environment”, ",
+  "Valid driver’s license, with the exception of applicants with disabilities”, ": "Knowledge of relevant Public Service Acts, regulations and frameworks”, ",
+  "Knowledge and understanding of policy analysis and interpretation”, ": "Government Immovable Asset Management Act of 2007”, ",
+  "Provincial Infrastructure Delivery Management System”, ": "Provincial Land Administration Act, 1998”, ",
+  "Spatial Planning and Land Use Management Act, 2013”, ": "Property valuation”, ",
+  "Strategic capability and leadership”, ": "Problem solving and analysis”, ",
+  "Decision making”, ": "Creativity”, ",
+  "Financial management”, ": "Customer focus and responsiveness”, ",
+  "Communication”, ": "Computer skills”, ",
+  "People management”, ": "Planning and organising",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
   "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for managing public works, roads and infrastructure in the province.",
   "mistakes": [
-   "Mentioning Grade 12/Matric certificate. Ignore it. Sending a CV without the reference number S.4/3/9/24. Add it to your CV. Applying after the closing date of 30 December 2026 at 16h30. Apply before this date."
-  ]
- }
+   "Including duties not mentioned in the advert, such as providing backups for the information as updated. Only include duties stated in the advert."
+  ],
+  "Including duties not mentioned in the advert, such as facilitating the validation of financial information pertaining to acquisition and inclusion in the financial statements. Only include duties stated in the advert.": "Including duties not mentioned in the advert, such as providing admin support services within the immovable assets register component. Only include duties stated in the advert."
+ },
+ "rules": 2
 }

@@ -2,11 +2,50 @@
  "id": "PSV-2026-44-797",
  "hash": "943fb3a77e47fbd8",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": true,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "model error: timed out"
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring Sport Coordinators. The job is based in Mopani, Waterberg, Vhembe and Sekhukhune districts. The role involves supporting sport programs and coordinating activities across different areas.",
+  "read_first": "Applicants must have a Grade 12 certificate or equivalent. No experience is mentioned. A valid driver’s license is required unless the person has a disability. The job is based in Limpopo.",
+  "duties": [
+   "Support high-performance sport programs in schools and communities.",
+   "Maintain athlete records and support referral systems.",
+   "Facilitate club registration and database management.",
+   "Coordinate training for coaches and administrators.",
+   "Organize sport competitions and events.",
+   "Monitor program performance and prepare reports."
+  ],
+  "requirements": [
+   "Grade 12 certificate or equivalent.",
+   "NQF level 4 qualification from a recognized institution.",
+   "Undergraduate qualification in Sport Management or related field (an added advantage).",
+   "Valid driver’s license (except for persons with disabilities).",
+   "Problem solving and analysis skills.",
+   "Client orientation and customer focus.",
+   "Communication and time management skills.",
+   "Facilitation and presentation skills.",
+   "Excellent verbal and written communication.",
+   "Project planning and report writing.",
+   "Good interpersonal relationships.",
+   "Ability to work under pressure."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is an equal opportunity employer with employment equity targets.",
+  "mistakes": [
+   "Not including the reference numbers. Include DSAC 2026/32, DSAC 2026/33, DSAC 2026/34, DSAC 2026/35 in the application.",
+   "Not using the Z83 form. Use the new Z83 form when submitting the application.",
+   "Not quoting the correct reference numbers. Make sure to include the reference numbers in the application."
+  ]
+ },
+ "rules": 2
 }

@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the reference number 3/1/1/1/2026/425. Add the reference number to your application.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form when submitting your application.",
-  "not supported by the advert: Not quoting the closing date 21 December 2026 at 16:00. Include the closing date in your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Land Reform and Rural Development is hiring a Project Coordinator: Strategic Land Acquisition in Limpopo (Waterberg). The role involves coordinating land acquisition projects aligned with national priorities.",
   "read_first": "Applicants must have a National Diploma or equivalent at NQF Level 6. They must have at least 3 years of relevant experience. A valid driver’s licence is required. Applications must include the reference number 3/1/1/1/2026/425.",
   "duties": [
@@ -50,5 +45,7 @@
   "mistakes": [
    "Not including the reference number 3/1/1/1/2026/425. Add the reference number to your application. Not using the new Z83 form. Use the new Z83 form when submitting your application. Not quoting the closing date 21 December 2026 at 16:00. Include the closing date in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

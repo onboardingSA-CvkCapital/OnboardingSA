@@ -2,28 +2,47 @@
  "id": "PSV-2026-44-640",
  "hash": "3a157c33521ed7d7",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
+ "written": "2026-12-12",
+ "tries": 2,
  "failed": false,
+ "verified": true,
+ "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Health (Limpopo) is hiring 16 Driver /Messenger posts. The job involves driving, delivering goods and transporting people between health centres and hospitals in Limpopo.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric or equivalent. They must have a Valid Driver’s License (C1) and Professional Driver Permit (PDP). They must apply through the e-Recruitment website.",
+  "intro": "The Department of Health (Limpopo) is hiring Driver /Messenger posts. These are permanent roles based at various health centres and hospitals in Limpopo. The job involves driving and transporting goods, officials, and patients.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric or equivalent qualification at NQF level 4. They must have a valid C1 driver’s license and Professional Driver Permit (PDP).",
   "duties": [
-   "Drive safely and on time. Check and follow up on driving plans. Collect, deliver, pack and secure goods. Transport officials and patients. Deliver correspondence and help with vehicle permits. Maintain vehicles daily. Keep vehicles clean inside and out. Ensure petrol levels are correct. Service vehicles on time. Report and fix minor repairs. Track car license renewals."
+   "Drive safely and on time.",
+   "Check and follow up on driving plans.",
+   "Collect, deliver, pack, and secure goods and services.",
+   "Transport officials and patients.",
+   "Deliver correspondence and assist with vehicle permits.",
+   "Maintain vehicles by checking oil, water, brake fluid, cleaning, battery, and tyres.",
+   "Keep vehicles clean inside and out.",
+   "Ensure vehicles have enough petrol.",
+   "Service vehicles on time and report minor repairs.",
+   "Track car license renewals."
   ],
   "requirements": [
-   "Have a National Senior Certificate/Grade 12/Matric or equivalent. Have Advanced driving skills. Have a Valid Driver’s License (C1). Have a Professional Driver Permit (PDP). Take a driving test. Know Communication. Know Teamwork. Know Job Focused learning. Know Basic literacy and Integrity. Know Batho Pele Principles. Know South African driving law."
+   "Have a National Senior Certificate/Grade 12/Matric or equivalent qualification at NQF level 4 as recognized by SAQA.",
+   "Have a Valid Driver’s License (C1) and Professional Driver Permit (PDP).",
+   "Pass a driving test.",
+   "Know Communication.",
+   "Know Teamwork.",
+   "Know Job Focused learning.",
+   "Know Basic literacy and Integrity.",
+   "Know Knowledge of Batho Pele Principles.",
+   "Know Excellent knowledge of routes and respect for of South African driving law."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is hiring for health centres and hospitals in Limpopo.",
+  "about_employer": "The Department of Health (Limpopo) is responsible for health services in the province.",
   "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Include a detailed CV with your application.",
-   "Not having a Professional Driver Permit (PDP). Apply only if you have a PDP."
+   "Mentioning Communication, Teamwork, Job Focused learning, Basic literacy and Integrity, Knowledge of Batho Pele Principles, and Excellent knowledge of routes and respect for of South African driving law as requirements. The advert says these are knowledge areas, not requirements."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -2,48 +2,50 @@
  "id": "PSV-2026-44-778",
  "hash": "8c5268115f2b3c44",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
- "draft": {
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
   "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Deputy Director: Administrative Support and Co-Ordination. The post is based in Polokwane and involves managing administrative and coordination activities within the office of the Executive Authority.",
-  "read_first": "Applicants must have a NQF level 4/Grade 12 certificate or equivalent. They must have at least 5 years of experience in an administrative support role, with 3 years at Assistant Director level. A valid driver’s license is required unless the applicant has a disability.",
+  "read_first": "Applicants must have a Grade 12 certificate or equivalent. They must have at least 5 years of experience in an administrative support role, with 3 years at an Assistant Director level. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
-   "Manage administrative and coordination activities in the office of the Executive Authority."
+   "Manage administrative and coordination activities in the Executive Authority's office.",
+   "Develop and maintain systems for document flow and filing.",
+   "Compile and edit submissions for the Executive Authority.",
+   "Administer the budget and manage equipment.",
+   "Provide logistical support.",
+   "Liaise with internal and external stakeholders.",
+   "Brief the Head of Office on council matters.",
+   "Coordinate activities within the Executive Authority's portfolio.",
+   "Support the Executive Authority with administrative tasks.",
+   "Distribute memoranda and documents to legislature and committees."
   ],
-  "Develop and maintain systems for document flow and records management.": "Compile and edit submissions for the Executive Authority.",
-  "Administer the budget and manage equipment procurement.": "Provide logistical support to the Executive Authority.",
-  "Maintain a filing system according to MISS prescripts.": "Liaise with internal and external stakeholders on matters related to the Executive Authority's portfolio.",
-  "Brief the Head of Office on Executive Council agenda items.": "Coordinate activities within the Executive Authority's office.",
-  "Render support services to the Executive Authority.": "Manage the distribution of memoranda and documents to legislature and committees.",
-  "Keep records of Executive Council decisions and alert the Head of Office.": "Supervise employees in the office of the Executive Authority.",
-  "Ensure quality control of work delivered by supervisees.": "Provide formal disciplinary action for supervisees.",
-  "Train and develop supervisees to meet work standards efficiently and effectively.": "",
   "requirements": [
-   "NQF level 4/Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education."
+   "NQF level 4/Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education.",
+   "Undergraduate Qualification (NQF level 06/07) in Administration, Public Management, or equivalent related field.",
+   "Minimum 5 years of experience in administrative support and coordination, with 3 years at Assistant Director level.",
+   "Valid driver’s License (except for persons with disabilities).",
+   "Broad knowledge of the Executive Authority’s portfolio.",
+   "Working knowledge of political and parliamentary processes in South Africa.",
+   "Proven management competencies.",
+   "Planning & organizing skills.",
+   "Report writing skills.",
+   "Facilitation skills.",
+   "Co-ordination skills.",
+   "Liaison skills."
   ],
-  "Undergraduate Qualification (NQF level 06/07) in Administration, Public Management, or equivalent related qualification.": "Minimum 5 years of experience in an administrative support and coordination environment, with 3 years at Assistant Director level (Junior Management).",
-  "Valid driver’s License (except for persons with disabilities).": "Broad knowledge of the functional areas covered by the Executive Authority’s portfolio.",
-  "Working knowledge of political and parliamentary processes in South Africa.": "Proven management competencies.",
-  "Planning and organizing skills.": "Report writing skills.",
-  "Facilitation skills.": "Co-ordination skills.",
-  "Liaison skills.": "Networking skills.",
-  "Interpersonal skills.": "Leadership skills.",
-  "Analytical skills.": "Change and knowledge management skills.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is an equal opportunity, affirmative action employer with clear employment equity targets.",
+  "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is based in Polokwane. It is an equal opportunity employer with employment equity targets.",
   "mistakes": [
-   "Not using the new Z83 form. Include the Z81 form with your application."
-  ],
-  "Not quoting the reference number. Add DSAC 2026/07 to your application.": "Not attaching a detailed CV. Include a detailed CV with your application."
- }
+   "Using the wrong form. Use the new Z83 form as specified. Not attaching a detailed CV. Include a detailed CV with your application."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the FAIS registration number. Add your FAIS registration number in the application. Missing the National Certificate or equivalent NQF 5 qualification. Include your qualification details clearly in the application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Standard Bank is hiring a Universal Banker in Somerset West, Western Cape. The role involves engaging clients, providing banking solutions and contributing to sales growth in a branch banking environment.",
   "read_first": "Applicants must have a National Certificate or equivalent NQF 5 FAIS-aligned qualification. They need 3 to 4 years’ experience in branch banking, financial services or client-facing sales. FAIS Fit and Proper requirements must be met.",
   "duties": [
@@ -42,5 +39,7 @@
   "mistakes": [
    "Not including the FAIS registration number. Add your FAIS registration number in the application. Missing the National Certificate or equivalent NQF 5 qualification. Include your qualification details clearly in the application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

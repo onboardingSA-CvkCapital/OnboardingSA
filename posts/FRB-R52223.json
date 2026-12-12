@@ -3,29 +3,25 @@
  "hash": "57e2ad25547b5a7a",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the RE5 qualification. Add RE5 to your application.",
-  "not supported by the advert: Not providing credit record check. Submit credit record check as required."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "FirstRand is hiring a Client Portfolio Executive in Newcastle, KwaZulu-Natal. The role involves managing and growing a portfolio of high revenue generating business clients.",
-  "read_first": "You must have a Business Banking Degree in Agriculture, Financial or Accounting. You must have 3-5 years commercial banking experience and judgmental credit experience. You must not be an unrehabilitated insolvent. You must provide a credit record check.",
+  "read_first": "You must have a Business Banking Degree in Agriculture, Financial or Accounting. You must have 3-5 years commercial banking experience and judgmental credit experience.",
   "duties": [
-   "Oversee team activities for a client segment of 60 to 150 million plus.",
+   "Oversee activities of team representatives serving a client segment of 60 to 150 million plus.",
    "Achieve net profit growth for the business.",
-   "Drive increase in average balance of specific portfolio of liabilities.",
-   "Manage costs within approved budget.",
+   "Drive an increase in average balance of specific portfolio of liabilities.",
+   "Manage costs within approved budget to achieve cost efficiencies.",
    "Manage and grow existing clients through proactive portfolio management.",
-   "Maximize business portfolio and strengthen client relationships.",
-   "Maintain expert knowledge on products, pricing and timelines.",
-   "Analyse client needs and provide solutions through deal structuring.",
-   "Manage sales lead pipeline and enter qualified leads.",
-   "Translate strategies into actionable goals and track progress."
+   "Maximize business portfolio, cross sell opportunities and strengthen client relationships.",
+   "Maintain expert knowledge on specific products, pricing, application procedure, processing and timelines.",
+   "Analyse complex client needs and provide appropriate solutions through deal structuring.",
+   "Manage sales lead pipeline and enter all qualified leads into the pipeline.",
+   "Translate strategies into actionable goals and execute relevant projects with performance measures."
   ],
   "requirements": [
    "Business Banking Degree (Agriculture/ Financial/ Accounting).",
@@ -37,9 +33,11 @@
   "documents": [
    "credit record check"
   ],
-  "about_employer": "FirstRand is hiring a Client Portfolio Executive based in Newcastle.",
+  "about_employer": "FirstRand is hiring for a Client Portfolio Executive role in Newcastle, KwaZulu-Natal.",
   "mistakes": [
-   "Not including the RE5 qualification. Add RE5 to your application. Not providing credit record check. Submit credit record check as required."
+   "Not providing a credit record check. Include your credit record check with your application. Not having a Business Banking Degree in Agriculture, Financial or Accounting. Make sure you have the correct degree before applying."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -4,9 +4,34 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring for Farm Aid posts. These posts are based in Tompi Seleka College, Madzivhandila College, and Mara Research Centre in Limpopo. The job involves doing routine tasks related to crops, livestock, infrastructure, and general work.",
+  "read_first": "Applicants must have ABET level 2 or equivalent qualification. No experience is required. You must apply using the Z83 form and include a detailed CV.",
+  "duties": [
+   "Do routine tasks for crops",
+   "Do routine tasks for livestock",
+   "Do general routine tasks",
+   "Do routine tasks for infrastructure"
+  ],
+  "requirements": [
+   "Basic literacy and numeracy (ABET level 2) or equivalent qualification as recognised by SAQA",
+   "No experience required",
+   "Knowledge, Competencies and Skills: Basic literacy and numeracy"
+  ],
+  "documents": [
+   "Z83 form",
+   "Detailed CV"
+  ],
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is hiring for Farm Aid posts in Limpopo.",
+  "mistakes": [
+   "Using the wrong reference number. Use LDARD 114/12/2026, LDARD 115/12/2026, or LDARD 116/12/2026.",
+   "Not using the Z83 form. Always use the new Z83 form when applying."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

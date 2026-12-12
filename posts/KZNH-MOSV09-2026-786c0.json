@@ -8,7 +8,7 @@
  "verified": false,
  "model_error": true,
  "problems": [
-  "model error: timed out"
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
@@ -47,5 +47,6 @@
   ],
   "documents": [],
   "about_employer": ""
- }
+ },
+ "rules": 2
 }

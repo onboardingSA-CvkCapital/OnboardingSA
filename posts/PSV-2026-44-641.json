@@ -2,11 +2,45 @@
  "id": "PSV-2026-44-641",
  "hash": "bc05a9372ad07b2d",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is hiring Nursing Assistant: Grade 1 - 3 (Shifts) posts. These are permanent roles in hospitals across Limpopo.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric and a qualification for SANC registration as a Nursing Assistant. They must also be registered with the SANC. Experience depends on the grade: Grade 1 needs less than 10 years, Grade 2 needs at least 10 years, and Grade 3 needs at least 20 years.",
+  "duties": [
+   "Provide nursing care within the scope of practice.",
+   "Assist patients with daily living activities.",
+   "Give basic clinical nursing care.",
+   "Maintain professional standards and self-development."
+  ],
+  "requirements": [
+   "A National Senior Certificate/Grade 12/Matric.",
+   "A qualification that allows registration with the SANC as a Nursing Assistant.",
+   "Current Registration with the SANC as Nursing Assistant.",
+   "Willingness to do after-hours work and be on call including shift work.",
+   "Grade 1: less than 10 years after registration as Nursing Assistant with the SANC.",
+   "Grade 2: at least 10 years after registration as Nursing Assistant with the SANC.",
+   "Grade 3: at least 20 years after registration as Nursing Assistant with SANC.",
+   "Basic Knowledge of laws that govern the profession.",
+   "Basic nursing skills.",
+   "Communication and interpersonal skills.",
+   "Professionalism and ethical practice.",
+   "Teamwork and collaboration."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (Limpopo) is hiring for nursing assistant roles in various hospitals across the province.",
+  "mistakes": [
+   "Not using the Z83 form. Use the new Z83 form when applying.",
+   "Not attaching a detailed CV. Include a detailed CV with your application."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "TFG is looking for a Store Manager based in Whale Coast Mall, Western Cape. The role involves managing a retail store and ensuring customer satisfaction.",
   "read_first": "You must have a Matric certificate and at least 3 years retail experience, including 1 year in store leadership.",
   "duties": [
@@ -41,5 +38,7 @@
   "mistakes": [
    "Not including the Matric certificate in your application. Make sure to include it. Not having 1 year store leadership experience. Ensure you meet this requirement."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -2,18 +2,37 @@
  "id": "PSV-2026-44-671",
  "hash": "4ac15e14091cbbbf",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
+ "written": "2026-12-12",
+ "tries": 2,
  "failed": false,
+ "verified": true,
+ "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Provincial Treasury (Limpopo) is looking for a Chief Director: Accounting Services. The post is based in Polokwane and involves managing financial governance and accounting practices.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF Level 7 qualification in Financial Management or related field. They must have 5 years of senior managerial experience in financial management.",
+  "intro": "The Provincial Treasury (Limpopo) is hiring a Chief Director: Accounting Services. The post is based in Polokwane and involves managing financial governance and accounting practices.",
+  "read_first": "Applicants must have a National Senior Certificate plus an NQF Level 7 qualification in Financial Management/Accounting/Economics or related field. They must have 5 years’ working experience at senior managerial level in Financial Management.",
   "duties": [
-   "Oversee implementation of accounting practices. Ensure high quality financial reporting. Build financial management capacity. Improve financial management systems. Report on financial statements. Manage resources within the Chief Directorate."
+   "Oversee and strengthen the implementation of appropriate accounting practices.",
+   "Ensure high quality financial reporting.",
+   "Build sustainable financial management capacity across departments.",
+   "Oversee financial management capacity building programmes.",
+   "Implement systems and processes to improve financial management and audit outcomes.",
+   "Report on the quality of interim and annual financial statements.",
+   "Manage resources including HRM within the Chief Directorate."
   ],
   "requirements": [
-   "National Senior Certificate. NQF Level 7 qualification in Financial Management/Accounting/Economics or related field. 5 years working experience at senior managerial level in Financial Management. Valid vehicle driver’s license. Core & Processes. Strategic Capability and Leadership. Project Management. Change/diversity management. Financial Management. Knowledge Management. Service Delivery Innovation. Human Resource Management and Development. Client orientation & customer focus. Policy formulation. Ability to interpret and apply policy. Computer skills in Microsoft Word, Advanced Excel and PowerPoint. Research. Report writing. Workshop presentation & facilitation. Advanced knowledge of PFMA and Treasury Regulations. In depth understanding of National Treasury Instructions. Knowledge of Public Sector Accounting Standards. Understanding of Auditor General processes, Audit outcomes and Compliance requirements"
+   "National Senior Certificate.",
+   "NQF Level 7 qualification in Financial Management/Accounting/Economics or related field as recognized by SAQA. 5 years’ working experience at senior managerial level in Financial Management.",
+   "Valid vehicle driver’s license (with exception of persons with disabilities).",
+   "Core & Processes.",
+   "Competencies: Strategic Capability and Leadership.",
+   "Project Management.",
+   "Change/diversity management.",
+   "Financial Management.",
+   "Knowledge Management.",
+   "Service Delivery Innovation.",
+   "Human Resource Management and Development.",
+   "Client orientation & customer focus."
   ],
   "documents": [
    "Z83 form",
@@ -21,9 +40,11 @@
   ],
   "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and is looking for a Chief Director: Accounting Services.",
   "mistakes": [
-   "Not quoting the reference number LPT/409. Include the reference number in your application.",
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
+   "Listing competencies not mentioned in the advert. Remove Strategic Capability and Leadership, Project Management, Change/diversity management, Knowledge Management, Service Delivery Innovation, Human Resource Management and Development, Client orientation & customer focus, and Policy formulation.",
+   "Including 'Core & Processes' as a requirement. Remove it as it is not a specific qualification or requirement.",
+   "Mentioning 'Competencies' as a category. Remove the word 'Competencies' and list the items directly under requirements."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

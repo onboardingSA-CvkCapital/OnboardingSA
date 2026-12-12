@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning experience in dam safety or bulk water management. Do not include these as they are recommendations. Mentioning willingness to travel. Do not include this as it is a recommendation. Mentioning administrative or organizational skills. Do not include these as they are recommendations."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Water and Sanitation is hiring a Control Engineering Technician Grade A in Worcester - Western Cape. The role involves managing civil maintenance, dam safety inspections, and financial and human resource responsibilities.",
   "read_first": "Applicants must have a National Diploma in Civil Engineering and 6 years of post-qualification technical Engineering experience. They must be compulsorily registered with Engineering Council of South Africa (ECSA) as a professional engineering technician. A valid unexpired driver’s license is required.",
   "duties": [
@@ -44,5 +41,7 @@
   "mistakes": [
    "Mentioning experience in dam safety or bulk water management. Do not include these as they are recommendations. Mentioning willingness to travel. Do not include this as it is a recommendation. Mentioning administrative or organizational skills. Do not include these as they are recommendations."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

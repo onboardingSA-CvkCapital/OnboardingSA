@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number LDOE 40/10/2026. Add the reference number when applying.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-  "not supported by the advert: Not mentioning a valid driver’s licence. Include a valid driver’s licence unless you are disabled."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Education (Limpopo) is looking for a Senior Administrative Officer: Contract Management. The post is based in Polokwane and is a contract position.",
   "read_first": "You must have a Matric/Grade 12 and NQF level 6 in Supply Chain/Logistics/Purchasing/Public Management or equivalent. You need at least 3 to 5 years’ experience as an Admin Officer in Contract Management or SCM. You must have a valid driver’s licence unless you are disabled.",
   "duties": [
@@ -46,5 +41,7 @@
   "mistakes": [
    "Not quoting the reference number LDOE 40/10/2026. Add the reference number when applying. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV. Not mentioning a valid driver’s licence. Include a valid driver’s licence unless you are disabled."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

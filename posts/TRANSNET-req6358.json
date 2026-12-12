@@ -3,29 +3,24 @@
  "hash": "f38eeef58ab0f9d8",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 83 is not in the advert",
-  "Z83 is not in the advert",
-  "CV is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "Transnet is hiring a Senior Manager for Security Operations and Liaison based in Kilner Park. The role involves leading security strategies and ensuring compliance with legal and regulatory requirements.",
-  "read_first": "Applicants must have a Bachelors’ Degree in Forensics, Security Management, Criminal justice or related field at NQF7. They must be registered with PSIRA grade A. Minimum 8 years’ experience in Security Operations Management, with at least 3 years in a managerial role in a large organisation with complex operations.",
+ "problems": [],
+ "post": {
+  "intro": "Transnet is hiring a Senior Manager for Security Operations and Liaison in Kilner Park. The role involves leading security strategies and ensuring compliance with legal and regulatory requirements.",
+  "read_first": "Applicants must have a Bachelors’ Degree in Forensics, Security Management, Criminal justice or related field at NQF7. They must be registered with PSIRA grade A. Minimum 8 or 10 years’ experience in Security Operations Management, with at least 3 or 5 years in a managerial role in a large organisation with complex operations.",
   "duties": [
-   "Provide specialised support to the Head of Security for effective security management.",
+   "Provide specialised support to the Head of Security in managing security operations.",
    "Manage all security functions, operations and infrastructure across TE operations.",
    "Ensure compliance with legislation and secure all Depots.",
    "Drive improvements in security technology strategies.",
    "Evaluate and oversee daily security operations and stakeholder liaison.",
-   "Provide guidance on security practices and standards.",
-   "Coordinate security assessments to identify gaps.",
-   "Develop and implement security procedures and policies.",
-   "Execute company-wide strategic security plans.",
+   "Provide guidance on security practice and integrated operations.",
+   "Coordinate regular security assessments.",
+   "Develop and implement security procedures, policies and plans.",
+   "Ensure implementation of company-wide strategic security plans.",
    "Provide leadership to the Security Functionary."
   ],
   "requirements": [
@@ -39,9 +34,11 @@
    "Travel as required and approved by the business."
   ],
   "documents": [],
-  "about_employer": "Transnet Engineering is part of Transnet and is looking to lead security strategies and ensure compliance with legal and regulatory requirements.",
+  "about_employer": "Transnet Engineering is part of Transnet and is looking for someone to lead security strategies and ensure compliance with legal and regulatory requirements.",
   "mistakes": [
-   "Mistake: Including the number 83. Do not include numbers not mentioned in the advert. Mistake: Mentioning Z83. Do not include forms not mentioned in the advert. Mistake: Mentioning CV. Do not include documents not mentioned in the advert."
+   "Using the wrong qualification. Check the advert for the exact degree required. Not including PSIRA grade A registration. Make sure your registration number is clearly stated. Not meeting the experience requirements. Ensure you have the correct number of years in Security Operations Management and managerial roles."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

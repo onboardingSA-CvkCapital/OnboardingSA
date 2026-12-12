@@ -3,39 +3,35 @@
  "hash": "d66809dbff8618a0",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A minimum of ten (10) years appropriate/recognizable experience in PHC after obtaining the one year post basic qualification for the relevant specialty (PHC).",
-  "not supported by the advert: Current registration with SANC as a Professional Nurse General and Primary Health care.",
-  "not supported by the advert: Knowledge and experience of Public Service Policies and Regulations.",
-  "not supported by the advert: Sound Management and negotiation skills.",
-  "not supported by the advert: Knowledge of Labour Relations.",
-  "not supported by the advert: Clinical Competences."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Clinical Nurse Practitioner. The post is based at Mosvold District Hospital -Emanyiseni Clinic. The role involves providing primary health care and clinical nursing services.",
-  "read_first": "Applicants must have a Senior Certificate/Grade 12 or equivalent. They must have a Degree/National Diploma in general nursing and midwifery plus one year post basic qualification in Clinical Nursing Science, Health Assessment, Treatment and Care (PHC). They must have at least ten (10) years of appropriate experience in PHC after obtaining the one year post basic qualification for the relevant specialty (PHC).",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Clinical Nurse Practitioner. The post is based at Mosvold District Hospital -Emanyiseni Clinic. The role involves providing primary health care and managing nursing services.",
+  "read_first": "Applicants must have a Senior Certificate/Grade 12 or equivalent. They must have a Degree/National Diploma in general nursing and midwifery plus one year post basic qualification in Clinical Nursing Science, Health Assessment, Treatment and Care (PHC). They must have four years of nursing experience as a General Nurse.",
   "duties": [
    "Provide primary health care services to clients in the community.",
    "Perform clinical nursing practice according to nursing standards.",
-   "Provide administrative services including statistics for planning.",
-   "Motivate staff to improve expertise.",
-   "Provide a safe and therapeutic environment.",
-   "Plan and organise work for support personnel.",
-   "Implement the institutional disaster plan.",
+   "Provide administrative services like statistics and financial planning.",
+   "Motivate staff and patients to develop self-care.",
+   "Create a safe and therapeutic environment.",
+   "Plan and organise work for support staff.",
+   "Implement disaster plans when needed.",
    "Work with a multidisciplinary team.",
-   "Communicate effectively with patients and clinicians.",
+   "Communicate effectively with patients and colleagues.",
    "Participate in creating nursing procedures."
   ],
   "requirements": [
    "Senior Certificate/ Grade 12 or Equivalent qualification.",
    "Degree/National Diploma in general nursing and Midwifery plus one year post basic qualification in Clinical Nursing Science, Health Assessment, Treatment and Care (PHC).",
    "Current registration with SANC as a Professional Nurse General and Primary Health care.",
-   "A minimum of ten (10) years appropriate/recognizable experience in PHC after obtaining the one year post basic qualification for the relevant specialty (PHC).",
+   "A minimum of four (4) years appropriate/ recognizable Nursing Experience as a General Nurse. 2027 Annual Practicing Certificate.",
+   "Certificate of service endorsed by Human Resource Office.",
+   "Grade 1: A minimum of 4 years appropriate/ recognizable experience as General Nurse.",
+   "Grade 2: A minimum of fourteen (14) appropriate/recognizable experiences as General Nurse.",
+   "At least ten (10) of period must be appropriate/recognizable experience in PHC after obtaining the one year post basic qualification for the relevant specialty (PHC).",
    "Knowledge and experience of Public Service Policies and Regulations.",
    "Sound Management and negotiation skills.",
    "Knowledge of Labour Relations.",
@@ -43,12 +39,13 @@
   ],
   "documents": [
    "Z83 form",
-   "detailed CV",
-   "Certificate of service endorsed by Human Resource Office"
+   "detailed CV"
   ],
   "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post at Mosvold District Hospital -Emanyiseni Clinic.",
   "mistakes": [
-   "Including Grade 1 and Grade 2 experience requirements. Remove these from your application. Including the Certificate of service endorsed by Human Resource Office. Do not include this document. Including the 2027 Annual Practicing Certificate. Do not include this document."
+   "Mentioning ten years of PHC experience instead of at least ten years of PHC experience. Write 'At least ten (10) of period must be appropriate/recognizable experience in PHC after obtaining the one year post basic qualification for the relevant specialty (PHC)' as stated."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning a valid driver's license. The advert does not say this is required.",
-  "not supported by the advert: Mentioning managing, giving guidance and training prosecutors. The advert does not say this is required.",
-  "not supported by the advert: Mentioning drafting complex charge sheets and complex court documents. The advert does not say this is required."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The National Prosecuting Authority is hiring a Regional Court Control Prosecutor. The post is based in CPP Gqeberha and CPP Cape Town in the Western Cape. The role involves managing and supporting prosecutors in criminal proceedings.",
   "read_first": "Applicants must have an LLB. They must have at least 6 years post qualification legal experience. They must be based in the Western Cape.",
   "duties": [
@@ -43,5 +38,7 @@
   "mistakes": [
    "Mentioning a valid driver's license. The advert does not say this is required. Mentioning managing, giving guidance and training prosecutors. The advert does not say this is required. Mentioning drafting complex charge sheets and complex court documents. The advert does not say this is required."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

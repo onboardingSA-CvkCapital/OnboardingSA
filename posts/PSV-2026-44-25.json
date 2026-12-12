@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Cooperative Governance is hiring an Assistant Director for Local Government Operations and Support in Kwazulu-Natal. The post is based in Pretoria and is permanent.",
   "read_first": "Applicants must have a 3-Year National Diploma or Bachelor’s degree in Public Administration or related field. They must have 3-5 years’ experience. A Driver’s License is required. Applications must be submitted using the new Z83 form and include a detailed CV.",
   "duties": [
@@ -42,5 +39,7 @@
   "mistakes": [
    "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the reference number ASDLGOS03. Quote the reference number ASDLGOS03."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

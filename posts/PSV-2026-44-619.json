@@ -2,11 +2,48 @@
  "id": "PSV-2026-44-619",
  "hash": "c431249a2441add8",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": true,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "model error: timed out"
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (Limpopo) is hiring a Personnel Practitioner: Human Resource Management. The post is based at several hospitals in Limpopo and is permanent.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus NQF level 6 qualification. They must have at least three years’ experience in HR. A valid driver's license is required unless the applicant has a disability.",
+  "duties": [
+   "Process appointments and terminations.",
+   "Handle resettlement and transfers.",
+   "Manage performance issues.",
+   "Process Medical Aid and Housing subsidies.",
+   "Deal with injury on duty claims.",
+   "Process leave gratuities and pensions.",
+   "Supervise subordinates."
+  ],
+  "requirements": [
+   "A National Senior Certificate/Grade 12/Matric plus NQF level 6 qualification in Human Resource Management/Public Administration/Management or equivalent as recognized by SAQA.",
+   "At least three years’ experience in HR environment.",
+   "Computer literacy with MS Outlook, Word, Excel and PowerPoint.",
+   "Literacy in virtual meeting platforms.",
+   "A valid driver's license except for people with disabilities.",
+   "Knowledge of Public Service Act 1994.",
+   "Knowledge of Public Service Regulations 2016.",
+   "Knowledge of Departmental Human Resource Policies.",
+   "Knowledge of PERSAL is an added advantage.",
+   "Good interpersonal skills.",
+   "Good writing and verbal communication skills."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (Limpopo) is responsible for health services in the province.",
+  "mistakes": [
+   "Not using the Z83 form. Use the Z83 form as instructed. Not attaching a detailed CV. Include a detailed CV with your application."
+  ]
+ },
+ "rules": 2
 }

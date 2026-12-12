@@ -3,21 +3,17 @@
  "hash": "ac5681726f1841f5",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Applicants must have practical experience using AI tools and building bots.",
-  "not supported by the advert: They must also be proficient in Microsoft 365, including Excel and PowerPoint."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "TFG is hiring a Brand Manager based in Western Cape. The role involves managing brand strategy and driving organisational objectives.",
   "read_first": "Applicants must have practical experience using AI tools and building bots. They must also be proficient in Microsoft 365, including Excel and PowerPoint.",
   "duties": [
-   "Build effective teams by forming, developing and leading individuals toward common goals.",
-   "Strengthen the brand and connect with consumers through innovation.",
+   "Build effective teams by forming, developing and leading a group toward common goals.",
+   "Innovate by finding new ways to strengthen the brand and connect with consumers.",
    "Apply market and business insights to drive organisational objectives.",
    "Communicate information and ideas clearly and impactfully.",
    "Create an environment that fosters creativity and drives success.",
@@ -43,7 +39,9 @@
   "documents": [],
   "about_employer": "TFG is hiring for a Brand Manager role in Western Cape.",
   "mistakes": [
-   "Not including practical experience with AI tools and bots. Add this to your application. Not showing proficiency in Microsoft 365, including Excel and PowerPoint. Include this in your application."
+   "Not including practical experience using AI tools and building bots. Add this to your application. Not being proficient in Microsoft 365, including Excel and PowerPoint. Include this in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

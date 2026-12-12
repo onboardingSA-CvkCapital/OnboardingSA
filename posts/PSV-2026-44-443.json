@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning computer literacy testing. The advert says computer proficiency is required, not testing.",
-  "not supported by the advert: Using the wrong reference number. Use LDARD 70/12/2026, LDARD 71/12/2026, or LDARD 72/12/2026."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring Agricultural Resource Technicians. The posts are based in Mopani West, Sekhukhune East and Vhembe Central. The job involves coordinating Landcare services and implementing conservation agriculture projects.",
   "read_first": "Applicants must have a Grade 12 and an NQF level 6 qualification in Agriculture, Natural Resource Management or Environmental Science. They must have at least 1 year of relevant experience. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
@@ -46,5 +42,7 @@
    "Mentioning computer literacy testing. The advert says computer proficiency is required, not testing.",
    "Using the wrong reference number. Use LDARD 70/12/2026, LDARD 71/12/2026, or LDARD 72/12/2026."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

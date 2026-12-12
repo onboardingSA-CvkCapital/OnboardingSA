@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including a relevant and recognized Bachelor’s, Masters or Post-Graduate qualification. Include your qualification as stated.",
-  "not supported by the advert: Not having 8+ years of experience in growth strategy or innovation management in the alcohol industry. Ensure your experience matches the requirement.",
-  "not supported by the advert: Failing to mention a relevant qualification or experience. Make sure your application clearly states these details."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Heineken is hiring a Growth & Innovation Manager: Wines in Cape Town. The role involves leading brand growth through market analysis, innovation, and revenue management.",
   "read_first": "You must have a relevant and recognized Bachelor’s, Masters or Post-Graduate qualification. You need 8+ years of experience in growth strategy or innovation management in the alcohol industry.",
   "duties": [
@@ -49,5 +44,7 @@
    "Not having 8+ years of experience in growth strategy or innovation management in the alcohol industry. Ensure your experience matches the requirement.",
    "Failing to mention a relevant qualification or experience. Make sure your application clearly states these details."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

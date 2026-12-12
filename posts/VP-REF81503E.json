@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the Blasting Certificate. Include it in your application.",
-  "not supported by the advert: Not mentioning the Medical Certificate for Underground work. Include it.",
-  "not supported by the advert: Not including the MHSA knowledge. Highlight it in your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Valterra Platinum is hiring a General Miner in Thabazimbi, Limpopo. The role involves supporting the implementation of the SOA programme through training and coaching.",
   "read_first": "Applicants must have Grade 12. They need 4 years’ experience as a Miner. Experience in training, facilitation, coaching or workforce capability development is an added advantage.",
   "duties": [
@@ -48,5 +43,7 @@
    "Not mentioning the Medical Certificate for Underground work. Include it.",
    "Not including the MHSA knowledge. Highlight it in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

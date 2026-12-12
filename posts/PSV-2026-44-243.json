@@ -3,17 +3,14 @@
  "hash": "f0276ec922701acb",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning knowledge of contract administration, project management, and technical drawing and design principles. Remove these as they are not supported by the advert. Mentioning understanding of procurement processes within the public sector environment. Remove this as it is not supported by the advert. Mentioning knowledge of the National Water Act, Water Services Act, applicable environmental legislation, and the Public Finance Management Act (PFMA). Remove this as it is not supported by the advert."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Water and Sanitation is hiring a Control Engineering Technologist Grade A in Pretoria Head Office. The role involves managing technical design work and supporting engineering projects.",
-  "read_first": "Applicants must have a BTech Degree in Engineering or relevant qualification. They need 6 years of post-qualification experience. A valid driver’s licence is required unless the applicant has a disability. Registration with ECSA as a Professional Engineering Technologist is compulsory.",
+  "read_first": "Applicants must have a Bachelor of Technology (BTech) Degree in Engineering or relevant qualification. They need 6 years post-qualification experience. A valid driver’s licence is required unless the applicant has a disability.",
   "duties": [
    "Manage the Drawing Services sub-directorate.",
    "Provide technological support to engineers.",
@@ -23,7 +20,7 @@
    "Solve technical challenges using engineering principles.",
    "Ensure safety standards are followed.",
    "Maintain CADD software and systems.",
-   "Provide inputs into budgeting and reporting.",
+   "Contribute to budgeting and reporting.",
    "Develop and maintain databases."
   ],
   "requirements": [
@@ -33,20 +30,24 @@
    "Experience in providing technological advisory services.",
    "Experience in planning and providing technological support to engineers.",
    "Experience in managing or supervising a drawing office or team.",
-   "Knowledge of applicable engineering drawing standards and practices (e.g.",
-   "SANS 10111).",
+   "Knowledge of applicable engineering drawing standards and practices.",
    "Practical experience in mentoring graduate interns and training technical personnel.",
    "Knowledge of contract administration, project management, and technical drawing and design principles.",
    "Understanding of procurement processes within the public sector environment.",
-   "Knowledge of the National Water Act, Water Services Act, applicable environmental legislation, and the Public Finance Management Act (PFMA)."
+   "Knowledge of the National Water Act, Water Services Act, applicable environmental legislation, and the Public Finance Management Act (PFMA).",
+   "Understanding of standard forms of contract used for infrastructure projects and familiarity with feasibility study processes through to project implementation."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is responsible for managing water and sanitation infrastructure in South Africa.",
+  "about_employer": "The Department of Water and Sanitation is a government department responsible for water and sanitation services in South Africa.",
   "mistakes": [
-   "Mentioning knowledge of contract administration, project management, and technical drawing and design principles. Remove these as they are not supported by the advert. Mentioning understanding of procurement processes within the public sector environment. Remove this as it is not supported by the advert. Mentioning knowledge of the National Water Act, Water Services Act, applicable environmental legislation, and the Public Finance Management Act (PFMA). Remove this as it is not supported by the advert."
+   "Mentioning SANS 10111. The advert does not specify this standard. Remove it.",
+   "Including knowledge of contract administration, project management, and technical drawing and design principles. These are not stated in the advert. Remove them.",
+   "Including understanding of procurement processes within the public sector environment. This is not stated in the advert. Remove it."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

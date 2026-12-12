@@ -1,0 +1,55 @@
+{
+ "id": "PSV-2026-44-753",
+ "hash": "2afad19c10ed7dc0",
+ "model": "qwen3:8b",
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Applicants must have a qualification at NQF level 04 as recognized by SAQA. They must also have a valid driver’s license, with the exception of applicants with disabilities."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring two Accounting Clerk posts. The job involves processing payments, providing salaries, collecting revenue and facilitating debts.",
+  "read_first": "Applicants must have a qualification at NQF level 04 as recognized by SAQA. They must also have a valid driver’s license, except for applicants with disabilities.",
+  "duties": [
+   "Process payments and accounts",
+   "Receive order from supply chain",
+   "Check for delivering note and invoice",
+   "Compile payment voucher for EBT transfer",
+   "Capture/approve payment voucher on LOGIS",
+   "Receive EBT stubs",
+   "Link stubs and invoices and dispatch copy of stubs to suppliers",
+   "File payment vouchers according to system",
+   "Capture EPWP stipends on BAS",
+   "Provide salary"
+  ],
+  "requirements": [
+   "A qualification at NQF level 04 as recognized by SAQA",
+   "Valid driver’s license, with the exception of applicants with disabilities",
+   "Knowledge of general administration duties",
+   "Practices as well as the ability to capture data",
+   "Operate computer and collecting statistics",
+   "Knowledge and understanding of the legislative framework governing the Public Service",
+   "Knowledge of work procedures in terms of the working environment",
+   "Job knowledge",
+   "Communication",
+   "Interpersonal relations",
+   "Flexibility",
+   "Computer skills"
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for managing public works, roads and infrastructure in Limpopo.",
+  "mistakes": [
+   "Including knowledge and skills not mentioned in the advert. Only include qualifications and requirements stated in the advert.",
+   "Mentioning a valid driver’s license for applicants with disabilities. The advert says this is an exception, so it should be stated as such.",
+   "Including NQF level 04 qualification as a requirement. This is stated in the advert, so it is acceptable."
+  ]
+ },
+ "rules": 2
+}

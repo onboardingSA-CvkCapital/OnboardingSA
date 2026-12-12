@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning skills not in the advert, such as 'Ensure compliance with national and international engineering codes and standards'. Focus only on what the advert says. Mentioning duties not in the advert, such as 'Conduct root cause analysis'. Focus only on what the advert says. Mentioning duties not in the -advert, such as 'Carry out research'. Focus only on what the advert says. Mentioning duties not in the advert, such as 'Follow Eskom processes and governance documentation'. Focus only on what the advert says. Mentioning skills not in the advert, such as 'Communicate effectively'. Focus only on what the advert says."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is looking for an Engineer Prof Engineering (Generation) Peaking in Durbanville, Western Cape. The role involves managing plant performance and resolving technical issues.",
   "read_first": "You need a B Sc/B Eng Degree in Electrical/ Electronics/ Mechatronics Engineering at NQF8 with 480 credits. You must have completed a training programme for graduates or have two years engineering experience. You must be registered as an ECSA Candidate Engineer.",
   "duties": [
@@ -31,5 +28,7 @@
   "mistakes": [
    "Mentioning skills not in the advert, such as 'Ensure compliance with national and international engineering codes and standards'. Focus only on what the advert says. Mentioning duties not in the advert, such as 'Conduct root cause analysis'. Focus only on what the advert says. Mentioning duties not in the advert, such as 'Carry out research'. Focus only on what the advert says. Mentioning duties not in the advert, such as 'Follow Eskom processes and governance documentation'. Focus only on what the advert says. Mentioning skills not in the advert, such as 'Communicate effectively'. Focus only on what the advert says."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

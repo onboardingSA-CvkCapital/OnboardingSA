@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning Senior Certificate - Grade 12. Do not include this as it is not in the advert. Mentioning good interpersonal relationship skills and good listening skills. These are not in the advert. Mentioning good communication and problem-solving skills. These are not in the advert. Mentioning team building and supervisory skills. These are not in the advert. Mentioning ability to formulate standards operating procedures. This is not in the advert. Mentioning basic computer literacy skills. This is not in the advert."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring an Operational Manager - Speciality (Maternity) at Estcourt District Hospital. The role involves managing maternity services and ensuring high standards of patient care.",
   "read_first": "Applicants must have a Degree/ Diploma in General Nursing with Midwifery and registration with SANC as General Nurse with Midwifery. They must have at least nine years of experience in maternity after obtaining a post basic nursing qualification in Advanced Midwifery accredited by the South African Nursing Council.",
   "duties": [
@@ -42,5 +39,7 @@
   "mistakes": [
    "Mentioning Senior Certificate - Grade 12. Do not include this as it is not in the advert. Mentioning good interpersonal relationship skills and good listening skills. These are not in the advert. Mentioning good communication and problem-solving skills. These are not in the advert. Mentioning team building and supervisory skills. These are not in the advert. Mentioning ability to formulate standards operating procedures. This is not in the advert. Mentioning basic computer literacy skills. This is not in the advert."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -2,11 +2,51 @@
  "id": "PSV-2026-44-469",
  "hash": "68e58a81720ca91e",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring general workers in several districts. The job involves general assistance and maintenance tasks in government offices and facilities.",
+  "read_first": "Applicants must have an ABET/AET or equivalent qualification. No experience is required. You must be able to read and write in English.",
+  "duties": [
+   "Help with general office tasks",
+   "Keep premises and surroundings clean",
+   "Look after gardening equipment",
+   "Move furniture and tools when needed",
+   "Take out trash and empty boxes",
+   "Help receive supplies and goods",
+   "Report damaged or lost equipment",
+   "Load and unload goods",
+   "Clean government vehicles"
+  ],
+  "requirements": [
+   "ABET/AET or equivalent qualification as recognised by SAQA",
+   "No experience required",
+   "Basic literacy and numeracy",
+   "Able to read and write",
+   "Knowledge of cleaning procedures and gardening principles",
+   "Ability to operate basic garden equipment and machinery",
+   "Knowledge of maintenance of relevant equipment",
+   "Good interpersonal relations",
+   "Ability to work in a team",
+   "Ability to perform manual work",
+   "Show commitment and loyalty",
+   "Must be punctual, productive and show good behaviour towards customers"
+  ],
+  "documents": [
+   "Z83 form",
+   "Detailed CV"
+  ],
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is responsible for agriculture and rural development in the province.",
+  "mistakes": [
+   "Not quoting the reference number LDARD 107/7/2026. Quote it on your application.",
+   "Not using the Z83 form. Use the new Z83 form and attach it with your CV.",
+   "Not including the correct contact details. Apply to the correct address or website based on your district."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -2,28 +2,62 @@
  "id": "PSV-2026-44-676",
  "hash": "eafd9135d495ea5c",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring a Deputy Director for Internal Control & Compliance. The role is based in Polokwane. The position is an internship.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Accounting or related fields. They must have 5 years’ experience, including 3 years at a junior managerial level. A valid driver’s license is required.",
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Knowledge of PFMA.",
+  "not supported by the advert: Knowledge of Treasury Regulations.",
+  "not supported by the advert: Knowledge of Public Service Regulations.",
+  "not supported by the advert: Knowledge of Internal Control and Compliance Frameworks.",
+  "not supported by the advert: Knowledge of Governance and risk management principles.",
+  "not supported by the advert: Knowledge of Financial misconduct and loss control processes.",
+  "not supported by the advert: Analytical and problem-solving skills.",
+  "not supported by the advert: Report writing and communication.",
+  "not supported by the advert: Coordination and stakeholder management.",
+  "not supported by the advert: Coordination and oversee assurance processes.",
+  "not supported by the advert: Coordinate governance services.",
+  "not supported by the advert: Coordinate fraud and loss management.",
+  "not supported by the advert: Manage sub-directorate operations.",
+  "not supported by the advert: Coordinate assurance services.",
+  "not supported by the advert: Coordinate governance services."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Provincial Treasury (Limpopo) is hiring for a Deputy Director: Internal Control & Compliance position based in Polokwane. The role involves coordinating and overseeing compliance and governance processes.",
+  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Accounting/Financial Management/Cost & Management Accounting/Auditing. They must have 5 years’ experience, including 3 years at junior managerial level. A valid driver’s license is required.",
   "duties": [
-   "Coordinate and oversee assurance processes. Coordinate governance services. Coordinate fraud and loss management. Manage sub-directorate operations. Coordinate assurance services. Coordinate governance services."
+   "Coordinate and oversee assurance processes.",
+   "Coordinate governance services.",
+   "Coordinate fraud and loss management.",
+   "Manage sub-directorate operations.",
+   "Coordinate assurance services.",
+   "Coordinate governance services."
   ],
   "requirements": [
-   "National Senior Certificate. NQF level 7 qualification in Accounting/Financial Management/Cost & Management Accounting/Auditing. 5 years’ experience. 3 years’ functional experience at junior managerial level. Valid vehicle driver’s license. Knowledge of PFMA. Knowledge of Treasury Regulations. Knowledge of Public Service Regulations. Knowledge of Internal Control and Compliance Frameworks. Knowledge of Governance and risk management principles. Knowledge of Financial misconduct and loss control processes. Analytical and problem-solving skills. Report writing and communication. Coordination and stakeholder management. Financial and compliance analysis. Computer skills in Microsoft Word, Advanced Excel and PowerPoint. Good communication (oral and writing). Interpretation and analytical skills"
+   "National Senior Certificate.",
+   "NQF level 7 qualification in Accounting/Financial Management/Cost & Management Accounting/Auditing. 5 years’ experience. 3 years’ functional experience at junior managerial level.",
+   "Valid vehicle driver’s license.",
+   "Knowledge of PFMA.",
+   "Knowledge of Treasury Regulations.",
+   "Knowledge of Public Service Regulations.",
+   "Knowledge of Internal Control and Compliance Frameworks.",
+   "Knowledge of Governance and risk management principles.",
+   "Knowledge of Financial misconduct and loss control processes.",
+   "Analytical and problem-solving skills.",
+   "Report writing and communication.",
+   "Coordination and stakeholder management."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is offering an internship in Internal Control & Compliance.",
+  "about_employer": "The Provincial Treasury (Limpopo) is offering an internship in Internal Control & Compliance based in Polokwane.",
   "mistakes": [
-   "Not quoting the reference number LPT/219. Include the reference number in your application.",
-   "Not using the new Z83 form. Use the new Z83 form and attach it with your CV.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
+   "Calling the position a internship. Mentioning National Senior Certificate and NQF level 7 qualification. Mentioning 5 years’ experience and 3 years at junior managerial level. Mentioning knowledge of PFMA, Treasury Regulations, Public Service Regulations, Internal Control and Compliance Frameworks, Governance and risk management principles, Financial misconduct and loss control processes, analytical and problem-solving skills, report writing and communication, coordination and stakeholder management."
   ]
- }
+ },
+ "rules": 2
 }

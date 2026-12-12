@@ -2,17 +2,13 @@
  "id": "PSV-2026-44-355",
  "hash": "4a7742ff5d57892d",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 85 is not in the advert",
-  "Z85 is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Administration Clerk: Game Management and Capture in Bloemfontein. The role involves providing clerical support across different areas of the department.",
   "read_first": "Applicants must have a Grade 12 Certificate. No specific years of experience are mentioned. A certificate in Office Administration or related qualifications is an added advantage.",
   "duties": [
@@ -37,9 +33,11 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
+  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs in the Free State province.",
   "mistakes": [
-   "Using the wrong reference number. Use DESTEA 20/12/26 instead of Z85. Submitting an application without the Z83 form. Use the new Z83 form as instructed."
+   "Using the wrong reference number. Use DESTEA 20/12/26 instead. Applying after the closing date. Submit by 23 December 2026 at 16h00."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

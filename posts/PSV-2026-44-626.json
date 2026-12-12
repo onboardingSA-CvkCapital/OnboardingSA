@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form.",
-  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV.",
-  "not supported by the advert: Not including the Trade Test Certificate. Include the Trade Test Certificate."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (Limpopo) is hiring Artisan Grade A - C (Shifts) in Vhembe District Office, Plumber, Carpenter, Pietersburg Hospital, Elim Hospital, Mopani District. The job involves maintaining and repairing technical faults in different areas.",
   "read_first": "Applicants must have a Trade Test Certificate. Grade A requires 0 - 16 years of experience. Grade B requires 18 to 32 years of experience. Grade C requires 33 years and above of experience. Use the new Z83 form and attach a detailed CV.",
   "duties": [
@@ -47,5 +42,7 @@
    "Not attaching a detailed CV. Attach a detailed CV.",
    "Not including the Trade Test Certificate. Include the Trade Test Certificate."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

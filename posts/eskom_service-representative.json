@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning Integrity, Honesty, Trustworthiness, Professionalism, Team player, Motivating teams, Coaching, Mentoring, or Developing. These are not required by the advert. Mentioning Understanding of customer service and marketing theory or Understanding business processes. These are not required by the advert."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is hiring a Service Representative in Gauteng. The role involves providing and supporting customer services to residential customers in a defined geographic area.",
   "read_first": "Applicants must have Grade 12/NCV4/NSC3/N3 and languages/Diploma/Certificate Low-voltage officials at NQF4 with 120 credits. They need 2 years’ experience of basic understanding of electricity.",
   "duties": [
@@ -30,5 +27,7 @@
   "mistakes": [
    "Mentioning Integrity, Honesty, Trustworthiness, Professionalism, Team player, Motivating teams, Coaching, Mentoring, or Developing. These are not required by the advert. Mentioning Understanding of customer service and marketing theory or Understanding business processes. These are not required by the advert."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

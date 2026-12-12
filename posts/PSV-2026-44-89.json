@@ -6,14 +6,13 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: A valid driver’s license is required. Include it in your application.",
-  "not supported by the advert: Use the new Z83 form. Do not use the old one."
+  "model error: timed out"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Higher Education and Training is looking for a Director: Information Technology Infrastructure Support and Operations in Pretoria. The role involves managing ICT infrastructure, networks, systems and user support across the Department.",
+  "intro": "The Department of Higher Education and Training is looking for a Director: Information Technology Infrastructure Support and Operations in Pretoria. The role involves leading ICT infrastructure, networks, systems and user support across the Department.",
   "read_first": "Applicants must have a Bachelor’s Degree or Advanced Diploma (NQF Level 7) in Information Technology or related field. They must have at least 5 years’ experience in a managerial role. A valid driver’s license is required. The pre-entry certificate into SMS as endorsed by NSG is also required.",
   "duties": [
    "Lead ICT infrastructure strategy and operations"
@@ -38,17 +37,18 @@
   "Skills in People Management and Leadership”, ": "Values of Professional, Client Oriented, Dedicated, Loyal, Integrity, Respect and Goal Driven",
   "A valid driver’s license”, ": "Pre-entry certificate into SMS as endorsed by NSG",
   "documents": [
-   "a detailed Curriculum Vitae",
-   "a fully completed and signed Z83 form",
-   "certified documents/copies of qualifications and other relevant documents"
+   "A detailed Curriculum Vitae"
   ],
+  "A fully completed and signed Z83 form”, ": "Certified documents/copies of qualifications and other relevant documents to support the application on or before the day of the interviews",
   "about_employer": "The Department of Higher Education and Training is responsible for higher education and training in South Africa.",
   "mistakes": [
-   "Using the old Z83 form instead of the new one. Use the new Z83 form as stated."
+   "Not using the new Z83 form. Use the new Z83 form as instructed."
   ],
-  "Not including the pre-entry certificate into SMS as endorsed by NSG. Include it as it is a required qualification.": [
-   "A valid driver’s license is required. Include it in your application.",
-   "Use the new Z83 form. Do not use the old one."
+  "Not including the pre-entry certificate into SMS as endorsed by NSG. Include it as it is a required qualification. Add your pre-entry certificate number at the top of your CV or application form if required by the advert. Not having a valid driver’s license. A valid driver’s license is required. Include it in your application.": [
+   "Z83 form",
+   "CV",
+   "Certified documents/copies of qualifications and other relevant documents"
   ]
- }
+ },
+ "rules": 2
 }

@@ -2,11 +2,53 @@
  "id": "PSV-2026-44-709",
  "hash": "28adf7589eeb5ee8",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "not supported by the advert: NQF Level 7 in Built Environment with at least 4 years’ experience.",
+  "not supported by the advert: NQF Level 8 in Built Environment with at least 3 years’ experience."
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Chief Construction Project Manager: Grade A. The post is based in Polokwane and involves managing construction projects and ensuring they meet design and operational standards.",
+  "read_first": "Applicants must have a Grade 12/Matric and a qualification at NQF Level 6 in Built Environment with at least 4 years’ and six months experience. They must also be registered with SACPCMP as a Professional Construction Project Manager.",
+  "duties": [
+   "Review project designs for approval.",
+   "Coordinate design efforts across disciplines.",
+   "Manage project execution through structures and resources.",
+   "Set project standards and service levels.",
+   "Monitor project efficiencies.",
+   "Ensure funds are available for MTEF objectives.",
+   "Manage capital project portfolios.",
+   "Manage commercial value of projects.",
+   "Compile innovation proposals.",
+   "Control expenditure to manage cashflow."
+  ],
+  "requirements": [
+   "Grade 12/Matric.",
+   "Qualification at NQF Level 6 in Built Environment with at least 4 years’ and six months experience.",
+   "NQF Level 7 in Built Environment with at least 4 years’ experience.",
+   "NQF Level 8 in Built Environment with at least 3 years’ experience.",
+   "Registration with SACPCMP as a Professional Construction Project Manager.",
+   "Valid driver’s license with the exception of applicants with disabilities.",
+   "Programme and project management.",
+   "Project Management skills, principles and methodologies.",
+   "Project and professional judgement.",
+   "Computer-aided engineering and project applications.",
+   "Project design and analysis knowledge.",
+   "Project operational communication."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for infrastructure delivery in the province.",
+  "mistakes": [
+   "Not including SACPCMP registration number on CV. Add your SACPCMP registration number at the top of your CV. Not using the Z83 form. Use the new Z83 form and attach it with your CV."
+  ]
+ },
+ "rules": 2
 }

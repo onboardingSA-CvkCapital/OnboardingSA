@@ -3,17 +3,14 @@
  "hash": "27ac6599e069e5e2",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "NQ3 is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Higher Education and Training is hiring a State Accountant (Financial Accounting) in East London. The role involves managing financial records, payments and accounting services for the department.",
-  "read_first": "Applicants must have a National Senior Certificate or equivalent plus a National Diploma or bachelor’s degree in Accounting or related field. They must have at least 2 to 3 years' relevant experience.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Higher Education and Training is hiring a State Accountant (Financial Accounting) in East London. The job involves managing financial records, payments, and compliance with financial regulations.",
+  "read_first": "Applicants must have a National Senior Certificate or equivalent plus a National Diploma or bachelor’s degree in Accounting or a related field. They must have at least 2 to 3 years of relevant experience.",
   "duties": [
    "Provide payroll and salary administration service.",
    "Provide expenditure and general payments services.",
@@ -23,34 +20,29 @@
    "Supervise human resources/staff.",
    "Develop staff and compile monthly reports.",
    "Monitor appointments and salary payments.",
-   "Monitor establishment and implementation of policies.",
-   "Apply financial management legislation, regulations, policies and approved accounting procedures."
+   "Monitor establishment and implementations of policies.",
+   "Apply applicable financial management legislation, regulations, polices and approved accounting procedures."
   ],
   "requirements": [
-   "A National Senior Certificate or equivalent qualification (NQF level 4) plus a National Diploma (NQF Level 6) or bachelor’s degree (NQF Level 7) in Accounting, Financial Management, Accounting Sciences, Cost and Management Accounting or a relevant qualification.",
+   "A National Senior Certificate /an equivalent qualification in (NQF level 4) plus an appropriate National Diploma (NQF Level 6) or bachelor’s degree (NQF Level 7) in Accounting, Financial Management, Accounting Sciences, Cost and Management Accounting or a relevant qualification.",
    "At least 2 to 3 years' relevant experience in management accounting, budgeting or financial management.",
+   "Knowledge of financial management systems will be an added advantage.",
    "A valid driver’s license.",
-   "Knowledge of financial functions, practices, data capture, computer operation and financial statistics.",
-   "Knowledge of financial accounting procedures, methods and principles for processing salary/financial transactions.",
-   "Knowledge of Public Service financial legislations, procedures and Treasury Regulations (PFMA, DORA, PSA, PSR, PPPFA, Treasury Regulations Financial Manual and applicable public-sector financial management prescripts).",
-   "Computer skills.",
-   "Planning and organizing.",
-   "Good verbal and written communication.",
-   "Ability to perform routine tasks.",
-   "Ability to operate office equipment.",
-   "Flexibility."
+   "Knowledge of financial functions, practices as well as the ability to capture data, operate computer and collate financial statistics.",
+   "Knowledge of financial accounting procedure, methods and principle established for the processing of specific salary/financial transactions.",
+   "Knowledge of the Public Service financial legislations, procedures and Treasury Regulations (PFMA, DORA, PSA, PSR, PPPFA, Treasury Regulations Financial Manual and applicable public-sector financial management prescripts).",
+   "Computer skills, Planning and organizing, good verbal and written communication, Ability to perform routine tasks, Ability to operate office equipment, Flexibility, Interpersonal Relations, Accuracy, Aptitudes of figures, problem solving."
   ],
   "documents": [
    "Z83 form",
    "CV",
-   "certified documents/copies of qualifications",
-   "other relevant documents"
+   "certified documents/copies of qualifications and other relevant documents"
   ],
-  "about_employer": "The Department of Higher Education and Training is looking to fill this post in line with its Employment Equity Plan and commitment to equal opportunities and affirmative action.",
+  "about_employer": "The Department of Higher Education and Training is looking to fill this post in line with its Employment Equity Plan to promote representation in terms of race, gender, and disability.",
   "mistakes": [
-   "Mentioning NQ3 instead of NQF level 4. Use NQF level 4 as stated in the advert.",
-   "Not including the reference number ECCET when applying. Always quote the relevant reference number.",
-   "Failing to complete the Z83 form correctly. Ensure the form is signed and fully completed."
+   "Using the wrong reference number. Quote ECCET when applying. Sending an incomplete application. Include a signed Z83 form and a detailed CV with three contactable references."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

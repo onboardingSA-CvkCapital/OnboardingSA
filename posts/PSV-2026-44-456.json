@@ -2,46 +2,51 @@
  "id": "PSV-2026-44-456",
  "hash": "f5b4ab40c851019f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Applicants must use the new Z83 form and attach a detailed CV."
+  "not supported by the advert: No specific years of experience are mentioned",
+  "not supported by the advert: No licence or registration is required",
+  "not supported by the advert: No age is mentioned"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring two Supply Chain Clerk: Supply Chain and Asset Management posts. The job involves providing clerical support for supply chain and asset management tasks.",
-  "read_first": "Applicants must have a Grade 12 or equivalent qualification. No specific years of experience are mentioned. No licence or registration is required. Applicants must use the new Z83 form and attach a detailed CV.",
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring two Supply Chain Clerk: Supply Chain and Asset Management posts. The job involves providing clerical support for supply chain and asset management activities.",
+  "read_first": "Applicants must have a Grade 12 or equivalent qualification. No specific years of experience are mentioned. No licence or registration is required. No age is mentioned.",
   "duties": [
-   "Provide clerical support for supply chain management",
-   "Support demand and acquisition processes",
-   "Offer logistical support services",
-   "Provide purchasing clerical support",
-   "Support supply chain administration tasks"
+   "Provide supply chain management clerical services",
+   "Offer demand and acquisition clerical support",
+   "Provide logistical support services",
+   "Offer purchasing clerical support services",
+   "Provide supply chain administration support"
   ],
   "requirements": [
    "Grade 12 or equivalent qualification",
    "Relevant appropriate tertiary qualification recognised by SAQA will be an added advantage",
    "Exposure in the field will be an added advantage",
-   "Basic knowledge of supply chain duties, practices, data capture, computer operation, and statistics collection",
-   "Basic knowledge of the legislative framework governing the Public Service",
-   "Basic knowledge of work procedures in the working environment",
+   "Basic knowledge of supply chain duties, practices as well as the ability to capture data, operate computer and collecting statistics",
+   "Basic knowledge and understanding of the legislative framework governing the Public Service",
+   "Basic knowledge of work procedures in terms of the working environment",
    "Job Knowledge",
    "Computer Skills",
-   "Communication, Planning, and Organisation",
-   "Interpersonal relations, Language, Flexibility, Good verbal and written Communication skills",
-   "Teamwork"
+   "Communication Planning and organisation",
+   "Interpersonal relations Language",
+   "Flexibility Good verbal and written",
+   "Communication skills"
   ],
   "documents": [
-   "new Z83 form",
-   "detailed CV"
+   "Z83 form",
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is responsible for managing agricultural and rural development initiatives in the province.",
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is responsible for managing agriculture and rural development in the province.",
   "mistakes": [
    "Not quoting the reference number. Quote LDARD 96/12/2026 or LDARD 97/12/2026.",
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
+   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
+   "Not applying by the closing date. Apply by 21 December 2026 at 16:00 (walk-in) and 00:00 (online)."
   ]
- }
+ },
+ "rules": 2
 }

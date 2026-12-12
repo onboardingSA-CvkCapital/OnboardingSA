@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is hiring a Middle Manager Project Portfolio - Civils in Rosherville. The role involves managing the Civils portfolio within Construction Services to ensure sustainable delivery and growth.",
   "read_first": "Applicants must have a B Eng. / BTech Civil or BSc Civils or Quantity Surveyor at NQF7 with 360 credits. They must have 7 years’ management experience in Power Generation, Transmission or Distribution; Construction; or a comparable operational environment.",
   "duties": [
@@ -36,5 +33,7 @@
   "mistakes": [
    "Not including the NQF7 level in the qualification. Add the level when listing your qualification. Not mentioning the 360 credits. Include the 360 credits when listing your qualification."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

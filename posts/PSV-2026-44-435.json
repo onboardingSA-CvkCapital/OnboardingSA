@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number LDARD 59/12/2026. Quote the reference number on the application. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV. Sending an application without a detailed CV. Attach a detailed CV with your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an IT Specialist: IT & Library Services. The post is based in Madzivhandila College and involves providing IT and library services.",
   "read_first": "Applicants must have Grade 12 and an undergraduate qualification in Information Technology at NQF level 6. They must have 2-3 years’ experience in an IT environment.",
   "duties": [
@@ -42,5 +39,7 @@
   "mistakes": [
    "Not quoting the reference number LDARD 59/12/2026. Quote the reference number on the application. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV. Sending an application without a detailed CV. Attach a detailed CV with your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

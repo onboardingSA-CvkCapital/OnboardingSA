@@ -2,18 +2,43 @@
  "id": "PSV-2026-44-721",
  "hash": "acb1414cb762d1eb",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: timed out"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring for Chief Artisan Grade A posts in Building Maintenance. The job involves managing technical services, administrative tasks and financial management.",
   "read_first": "Applicants must have a Trade Test Certificate and 10 years post qualification experience as an Artisan or Artisan Foreman. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
-   "Manage technical services and support. Ensure safety compliance with regulations. Update technical manuals and procedures. Ensure quality assurance. Provide inputs for budgeting. Compile and submit reports. Update the database. Manage artisans and assets. Control expenditure within budget. Manage human resources for the discipline. Maintain and develop expertise through research. Liaise with relevant technical bodies."
+   "Manage technical services and support.",
+   "Ensure safety compliance with regulations.",
+   "Update technical manuals and procedures.",
+   "Ensure quality assurance.",
+   "Provide inputs for budgeting.",
+   "Compile and submit reports.",
+   "Update the database.",
+   "Manage artisans and assets.",
+   "Control expenditure within budget.",
+   "Manage human resources for the discipline."
   ],
   "requirements": [
-   "Appropriate Trade Test Certificate. 10 years post qualification experience as an Artisan/Artisan Foreman. Valid driver’s license, with the exception of applicants with disabilities. Project Management. Technical Design and analysis. Computer aided technical applications. Legal compliance. Technical report writing. Technical Consulting. Production. Process knowledge and skills. Problem solving and analysis. Decision making. Teamwork. Creativity. Change Management. Financial Management. Customer focus and responsiveness. Communication. Computer skills. Planning and organising."
+   "Appropriate Trade Test Certificate. 10 years post qualification experience as an Artisan/Artisan Foreman.",
+   "Valid driver’s license, with the exception of applicants with disabilities.",
+   "Project Management.",
+   "Technical Design and analysis.",
+   "Computer aided technical applications.",
+   "Legal compliance.",
+   "Technical report writing.",
+   "Technical Consulting.",
+   "Production.",
+   "Process knowledge and skills.",
+   "Problem solving and analysis.",
+   "Decision making."
   ],
   "documents": [
    "Z83 form",
@@ -25,5 +50,6 @@
    "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
    "Sending a CV without a Trade Test Certificate. Include your Trade Test Certificate in your application."
   ]
- }
+ },
+ "rules": 2
 }

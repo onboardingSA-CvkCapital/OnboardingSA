@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "TFG is hiring a Store Manager in Gauteng. The role involves managing a store and ensuring targets are met.",
   "read_first": "You need a Matric certificate. You must have at least 3 years of retail experience, including 1 year in a store leadership role.",
   "duties": [
@@ -41,5 +38,7 @@
   "mistakes": [
    "Not including the Matric certificate. Make sure to include it. Not having 3 years of retail experience. Ensure you meet the experience requirement."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

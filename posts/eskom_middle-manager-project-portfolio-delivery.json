@@ -3,46 +3,36 @@
  "hash": "fdd09c1c58491644",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 83 is not in the advert",
-  "CV is not in the advert",
-  "Z83 is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "Eskom is hiring for a Middle Manager: Project Portfolio Delivery role in Sunninghill, Gauteng. The job involves managing and maintaining project support strategies for network expansion portfolios.",
-  "read_first": "Applicants must have a B-Degree/B Tech/Advanced Diploma in Built Environment/Commerce/ Human Sciences at NQF7 with 360 credits. They need 7 years of project management experience.",
+ "problems": [],
+ "post": {
+  "intro": "Eskom is hiring for a Middle Manager: Project Portfolio Delivery role in Sunninghill, Gauteng. The job involves managing project support strategies and resources for network expansion portfolios.",
+  "read_first": "Applicants must have a B-Degree/B Tech/Advanced Diploma in Built Environment/Commerce/Human Sciences at NQF7 with 360 credits. They need 7 years of project management experience.",
   "duties": [
-   "Lead the development of project management procedures."
+   "Lead project management procedures development.",
+   "Manage portfolio accounting and costing.",
+   "Monitor project execution.",
+   "Control portfolio planning and scheduling.",
+   "Manage project contracting.",
+   "Act as a project management Centre of excellence.",
+   "Provide mentoring and coaching.",
+   "Ensure portfolio governance and risk management.",
+   "Communicate with stakeholders.",
+   "Develop organizational talent."
   ],
-  "Manage portfolio accounting, costing and cost control systems.": "Monitor, assess and improve the network expansion portfolio execution of projects.",
-  "Manage portfolio planning and schedule control processes.": "Establish and manage the project contracting environment.",
-  "Act as a project management Centre of excellence.": "Manage programmed and project management mentoring and coaching",
   "requirements": [
-   "Qualification(s): B-Degree/B Tech/Advanced Diploma in Built Environment/Commerce/ Human Sciences at NQF7 with 360 credits."
+   "Qualification: B-Degree/B Tech/Advanced Diploma in Built Environment/Commerce/Human Sciences at NQF7 with 360 credits.",
+   "Minimum Experience: 7 Years of Experience Project management"
   ],
-  "Related Minimum Experience: 7 Years of Experience Project management.": "Knowledge: Project Management Body of Knowledge (PMBOK) and other project management systems and tools.",
-  "Knowledge: Construction management and regulations.": "Knowledge: Earned value management (EVM).",
-  "Knowledge: Contracts management.": "Knowledge: Quantity surveying.",
-  "Knowledge: Financial management.": "Knowledge: General management.",
-  "Knowledge: Portfolio strategic alignment.": "Knowledge: Portfolio governance management.",
-  "Knowledge: Portfolio performance management.": "Knowledge: Portfolio communications management.",
-  "Knowledge: Portfolio risk management.": "Knowledge: Portfolio stakeholder management.",
-  "Skill: Analytical.": "Skill: Problem-solving.",
-  "Skill: Judgment and decision making.": "Skill: Influencing and persuading.",
-  "Skill: Client focus.": "Skill: Organizational communication.",
-  "Skill: Delegation of authority and responsibility.": "Skill: Developing organizational talent.",
-  "Skill: Negotiation, persuasiveness.": "Skill: Planning and organizing.",
-  "Skill: Strategic functional leadership.": "",
   "documents": [],
-  "about_employer": "Eskom is looking for a Middle Manager to work in the Project Portfolio Delivery (Execution) Business Unit under the Eskom Renewables Technology & Development department.",
+  "about_employer": "Eskom is looking for a Middle Manager to support network expansion and refurbishment needs for the Department of Energy, Integrated Demand Management, and key customers.",
   "mistakes": [
-   "Mentioning the number 83. Do not include any numbers not in the advert."
-  ],
-  "Referencing a CV. The advert does not mention sending a CV.": "Mentioning Z83. The advert does not ask for a Z83 form."
- }
+   "Not including the required qualification details. Make sure to state your qualification exactly as written. Not mentioning the years of experience. Include your 7 years of project management experience in your application."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

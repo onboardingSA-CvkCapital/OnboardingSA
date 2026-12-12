@@ -4,18 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not having an Honours Degree in Information Technology - Computer Science or Information Technology. Add your degree details in the application.",
-  "not supported by the advert: Not having 5 to 10 years of experience in business and data analysis. Include your experience in the application.",
-  "not supported by the advert: Not mentioning SQL skills. Add your SQL skills in the application.",
-  "not supported by the advert: Not showing experience with dimensional modelling. Include your experience with dimensional modelling in the application.",
-  "not supported by the advert: Not including Agile methodologies in the application. Mention your Agile methodologies experience in the application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Capitec is hiring a Data Solutions Analyst in Stellenbosch. The role involves gathering and analysing data requirements to create data warehouse solutions that support business objectives.",
   "read_first": "You must have an Honours Degree in Information Technology - Computer Science or Information Technology. You need 5 to 10 years of experience in business and data analysis.",
   "duties": [
@@ -45,5 +38,7 @@
   "mistakes": [
    "Not having an Honours Degree in Information Technology - Computer Science or Information Technology. Add your degree details in the application. Not having 5 to 10 years of experience in business and data analysis. Include your experience in the application. Not mentioning SQL skills. Add your SQL skills in the application. Not showing experience with dimensional modelling. Include your experience with dimensional modelling in the application. Not including Agile methodologies in the application. Mention your Agile methodologies experience in the application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

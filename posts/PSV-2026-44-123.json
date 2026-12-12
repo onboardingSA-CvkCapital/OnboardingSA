@@ -3,53 +3,51 @@
  "hash": "18c8b275747b44dc",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Always use the new Z83 form as specified.",
-  "not supported by the advert: Sending a CV without a detailed CV. Attach a detailed CV as specified."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Land Reform and Rural Development is hiring a Registry Clerk in Kimberley, Northern Cape. The role involves handling registry services, mail, and client interactions.",
-  "read_first": "Applicants must have a Grade 12 Certificate. No experience is required. Use the new Z83 form and attach a detailed CV.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Land Reform and Rural Development is looking for a Registry Clerk to work in Kimberley. The role involves handling registry services and managing documents.",
+  "read_first": "Applicants must have a Grade 12 Certificate. No experience is required. You must be able to work with computers and understand registry duties.",
   "duties": [
-   "Provide registry counter services",
+   "Provide services at the registry counter",
    "Attend to clients",
-   "Handle telephonic and other enquiries",
+   "Handle phone and other enquiries",
    "Receive and register hand delivered mail/files",
-   "Handle incoming and outgoing correspondence",
+   "Manage incoming and outgoing correspondence",
    "Receive all mails",
-   "Sort, register and dispatch mail",
+   "Sort, register and send out mail",
    "Distribute notices on registry issues",
-   "Receive and capture invoices",
-   "Render an effective filling and record management service"
+   "Receive and record invoices",
+   "Manage filing and record systems"
   ],
   "requirements": [
    "A Grade 12 Certificate",
    "No experience required",
-   "Knowledge of registry duties, practices as well as the ability to capture data, and operate computer",
-   "Working knowledge and understanding of the legislative framework governing the Public Service",
-   "Knowledge of storage and retrieval procedures in terms of the working environment",
-   "Understanding of the work in registry",
-   "Planning and organisation",
+   "Knowledge of registry duties, practices, data capture and computer use",
+   "Working knowledge of legislative framework for public service",
+   "Knowledge of storage and retrieval procedures",
+   "Understanding of registry work",
+   "Planning and organisation skills",
    "Computer literacy",
-   "Good Verbal and written communication skills",
+   "Good verbal and written communication skills",
    "Interpersonal relations",
    "Flexibility",
    "Teamwork"
   ],
   "documents": [
-   "new Z83 form",
-   "detailed CV"
+   "Z83 form",
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Land Reform and Rural Development is based in Northern Cape Deeds Registry (Kimberley).",
+  "about_employer": "The Department of Land Reform and Rural Development is responsible for land reform and rural development in South Africa.",
   "mistakes": [
-   "Not using the new Z83 form. Always use the new Z83 form as specified.",
-   "Sending a CV without a detailed CV. Attach a detailed CV as specified."
+   "Not using the new Z83 form. Use the new Z83 form as specified.",
+   "Not attaching a detailed CV. Include a detailed CV with your application.",
+   "Sending documents not specified in the advertisement. Only include documents mentioned in the advert."
   ]
  },
- "draft": null
+ "draft": null,
+ "rules": 2
 }

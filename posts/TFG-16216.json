@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the Employment Equity Act designation. Add your designation to your application. Not mentioning the required experience in denim categories. Include denim experience in your resume."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "TFG is hiring a Senior Buyer: Denim Foschini in the Western Cape. The role involves championing sustainable denim initiatives and monitoring global denim trends.",
   "read_first": "Applicants must have a degree, diploma, or postgraduate qualification in a relevant field. They need at least 7-10 years of retail buying experience, including 3-5 years in a senior role. Experience in denim categories is required.",
   "duties": [
@@ -42,5 +39,7 @@
   "mistakes": [
    "Not including the Employment Equity Act designation. Add your designation to your application. Not mentioning the required experience in denim categories. Include denim experience in your resume."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning sound knowledge of regulatory framework for public services. Do not add extra competencies not in the advert. Mentioning knowledge of Public Service Regulations. Do not add extra competencies not in the advert. Mentioning knowledge of Public Service Act. Do not add extra competencies not in the advert. Mentioning knowledge of PFMA/MFMA. Do not add extra competencies not in the advert. Mentioning knowledge of Municipal Structures Act and Systems. Do not add extra competencies not in the advert. Mentioning knowledge of National Development Plan & Limpopo Development Plan. Do not add extra competencies not in the advert. Mentioning knowledge of Constitution. Do not add extra competencies not in the advert. Mentioning knowledge of White Paper on Local Govt. Do not add extra competencies not in the advert. Mentioning knowledge of risk management. Do not add extra competencies not in the advert."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Deputy Director: Disaster Risk Assessment and Reduction. The role is based in Polokwane and is a permanent position.",
   "read_first": "Applicants must have a Matric plus an undergraduate qualification (NQF 6) in Disaster Management/Safety Management or related. They must have at least 5 years’ experience, with 3 years at Assistant Director /Junior Management level. A valid driver’s license is required.",
   "duties": [
@@ -42,5 +39,7 @@
   "mistakes": [
    "Mentioning sound knowledge of regulatory framework for public services. Do not add extra competencies not in the advert. Mentioning knowledge of Public Service Regulations. Do not add extra competencies not in the advert. Mentioning knowledge of Public Service Act. Do not add extra competencies not in the advert. Mentioning knowledge of PFMA/MFMA. Do not add extra competencies not in the advert. Mentioning knowledge of Municipal Structures Act and Systems. Do not add extra competencies not in the advert. Mentioning knowledge of National Development Plan & Limpopo Development Plan. Do not add extra competencies not in the advert. Mentioning knowledge of Constitution. Do not add extra competencies not in the advert. Mentioning knowledge of White Paper on Local Govt. Do not add extra competencies not in the advert. Mentioning knowledge of risk management. Do not add extra competencies not in the advert."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

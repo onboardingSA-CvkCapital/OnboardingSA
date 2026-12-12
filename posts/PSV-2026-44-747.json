@@ -2,11 +2,50 @@
  "id": "PSV-2026-44-747",
  "hash": "474161745a76bcf8",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administrative Officer: Records Management in Sekhukhune district. The job involves managing records and supporting administrative tasks.",
+  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 06 in Records Management or related field. They must have at least 03 years’ experience in Records and Information Management.",
+  "duties": [
+   "Administer Human Resource records.",
+   "Develop file plans.",
+   "Manage record security.",
+   "Verify record classification.",
+   "Manage document filling.",
+   "Administer General records.",
+   "Ensure record security.",
+   "Update document filling.",
+   "Administer postal and messaging services.",
+   "Implement postal strategies."
+  ],
+  "requirements": [
+   "Grade 12/Matric.",
+   "Qualification at NQF level 06 in Records Management/Information Management/Science/Studies/Archival Studies as recognised by SAQA.",
+   "At least 03 years’ experience in Records and Information Management environment.",
+   "Valid driver’s license, with the exception of applicants with disabilities.",
+   "Knowledge of Public Service Acts, regulations and frameworks.",
+   "Knowledge of policy analysis, development and interpretation.",
+   "Problem solving and analysis.",
+   "Decision making.",
+   "Team leadership.",
+   "Creativity.",
+   "Financial management.",
+   "Customer focus and responsiveness."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is based in Sekhukhune district.",
+  "mistakes": [
+   "Not quoting the reference number S.4/3/8/85. Quote the reference number when applying. Not using the new Z83 form. Use the new Z83 form as instructed."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

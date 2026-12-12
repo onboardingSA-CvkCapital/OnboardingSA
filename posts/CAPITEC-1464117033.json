@@ -9,31 +9,33 @@
  "model_error": false,
  "problems": [
   "the number 83 is not in the advert",
+  "Z83 is not in the advert",
   "SANC is not in the advert",
-  "CV is not in the advert",
-  "Z83 is not in the advert"
+  "CV is not in the advert"
  ],
  "post": null,
  "draft": {
   "intro": "Capitec is hiring a Data Analyst II in Sandton. The role involves analysing data to support business decisions and improve client strategies.",
-  "read_first": "You must have a Bachelor's Degree in Analytical/Data/Technical or Other. You need at least 5 years' experience in data analysis, with a significant portion in financial services or banking.",
+  "read_first": "You need a Bachelor's Degree in Analytical/Data/Technical or Other. You must have at least 5 years' experience in data analysis, with a significant portion in financial services or banking.",
   "duties": [
-   "Analyse sales, product and client data to identify trends and areas for improvement",
-   "Turn complex datasets into clear commercial insights and practical recommendations",
-   "Analyse client journeys to identify where clients drop off and factors influencing conversion",
-   "Provide insights to support product strategy development and client value propositions",
-   "Analyse who the company is selling to and identify opportunities to improve targeting",
-   "Support analysis across sales performance, risk, pricing, interest rates and fees"
+   "Analyse sales, product and client data to identify trends and opportunities",
+   "Turn complex datasets into clear insights that support business decisions",
+   "Analyse client journeys to find where clients drop off and what influences conversion",
+   "Provide insights to shape product strategies and client value propositions",
+   "Identify who the company is selling to and improve client targeting",
+   "Support analysis across sales performance, risk and pricing",
+   "Work with data across multiple products and datasets",
+   "Deliver analysis that influences business decisions and outcomes"
   ],
   "requirements": [
-   "Strong SQL and Python capability, with experience analysing large and complex datasets",
+   "Strong SQL and Python capability, with experience analysing large datasets",
    "Strong analytical and problem-solving skills",
-   "Ability to move beyond reporting and translate data into commercially relevant insights",
-   "Strong data storytelling, presentation and stakeholder communication skills",
+   "Ability to translate data into commercially relevant insights",
+   "Strong data storytelling and stakeholder communication skills",
    "Understanding of how data can inform product, sales and client strategy",
-   "Ability to work across multiple products and datasets rather than analysing one product in isolation",
-   "Experience delivering insights that influence business decisions and measurable outcomes",
-   "Technical skills: SQL and Python are the minimum technical requirements for this role",
+   "Ability to work across multiple products and datasets",
+   "Experience delivering insights that influence business decisions and outcomes",
+   "Technical skills: SQL and Python are the minimum requirements",
    "Advanced SQL - complex query writing and large dataset management",
    "Python - data manipulation and visualisation (pandas, numpy, matplotlib or similar)",
    "Advanced visualisations and dashboards - Power BI, Tableau or similar",
@@ -42,9 +44,10 @@
   "documents": [],
   "about_employer": "Capitec is a financial services company based in Sandton, Gauteng.",
   "mistakes": [
-   "Mentioning SANC registration number. The advert does not ask for it.",
-   "Including CV in the documents list. The advert does not mention sending a CV.",
-   "Mentioning Z83 form. The advert does not ask for it."
+   "Mentioning SANC registration number. The advert does not ask for this.",
+   "Including Z83 form. The advert does not mention this document.",
+   "Referencing a CV. The advert does not mention sending a CV."
   ]
- }
+ },
+ "rules": 2
 }

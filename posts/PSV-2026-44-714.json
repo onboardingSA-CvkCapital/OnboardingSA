@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is looking for a Deputy Director: Property and Facilities Management. The post is based in Waterberg District and is permanent.",
   "read_first": "Applicants must have a Grade 12/Matric certificate and a qualification at NQF Level 6 in Real Estate/BSc Property Studies /Property Valuation. They must have 5 years’ experience in property management with at least 3 years at Junior management /ASD level. A valid driver’s license is required, except for applicants with disabilities.",
   "duties": [
@@ -50,5 +47,7 @@
    "Not attaching a detailed CV. Attach a detailed CV.",
    "Not quoting the reference number S.4/3/3/156. Quote the reference number S.4/3/3/156."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

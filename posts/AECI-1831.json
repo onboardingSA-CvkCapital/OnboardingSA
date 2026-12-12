@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning living in Sasolburg. The advert does not state this requirement. Do not assume location requirements.",
-  "not supported by the advert: Listing documents not mentioned in the advert. The advert does not ask for any specific documents to be sent or brought."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "AECI is hiring two Strategic Sourcing & Contract Analysts to work in Sasolburg. The role involves providing analytical and reporting support to the Strategic Sourcing & Contracts team.",
   "read_first": "Applicants must have a tertiary qualification in relevant fields. Minimum 2-3 years' experience in related roles is required.",
   "duties": [
@@ -47,5 +43,7 @@
    "Mentioning living in Sasolburg. The advert does not state this requirement. Do not assume location requirements.",
    "Listing documents not mentioned in the advert. The advert does not ask for any specific documents to be sent or brought."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

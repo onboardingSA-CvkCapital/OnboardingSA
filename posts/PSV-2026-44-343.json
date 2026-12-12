@@ -3,40 +3,39 @@
  "hash": "54ac716d94d7d370",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Use the new Z83 form",
-  "not supported by the advert: Attach a detailed CV"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Internal Auditor. The post is based in Glen Internal Audit, Free State. The role involves auditing and checking how money and goods are managed.",
-  "read_first": "Applicants must have a NQF7 qualification in auditing. No experience is required. You must use the new Z83 form and attach a detailed CV.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Internal Auditor intern. The post is based in Glen Internal Audit, Free State. The role involves auditing and checking how state money and goods are used.",
+  "read_first": "Applicants must have a NQF7 qualification in auditing. No experience is required. You must apply via the e-Recruitment System. Use the new Z83 form and attach a detailed CV.",
   "duties": [
    "Conduct audit assignments.",
    "Undertake auditing according to the audit methodology and IIA standards.",
    "Collect, analyse, interpret and document information.",
-   "Determine whether funds are collected and spent correctly.",
-   "Check if state money and goods are used efficiently.",
-   "Identify irregularities and deviations.",
+   "Determine whether funds are regularly and correctly accounted for.",
+   "Check if state money and goods are used advantageously and efficiently.",
+   "Look for irregularities, deviations and shortcomings.",
    "Examine supporting vouchers and legal directives.",
-   "Compare book entries with physical stock.",
-   "Assist in preparing draft reports.",
-   "Write audit queries and submissions."
+   "Examine and compare book entries, accounts, statements, vouchers and other records.",
+   "Visit offices to compare physical stock with records.",
+   "Assist in preparing draft reports."
   ],
   "requirements": [
-   "NQF7 qualification in auditing. No experience required. Use the new Z83 form. Attach a detailed CV."
+   "NQF7 qualification in auditing. No experience required."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is based in Glen Internal Audit.",
+  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV."
+   "Not using the new Z83 form. Use the new Z83 form.",
+   "Not attaching a detailed CV. Attach a detailed CV."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

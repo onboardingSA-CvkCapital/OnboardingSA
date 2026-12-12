@@ -3,23 +3,19 @@
  "hash": "564bb2ef5228fef5",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "CV is not in the advert",
-  "SANC is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "AECI is hiring a Material Handler in Sasolburg, Free State. The role involves loading and off-loading of products.",
-  "read_first": "Applicants must have a Grade 12 qualification. They must have experience with forklift operation and handling of chemicals.",
+ "problems": [],
+ "post": {
+  "intro": "AECI is hiring a Material Handler in Sasolburg, Free State. The role involves loading and off-loading products safely.",
+  "read_first": "You must have a Grade 12 qualification. You need to be able to operate a forklift. You must be able to handle dangerous goods.",
   "duties": [
    "Accept deliveries by signing PODs and checking quality and quantities.",
-   "Ensure safe loading and offloading of trucks.",
+   "Ensure loading and offloading of trucks is done safely.",
    "Move production stock between storage areas daily.",
-   "Keep warehouse areas clean and organised.",
+   "Keep the warehouse clean and organized.",
    "Handle dangerous goods safely.",
    "Do physical stock counts.",
    "Follow SHE standards."
@@ -36,9 +32,11 @@
    "Team Player."
   ],
   "documents": [],
-  "about_employer": "AECI is hiring for a Material Handler position in Sasolburg.",
+  "about_employer": "AECI is a company that operates in Sasolburg, Free State.",
   "mistakes": [
-   "Not including the SANC registration number. Add your number at the top of your CV. Sending a CV without the SANC registration number. Add your number at the top of your CV."
+   "Not including the Grade 12 qualification. Make sure to state your Grade 12 qualification clearly. Not mentioning forklift operation. Include your forklift operation experience in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

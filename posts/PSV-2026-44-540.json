@@ -2,11 +2,47 @@
  "id": "PSV-2026-44-540",
  "hash": "f89edad46c9e76ca",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Education (Limpopo) is looking for a Labour Relation Officer. The post is based in Capricorn South, Mogalakwena, Capricorn North and Sekhukhune South. The role involves managing labour relations and handling grievances and disputes.",
+  "read_first": "You must have a Matric/Grade 12 plus NQF level 6 qualification in Labour Relations/Labour Law or Human Resource Management. You need at least 2 years of experience in a labour relation environment.",
+  "duties": [
+   "Promote sound labour relations in the district.",
+   "Investigate and administer grievances.",
+   "Handle misconduct cases.",
+   "Serve disciplinary notices.",
+   "Represent the department in conciliation and arbitration.",
+   "Ensure compliance with relevant legislation.",
+   "Keep records of all grievances and disputes.",
+   "Compile reports on grievances and disputes.",
+   "Promote labour peace within the department.",
+   "Prepare monthly reports and analyse trends."
+  ],
+  "requirements": [
+   "Matric/Grade 12 plus NQF level 6 Qualification as recognised by South African Authority (SAQA) in Labour Relations/Labour Law or Human Resource Management or any related qualification.",
+   "At least 02-years experience in Labour Relation environment.",
+   "Knowledge of Public Service Act, Public Service Regulation and Labour Relations Acts.",
+   "Understanding of BCEA, PFMA.",
+   "Understanding of Continuing Education and Training (CET).",
+   "Computer literacy: Ms word, PowerPoint, Excel and Outlook.",
+   "Ability to compile report.",
+   "Strong communication skills (written and verbal), good interpersonal skills, problem solving skills, planning and organizational skills.",
+   "Good record keeping"
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Education (Limpopo) is responsible for education in the province. The post is based in multiple locations across Limpopo.",
+  "mistakes": [
+   "Mentioning a driver’s licence. The advert says a valid driver’s licence is required except for people with disabilities. Sending a CV without the reference number. Include the reference number in your application. Not using the Z83 form. The advert requires the new Z83 form to be attached."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -2,11 +2,47 @@
  "id": "PSV-2026-44-580",
  "hash": "32ef336a9f122581",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is looking for a Clinical Manager: Medical: Grade 1 (Shifts) at Witpoort Hospital. The role involves managing medical and health care services and ensuring quality care.",
+  "read_first": "Applicants must be South African citizens or permanent residents. They need a qualification for registration with the Health Professions Council of South Africa (HPCSA) as a Medical Practitioner. They must have at least 3 years experience as an Independent Medical Practitioner.",
+  "duties": [
+   "Lead and manage medical and health care services.",
+   "Ensure clinical governance and protocols are followed.",
+   "Coordinate clinical responsibilities of medical staff.",
+   "Provide in-service training and supervision.",
+   "Participate in quality improvement programs.",
+   "Allocate and manage resources.",
+   "Monitor performance indicators and plan improvements."
+  ],
+  "requirements": [
+   "Qualification allowing registration with Health Professions Council of South Africa (HPCSA) as Medical Practitioner.",
+   "Current registration with Health Professions Council of South Africa (HPCSA) as Medical Practitioner.",
+   "At least 3 years experience as Independent Medical Practitioner.",
+   "Experience as head of clinical services is an added advantage.",
+   "South African citizen or permanent resident.",
+   "Willingness to do after-hours work and shift work.",
+   "Computer literacy in MS Outlook, Word, Excel and PowerPoint.",
+   "Literacy in virtual meeting platforms.",
+   "Valid driver's license except for people with disabilities.",
+   "Knowledge of Health and Public Services Legislation, Regulations and Policies.",
+   "Sound clinical knowledge.",
+   "Sound Medical Ethics with emphasis on budget control."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (Limpopo) is hiring for a permanent position at Witpoort Hospital.",
+  "mistakes": [
+   "Not using the Z83 form. Use the new Z83 form as instructed. Not attaching a detailed CV. Include a detailed CV with your application."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

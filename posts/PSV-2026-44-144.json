@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Using the wrong reference number. Use Recruit 2026/451 or Recruit 2026/452. Sending an incomplete application. Include the Z83 form and detailed CV."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The National Prosecuting Authority is hiring a Senior Public Prosecutor. The post is based in CPP Welkom (Bethlehem) and CPP Mmabatho (Vryburg) in the Free State. The role involves managing and training prosecutors and representing the State in court.",
   "read_first": "Applicants must have an LLB. They must have at least 8 years of legal experience after qualification. A valid driver's license is required. Applications must be sent to one of the two email addresses provided.",
   "duties": [
@@ -47,5 +44,7 @@
   "mistakes": [
    "Using the wrong reference number. Use Recruit 2026/451 or Recruit 2026/452. Sending an incomplete application. Include the Z83 form and detailed CV."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

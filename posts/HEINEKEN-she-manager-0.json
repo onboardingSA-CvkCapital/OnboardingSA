@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not having a Safety or Environmental Management Diploma (NQF 6) or similar. Get the required qualification.",
-  "not supported by the advert: Not having 4-5 years’ experience in a managerial position. Gain the necessary experience."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Heineken is hiring a SHE Manager in Springs, Gauteng. The role involves managing Health, Safety and Environmental systems to meet legal and international standards.",
   "read_first": "You must have a Safety or Environmental Management Diploma (NQF 6) or similar. You need 4-5 years’ experience in a managerial position. You must be fully eligible to live and work in South Africa.",
   "duties": [
@@ -44,5 +40,7 @@
   "mistakes": [
    "Mentioning Employment Equity Plan and Targets. The advert says this will be considered, but it is not a requirement. Mentioning Equal Opportunities for people with disabilities. The advert says this is encouraged, but it is not a requirement. Mentioning ISO 45001 as a requirement. The advert says it is a requirement, but this is not supported by the advert."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

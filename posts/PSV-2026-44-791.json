@@ -2,11 +2,50 @@
  "id": "PSV-2026-44-791",
  "hash": "8dd5c12bef6cf2d8",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Sport Promotion Officer: Sport Development in Mopani District. The job involves promoting and supporting sport development in the area.",
+  "read_first": "Applicants must have a Grade 12 certificate or equivalent. They must have at least 2 years’ experience in a sport environment. A valid driver’s license is required unless the applicant has a disability.",
+  "duties": [
+   "Promote sport development in the district.",
+   "Coordinate sport programmes and events.",
+   "Support community-based sport structures.",
+   "Facilitate club registration and compliance.",
+   "Create opportunities for sporting talent.",
+   "Build partnerships with stakeholders.",
+   "Collect and analyse sport data.",
+   "Prepare reports on programme outcomes.",
+   "Manage sport facilities and equipment.",
+   "Assist with funded projects and financial reporting."
+  ],
+  "requirements": [
+   "Grade 12 certificate or equivalent qualification.",
+   "Undergraduate qualification in Sport Management or related field at NQF level 06/07.",
+   "At least 2 years’ experience in sport environment.",
+   "Valid driver’s license (except for persons with disabilities).",
+   "Facilitation and presentation skills.",
+   "Excellent verbal communication.",
+   "Reading and writing skills.",
+   "Project planning and report writing.",
+   "Problem solving skills.",
+   "Good interpersonal relationships.",
+   "Ability to work under pressure.",
+   "Excellent computer skills."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is an equal opportunity employer with employment equity targets.",
+  "mistakes": [
+   "Not quoting the reference number DSAC 2026/20. Always include the reference number in your application. Not using the new Z83 form. Use the new Z83 form as specified."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

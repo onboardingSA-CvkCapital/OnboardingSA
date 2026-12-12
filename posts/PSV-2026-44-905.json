@@ -2,18 +2,41 @@
  "id": "PSV-2026-44-905",
  "hash": "c5b7e05c73fb831d",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a General Worker in Bushbuckridge South. The job involves general support tasks like cleaning, maintenance, and moving equipment.",
-  "read_first": "Applicants must have Grade 10 or ABET Level 4. Relevant work experience is an advantage. A driver's license is required. You must live in Mpumalanga.",
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: A driver's licence is required."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a General Worker in Bushbuckridge South. The role involves providing general support services and performing maintenance tasks.",
+  "read_first": "Applicants must have Grade 10/ABET Level 4 or equivalent. Relevant work experience is an added advantage. A driver's licence is required. Applications must be submitted online.",
   "duties": [
-   "Clean and maintain buildings and areas. Assist with gardening and basic maintenance. Load and unload goods. Move furniture and equipment. Collect and distribute departmental items. Receive, pack and store supplies. Prepare venues for meetings. Maintain tools and equipment. Handle departmental property properly. Follow health and safety rules. Report faults and hazards. Perform other duties as assigned."
+   "Clean and maintain buildings and surrounding areas.",
+   "Assist with gardening and basic maintenance.",
+   "Load and offload goods.",
+   "Move furniture and equipment.",
+   "Collect and distribute departmental items.",
+   "Assist with receiving, packing and storing supplies.",
+   "Prepare venues for meetings and events.",
+   "Maintain tools and equipment.",
+   "Handle departmental property properly.",
+   "Follow occupational health and safety requirements."
   ],
   "requirements": [
-   "Grade 10 or ABET Level 4. Relevant work experience in support, cleaning, maintenance, gardening or manual labour. Basic knowledge of general support services. Cleaning skills. Maintenance and safe use of tools and equipment. Good communication, teamwork, planning, organisation and time management skills. Ability to follow instructions, work independently and under pressure. Perform physically demanding tasks. Adapt to various duties. Knowledge of occupational health and safety. Problem-solving skills and attention to detail. Honest, reliable, punctual, accountable and willing to learn."
+   "Grade 10/ABET Level 4 or equivalent.",
+   "Relevant work experience in general support, cleaning, maintenance, gardening or manual labour will be an added advantage.",
+   "Basic knowledge of general support services.",
+   "Cleaning.",
+   "Maintenance and the safe use of tools and equipment.",
+   "Good communication, interpersonal, teamwork, planning, organising and time management skills.",
+   "Ability to follow instructions, work independently and under pressure, perform physically demanding tasks and adapt to various duties.",
+   "Knowledge of occupational health and safety requirements, with good problem-solving skills and attention to detail.",
+   "Must demonstrate honesty, reliability, punctuality, accountability and a willingness to learn.",
+   "Driver's licence."
   ],
   "documents": [
    "recent comprehensive CV",
@@ -24,11 +47,10 @@
    "identity document",
    "driver's license"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring for a permanent position in Ehlanzeni North District Engineering Services.",
+  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a General Worker in Ehlanzeni North District Engineering Services, based in Bushbuckridge South.",
   "mistakes": [
-   "Not including the reference number. Quote DARDLEA/EHN/2026/12/111 when applying.",
-   "Not attaching a detailed CV. Include a detailed CV with your application.",
-   "Not providing contactable references. Include telephone numbers and email addresses for references."
+   "Not including the reference number DARDLEA/EHN/2026/12/111 in the application. Quote the reference number when applying. Submitting an incomplete CV without contactable references. Include telephone numbers and email addresses in your CV. Failing to have foreign qualifications evaluated by SAQA. Ensure foreign qualifications are evaluated by SAQA before applying."
   ]
- }
+ },
+ "rules": 2
 }

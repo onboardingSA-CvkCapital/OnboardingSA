@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning the need to act independently without constant supervision. Add 'Must be able to act independently without constant supervision and manage court and case flow independently' to the requirements.",
-  "not supported by the advert: Mentioning the need for a valid driver's license. Add 'A valid driver's license' to the requirements."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The National Prosecuting Authority is hiring a Head Control Prosecutor 3. This is a permanent post based in several locations across the Western Cape.",
   "read_first": "Applicants must have an LLB. They must have at least 6 years’ post qualification legal experience. A valid driver's license is required.",
   "duties": [
@@ -47,5 +43,7 @@
   "mistakes": [
    "Mentioning the need to act independently without constant supervision. Add 'Must be able to act independently without constant supervision and manage court and case flow independently' to the requirements. Mentioning the need for a valid driver's license. Add 'A valid driver's license' to the requirements."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

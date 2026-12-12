@@ -2,35 +2,32 @@
  "id": "PSV-2026-44-717",
  "hash": "2d9b179978779da9",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid driver’s license, with the exception of applicants with disabilities."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Mechanical Engineer [grade A-C]. The role involves designing and maintaining mechanical engineering projects in Health Infrastructure Delivery, based in Polokwane.",
-  "read_first": "Applicants must have a qualification at NQF level 07 in Mechanical Engineering. They must have 03-05 years of experience. A valid driver’s license is required, except for applicants with disabilities. They must quote reference number S.4/3/13/3 when applying.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Mechanical Engineer [grade A-C]. The post is based in Polokwane and involves designing and managing mechanical engineering projects.",
+  "read_first": "Applicants must have a qualification at NQF level 07 in Mechanical Engineering. They must have 03-05 years of experience. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
    "Design systems to solve mechanical engineering challenges.",
-   "Plan, design, operate and maintain projects.",
+   "Plan and manage mechanical engineering projects.",
    "Develop cost-effective solutions.",
    "Evaluate technical manuals and procedures.",
    "Develop tender specifications.",
-   "Approve mechanical works.",
+   "Approve mechanical engineering works.",
    "Train and supervise technicians.",
    "Manage resources and budgets.",
-   "Monitor and control expenditure.",
-   "Report on service delivery."
+   "Monitor and report on expenditure.",
+   "Conduct research and development."
   ],
   "requirements": [
    "Grade 12/Matric certificate.",
-   "Qualification at NQF level 07 in Mechanical Engineering. 03-05 years post experience.",
+   "Qualification at NQF level 07 in Mechanical Engineering as recognised by SAQA. 03-05 years post experience in mechanical engineering.",
    "Valid registration with ECSA as a Professional Engineer.",
-   "Valid driver’s license, except for applicants with disabilities.",
+   "Valid driver’s license, with the exception of applicants with disabilities.",
    "Programme and project management.",
    "Engineering design and analysis knowledge.",
    "Research and development.",
@@ -44,11 +41,11 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is based in Polokwane and is responsible for Health Infrastructure Delivery.",
+  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is based in Polokwane and is responsible for health infrastructure delivery.",
   "mistakes": [
-   "Not quoting reference number S.4/3/13/3. Quote the reference number when applying.",
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-   "Not mentioning the driver’s license requirement. A valid driver’s license is required, except for applicants with disabilities."
+   "Not quoting the reference number S.4/3/13/3. Always include the reference number in your application. Not using the new Z83 form. Use the new Z83 form as specified."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

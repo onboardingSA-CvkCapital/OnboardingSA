@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number S.4/3/9/69. Quote the reference number when applying.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-  "not supported by the advert: Not including the NQF level 6 qualification. Include your qualification at NQF level 6 in Financial Accounting/Management/Administration/Logistics/Assets Management."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Provisioning Administrative Officer in Financial Management. The post is based in Vhembe district Thohoyandou Stores and is permanent.",
   "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 in Financial Accounting/Management/Administration/Logistics/Assets Management. They must have 03 years’ experience in Logistics/Assets Management. A valid driver’s license is required, except for applicants with disabilities.",
   "duties": [
@@ -50,5 +45,7 @@
   "mistakes": [
    "Not quoting the reference number S.4/3/9/69. Quote the reference number when applying. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV. Not including the NQF level 6 qualification. Include your qualification at NQF level 6 in Financial Accounting/Management/Administration/Logistics/Assets Management."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

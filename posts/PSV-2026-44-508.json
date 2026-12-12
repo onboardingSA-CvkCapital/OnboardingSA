@@ -2,46 +2,45 @@
  "id": "PSV-2026-44-508",
  "hash": "2707dd4a80763584",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Including 'Core And Process' in requirements. Remove this from your application.",
-  "not supported by the advert: Mentioning 'Sound and in-depth knowledge of relevant prescripts' in requirements. Remove this from your application.",
-  "not supported by the advert: Mentioning 'Application of the legislative framework governing the public service e.g.' in requirements. Remove this from your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Disaster Practitioner: Response & Recovery in Polokwane. The role involves coordinating disaster response and recovery efforts.",
-  "read_first": "Applicants must have a Matric plus an undergraduate qualification (NQF 6) in Disaster Management or related field. At least 2 years relevant experience is required. A valid South African driver’s license is needed, except for persons with disability.",
+  "read_first": "Applicants must have a Matric and an undergraduate qualification (NQF 6) in Disaster Management or related field. They must have at least 2 years of relevant experience. A valid South African driver’s license is required, except for persons with disabilities.",
   "duties": [
-   "Coordinate the implementation of a uniform approach to the dissemination of early warning."
+   "Coordinate the implementation of early warning dissemination.",
+   "Conduct rapid impact assessments to determine damage.",
+   "Coordinate projects task teams for damaged infrastructure.",
+   "Coordinate the acquiring and provision of relief measures.",
+   "Coordinate rehabilitation and reconstruction strategies."
   ],
-  "Conduct rapid impact assessment to determine the extent of damage for the purpose of classification and declaration of a state of disaster.', ": "Coordinate the establishment of projects task teams to deal with a specific project/s for the implementation of the damaged infrastructure following the release of disaster relief grant funding.",
-  "Coordinate the acquiring and provision of relief measures to disaster victims.', ": "Coordinate all rehabilitation and reconstruction strategies following a disaster in a developmental manner.",
   "requirements": [
-   "Matric plus an undergraduate qualification (NQF 6) in Disaster Management or related as recognized by SAQA."
+   "Matric plus an undergraduate qualification (NQF 6) in Disaster Management or related as recognized by SAQA.",
+   "At least 2 years relevant experience.",
+   "Valid South African driver’s license (with exception of person with disability).",
+   "Core And Process.",
+   "Sound and in-depth knowledge of relevant prescripts.",
+   "Computer literacy.",
+   "Dynamics.",
+   "Culture and language of the target community.",
+   "Negotiation skills.",
+   "Presentation skills.",
+   "People management skills.",
+   "Time management."
   ],
-  "At least 2 years relevant experience.": "Valid South African driver’s license (with exception of person with disability).",
-  "Sound and in-depth knowledge of relevant prescripts.": "Application of the legislative framework governing the public service e.g. Batho Pele principles.",
-  "Public service act.": "Disaster Management Act.",
-  "PFMA.": "MFMA.",
-  "Disaster Management Framework and other related acts.": "computer literacy.",
-  "Dynamics.": "Culture and language of the target community.",
-  "Skills & Competencies: Negotiation skills.": "Presentation skills.",
-  "People management skills.": "Financial management skills.",
-  "Communication.": "Computer skill.",
-  "Numeracy skill.": "Presentation skills.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is based in Polokwane and is responsible for disaster response and recovery.",
+  "about_employer": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is based in Polokwane and offers a permanent position.",
   "mistakes": [
-   "Including 'Core And Process' in requirements. Remove this from your application."
-  ],
-  "Mentioning 'Sound and in-depth knowledge of relevant prescripts' in requirements. Remove this from your application.": "Mentioning 'Application of the legislative framework governing the public service e.g.' in requirements. Remove this from your application."
- }
+   "Mentioning 'Application of the legislative framework governing the public service e.g. Batho Pele principles'. Remove this from your application. Mentioning 'Public service act', 'Disaster Management Act', 'PFMA', 'MFMA', 'Disaster Management Framework and other related acts'. Remove these from your application."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

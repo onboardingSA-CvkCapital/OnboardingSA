@@ -2,29 +2,29 @@
  "id": "PSV-2026-44-376",
  "hash": "764189e8b2210484",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: timed out"
+  "not supported by the advert: Applicants must have ABET level 2 literacy and numeracy. No other qualifications or experience are mentioned."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring for Farm Aid posts. These are permanent roles based in the Free State province.",
-  "read_first": "Applicants must have ABET level 2 literacy and numeracy. No experience is mentioned.",
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring for Farm Aid posts. These are permanent roles at various locations in the Free State province.",
+  "read_first": "Applicants must have ABET level 2 literacy and numeracy. No other qualifications or experience are mentioned.",
   "duties": [
    "Irrigate crops",
    "Prepare soil for planting",
-   "Apply crop protection chemicals",
-   "Grade and pack farm produce",
-   "Weigh and store farm produce",
-   "Tend to crops regularly",
-   "Prune and weed crops",
+   "Apply chemical crop protection",
+   "Grade and weigh farm produce",
+   "Pack and store farm produce",
+   "Tend to crops by pruning and weeding",
    "Care for sick livestock",
-   "Vaccinate and dose animals",
-   "Assist with calving and lambing"
+   "Dip and vaccinate livestock",
+   "Assist with calving and lambing",
+   "Count and move livestock"
   ],
   "requirements": [
    "Basic literacy and numeracy (ABET level 2)"
@@ -36,7 +36,8 @@
   "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is responsible for agricultural and rural development in the Free State province.",
   "mistakes": [
    "Not using the Z83 form. Use the new Z83 form as instructed.",
-   "Not quoting the reference number. Include FA/2026 when applying."
+   "Not attaching a detailed CV. Include a detailed CV with your application."
   ]
- }
+ },
+ "rules": 2
 }

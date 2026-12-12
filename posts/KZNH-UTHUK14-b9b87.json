@@ -3,50 +3,49 @@
  "hash": "a83c1a72f7e8552f",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring Staff Nurses. The job is based in Various Institutions within uThukela Health District. The role involves providing basic patient care and clinical nursing support.",
-  "read_first": "Applicants must have a Grade 12 or equivalent qualification. They must have a 2 years staff Nurse certificate that allows registration with South African Nursing Council. They must have a Drivers license.",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring Staff Nurses. The post is based in Various Institutions within uThukela Health District. The job involves providing basic patient care and clinical nursing support.",
+  "read_first": "Applicants must have a Grade 12 or equivalent qualification. They must have a 2-year staff Nurse certificate that allows registration with South African Nursing Council. They must have a current registration with South African Nursing Council (SANC) as a staff Nurse. They must have a Drivers license.",
   "duties": [
-   "Develop and implement basic patient care plans.",
-   "Ensure patient hygiene.",
-   "Facilitate patient nutrition.",
-   "Help with patient mobility.",
-   "Assist with elimination processes.",
-   "Provide basic clinical nursing care.",
-   "Measure and record vital signs.",
-   "Operate medical equipment.",
-   "Assist with clinical procedures.",
-   "Prepare patients for tests and surgery."
+   "Develop and implement a basic patient care plan"
   ],
+  "Ensure patient hygiene is maintained”, ": "Facilitate patient nutrition",
+  "Help patients move around”, ": "Help patients with elimination processes”, ",
+  "Provide basic clinical nursing care”, ": "Measure and record vital signs”, ",
+  "Use medical equipment properly”, ": "Help professional nurses with clinical procedures”, ",
+  "Prepare patients for tests and surgeries”, ": "Use resources efficiently”, ",
+  "Order stock and equipment wisely”, ": "Report loss or damage immediately”, ",
+  "Maintain professional conduct and self-development”, ": "Follow the code of conduct for public services and the professional body”, ",
+  "Seek learning opportunities like training and courses”, ": "Know about diseases like TB, HIV and NCDs”",
   "requirements": [
-   "Grade 12 or equivalent qualification. 2 years staff Nurse certificate that allows registration with South African Nursing Council.",
-   "Current registration with South African Nursing Council (SANC) as a staff Nurse.",
-   "Drivers license.",
-   "Nursing Act.",
-   "Health Act.",
-   "Occupational Health and Safety Act.",
-   "Patients Right Charter.",
-   "Batho Pele Principals.",
-   "Public Services Regulations.",
-   "Labour Relations Act.",
-   "Disciplinary Code and Procedure.",
-   "Grievance procedure."
+   "Grade 12 or equivalent qualification"
   ],
+  "2 years staff Nurse certificate that allows registration with South African Nursing Council”, ": "Current registration with South African Nursing Council (SANC) as a staff Nurse”, ",
+  "Drivers license”, ": "Nursing Act”, ",
+  "Health Act”, ": "Occupational Health and Safety Act”, ",
+  "Patients Right Charter”, ": "Batho Pele Principals”, ",
+  "Public Services Regulations”, ": "Labour Relations Act”, ",
+  "Disciplinary Code and Procedure”, ": "Grievance procedure”, ",
+  "Basic communication skills”, ": "Basic writing skills”, ",
+  "Ability to work as part of a team”, ": "Basic interpersonal skills”, ",
+  "Elementary facilitation skills”, ": "HAST Guidelines”",
   "documents": [
-   "Z83 form",
-   "detailed CV"
+   "Z83 form"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for permanent positions in the uThukela Health District.",
+  "detailed CV”": "",
+  "about_employer": "The Department of Health (KwaZulu-Natal) is looking for Staff Nurses to work in various health institutions in the uThukela Health District.",
   "mistakes": [
-   "Not including the SANC registration number. Add your number at the top of your CV. Not using the Z83 form. Use the new Z83 form as specified. Sending an incomplete application. Include all required documents."
-  ]
- }
+   "Mentioning Grade 12 or equivalent qualification. The advert says this is required. Add it.",
+   "Mentioning 2 years staff Nurse certificate that allows registration with South African Nursing Council. The advert says this is required. Add it.",
+   "Mentioning current registration with South African Nursing Council (SANC) as a staff Nurse. The advert says this is required. Add it."
+  ],
+  "Mentioning 2 years staff Nurse certificate that allows registration with South African Nursing Council. The advert says this is required. Add it. Mentioning current registration with South African Nursing Council (SANC) as a staff Nurse. The advert says this is required. Add it. Mentioning Drivers license. The advert says this is required. Add it. Mentioning Nursing Act. The advert says this is required. Add it. Mentioning Health Act. The advert says this is required. Add it. Mentioning Occupational Health and Safety Act. The advert says this is required. Add it. Mentioning Patients Right Charter. The advert says this is required. Add it. Mentioning Batho Pele Principals. The advert says this is required. Add it. Mentioning Public Services Regulations. The advert says this is required. Add it. Mentioning Labour Relations Act. The advert says this is required. Add it. Mentioning Disciplinary Code and Procedure. The advert says this is required. Add it. Mentioning Grievance procedure. The advert says this is required. Add it. Mentioning Basic communication skills. The advert says this is required. Add it. Mentioning Basic writing skills. The advert says this is required. Add it. Mentioning Ability to function part of a team. The advert says this is required. Add it. Mentioning Basic interpersonal skills. The advert says this is required. Add it. Mentioning Elementary facilitation skills. The advert says this is required. Add it. Mentioning HAST Guidelines. The advert says this is required. Add it.": ""
+ },
+ "draft": null,
+ "rules": 2
 }

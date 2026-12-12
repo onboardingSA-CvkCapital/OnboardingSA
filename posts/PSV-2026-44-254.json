@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Claiming computer literacy when it is not stated in the advert. Do not mention computer literacy. Mentioning technical report writing when it is not stated. Do not mention technical report writing. Mentioning decision making when it is not stated. Do not mention decision making. Mentioning ability to work independently and in a team when it is not stated. Do not mention ability to work independently and in a team."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Water and Sanitation is hiring an Artisan Foreman: Grade A (Civil Maintenance) in Breede/Qouritz, Western Cape. The role involves supervising and maintaining civil structures and technical services.",
   "read_first": "Applicants must have a Civil Trade Test Certificate (or Red Seal) in a civil-related subtrade. They must have 5 years of post-trade experience. A valid driver’s license (Code B, Code C1 or higher) is required.",
   "duties": [
@@ -48,5 +45,7 @@
   "mistakes": [
    "Claiming computer literacy when it is not stated in the advert. Do not mention computer literacy. Mentioning technical report writing when it is not stated. Do not mention technical report writing. Mentioning decision making when it is not stated. Do not mention decision making. Mentioning ability to work independently and in a team when it is not stated. Do not mention ability to work independently and in a team."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

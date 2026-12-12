@@ -2,14 +2,13 @@
  "id": "PSV-2026-44-497",
  "hash": "795528f9655ed97c",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-  "not supported by the advert: Submitting a CV without a valid driver’s license. Include a valid driver’s license unless you are a person with disability."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
@@ -38,5 +37,6 @@
    "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
   ],
   "Submitting a CV without a valid driver’s license. Include a valid driver’s license unless you are a person with disability.": ""
- }
+ },
+ "rules": 2
 }

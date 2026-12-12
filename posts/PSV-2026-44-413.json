@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number LDARD 6/12/2026. Quote the reference number on the application. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV. Not specifying the correct address for the district. Apply to the correct address for your district."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Deputy Director: Financial Management Services in Mopani District. The role involves managing financial services and ensuring effective financial management in the district.",
   "read_first": "Applicants must have a Grade 12 and an undergraduate qualification in Financial Management, Supply Chain Management or equivalent. They must have 3-5 years’ experience in financial management at a junior management level. A valid driver’s license is required, except for people with disabilities.",
   "duties": [
@@ -44,5 +41,7 @@
   "mistakes": [
    "Not quoting the reference number LDARD 6/12/2026. Quote the reference number on the application. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV. Not specifying the correct address for the district. Apply to the correct address for your district."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

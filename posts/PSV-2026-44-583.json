@@ -2,11 +2,52 @@
  "id": "PSV-2026-44-583",
  "hash": "077af5d770578045",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is looking for a Deputy Director Expenditure & Accounts Management. The role is based in Polokwane and is a permanent position.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus NQF level 6 qualification in Financial Management/Accounting/Economics or equivalent. They must have at least 5 years' experience, with 3 years at junior management or Assistant Director level. A valid driver's license is required unless the applicant has a disability.",
+  "duties": [
+   "Coordinate budget inputs from various institutions.",
+   "Consolidate and analyze budget data for MTEF and Estimates.",
+   "Apportion approved budgets to health facilities.",
+   "Manage virement and budget rollover processes.",
+   "Review monthly and quarterly expenditure patterns.",
+   "Oversee dedicated funds compliance.",
+   "Advise CEOs and finance managers on budget variances.",
+   "Ensure UPFS is applied across hospitals.",
+   "Monitor target collections against benchmarks.",
+   "Supervise patient debt recovery."
+  ],
+  "requirements": [
+   "National Senior Certificate/Grade 12/Matric plus NQF level 6 qualification in Financial Management/Accounting/Economics or equivalent as recognized by SAQA.",
+   "At least 5 years' experience, with 3 years at junior management or Assistant Director level.",
+   "CA(SA)/IIA membership or eligibility to register as CA(SA) or IIA is an added advantage.",
+   "Computer literacy in MS Outlook, Word, Excel and PowerPoint.",
+   "Literacy in virtual meeting platforms.",
+   "Valid driver's license except for people with disabilities.",
+   "Understanding of Public Sector Financial Administration and PFMA and Treasury Regulations.",
+   "Good understanding of BAS, LOGIS and other financial systems.",
+   "Ability to manage multiple projects.",
+   "Excellent interpersonal and communication skills.",
+   "Report writing and presentation skills.",
+   "Project Management skills."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (Limpopo) is based in Polokwane and is a government department.",
+  "mistakes": [
+   "Not including the NQF level 6 qualification in the application. Include your qualification as stated.",
+   "Not attaching a detailed CV. Make sure to include a detailed CV with your application.",
+   "Not using the Z83 form. Use the new Z83 form as specified in the advert."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

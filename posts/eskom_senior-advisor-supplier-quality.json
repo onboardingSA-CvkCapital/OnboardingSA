@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the NQF7 level in the qualification. Add the NQF7 level in the qualification. Not mentioning the 5 years of experience. Include the 5 years of experience in the application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is looking for a Senior Advisor Supplier Quality. The role is based in Sunninghill, Gauteng. The job involves advising on quality management processes during the procurement of goods and services.",
   "read_first": "Applicants must have a B Degree/B Tech/Advanced Diploma in Quality Management/Engineering/Auditing at NQF7 with 360 credits. They must have 5 years of experience in quality management, system requirements, quality assurance, auditing and quality control processes.",
   "duties": [
@@ -45,5 +42,7 @@
   "mistakes": [
    "Not including the NQF7 level in the qualification. Add the NQF7 level in the qualification. Not mentioning the 5 years of experience. Include the 5 years of experience in the application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

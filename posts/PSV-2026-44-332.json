@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form.",
-  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Lecturer: Agricultural College. The post is based in Glen College of Agriculture and is permanent.",
   "read_first": "Applicants must have a 4 years B Sc Degree (NQF level 8) or equivalent specializing in Crop Production. They must have 3 years’ experience in a lecturing/training environment.",
   "duties": [
@@ -41,5 +37,7 @@
    "Not using the new Z83 form. Use the new Z83 form.",
    "Not attaching a detailed CV. Attach a detailed CV."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

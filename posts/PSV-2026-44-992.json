@@ -2,11 +2,52 @@
  "id": "PSV-2026-44-992",
  "hash": "4de954f47cc80248",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health and Wellness (Western Cape) is hiring a Manager Pharmaceutical Service. The post is based in the Medicine Management Laboratory in the Western Cape. The role involves managing pharmaceutical services and supporting clinical and emergency services.",
+  "read_first": "Applicants must have a qualification accredited by the South African Pharmacy Council (SAPC) and be registered as a pharmacist. They must have at least 3 years of experience after registration. A valid driver’s licence is required. Candidates must be willing to travel.",
+  "duties": [
+   "Lead the Provincial Pharmacy and Therapeutics Committee.",
+   "Support the rational use of medicines.",
+   "Help with prevention, preparedness, and response to disease.",
+   "Ensure pharmacovigilance and quality control.",
+   "Manage finances and contracts.",
+   "Handle information and people management.",
+   "Plan and implement strategies.",
+   "Ensure policy and compliance.",
+   "Monitor and evaluate projects.",
+   "Guide pharmacy and healthcare workers."
+  ],
+  "requirements": [
+   "Minimum educational qualification: Basic qualification accredited with the South African Pharmacy Council (SAPC) that allows registration with the SAPC as a Pharmacist.",
+   "Registration with a professional council: Registration with the South African Pharmacy Council (SAPC) as a pharmacist.",
+   "Experience: At least 3 years appropriate experience after registration as a Pharmacist with the SAPC.",
+   "Inherent requirements of the job: Valid Driver’s licence.",
+   "Must be willing to travel.",
+   "Competencies (knowledge/skills): Knowledge of policies and protocols relating to Rational Medicine Use.",
+   "One Health Initiatives.",
+   "Antimicrobial Stewardship.",
+   "Pharmacovigilance.",
+   "Vaccine and thermolabile management.",
+   "Represent the Province at National Department of Health fora.",
+   "Leadership, management and supervisory skills."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health and Wellness (Western Cape) is responsible for health services in the Western Cape province.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form.",
+   "Not attaching a detailed CV. Attach a detailed CV.",
+   "Including payment details. No payment of any kind is required when applying."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

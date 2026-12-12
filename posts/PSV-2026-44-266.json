@@ -2,52 +2,52 @@
  "id": "PSV-2026-44-266",
  "hash": "002d30fff3c522da",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: One (1) to (3) 3 years’ relevant administration experience.",
-  "not supported by the advert: The disclosure of a valid unexpired driver’s license."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Water and Sanitation is hiring an Administration Clerk Production. The post is based in Jericho Dam (Usutu River). The role involves providing administrative support for electrical maintenance tasks.",
-  "read_first": "Applicants must have a Senior/Grade 12 certificate or relevant qualification. One to three years of relevant administration experience is an added advantage.",
+  "read_first": "Applicants must have a Senior/Grade 12 certificate or relevant qualification. One to three years of relevant administration experience is an added advantage. A valid unexpired driver’s license is also an added advantage.",
   "duties": [
    "Provide technical administrative support for electrical maintenance.",
-   "Coordinate meetings and distribute documents.",
-   "Assist with typing and compiling technical reports.",
-   "Help with Electrical Maintenance Plans.",
-   "Arrange travel and accommodation documents.",
+   "Coordinate meetings, take minutes, and distribute documents.",
+   "Type and compile technical reports.",
+   "Track and compile Electrical Maintenance Plans.",
+   "Arrange travel and accommodation documents for staff.",
    "Create purchase requisitions and work orders on SAP.",
-   "Complete procurement documentation.",
-   "Prepare, update and archive files.",
-   "Perform other tasks related to electrical maintenance.",
-   "Update job card information system and upload documents."
+   "Complete procurement documentation for equipment and items.",
+   "Prepare, update, and archive files and documents.",
+   "Perform other tasks related to the electrical maintenance section.",
+   "Update job card information and upload documents on the system."
   ],
   "requirements": [
-   "A Senior/Grade 12 certificate or relevant qualification.",
-   "One (1) to (3) 3 years’ relevant administration experience.",
+   "Senior/Grade 12 certificate or relevant qualification.",
+   "One (1) to (3) 3 years’ relevant administration experience (added advantage).",
    "Knowledge of general clerical support services.",
    "Knowledge of office administration and technical data capturing.",
    "Knowledge of PFMA, Treasury Regulations, and relevant public service administration.",
    "Computer literacy.",
    "Sound knowledge of word processing and spreadsheet application.",
-   "Good interpersonal and organizing skills, and communication skills both verbal and written.",
-   "Strong sense of responsibility and ability to work independently and in a team.",
-   "The disclosure of a valid unexpired driver’s license.",
-   "Accountability and ethical conduct."
+   "Good interpersonal and organizing skills.",
+   "Good communication skills, verbal and written.",
+   "Strong sense of responsibility.",
+   "Ability to work independently and in a team.",
+   "Disclosure of a valid unexpired driver’s license (added advantage)."
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is responsible for water resource infrastructure operations and maintenance.",
+  "about_employer": "The Department of Water and Sanitation is looking for someone to work in Infrastructure Management: Central Operation Cd: Water Resource Infrastructure Operations and Maintenance Dir: Operations Central Div: Maintenance.",
   "mistakes": [
-   "Mentioning experience as a requirement. Only state qualifications and skills as required. Including a driver’s license as a requirement. Only state it as an added advantage."
+   "Not quoting the reference number 211226/31. Quote the reference number when applying.",
+   "Not using the new Z83 form. Use the new Z83 form when submitting the application.",
+   "Not attaching a detailed CV. Attach a detailed CV with the application."
   ]
  },
- "draft": null
+ "draft": null,
+ "rules": 2
 }

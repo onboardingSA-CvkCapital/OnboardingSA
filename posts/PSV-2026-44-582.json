@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as instructed. Not attaching a detailed CV. Include a detailed CV with your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (Limpopo) is hiring Deputy Manager: Nursing Services (Pn A-8) (Shifts). This is a permanent post in Limpopo. The role involves providing leadership and support to ensure quality nursing care.",
   "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus Basic R425 qualification. They must have at least 9 years of nursing experience, with 4 years at a management level. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
@@ -46,5 +43,7 @@
   "mistakes": [
    "Not using the new Z83 form. Use the new Z83 form as instructed. Not attaching a detailed CV. Include a detailed CV with your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

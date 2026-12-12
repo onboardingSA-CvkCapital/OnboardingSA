@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Including behavioural competencies like Accountable, Proactive, and Integrity. Only include qualifications and experience stated in the advert. Mentioning skills not listed, such as Computer Literacy including SAP. Only include skills the advert specifically names."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is hiring a Senior Store Person in Atlantis, Western Cape. The role involves providing effective warehouse services at the Ankerlig Power Station.",
   "read_first": "Applicants must have a NCV4/NSC3/Grade 12 at NQF Level 4 with 120 Credits. They need 2 years of stores and stock management experience.",
   "duties": [
@@ -32,5 +29,7 @@
   "mistakes": [
    "Including behavioural competencies like Accountable, Proactive, and Integrity. Only include qualifications and experience stated in the advert. Mentioning skills not listed, such as Computer Literacy including SAP. Only include skills the advert specifically names."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -3,38 +3,34 @@
  "hash": "e1128891188fdd96",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Degree / Diploma in Nursing Management will be an advantage",
-  "not supported by the advert: At least FIVE YEARS of the period referred above must be appropriate recognisable experience in the Psychiatry Speciality after obtaining the abovementioned Post Basic qualification Certificate of Service endorsed by HR Department must be attached"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Operational Manager Nursing Speciality. The post is based in TOWNHILL HOSPITAL and involves managing and leading nursing care in a psychiatric setting.",
-  "read_first": "Applicants must have a Senior certificate/National Senior Certificate/Matric. They must have a Diploma/Degree in General Nursing Science and advance Psychiatry or equivalent qualification. They must have at least NINE YEARS of nursing experience after registration with SANC. At least FIVE YEARS of that experience must be in Psychiatry Speciality.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Operational Manager Nursing Speciality at TOWNHILL HOSPITAL. The role involves managing nursing care and leading a team in a psychiatric setting.",
+  "read_first": "Applicants must have a Senior certificate/National Senior Certificate/Matric. They must have at least nine years of nursing experience after registration with SANC. Five of those years must be in psychiatry. They must be registered with SANC as a Registered Nurse and Midwife/Accoucheur.",
   "duties": [
-   "Manage and lead the unit in providing nursing care.",
-   "Engage in clinical assessment of Mental Health Care Users.",
-   "Work effectively with people of diverse backgrounds.",
-   "Ensure provision of optimal, holistic care.",
-   "Participate in CPD training and research.",
-   "Participate in health promotion and illness prevention.",
-   "Implement standards for quality nursing practices.",
-   "Maintain constructive working relationships.",
-   "Exercise control and account for expenditure.",
-   "Manage disciplinary and grievance matters."
+   "Manage nursing care in line with the Nursing Act.",
+   "Assess mental health care users in a psychiatric setting.",
+   "Work with people of diverse backgrounds.",
+   "Provide holistic care according to health laws.",
+   "Take part in CPD training and research.",
+   "Promote health and prevent illness.",
+   "Set quality nursing standards.",
+   "Build good relationships with staff and stakeholders.",
+   "Control spending by managing resources.",
+   "Handle disciplinary and grievance issues."
   ],
   "requirements": [
    "Senior certificate/National Senior Certificate/Matric.",
    "Diploma/Degree in General Nursing Science and advance Psychiatry or equivalent qualification that allows registration with SANC as a Professional Nurse.",
-   "Current registration with the South African Nursing Council as a Registered Nurse and Midwife/ Accoucheur.",
+   "Current registration with the South African Nursing Council as a Registered Nurse and Midwife/Accoucheur.",
    "Current South African Nursing Council receipt - license to practice 2026.",
    "Computer Literacy.",
    "A minimum of NINE YEARS appropriate experience in nursing after registration as a Professional with SANC in General Nursing.",
-   "At least FIVE YEARS of the period referred above must be appropriate recognisable experience in the Psychiatry Speciality.",
+   "At least FIVE YEARS of the period referred above must be appropriate recognisable experience in the Psychiatry Speciality after obtaining the abovementioned Post Basic qualification Certificate of Service endorsed by HR Department must be attached.",
    "Good communication, leadership, interpersonal skills.",
    "Conflict Management and knowledge of labour basic qualification in Psychiatry (Advanced Psychiatric Nursing).",
    "Relations and disciplinary process / procedures.",
@@ -43,11 +39,14 @@
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "detailed CV",
+   "Certificate of Service endorsed by HR Department"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is responsible for health services in the province.",
+  "about_employer": "The Department of Health (KwaZulu-Natal) is looking for someone to manage nursing care in a psychiatric setting at TOWNHILL HOSPITAL.",
   "mistakes": [
-   "Mentioning a Degree / Diploma in Nursing Management as an advantage. The advert does not say this. Do not mention it. Including the Post Basic qualification Certificate of Service. The advert does not mention this. Do not include it."
+   "Mentioning a Degree / Diploma in Nursing Management. Do not include this as it is not in the advert. Saying five years of experience must be in psychiatry. The advert says five years of the period referred to must be in psychiatry, not that the entire experience must be in psychiatry."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

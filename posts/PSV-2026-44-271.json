@@ -3,25 +3,21 @@
  "hash": "45f86f01b5791684",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Assuming you must live in the Free State. The advert does not state this requirement.",
-  "not supported by the advert: Sending a CV without the reference number. Include reference number 211226/36 in your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Water and Sanitation is hiring an Assistant Technical Officer: Geohydrological Services in Bloemfontein, Free State. The role involves monitoring groundwater resources and maintaining field equipment.",
-  "read_first": "Applicants must have an NQF level 4 qualification with Mathematics/Physical Science. They must also disclose a valid unexpired driver’s license.",
+  "read_first": "Applicants must have an NQF level 4 qualification with Mathematics/Physical Science. They must also have a valid unexpired driver’s license.",
   "duties": [
    "Monitor groundwater resources.",
    "Collect and file groundwater level data.",
    "Maintain monitoring stations.",
    "Maintain field equipment.",
    "Register monitoring stations on databases.",
-   "Capture data collected.",
+   "Capture data related to groundwater.",
    "Assist senior officials when needed.",
    "Collect groundwater samples according to standards.",
    "Maintain water sample register and field forms.",
@@ -45,10 +41,13 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is responsible for water and sanitation services management in the Free State province.",
+  "about_employer": "The Department of Water and Sanitation is looking for someone to work in Water And Sanitation Services Management: Fs Cd: Provincial Operations: Free State.",
   "mistakes": [
-   "Assuming you must live in the Free State. The advert does not state this requirement. Sending a CV without the reference number. Include reference number 211226/36 in your application."
+   "Not quoting the reference number 211226/36. Quote the reference number when applying.",
+   "Not using the new Z83 form. Use the new Z83 form when submitting your application.",
+   "Not attaching a detailed CV. Attach a detailed CV with your application."
   ]
  },
- "draft": null
+ "draft": null,
+ "rules": 2
 }

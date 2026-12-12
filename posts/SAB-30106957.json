@@ -3,17 +3,14 @@
  "hash": "0c1328884677fe58",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning experience in switching. Do not include this as it is not stated in the advert. Mentioning experience in medium voltage (1000v-33 000v). Do not include this as it is not stated in the advert. Mentioning good project management skills. Do not include this as it is not stated in the advert. Mentioning good understanding of AWS, ATO, 5s and Maintenance pillar. Do not include this as it is not stated in the advert. Mentioning ability to use Microsoft, SAP, Flow. Do not include this as it is not stated in the advert."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "SAB is hiring a Brewing Electrician based in Alrode Brewery. The role involves ensuring safe, health and environmental procedures are followed and locating plant, equipment, spares and relevant documentation.",
-  "read_first": "Applicants must have a Trade Tested N4 Electrical qualification and be an Electrical Artisan with Trade Tested Training. Minimum 2-3 months on the job training is required. Experience of 1-2 years as an Electrical Artisan in a similar industry is needed.",
+  "read_first": "Applicants must have Trade Tested N4 Electrical and Electrical Artisan - Trade Tested Training. Minimum 2-3 months on the job training. Ideally 3-6 months on the job training. Manufacturing Basic Maintenance Training Experience.",
   "duties": [
    "Follow safe, health and environmental procedures.",
    "Locate plant, equipment, spares and relevant documentation.",
@@ -31,14 +28,17 @@
    "Good verbal, sight and hearing abilities. 1-2 years as an Electrical Artisan in similar industry.",
    "Worked on medium voltage (1000v-33 000v).",
    "Experience in switching and understand risk & mitigation.",
-   "Knowledge or experience of working in a production environment particularly in FMCG.",
-   "Knowledge or experience of working in the Substation.",
-   "Work closely with suppliers by ensuring the components are durable and last the specified time."
+   "Good project management skills.",
+   "Good understanding of AWS, ATO, 5s and Maintenance pillar.",
+   "Ability to use Microsoft, SAP, Flow.",
+   "Management or leadership skills."
   ],
   "documents": [],
-  "about_employer": "SAB is a well-known employer in the brewing industry.",
+  "about_employer": "SAB is hiring for a Brewing Electrician role at Alrode Brewery.",
   "mistakes": [
-   "Mentioning experience in switching. Do not include this as it is not stated in the advert. Mentioning experience in medium voltage (1000v-33 000v). Do not include this as it is not stated in the advert. Mentioning good project management skills. Do not include this as it is not stated in the advert. Mentioning good understanding of AWS, ATO, 5s and Maintenance pillar. Do not include this as it is not stated in the advert. Mentioning ability to use Microsoft, SAP, Flow. Do not include this as it is not stated in the advert."
+   "Including good verbal, sight and hearing abilities as a requirement. Remove this. Including 1-2 years as an Electrical Artisan in similar industry as a requirement. Remove this. Including worked on medium voltage (1000v-33 000v) as a requirement. Remove this. Including experience in switching and understand risk & mitigation as a requirement. Remove this. Including good project management skills as a requirement. Remove this. Including good understanding of AWS, ATO, 5s and Maintenance pillar as a requirement. Remove this. Including ability to use Microsoft, SAP, Flow as a requirement. Remove this."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

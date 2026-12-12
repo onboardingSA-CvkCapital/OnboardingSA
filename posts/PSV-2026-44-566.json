@@ -2,37 +2,33 @@
  "id": "PSV-2026-44-566",
  "hash": "9fcdc5509f7cb7a5",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Education (Limpopo) is hiring 4 Supply Chain Management Clerk: Purchases posts. These are permanent roles in Finance/Procurement Management Services.",
-  "read_first": "Applicants must have a Grade 12 Certificate plus N6 Certificate as recognised by SAQA. No minimum years of experience is stated.",
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Education (Limpopo) is hiring 4 Supply Chain Management Clerk: Purchases posts. The job involves providing clerical support for purchases management and stores services.",
+  "read_first": "Applicants must have a Grade 12 Certificate plus N6 Certificate as recognised by SAQA. Knowledge of SCM regulations, policies and legislations is required. Applications must be sent using the new Z83 form.",
   "duties": [
-   "Render purchases management clerical support.",
-   "Render purchases management services.",
-   "Render stores services.",
+   "Provide purchases management clerical support.",
+   "Provide purchases management services.",
+   "Provide stores services.",
+   "Capture data.",
    "Collect statistics.",
    "Write reports.",
-   "Capture data.",
    "Communicate effectively.",
-   "Organize work.",
-   "Use computer software."
+   "Organize work well."
   ],
   "requirements": [
    "Grade 12 Certificate.",
    "N6 Certificate as recognised by SAQA.",
    "Qualification in the Finance/SCM field will be an added advantage.",
    "Knowledge of SCM regulations, policies and legislations.",
-   "Data capturing.",
+   "Data capturing skills.",
    "Collecting statistics.",
-   "Report writing.",
+   "Report writing skills.",
    "Good communication skills (verbal and written).",
    "Good organizing skills.",
    "Functional computer literacy (Ms word, PowerPoint, Excel and Outlook)"
@@ -41,9 +37,11 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Education (Limpopo) is hiring for permanent posts in Finance/Procurement Management Services.",
+  "about_employer": "The Department of Education (Limpopo) is hiring for Finance/Procurement Management Services.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as stated. Not attaching a detailed CV. Include a detailed CV as requested."
+   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning FAIS aligned qualifications as a requirement. The advert says it is a Re 5 requirement, not a requirement.",
-  "not supported by the advert: Sending an application without the NQF 5 qualification. You must include this qualification in your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Standard Bank is hiring an Insurance Sales Consultant in Roodepoort, Gauteng. The role involves selling funeral and life insurance products and ensuring quality service.",
   "read_first": "You must have a NQF 5 qualification in long term insurance. You need 1-2 years experience in funeral or life cover insurance.",
   "duties": [
@@ -42,5 +38,7 @@
   "mistakes": [
    "Mentioning FAIS aligned qualifications as a requirement. The advert says it is a Re 5 requirement, not a requirement. Sending an application without the NQF 5 qualification. You must include this qualification in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

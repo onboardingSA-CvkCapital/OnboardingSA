@@ -3,37 +3,44 @@
  "hash": "3e648ea3d308707a",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Assuming you must be based in Limpopo. Check the advert to see if this is required.",
-  "not supported by the advert: Assuming you must be available for shifts. Check the advert to see if this is required.",
-  "not supported by the advert: Assuming you need to be registered with the South African Nursing Council. Check the advert to see if this is required."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (Limpopo) is hiring Operational Manager Nursing: Hospitals Pn A5 (General Unit) Grade 1 (Shifts) posts. These are permanent roles at several hospitals in Limpopo.",
-  "read_first": "Applicants must have a nursing qualification. They must have at least 5 years of experience in nursing. They must be available for shifts.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is hiring Operational Manager Nursing: Hospitals Pn A5 (General Unit) Grade 1 (Shifts) in Pietersburg Hospital and other locations. The job involves managing nursing operations and ensuring patient care standards.",
+  "read_first": "You must have a nursing qualification. You must be available for shifts. You must be registered with the South African Nursing Council.",
   "duties": [
-   "Supervise and implement policies for patient care standards."
+   "Supervise patient care standards.",
+   "Practice nursing according to laws.",
+   "Ensure compliance with healthcare regulations.",
+   "Work with nurses and stakeholders.",
+   "Follow Batho Pele Principles.",
+   "Manage hospital resources."
   ],
-  "Practice criteria and indicate for nursing practice.": "Practice nursing and healthcare according to statutory laws.",
-  "Maintain good working relations with nurses and other stakeholders.": "Supervise adherence to Batho Pele Principles and Patient Rights Charter.",
-  "Manage physical, human and financial resources.": "Ensure quality assurance programmes are followed.",
   "requirements": [
-   "Nursing qualification."
+   "Nursing qualification.",
+   "Registration with South African Nursing Council.",
+   "Available for shifts.",
+   "Experience in nursing.",
+   "Knowledge of healthcare laws.",
+   "Understanding of Batho Pele Principles.",
+   "Knowledge of Patient Rights Charter.",
+   "Knowledge of Quality Assurance Programmes.",
+   "Management of physical resources.",
+   "Management of human resources.",
+   "Management of financial resources."
   ],
-  "At least 5 years of experience in nursing.": "Valid driver's licence.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is hiring for permanent posts at several hospitals in Limpopo.",
+  "about_employer": "The Department of Health (Limpopo) is hiring for permanent posts in several hospitals across the province.",
   "mistakes": [
-   "Assuming you must be based in Limpopo. Check the advert to see if this is required."
-  ],
-  "Assuming you must be available for shifts. Check the advert to see if this is required.": "Assuming you need to be registered with the South African Nursing Council. Check the advert to see if this is required."
- }
+   "Assuming you must be available for shifts. Check the advert to see if this is required. Assuming you need to be registered with the South African Nursing Council. Check the advert to see if this is required."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

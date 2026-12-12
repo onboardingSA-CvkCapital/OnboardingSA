@@ -3,53 +3,46 @@
  "hash": "1e6094af23159340",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning SANC 2026 registration. Include your SANC registration number without mentioning a year.",
-  "not supported by the advert: Mentioning knowledge of nursing statutes and legal frameworks. Focus on the qualifications listed.",
-  "not supported by the advert: Mentioning ability to create patient policies. Focus on the skills listed.",
-  "not supported by the advert: Mentioning understanding of HR and Financial policies. Focus on the skills listed."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse. The post is based in Various Institutions within uThukela Health District. The job involves providing nursing care and supporting health services.",
-  "read_first": "Applicants must have a Diploma/Degree in General nursing and Midwife. They must be registered with the S.A.N.C. as a General Nurse and midwife. They must be available to work shifts, including night shifts, weekends and public holidays.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse. The job is based in Various Institutions within uThukela Health District. The role involves providing nursing care and supporting patient treatment.",
+  "read_first": "Applicants must have a Diploma/Degree in General nursing and Midwife. They must have current registration with the South African Nursing Council receipt (SANC 2026). They must be willing to work shifts, including night shifts, weekends and public holidays.",
   "duties": [
-   "Communicate effectively with patients and colleagues.",
-   "Work with people of different backgrounds.",
-   "Promote proper treatment and care for patients.",
+   "Communicate effectively with patients, supervisors, other health professionals and junior colleagues.",
+   "Work effectively with people of diverse backgrounds.",
+   "Promote and advocate for proper patient treatment and care.",
    "Follow Batho Pele principles.",
    "Assist with relief duties of the supervisor.",
-   "Keep patient records accurate.",
+   "Maintain accurate patient records.",
    "Use resources efficiently.",
-   "Provide supervision for nursing plans.",
-   "Follow nursing and health care laws.",
-   "Maintain good relationships with stakeholders."
+   "Provide directions for nursing plans.",
+   "Implement quality nursing standards.",
+   "Practice nursing according to laws and regulations."
   ],
   "requirements": [
-   "Have Matric certificate/Grade 12/Standard 10.",
-   "Have Diploma/Degree in General nursing and Midwife.",
-   "Be registered with the S.A.N.C. as a General Nurse and midwife.",
-   "Have current registration with the South African Nursing Council.",
-   "Know nursing care processes and procedures.",
-   "Know nursing statutes and legal frameworks.",
-   "Have good communication skills.",
-   "Be able to write reports.",
-   "Be able to facilitate and coordinate.",
-   "Be able to plan and organize.",
-   "Be able to make decisions.",
-   "Use computers."
+   "Matric certificate/Grade 12/ Standard 10.",
+   "Diploma/Degree in General nursing and Midwife.",
+   "Registration with the S.A.N.C. as a General Nurse and midwife.",
+   "Current registration with the South African Nursing Council receipt (SANC 2026).",
+   "Knowledge of nursing care processes and procedures.",
+   "Knowledge of nursing statutes and other legal frameworks such as: Nursing Act, Health Act, Patient's Rights Charter, Batho Pele Principles, Public Service Regulations, Labour relations Act, Disciplinary Code and procedure, Grievance Procedure, code of conduct etc.",
+   "Good skills in communication, report writing, facilitation, co-ordination, planning & organizing, decision making, computer usage.",
+   "Ability to formulate patient related policies.",
+   "Basic understanding of HR and Financial policies and procedures."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is part of the Republic of South Africa. It is responsible for health services in KwaZulu-Natal province.",
+  "about_employer": "The Department of Health (KwaZulu-Natal) is part of the Republic of South Africa's health system.",
   "mistakes": [
-   "Mentioning SANC 2026 registration. Include your SANC registration number without mentioning a year. Mentioning knowledge of nursing statutes and legal frameworks. Focus on the qualifications listed. Mentioning ability to create patient policies. Focus on the skills listed. Mentioning understanding of HR and Financial policies. Focus on the skills listed."
+   "Mentioning knowledge of legal frameworks. The advert does not say this is required. Mentioning ability to write reports. The advert does not say this is required. Mentioning ability to facilitate and coordinate. The advert does not say this is required. Mentioning ability to plan and organize. The advert does not say this is required. Mentioning ability to make decisions. The advert does not say this is required. Mentioning computer usage. The advert does not say this is required."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

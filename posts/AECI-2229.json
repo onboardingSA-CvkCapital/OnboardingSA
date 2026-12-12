@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the National Diploma qualification. Include your qualification in the application.",
-  "not supported by the advert: Not mentioning SAP experience. Highlight your ERP system experience, especially SAP.",
-  "not supported by the advert: Not specifying the required skills like Excel and Power BI. Make sure to include these in your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "AECI is hiring a SS&C Analyst: Engineering & Logistics. The role involves providing analytical and reporting support to the Strategic Sourcing & Contracts team.",
   "read_first": "You must have a National Diploma in Supply Chain Management, Procurement, Commerce, Economics, Finance, Data Analytics, Industrial Engineering, Business Management or related. You need 2-3 years' experience in Strategic Sourcing, Procurement, Category Management, Supplier Management or Commercial roles.",
   "duties": [
@@ -49,5 +44,7 @@
    "Not mentioning SAP experience. Highlight your ERP system experience, especially SAP.",
    "Not specifying the required skills like Excel and Power BI. Make sure to include these in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

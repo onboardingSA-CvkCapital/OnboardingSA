@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Sending a CV without a detailed CV. Include a detailed CV. Not quoting the reference number. Quote LDOE 89/10/2026."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Education (Limpopo) is hiring a Provisioning Administration Officer: Purchases and Stores in Mopani West. The role involves managing purchases and stores for the department.",
   "read_first": "Applicants must have a Matric/Grade 12 and a NQF level 6 qualification in Commerce/Supply Chain Management/Logistics or related field. They must have at least 02 years of relevant experience in a finance environment.",
   "duties": [
@@ -46,5 +43,7 @@
   "mistakes": [
    "Sending a CV without a detailed CV. Include a detailed CV. Not quoting the reference number. Quote LDOE 89/10/2026."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

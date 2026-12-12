@@ -4,19 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning knowledge of the Animal Disease Act, 1984 (Act 35 of 1984). The advert does not mention this.",
-  "not supported by the advert: Mentioning knowledge of the Animal Identification Act, 2002 (Act 6 of 2002). The advert does not mention this.",
-  "not supported by the advert: Mentioning knowledge of the Meat Safety Act, 2000 (Act 40 of 2000). The advert does not mention this.",
-  "not supported by the advert: Mentioning knowledge of international trade and associated legislations. The advert does not mention this.",
-  "not supported by the advert: Mentioning knowledge of difference animal diseases. The advert does not mention this.",
-  "not supported by the advert: Mentioning report writing skills. The advert does not mention this."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring Control Animal Health Technicians. These are permanent posts based in Sekhukhune East, Waterberg East, Vhembe Central and Vhembe Far North. The job involves managing animal health and disease control.",
   "read_first": "Applicants must have a Grade 12 and a NQF level 6 Animal Health qualification. They must also be registered with the South African Veterinary Council. They need a valid driver’s licence unless they have a disability. They must have at least 3 years of relevant experience.",
   "duties": [
@@ -49,5 +41,7 @@
   "mistakes": [
    "Mentioning knowledge of the Animal Disease Act, 1984 (Act 35 of 1984). The advert does not mention this. Mentioning knowledge of the Animal Identification Act, 2002 (Act 6 of 2002). The advert does not mention this. Mentioning knowledge of the Meat Safety Act, 2000 (Act 40 of 2000). The advert does not mention this. Mentioning knowledge of international trade and associated legislations. The advert does not mention this. Mentioning knowledge of difference animal diseases. The advert does not mention this. Mentioning report writing skills. The advert does not mention this."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

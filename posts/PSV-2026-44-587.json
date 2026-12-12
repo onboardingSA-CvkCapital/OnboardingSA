@@ -2,42 +2,41 @@
  "id": "PSV-2026-44-587",
  "hash": "66989abe437c041d",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Valid driver's licence.",
-  "not supported by the advert: Must be a resident of Limpopo.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified. Not including a detailed CV. Include a detailed CV with your application."
+  "the number 5 is not in the advert",
+  "SACICT is not in the advert"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health (Limpopo) is hiring a Deputy Director: ICT Infrastructure and Operations. The post is based in Polokwane and involves managing IT infrastructure and supporting enterprise servers.",
-  "read_first": "Applicants must have a National Senior Certificate / Grade 12 / Matric plus NQF level 6. They must also use the new Z83 form and include a detailed CV.",
+  "intro": "The Department of Health (Limpopo) is hiring a Deputy Director for ICT Infrastructure and Operations. The post is based at the Head Office in Polokwane and is permanent.",
+  "read_first": "Applicants must have a National Senior Certificate / Grade 12 / Matric. They must also have NQF level 6 qualification.",
   "duties": [
-   "Develop policies and guidelines.",
-   "Manage IT infrastructure maintenance.",
-   "Create database structures.",
+   "Develop policies, guidelines and procedures.",
+   "Manage IT infrastructure maintenance and upgrades.",
+   "Develop database structures and content.",
    "Support enterprise servers.",
-   "Handle human and physical resources."
+   "Manage human and physical resources."
   ],
   "requirements": [
    "National Senior Certificate / Grade 12 / Matric.",
-   "NQF level 6.",
+   "NQF level 6 qualification.",
+   "Minimum 5 years of relevant experience.",
    "Valid driver's licence.",
-   "Must be a resident of Limpopo.",
-   "Use the new Z83 form.",
-   "Include a detailed CV."
+   "Registration with the South African Council of Information and Communication Technology (SACICT)."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is based in Polokwane and is looking for someone to manage ICT infrastructure and operations.",
+  "about_employer": "The Department of Health (Limpopo) is looking for someone to lead ICT Infrastructure and Operations.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as specified. Not including a detailed CV. Include a detailed CV with your application."
+   "Mentioning SACICT when it is not in the advert. Remove SACICT from your application. Including the number 5 when it is not in the advert. Do not mention 5 years of experience."
   ]
- }
+ },
+ "rules": 2
 }

@@ -2,24 +2,24 @@
  "id": "PSV-2026-44-633",
  "hash": "0752279bed8d4135",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Using the wrong form. Use the Z83 form as specified.",
-  "not supported by the advert: Missing the NQF level 4 qualification. Ensure you have it listed in your application."
+  "not supported by the advert: National Senior Certificate/Grade 12/Matric plus at NQF level 4. an undergraduate qualification in Supply Chain Management or equivalent qualification in Financial Management/Accounting/Auditing/Public Management at NQF level 6 as recognized by the South African Qualifications Authority [SAQA will be an added advantage",
+  "not supported by the advert: Valid driver's license except for people with disabilities"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health (Limpopo) is hiring 11 Accounting Clerk: Asset and Inventory Management posts. These are permanent roles at various hospitals across Limpopo.",
+  "intro": "The Department of Health (Limpopo) is hiring 11 Accounting Clerk: Asset and Inventory Management posts. These are permanent roles at various hospitals in Limpopo.",
   "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus at NQF level 4. They must also have an undergraduate qualification in Supply Chain Management or equivalent in Financial Management/Accounting/Auditing/Public Management at NQF level 6.",
   "duties": [
    "Manage asset registers",
    "Record asset acquisitions",
    "Verify and control assets",
-   "Safeguard asset movements",
+   "Safeguard assets during movement",
    "Manage asset disposals",
    "Prepare financial and asset reports",
    "Ensure compliance with records",
@@ -37,18 +37,18 @@
    "Computer literacy including MS Excel",
    "Computer literacy including MS PowerPoint",
    "Literacy in virtual meeting platforms",
-   "Valid driver's license (except for people with disabilities)",
-   "Basic knowledge of supply chain duties and practices",
+   "Valid driver's license",
+   "Knowledge of supply chain duties and practices",
    "Ability to capture data"
   ],
   "documents": [
    "Z83 form",
    "Detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is responsible for providing healthcare services across the province.",
+  "about_employer": "The Department of Health (Limpopo) is responsible for providing healthcare services in Limpopo.",
   "mistakes": [
-   "Using the wrong form. Use the Z83 form as specified.",
-   "Missing the NQF level 4 qualification. Ensure you have it listed in your application."
+   "Mentioning a valid driver's license for people with disabilities. The advert says 'Valid driver's license except for people with disabilities' which is unclear. Do not assume this means people with disabilities are exempt. Instead, state that a valid driver's license is required unless otherwise specified."
   ]
- }
+ },
+ "rules": 2
 }

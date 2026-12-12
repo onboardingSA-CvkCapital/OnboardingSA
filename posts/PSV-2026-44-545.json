@@ -2,11 +2,52 @@
  "id": "PSV-2026-44-545",
  "hash": "068b12a3c330d459",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "not supported by the advert: A valid driver’s license with the exception of people with disabilities."
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Department of Education (Limpopo) is hiring State Accountant: Financial Management and Reporting posts. The job involves financial planning, budgeting, and reporting for the department.",
+  "read_first": "Applicants must have a Matric/Grade 12 plus NQF Level 6 qualification in Accounting or related fields. They must have at least 2 years of relevant experience in public sector or corporate finance. A valid driver’s license is required unless the applicant has a disability.",
+  "duties": [
+   "Consolidate budget planning and reporting.",
+   "Check strategic budget documents.",
+   "Verify financial information for business plans.",
+   "Support financial planning processes.",
+   "Supervise budget preparation.",
+   "Consolidate budget data for MTEF.",
+   "Prepare AENE and ENE reports.",
+   "Check monthly cash flow against estimates.",
+   "Prepare adjustment estimates.",
+   "Monitor accounting system for adjustments."
+  ],
+  "requirements": [
+   "Matric/Grade 12 plus NQF Level 6 qualification recognized by SAQA in Accounting, Cost and Management Accounting, Financial Management, or Internal Auditing.",
+   "At least 2 years of relevant functional experience in a public sector or corporate finance/accounting environment.",
+   "Public sector accounting systems (BAS/LOGIS.",
+   "A valid driver’s license with the exception of people with disabilities.",
+   "Knowledge of PFMA, Treasury Regulations.",
+   "Knowledge of BAS, PERSAL.",
+   "Knowledge of Financial Administration.",
+   "Computer literacy: Ms word, PowerPoint, Excel and Outlook.",
+   "Ability to compile report.",
+   "Strong communication skills (written and verbal).",
+   "Good interpersonal skills.",
+   "Problem solving skills."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Education (Limpopo) is hiring for finance-related roles in the public sector.",
+  "mistakes": [
+   "Not using the Z83 form. Use the Z83 form as specified. Sending applications after the closing date. Submit applications before 22 January 2027."
+  ]
+ },
+ "rules": 2
 }

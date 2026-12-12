@@ -3,28 +3,25 @@
  "hash": "b296887677fad6e8",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"mistakes\" is missing or empty"
- ],
- "post": null,
- "draft": {
-  "intro": "The National Prosecuting Authority is hiring for a Director: Internal Communications role in Pretoria Head Office. The position involves managing internal communication strategies and ensuring alignment with organisational goals.",
-  "read_first": "Applicants must have a qualification at NQF level 7 as recognised by SAQA in Communication, Corporate or Organisational Communication, Public Relations, Journalism, Media Studies, Marketing Communication or relevant equivalent qualification. They must have at least 5 years’ experience in Communications/Media environment at middle/senior management level.",
+ "problems": [],
+ "post": {
+  "intro": "The National Prosecuting Authority is hiring for a Director: Internal Communications role in Pretoria Head Office. The position is an internship focused on internal communication strategy and operations.",
+  "read_first": "Applicants must have a qualification at NQF level 7 in Communication or related field. They must have at least 5 years’ experience in Communications/Media environment at middle/senior management level.",
   "duties": [
-   "Develop internal communication strategy and annual operational plan.",
-   "Implement and review communication channels and editorial standards.",
-   "Align directorate plans to NPA strategy and communications policies.",
+   "Develop internal communication strategy and annual plan.",
+   "Align directorate plans to NPA strategy and communications policy.",
    "Advise leadership on communication risks and opportunities.",
-   "Maintain governance over communication calendars and platform ownership.",
+   "Maintain governance over communication calendars and platforms.",
    "Lead management of intranet and internal publications.",
-   "Facilitate knowledge-sharing sessions and produce post-event records.",
-   "Set communication requirements for internal events and branding.",
+   "Facilitate knowledge-sharing sessions.",
+   "Set communication requirements for events and presentations.",
    "Coordinate leadership messages and updates.",
-   "Plan communication for organisational change and crisis events."
+   "Plan communication for organisational change and crises.",
+   "Coordinate internal campaigns and messages."
   ],
   "requirements": [
    "A qualification at NQF level 7 as recognised by SAQA in Communication, Corporate or Organisational Communication, Public Relations, Journalism, Media Studies, Marketing Communication or relevant equivalent qualification.",
@@ -41,7 +38,13 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The National Prosecuting Authority is a government body responsible for prosecuting serious crimes in South Africa.",
-  "mistakes": []
- }
+  "about_employer": "The National Prosecuting Authority is based in Pretoria Head Office, Gauteng. It offers an internship for the Director: Internal Communications role.",
+  "mistakes": [
+   "Not including the Nyukela Certificate in the application. Include the certificate with your application.",
+   "Failing to mention public-sector or justice-sector experience. Highlight any relevant experience in your CV.",
+   "Not using the Z83 form. Use the new Z83 form when submitting your application."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

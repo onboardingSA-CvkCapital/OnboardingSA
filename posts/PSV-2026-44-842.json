@@ -2,18 +2,43 @@
  "id": "PSV-2026-44-842",
  "hash": "1c001f286255b2c1",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Grade 12."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Assistant Director: Acquisition Management. The post is based in Head Office, Mpumalanga, and involves managing procurement and supply chain processes.",
-  "read_first": "Applicants must have a National Diploma NQF Level 6 in Supply Chain Management or Logistics Management. They must have at least 3 years’ experience in Acquisition Management or a relevant field.",
+  "read_first": "Applicants must have a National Diploma NQF Level 6 in Supply Chain Management or Logistics Management. They must have at least 3 years’ experience in Acquisition Management or a relevant field. A valid driver’s license is required.",
   "duties": [
-   "Manage demand for goods and services. Develop procurement plan. Facilitate approval of procurement plan. Communicate procurement plan. Monitor goods and services delivery. Monitor budget projections. Monitor procurement according to plan. Advise on procurement performance. Manage acquisition of goods and services. Provide supply chain management policy. Manage acquisition per transversal contract. Provide requests for quotation. Verify specifications. Analyse quotations. Issue purchase orders. Approve received goods. Provide BEC secretariat. Monitor bid evaluation guidelines. Facilitate BEC appointments. Arrange BEC meetings. Provide BEC secretariat. Monitor BEC implementation. Provide bid evaluation. Facilitate bid evaluation. Develop evaluation processes. Monitor adherence to criteria. Verify bid information. Prepare evaluation report. Facilitate bidder clearance. Customise evaluation criteria. Maintain supplier database. Register suppliers. Liaise with CIDB. Verify supplier information."
+   "Manage the demand for goods and services.",
+   "Manage the development of the procurement plan.",
+   "Facilitate the approval of procurement plan.",
+   "Communicate the procurement plan.",
+   "Monitor that goods and services is rendered according to the procurement plan.",
+   "Monitor the compilation of budget projection as per the needs analysis.",
+   "Monitor the procurement of goods and services in line with the procurement plan.",
+   "Advice on the performance of procurement in line with the plan.",
+   "Manage the acquisition of goods and services.",
+   "Provide and implement supply chain management policy, strategies and processes."
   ],
   "requirements": [
-   "Grade 12. National Diploma NQF Level 6 in Supply Chain Management or Logistics Management. At least 3 years’ experience in Acquisition Management or a relevant field. Knowledge of Public Service Acts, regulations and frameworks. Knowledge of policy analysis, development and interpretation. Treasury Regulations. Knowledge of Supply Chain Management procedures. Knowledge of Procurement Procedures. Knowledge of PFMA. Knowledge of DORA. Knowledge of PPPFA. Problem solving and analysis. Decision making. Team leadership. Creativity. Financial management. Customer focus and responsiveness. Communication. Computer skills. People management. Planning and organising. Valid driver’s license."
+   "Grade 12.",
+   "National Diploma NQF Level 6 in Supply Chain Management/Logistics Management within the related field as recognized by SAQA.",
+   "At least 3 years’ experience in Acquisition Management or a relevant field.",
+   "Knowledge of relevant Public Service Acts, regulations and frameworks.",
+   "Knowledge and understanding of policy analysis, development and interpretation.",
+   "Treasury Regulations.",
+   "Knowledge and understanding of Supply Chain Management procedures.",
+   "Knowledge and understanding of Procurement Procedures.",
+   "Knowledge and understanding of PFMA.",
+   "Knowledge and understanding of DORA.",
+   "Knowledge and understanding of PPPFA.",
+   "Problem solving and analysis."
   ],
   "documents": [
    "recent comprehensive CV",
@@ -22,13 +47,13 @@
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
-   "driver's license"
+   "driver's license",
+   "Z83 form"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is based in Head Office, Mpumalanga.",
+  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is responsible for managing agriculture, rural development, land and environmental affairs in Mpumalanga.",
   "mistakes": [
-   "Not including the reference number. Add DARDLEA/HO/2026/12/35 to your application.",
-   "Not attaching a detailed CV. Include a detailed CV with your application.",
-   "Not quoting the reference number. Make sure to quote DARDLEA/HO/2026/12/35 when applying."
+   "Mentioning Grade 12 as a requirement. The advert says Grade 12 is not a requirement. It is only a minimum qualification. Do not include it in requirements. Only include the National Diploma NQF Level 6."
   ]
- }
+ },
+ "rules": 2
 }

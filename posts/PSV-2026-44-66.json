@@ -3,46 +3,40 @@
  "hash": "a757b995bf584c97",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as instructed.",
-  "not supported by the advert: Not attaching a detailed CV. Include a detailed CV with your application."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Employment and Labour is hiring a Supply Chain Management Clerk in Pretoria. The role involves clerical support for assets, demand and logistics.",
-  "read_first": "You must have a Grade 12 certificate or equivalent. No experience is required. You must apply using the new Z83 form and attach a detailed CV.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Employment and Labour is hiring a Supply Chain Management Clerk in Pretoria. The job is permanent and pays R237,453 a year.",
+  "read_first": "You must have a Grade 12 certificate or equivalent. No experience is required. You must be able to work with the Compensation Fund services and value chain.",
   "duties": [
-   "Support assets management",
-   "Support demand and acquisition",
-   "Provide logistical support"
+   "Manage assets clerically. Handle demand and acquisition clerically. Provide logistical support."
   ],
   "requirements": [
-   "Grade 12 certificate or equivalent",
-   "No Experience",
-   "Knowledge of data capturing",
-   "Knowledge of collection statistics",
-   "Knowledge of Compensation Fund services",
-   "Knowledge of Compensation Fund value chain and business processes",
-   "Knowledge of relevant Fund policies",
-   "Knowledge of procedures and processes",
-   "Knowledge of stakeholders and customers",
-   "Knowledge of customer service (Batho Pele principles)",
-   "Knowledge of Fund values",
-   "Knowledge of public service Regulations",
-   "Knowledge of Occupational Health and Safety Act (OHS)"
+   "Grade 12 certificate or equivalent.",
+   "Knowledge of data capturing.",
+   "Knowledge of collection statistics.",
+   "Knowledge of Compensation Fund services.",
+   "Knowledge of Compensation Fund value chain and business processes.",
+   "Knowledge of relevant Fund policies.",
+   "Knowledge of procedures and processes.",
+   "Knowledge of stakeholders and customers.",
+   "Knowledge of customer service (Batho Pele principles).",
+   "Knowledge of Fund values.",
+   "Knowledge of public service Regulations.",
+   "Knowledge of Occupational Health and Safety Act (OHS)."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is hiring for a permanent position in the Compensation Fund in Pretoria.",
+  "about_employer": "The Department of Employment and Labour is hiring for a permanent post in the Compensation Fund in Pretoria.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as instructed.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
+   "Mentioning disability, Indian, or White status in the application. Do not include this information. Sending an application without the reference number HR5/1/2/3/57. Include the reference number in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

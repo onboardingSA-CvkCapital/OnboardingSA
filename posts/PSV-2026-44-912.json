@@ -2,11 +2,45 @@
  "id": "PSV-2026-44-912",
  "hash": "8b84386afcde8cbd",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is hiring a Deputy Director: Sports. The post is based in Mmabatho and involves managing sport and recreation programs across the province.",
+  "read_first": "Applicants must have a Grade 12 Certificate and at least 5 years’ relevant experience, with 3 years at a Junior Management level. A valid driver’s licence is required. Applications must be submitted via post, hand delivery or email with specific formatting.",
+  "duties": [
+   "Develop sport and recreation programs in the district.",
+   "Coordinate sport and recreation activities with municipalities and clubs.",
+   "Promote mass participation with stakeholders.",
+   "Liaise with municipalities and traditional leaders.",
+   "Represent Integrated Department Plans and Municipal Infrastructure Grant projects."
+  ],
+  "requirements": [
+   "Grade 12 Certificate.",
+   "Degree/Advanced Diploma/B-Tech at NQF Level 7 in Sports Science or equivalent.",
+   "At least 5 years’ relevant experience, 3 years at Junior Management level.",
+   "Valid driver’s licence.",
+   "Proven experience in coordinating scientific support in sport.",
+   "Knowledge of sport development programmes and legislation.",
+   "Managerial and financial skills.",
+   "Willingness to travel and work under pressure.",
+   "Ability to work independently.",
+   "Ability to analyse problems and take corrective action.",
+   "Computer literacy.",
+   "Ability to communicate with all levels."
+  ],
+  "documents": [
+   "application form Z83",
+   "CV"
+  ],
+  "about_employer": "The Department of Arts, Culture, Sports and Recreation (North West) is based in Mmabatho and is responsible for sport and recreation programs in the province.",
+  "mistakes": [
+   "Not using the correct reference number. Quote the reference number 2026/ACSR57/NW in the subject line. Sending attachments in formats other than PDF. All attachments must be in PDF format. Not combining the Z83 form and CV into one PDF. Attach the Z83 form and CV as one PDF document."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

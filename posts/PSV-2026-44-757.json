@@ -2,17 +2,14 @@
  "id": "PSV-2026-44-757",
  "hash": "c3d9de15ead32a2f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the correct reference number. Quote the reference number MOPANI - S.4/3/9/213 or VHEMBE - Closing date: 30 December 2026 at 16h30."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administration Clerk X5. The post is based in several locations across Limpopo and involves managing stock and orders.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administration Clerk X5. The job involves managing stock and issuing goods to end users in various districts across Limpopo.",
   "read_first": "Applicants must have a qualification at NQF level 04 as recognized by SAQA. They must also have a valid driver’s license, except for those with disabilities.",
   "duties": [
    "Receive request of goods from the end user.",
@@ -23,30 +20,32 @@
    "Capture the received stock into the system.",
    "Verify and update the register in line with the system stock.",
    "Issue goods to end users.",
-   "Receive request of goods from the end user (LOGIS FORM).",
-   "Issue the stores on the system."
+   "Receive issuing form back from the end-user.",
+   "File the issuing form."
   ],
   "requirements": [
    "A qualification at NQF level 04 as recognized by SAQA.",
    "Valid driver’s license, with the exception of applicants with disabilities.",
    "Basic knowledge of supply chain duties.",
-   "Basic knowledge of work procedures in terms of the working environment.",
+   "Practices as well as the ability to capture data.",
+   "Operate computer and collect statistics.",
    "Basic knowledge and understanding of the legislative framework governing the Public Service.",
+   "Basic knowledge of work procedures in terms of the working environment.",
    "Communication.",
    "Interpersonal relations.",
    "Flexibility.",
    "Teamwork.",
-   "Computer skills.",
-   "Planning and organizing.",
-   "Language."
+   "Computer skills."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administration Clerk X5 in several locations across Limpopo.",
+  "about_employer": "The employer is the Department of Public Works, Roads and Infrastructure in Limpopo.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the correct reference number. Quote the reference number MOPANI - S.4/3/9/213 or VHEMBE - Closing date: 30 December 2026 at 16h30."
+   "Not using the new Z83 form. Use the new Z83 form as specified. Not attaching a detailed CV. Attach a detailed CV as requested."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

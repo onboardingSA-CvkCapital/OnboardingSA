@@ -2,12 +2,41 @@
  "id": "PSV-2026-44-559",
  "hash": "30d362959f0515a7",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "the number 18 is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
+  "not supported by the advert: You must have a Matric/Grade 12/NQF 4 qualification as recognized by SAQA. You must be based in Limpopo."
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Department of Education (Limpopo) is hiring an Administrative Clerk: Asset Management Services in Capricorn North. The role involves managing assets and supporting financial processes.",
+  "read_first": "You must have a Matric/Grade 12/NQF 4 qualification as recognized by SAQA. You must be based in Limpopo.",
+  "duties": [
+   "Allocate assets as per purchasing request.",
+   "Maintain and update the fixed asset register.",
+   "Conduct asset verification in line with asset management policy and procedures.",
+   "Render disposal service of assets for the Fund."
+  ],
+  "requirements": [
+   "Matric/Grade 12/NQF 4 level qualification as recognized by SAQA.",
+   "Qualification as recognized by SAQA in Finance/Supply Chain Management/will be an added advantage.",
+   "Knowledge of SCM regulations, policies and legislations.",
+   "Report writing.",
+   "Good communication skills (verbal and written).",
+   "Good organizing skills.",
+   "Functional computer literacy (Ms word, PowerPoint, Excel and Outlook)."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Education (Limpopo) is based in Limpopo and is responsible for education services in the province.",
+  "mistakes": [
+   "Not quoting the reference number LDOE 101/10/2026. Always quote the reference number when applying. Sending an application after 22 January 2027. Submit your application before the closing date."
+  ]
+ },
+ "rules": 2
 }

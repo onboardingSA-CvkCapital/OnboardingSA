@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form.",
-  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV.",
-  "not supported by the advert: Not including the NQF level 6 qualification. Include your qualification as stated."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (Limpopo) is hiring an Assistant Director: ICT Infrastructure and Operations. The post is based in Polokwane and is permanent.",
   "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus NQF level 6 qualification in Computer sciences, Information Systems/Information Technology or equivalent. They must have at least three years relevant experience at supervisory level within ICT.",
   "duties": [
@@ -47,5 +42,7 @@
    "Not attaching a detailed CV. Attach a detailed CV.",
    "Not including the NQF level 6 qualification. Include your qualification as stated."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

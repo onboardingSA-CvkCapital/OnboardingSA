@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the Z83 form. Use the new Z83 form.",
-  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV.",
-  "not supported by the advert: Not quoting the reference number. Quote HR 5/1/2/3/54."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Employment and Labour is hiring a Legal Administration Officer in Pretoria. The role involves legal work for the Compensation Fund.",
   "read_first": "Applicants must have an LLB/BPROC/BCOM LAW/BA LAW degree. They need 2-8 years of legal experience. They must be admitted as an Advocate or Attorney. Priority is given to persons with disability, Indians and Whites.",
   "duties": [
@@ -49,5 +44,7 @@
    "Not attaching a detailed CV. Attach a detailed CV.",
    "Not quoting the reference number. Quote HR 5/1/2/3/54."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

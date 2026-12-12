@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the National Certificate (NQF5) or equivalent qualification. Make sure to state your qualification clearly. Mentioning skills not stated in the advert. Only include what is required."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Standard Bank is hiring a Customer Liaison Officer in Knsyna, Western Cape. The role involves assisting customers and ensuring their needs are met efficiently.",
   "read_first": "You must have a National Certificate (NQF5) or equivalent. You need 1-2 years of branch banking experience in customer service.",
   "duties": [
@@ -40,5 +37,7 @@
   "mistakes": [
    "Not including the National Certificate (NQF5) or equivalent qualification. Make sure to state your qualification clearly. Mentioning skills not stated in the advert. Only include what is required."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

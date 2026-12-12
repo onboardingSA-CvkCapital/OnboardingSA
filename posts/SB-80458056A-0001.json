@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning an MBA or Master’s Degree in Finance as a requirement. The advert says it is an advantage.",
-  "not supported by the advert: Mentioning skills like financial analysis and credit assessment as requirements. The advert says these are competencies, not requirements.",
-  "not supported by the advert: Mentioning working knowledge of products like financing and trade finance as requirements. The advert says this is a beneficial qualification, not a requirement."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Standard Bank is hiring a Client Coverage Executive Vice President in Johannesburg, Gauteng. The role involves managing client relationships, driving business growth, and managing risk for Telco, Media & Technology clients.",
   "read_first": "You must have a First Degree in Business Commerce or Economics. You need 8-10 years' experience in Client Coverage, Investment Banking, Credit or Corporate Banking.",
   "duties": [
@@ -47,5 +42,7 @@
   "mistakes": [
    "Mentioning an MBA or Master’s Degree in Finance as a requirement. The advert says it is an advantage. Mentioning skills like financial analysis and credit assessment as requirements. The advert says these are competencies, not requirements. Mentioning working knowledge of products like financing and trade finance as requirements. The advert says this is a beneficial qualification, not a requirement."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

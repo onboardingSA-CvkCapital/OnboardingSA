@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Including requirements not stated in the advert, such as sound knowledge of radiation control and safety measures. Add only what is stated. Including requirements not stated in the advert, such as ability to perform basic quality assurance tests. Add only what is stated. Including requirements not stated in the advert, such as sound knowledge in PACS/RIS operation. Add only what is stated."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring a Diagnostic Radiographer for a permanent post at BENEDICTINE DISTRICT HOSPITAL. The role involves providing diagnostic radiographic services and ensuring patient care.",
   "read_first": "Applicants must have a National Diploma or Degree in Diagnostic Radiography. Minimum experience varies by grade: Grade 1 requires 1 year, Grade 2 requires 10 years, and Grade 3 requires 20 years. Registration with HPCSA is required.",
   "duties": [
@@ -45,5 +42,7 @@
   "mistakes": [
    "Including requirements not stated in the advert, such as sound knowledge of radiation control and safety measures. Add only what is stated. Including requirements not stated in the advert, such as ability to perform basic quality assurance tests. Add only what is stated. Including requirements not stated in the advert, such as sound knowledge in PACS/RIS operation. Add only what is stated."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

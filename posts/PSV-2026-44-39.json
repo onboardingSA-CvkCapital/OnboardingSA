@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number HO 2026/12/11. Quote the reference number when applying. Not using the new Z83 form. Use the new Z83 form as specified. Sending applications by email, post or hand delivery. Apply only online at the given link."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Correctional Services is looking for a Regional Head: Finance. The post is based in Limpopo, Mpumalanga and North West region. The role involves managing financial and supply chain matters for the region.",
   "read_first": "Applicants must have an undergraduate qualification at NQF level 7 in Accounting or related fields. They must have five years of managerial experience. A valid driver’s licence is required. Applications must be submitted online using the new Z83 form.",
   "duties": [
@@ -46,5 +43,7 @@
   "mistakes": [
    "Not quoting the reference number HO 2026/12/11. Quote the reference number when applying. Not using the new Z83 form. Use the new Z83 form as specified. Sending applications by email, post or hand delivery. Apply only online at the given link."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

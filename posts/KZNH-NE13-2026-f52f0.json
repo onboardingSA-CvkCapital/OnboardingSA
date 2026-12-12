@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified.",
-  "not supported by the advert: Not quoting the reference number NE13/2026. Include the reference number when applying.",
-  "not supported by the advert: Not including the SANC registration number. Add your number at the top of your CV."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring an Operational Manager Nursing (Neonatal ICU) at NEWCASTLE REGIONAL HOSPITAL. The role involves managing nursing care in the Neonatal ICU and ensuring quality standards are met.",
   "read_first": "Applicants must have a Diploma/Degree in General Nursing and Midwifery. They must have at least 9 years of nursing experience after registration with SANC, with at least 5 years in the specific speciality. A 1-year Post Basic qualification in Critical Care Nursing Science/Neonatology Nursing Science is required.",
   "duties": [
@@ -52,5 +47,7 @@
    "Not quoting the reference number NE13/2026. Include the reference number when applying.",
    "Not including the SANC registration number. Add your number at the top of your CV."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

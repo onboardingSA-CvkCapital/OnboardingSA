@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number LDARD 18/12/2026. Quote the reference number on the application.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-  "not supported by the advert: Not including the PERSAL Training Certificate. Include the PERSAL Training Certificate in your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an Assistant Director: Financial and Management Accounting in Mopani District. The role involves financial planning, budgeting, and accounting services.",
   "read_first": "Applicants must have Grade 12 and an NQF level 6 qualification in Financial Management/Accounting/Auditing/Public Management or equivalent. They must have 3-5 years’ experience in financial management. A valid driver’s license is required, except for people with disabilities.",
   "duties": [
@@ -47,5 +42,7 @@
    "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
    "Not including the PERSAL Training Certificate. Add the PERSAL Training Certificate to your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

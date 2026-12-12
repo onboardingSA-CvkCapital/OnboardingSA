@@ -3,10 +3,46 @@
  "hash": "a8bc30ba9ffbb2ab",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Municipal Performance Monitoring and Evaluation Practitioner. The post is based in Vhembe District and is permanent.",
+  "read_first": "Applicants must have Matric and an undergraduate qualification in Local Government/Public Management or related field. They must have at least 2 years relevant experience and a valid South African driver’s license.",
+  "duties": [
+   "Prepare reports for the MEC on the state of municipalities.",
+   "Monitor and evaluate the performance of municipalities regularly.",
+   "Help implement PMS by municipalities yearly.",
+   "Support municipalities with their individual PMS.",
+   "Monitor employment contracts of s57 Managers."
+  ],
+  "requirements": [
+   "Matric plus an undergraduate qualification (NQF Level 6) in Local Government/Public Management or related as recognized by SAQA.",
+   "At least 2 years relevant experience.",
+   "Valid South African driver’s license.",
+   "Sound and in-depth knowledge of relevant prescripts.",
+   "Application of the legislative framework governing the public service.",
+   "Understanding of the public service environment.",
+   "Municipal Structures Act.",
+   "Municipal Systems Act.",
+   "Municipal Finance Management Act.",
+   "Public Finance Management Act.",
+   "Integrated Development Planning.",
+   "Performance Monitoring and Evaluation."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is responsible for cooperative governance, human settlements and traditional affairs.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form.",
+   "Not attaching a detailed CV. Attach a detailed CV.",
+   "Not quoting the reference number COGHSTA 78/26. Quote the reference number COGHSTA 78/26."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

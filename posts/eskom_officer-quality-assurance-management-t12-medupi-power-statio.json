@@ -4,24 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning knowledge of ISO 9000, 9001, 19011. The advert does not say this is required.",
-  "not supported by the advert: Mentioning knowledge of SANS/ISO standards. The advert does not say this is required.",
-  "not supported by the advert: Mentioning site quality management practices. The advert does not say this is required.",
-  "not supported by the advert: Mentioning industry specific codes. The advert does not say this is required.",
-  "not supported by the advert: Mentioning computer literate with Microsoft Office Suite. The advert does not say this is required.",
-  "not supported by the advert: Mentioning good report writing. The advert does not say this is required.",
-  "not supported by the advert: Mentioning good communication. The advert does not say this is required.",
-  "not supported by the advert: Mentioning time management. The advert does not say this is required.",
-  "not supported by the advert: Mentioning decision making. The advert does not say this is required.",
-  "not supported by the advert: Mentioning analytical skills. The advert does not say this is required.",
-  "not supported by the advert: Mentioning problem-solving. The advert does not say this is required."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is looking for an Officer Quality Assurance Management T12. The role is at Medupi Power Station in Lephalale. The job involves supporting quality management systems and supplier quality management.",
   "read_first": "Applicants must have a National Diploma in Quality Management or related field at NQF6 with 240 credits. They need 3 years of quality assurance experience with ISO 9001 exposure.",
   "duties": [
@@ -42,5 +29,7 @@
   "mistakes": [
    "Mentioning knowledge of ISO 9000, 9001, 19011. The advert does not say this is required. Mentioning knowledge of SANS/ISO standards. The advert does not say this is required. Mentioning site quality management practices. The advert does not say this is required. Mentioning industry specific codes. The advert does not say this is required. Mentioning computer literate with Microsoft Office Suite. The advert does not say this is required. Mentioning good report writing. The advert does not say this is required. Mentioning good communication. The advert does not say this is required. Mentioning time management. The advert does not say this is required. Mentioning decision making. The advert does not say this is required. Mentioning analytical skills. The advert does not say this is required. Mentioning problem-solving. The advert does not say this is required."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

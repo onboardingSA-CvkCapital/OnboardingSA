@@ -3,13 +3,42 @@
  "hash": "2a5248c269a98b53",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
- "draft": null
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "TFG is hiring a Cosmetics Manager based in Gauteng. The role involves managing cosmetics sales and ensuring customer satisfaction.",
+  "read_first": "Applicants must have a relevant qualification and at least 3 years of retail or admin experience.",
+  "duties": [
+   "Drive turnover to meet targets.",
+   "Control expenses.",
+   "Manage stock losses.",
+   "Manage staff including recruitment and performance.",
+   "Execute in-store merchandising.",
+   "Ensure customer satisfaction."
+  ],
+  "requirements": [
+   "Relevant qualification.",
+   "A minimum of 3 years retail or admin experience.",
+   "Skills: Driving turnover to ensure achievement of targets.",
+   "Skills: Controlling expenses.",
+   "Skills: Ensure customer satisfaction by executing our customer service strategy and fulfilling the demands of our customers.",
+   "Skills: Strategic Sales Planning.",
+   "Skills: Managing the Sales Process.",
+   "Skills: Customer Value Management.",
+   "Competencies and behaviours for success: Taking on new opportunities and tough challenges with a sense of urgency, high energy, and enthusiasm.",
+   "Competencies and behaviours for success: Effectively building formal and informal relationship networks inside and outside the organization.",
+   "Competencies and behaviours for success: Building strong customer relationships and delivering customer-centric solutions.",
+   "Competencies and behaviours for success: Making good and timely decisions that keep the organization moving forward."
+  ],
+  "documents": [],
+  "about_employer": "TFG is hiring for a Cosmetics Manager role in Gauteng.",
+  "mistakes": [
+   "Listing competencies and behaviours more than once. Remove duplicates. Mentioning skills and competencies in the same section. Separate skills from competencies. Mentioning 'fast-paced environment' in competencies. Remove it as it is not in the original advert."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

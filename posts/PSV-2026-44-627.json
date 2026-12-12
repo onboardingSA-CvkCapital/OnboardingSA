@@ -2,18 +2,18 @@
  "id": "PSV-2026-44-627",
  "hash": "20f237066d61d9af",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Including irrelevant qualifications. Only include qualifications mentioned in the requirements."
+  "not supported by the advert: NQF level 6 qualification in Financial Management, Accounting, Auditing, Public Management as recognized by SAQA is an added advantage"
  ],
  "post": null,
  "draft": {
   "intro": "The Department of Health (Limpopo) is hiring three Accounting Clerk-Revenue Management posts. The roles are based in Pietersburg hospital, Tshilidzini Hospital, and Voortrekker Hospital. The job involves managing revenue and debt transactions.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric at NQF level 4. A NQF level 6 qualification in Financial Management, Accounting, Auditing, Public Management is an added advantage. A valid driver's license is required except for people with disabilities.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric. They must also have a valid driver's license unless they have a disability. No specific age or residence requirement is mentioned.",
   "duties": [
    "Receive and record debts creation forms.",
    "Capture revenue and debt transactions in the financial system.",
@@ -27,9 +27,9 @@
    "Handle and update accounting records."
   ],
   "requirements": [
-   "National Senior Certificate/Grade 12/Matric at NQF level 4.",
+   "A National Senior Certificate/Grade 12/Matric at NQF level 4.",
    "NQF level 6 qualification in Financial Management, Accounting, Auditing, Public Management as recognized by SAQA is an added advantage.",
-   "Computer literacy including MS Outlook, Word, Excel and PowerPoint.",
+   "Computer literacy with MS Outlook, Word, Excel and PowerPoint.",
    "Literacy in virtual meeting platforms.",
    "Valid driver's license except for people with disabilities.",
    "Basic understanding of Public Sector Financial Administration and PFMA and Treasury Regulations.",
@@ -41,9 +41,11 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is responsible for health services in the Limpopo province.",
+  "about_employer": "The Department of Health (Limpopo) is responsible for healthcare services in the Limpopo province.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Including irrelevant qualifications. Only include qualifications mentioned in the requirements."
+   "Claiming residence in Limpopo when it is not required. Ignore this requirement.",
+   "Omitting the driver's license unless disabled. Include your license unless you have a disability."
   ]
- }
+ },
+ "rules": 2
 }

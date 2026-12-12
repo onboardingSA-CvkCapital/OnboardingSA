@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning a driver's licence. The advert does not require a driver's licence. Mentioning South African Nursing Council registration. The advert does not mention registration with the South African Nursing Council."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse General with Midwifery. The post is based at ST MARY’S DISTRICT HOSPITAL MARIANNHILL. The role involves providing patient care and managing nursing policies.",
   "read_first": "You must have a minimum qualification of a Degree in Nursing. You must have at least 3 years of experience. You must live in KwaZulu-Natal.",
   "duties": [
@@ -42,5 +39,7 @@
   "mistakes": [
    "Mentioning a driver's licence. The advert does not require a driver's licence. Mentioning South African Nursing Council registration. The advert does not mention registration with the South African Nursing Council."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

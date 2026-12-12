@@ -2,17 +2,14 @@
  "id": "PSV-2026-44-598",
  "hash": "2283d4dd551d9679",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Including irrelevant experience. Only include relevant nursing and education experience."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (Limpopo) is hiring Lecturer (Pnd-1) (Grade 1-2) posts. The job is based in Sovenga Campus. The role involves providing education and training for student nurses.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is hiring two Lecturer (Pnd-1) (Grade 1-2) posts. The posts are based at Sovenga Campus in Limpopo. The job involves providing education and training for student nurses.",
   "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus Basic R425 qualification. They must have at least 4 years of nursing experience for Grade 1 and 14 years for Grade 2. A valid driver's license is required unless you have a disability.",
   "duties": [
    "Provide education and training for student nurses. Facilitate learning of students. Accompany students in clinical areas."
@@ -21,7 +18,7 @@
    "National Senior Certificate/Grade 12/Matric plus Basic R425 qualification.",
    "Diploma/Degree in Nursing or equivalent qualification that allows registration with the South African Nursing Council [SANC] as a Professional Nurse.",
    "Post basic qualification in Nursing Education registered with the SANC.",
-   "Current registration with SANC as a Professional Nurse in Nursing Education.",
+   "Current registration with S.ANC as a Professional Nurse in Nursing Education.",
    "At least 4 years appropriate/recognizable nursing experience after registration as a Professional Nurse with SANC in General Nursing.",
    "At least 14 years appropriate/recognizable nursing experience after registration as Professional Nurse with the SANC in General Nursing and at least 10 years of the period referred to above must be appropriate/recognizable experience in Nursing Education after obtaining the 1-year postbasic qualification in Nursing Education.",
    "Computer literacy including MS Outlook, Word, Excel and PowerPoint, and Virtual meeting platforms literacy.",
@@ -35,9 +32,11 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is hiring for posts based in Sovenga Campus.",
+  "about_employer": "The Department of Health (Limpopo) is based at Sovenga Campus. It is hiring for permanent posts.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Including irrelevant experience. Only include relevant nursing and education experience."
+   "Mentioning a disability without stating that a driver's license is not required. Say you have a disability instead of mentioning it. Sending a CV without the SANC registration number. Add your number at the top of your CV."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

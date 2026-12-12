@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including NQF 7 level in qualification details. Add NQF 7 level to your qualification details.",
-  "not supported by the advert: Not mentioning 360 Credits. Include 360 Credits in your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is hiring a Senior Manager Project Portfolio Delivery in Sunninghill, Gauteng. The role involves leading project management teams and ensuring the success of renewable energy projects.",
   "read_first": "Applicants must have a B Degree, B-Tech or Advance Diploma in the Built Environment, Commerce or Human Sciences at NQF 7 level with 360 Credits. They must have 10 years of experience in portfolio, programme and project management or construction management.",
   "duties": [
@@ -34,5 +30,7 @@
   "mistakes": [
    "Not including NQF 7 level in qualification details. Add NQF 7 level to your qualification details. Not mentioning 360 Credits. Include 360 Credits in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

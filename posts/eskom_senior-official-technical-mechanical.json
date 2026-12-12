@@ -3,17 +3,14 @@
  "hash": "b5243c95bcf82adb",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning Basic Safety, Hand skills, or Communication skills as requirements. These are not supported by the advert. Only include requirements stated in the advert."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is hiring a Senior Official Technical (Mechanical) in the Eastern Cape. The role involves performing maintenance activities on plant and equipment.",
-  "read_first": "Applicants must have Grade 10 or N1 qualification and 2 years' maintenance experience. A valid national and Eskom drivers license is required.",
+  "read_first": "You must have Grade 10 or N1. You must have 2 years' maintenance experience.",
   "duties": [
    "Perform preventative and corrective maintenance.",
    "Perform lubrication duties.",
@@ -22,12 +19,14 @@
    "Perform housekeeping activities."
   ],
   "requirements": [
-   "Grade 10 or N1. 2 Years' Maintenance experience. Valid national drivers license. Valid Eskom drivers license. Basic Safety. Hand skills. Communication skills."
+   "Qualification(s): Grade 10 or N1. Related Minimum Experience: 2 Years' Maintenance experience."
   ],
   "documents": [],
-  "about_employer": "Eskom is a major electricity generation and distribution company in South Africa.",
+  "about_employer": "Eskom is a state-owned utility company responsible for electricity generation, transmission and distribution in South Africa.",
   "mistakes": [
-   "Mentioning Basic Safety, Hand skills, or Communication skills as requirements. These are not supported by the advert. Only include requirements stated in the advert."
+   "Mentioning basic safety knowledge. Do not include it. Mentioning hand skills. Do not include it. Mentioning communication skills. Do not include it. Mentioning behavioural skills including integrity, honesty, trustworthiness, professionalism, leadership, coaching, mentoring and team player. Do not include them."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -2,11 +2,52 @@
  "id": "PSV-2026-44-606",
  "hash": "23455a01d87103d1",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is hiring for an Assistant Director: Internal Control Compliance internship. The role is based in the Head Office in Limpopo. The job involves managing compliance and internal control for contracts.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus NQF level 6 qualification. They must have at least 5 years of experience, including 3 years at a supervisory level. A valid driver's license is required unless the applicant has a disability.",
+  "duties": [
+   "Review contracts for compliance.",
+   "Check if contracts follow bidding rules.",
+   "Ensure separation of duties in contract management.",
+   "Validate legal vetting of contracts.",
+   "Liaise with auditors and AGSA.",
+   "Keep contract files safe and ready for audits.",
+   "Develop audit plans for contract issues.",
+   "Track contract milestones and spending.",
+   "Prepare compliance reports for management.",
+   "Complete contract closeout processes."
+  ],
+  "requirements": [
+   "National Senior Certificate/Grade 12/Matric plus NQF level 6 qualification in Auditing/Supply Chain Management/Financial Management/Accounting/Internal Auditing or equivalent as recognized by SAQA.",
+   "At least 5 years of experience, including 3 years at supervisory level in auditing/Internal Control/Contract Management/SCM environments.",
+   "Proven experience in managing compliance frameworks, drafting audit remediation plans, and monitoring SLAs is highly desirable.",
+   "Computer literacy including MS Outlook, Word, Excel and PowerPoint, Virtual meeting platforms.",
+   "Valid driver's license except for people with disabilities.",
+   "Knowledge of Public Finance Act (PFMA), Treasury Regulations, Preferential Procurement Policy Framework (PPPFMA), Broad-Based Black Economic Empowerment Act (BBBEE), Supply Chain Management (SCM) guide to Accounting Officers and Related Legislation.",
+   "Good leadership and communication skills, presentation skills, budgeting skills, computer literacy and knowledge of legal aspects in Supply Chain Management.",
+   "Integrity and professionalism.",
+   "Attention to detail and accuracy.",
+   "Accountability and reliability.",
+   "Proactive and results orientated.",
+   "Calm under pressure and adaptable to change."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (Limpopo) is offering an internship in Assistant Director: Internal Control Compliance based in Head Office.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form.",
+   "Not attaching a detailed CV. Attach a detailed CV.",
+   "Not including the NQF level 6 qualification. Include your qualification as recognized by SAQA."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

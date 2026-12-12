@@ -2,11 +2,63 @@
  "id": "PSV-2026-43-70",
  "hash": "33358e4ce73bc9e3",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "not supported by the advert: A relevant three-year National Diploma /bachelor’s degree/B Tech or equivalent three-year qualification (at least 360 credits).",
+  "not supported by the advert: At least 5 years’ experience in the Vetting Investigation field with 2 years supervisory/junior management experience.",
+  "not supported by the advert: SSA Vetting Certificate.",
+  "not supported by the advert: Valid Driver’s license.",
+  "not supported by the advert: Knowledge of Regulatory framework.",
+  "not supported by the advert: Security Vetting Systems.",
+  "not supported by the advert: Forensic principles.",
+  "not supported by the advert: Interviewing & interrogation.",
+  "not supported by the advert: Research & verification.",
+  "not supported by the advert: Minimum Information of Security Standards (MISS).",
+  "not supported by the advert: Promotion of Access to Information Act.",
+  "not supported by the advert: Public Service Act."
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Government Pensions Administration Agency is hiring a Senior Vetting Investigator: Security Management in Pretoria. The role involves managing vetting fieldwork investigations and ensuring quality checks on information gathered.",
+  "read_first": "Applicants must have a three-year National Diploma, bachelor’s degree, B Tech or equivalent qualification with at least 360 credits. They must have at least 5 years’ experience in the Vetting Investigation field, including 2 years in supervisory or junior management roles.",
+  "duties": [
+   "Monitor vetting fieldwork investigations.",
+   "Gather relevant information.",
+   "Analyse and quality check information.",
+   "Compile and submit reports to management and SSA.",
+   "Conduct vetting investigations for secret and top secret levels.",
+   "Administer files and projects related to vetting.",
+   "Conduct security research and development.",
+   "Ensure company screening and personnel suitability checks.",
+   "Implement processes within the department.",
+   "Identify skills development needs."
+  ],
+  "requirements": [
+   "A relevant three-year National Diploma /bachelor’s degree/B Tech or equivalent three-year qualification (at least 360 credits).",
+   "At least 5 years’ experience in the Vetting Investigation field with 2 years supervisory/junior management experience.",
+   "SSA Vetting Certificate.",
+   "Valid Driver’s license.",
+   "Knowledge of Regulatory framework.",
+   "Security Vetting Systems.",
+   "Forensic principles.",
+   "Interviewing & interrogation.",
+   "Research & verification.",
+   "Minimum Information of Security Standards (MISS).",
+   "Promotion of Access to Information Act.",
+   "Public Service Act."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Government Pensions Administration Agency is a government body responsible for managing pensions.",
+  "mistakes": [
+   "Using the wrong reference number. Use SNR/VET/INVEST/SECU/MANG/2026/11-1P. Applying after the closing date. Submit applications by 11 December 2026 at 12:00 pm."
+  ]
+ },
+ "rules": 2
 }

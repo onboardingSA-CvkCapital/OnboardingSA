@@ -2,48 +2,49 @@
  "id": "PSV-2026-44-451",
  "hash": "7bda189ef2921887",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an Administration Clerk: Asset and Inventory Management. The post is based in Polokwane and involves managing inventory and assets.",
-  "read_first": "Applicants must have a Grade 12 qualification. No specific years of experience are mentioned. No licence or registration is required. Applicants must live in Limpopo. No age is mentioned.",
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an Administration Clerk: Asset and Inventory Management. The post is based in Polokwane and involves managing inventory and related administrative tasks.",
+  "read_first": "Applicants must have a Grade 12 or equivalent qualification. No specific years of experience are mentioned. No licence or registration is required. No age is mentioned.",
   "duties": [
-   "Administer inventory database.",
-   "Administer capturing of order on Logis System.",
-   "Receive and issue inventory.",
-   "Maintain inventory register.",
-   "Render inventory management clerical services.",
-   "Control stores and warehouse.",
-   "Render stocktaking."
+   "Administer inventory database",
+   "Administer capturing of order on Logis System",
+   "Receive and issue inventory",
+   "Maintain inventory register",
+   "Render inventory management clerical services",
+   "Control stores and warehouse",
+   "Render stocktaking"
   ],
   "requirements": [
-   "Grade 12 or equivalent qualification.",
-   "Relevant appropriate tertiary qualification recognised by SAQA will be an added advantage.",
-   "Exposure in the field will be an added advantage.",
-   "Basic knowledge of Asset and Inventory Management Duties, Practices as well as the ability to capture data.",
-   "Operate Computer and collect statistics.",
-   "Basic Knowledge and understanding of the legislative framework governing the Public Service.",
-   "Basic knowledge of work procedures in terms of the working environment.",
-   "Job Knowledge.",
-   "Computer skills.",
-   "Communication skills.",
-   "Planning and Organization.",
-   "Interpersonal Relations skills."
+   "Grade 12 or equivalent qualification",
+   "Relevant appropriate tertiary qualification recognised by SAQA will be an added advantage",
+   "Exposure in the field will be an added advantage",
+   "Basic knowledge of Asset and Inventory Management Duties, Practices as well as the ability to capture data",
+   "Operate Computer and collect statistics",
+   "Basic Knowledge and understanding of the legislative framework governing the Public Service",
+   "Basic knowledge of work procedures in terms of the working environment",
+   "Job Knowledge",
+   "Computer skills",
+   "Communication skills",
+   "Planning and Organization",
+   "Interpersonal Relations skills"
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Polokwane and is looking for an Administration Clerk: Asset and Inventory Management.",
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Polokwane and operates across various districts in Limpopo.",
   "mistakes": [
-   "Not quoting the reference number LDARD 88/12/2026. Quote the reference number on the application. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
+   "Assuming applicants must live in Limpopo. The advert does not say this. Ignore this assumption.",
+   "Thinking specific years of experience are required. The advert does not mention this. Focus on the stated qualification.",
+   "Believing a licence or registration is needed. The advert does not mention this. Do not include it."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

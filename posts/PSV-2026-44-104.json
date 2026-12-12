@@ -3,37 +3,34 @@
  "hash": "b475f610697979c1",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified. Not attaching a detailed CV. Attach a detailed CV as requested."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Home Affairs is hiring a Deputy Director: Births and Deaths in Tshwane. This is a permanent position involving managing birth and death registration operations across different locations.",
-  "read_first": "Candidates must have a qualification at NQF level 6 in specific fields. They must have 3 years of experience in operations management. A valid drivers’ license is required.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Home Affairs is hiring a Deputy Director: Births and Deaths in Tshwane. This is a permanent position that involves managing births and deaths registration operations across different locations.",
+  "read_first": "You must have a qualification at NQF level 6 in Business Management, Public Management, or related fields. You need 3 years of experience in a management role. A valid drivers’ license is required.",
   "duties": [
-   "Manage birth and death registration operations.",
+   "Manage births and deaths registration operations.",
    "Develop strategies for service delivery.",
    "Coordinate operations across different locations.",
    "Monitor performance and service standards.",
    "Analyse trends and improve efficiency.",
    "Improve processes and business operations.",
    "Monitor risks and implement solutions.",
-   "Ensure business continuity.",
+   "Ensure service continuity.",
    "Provide guidance to provincial managers.",
    "Manage partnerships with stakeholders."
   ],
   "requirements": [
-   "Qualification in Business Management, Public Management, Public Administration, Operations Management, Management/Administration or Social Science at NQF level 6. 3 Years’ experience in Junior Management/Assistant Director level.",
+   "Qualification in Business Management, Public Management, Public Administration, Operations Management, Management/Administration, or Social Science at NQF level 6. 3 years’ experience in Junior Management/Assistant Director level.",
    "Knowledge of departmental legislation and prescripts.",
    "Knowledge of Public Service Prescripts and Legislation.",
    "Knowledge of Public Service Regulations.",
    "Knowledge of Human Resource Regulatory Framework.",
    "Knowledge of the Constitution of South Africa.",
-   "A valid drivers’ license.",
+   "Valid drivers’ license.",
    "Willingness to travel and work extended hours.",
    "Programme and Project Management.",
    "People Management and Empowerment.",
@@ -41,11 +38,14 @@
    "Decision Making and Initiating Action."
   ],
   "documents": [
-   "Z83 form. Detailed CV."
+   "Z83 form",
+   "detailed CV"
   ],
-  "about_employer": "The Department of Home Affairs is responsible for managing birth and death registration operations across South Africa.",
+  "about_employer": "The Department of Home Affairs is responsible for managing births and deaths registration operations across South Africa.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as specified. Not attaching a detailed CV. Attach a detailed CV as requested."
+   "Mentioning willingness to travel and work extended hours as a requirement. The advert says this is required, so include it in requirements. Not using the correct reference number. Always include HRMC 81/26/1 when applying. Not attaching a Z83 form. Always include the Z83 form with your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

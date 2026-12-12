@@ -3,10 +3,32 @@
  "hash": "a853e22f61f40660",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Office of the Premier (Limpopo) is looking for an Assistant Director: Debts in Polokwane. The role involves managing debts and revenue.",
+  "read_first": "Applicants must have a National Senior Certificate and an undergraduate qualification in Financial Management or Financial Accounting. They must have 3 years’ experience in Financial Management at Supervisory level.",
+  "duties": [
+   "Manage debts. Manage revenue. Authorize bank reconciliation services. Compile reports to Provincial Treasury."
+  ],
+  "requirements": [
+   "National Senior Certificate.",
+   "Undergraduate qualification (NQF level 6) in Financial Management/Financial Accounting or equivalent qualification in the relevant field/area as recognized by the South African Qualification Authority (SAQA). 3 years’ experience in Financial Management at Supervisory level.",
+   "BAS certificate/results.",
+   "Valid driver’s license except for people with disability."
+  ],
+  "documents": [
+   "CV in PDF",
+   "Z83 application form"
+  ],
+  "about_employer": "The Office of the Premier (Limpopo) is based in Polokwane and offers a permanent position.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV. Sending documents in formats other than PDF. Only send CVs in PDF format."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

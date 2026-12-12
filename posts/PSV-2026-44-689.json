@@ -2,28 +2,51 @@
  "id": "PSV-2026-44-689",
  "hash": "3c0b558465f5a9b1",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Knowledge of fleet management functions.",
+  "not supported by the advert: Interpretation of reports.",
+  "not supported by the advert: Report writing.",
+  "not supported by the advert: Investigation.",
+  "not supported by the advert: Interpretation of policies.",
+  "not supported by the advert: People management.",
+  "not supported by the advert: Planning and organizing.",
+  "not supported by the advert: Time management.",
+  "not supported by the advert: Strategic planning."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Provincial Treasury (Limpopo) is hiring an Assistant Director: Transport Services. The post is based in Polokwane and involves managing transport services for the province.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 6 qualification in Transport Management or Logistics. They must have 3 years of experience in transport management.",
+  "read_first": "Applicants must have a National Senior Certificate and an NQF level 6 qualification in Transport Management or Logistics. They must have 3 years of experience in transport management. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
-   "Manage GG vehicles. Provide fleet vehicles. Use vehicles effectively. Handle accidents on vehicles. Manage fleet and fuel claims."
+   "Manage and maintain GG vehicles. Provide fleet services. Use vehicles effectively. Handle accidents on GG vehicles. Manage fleet and fuel claims."
   ],
   "requirements": [
-   "National Senior Certificate. NQF level 6 qualification in Transport Management/Logistics. 3 years’ experience in Transport Management. Valid vehicle driver’s license. Knowledge of fleet management functions. Interpretation of reports. Report writing. Investigation. Interpretation of policies. People management. Planning and organizing. Time management. Strategic planning. Policy analysis. Good communication skills."
+   "National Senior Certificate.",
+   "NQF level 6 qualification in Transport Management/Logistics as recognized by SAQA. 3 years’ functional experience in Transport Management.",
+   "Valid vehicle driver’s license (with exception of persons with disabilities).",
+   "Knowledge of fleet management functions.",
+   "Interpretation of reports.",
+   "Report writing.",
+   "Investigation.",
+   "Interpretation of policies.",
+   "People management.",
+   "Planning and organizing.",
+   "Time management.",
+   "Strategic planning."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and offers a permanent position.",
+  "about_employer": "The Provincial Treasury (Limpopo) is a government department responsible for managing financial resources in the province.",
   "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Include a detailed CV with your application.",
-   "Missing the reference number. Quote LPT/205 when applying."
+   "Including knowledge of fleet management functions, interpretation of reports, report writing, investigation, interpretation of policies, people management, planning and organizing, time management, and strategic planning. These are not supported by the advert. Remove these and only include what is stated in the requirements."
   ]
- }
+ },
+ "rules": 2
 }

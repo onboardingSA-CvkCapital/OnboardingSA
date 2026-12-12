@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the reference number DARDLEA/EHN/2026/12/100. Add the reference number to your application. Not attaching a detailed CV. Include a detailed CV with your application. Not quoting the closing date. Apply before 21 December 2026. Not applying online. Use the link provided to apply."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Groundsman in Bushbuckridge North. The job involves maintaining gardens, lawns, trees and outdoor areas.",
   "read_first": "Applicants must have Grade 10/ABET Level 4 or equivalent. Experience is an added advantage. You must apply online. The closing date is 21 December 2026. Reference number DARDLEA/EHN/2026/12/100 must be quoted.",
   "duties": [
@@ -53,5 +50,7 @@
   "mistakes": [
    "Not including the reference number DARDLEA/EHN/2026/12/100. Add the reference number to your application. Not attaching a detailed CV. Include a detailed CV with your application. Not quoting the closing date. Apply before 21 December 2026. Not applying online. Use the link provided to apply."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

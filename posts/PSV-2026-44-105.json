@@ -3,54 +3,48 @@
  "hash": "fd75db8b9e289156",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Including skills not listed as required. Only include qualifications and experience mentioned in the advert.",
-  "not supported by the advert: Mentioning a valid drivers’ license as an advantage. The advert says it is an added advantage, so it is not required.",
-  "not supported by the advert: Including willingness to travel and work extended hours. These are not required, only mentioned as an added advantage."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Home Affairs is hiring a Deputy Director: Business Intelligence in Tshwane. This is a permanent role involving managing data and analytics for the department's operations.",
-  "read_first": "Applicants must have an undergraduate qualification at NQF level 6 in specific fields. They need 3 years of experience in a BI environment.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Home Affairs is hiring a Deputy Director: Business Intelligence in Tshwane. The role involves managing business intelligence operations and data analysis for the department.",
+  "read_first": "Applicants must have an undergraduate qualification at NQF level 6. They must have 3 years’ experience in a BI environment. A valid drivers’ license is an added advantage.",
   "duties": [
-   "Manage coordination of Business Intelligence operations",
-   "Collect, review, and validate customer data",
-   "Monitor analytics and implement new data analysis methods",
-   "Review customer files to ensure data accuracy",
-   "Analyze department processes and report on financials",
-   "Interact with data sources to draw tactical conclusions",
-   "Audit data quality and make user recommendations",
-   "Extract insights from large datasets and create business conclusions",
-   "Conduct risk analysis and collect intelligence data",
-   "Ensure sustainable BI solutions and data visualization"
+   "Manage coordination operations for Business Intelligence.",
+   "Collect, review and validate customer data.",
+   "Monitor analytics and implement new data analysis methods.",
+   "Review customer files to ensure data integrity.",
+   "Analyse department processes and report on analytics and financials.",
+   "Interact with data sources for tactical conclusions.",
+   "Audit data quality and make recommendations.",
+   "Extract insights from datasets and translate into business conclusions.",
+   "Conduct risk analysis and collect intelligence data.",
+   "Ensure sustainable BI solutions and data visualisation."
   ],
   "requirements": [
-   "Undergraduate qualification in Business Management, Public Management, BSc Information Science or Social Sciences at NQF level 6 as recognised by SAQA",
-   "3 Years’ experience in an Assistant Director (Junior Management) level in a Business Intelligence (BI) environment",
-   "Knowledge of the South African Constitution",
-   "Knowledge of Immigration Act, Refugee Act and Citizenship Act",
-   "Sound knowledge and understanding of the Citizenship Act and Identification Act",
-   "Knowledge and understanding of Civic Services legislation and Prescripts",
-   "Knowledge of the Public Service Regulations Act",
-   "Knowledge of IT governance frameworks (COBIT, ITIL, ISO/IEC 20000)",
-   "Knowledge of Service Model, Operating Model, Revenue Model and Delivery Model Design",
-   "Knowledge of the Public Finance Management Act (PFMA) and National Treasury Regulations",
-   "Knowledge of International Immigration Practices",
-   "Knowledge of Government Programme of Action and Medium-Term Expenditure Framework (MTEF)"
+   "Undergraduate qualification in Business Management, Public Management, BSc Information Science or Social Sciences at NQF level 6 as recognised by SAQA. 3 Years’ experience in an Assistant Director (Junior Management) level in a Business Intelligence (BI) environment.",
+   "Knowledge of the South African Constitution.",
+   "Knowledge of Immigration Act, Refugee Act and Citizenship Act.",
+   "Sound knowledge and understanding of the Citizenship Act and Identification Act.",
+   "Knowledge and understanding of Civic Services legislation and Prescripts.",
+   "Knowledge of the Public Service Regulations Act.",
+   "Knowledge of IT governance frameworks (COBIT, ITIL, ISO/IEC 20000).",
+   "Knowledge of Service Model, Operating Model, Revenue Model and Delivery Model Design.",
+   "Knowledge of the Public Finance Management Act (PFMA) and National Treasury Regulations.",
+   "Knowledge of International Immigration Practices.",
+   "Knowledge of Government Programme of Action and Medium-Term Expenditure Framework (MTEF)."
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
-  "about_employer": "The Department of Home Affairs is responsible for immigration, citizenship, and identity services in South Africa.",
+  "about_employer": "The Department of Home Affairs is responsible for managing immigration, citizenship, and identity services in South Africa.",
   "mistakes": [
-   "Including skills not listed as required. Only include qualifications and experience mentioned in the advert.",
-   "Mentioning a valid drivers’ license as an advantage. The advert says it is an added advantage, so it is not required.",
-   "Including willingness to travel and work extended hours. These are not required, only mentioned as an added advantage."
+   "Mentioning a valid drivers’ license as a requirement. It is an added advantage. Mentioning willingness to travel and work extended hours. These are not stated in the advert. Mentioning to use the new Z83 form and attach a detailed CV. These are instructions for how to apply, not requirements."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

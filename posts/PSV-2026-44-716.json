@@ -2,29 +2,29 @@
  "id": "PSV-2026-44-716",
  "hash": "ee2549fd23f10f38",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Mentioning knowledge of programme and project management. Do not include knowledge areas not stated in the advert. Mentioning knowledge of project principles and methodologies. Do not include knowledge areas not stated in the advert. Mentioning knowledge of research and development. Do not include knowledge areas not stated in the advert."
+  "not supported by the advert: Valid driver’s license (except for applicants with disabilities)."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Construction Project Manager Grade A-C. The post is based in Polokwane and involves managing and coordinating construction projects.",
-  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF Level 6 in Built Environment with at least 4 years’ and six months experience. They must also be registered with SACPCMP as a Professional Construction Project Manager.",
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Construction Project Manager Grade A-C. The post is based in Polokwane, Limpopo. The role involves managing and coordinating construction projects.",
+  "read_first": "Applicants must have a Grade 12/Matric and a qualification at NQF Level 6 in Built Environment with at least 4 years’ and six months experience, or NQF Level 7 with at least 4 years’ experience, or NQF Level 8 with at least 3 years’ experience. They must be registered with SACPCMP as a Professional Construction Project Manager.",
   "duties": [
    "Manage and coordinate construction projects.",
+   "Guide project planning, implementation, monitoring, reporting and evaluation.",
    "Create and execute project work plans.",
    "Identify resources and assign responsibilities.",
-   "Manage day-to-day operations.",
-   "Apply project standards to minimize risk.",
+   "Manage daily operational aspects of a project.",
+   "Apply methodology to minimize risk.",
    "Report project progress.",
    "Manage project budget and resources.",
    "Provide inputs for tender administration.",
-   "Liaise with service providers and client departments.",
-   "Maintain record management system."
+   "Liaise with service providers and client departments."
   ],
   "requirements": [
    "Grade 12/Matric.",
@@ -32,15 +32,22 @@
    "NQF Level 7 in Built Environment with at least 4 years’ experience.",
    "NQF Level 8 in Built Environment with at least 3 years’ experience.",
    "Registration with SACPCMP as a Professional Construction Project Manager.",
-   "Valid driver’s license (except for applicants with disabilities)."
+   "Valid driver’s license (except for applicants with disabilities).",
+   "Knowledge of programme and project management.",
+   "Knowledge of project principles and methodologies.",
+   "Knowledge of research and development.",
+   "Knowledge of computer-aided engineering and project applications.",
+   "Knowledge of legal and operational compliance.",
+   "Knowledge of technical report writing."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for provincial maintenance hub and education infrastructure delivery.",
+  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is based in Polokwane. It is responsible for managing construction projects in the province.",
   "mistakes": [
-   "Mentioning knowledge of programme and project management. Do not include knowledge areas not stated in the advert. Mentioning knowledge of project principles and methodologies. Do not include knowledge areas not stated in the advert. Mentioning knowledge of research and development. Do not include knowledge areas not stated in the advert."
+   "Including qualifications not stated in the advert. Only include qualifications listed in the advert. Including experience not stated in the advert. Only include experience listed in the advert."
   ]
- }
+ },
+ "rules": 2
 }

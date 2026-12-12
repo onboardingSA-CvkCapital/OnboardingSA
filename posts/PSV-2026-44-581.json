@@ -2,11 +2,57 @@
  "id": "PSV-2026-44-581",
  "hash": "209926ae8409dcad",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "not supported by the advert: Postgraduate degree in management or administrative management (added advantage).",
+  "not supported by the advert: Valid driver's license except for people with disabilities.",
+  "not supported by the advert: Strategic capability and leadership.",
+  "not supported by the advert: Programme and Project Management.",
+  "not supported by the advert: Financial Management.",
+  "not supported by the advert: Change Management."
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (Limpopo) is hiring a Chief Executive Officer for Sekororo Hospital. The role involves managing clinical and administrative services to improve health outcomes.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus NQF Level 7 qualification in a health-related field. They must be currently registered with the relevant health professional body.",
+  "duties": [
+   "Plan and manage clinical and administrative services.",
+   "Coordinate with the Executive Management team.",
+   "Represent the hospital at provincial and public forums.",
+   "Provide strategic leadership.",
+   "Improve operational efficiency.",
+   "Prepare a strategic plan for the hospital.",
+   "Maximize hospital revenue.",
+   "Manage financial resources within budget.",
+   "Ensure facilities and equipment are maintained.",
+   "Develop human resource policies."
+  ],
+  "requirements": [
+   "National Senior Certificate/Grade 12/Matric plus NQF Level 7 qualification in a health-related field.",
+   "Current registration with the relevant health professional body.",
+   "At least 5 years of experience, 3 of which must be at junior/ASD level in the health sector.",
+   "Postgraduate degree in management or administrative management (added advantage).",
+   "Computer literacy including MS Outlook, Word, Excel and PowerPoint.",
+   "Virtual meeting platforms literacy.",
+   "Valid driver's license except for people with disabilities.",
+   "Knowledge of the National Health Act, Public Finance Management Act (PFMA), and related regulations and policies.",
+   "Strategic capability and leadership.",
+   "Programme and Project Management.",
+   "Financial Management.",
+   "Change Management."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (Limpopo) is responsible for managing health services in the province.",
+  "mistakes": [
+   "Mentioning the salary. Do not include salary details. Mentioning the closing date. Do not include dates. Mentioning the employment type. Do not include employment type details."
+  ]
+ },
+ "rules": 2
 }

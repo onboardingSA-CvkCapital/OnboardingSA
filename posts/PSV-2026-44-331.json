@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the correct reference number. Use AHT/2026 when applying. Not attaching a detailed CV. Include a detailed CV with your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Animal Health Technician. The post is based in various areas across the Free State province. The role involves controlling animal diseases and supporting veterinary services.",
   "read_first": "Applicants must have a National Diploma in Animal Health. They must also be registered with the SA Veterinary Council as Animal Health Technician. A valid driver’s licence Code 08 (EB) is required. 1 to 2 years of post-qualification experience is needed.",
   "duties": [
@@ -39,5 +36,7 @@
   "mistakes": [
    "Not using the correct reference number. Use AHT/2026 when applying. Not attaching a detailed CV. Include a detailed CV with your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

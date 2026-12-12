@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Achievement of targets for business",
-  "not supported by the advert: Understand, read, and anticipate the market and clients’ needs to design and deliver innovative, customized value adding solutions to portfolio of clients",
-  "not supported by the advert: Deliver exceptional service that exceeds clients’ expectations through proactive, innovative, and appropriate solutions"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "FirstRand is hiring an External Sales and Service Advisor OBR in Durban. The role involves delivering exceptional customer service by understanding and responding to individual needs.",
   "read_first": "You must have completed a FSCA recognized FAIS relevant NQF Level 5 Qualification or high qualification. You must have completed the First Level Regulatory Examination.",
   "duties": [
@@ -46,5 +41,7 @@
    "Mentioning Understand and read market and clients’ needs to design and deliver innovative solutions. Do not mention this. Focus on the duties and requirements as stated.",
    "Mentioning Deliver exceptional service through proactive solutions. Do not mention this. Focus on the duties and requirements as stated."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

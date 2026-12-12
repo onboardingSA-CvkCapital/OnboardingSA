@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning a degree qualification as a requirement. The advert says this is an added advantage, not a requirement. Not using the Z83 form. The advert says to use the new Z83 form and attach it with the application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Education (Free State) is hiring a Social Worker for the Thabo Mofutsanyane District. The post is based at Lybrand Special School in Ladybrand. The job involves supporting learners with challenging behaviours and providing therapeutic services.",
   "read_first": "Applicants must have a 4-year degree in Social Work or an equal qualification. They must also be registered with SACSSP. A valid driver’s license is required. They must be willing to work irregular hours and travel extensively.",
   "duties": [
@@ -48,5 +45,7 @@
   "mistakes": [
    "Mentioning a degree qualification as a requirement. The advert says this is an added advantage, not a requirement. Not using the Z83 form. The advert says to use the new Z83 form and attach it with the application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

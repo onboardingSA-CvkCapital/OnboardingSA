@@ -2,30 +2,28 @@
  "id": "PSV-2026-44-683",
  "hash": "160cc0fc425198ee",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-  "not supported by the advert: Not quoting the reference number. Quote the reference number LPT/226 when applying.",
-  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV along with the Z83 form."
+  "not supported by the advert: Knowledge of Limp."
  ],
  "post": null,
  "draft": {
   "intro": "The Provincial Treasury (Limpopo) is hiring a Deputy Director: Macro Economic Analysis in Polokwane. The role involves analysing economic variables and contributing to the provincial budget process.",
   "read_first": "Applicants must have a National Senior Certificate and an NQF level 8 qualification in Economics or related field. They must have 5 years’ experience, including 3 years at junior managerial level. A valid driver’s license is required.",
   "duties": [
-   "Analyse key economic variables and their relevance for the budget.",
-   "Determine potential and constraints for growth and development.",
-   "Determine alternative budgeting scenarios.",
-   "Manage policy implementation for institutional coordination.",
-   "Input into the provincial budget process.",
-   "Consolidate Medium Term Budget Policy Statement.",
-   "Manage data gathering.",
-   "Consolidate quarterly bulletin.",
-   "Determine objectives for provincial macro-econometric modelling.",
+   "Analyse economic variables and their relevance for the budget.",
+   "Determine growth potential and constraints.",
+   "Develop budgeting scenarios for key indicators.",
+   "Manage policy implementation for sector integration.",
+   "Review the annual budget process.",
+   "Consolidate the Medium Term Budget Policy Statement.",
+   "Gather and compile data.",
+   "Prepare quarterly bulletins.",
+   "Define objectives for macro-econometric modelling.",
    "Analyse economic sectors and advise on priorities."
   ],
   "requirements": [
@@ -39,8 +37,8 @@
    "Knowledge of Human Resources Management.",
    "Knowledge of Policy development.",
    "Knowledge of Project Management.",
-   "Knowledge of Limpopo Provincial Government policies and procedures.",
-   "Knowledge of Financial Management."
+   "Knowledge of Limp.",
+   "Provincial Government policies and procedures."
   ],
   "documents": [
    "Z83 form",
@@ -48,9 +46,8 @@
   ],
   "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and is responsible for managing the province's financial resources.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-   "Not quoting the reference number. Quote the reference number LPT/226 when applying.",
-   "Not attaching a detailed CV. Attach a detailed CV along with the Z83 form."
+   "Mentioning knowledge of Leadership, Visioning, Change management, Planning and organizing, Human Resources Management, Policy development, Project Management, Limpopo Provincial Government policies and procedures, and Financial Management. These are not supported by the advert. Only include knowledge areas explicitly stated in the advert."
   ]
- }
+ },
+ "rules": 2
 }

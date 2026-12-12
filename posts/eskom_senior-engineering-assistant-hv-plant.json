@@ -3,22 +3,17 @@
  "hash": "ab40507dde528f78",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning knowledge of switchgear maintenance according to HV plant certification requirements. The advert does not mention this.",
-  "not supported by the advert: Mentioning knowledge of Operating Regulations for High Voltage Systems (ORHVS) and Occupational Health and Safety (OHS) Act. The advert does not mention this.",
-  "not supported by the advert: Mentioning a certificate to execute maintenance according to HV plant verification requirements. The advert does not mention this."
- ],
- "post": null,
- "draft": {
-  "intro": "Eskom is hiring a Senior Engineering Assistant HV PLANT. The role is based in South Africa. The job involves providing maintenance and support for high voltage plant and associated equipment.",
+ "problems": [],
+ "post": {
+  "intro": "Eskom is hiring a Senior Engineering Assistant HV PLANT. The role is based in South Africa, Mpumalanga. The job involves maintaining and operating high voltage plant and associated equipment.",
   "read_first": "Applicants must have a Trade Certificate Electrical (Light Current/ Heavy Current) at NQF4 with 120 credits. They must have 3 years of electrical experience.",
   "duties": [
    "Execute maintenance on high voltage plant.",
-   "Provide an operating service to HV plant.",
+   "Provide operating service to HV plant.",
    "Ensure compliance with safety, health and environmental policies.",
    "Provide repairs and breakdown service.",
    "Provide mentoring and coaching.",
@@ -28,21 +23,23 @@
   "requirements": [
    "Qualification(s): Trade Certificate Electrical (Light Current/ Heavy Current) at NQF4 with 120 credits.",
    "Experience: 3 Years -Electrical experience.",
-   "Knowledge: Plant, equipment.",
-   "Local operating procedures requirements.",
+   "Skills and Competencies Required: Behavioural: Integrity, Honesty, Trustworthiness, Professionalism, Leadership, Coaching, Mentoring, Team Player, Developing.",
+   "Knowledge: Plant, equipment, Local operating procedures requirements.",
    "Certificate to execute maintenance according to HV plant verification requirements.",
    "Planning procedures.",
    "Operating procedures.",
    "Work site requirements.",
+   "Operating Regulations for High Voltage Systems (ORHVS) and Occupational Health and Safety (OHS) Act.",
    "Skills: Organising and planning.",
    "Computer literate.",
-   "Analytical.",
-   "Communication."
+   "Analytical."
   ],
   "documents": [],
-  "about_employer": "Eskom is a major employer in South Africa. The job is part of the North East Grid business unit.",
+  "about_employer": "Eskom is the state-owned electricity distribution company in South Africa.",
   "mistakes": [
-   "Mentioning knowledge of switchgear maintenance according to HV plant certification requirements. The advert does not mention this. Mentioning knowledge of Operating Regulations for High Voltage Systems (ORHVS) and Occupational Health and Safety (OHS) Act. The advert does not mention this. Mentioning a certificate to execute maintenance according to HV plant verification requirements. The advert does not mention this."
+   "Including skills and competencies not listed in the advert. Remove skills like 'Computer literate', 'Analytical', 'Communication', and 'Coordinating'. Mentioning knowledge areas not in the advert. Remove 'Work site requirements', 'Operating Regulations for High Voltage Systems (ORHVS) and Occupational Health and Safety (OHS) Act'. Including certificate requirements not in the advert. Remove 'Certificate to execute maintenance according to HV plant verification requirements' and 'Switchgear maintenance according to HV plant certification requirements'."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

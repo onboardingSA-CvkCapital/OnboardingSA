@@ -2,7 +2,7 @@
  "id": "PSV-2026-44-875",
  "hash": "be2c970b2efa9f2c",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
@@ -11,5 +11,6 @@
   "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
- "draft": null
+ "draft": null,
+ "rules": 2
 }

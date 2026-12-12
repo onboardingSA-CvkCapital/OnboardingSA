@@ -8,19 +8,12 @@
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Applicants must live in the Free State.",
-  "not supported by the advert: No specific qualification is required.",
-  "not supported by the advert: Use the new Z83 form when applying.",
-  "not supported by the advert: Quote reference number GW/2026.",
-  "not supported by the advert: Apply online via the e-Recruitment System.",
-  "not supported by the advert: Not using the Z83 form. Use the new Z83 form when applying.",
-  "not supported by the advert: Not quoting the reference number GW/2026. Include the reference number in your application.",
-  "not supported by the advert: Not applying online. Submit your application via the e-Recruitment System."
+  "not supported by the advert: ABET"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a General Worker. The post is based in Glen, Karee Nursery and Districts. The role involves general maintenance and cleaning tasks.",
-  "read_first": "Applicants must live in the Free State. No specific qualification is required. No experience is needed. Use the new Z83 form when applying. Quote reference number GW/2026. Apply online via the e-Recruitment System.",
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a General Worker. The post is based in Glen, Karee Nursery and Districts. The job involves cleaning, gardening and general maintenance tasks.",
+  "read_first": "Applicants must have a minimum of ABET. No experience is required. You must apply online via the e-Recruitment System.",
   "duties": [
    "Clean government vehicles",
    "Clean workstations",
@@ -40,11 +33,11 @@
    "Z83 form",
    "Detailed CV"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is responsible for agricultural and environmental affairs in the province.",
+  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
   "mistakes": [
-   "Not using the Z83 form. Use the Z83 form.",
-   "Not quoting the reference number GW/2026. Include the reference number in your application.",
-   "Not applying online. Submit your application via the e-Recruitment System."
+   "Assuming applicants must live in the Free State. The advert does not say this. Ignore this assumption.",
+   "Thinking a licence is needed. The advert says no licence is needed. Do not include a licence in your application."
   ]
- }
+ },
+ "rules": 2
 }

@@ -3,45 +3,40 @@
  "hash": "2076f3e64cff39c4",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "HR is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is looking for a Senior Personnel Practitioner: Personnel Administration. The post is based in Tompi Seleka College, Limpopo. The role involves human resource provisioning, conditions of service and planning.",
-  "read_first": "Applicants must have a Grade 12 and an undergraduate qualification in Human Resource Management or equivalent. They must have at least 2-3 years’ experience in HR. They must use the new Z83 form and quote the reference number LDARD 58/12/2026.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Senior Personnel Practitioner: Personnel Administration. The post is based in Tompi Seleka College and involves human resource administration and planning.",
+  "read_first": "Applicants must have a Grade 12 certificate and an undergraduate qualification in Human Resource Management, Public Management/Administration or equivalent. They must have at least 2-3 years’ experience in Human Resource Management.",
   "duties": [
-   "Provide human resource provisioning and utilisation.",
-   "Provide conditions of service.",
-   "Provide human resource planning and information.",
-   "Supervise subordinates.",
-   "Utilise resources in accordance with directives and legislation."
+   "Provide human resource provisioning and utilisation."
   ],
+  "Provide conditions of service.": "Provide human resource planning and information.",
+  "Supervise subordinates.": "Utilise resources in accordance with relevant directives and legislation.",
   "requirements": [
-   "Grade 12.",
-   "Undergraduate (NQF level 6) qualification in Human Resource Management, Public Management/Administration or equivalent as recognised by SAQA.",
-   "Certificate in PERSAL Training.",
-   "At least 2-3 years’ experience in Human Resource Management environment.",
-   "Sound knowledge of Public Service Act, Public Service Regulations, Labour Relations Act, Public Finance Management Act, Pension Law Act, Basic Conditions of Employment Act.",
-   "Experience of legislation impacting Human Resource Management.",
-   "Proven extensive experience in Human Management.",
-   "Thorough understanding of policy analysis.",
-   "People Management.",
-   "Financial Management.",
-   "Problem Solving.",
-   "Planning & organizing."
+   "Grade 12 plus an appropriate undergraduate (NQF level 6) qualification in Human Resource Management, Public Management/Administration or equivalent qualification as recognised by SAQA."
   ],
+  "Certificate in PERSAL Training.": "At least 2-3 years’ experience in Human Resource Management environment.",
+  "Sound and in-depth knowledge of relevant prescripts and understanding of the legislative framework governing the Public Service i.e Public Service Act, Public Service Regulations, Labour Relations Act, Public Finance Management Act, Pension Law Act, Basic Conditions of Employment Act.": "Experience of, and insight into legislation which impacts on Human Resource Management.",
+  "Proven extensive experience in Human Management.": "Thorough understanding of policy analysis.",
+  "People Management.": "Financial Management.",
+  "Problem Solving.": "Planning & organizing.",
+  "Time Management.": "Policy analysis and development.",
+  "Good Communication skills.": "Group dynamics.",
+  "Diversity management.": "Facilitation skills.",
+  "Co-ordination skills.": "Leadership skills",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Tompi Seleka College. It is a government department responsible for agriculture and rural development in Limpopo.",
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Tompi Seleka College and operates in multiple districts across Limpopo.",
   "mistakes": [
-   "Not quoting the reference number LDARD 58/12/2026. Quote the reference number on the application. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV. Not applying through the correct address. Apply through the correct address for your district."
+   "Not quoting the reference number LDARD 58/12/2026. Quote the reference number on your application. Not using the new Z83 form. Use the new Z83 form and attach it with your CV."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

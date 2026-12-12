@@ -2,48 +2,52 @@
  "id": "PSV-2026-44-241",
  "hash": "0a25d08728ef4133",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning financial planning and financial management as a requirement. The advert says this is a requirement, so include it as is."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Water and Sanitation is hiring a Chief Engineer Grade A in Pretoria. The role involves managing technical services and providing engineering support to the water and sanitation sector.",
-  "read_first": "Applicants must have a B Eng/BSc Eng degree or relevant qualification. They need 6 years post qualification experience as a registered professional Engineer. A valid unexpired driver’s license is required.",
+  "read_first": "Applicants must have a B Eng/BSc Eng or relevant qualification. They need 6 years post qualification experience as a registered professional Engineer. A valid unexpired driver’s license is required.",
   "duties": [
-   "Manage technical services at Operations Central."
+   "Manage technical services at Operations Central",
+   "Provide Engineering support to the water and sanitation sector",
+   "Develop strategic business perspectives with recommendations to the Area Office and Cluster",
+   "Evaluate and monitor technical manuals, standard drawings and procedures",
+   "Ensure quality assurance of technical solutions using engineering principles",
+   "Design and prepare engineering technical specifications and manage contracts",
+   "Provide inputs into the budgeting process",
+   "Manage and supervise technological and related personnel and assets",
+   "Manage professional service providers (PSP’s) contracts",
+   "Oversee and manage all work conducted by PSP’s"
   ],
-  "Provide Engineering support to the water and sanitation sector.": "Strategic Development of related business perspectives with recommendations to the Area Office and Cluster.",
-  "Evaluate and monitor existing technical manuals, standard drawings and procedures to incorporate new technology.": "Ensure quality assurance of technical solutions by applying engineering principles.",
-  "Design and prepare engineering technical specifications and managing contracts (GCC/NEC).": "Provide inputs into the budgeting process.",
-  "Manage and supervise technological and related personnel and assets.": "Will include the management of professional service providers (PSP’s) contracts.",
-  "Oversee and manage all work conducted by PSP’s.": "Oversee and monitor all PSP contracts.",
-  "Perform duties away from the office and must be able to travel excessive distances.": "Able to work under pressure to provide technical reports and final drawings within the prescribed time frame.",
-  "Excellent communication skills to communicate with the public, colleagues, and clients.": "requirements",
   "requirements": [
-   "An Engineering Degree (B Eng/BSc Eng) or relevant qualification."
+   "An Engineering Degree (B Eng/BSc Eng) or relevant qualification",
+   "6 years post qualification experience required as a registered professional Engineer",
+   "Compulsory registration with Engineering Council of South Africa (ECSA) as a Professional Engineer",
+   "Disclosure of a valid unexpired driver’s license",
+   "Experience in the planning, design and construction of water resources infrastructure projects",
+   "Extensive experience in project management especially in the project management of large water infrastructure projects",
+   "A detailed understanding of construction procurement processes",
+   "Experience in financial planning and financial management",
+   "Knowledge of project risk analysis and risk management",
+   "Ability to relate with associated professional fields in a multi-disciplinary team",
+   "Site supervision and project close-out",
+   "Knowledge of programme, project and financial management and ability to effectively liaise with a wide range of sector role players"
   ],
-  "6 years post qualification experience required as a registered professional Engineer.": "Compulsory registration with Engineering Council of South Africa (ECSA) as a Professional Engineer.",
-  "The disclosure of a valid unexpired driver’s license.": "Experience in the planning, design and construction of water resources infrastructure projects.",
-  "Extensive experience in project management especially in the project management of large water infrastructure projects.": "A detailed understanding of construction procurement processes.",
-  "Experience in financial planning and financial management.": "Knowledge of project risk analysis and risk management.",
-  "The ability to relate with associated professional fields in a multi-disciplinary team.": "Site supervision and project close-out.",
-  "Knowledge of programme, project and financial management and ability to effectively liaise with a wide range of sector role players.": "Knowledge of the water sector and relevant legislation (including but not limited to the National Water Act (Act No. 36 of 1998), Public Finance Management Act (PFMA) (Act No. 1 of 1999) and National Environmental Management Act (Act 107 of 1998) amongst others.",
-  "Working knowledge of Computer-aided Engineering applications.": "Knowledge of legal compliance in the technical environment.",
-  "Professional judgement.": "Financial Management.",
-  "People management.": "Customer focus and responsiveness.",
-  "Excellent communication skills (written and verbal).": "Strategic capability and leadership.",
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is responsible for managing water and sanitation infrastructure in South Africa.",
+  "about_employer": "The Department of Water and Sanitation is looking for a Chief Engineer Grade A to work in Infrastructure Management.",
   "mistakes": [
-   "Mentioning financial planning and financial management as a requirement. The advert says this is a requirement, so include it as is."
+   "Mentioning financial planning and financial management as a requirement. The advert does not say this is required. Do not include it.",
+   "Not using the Z83 form. The advert says to use the new Z83 form. Include it in your application.",
+   "Not quoting the reference number 211226/06. The advert says to quote this number when applying. Include it in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

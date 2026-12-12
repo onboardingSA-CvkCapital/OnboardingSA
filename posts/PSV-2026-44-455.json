@@ -2,44 +2,48 @@
  "id": "PSV-2026-44-455",
  "hash": "30df12429a2ea0ce",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Assuming applicants must live in Limpopo. The advert does not say this.",
-  "not supported by the advert: Thinking experience is required. The advert does not mention specific years of experience.",
-  "not supported by the advert: Thinking a licence or registration is needed. The advert does not mention any licence or registration."
+  "not supported by the advert: Relevant appropriate tertiary qualification recognised by SAQA will be an added advantage",
+  "not supported by the advert: Exposure in the field will be an added advantage"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring Finance Clerk: Financial and Management Accounting posts. The roles are based in Vhembe District and Capricorn District, and involve financial and accounting support tasks.",
-  "read_first": "Applicants must have a Grade 12 or equivalent qualification. No specific years of experience are mentioned. No licence or registration is required.",
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring Finance Clerk: Financial and Management Accounting posts. The roles are based in Vhembe District and Capricorn District. The job involves financial and management accounting tasks.",
+  "read_first": "Applicants must have a Grade 12 or equivalent qualification. No specific years of experience are mentioned.",
   "duties": [
-   "Record financial accounting transactions. Support salary administration. Support revenue and debts management. Provide budget clerical support."
+   "Record financial accounting transactions",
+   "Support salary administration services",
+   "Support revenue and debts services",
+   "Provide budget clerical support"
   ],
   "requirements": [
-   "Grade 12 or equivalent qualification.",
-   "Relevant appropriate tertiary qualification recognised by SAQA will be an added advantage.",
-   "Exposure in the field will be an added advantage.",
-   "Basic knowledge of financial functions, practices as well as the ability to capture data, operate computer and collate financial statistics.",
-   "Basic knowledge and insight of the Public Service financial legislations, procedures and Treasury regulations (PFMA, DORA, PSA, PSR, PPPFA, Financial Manual).",
-   "Knowledge of basic financial operating systems (PERSAL, BAS, LOGIS etc.).",
-   "Job Knowledge.",
-   "Communication.",
-   "Interpersonal relations.",
-   "Flexibility.",
-   "Teamwork.",
-   "Accuracy."
+   "Grade 12 or equivalent qualification",
+   "Relevant appropriate tertiary qualification recognised by SAQA will be an added advantage",
+   "Exposure in the field will be an added advantage",
+   "Basic knowledge of financial functions, practices, data capture, computer operation and financial statistics collation",
+   "Basic knowledge and insight of Public Service financial legislations, procedures and Treasury regulations (PFMA, DORA, PSA, PSR, PPPFA, Financial Manual)",
+   "Knowledge of basic financial operating systems (PERSAL, BAS, LOGIS etc.)",
+   "Job Knowledge",
+   "Communication",
+   "Interpersonal relations",
+   "Flexibility",
+   "Teamwork",
+   "Accuracy"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is responsible for agricultural and rural development in the province.",
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is responsible for agriculture and rural development in Limpopo.",
   "mistakes": [
-   "Assuming applicants must live in Limpopo. The advert does not say this. Thinking experience is required. The advert does not mention specific years of experience. Thinking a licence or registration is needed. The advert does not mention any licence or registration."
+   "Mentioning tertiary qualifications as an added advantage when the advert says it will be an added advantage. Do not include it as a requirement.",
+   "Mentioning exposure in the field as an added advantage when the advert says it will be an added advantage. Do not include it as a requirement."
   ]
- }
+ },
+ "rules": 2
 }

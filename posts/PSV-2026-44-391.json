@@ -3,17 +3,14 @@
  "hash": "132e69f0b4fc0ef9",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning project management as an advantage instead of a requirement. Only state what is required. Use the new Z83 form instead of an old one. Make sure to include it with your application."
- ],
- "post": null,
- "draft": {
-  "intro": "The Provincial Treasury (Gauteng) is hiring Assistant Directors for Accounting Compliance (Statutory Deductions Management) in Johannesburg. The role involves managing staff, reviewing claims, and ensuring compliance with financial regulations.",
-  "read_first": "Candidates must have a three-year tertiary qualification (NQF level 7) in Accounting or Finance. They must have 3-5 years of experience in Statutory Deductions Management. They must use the new Z83 form when applying.",
+ "problems": [],
+ "post": {
+  "intro": "The Provincial Treasury (Gauteng) is hiring Assistant Directors for Accounting Compliance (Statutory Deductions Management) in Johannesburg. The role involves managing staff, reviewing claim letters, and ensuring compliance with regulations.",
+  "read_first": "Candidates must have a three-year tertiary qualification (NQF level 7) in Accounting or Finance. They must have 3-5 years of experience in Statutory Deductions Management. Experience with PERSAL, BAS and SAP is required.",
   "duties": [
    "Contribute to innovation and project implementation.",
    "Manage staff and ensure achievement of Operational Plan targets.",
@@ -28,15 +25,20 @@
   ],
   "requirements": [
    "A three-year tertiary qualification (NQF level 7) in Accounting/Finance. 3-5 years experience in Statutory Deductions Management environment.",
-   "Experience in use of PERSAL, BAS and SAP."
+   "Experience in use of PERSAL, BAS and SAP.",
+   "Project management will be an advantage."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Gauteng) is based in Johannesburg and offers permanent positions.",
+  "about_employer": "The Provincial Treasury (Gauteng) is based in Johannesburg and is hiring for permanent posts.",
   "mistakes": [
-   "Mentioning project management as an advantage instead of a requirement. Only state what is required. Use the new Z83 form instead of an old one. Make sure to include it with your application."
+   "Mentioning project management as an advantage instead of a requirement. Do not include it as an advantage.",
+   "Not including the reference number REFS/057547 in the application. Include it when submitting your application.",
+   "Not using the new Z83 form. Use the new Z83 form when applying."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -3,17 +3,14 @@
  "hash": "2b5c1886a273df4d",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning knowledge of Public Service Regulations. Remove this as it is not supported by the advert. Mentioning knowledge of Treasury Regulations. Remove this as it is not supported by the advert. Mentioning knowledge of Public Finance Management Act, 1999 (PFMA). Remove this as it is not supported by the advert. Mentioning knowledge of Government Immovable Asset Management Act, 2007. Remove this as it is not supported by the advert. Mentioning knowledge of Provision of Land and Assistance Act, 1993. Remove this as it is not supported by the advert. Mentioning knowledge of State Land Disposal Act, 1961. Remove this as it is not supported by the advert. Mentioning knowledge of any other relevant law. Remove this as it is not supported by the advert. Mentioning skills in project management. Remove this as it is not supported by the advert."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Land Reform and Rural Development is looking for a Deputy Director: Property Holdings and Disposals in Cape Town. The role involves managing property holdings and disposals for state land.",
-  "read_first": "Applicants must have a Bachelor's Degree or National Diploma in Real Estates/Property Management/Property Portfolio Management/Town and Regional Planning, LLB/BProc or related equivalent qualification. They must have at least 3 years' experience at junior management level in property management. A valid driver’s Licence is required.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Land Reform and Rural Development is hiring a Deputy Director for Property Holdings and Disposals in Cape Town. The role involves managing property-related tasks and supporting land reform initiatives.",
+  "read_first": "Applicants must have a Grade 12 Certificate and a Bachelor's Degree or National Diploma in Real Estates/Property Management/Property Portfolio Management/Town and Regional Planning, LLB/BProc or related equivalent qualification. They must have at least 3 years' experience at junior management level in property management and a valid driver’s Licence.",
   "duties": [
    "Manage and process Vesting Applications.",
    "Ensure land use investigations are conducted.",
@@ -22,7 +19,7 @@
    "Provide vesting support to state land custodians.",
    "Manage the disposal of state land.",
    "Determine the usefulness of immovable assets.",
-   "Manage land use inspections.",
+   "Manage and coordinate land use inspections.",
    "Facilitate the disposal of superfluous land.",
    "Process disposal applications."
   ],
@@ -44,9 +41,11 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Land Reform and Rural Development is based in Western Cape (Cape Town). It is looking for a Deputy Director: Property Holdings and Disposals.",
+  "about_employer": "The Department of Land Reform and Rural Development is based in Western Cape (Cape Town). It is looking for a Deputy Director for Property Holdings and Disposals.",
   "mistakes": [
    "Mentioning knowledge of Public Service Regulations. Remove this as it is not supported by the advert. Mentioning knowledge of Treasury Regulations. Remove this as it is not supported by the advert. Mentioning knowledge of Public Finance Management Act, 1999 (PFMA). Remove this as it is not supported by the advert. Mentioning knowledge of Government Immovable Asset Management Act, 2007. Remove this as it is not supported by the advert. Mentioning knowledge of Provision of Land and Assistance Act, 1993. Remove this as it is not supported by the advert. Mentioning knowledge of State Land Disposal Act, 1961. Remove this as it is not supported by the advert. Mentioning knowledge of any other relevant law. Remove this as it is not supported by the advert. Mentioning skills in project management. Remove this as it is not supported by the advert."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

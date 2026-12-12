@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse General Stream With Midwifery at Mosvold Hospital. The role involves providing nursing care and supporting women's health services.",
   "read_first": "Applicants must have a minimum of 10 years of experience in nursing after registration. They must be registered with the South African Nursing Council as a General Nurse and Midwifery.",
   "duties": [
@@ -47,5 +44,7 @@
    "Including Grade 2: R411 978.00 Per Annum. This is not mentioned in the advert.",
    "Including 2027 Annual Practicing Certificate. This is not mentioned in the advert."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -2,53 +2,52 @@
  "id": "PSV-2026-44-775",
  "hash": "ba4c70e5a217894f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the reference number DSAC 2026/04. Add it to your application.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form when applying."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Deputy Director: Museum and Heritage. The post is based in Polokwane and involves managing museum and heritage services across the province.",
-  "read_first": "Applicants must have a NQF level 06/07 qualification in Heritage Studies or related field. They must have at least 3 to 5 years of experience, with 3 years at Assistant Director level. A valid driver's licence is required.",
+  "read_first": "Applicants must have a Grade 12 certificate or equivalent. They must have at least three to five years of experience in a museum and heritage environment, with three years at an Assistant Director level. A valid driver's licence is required unless the applicant has a disability.",
   "duties": [
    "Manage museum and heritage strategies.",
    "Coordinate revitalisation of heritage activities.",
-   "Align programs to address social concerns.",
+   "Align programs to address social issues.",
    "Bridge the gap between government and communities.",
    "Enhance collection and conservation.",
    "Manage heritage sites.",
    "Promote education, research and tourism.",
-   "Lead school outreach programs.",
+   "Lead school and community programs.",
    "Contribute to global initiatives.",
    "Coordinate digital projects."
   ],
   "requirements": [
-   "NQF level 4/Grade 12 certificate or equivalent.",
-   "Undergraduate Qualification (NQF level 06/07) in Heritage Studies/Anthropology/Archaeology/Cultural studies or equivalent.",
-   "At least three (3) - 5 years of experience in Museum and Heritage environment, of which 3 years must be at an Assistant Director level.",
+   "Grade 12 certificate or equivalent.",
+   "Undergraduate qualification in Heritage Studies, Anthropology, Archaeology, Cultural studies or related field at NQF level 06/07.",
+   "At least three to five years of experience in museum and heritage environment.",
+   "Three years must be at Assistant Director level.",
    "Valid driver's licence (except for persons with disabilities).",
    "Sound knowledge of museum, heritage and cultural legislative frameworks.",
    "Strong grounding in Human Resource Management.",
-   "Financial Management and governance principles.",
+   "Knowledge of Financial Management and governance principles.",
    "Applied strategic thinking.",
    "Creative thinking.",
    "Citizen service orientation.",
-   "Decision making.",
-   "Communication and information management."
+   "Decision making."
   ],
   "documents": [
-   "new Z83 form",
+   "Z83 form",
    "detailed CV"
   ],
   "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is an equal opportunity, affirmative action employer with clear employment equity targets.",
   "mistakes": [
-   "Not including the reference number DSAC 2026/04. Add it to your application.",
-   "Not using the new Z83 form. Use the new Z83 form when applying."
+   "Not quoting the reference number DSAC 2026/04. Quote the reference number when applying.",
+   "Not using the new Z83 form. Use the new Z83 form as specified.",
+   "Not attaching a detailed CV. Include a detailed CV with your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

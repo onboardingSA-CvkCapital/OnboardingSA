@@ -3,49 +3,45 @@
  "hash": "4b17aa00e9a3d8a1",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Using the wrong form. Use the new Z83 form.",
-  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV.",
-  "not supported by the advert: Not quoting the reference number. Quote HR 5/1/2/3/46."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Employment and Labour is hiring an Assistant Director: Internal Audit Quality. The post is based in Pretoria, Gauteng. The role involves managing internal audit quality assurance policies and supporting the Audit Committee.",
-  "read_first": "Candidates must have an undergraduate qualification at NQF Level 6 in Internal Audit, Accounting, or Cost and Management Accounting. They must also have 4 years’ experience in internal audits, with 2 years at Senior Practitioner Level. The new Z83 form must be used.",
+  "read_first": "Candidates must have an undergraduate qualification at NQF Level 6 in Internal Audit, Accounting, or Cost and Management Accounting. They must also have 4 years’ experience in internal audits, with 2 years at Senior Practitioner Level. A Statutory Body registration is required. The reference number HR 5/1/2/3/46 must be quoted.",
   "duties": [
-   "Provide inputs for internal audit quality assurance policies and procedures."
+   "Provide inputs for internal audit quality assurance policies.",
+   "Implement internal audit quality assurance procedures.",
+   "Manage promotion of quality assurance within the IA directorate.",
+   "Monitor quality assurance in the IA directorate.",
+   "Coordinate the IA directorate quality assurance program.",
+   "Provide secretariat support to the Audit Committee."
   ],
-  "Implement internal audit quality assurance policies and procedures manuals.": "Manage and monitor the promotion of quality assurance within the IA directorate.",
-  "Coordinate the Internal Audit directorates quality assurance program.": "Provide secretariat support to the Audit Committee.",
   "requirements": [
-   "Undergraduate qualification (NQF Level 6) as recognised by SAQA in Internal Audit/Accounting/Cost and Management Accounting."
+   "Undergraduate qualification (NQF Level 6) in Internal Audit/Accounting/Cost and Management Accounting.",
+   "Internal Audit Technician Certification (IAT).",
+   "Professional Internal Auditor (PIA) as an added advantage.",
+   "Certificate in performing Effective Quality Assessment (PEQA0) or Quality Assurance Assessor/Validator as an added advantage. 4 years’ functional experience in internal audits. 2 years at Senior Practitioner Level in quality assurance environment.",
+   "Statutory Body registration.",
+   "Institute of Internal Auditors registration.",
+   "Knowledge of Compensation Fund policies, procedures, process, global internal audit standards, internal audit charter, customer relationship management, fund governance and risk management, budgeting and financial management, COIDA, relevant stakeholders, Batho Pele Principles, legislative requirements.",
+   "Public Finance Management Act (PFMA) knowledge.",
+   "National Treasury Regulations knowledge.",
+   "Skills in organisational strategic planning and management, information technology management, accounting and finance, communication, internal audit strategic planning and management, audit plan and coordinating assurance efforts, quality assurance and improvement program."
   ],
-  "Internal Audit Technician Certification (IAT) is required.": "Professional Internal Auditor (PIA) as an added advantage.",
-  "Certificate in performing Effective Quality Assessment (PEQA0 OR Quality Assurance Assessor/Validator as an added advantage.": "4 years’ functional experience in Internal Audits of which 2 years must be at Senior Practitioner Level within quality assurance environment.",
-  "Statutory Body.": "Institute of Internal Auditors.",
-  "Knowledge of Compensation Fund policies.": "Knowledge of procedures.",
-  "Knowledge of process.": "Knowledge of global internal audit standards.",
-  "Knowledge of internal audit charter.": "Knowledge of customer relationship management.",
-  "Knowledge of fund governance and risk management.": "Knowledge of budgeting and financial management.",
-  "Knowledge of COIDA.": "Knowledge of relevant stakeholders.",
-  "Knowledge of Batho Pele Principles.": "Knowledge of legislative requirements.",
-  "Knowledge of Public Finance Management Act (PFMA).": "Knowledge of National Treasury Regulations.",
-  "Skills in organisational strategic planning and management.": "Skills in information technology management.",
-  "Skills in accounting and finance.": "Skills in communication.",
-  "Skills in internal audit strategic planning and management.": "Skills in audit plan and coordinating assurance efforts.",
-  "Skills in quality assurance and improvement program.": "",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
   "about_employer": "The Department of Employment and Labour is offering an internship in Pretoria, Gauteng. The stipend is R487,197 a year.",
   "mistakes": [
-   "Using the wrong form. Use the new Z83 form."
-  ],
-  "Not attaching a detailed CV. Attach a detailed CV.": "Not quoting the reference number. Quote HR 5/1/2/3/46."
- }
+   "Not quoting the reference number. Quote HR 5/1/2/3/46.",
+   "Not using the new Z83 form. Use the new Z83 form.",
+   "Public Finance Management Act (PFMA) knowledge is required. Include it in your application."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

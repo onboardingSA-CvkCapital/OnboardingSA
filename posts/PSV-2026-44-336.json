@@ -2,7 +2,7 @@
  "id": "PSV-2026-44-336",
  "hash": "f5c4565547a340c3",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
@@ -14,18 +14,18 @@
  "post": null,
  "draft": {
   "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Biodiversity Officer Production Grade A. The post is based in Sterkfonteindam Nature Reserve, Harrismith, and is permanent.",
-  "read_first": "Applicants must have a Bachelor’s degree or Diploma in Nature Conservation, Environmental Science, Management, Wildlife Management, Geography or Natural Sciences. A valid driver’s license is required. Applications must be submitted using the Z83 form and include a detailed CV.",
+  "read_first": "Applicants must have a Bachelor’s degree or Diploma in Nature Conservation, Environmental Science, Management, Wildlife Management, Geography or Natural Sciences. A valid driver’s license is required.",
   "duties": [
    "Maintain roads, pathways and water availability.",
    "Maintain fences.",
    "Control soil erosion.",
    "Conduct veld management.",
-   "Monitor and manage biodiversity.",
-   "Provide data for decisions.",
+   "Provide data for decision-making.",
    "Maintain ecological processes.",
-   "Implement annual game management.",
+   "Implement annual game management plan.",
    "Plan and monitor fire management.",
-   "Manage risk and security."
+   "Implement resource security plan.",
+   "Enforce environmental legislation."
   ],
   "requirements": [
    "An appropriate Bachelor’s degree/Diploma in Nature Conservation or Environmental Science/Management or Wildlife Management or Geography or Natural Sciences.",
@@ -36,9 +36,10 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is responsible for managing environmental affairs in the province.",
+  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs in the Free State province.",
   "mistakes": [
-   "Not using the Z83 form. Use the Z85 form instead of a regular CV. Not attaching a detailed CV. Include a detailed CV with your application."
+   "Using the wrong reference number. Use DARDEA instead of Z85. Submitting the wrong form. Use the Z83 form instead of Z85."
   ]
- }
+ },
+ "rules": 2
 }

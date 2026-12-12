@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning a driver's license for people with disabilities. People with disabilities do not need a driver's license."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (Limpopo) is hiring an Assistant Director for Human Resource Practice and Administration. The post is based in Nkhensani Hospital and is permanent.",
   "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus NQF level 6 qualification. They must have at least 5 years of experience, including 3 years at supervisory level.",
   "duties": [
@@ -41,5 +38,7 @@
   "mistakes": [
    "Mentioning a driver's license for people with disabilities. People with disabilities do not need a driver's license."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

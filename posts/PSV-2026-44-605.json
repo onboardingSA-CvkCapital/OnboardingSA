@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as instructed. Submitting an incomplete CV. Include all required details in your CV."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (Limpopo) is hiring an Assistant Director: Contract Management. The post is based in Head Office, Limpopo, and involves managing contracts and ensuring compliance with legal and financial guidelines.",
   "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus NQF level 6 qualification. They must have at least 5 years of experience, including 3 years at a supervisory level. A valid driver's license is required unless the applicant has a disability.",
   "duties": [
@@ -48,5 +45,7 @@
   "mistakes": [
    "Not using the new Z83 form. Use the new Z83 form as instructed. Submitting an incomplete CV. Include all required details in your CV."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

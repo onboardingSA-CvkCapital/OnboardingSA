@@ -4,38 +4,33 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-  "not supported by the advert: Not quoting the reference number HO 2026/12/02. Include the reference number when applying.",
-  "not supported by the advert: Sending applications by email, post or hand delivery. Apply only online at https://careers.dcs.gov.za/"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Correctional Services is hiring a Deputy Commissioner: Social Reintegration (Community Liaison) in Pretoria. The role involves managing reintegration programmes and coordinating community corrections.",
-  "read_first": "Applicants must have an undergraduate qualification at NQF level 7 in specific fields. They must have 5 years of senior managerial experience. Applications must use the new Z83 form and include the reference number HO 2026/12/02. Only online applications are accepted.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Correctional Services is hiring a Deputy Commissioner: Social Reintegration (Community Liaison) in Pretoria. The role involves managing reintegration programmes and coordinating community liaison activities.",
+  "read_first": "Applicants must have an undergraduate qualification at NQF level 7 in relevant fields. They must have 5 years of senior managerial experience. Applications must use the new Z83 form and quote the reference number HO 2026/12/02.",
   "duties": [
-   "Manage organisational structure and systems for community corrections.",
+   "Manage organisational structure and systems for Community Corrections.",
    "Administer correctional supervision and parole systems.",
    "Promote stakeholder involvement in reintegration programmes.",
    "Coordinate the Victim-Empowerment Programme.",
    "Develop and implement social reintegration policies."
   ],
   "requirements": [
-   "Undergraduate qualification in Public Administration/Law/Criminology/Criminal Justice/Social Sciences or equivalent. 5 years of senior managerial experience.",
+   "Undergraduate qualification (NQF level 7) in Public Administration/Law/Criminology/Criminal Justice/Social Sciences or equivalent as recognised by SAQA. 5 years of senior managerial experience.",
    "Certificate for entry into Senior Management Services (SMS) from National School of Government (NSG).",
    "Computer literacy.",
    "Valid driver’s licence.",
-   "Understanding of Justice Cluster dynamics.",
-   "Knowledge of Public Service Act and Correctional Service Act 111 of 1998.",
+   "Understanding of the dynamics of the Justice Cluster.",
+   "Understanding of public service policy and legislative framework including the Correctional Service Act 111 of 1998 as amended.",
    "Strategic capability and leadership.",
-   "Communication skills.",
+   "Plan, organise, lead and control.",
+   "Communication skills (verbal and written).",
    "Policy development.",
    "Diversity management.",
-   "Conceptual skills.",
-   "Project and programme management."
+   "Conceptual skills."
   ],
   "documents": [
    "new Z83 form",
@@ -43,8 +38,9 @@
   ],
   "about_employer": "The Department of Correctional Services is responsible for managing correctional services in South Africa. The post is under the Correctional Service Act.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
-  ],
-  "Not quoting the reference number HO 2026/12/02. Include the reference number when applying.": "Sending applications by email, post or hand delivery. Apply only online at https://careers.dcs.gov.za/"
- }
+   "Not using the new Z83 form. Use the correct form as specified. Not quoting the closing date correctly. Mention 21 December 2026 @ 15h45."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

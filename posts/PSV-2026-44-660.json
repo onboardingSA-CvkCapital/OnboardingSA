@@ -2,11 +2,38 @@
  "id": "PSV-2026-44-660",
  "hash": "8144c6600ba5cf94",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Office of the Premier (Limpopo) is hiring an Assistant Director: Inventory Management in Polokwane. The role involves managing inventory and related operations.",
+  "read_first": "Applicants must have a National Senior certificate and an undergraduate qualification at NQF level 6. They must have 3 years’ experience in Supply Chain or Logistics Management. A valid driver’s license is required unless the applicant has a disability.",
+  "duties": [
+   "Monitor ordering and issuing of inventory items.",
+   "Monitor spot-check and stocktaking.",
+   "Manage the disposal of inventory items.",
+   "Manage staff and prepare monthly reports."
+  ],
+  "requirements": [
+   "National Senior certificate.",
+   "Undergraduate qualification at NQF level 6 in Supply Chain/Logistics/Purchasing Management/BCom in Accounting/Business Management/Economics/Cost and Management Accounting/Financial Management or equivalent. 3 years’ experience in Supply Chain/Logistics Management at a Supervisory level.",
+   "LOGIS certificate/results.",
+   "Valid driver’s license.",
+   "People with disability may not need a driver’s license."
+  ],
+  "documents": [
+   "CV in PDF",
+   "Z83 application form",
+   "certified copies"
+  ],
+  "about_employer": "The Office of the Premier (Limpopo) is based in Polokwane and offers a permanent position.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form instead. Submitting documents in formats other than PDF. Only submit a CV in PDF format."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

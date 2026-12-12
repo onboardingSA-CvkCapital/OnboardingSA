@@ -3,57 +3,51 @@
  "hash": "2c49a9d51ddc9192",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "JSON is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture is looking for a Personal Assistant in International Relations and Trade. The role is based in Pretoria, Gauteng. The job involves providing secretarial and administrative support to a senior manager.",
-  "read_first": "Applicants must have a National Diploma in Secretarial/Office Administration/Management (NQF6). They need at least 3 years’ experience in supporting senior management. They must be able to communicate well with people from different backgrounds.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture is hiring a Personal Assistant for an internship in International Relations and Trade. The role is based in Pretoria, Gauteng.",
+  "read_first": "Applicants must have a National Diploma in Secretarial/Office Administration/Management (NQF6). They must have at least 3 years’ experience in supporting senior management.",
   "duties": [
-   "Provide secretarial and receptionist support to the manager."
+   "Provide secretarial and receptionist support to the Manager",
+   "Receive and forward telephone calls appropriately",
+   "Perform advanced typing work",
+   "Ensure office equipment like fax machines and photocopiers are working",
+   "Record the Manager's engagements",
+   "Decide whether to accept, decline, or refer meeting requests",
+   "Coordinate with the Manager on engagements",
+   "Compile realistic appointment schedules",
+   "Render administrative support services",
+   "Ensure information and documents flow effectively between the Manager's office and others"
   ],
-  "Receive and forward telephone calls appropriately while finalising some enquiries.": "Perform advanced typing work.",
-  "Ensure office equipment like fax machines and photocopiers are working properly.": "Record the manager's engagements.",
-  "Decide whether to accept, decline or refer meeting requests based on urgency and importance.": "Coordinate with the manager on engagements and schedules.",
-  "Prepare administrative support services for the manager.": "Ensure information and documents flow effectively between the manager's office and others.",
-  "Keep all documentation secure in line with legislation and policies.": "Compile reports like progress, monthly and management reports.",
-  "Review routine submissions and make notes or recommendations for the manager.": "Respond to enquiries from internal and external stakeholders.",
-  "Draft documents as needed.": "File documents for the manager and the unit.",
-  "Collect and analyse information requested by the manager.": "Clarify instructions and notes on behalf of the manager.",
-  "Coordinate travel arrangements for the manager.": "Prioritise tasks in the manager's office.",
-  "Manage the leave register and telephone accounts for the unit.": "Procure standard items like stationery and refreshments for the manager and unit.",
-  "Obtain necessary signatures on documents like procurement advice and salary reports.": "Support the manager with meeting arrangements.",
-  "Review documents to determine actions or information needed for meetings.": "Collect and compile all necessary documents for the manager.",
-  "Record minutes and decisions, communicate to relevant people and follow up on progress.": "Prepare briefing notes for the manager as required.",
-  "Coordinate logistical arrangements for meetings.": "Support the manager with budget administration.",
-  "Collect and coordinate documents related to the manager's budget.": "Help the manager determine funding requirements for MTEF submissions.",
-  "Keep records of expenditure, monitor spending and alert the manager of over- or under-spending.": "Check and correlate BAS reports to ensure correct expenditure allocation.",
-  "Identify the need to move funds between items, consult the manager and compile draft memos.": "Compare MTEF allocation with requested budget and inform the manager of changes.",
-  "Study relevant public service and departmental documents to ensure proper understanding.": "Stay updated on prescripts, policies and procedures for the manager's work.",
-  "Stay informed about procedures and processes in the manager's office.": "",
   "requirements": [
-   "National Diploma in Secretarial/Office Administration/Management (NQF6)."
+   "National Diploma in Secretarial/Office Administration/Management (NQF6)",
+   "At least 3 years’ experience in supporting senior management",
+   "Knowledge on relevant legislation/policies/prescripts and procedures",
+   "Telephone etiquette",
+   "Basic knowledge on financial administration",
+   "Sound organisational skills",
+   "Computer literacy (MS Office)",
+   "Good interpersonal relations",
+   "High level of reliability",
+   "Written communication, Language skills",
+   "Ability to communicate well with people at different levels and from different backgrounds",
+   "Ability to act with tact and discretion"
   ],
-  "At least 3 years’ experience in supporting senior management.": "Knowledge of relevant legislation, policies, prescripts and procedures.",
-  "Telephone etiquette.": "Basic knowledge of financial administration.",
-  "Sound organisational skills.": "Computer literacy (MS Office).",
-  "Good interpersonal relations.": "High level of reliability.",
-  "Written communication and language skills.": "Ability to communicate with people at different levels and backgrounds.",
-  "Ability to act with tact and discretion.": "Good grooming and presentation.",
-  "Self-management and motivation.": "Ability to work extended hours.",
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Agriculture is offering an internship in Personal Assistant in International Relations and Trade.",
+  "about_employer": "The Department of Agriculture is offering an internship in Personal Assistant for International Relations and Trade.",
   "mistakes": [
-   "Mentioning the need to live in Gauteng. The advert does not state this requirement. Do not assume or include it.",
-   "Including 'EE Target: African Male and Persons with disability' in the JSON. This is a note for the employer, not a requirement for applicants. Do not include it in the requirements section."
+   "Not using the new Z83 form. Use the new Z83 form as specified.",
+   "Not attaching a detailed CV. Include a detailed CV with your application.",
+   "Not quoting the reference number 3/3/1/110/2026. Include the reference number in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

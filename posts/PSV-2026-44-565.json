@@ -2,11 +2,41 @@
  "id": "PSV-2026-44-565",
  "hash": "81ed5480f12fd394",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Education (Limpopo) is hiring Administrative Clerk: Ltsm & Library Services posts. These are permanent roles in Capricorn South; Waterberg; Mogalakwena; Mopani East. The job involves managing LTSM services and records.",
+  "read_first": "Applicants must have a Matric/Grade 12/NQF 4 qualification. No experience is stated. No specific licence or registration is required. No mention of where you must live or age.",
+  "duties": [
+   "Administer LTSM services for schools. Capture and compile requisitions from schools. Keep records on retrieval and retention of LTSM. Compile reports."
+  ],
+  "requirements": [
+   "Matric/Grade 12/NQF 4 level qualification as recognised by SAQA.",
+   "A qualification in Inventory Management will be an added advantage.",
+   "Knowledge of Finance policies, legislations and Treasury Regulations.",
+   "Report writing.",
+   "Good communication skills (verbal and written).",
+   "Good organizing skills.",
+   "Functional computer literacy (Ms word, PowerPoint, Excel and Outlook).",
+   "Treasury Regulations.",
+   "Computer literacy.",
+   "Communication skills (written and verbal).",
+   "Planning and Organizing skills.",
+   "Interpersonal skills"
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Education (Limpopo) is hiring for posts in Institutional Management Governance & Support.",
+  "mistakes": [
+   "Not quoting the reference numbers. Include the reference numbers when applying. Not using the Z83 form. Use the Z83 form as instructed."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

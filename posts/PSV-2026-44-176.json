@@ -4,24 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Have a grade ten (10)/ABET level three (3) or equivalent qualification as recognized by SAQA.",
-  "not supported by the advert: Grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA is an added advantage.",
-  "not supported by the advert: Have relevant experience.",
-  "not supported by the advert: Be semiskilled in plumbing, electrical, bricklaying, carpentry or mechanical trades.",
-  "not supported by the advert: Be willing to learn other trades.",
-  "not supported by the advert: Know the Occupational Health and Safety Act.",
-  "not supported by the advert: Know how to operate power tools.",
-  "not supported by the advert: Use MS Office package.",
-  "not supported by the advert: Have experience with Word processing, Outlook, Power Point and Excel.",
-  "not supported by the advert: Know office administration and building infrastructures layouts.",
-  "not supported by the advert: Understand legislative framework governing Public Service and Batho Pele principles."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Office of the Chief Justice wants a Handyman. The post is based in Gqeberha, Eastern Cape. The job involves general maintenance and repair work at the Labour And Labour Appeals Court.",
   "read_first": "You must have a grade ten (10)/ABET level three (3) or equivalent qualification. You need relevant experience. You must be physically healthy.",
   "duties": [
@@ -58,5 +45,7 @@
   "mistakes": [
    "Not using the new Z83 form. Use the Z83 form as instructed. Not quoting the reference number 2026/200/OCJ. Include the reference number in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

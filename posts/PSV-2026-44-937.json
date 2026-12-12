@@ -2,11 +2,43 @@
  "id": "PSV-2026-44-937",
  "hash": "bff69335fbd6c20f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Office of the Premier (North West) is hiring a Deputy Director for the Ngaka Modiri Molema District. The role is based in Mmabatho and involves managing the District Office and service delivery programmes.",
+  "read_first": "Applicants must have a three-year qualification in Public Administration, Social Science or equivalent at NQF level 6. They must have 6 years’ experience in Service Delivery, with 3 years at Assistant Director level.",
+  "duties": [
+   "Manage coordination of Thuntsha- Lerole Service Delivery programmes.",
+   "Manage functionality assessment of DDM structures.",
+   "Manage Frontline Monitoring & Support Interventions.",
+   "Manage Occupational Health & Safety.",
+   "Manage Risk.",
+   "Manage resolutions of service delivery complaints."
+  ],
+  "requirements": [
+   "Three-year qualification in Public Administration, Social Science or equivalent qualification at NQF level 6 (NQF level and credits). 6 years’ experience in Service Delivery services of which 3 years should be at Assistant Director level.",
+   "Knowledge of Local Government Prescripts.",
+   "Knowledge of PFMA.",
+   "Knowledge of LRA and PSA.",
+   "Skills in Planning and organizing.",
+   "Skills in Management and leadership.",
+   "Skills in People management.",
+   "Skills in Financial management.",
+   "Skills in Computer and Interpersonal skills."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Office of the Premier (North West) is hiring for a permanent post in Mmabatho.",
+  "mistakes": [
+   "Not quoting the reference number NWP/OOP/2026/55. Always include the reference number in your application. Not using the new Z83 form. Use the new Z83 form as specified."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

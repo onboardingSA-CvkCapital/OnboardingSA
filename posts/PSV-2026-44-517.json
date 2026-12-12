@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring HR Records Officer posts in Polokwane. The role involves managing HR documents and personnel files.",
   "read_first": "Applicants must have a Matric and an undergraduate qualification in Library and Information Science or Archives and Records Management. A valid driver’s license is required unless you are a person with disability.",
   "duties": [
@@ -43,5 +40,7 @@
   "mistakes": [
    "Not quoting the reference number COGHSTA 91/26. Always include the reference number in your application. Not using the new Z83 form. Use the new Z83 form as instructed."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

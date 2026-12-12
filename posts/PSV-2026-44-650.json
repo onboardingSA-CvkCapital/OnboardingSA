@@ -2,12 +2,38 @@
  "id": "PSV-2026-44-650",
  "hash": "fa64914466a609f0",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "ZIP is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
+  "ZIP is not in the advert"
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Office of the Premier (Limpopo) is hiring a Deputy Director for Service Standards & Thusong Service Centres in Polokwane. The role involves managing service standards and coordinating service excellence programmes.",
+  "read_first": "Applicants must have a National Senior Certificate and an undergraduate qualification in Public Administration or equivalent. They must have 5 years’ experience in Batho Pele, including 3 years at Assistant Director level. A driver’s license is required unless the applicant has a disability.",
+  "duties": [
+   "Monitor service standards implementation."
+  ],
+  "Coordinate service excellence programmes.": "Coordinate Khaedu Projects implementation.",
+  "Develop SDIPs.": "Monitor SDIPs.",
+  "Manage Thusong Services Centres.": "Coordinate Thusong Services Centres.",
+  "requirements": [
+   "National Senior Certificate."
+  ],
+  "Undergraduate qualification in Public Administration/Public Management (NQF level 6) as recognized by SAQA or equivalent.": "5 years’ experience in Batho Pele.",
+  "3 years’ experience at Assistant Director level or equivalent.": "Driver’s license except for persons with disabilities.",
+  "documents": [
+   "CV in PDF",
+   "Z83 application form"
+  ],
+  "about_employer": "The Office of the Premier (Limpopo) is based in Polokwane and offers a permanent position.",
+  "mistakes": [
+   "Using ZIP files. The advert says only PDF files are accepted. Use a PDF instead."
+  ],
+  "Sending an IMG or JPEG. The advert says these formats are not accepted. Use a PDF instead.": "Not using the new Z83 form. The advert says to use the new Z83 form. Use the new form instead."
+ },
+ "rules": 2
 }

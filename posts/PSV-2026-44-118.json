@@ -3,30 +3,28 @@
  "hash": "bf2336827b858a8b",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number 3/1/1/1/2026/420. Quote the reference number in your application. Sending an application after 21 December 2026 at 16:00. Apply before the closing date."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Land Reform and Rural Development is hiring a Senior Examiner based in Kimberley, Northern Cape. The role involves examining deeds and documents, ensuring compliance with laws, and training subordinates.",
-  "read_first": "Applicants must have a National Diploma in Law or related qualification. They must have 3 years’ experience in first level examination of deeds and documents.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Land Reform and Rural Development is hiring a Senior Examiner in Kimberley, Northern Cape. The role involves examining deeds and documents, checking compliance, and training subordinates.",
+  "read_first": "Applicants must have a Grade 12 Certificate and a National Diploma in Law/National Diploma Deeds Registration Law/Buris/B Proc/LLB or related equivalent qualification. They must have 3 years’ experience in first level examination of deeds and documents.",
   "duties": [
    "Examine deeds and documents.",
    "Check first level examination duties.",
    "Advise conveyancers about non-compliance.",
-   "Compile quality assurance report.",
+   "Pass or reject deeds.",
+   "Compile quality assurance reports.",
    "Update acts, manuals and circulars.",
    "Train subordinates.",
    "Conduct person-to-person training.",
-   "Nominate subordinates for training courses.",
    "Consult with clients.",
    "Discuss notes with conveyancers."
   ],
   "requirements": [
+   "A Grade 12 Certificate.",
    "A National Diploma in Law/National Diploma Deeds Registration Law/Buris/B Proc/LLB or related equivalent qualification. 3 years’ experience in first level examination of deeds and documents.",
    "Knowledge of deeds registration processes and procedures.",
    "Interpretation of statutes.",
@@ -37,16 +35,16 @@
    "Computer literacy skills.",
    "Communication skills.",
    "Organising skills.",
-   "Problem solving skills.",
-   "Interpersonal skills."
+   "Problem solving skills."
   ],
   "documents": [
-   "Z83 form",
-   "detailed CV"
+   "Z83 form. Detailed CV."
   ],
-  "about_employer": "The Department of Land Reform and Rural Development is responsible for land reform and rural development in South Africa.",
+  "about_employer": "The Department of Land Reform and Rural Development is based in Northern Cape Deeds Registry (Kimberley).",
   "mistakes": [
-   "Not quoting the reference number 3/1/1/1/2026/420. Quote the reference number in your application. Sending an application after 21 December 2026 at 16:00. Apply before the closing date."
+   "Mentioning skills not in the advert, such as Computer literacy skills. Add only the skills listed in the advert. Including knowledge not in the advert, such as Interpretation of statutes. Only include the knowledge stated in the advert."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

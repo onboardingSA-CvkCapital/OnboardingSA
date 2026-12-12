@@ -2,11 +2,44 @@
  "id": "PSV-2026-44-802",
  "hash": "8065b02f53dbdb22",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Telecom Operator based in Head Office. The role involves managing telephone services and switchboard operations.",
+  "read_first": "Applicants must have a NQF level 4 certificate or Grade 12 certificate. No experience is mentioned.",
+  "duties": [
+   "Answer incoming calls.",
+   "Transfer calls to the right person.",
+   "Provide information to callers.",
+   "Take and relay messages.",
+   "Keep records of outgoing calls.",
+   "Print and issue telephone accounts.",
+   "Maintain telephone database.",
+   "Allocate pin codes when allowed.",
+   "Report telephone faults to supervisor.",
+   "Notify staff about faulty telephones."
+  ],
+  "requirements": [
+   "NQF level 4 certificate or Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education.",
+   "Ability to operate telephone equipment.",
+   "Basic literacy.",
+   "Good communication skills.",
+   "Helpfulness.",
+   "Politeness."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is an equal opportunity employer with employment equity targets.",
+  "mistakes": [
+   "Not including the reference number DSAC 2026/44. Make sure to include it in your application. Not using the new Z83 form. Use the correct form as requested."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

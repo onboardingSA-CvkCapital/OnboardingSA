@@ -3,40 +3,42 @@
  "hash": "2f60d34fe96edd5a",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z87 form as specified. Not attaching a detailed CV. Include a detailed CV with your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (Limpopo) is hiring Chief Artisan: Infrastructure: Grade A (Shift) posts. The job involves managing maintenance, repairs and facilities at hospitals and PHC facilities.",
-  "read_first": "Applicants must have a Trade Test Certificate and 10 years post qualification as an Artisan/Artisan Foreman. A valid driver's license is required except for people with disabilities. You must apply through the e-Recruitment website.",
+  "read_first": "Applicants must have a Trade Test Certificate and 10 years post qualification as an Artisan/Artisan Foreman. A valid driver's license is required except for people with disabilities.",
   "duties": [
-   "Manage maintenance of grounds, plants and equipment. Manage repairs to equipment and service. Manage physical facilities environment. Supervise human resources."
+   "Manage maintenance of grounds, plants and equipment.",
+   "Manage repairs to equipment and service.",
+   "Coordinate Physical Facilities environment.",
+   "Supervise human resources."
   ],
   "requirements": [
    "Appropriate Trade Test Certificate. 10 years post qualification as an Artisan/Artisan Foreman.",
    "Proven experience in staff supervision.",
    "Willingness to perform standby duties.",
    "A valid driver's license except for people with disabilities.",
-   "Knowledge And Competencies Technical report writing skills.",
-   "Good communication and computer literacy skills (Word, Excel, Outlook).",
+   "Knowledge of technical report writing.",
+   "Good communication and computer literacy skills.",
    "Able to read and interpret manufacturing drawings.",
-   "Knowledge and experience regarding compliance to the Occupational Health and Safety Act workplace is essential.",
-   "Budgeting and financial management.",
+   "Knowledge of compliance to the Occupational Health and Safety Act.",
+   "Budgeting and financial management skills.",
    "Good communication, problem solving and analysis, decision making, planning and organizing skills.",
-   "Mentoring and coaching"
+   "Mentoring and coaching skills."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is hiring for infrastructure roles at hospitals and PHC facilities.",
+  "about_employer": "The Department of Health (Limpopo) is hiring for permanent posts at hospitals and PHC facilities.",
   "mistakes": [
    "Not using the new Z83 form. Use the new Z83 form as specified. Not attaching a detailed CV. Include a detailed CV with your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

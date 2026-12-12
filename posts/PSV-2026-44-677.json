@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Using the wrong form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the reference number. Quote the reference number LPT/394."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Provincial Treasury (Limpopo) is hiring a Deputy Director: Governance Monitoring and Compliance (Departments). The post is based in Polokwane and involves supporting compliance with financial and governance standards.",
   "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Commerce/Accounting/Financial Management/Internal Auditing. They must have 5 years’ experience, including 3 years at junior managerial level. A valid driver’s license is required.",
   "duties": [
@@ -46,5 +43,7 @@
   "mistakes": [
    "Using the wrong form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the reference number. Quote the reference number LPT/394."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

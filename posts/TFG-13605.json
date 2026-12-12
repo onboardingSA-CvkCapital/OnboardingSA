@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Putting learning on the agenda for meetings without confirming it's needed. Check the advert to see which meetings require learning to be on the agenda."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "TFG is hiring a Learning and Development Business Partner in the Western Cape. The role involves creating and managing learning strategies for the Retail business.",
   "read_first": "Applicants must have a BCom Degree in Learning and Development or equivalent. They need more than 8 years of experience in L&D.",
   "duties": [
@@ -45,5 +42,7 @@
   "mistakes": [
    "Putting learning on the agenda for meetings without confirming it's needed. Check the advert to see which meetings require learning to be on the agenda."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

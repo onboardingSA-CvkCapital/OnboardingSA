@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning a fully completed and signed Z83 form and a detailed CV as required. The advert says these are considered but not required.",
-  "not supported by the advert: Including information about shortlisted candidates needing to submit certified documents. The advert does not say this is required.",
-  "not supported by the advert: Adding details about the Pre-entry Certificate. The advert says it is a minimum entry requirement."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Higher Education and Training is looking for a Director: Information, Knowledge and Records Management in Pretoria. The role involves managing information, knowledge and records to help the Department make good decisions and protect its records.",
   "read_first": "Applicants must have a NQF Level 7 qualification in Information Science/Library and Information Studies/Records or Knowledge Management. They must have at least 5 years’ experience in a middle or senior managerial role. A valid driver’s license is required. The Pre-entry Certificate is a minimum entry requirement.",
   "duties": [
@@ -48,5 +43,7 @@
   "mistakes": [
    "Mentioning a fully completed and signed Z83 form and a detailed CV as required. The advert says these are considered but not required. Do not include them in your application unless asked. Including information about shortlisted candidates needing to submit certified documents. The advert does not say this is required. Do not assume this is needed. Adding details about the Pre-entry Certificate. The advert says it is a minimum entry requirement. Do not add extra information about it."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

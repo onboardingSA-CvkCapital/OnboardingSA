@@ -3,31 +3,51 @@
  "hash": "cee7fa302d88144c",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring an Operational Manager Nursing (Primary Health Care) at NGWELEZANA TERTIARY HOSPITAL. The role involves managing nursing services and ensuring quality care in primary health care.",
-  "read_first": "Applicants must have a Senior Certificate / Grade 12. They need a Diploma / Degree in General nursing with SANC registration. They must have at least 9 years of nursing experience, with 5 years after a one-year post-basic qualification. They must live in KwaZulu-Natal.",
+  "read_first": "Applicants must have a Senior Certificate / Grade 12. They must have a Diploma / Degree in General nursing and be registered with SANC as a Professional Nurse. They must have at least 9 years of nursing experience after registration, with at least 5 years after obtaining a one-year post-basic qualification.",
   "duties": [
-   "Work with internal and external stakeholders."
+   "Ensure effective clinical governance through quality improvement processes.",
+   "Monitor and evaluate primary health care services.",
+   "Analyse health policies and develop implementation strategies.",
+   "Manage staff performance according to department policies.",
+   "Manage complaints and norms and standards initiatives.",
+   "Implement disciplinary code and procedures.",
+   "Manage records and submit monthly reports.",
+   "Ensure clean audits.",
+   "Implement disciplinary measures according to labour relations act.",
+   "Reduce the burden of diseases."
   ],
-  "dut3ies": "Manage complaints, ideal clinic, and norms and standards initiatives.",
   "requirements": [
-   "Good interpersonal relations and basic computer skills"
+   "Senior Certificate / Grade 12.",
+   "Diploma / Degree in General nursing that allows registration with SANC as a Professional Nurse.",
+   "Registration with the SANC as a Professional Nurse.",
+   "Post basic qualification in Clinical Nursing Science, Health Assessment, Treatment and Care (Primary Health Care) with a duration of at least one year.",
+   "Current SANC receipt.",
+   "Minimum of 9 years appropriate/recognizable experience in nursing after registration.",
+   "At least 5 years of the period referred to above must be appropriate / recognizable experience after obtaining the one-year post-basic qualification.",
+   "Proof of current and previous working experience endorsed by Human Resource department (certificate of service).",
+   "Applicants must submit confirmation letter of relevant experience from their supervisors in an official letterhead of the employer.",
+   "Basic Computer Skills.",
+   "In depth understanding of nursing legislation and related legal and ethical nursing practices.",
+   "Nursing Act, Health Act."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is responsible for health services in the province.",
+  "about_employer": "",
   "mistakes": [
-   "Including pay details. The advert does not mention pay. Remove it."
+   "Claiming they must live in KwaZulu-Natal. The advert does not say this. Ignore this claim.",
+   "Mentioning dut3ies. This is a typo. Use the correct spelling of duties.",
+   "Listing requirements not in the advert. Only include what the advert says."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

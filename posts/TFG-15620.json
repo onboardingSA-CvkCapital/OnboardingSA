@@ -4,44 +4,41 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the Matric certificate. Make sure to include it.",
-  "not supported by the advert: Not having 3 years of retail experience. Ensure you meet the experience requirement."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "TFG is hiring a Store Manager for a full-time position in North West. The role involves managing a store and ensuring targets are met.",
-  "read_first": "You must have a Matric certificate and at least 3 years of retail experience, with 1 year in store leadership.",
+  "read_first": "You need a Matric certificate. You must have at least 3 years of retail experience, including 1 year in store leadership.",
   "duties": [
-   "Drive turnover to meet targets"
+   "Drive turnover to meet targets.",
+   "Control expenses.",
+   "Manage stock losses.",
+   "Manage staff, including recruitment and performance.",
+   "Execute merchandising strategy.",
+   "Ensure customer satisfaction."
   ],
-  "Control expenses effectively”, ": "Manage stock losses to keep shrinkage within company standards",
-  "Manage staff including recruitment and performance reviews”, ": "Execute in-store merchandising strategies",
-  "Ensure customer satisfaction through good service”, ": "Fulfill customer demands promptly",
   "requirements": [
-   "A Matric certificate"
+   "A Matric certificate.",
+   "Minimum 3 years retail experience with a minimum of 1 year store leadership experience.",
+   "Builds Customer Loyalty.",
+   "Customer Service Delivery.",
+   "Customer Value Management.",
+   "Customer-Focused Approach.",
+   "Effectively Presents Solutions.",
+   "Initiates Compelling Sales Conversations.",
+   "Knows the Buying Influences.",
+   "Leverages Digital Communications with Customers.",
+   "Manages Resistance.",
+   "Managing the Sales Process."
   ],
-  "Minimum 3 years retail experience with a minimum of 1 year store leadership experience”, ": "Builds Customer Loyalty",
-  "Customer Service Delivery”, ": "Customer Value Management",
-  "Customer-Focused Approach”, ": "Effectively Presents Solutions",
-  "Initiates Compelling Sales Conversations”, ": "Knows the Buying Influences",
-  "Leverages Digital Communications with Customers”, ": "Manages Resistance",
-  "Managing the Sales Process”, ": "Navigates Customer Challenges",
-  "Negotiation & Selling”, ": "Planning & Organizing",
-  "Policy & procedures”, ": "Strategic Sales Planning",
-  "Leadership”, ": "Action Oriented - readily takes on new challenges and opportunities with a sense of urgency and eagerness",
-  "Builds Networks - establishes and nurtures internal and external relationships in order to create robust, and mutually beneficial, partnerships”, ": "Customer Focus - understands, anticipates, and meets the needs and expectations of customers",
-  "Directs work - effectively plans, organises and directs the activities of individuals or teams to achieve desired outcomes”, ": "Drives Engagement - inspires, motivates and empowers individuals to go above and beyond for the benefit of the team and the organisation",
-  "Ensures Accountability - takes accountability and ensures others are held to account on agreed upon performance targets”, ": "Optimizes Work Processes - assesses and improves the efficiency, effectiveness, and quality of various work processes",
-  "Values differences - recognises, respects, and appreciates the diverse values, beliefs, and perspectives of others”、“Preference will be given, but not limited to candidates from designated groups in terms of the Employment Equity Act.”, ": "Please ensure your Line Manager is aware and supports your application",
   "documents": [],
   "about_employer": "TFG is hiring for a Store Manager position in North West.",
   "mistakes": [
-   "Not including the Matric certificate. Make sure to include it."
-  ],
-  "Not having 3 years of retail experience. Ensure you meet the experience requirement.": ""
- }
+   "Mentioning people management without stating it is required. The advert does not say managing people is required, only that it is part of the duties. Do not assume requirements not stated. Mentioning leadership as a requirement. The advert lists leadership as a behavior, not a requirement. Do not treat behaviors as requirements."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

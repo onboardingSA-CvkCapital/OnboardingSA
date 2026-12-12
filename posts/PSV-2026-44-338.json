@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Experience in handling a Sec 24G application, an EIA application and registered at least as a EAP Candidate with EAPASA will be an added advantage."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Environmental Officer Production Gr A: Compliance Monitoring posts in Bloemfontein. The job involves monitoring compliance with environmental regulations and carrying out inspections and audits.",
   "read_first": "Applicants must have a Bachelors’ Degree in Environmental Science/Management/Geography/Environmental Law/Nature Conservation or natural resources related course. They must have at least 1 year experience in environmental management compliance and/or enforcement.",
   "duties": [
@@ -42,5 +39,7 @@
   "mistakes": [
    "Not quoting the reference number DARDEA 16/12/26. Always include the reference number when applying. Not using the new Z83 form. Use the new Z83 form as specified."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

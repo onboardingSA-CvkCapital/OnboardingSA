@@ -2,11 +2,50 @@
  "id": "PSV-2026-44-584",
  "hash": "823ac4ac0d1a890c",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is looking for a Deputy Director: Performance Management and Development System. The post is based in Polokwane and is permanent.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus NQF level 6 qualification. They must have at least 5 years relevant experience in Human Resource Management, with 3 years at Junior Management/Assistant Director level.",
+  "duties": [
+   "Develop the operational plan in line with the department's strategic objectives.",
+   "Manage and monitor the performance management and development system.",
+   "Monitor performance review compliance.",
+   "Provide interface between performance agreements and annual performance plans.",
+   "Design and facilitate implementation of incentive systems.",
+   "Coordinate implementation of pay progression processes.",
+   "Facilitate recognition and reward programmes.",
+   "Manage and utilise resources according to directives and legislation."
+  ],
+  "requirements": [
+   "A National Senior Certificate/Grade 12/Matric plus NQF level 6 qualification in Human Resources Management/HRD/Public Administration/Management or equivalent as recognized by SAQA.",
+   "Proven extensive experience (PMDS).",
+   "Proven management competencies and experience.",
+   "Ability to work in a highly pressured environment.",
+   "Client focused HR strategist.",
+   "Thorough understanding of policy formulation and coordination.",
+   "Proven experience or understanding of the health system/sector.",
+   "Good background in turn around and change management strategy.",
+   "Experience of and insight into legislation impacting human resources practices and procedures.",
+   "At least 5 years relevant experience in Human Resource Management, with 3 years at Junior Management/Assistant Director level.",
+   "Computer literacy including MS Outlook, Word, Excel and PowerPoint.",
+   "Literacy in virtual meeting platforms."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (Limpopo) is based in Polokwane.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form.",
+   "Not attaching a detailed CV. Attach a detailed CV.",
+   "Not including the NQF level 6 qualification. Include your qualification as recognized by SAQA."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -2,28 +2,54 @@
  "id": "PSV-2026-44-805",
  "hash": "0c348b06b05cc919",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Driver/Messenger in Polokwane. The job involves driving and delivering items, as well as managing documents.",
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Knowledge.",
+  "not supported by the advert: Core And Process.",
+  "not supported by the advert: Competencies: Knowledge of the city (lies) in which the function will be performed, Organising skills.",
+  "not supported by the advert: Well organised.",
+  "not supported by the advert: Good communication and interpersonal skills.",
+  "not supported by the advert: Basic literacy.",
+  "not supported by the advert: A reliable and creative individual who is prepared to work under pressure and as part of a team"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Driver/Messenger based in Polokwane. The job involves driving and delivering items, as well as managing documents.",
   "read_first": "Applicants must have a Grade 12 certificate or equivalent. They need at least 1-2 years’ driving experience. A valid driver’s licence is required.",
   "duties": [
-   "Drive vehicles to transport people and deliver items. Collect and distribute documents. Do vehicle maintenance and report problems. Inspect vehicles before and after trips. Keep records of trips and mileage. Deliver documents to internal and external parties. Control the movement of documents securely."
+   "Drive vehicles to transport passengers and deliver items.",
+   "Collect and distribute documents.",
+   "Do routine vehicle maintenance.",
+   "Inspect vehicles before and after trips.",
+   "Complete vehicle and goods records.",
+   "Keep trip sheets up to date.",
+   "Deliver documentation to internal and external parties.",
+   "Ensure secure movement of documents."
   ],
   "requirements": [
-   "NQF level 4 or Grade 12 certificate or equivalent qualification. At least 1-2 years’ driving experience. Valid driver’s licence. Knowledge of the city where the function will be performed. Organising skills. Well organised. Good communication and interpersonal skills. Basic literacy. Reliable and creative. Prepared to work under pressure. Work as part of a team."
+   "NQF level 4 or Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education.",
+   "At least 1-2 years’ driving experience.",
+   "A valid driver’s licence.",
+   "Knowledge.",
+   "Core And Process.",
+   "Competencies: Knowledge of the city (lies) in which the function will be performed, Organising skills.",
+   "Well organised.",
+   "Good communication and interpersonal skills.",
+   "Basic literacy.",
+   "A reliable and creative individual who is prepared to work under pressure and as part of a team"
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is an equal opportunity employer with employment equity targets.",
+  "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is an equal opportunity, affirmative action employer with clear employment equity targets.",
   "mistakes": [
-   "Not quoting the reference number DSAC 2026/47. Include the reference number in the application.",
-   "Not using the Z83 form. Use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with the application."
+   "Including competencies not mentioned in the advert. Remove all competency-related lines. Including 'Knowledge' and 'Core And Process' which are not supported by the advert. Remove these lines."
   ]
- }
+ },
+ "rules": 2
 }

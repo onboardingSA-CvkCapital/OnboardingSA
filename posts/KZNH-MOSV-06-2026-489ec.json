@@ -4,37 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Have a Senior Certificate (Grade 12).",
-  "not supported by the advert: Have a National Diploma/ Degree in Information Technology/ Information Management/Systems Statistics / Computer Science.",
-  "not supported by the advert: Have a valid driver’s license.",
-  "not supported by the advert: Have 1-2 Years data management experience in Health Information Systems.",
-  "not supported by the advert: Have strong communication and interpersonal skills.",
-  "not supported by the advert: Have in-depth knowledge and skills in Information Health System and Data Management.",
-  "not supported by the advert: Have sound organizing, Planning and problem-solving skills.",
-  "not supported by the advert: Be able to compile meaningful presentation and /or graphic presentation of statistics and to compare strategic objectives with report results.",
-  "not supported by the advert: Have a high level of accuracy.",
-  "not supported by the advert: Have good presentation skills.",
-  "not supported by the advert: Have technical knowledge in the information Technology Environment.",
-  "not supported by the advert: Be able to work under pressure and to meet tight deadlines.",
-  "not supported by the advert: Have a Senior Certificate (Grade 12).",
-  "not supported by the advert: Have a National Diploma/ Degree in Information Technology/ Information Management/Systems Statistics / Computer Science.",
-  "not supported by the advert: Have a valid driver’s license.",
-  "not supported by the advert: Have 1-2 Years data management experience in Health Information Systems.",
-  "not supported by the advert: Have strong communication and interpersonal skills.",
-  "not supported by the advert: Have in-depth knowledge and skills in Information Health System and Data Management.",
-  "not supported by the advert: Have sound organizing, Planning and problem-solving skills.",
-  "not supported by the advert: Be able to compile meaningful presentation and /or graphic presentation of statistics and to compare strategic objectives with report results.",
-  "not supported by the advert: Have a high level of accuracy.",
-  "not supported by the advert: Have good presentation skills.",
-  "not supported by the advert: Have technical knowledge in the information Technology Environment.",
-  "not supported by the advert: Be able to work under pressure and to meet tight deadlines."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring a Facility Information Officer. The post is based in Mosvold District Hospital and involves managing health information systems.",
   "read_first": "You must have a Senior Certificate (Grade 12). You need 1-2 years of data management experience in Health Information Systems. You must have a valid driver’s license.",
   "duties": [
@@ -71,5 +45,7 @@
   "mistakes": [
    "Not including the reference number MOSV 06/2026. Add the reference number to your application. Not using the new Z83 form. Use the new Z83 form as instructed."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid driver’s license is required."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Chief Director: Research, Training and Capacity Building Services. The role is based in Head Office, Mpumalanga, and involves leading research, training and capacity building services in agriculture, rural development and environment.",
   "read_first": "Applicants must have a postgraduate qualification in Agriculture or equivalent at NQF Level 7. They must have at least 5 years of senior management experience and 5 years in research and training. A valid driver’s license is required. Applications must be submitted online with a detailed CV.",
   "duties": [
@@ -55,5 +52,7 @@
    "Not attaching a detailed CV. Attach a detailed CV with your application.",
    "Not having foreign qualifications evaluated by SAQA. Ensure foreign qualifications are evaluated by SAQA before applying."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

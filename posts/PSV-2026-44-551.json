@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning skills like Supervision, Negotiation, Client Orientation, Facilitation, Computer Literacy, Communication, and Analytical. Do not include these in your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Education (Limpopo) is hiring a Provisioning Administration Officer: Acquisition Management. The post is based in Polokwane and involves managing procurement processes.",
   "read_first": "Applicants must have a Matric/Grade 12 and a NQF level 6 Qualification in Supply Chain Management/Finance/Public/Business Management. They must have at least 02 years of relevant experience in a finance environment. A valid driver’s licence is required unless the applicant has a disability.",
   "duties": [
@@ -36,5 +33,7 @@
   "mistakes": [
    "Mentioning skills like Supervision, Negotiation, Client Orientation, Facilitation, Computer Literacy, Communication, and Analytical. Do not include these in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

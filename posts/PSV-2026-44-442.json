@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number LDARD 69/12/2026. Add the reference number to your application.",
-  "not supported by the advert: Applying after 21 December 2026. Submit your application before the closing date."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is looking for a Farm Manager based in Madzivhandila College. The role involves managing agricultural activities and supporting research and training.",
   "read_first": "Applicants must have a National Diploma (NQF level 6) in agriculture or equivalent. They must have at least 3 years of supervisory experience. They must quote the reference number LDARD 69/12/2026 on their application.",
   "duties": [
@@ -45,5 +41,7 @@
   "mistakes": [
    "Not quoting the reference number LDARD 69/12/2026. Add the reference number to your application. Applying after 21 December 2026. Submit your application before the closing date."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

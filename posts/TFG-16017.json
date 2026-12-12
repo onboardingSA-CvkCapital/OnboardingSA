@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including cross function HR knowledge. Include it in your application. Not showing good MS Office (Excel) skills. Highlight these in your application. Not mentioning TFG business context understanding. Make sure to include this."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "TFG is hiring an HR Consultant based in Western Cape. The role involves ensuring compliance with policies and supporting line managers and employees with self-service options.",
   "read_first": "You must have 2 to 3 years’ experience as an HR Generalist. Cross function HR knowledge is required. Good MS Office (Excel) skills are needed. Understanding of the TFG business context is required.",
   "duties": [
@@ -45,5 +42,7 @@
   "mistakes": [
    "Not including cross function HR knowledge. Include it in your application. Not showing good MS Office (Excel) skills. Highlight these in your application. Not mentioning TFG business context understanding. Make sure to include this."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

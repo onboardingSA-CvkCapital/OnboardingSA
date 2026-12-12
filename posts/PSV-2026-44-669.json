@@ -2,12 +2,39 @@
  "id": "PSV-2026-44-669",
  "hash": "4ed8b42765d4808b",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "the number 18 is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Office of the Premier (Limpopo) is hiring a Messenger: General Records in Polokwane. The job involves sorting, collecting and delivering mail and documents.",
+  "read_first": "You must have Grade 10 (NQF 3) or equivalent. No experience is mentioned.",
+  "duties": [
+   "Provide messenger services to the Sub-Directorate.",
+   "Sort and arrange correspondences in the registry.",
+   "Collect, distribute and circulate correspondences.",
+   "Record and control correspondence register.",
+   "Sort mail, files, documents and parcels.",
+   "Ensure items to be collected are sealed and addressed.",
+   "Collect mail, files, documents and parcels from addressor.",
+   "Deliver mail, files, documents and parcels to addressees.",
+   "Ensure recipients sign on the delivery book.",
+   "Record contents and physical addresses in the delivery book."
+  ],
+  "requirements": [
+   "Have Grade 10 (NQF 3) or equivalent. No other qualifications are mentioned."
+  ],
+  "documents": [
+   "CV in PDF",
+   "Z83 application form"
+  ],
+  "about_employer": "The Office of the Premier (Limpopo) is based in Polokwane and offers a permanent position.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form instead. Sending documents in formats other than PDF. Only send CVs in PDF format."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

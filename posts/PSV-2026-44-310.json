@@ -2,53 +2,50 @@
  "id": "PSV-2026-44-310",
  "hash": "a0aae185f7fefe8e",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Use the new Z83 form and attach a detailed CV.",
-  "not supported by the advert: Sending applications to the recruitment email address. Do not send any applications to this email address as they will be considered lost.",
-  "not supported by the advert: Applying after the closing date. Applications received after 21 December 2026 will not be considered."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring a Provisioning Admin Officer: SCM Clerk Supervisor (Scm - Demand & Acquisition) in Qonce. The role involves managing procurement processes and ensuring compliance with regulations.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring a Provisioning Admin Officer: SCM Clerk Supervisor (Scm - Demand & Acquisition) based in Qonce. The role involves managing procurement processes and ensuring compliance with regulations.",
   "read_first": "Applicants must have a National Senior Certificate plus National Diploma (NQF Level 6) in relevant fields. They must have 1 to 2 years’ experience in Supply Chain Management. A valid driving license (Code 8) is required.",
   "duties": [
    "Procure goods and services for the district.",
    "Ensure compliance with procurement regulations.",
-   "Register suppliers with Central Supplier Database and LOGIS.",
-   "Help end users create requisitions on LOGIS.",
+   "Use LOGIS to manage suppliers and requisitions.",
+   "Assist end users in creating requisitions.",
    "Link requisitions to procurement memorandums.",
-   "Receive and issue Request for Quotations.",
-   "Evaluate RFQs according to prescripts.",
-   "Prepare specifications and terms of reference.",
-   "Check quotations for accuracy.",
-   "Set validity periods for procurement."
+   "Receive and evaluate Request for Quotations.",
+   "Verify quotations for accuracy.",
+   "Set correct validity periods for procurement.",
+   "Compile and implement the District Demand Management Plan.",
+   "Conduct market analysis for department commodities."
   ],
   "requirements": [
-   "National Senior Certificate plus National Diploma (NQF Level 6) as recognized by SAQA) in Supply Chain Management, Public Management, Logistics, Purchasing Management, Financial Management. 1 to 2 years’ relevant experience in Supply Chain Management.",
-   "Good understanding of government regulatory framework.",
-   "Knowledge of public service legislations, prescripts, procedures and processes.",
+   "National Senior Certificate plus National Diploma (NQF Level 6) in Supply Chain Management, Public Management, Logistics, Purchasing Management, or Financial Management. 1 to 2 years’ experience in Supply Chain Management.",
+   "Understanding of government regulatory framework.",
+   "Knowledge of public service legislations, prescripts, procedures, and processes.",
    "Knowledge of Supply Chain Management Framework.",
    "Knowledge of BAS and LOGIS systems.",
-   "Basic knowledge of financial management.",
-   "Computer Literacy.",
-   "Excellent Communication Skills.",
-   "Interpersonal Skills.",
+   "Basic financial management knowledge.",
+   "Computer literacy.",
+   "Excellent communication skills.",
+   "Interpersonal skills.",
    "Understanding of prescripts.",
-   "Presentation Skills.",
-   "Conflict Management."
+   "Presentation skills.",
+   "Conflict management."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is based in Qonce and is responsible for managing sports, recreation, arts and culture activities in the Eastern Cape province.",
+  "about_employer": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is based in Qonce and is responsible for managing sports, recreation, arts, and culture activities in the Eastern Cape province.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV. Sending applications to the recruitment email address. Do not send any applications to this email address as they will be considered lost. Applying after the closing date. Applications received after 21 December 2026 will not be considered."
+   "Not using the new Z83 form. Use the new Z83 form as specified. Sending applications to the wrong email address. Do not send applications to recruitment@ecscrac.gov.za as they will be considered lost."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Assess and emotional and behavioural challenges will be an added advantage."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Education (Free State) is hiring a Child and Youth Care Worker Grade 1. The post is based in Rosenhof Special school and Jimmie Roos Special School.",
   "read_first": "You must have a Grade 12 Certificate and a Child Youth & Care Certificate or equivalent qualification. You need 3 years’ experience working with youth with severe barriers to learning.",
   "duties": [
@@ -36,5 +33,7 @@
   "mistakes": [
    "Not quoting the correct reference numbers. Use PS15/2026/03 and PS15/2026/04. Not using the new Z83 form. Use the new Z83 form as specified."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

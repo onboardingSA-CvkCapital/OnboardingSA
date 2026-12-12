@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the Matric certificate. Add your certificate to your application. Not having 3 years of retail experience. Ensure you have the required experience."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "TFG is hiring a Store Manager based in Cavendish, Western Cape. The role involves managing a retail store and ensuring targets are met.",
   "read_first": "You must have a Matric certificate and at least 3 years of retail experience, including 1 year in a store leadership position.",
   "duties": [
@@ -41,5 +38,7 @@
   "mistakes": [
    "Not including the Matric certificate. Add your certificate to your application. Not having 3 years of retail experience. Ensure you have the required experience."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

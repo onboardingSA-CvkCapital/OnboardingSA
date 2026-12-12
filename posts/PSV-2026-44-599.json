@@ -2,11 +2,45 @@
  "id": "PSV-2026-44-599",
  "hash": "bf6fc11d6b4df073",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is hiring Professional Nurse Hospital posts in various specialties. These are permanent roles at different hospitals across Limpopo.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus Basic R425 qualification in nursing. They must have at least 4 years of nursing experience for Grade 1 and 14 years for Grade 2. They must also have a post-basic qualification in one of the specified specialties with at least 1 year of experience.",
+  "duties": [
+   "Provide direction and supervision for the nursing plan.",
+   "Implement standards for quality nursing.",
+   "Practice nursing according to laws and regulations.",
+   "Maintain good relationships with stakeholders.",
+   "Use resources efficiently and effectively."
+  ],
+  "requirements": [
+   "Qualification and Experience: National Senior Certificate/Grade 12/Matric plus Basic R425 qualification in nursing or equivalent.",
+   "Post-basic nursing qualification in one of the specified specialties with at least 1 year of experience.",
+   "Current registration with the South African Nursing Council [SANC] as Professional Nurse.",
+   "Experience for Grade 1: at least 4 years of nursing experience after registration.",
+   "Experience for Grade 2: at least 14 years of nursing experience after registration and at least 10 years of experience after obtaining the 1-year post-basic qualification.",
+   "Knowledge of nursing care processes and procedures.",
+   "Knowledge of nursing statutes and other relevant legal frameworks such as: Nursing Act.",
+   "Health Act.",
+   "Occupational Health and Safety Act.",
+   "Patients’ right charter.",
+   "Batho Pele principles.",
+   "Public service regulations 2016."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (Limpopo) is hiring for various tertiary, regional and specialised hospitals across Limpopo.",
+  "mistakes": [
+   "Mentioning willingness to work extra hours on short notice. Do not include this as it is not in the advert. Mentioning ability to work shifts including night duty and public holidays. Do not include this as it is not in the advert."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

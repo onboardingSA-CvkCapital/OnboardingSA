@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not stating the Bachelor of Science qualification clearly. Mention your qualification in your application. Not including 2-3 years of relevant experience. Include your experience in your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "SAB is hiring a Packaging Lab Specialist based in Alrode Brewery. The role involves supporting business strategy through Supply Chain and Trade expertise to enhance the competitive position of AB InBev brands.",
   "read_first": "Applicants must have a Bachelor of Science in Chemistry and Microbiology or equivalent. They must have 2-3 years of experience in Laboratory, Brewing or Packaging operation.",
   "duties": [
@@ -37,5 +34,7 @@
   "mistakes": [
    "Not stating the Bachelor of Science qualification clearly. Mention your qualification in your application. Not including 2-3 years of relevant experience. Include your experience in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

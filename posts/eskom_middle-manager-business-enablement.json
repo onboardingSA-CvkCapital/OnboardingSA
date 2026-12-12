@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Applicants must have a B Degree/B Tech/Advanced Diploma in Finance/Commerce/Marketing/Business Management/Business Administration/Business Administration at NQF7 with 360 credits. They must have 7 years of management-level experience in strategy management.",
-  "not supported by the advert: Not including the reference number in the application. Add the reference number 50923113LM to your application. Applying without the required qualification. Ensure your qualification is a B Degree/B Tech/Advanced Diploma in Finance/Commerce/Marketing/Business Management/Business Administration/Business Administration at NQF7 with 360 credits."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is hiring for a Middle-Manager Business Enablement role in Sunninghill, Gauteng. The job involves managing and coordinating resources to provide quality business enablement services.",
   "read_first": "Applicants must have a B Degree/B Tech/Advanced Diploma in Finance/Commerce/Marketing/Business Management/Business Administration/Business Administration at NQF7 with 360 credits. They must have 7 years of management-level experience in strategy management.",
   "duties": [
@@ -32,5 +28,7 @@
   "mistakes": [
    "Not including the reference number in the application. Add the reference number 50923113LM to your application. Applying without the required qualification. Ensure your qualification is a B Degree/B Tech/Advanced Diploma in Finance/Commerce/Marketing/Business Management/Business Administration/Business Administration at NQF7 with 360 credits."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

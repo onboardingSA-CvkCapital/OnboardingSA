@@ -3,37 +3,41 @@
  "hash": "b8728a8de7728300",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Including competencies not mentioned in the advert, such as Sound and in-depth knowledge of relevant prescripts. Remove these.",
-  "not supported by the advert: Including legislative frameworks not mentioned in the advert, such as Public Service Act, Labour Relations Act, and PFMA. Remove these.",
-  "not supported by the advert: Including skills not mentioned in the advert, such as Negotiation skills, Presentation skills, People management skills, and Time management. Remove these."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Property Inspector in Polokwane. The role involves inspecting rented residential buildings and handling rental disputes.",
-  "read_first": "Applicants must have a Matric and an undergraduate qualification in Built environment (NQF 6). They must have at least 2 years of relevant experience. A valid driver’s license is required, except for persons with disabilities.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Property Inspector in Polokwane. The job involves inspecting buildings and handling rental disputes.",
+  "read_first": "Applicants must have Matric and an undergraduate qualification in Built environment (NQF 6). They must have at least 2 years of relevant experience. A valid driver’s license is required, except for people with disabilities.",
   "duties": [
-   "Inspect rented residential buildings. Investigate rental disputes between landlords and tenants. Evaluate property and comparable rentals."
+   "Inspect rented residential buildings. Investigate rental disputes between landlords and tenants. Evaluate property values according to the Rental Housing Act."
   ],
   "requirements": [
    "Matric plus an undergraduate qualification (NQF 6) in Built environment as recognized by SAQA.",
    "At least 2 years relevant experience.",
    "Valid driver’s license (with exception of person with disability).",
-   "Core And Process."
+   "Sound and in-depth knowledge of relevant prescripts.",
+   "Application of the legislative framework governing the public service e.g.",
+   "Public Service Act.",
+   "Labour Relations Act.",
+   "PFMA.",
+   "Negotiation skills.",
+   "Presentation skills.",
+   "People management skills.",
+   "Time management."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The employer is the Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo).",
+  "about_employer": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is based in Polokwane.",
   "mistakes": [
-   "Including competencies not mentioned in the advert, such as Sound and in-depth knowledge of relevant prescripts. Remove these.",
-   "Including legislative frameworks not mentioned in the advert, such as Public Service Act, Labour Relations Act, and PFMA. Remove these.",
-   "Including skills not mentioned in the advert, such as Negotiation skills, Presentation skills, People management skills, and Time management. Remove these."
+   "Including 'Core And Process' in requirements. Remove this part.",
+   "Not using the new Z83 form. Use the new Z83 form instead."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

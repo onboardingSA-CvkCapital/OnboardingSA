@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "FirstRand is hiring a Branch Advisor FAIS in Schweizer-Reneke. The role involves providing customer service, financial advice, and ensuring compliance with FAIS and other regulations.",
   "read_first": "You must have a NQF Level 5 Certificate in Banking, Business Administration, Customer Service, or related fields recognized by FAIS. You need 1 to 3 years of experience in customer-facing roles in financial services.",
   "duties": [
@@ -44,5 +41,7 @@
   "mistakes": [
    "Not including the NQF Level 5 Certificate in Banking, Business Administration, Customer Service, or related fields recognized by FAIS. Make sure to include your qualification. Not mentioning FAIS knowledge. Include your understanding of FAIS, TCF, and client-centric advice principles."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

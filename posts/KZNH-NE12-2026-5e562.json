@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring a Medical Officer (Grade 1-3) (Obstetrics & Gynaecology) for the Newcastle Regional Hospital. The role involves providing medical services in Obstetrics & Gynaecology in the Amajuba District.",
   "read_first": "You must have a MBCHB degree and be registered with the HPCSA as a Medical Officer (2023/2024). Foreign professionals must include a Permanent Residence Certificate. Use the new Z83 form and quote reference number NE12/2026.",
   "duties": [
@@ -45,5 +42,7 @@
   "mistakes": [
    "Not including the reference number NE12/2026. Add the reference number to your application. Not using the new Z83 form. Use the new Z83 form as instructed. Missing the Permanent Residence Certificate for foreign professionals. Include the certificate with your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

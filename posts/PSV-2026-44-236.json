@@ -3,24 +3,19 @@
  "hash": "94caef5fc20d3bea",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form.",
-  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV.",
-  "not supported by the advert: Not quoting the reference number 211226/01. Quote the reference number 211226/01."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Water and Sanitation is hiring a Chief Director for Water Resources Infrastructure Operations and Maintenance in Pretoria Head Office. The role involves managing water resources infrastructure and ensuring the safe operation of dams.",
-  "read_first": "Applicants must have a bachelor’s degree in Civil Engineering or relevant field. They must have 5 to 10 years’ experience in water engineering and 5 years at a senior managerial level.",
+  "read_first": "Applicants must have a bachelor’s degree in Civil Engineering or related field. They must have 5 to 10 years’ experience in water engineering and 5 years at a senior managerial level.",
   "duties": [
    "Manage water resources infrastructure operations and maintenance.",
    "Manage dams and surrounding areas for environmental and social goals.",
    "Rehabilitate and refurbish infrastructure for sustainable water supply.",
-   "Ensure dam safety according to approved legislation.",
+   "Ensure dam safety compliance with legislation.",
    "Provide business planning and management for the Chief Directorate."
   ],
   "requirements": [
@@ -28,7 +23,7 @@
    "At least five (5) to 10 years’ post qualification experience in water engineering. 5 years of experience at a senior managerial level.",
    "Successful completion of the Pre-entry Certificate for SMS as endorsed by the National School of Government.",
    "Experience in water resources infrastructure operations and maintenance.",
-   "Understanding of water engineering and water resource systems including dams, rivers, pumps, tunnels, pipelines.",
+   "Understanding of water engineering and water resource systems (dams, rivers, pumps, tunnels, pipelines).",
    "Understanding of practical engineering principles.",
    "Knowledge of project and programme management.",
    "Understanding of project finance.",
@@ -37,13 +32,15 @@
    "Understanding of procurement."
   ],
   "documents": [
-   "Z83 form",
-   "detailed CV"
+   "detailed CV",
+   "Z83 form"
   ],
-  "about_employer": "The Department of Water and Sanitation is responsible for managing water resources infrastructure and ensuring the safe operation of dams.",
+  "about_employer": "The Department of Water and Sanitation is responsible for managing water resources infrastructure and ensuring dam safety across the country.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form."
-  ],
-  "Not attaching a detailed CV. Attach a detailed CV.": "Not quoting the reference number 211226/01. Quote the reference number 211226/01."
- }
+   "Not attaching a detailed CV. Attach a detailed CV.",
+   "Not quoting the reference number 211226/01. Quote the reference number 211226/01."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

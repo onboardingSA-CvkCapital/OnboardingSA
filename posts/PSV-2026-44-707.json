@@ -2,11 +2,52 @@
  "id": "PSV-2026-44-707",
  "hash": "2d7f76e06cf88d39",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Director: Capricorn District. The role is based in Polokwane and involves managing infrastructure and property management projects across the province.",
+  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 7. They must have 05 years of experience in middle or senior management.",
+  "duties": [
+   "Provide project and programme support.",
+   "Implement project and programme management systems.",
+   "Develop governance standards for infrastructure delivery.",
+   "Set quality and safety standards.",
+   "Manage document management systems.",
+   "Map business processes for infrastructure delivery.",
+   "Create standardised operating procedure manuals.",
+   "Improve infrastructure and property management.",
+   "Provide reports on project progress.",
+   "Manage district coordination services."
+  ],
+  "requirements": [
+   "Grade 12/Matric and a qualification at NQF level 7 as recognised by SAQA. 05 years of experience at a middle/senior managerial level.",
+   "Valid driver’s license with the exception of applicants with disabilities.",
+   "Sound and in-depth knowledge of relevant prescripts.",
+   "Knowledge of the legislative framework governing the Public Service such as: Public Finance Management Act.",
+   "Treasury Notes.",
+   "Labour Relations Act.",
+   "Public Service Act.",
+   "Promotion of Access to Information Act.",
+   "Public Service Regulations.",
+   "Government Immovable Assets Management Act (GIAMA).",
+   "Strategic capability and leadership.",
+   "Programme and Project Management."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for managing infrastructure and property management projects across the province.",
+  "mistakes": [
+   "Not quoting the reference number S.4/3/11/4. Include the reference number in your application.",
+   "Not using the new Z83 form. Use the new Z83 form as specified.",
+   "Not attaching a detailed CV. Include a detailed CV with your application."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

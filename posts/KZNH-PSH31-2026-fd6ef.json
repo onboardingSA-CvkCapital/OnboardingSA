@@ -6,51 +6,50 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form.",
-  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV.",
-  "not supported by the advert: Not quoting the reference number PSH31/2026. Quote the reference number PSH31/2026."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Clinical Programme Coordinator - Infection Control. The post is based at PORT SHEPSTONE REGIONAL HOSPITAL and is permanent.",
-  "read_first": "You must have a Diploma / Degree in General Nursing and Midwifery. You must be registered with the SANC as a General Nurse and Midwife or Accoucher. You must have at least 7 years’ experience as a professional nurse and midwife. You must quote the reference number PSH31/2026.",
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Clinical Programme Coordinator - Infection Control. The post is based at PORT SHEPSTONE REGIONAL HOSPITAL and involves managing infection control programmes and ensuring compliance with health regulations.",
+  "read_first": "Applicants must have a Diploma / Degree in General Nursing and Midwifery and be registered with the SANC as a General Nurse and Midwife or Accoucher. They must have at least 7 years’ experience as a professional nurse and midwife. A valid unendorsed Code B Driver’s license and computer certificate are required.",
   "duties": [
-   "Coordinate implementation of the hospital IPC programme",
-   "Maintain an annual IPC plan",
-   "Support an effective IPC Committee",
-   "Ensure policies and guidelines are implemented",
-   "Provide regular reports to hospital management",
-   "Conduct HAI surveillance",
-   "Monitor trends and infection hotspots",
-   "Analyse data",
-   "Initiate corrective interventions",
-   "Provide monthly/quarterly surveillance reports"
+   "Coordinate infection control programmes.",
+   "Maintain an annual infection control plan.",
+   "Support the IPC Committee.",
+   "Ensure policies and guidelines are followed.",
+   "Provide regular reports to management.",
+   "Conduct healthcare-associated infection surveillance.",
+   "Monitor infection trends and hotspots.",
+   "Analyse data and initiate corrective actions.",
+   "Provide monthly/quarterly reports.",
+   "Ensure early detection of outbreaks."
   ],
   "requirements": [
-   "Grade 12 / Matric Certificate or equivalent",
-   "Diploma / Degree in General Nursing and Midwifery",
-   "Registration with the SANC as a General Nurse and Midwife or Accoucher",
-   "At least 7 years’ experience as a professional nurse and midwife",
-   "Current SANC receipt for 2026",
-   "Computer certificate",
-   "Valid unendorsed Code B Driver’s license",
-   "Knowledge of Infection Control procedure, protocols, quality assurance standards and protocols",
-   "Knowledge of Infection control practice, norms and standards",
-   "Sound verbal, written communication skills",
-   "Knowledge of Public Service Policies, Acts and Regulations",
-   "Knowledge of SANC Acts, rules and regulations"
+   "Grade 12 / Matric Certificate or equivalent.",
+   "Diploma / Degree in General Nursing and Midwifery.",
+   "Registration with the SANC as a General Nurse and Midwife or Accoucher.",
+   "At least 7 years’ experience as a professional nurse and midwife.",
+   "Current SANC receipt for 2026.",
+   "Computer certificate.",
+   "Valid unendorsed Code B Driver’s license.",
+   "Knowledge of infection control procedures, protocols, quality assurance standards.",
+   "Knowledge of infection control practice, norms and standards.",
+   "Sound verbal and written communication skills.",
+   "Knowledge of public service policies, acts and regulations.",
+   "Knowledge of SANC acts, rules and regulations."
   ],
   "documents": [
-   "Detailed CV",
-   "Z83 form"
+   "Z83 form",
+   "Curriculum Vitae"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is based in KwaZulu-Natal.",
+  "about_employer": "The Department of Health (KwaZulu-Natal) is responsible for healthcare services in the province. The post is based at PORT SHEPSTONE REGIONAL HOSPITAL.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not quoting the reference number PSH31/2026. Quote the reference number PSH31/2026."
+   "Mentioning experience in sterilisation, decontamination and safe handling/reprocessing of medical equipment as advantageous. The advert does not state this is an advantage. Do not include it.",
+   "Mentioning experience in antimicrobial stewardship, laboratory liaison and management of antimicrobial resistance data as advantageous. The advert does not state this is an advantage. Do not include it.",
+   "Mentioning experience in preparing formal reports, presentations, audit findings and recommendations for senior management as advantageous. The advert does not state this is an advantage. Do not include it."
   ]
- }
+ },
+ "rules": 2
 }

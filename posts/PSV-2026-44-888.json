@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Shortlisted candidates must bring certified copies of qualifications, ID and driver's license on the day of the interview.",
-  "not supported by the advert: Not including the reference number DARDLEA/NKA/2026/12/94. Add the reference number to your application.",
-  "not supported by the advert: Sending a CV without contactable references. Include telephone numbers and email addresses in your CV."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Cleaner in Siyabuswa (Dr. JS Moroka). The job involves cleaning different areas within the working environment and maintaining cleaning materials and equipment.",
   "read_first": "Applicants must have Grade 10/ABET Level 4 or equivalent. Experience in cleaning is an added advantage. Shortlisted candidates must bring certified copies of qualifications, ID and driver's license on the day of the interview.",
   "duties": [
@@ -49,5 +44,7 @@
   "mistakes": [
    "Not including the reference number DARDLEA/NKA/2026/12/94. Add the reference number to your application. Sending a CV without contactable references. Include telephone numbers and email addresses in your CV. Not bringing certified copies of qualifications, ID and driver's license on the day of the interview. Bring these documents with you on the day of the interview."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

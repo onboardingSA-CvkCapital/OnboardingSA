@@ -3,34 +3,46 @@
  "hash": "3956a32682d698e1",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning access to opportunities to network and collaborate. Do not include these as they are not requirements. Mentioning access to a challenging working environment. Do not include these as they are not requirements. Mentioning access to opportunities to innovate. Do not include these as they are not requirements."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "FirstRand is hiring an External Sales and Service Advisor Lead OBR in Worcester. The role involves driving sales performance and building customer relationships.",
   "read_first": "You must have completed a FSCA recognized FAIS relevant NQF Level 5 Qualification or high qualification. You must have completed First Level Regulatory Examination.",
   "duties": [
    "Apply sales processes to achieve targets and build client relationships.",
    "Contact prospective clients to sell banking products.",
-   "Deliver end-to-end client management process.",
+   "Deliver end-to-end client management through engagement and application process.",
    "Analyse competitor information and market trends.",
-   "Track and influence sales activities to meet targets.",
+   "Track and control sales activities to meet targets.",
+   "Maintain expert knowledge on products and procedures.",
+   "Retrieve qualified leads from internal sales pipeline.",
+   "Source new leads through external channels.",
+   "Maximise cross-sell opportunities and strengthen client relationships.",
    "Manage own development to increase competencies."
   ],
   "requirements": [
    "Completed a FSCA recognized FAIS relevant NQF Level 5 Qualification or high qualification.",
    "Completed First Level Regulatory Examination.",
-   "In accordance with National Credit Act (NCA) candidates applying for this role will require a credit record check."
+   "Understand and comply with governance in terms of legislation and audit requirements.",
+   "Maintain expert knowledge on specific products, pricing, application procedure, processing, and timelines.",
+   "Retrieve all qualified leads from internal channel sales pipeline and make contact with existing or new customer to generate a sale.",
+   "Source new leads through external contacts and other channels to increase customer base if required.",
+   "Contact prospective clients and sell appropriate banking products in order to achieve sales targets.",
+   "Deliver the end-to-end client management process through continuous engagement with the client on process milestones, selling the FNB value proposition, facilitating the application process on behalf of the client, prepare the proposal to credit, manage internal dependencies, close the deal and manage post sales queries when relevant.",
+   "Analyse competitor information gathered and ensured active monitoring of market trends and influences.",
+   "Identify new business opportunities that impact on the industry.",
+   "Track, control, and influence sales activities with the specific aim to achieve previously determined sales targets in line with quality, productivity and sales requirements.",
+   "Manage own development to increase own competencies."
   ],
   "documents": [],
-  "about_employer": "FirstRand is hiring for this role in Worcester.",
+  "about_employer": "FirstRand is a financial services company based in South Africa.",
   "mistakes": [
-   "Mentioning access to opportunities to network and collaborate. Do not include these as they are not requirements. Mentioning access to a challenging working environment. Do not include these as they are not requirements. Mentioning access to opportunities to innovate. Do not include these as they are not requirements."
+   "Mentioning opportunities to network and collaborate. These are not requirements. Mentioning a challenging working environment. These are not requirements. Mentioning opportunities to innovate. These are not requirements."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

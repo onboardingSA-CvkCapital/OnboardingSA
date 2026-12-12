@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the driver’s license code 08 in the application. Add your license code to your application. Not providing the required trust and honesty in handling finances as per the National Credit Act Amendment 19. Include this in your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Transnet is hiring a Manager: Customs and Tax in Durban Central. The role involves managing compliance with tax and customs legislation to ensure accurate reporting and risk management.",
   "read_first": "Applicants must have a B Com Honours or Post Graduate Diploma with Tax as a major. They need 5 to 8 years of experience in tax and customs, with 2 years at a managerial level. A driver’s license code 08 is required.",
   "duties": [
@@ -42,5 +39,7 @@
   "mistakes": [
    "Not including the driver’s license code 08 in the application. Add your license code to your application. Not providing the required trust and honesty in handling finances as per the National Credit Act Amendment 19. Include this in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

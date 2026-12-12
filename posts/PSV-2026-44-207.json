@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A Bachelor’s degree (equivalent to NQF level 7) will be an added advantage.",
-  "not supported by the advert: Knowledge and experience of benchmarking and research with recognised institutions is required.",
-  "not supported by the advert: Sending a CV without a detailed CV. Ensure your CV includes all relevant experience and qualifications."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The National Treasury is hiring an Assistant Director: G20 in Pretoria. The role involves supporting South Africa's participation in G20 processes and economic policy work.",
   "read_first": "Applicants must have a National Diploma in Economics or Development Economics, or a Bachelor’s degree. They need at least 3 years’ experience in policy analysis and research.",
   "duties": [
@@ -43,5 +38,7 @@
   "mistakes": [
    "Not quoting the reference number S137/2026. Always include the reference number when applying. Sending a CV without a detailed CV. Ensure your CV includes all relevant experience and qualifications."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

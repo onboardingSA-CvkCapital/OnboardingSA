@@ -3,41 +3,44 @@
  "hash": "673dcf8451377326",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring an Assistant Director: Employee Health & Wellness in Polokwane. The role involves coordinating health and wellness programmes for employees.",
-  "read_first": "Applicants must have a Matric and an undergraduate qualification (NQF Level 6) in social work or psychology. They must have at least 3 years of relevant supervisory experience. A valid driver’s license is required unless the applicant has a disability.",
+  "read_first": "Applicants must have Matric and an undergraduate qualification in social work or psychology. They must have at least 3 years of supervisory experience. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
-   "Coordinate occupational health and safety programmes"
+   "Coordinate occupational health and safety programmes.",
+   "Coordinate HIV/Aids, TB and other communicable diseases prevention programmes.",
+   "Support and treat people with these diseases.",
+   "Coordinate wellness management programmes.",
+   "Coordinate health and productivity management programmes."
   ],
-  "Coordinate HIV/Aids, TB and other communicable diseases prevention programmes”, ": "Coordinate Wellness Management Programmes",
-  "Coordinate health and productivity management programmes”, ": "Support and treatment care for HIV/Aids, TB and other communicable diseases prevention programmes",
   "requirements": [
-   "Matric plus an undergraduate qualification (NQF Level 6) in social work or psychology or related as recognized by SAQA"
+   "Matric plus an undergraduate qualification (NQF Level 6) in social work or psychology or related as recognized by SAQA.",
+   "Registration with SACSSP, EAPA-SA or HPCSA.",
+   "Minimum 3 years relevant experience at supervisory level.",
+   "Valid driver’s license (with exception of person with disability).",
+   "Core and Process.",
+   "Sound and in-depth knowledge of relevant prescripts.",
+   "Application of the legislative framework governing the public service eg Batho Pele principles, Public service act.",
+   "Computer literacy.",
+   "Dynamics.",
+   "Culture and language of the target community.",
+   "Counselling skills.",
+   "Interpersonal relations."
   ],
-  "Registration with SACSSP, EAPA-SA or HPCSA”, ": "Minimum (3) years relevant experience at supervisory level",
-  "Valid driver’s license (with exception of person with disability)”, ": "Sound and in-depth knowledge of relevant prescripts",
-  "Application of the legislative framework governing the public service eg Batho Pele principles, Public service act”, ": "Computer literacy",
-  "Counselling skills”, ": "Interpersonal relations",
-  "People management skills”, ": "Time management",
-  "Planning and execution”, ": "Communication",
-  "Team work”, ": "Report writing skills",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
   "about_employer": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is based in Polokwane and offers a permanent position.",
   "mistakes": [
-   "Mentioning support and treatment of people with HIV/Aids, TB and other diseases. Focus only on coordinating prevention and care programmes."
-  ],
-  "Mentioning Core and Process. Remove these as they are not supported by the advert.": "Mentioning Dynamics. Remove this as it is not supported by the advert.",
-  "Mentioning culture and language of the target community. Remove this as it is not supported by the advert.": ""
- }
+   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV. Not quoting the reference number. Quote COGHSTA 74/26 when applying."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

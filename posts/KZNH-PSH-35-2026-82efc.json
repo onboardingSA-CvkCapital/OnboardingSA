@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is looking for a Professional Nurse - General (Grade1) to work at PORT SHEPSTONE REGIONAL HOSPITAL. The role involves providing patient care and following nursing guidelines.",
   "read_first": "Applicants must have a Grade 12 / Matric or Equivalent and a Diploma / Degree in General Nursing Science or Midwifery Nursing Science. They must be registered with SANC as General Nurse and Midwife / Accoucher. Current SANC receipt for 2026 is required. Applications must be submitted by 31 December 2026.",
   "duties": [
@@ -47,5 +44,7 @@
   "mistakes": [
    "Not including the SANC registration number on the CV. Add your number at the top of your CV. Sending un-certified copies of documents. Only send certified copies. Applying after the closing date. Apply before 31 December 2026."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

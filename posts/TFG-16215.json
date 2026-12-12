@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Bloomreach and Monday.com is a plus."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "TFG is hiring a Senior Marketing Coordinator(6 Months FTC) in the Western Cape. The role involves supporting marketing efforts for online retail and sports brands.",
   "read_first": "Applicants must have a degree or qualification in Marketing, BCom/BSc. No minimum years of experience are stated. No specific licence or registration is required. No mention of where you must live or age.",
   "duties": [
@@ -40,5 +37,7 @@
   "mistakes": [
    "Not including the closing date in the intro. Add the closing date. Mentioning Bloomreach and Monday.com skills as a plus instead of stating they are a plus. Add 'is a plus' after mentioning these tools."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

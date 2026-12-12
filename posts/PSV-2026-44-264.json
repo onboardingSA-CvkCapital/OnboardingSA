@@ -3,46 +3,49 @@
  "hash": "2cbf1f253279c791",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number 211226/29. Quote the reference number 211226/29.",
-  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Water and Sanitation is hiring a Supply Chain Clerk Production in Groblersdal Area Office, Limpopo. The job involves supporting procurement processes and managing supply chain activities.",
-  "read_first": "Applicants must have a Senior/Grade 12 certificate. Preference will be given to a person with disability.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Water and Sanitation is hiring a Supply Chain Clerk Production in Groblersdal Area Office, Limpopo. The role involves supporting procurement processes and managing supply chain activities.",
+  "read_first": "Applicants must have a Senior/Grade 12 certificate. Preference will be given to someone with a disability.",
   "duties": [
-   "Receive and record procurement requests"
+   "Receive and record procurement requests",
+   "Maintain procurement plans and registers",
+   "Verify supporting documentation",
+   "Assist with market research",
+   "Monitor requisitions",
+   "Ensure compliance with SCM policies",
+   "Register suppliers on SAP system",
+   "Acquire goods and services below R1M",
+   "Create purchase requisitions and contracts on SAP",
+   "Provide secretariat support to bid committees"
   ],
-  "Maintain procurement plans and registers”, ": "Verify supporting documentation",
-  "Assist with market research”, ": "Monitor requisitions",
-  "Ensure compliance with SCM policies”, ": "Register suppliers on SAP system”, ",
-  "Acquire goods and services below R1M”, ": "Create purchase requisitions and contracts on SAP”, ",
-  "Provide secretariat support to bid committees”, ": "Render logistical support services”, ",
-  "Receive and verify goods from suppliers”, ": "Receive requests for goods from end users”, ",
-  "Issue goods to end users physically and on SAP”, ": "Maintain goods register”, ",
-  "Assist with stock control and inventory monitoring”, ": "Verify invoices and supporting documents”, ",
-  "Support monthly reporting for SCM unit”, ": "Ensure proper filing and safekeeping of documents for audit purposes”, ",
   "requirements": [
-   "Senior/Grade 12 certificate"
+   "Senior/Grade 12 certificate",
+   "NQF Level 5 & 6 in Finance/Supply Chain Management (added advantage)",
+   "Basic knowledge of supply chain management",
+   "Knowledge of legislative framework for SCM",
+   "Computer Literacy (MS Office)",
+   "Flexibility",
+   "Team worker",
+   "Client-oriented",
+   "Good communication skills",
+   "Accountability",
+   "Ethical Conduct"
   ],
-  "NQF Level 5 & 6 in Finance/Supply Chain Management will be an added advantage”, ": "Basic knowledge of supply chain management”, ",
-  "Knowledge of legislative framework for Supply Chain Management”, ": ", ",
-  "Computer Literacy (MS Office), Flexibility”, ": ", ",
-  "Team worker”, ": ", ",
-  "Client-oriented, Communication, accountability, and Ethical Conduct”, ": ", ",
   "documents": [
+   "detailed CV",
    "Z83 form"
   ],
-  "detailed CV”, ": ", ",
-  "about_employer": "The Department of Water and Sanitation is responsible for water resource infrastructure operations and maintenance in the Northern region.",
+  "about_employer": "The Department of Water and Sanitation is based in Groblersdal Area Office, Limpopo, and offers a permanent position.",
   "mistakes": [
-   "Not quoting the reference number 211226/29. Quote the reference number 211226/29."
-  ],
-  "Not attaching a detailed CV. Attach a detailed CV.', ": ", "
- }
+   "Not attaching a detailed CV. Attach a detailed CV.",
+   "Not using the Z83 form. Use the new Z83 form."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

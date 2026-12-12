@@ -2,46 +2,44 @@
  "id": "PSV-2026-44-541",
  "hash": "12c2f03b3b0c64c4",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Use the new Z83 form.",
-  "not supported by the advert: Attach a detailed CV.",
-  "not supported by the advert: Submit applications before 22 January 2027.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form.",
-  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV.",
-  "not supported by the advert: Submitting applications after 22 January 2027. Submit applications before 22 January 2027."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Education (Limpopo) is hiring two Chief Registry Clerk: Records Management posts. The job involves managing records, providing registry services and ensuring confidentiality of information.",
-  "read_first": "Applicants must have a Grade 12/Senior Certificate plus an undergraduate qualification at NQF level 6 in Archives/Records Management/library and information science as recognized by SAQA. They must have at least 2 years’ relevant experience. A valid driver's license is required except for people with disabilities.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Education (Limpopo) is hiring two Chief Registry Clerk: Records Management posts. The job involves managing records, handling correspondence, and ensuring confidentiality.",
+  "read_first": "Applicants must have a Grade 12/Senior Certificate and an undergraduate qualification in Archives/Records Management or library and information science. They must have at least 2 years’ experience in a Records Management environment.",
   "duties": [
-   "Manage records by filing, retrieving, storing, keeping safe and allowing access."
+   "Manage records by filing, retrieving, storing, and securing them.",
+   "Handle incoming and outgoing mail.",
+   "Maintain control registers.",
+   "Control access to records storage rooms.",
+   "Ensure information confidentiality.",
+   "Implement a disposal program for records.",
+   "Prepare records for audits.",
+   "Keep storage rooms in good condition.",
+   "Supervise subordinates."
   ],
-  "Provide registry services including filing, postage of mail and managing internal and external correspondence.": "Maintain control registers.",
-  "Ensure access to records storage rooms is properly controlled.": "Ensure information is kept confidential.",
-  "Implement a disposal program for records management.": "Prepare records needed for audits.",
-  "Keep records storage rooms in good condition according to standards.": "Supervise subordinates.",
   "requirements": [
-   "Grade 12/Senior Certificate."
+   "Grade 12/Senior Certificate.",
+   "Undergraduate qualification at NQF level 6 in Archives/Records Management/library and information science as recognized by SAQA.",
+   "At least 2 years’ relevant experience.",
+   "Valid driver's license (except for people with disabilities).",
+   "Knowledge of registry duties, procedures, and directives.",
+   "Knowledge of filing and cataloguing systems.",
+   "Knowledge of relevant legislations for records management."
   ],
-  "Undergraduate qualification at NQF level 6 in Archives/Records Management/library and information science as recognized by SAQA.": "Any relevant qualification.",
-  "At least 2 years’ relevant experience in a Registry and/Records management environment.": "Valid driver's license except for people with disabilities.",
-  "Knowledge, understanding and application of registry duties, including procedures and directives for the effective and safe management, storage and archiving of administrative and patient records.": "Knowledge, understanding and application of various filing and cataloguing systems.",
-  "Knowledge, understanding and application of relevant legislations applicable to records management.": "Use the new Z83 form.",
-  "Attach a detailed CV.": "Submit applications before 22 January 2027.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Education (Limpopo) is looking for people to manage records and provide registry services in Corporate Management.",
+  "about_employer": "The Department of Education (Limpopo) is looking for candidates to manage records and provide registry services in Corporate Management.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form."
-  ],
-  "Not attaching a detailed CV. Attach a detailed CV.": "Submitting applications after 22 January 2027. Submit applications before 22 January 2027."
- }
+   "Not using the new Z83 form. Use the new Z83 form. Submitting applications after 22 January 2027. Submit applications before 22 January 2027. Not attaching a detailed CV. Attach a detailed CV."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

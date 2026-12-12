@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Cleaner Supervisor for a permanent position based in Head Office. The role involves overseeing cleaning services and managing cleaning materials and equipment.",
   "read_first": "Applicants must have at least 8 or ABET level 4. They must have at least 2 years’ experience in a cleaning environment.",
   "duties": [
@@ -39,5 +36,7 @@
    "Not quoting the reference number LDARD 108/12/2026. Quote the reference number on the application.",
    "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

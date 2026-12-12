@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form.",
-  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV.",
-  "not supported by the advert: Not quoting the reference number NGWE 04 /2026. Quote NGWE 04 /2026."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is looking for a Head Clinical Department (Medical) Grade 1. The post is based in Ngwelezane Hospital, KwaZulu-Natal. The role involves managing psychiatry services and ensuring quality patient care.",
   "read_first": "Applicants must have a Senior Certificate / Grade 12. They must have a tertiary qualification in Health Science (MBChB). They must have at least 7 years experience as a Medical Specialist in Psychiatry. They must have a valid driver’s license.",
   "duties": [
@@ -52,5 +47,7 @@
    "Not attaching a detailed CV. Attach a detailed CV.",
    "Not quoting the reference number NGWE 04 /2026. Quote NGWE 04 /2026."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

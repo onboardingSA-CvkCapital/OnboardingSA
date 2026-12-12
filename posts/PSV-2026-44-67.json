@@ -8,33 +8,36 @@
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z85 form as specified. Not attaching a detailed CV. Include a detailed CV with your application. Not quoting the reference number. Include the reference number GAP-PRET-19165048-20261130-1 in your application."
+  "not supported by the advert: You must live in Gauteng.",
+  "not supported by the advert: You must be able to work in Pretoria."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Employment and Labour is hiring Senior Registry Clerk posts. The job is based in Pretoria, Gauteng. The role involves managing records and correspondence.",
-  "read_first": "You must have a Matric Certificate/Grade 12. No experience is required. Apply using the new Z83 form and include a detailed CV.",
+  "intro": "The Department of Employment and Labour is hiring Senior Registry Clerk posts in Pretoria. The job involves managing records and correspondence.",
+  "read_first": "You must have a Matric Certificate. No experience is needed. You must live in Gauteng. You must be able to work in Pretoria.",
   "duties": [
-   "Open and file records according to the approved classification plan.",
+   "Open and file records according to approved classification.",
    "Process records for archiving and disposal.",
    "Handle incoming and outgoing departmental correspondence.",
-   "Render effective and efficient registry services."
+   "Render effective registry services."
   ],
   "requirements": [
    "Matric Certificate/Grade 12.",
+   "No experience required.",
    "Knowledge of Registry and Records Management.",
    "Knowledge of Batho Pele Principles.",
    "Computer literacy.",
    "Interpersonal relations.",
-   "Customer Relations"
+   "Customer Relations."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is based in Pretoria, Gauteng. It is looking for Senior Registry Clerk posts.",
+  "about_employer": "The Department of Employment and Labour is based in Pretoria. It is a government department.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as specified. Not attaching a detailed CV. Include a detailed CV with your application. Not quoting the reference number. Include the reference number GAP-PRET-19165048-20261130-1 in your application."
+   "Mentioning registry services in duties. Remove this phrase as it is not supported by the advert."
   ]
- }
+ },
+ "rules": 2
 }

@@ -2,11 +2,34 @@
  "id": "PSV-2026-44-666",
  "hash": "1472465aee849a74",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Office of the Premier (Limpopo) is hiring an Administrative Officer: Demand Management in Polokwane. The job is about managing procurement plans and supporting bid specification committees.",
+  "read_first": "Applicants must have a National Senior certificate and an undergraduate qualification in Supply Chain Management or related field. They must have 02 years’ experience in Supply Chain Management.",
+  "duties": [
+   "Administer procurement plan.",
+   "Serve as secretariat of the bid specification committee.",
+   "Conduct market, commodity, and industrial analysis.",
+   "Attend to internal and external stakeholders' queries."
+  ],
+  "requirements": [
+   "A National Senior certificate.",
+   "An undergraduate qualification (NQF level 6) in Supply Chain Management/Logistics or equivalent qualification in related field/area as recognized by the South African Qualification Authority (SAQA). 02 years’ experience in Supply Chain Management."
+  ],
+  "documents": [
+   "Curriculum Vitae (CV) in PDF",
+   "Z83 application form"
+  ],
+  "about_employer": "The Office of the Premier (Limpopo) is based in Polokwane and offers a permanent post.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV. Submitting documents in formats other than PDF. Only submit Curriculum Vitae (CV) in PDF as attachment."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

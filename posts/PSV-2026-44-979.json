@@ -2,12 +2,50 @@
  "id": "PSV-2026-44-979",
  "hash": "51bc5109ef8c1ea9",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": true,
  "problems": [
-  "SANC is not in the advert",
-  "\"mistakes\" needs 2 or 3 lines"
+  "model error: timed out"
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Department of the Environmental Affairs and Development Planning (Western Cape) is hiring an Environmental Officer (Specialised Production): Integrated Planning. The role involves environmental planning research, policy reform, and stakeholder interaction.",
+  "read_first": "Applicants must have at least a BSC Honours or equivalent 4-year Tertiary Degree in Environmental Management or related field. A valid (Code B) driving license is required. People with disabilities that restrict driving abilities may also apply if they have reasonable access to transport.",
+  "duties": [
+   "Undertake environmental planning research and analysis.",
+   "Participate in policy and legislative reform.",
+   "Provide strategic advice.",
+   "Engage in intergovernmental and stakeholder interaction.",
+   "Raise awareness and build capacity.",
+   "Participate in forums for policy coordination.",
+   "Develop Environmental Management Frameworks.",
+   "Develop Environmental Management Instruments."
+  ],
+  "requirements": [
+   "At least BSC Honours or equivalent 4-year Tertiary Degree (min NQF 8) in Environmental Management/Natural Science/Geographical sciences/Conservation Biology as recognized by (SAQA) or related field.",
+   "A valid (Code B) driving license.",
+   "People with disabilities that restrict driving abilities, but who have reasonable access to transport, may also apply.",
+   "Knowledge of development planning and environmental legislation.",
+   "Knowledge of integrated planning processes.",
+   "Knowledge of policy and law reform and policy formulation.",
+   "Knowledge of government administrative processes and procedures.",
+   "Knowledge of project management.",
+   "Interpersonal and written and verbal communication.",
+   "Policy formulation and drafting.",
+   "Research.",
+   "Planning."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of the Environmental Affairs and Development Planning (Western Cape) is part of the Cape Government.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form and attach it with your application. Not quoting the reference number EADP 40/2026. Include the reference number in your application."
+  ]
+ },
+ "rules": 2
 }

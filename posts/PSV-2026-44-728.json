@@ -2,20 +2,18 @@
  "id": "PSV-2026-44-728",
  "hash": "f663a366f28b432c",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Not quoting the reference number S.4/3/10/57. Quote the reference number when applying.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form when submitting your application.",
-  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV with your application."
+  "not supported by the advert: Valid driver’s license, with the exception of applicants with disabilities."
  ],
  "post": null,
  "draft": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Deputy Project Manager in Inspectorate. The post is based in Waterberg District and involves managing road and drainage inspections.",
-  "read_first": "Applicants must have a Grade 12/Matric certificate and a qualification at NQF level 6 in Civil Engineering or Survey Engineering. They must have 03 years of relevant experience in roads inspection. A valid driver’s license is required, except for applicants with disabilities.",
+  "read_first": "Applicants must have a Grade 12/Matric certificate and a qualification at NQF level 6 in Civil Engineering or Survey Engineering. They must have 03 years of relevant experience in roads inspection at lower managerial level.",
   "duties": [
    "Manage visual assessment of roads and drainage structures.",
    "Develop the inspection plan.",
@@ -48,7 +46,8 @@
   ],
   "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for managing roads and infrastructure in the province.",
   "mistakes": [
-   "Not quoting the reference number S.4/3/10/57. Quote the reference number when applying. Not using the new Z83 form. Use the new Z83 form when submitting your application. Not attaching a detailed CV. Attach a detailed CV with your application."
+   "Not quoting the reference number S.4/3/10/57. Quote the reference number when applying. Not using the new Z83 form. Use the new Z83 form as instructed."
   ]
- }
+ },
+ "rules": 2
 }

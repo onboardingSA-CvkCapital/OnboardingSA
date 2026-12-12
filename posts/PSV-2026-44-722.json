@@ -6,25 +6,25 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Not quoting the reference number S.4/3/10/228. Add the reference number to your application. Not using the Z83 form. Use the new Z83 form as instructed."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Chief Artisan Grade A in Sekhukhune district. The job is based at Lebowakgomo Mechanical Workshop and involves managing roads technical services.",
-  "read_first": "Applicants must have a Trade Test Certificate and 10 years of experience as an Artisan or Artisan Foreman. A valid driver’s license is required unless the applicant has a disability. Applications must include the reference number S.4/3/10/228.",
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Chief Artisan Grade A in Sekhukhune district. The role involves managing roads technical services and related administrative and financial functions.",
+  "read_first": "Applicants must have a Trade Test Certificate. They must have 10 years of experience after qualification. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
-   "Manage technical services and support for roads maintenance.",
-   "Ensure safety standards are followed.",
-   "Update technical manuals and procedures.",
-   "Ensure quality standards are met.",
-   "Provide inputs for budgeting and reports.",
-   "Update the database.",
+   "Manage roads technical services.",
+   "Manage technical services and support in the field, workshop and technical office.",
+   "Ensure safety compliance.",
+   "Provide inputs for technical manuals and procedures.",
+   "Ensure quality assurance.",
+   "Provide inputs to budgeting.",
+   "Compile and submit reports.",
+   "Update database.",
    "Manage artisans and assets.",
-   "Control expenditure within the budget.",
-   "Manage human resources for the discipline.",
-   "Maintain and develop technical expertise."
+   "Control expenditure according to budget."
   ],
   "requirements": [
    "Appropriate Trade Test Certificate. 10 years post qualification experience as an Artisan/Artisan Foreman.",
@@ -44,9 +44,10 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for roads maintenance and infrastructure in the province.",
+  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for roads maintenance in the Sekhukhune district.",
   "mistakes": [
-   "Not quoting the reference number S.4/3/10/228. Add the reference number to your application. Not using the Z83 form. Use the new Z83 form as instructed."
+   "Not quoting the reference number S.4/3/10/228. Always include the reference number in your application. Applying without a detailed CV. Include a detailed CV with your application."
   ]
- }
+ },
+ "rules": 2
 }

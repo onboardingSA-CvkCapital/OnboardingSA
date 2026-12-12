@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Deputy Director: Special Programmes and Diversity Management in Polokwane. The role involves managing and promoting human dignity and human rights.",
   "read_first": "Applicants must have a Matric plus an undergraduate qualification (NQF Level 6) in Social Sciences/Public Administration or related. They must have at least 5 years’ experience, including 3 years at Assistant Director/Junior Management level. A valid driver’s license is required.",
   "duties": [
@@ -45,5 +42,7 @@
    "Listing requirements not in the advert. Only include requirements from the advert.",
    "Including competencies not in the advert. Only include competencies from the advert."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

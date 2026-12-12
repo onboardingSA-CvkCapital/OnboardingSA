@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning financial or accounting background and knowledge of Company Law. This is an added advantage, not a requirement."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The National Prosecuting Authority is hiring a State Advocate in Limpopo (Polokwane). The job involves prosecuting serious and complex commercial crime and corruption cases.",
   "read_first": "Applicants must have an LLB. They must have at least 5 years’ post qualification legal experience. A valid driver’s licence is required.",
   "duties": [
@@ -48,5 +45,7 @@
   "mistakes": [
    "Not using the new Z83 form. Include the Z83 form with your application. Mentioning financial or accounting background and knowledge of Company Law. This is an added advantage, not a requirement."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -4,51 +4,44 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-  "not supported by the advert: Submitting applications by email, post or hand delivery. Apply online only.",
-  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Correctional Services is hiring a Deputy Commissioner: Financial and Management Accounting. The post is based in Pretoria, Gauteng. The role involves managing financial and management accounting matters within the department.",
-  "read_first": "Applicants must have an undergraduate qualification (NQF level 7) in Accounting or related field. Five years senior management experience is needed. A valid driver’s licence is required. Applications must be submitted online using the new Z83 form.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Correctional Services is hiring a Deputy Commissioner: Financial and Management Accounting. The post is based in Pretoria, Gauteng, and is permanent.",
+  "read_first": "Applicants must have an undergraduate qualification (NQF level 7) in Accounting or Financial Management. They must have five years of senior management experience. A valid driver’s licence is required. Applications must be submitted online.",
   "duties": [
-   "Provide strategic direction on financial accounting matters",
-   "Manage financial accounting systems and procedures",
-   "Ensure timely submission of financial reports",
-   "Provide strategic direction on management accounting matters",
-   "Provide strategic direction on the departmental budget",
-   "Manage and monitor departmental business plans",
-   "Manage performance information",
-   "Manage human resources, finances and assets"
+   "Provide strategic direction on financial accounting matters.",
+   "Manage financial accounting systems and procedures.",
+   "Submit monthly financial reports to National Treasury.",
+   "Provide strategic direction on management accounting.",
+   "Manage the departmental budget.",
+   "Monitor business plans.",
+   "Manage performance information.",
+   "Manage human resources, finances and assets."
   ],
   "requirements": [
-   "Undergraduate qualification (NQF level 7) in Accounting/Financial Management related or relevant qualification",
-   "Five [5] years senior management experience in the relevant field",
-   "Certificate for entry into the Senior Management Services (SMS) obtained from the National School of Government (NSG)",
-   "Security clearance",
-   "Computer literate",
-   "Valid driver’s licence",
-   "Knowledge of the dynamics of the justice Cluster",
-   "Knowledge of public service policy and related legislative framework (Public Service Act and Regulations, Public Finance Management Act and Correctional Service Act 111 of 1998 as amended)",
-   "Knowledge and understanding of Public Service policies and mandates",
-   "Knowledge and strong understanding of Public Finance Management Act (PFMA)",
-   "Financial management",
-   "Applied strategic thinking"
+   "Undergraduate qualification (NQF level 7) in Accounting/Financial Management or related field.",
+   "Five [5] years senior management experience in the relevant field.",
+   "Certificate for entry into the Senior Management Services (SMS) obtained from the National School of Government (NSG).",
+   "Security clearance.",
+   "Computer literate.",
+   "Valid driver’s licence.",
+   "Knowledge of the dynamics of the justice Cluster.",
+   "Knowledge of public service policy and related legislative framework (Public Service Act and Regulations, Public Finance and Management Act and Correctional Service Act 111 of 1998 as amended)."
   ],
   "documents": [
-   "new Z83 form",
+   "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Correctional Services is responsible for managing correctional services in South Africa.",
+  "about_employer": "The Department of Correctional Services is looking for someone to manage financial and management accounting in the department.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-   "Submitting applications by email, post or hand delivery. Apply online only.",
-   "Not attaching a detailed CV. Attach a detailed CV."
+   "Not quoting the reference number HO 2026/12/01. Quote the reference number in your application.",
+   "Not using the new Z83 form. Use the new Z83 form when submitting your application.",
+   "Not attaching a detailed CV. Include a detailed CV with your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

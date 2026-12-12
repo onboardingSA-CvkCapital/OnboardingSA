@@ -2,11 +2,52 @@
  "id": "PSV-2026-44-609",
  "hash": "42e1be89f8082f04",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is looking for an Assistant Director: Immovable Asset. The role is based in Polokwane and is a permanent position.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus NQF level 6 qualification in Financial Management or equivalent. They must have at least three years of relevant supervisory experience.",
+  "duties": [
+   "Extract financial information for infrastructure projects.",
+   "Analyze and validate financial data.",
+   "Prepare financial reports.",
+   "Manage budget administration.",
+   "Maintain a document management system.",
+   "Load project documents into the data system.",
+   "Manage human and financial resources.",
+   "Coordinate Finance Management functions.",
+   "Provide guidance on policies and procedures.",
+   "Ensure compliance with financial policies."
+  ],
+  "requirements": [
+   "Qualification and Experience: National Senior Certificate/Grade 12/Matric plus NQF level 6 qualification in Financial Management/Financial Accounting/Cost and Management Accounting or equivalent qualification at NQF level 6 as recognised by SAQA.",
+   "At least three [3] years relevant experience at supervisory level.",
+   "Experience in Financial Management as implemented in government and within the context of infrastructure, construction budgeting and spending.",
+   "Computer literacy including MS Outlook, Word, Excel and PowerPoint.",
+   "Literacy in virtual meeting platforms.",
+   "Valid driver's license except for people with disabilities.",
+   "Knowledge And Skills: Experience in determining policies, systems and standard operating procedures for finance.",
+   "Ability to chase detail.",
+   "Check and verify for correctness and compliance.",
+   "Eye for detail.",
+   "Ability to extract and interpret information from related information systems and linkages of that to infrastructure.",
+   "Excellent communication and writing skills."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Health (Limpopo) is based in Polokwane and offers a permanent position.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form when submitting your application.",
+   "Not attaching a detailed CV. Include a detailed CV with your application.",
+   "Not including the SAQA recognition details. Mention the qualification as recognised by SAQA in your application."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

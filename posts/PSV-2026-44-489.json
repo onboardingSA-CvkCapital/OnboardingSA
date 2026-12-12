@@ -2,11 +2,45 @@
  "id": "PSV-2026-44-489",
  "hash": "e11a49eeb0d86c10",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring an Assistant Director: Idp Coordination. The post is based in Sekhukhune District and is permanent.",
+  "read_first": "Applicants must have Matric plus an undergraduate qualification (NQF Level 6) in Public Management/Development Studies or related. They must have at least 3 years of relevant experience at supervisory level and a valid driver’s license.",
+  "duties": [
+   "Talk to Municipalities and Sector Departments about IDP and district development model processes.",
+   "Help write the IDP analysis report and the IDP assessment report.",
+   "Make and keep a database of IDP stakeholders.",
+   "Prepare quarterly reports on special economic zones and districts one plans.",
+   "Send these reports to Provincial Executive Committee and Cabinet Lekgotla."
+  ],
+  "requirements": [
+   "Matric plus an undergraduate qualification (NQF Level 6) in Public Management/Development Studies or related as recognized by SAQA.",
+   "Minimum 3 years relevant experience at supervisory level.",
+   "Valid driver’s license.",
+   "Sound and in-depth knowledge of relevant prescripts.",
+   "Application of the legislative framework governing the public service e.g.",
+   "Municipal Systems Act.",
+   "MFMA.",
+   "IGR Act.",
+   "Municipal Structures Act.",
+   "Constitution.",
+   "Presentation skills.",
+   "People management skills."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is based in Sekhukhune District.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form instead. Not attaching a detailed CV. Attach a detailed CV instead."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

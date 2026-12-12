@@ -2,11 +2,43 @@
  "id": "TRANSNET-req6341",
  "hash": "fa6c921d6f71595b",
  "model": "qwen3:8b",
- "written": "2026-12-10",
+ "written": "2026-12-12",
  "tries": 1,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "Transnet is hiring a Young Professional-in-Training in Durban Central. The role is part of a two-year programme for recently qualified graduates.",
+  "read_first": "Applicants must be South African citizens. They must be between 18 and 35 years old. They need a Bachelor’s degree in Commerce, Business Management, Finance, Economics or other related 3-year B-degree. They should have 0 to 1 year work experience after qualification.",
+  "duties": [
+   "Deliver specific tasks within a work-stream or department.",
+   "Shadow various staff members.",
+   "Participate in learning experiences.",
+   "Attend meetings and workshops.",
+   "Communicate with customers to understand their needs.",
+   "Keep customers updated on progress.",
+   "Serve as a central contact point for supplier and end user queries.",
+   "Provide general administrative, research and assistance.",
+   "Execute project work tasks effectively.",
+   "Produce quality work for project solutions."
+  ],
+  "requirements": [
+   "Bachelor’s degree in Commerce, Business Management, Finance, Economics or other related 3-year B-degree.",
+   "Must be a South African citizen. 0 to 1 year work related experience after qualification.",
+   "Ages between 18 - 35.",
+   "Preference will be given to Persons With Disabilities.",
+   "Good written and communication skills.",
+   "Knowledge of Microsoft Office: Proficient in Word, Excel, Microsoft Outlook, and PowerPoint.",
+   "Attention to details.",
+   "The ability to work well within a team; problem solving and pays attention to detail."
+  ],
+  "documents": [],
+  "about_employer": "Transnet Pipelines is looking for dynamic and recently qualified graduates for a two-year programme.",
+  "mistakes": [
+   "Not including the age range in the application. Mention your age in the application. Not stating South African citizenship. Include proof of citizenship. Not providing the correct degree qualification. Write exactly as stated in the advert."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

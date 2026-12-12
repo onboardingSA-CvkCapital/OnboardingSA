@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Exposure to business intelligence (BI)/business warehouse (BW) specifically systems applications and products (SAP) reporting is advantageous.",
-  "not supported by the advert: Professional Registration Body: Not Applicable"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is looking for a Manager Management Accounting FBC at Medupi Power Station. The role involves managing financial plans, budgets, and forecasts for entities supported by the Finance Business Centre.",
   "read_first": "Applicants must have a B Degree/B Tech/National Higher Diploma in Accounting/Management Accounting/Finance at NQF7 with 360 credits. They need at least 4 years of experience in reporting, cost accounting, budgeting, and forecasting.",
   "duties": [
@@ -32,5 +28,7 @@
   "mistakes": [
    "Mentioning professional registration when the advert says it is not applicable. Do not include it. Saying exposure to BI/BW/SAP is required when it is only an advantage. Do not call it a requirement."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

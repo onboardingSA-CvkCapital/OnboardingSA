@@ -2,18 +2,14 @@
  "id": "PSV-2026-44-602",
  "hash": "2c3ba1c5d2e0e748",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as instructed.",
-  "not supported by the advert: Not attaching a detailed CV. Include a detailed CV with your application."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (Limpopo) is hiring Assistant Director: Communication posts. These posts are based in Pietersburg Hospital, Letaba Hospital, Mokopane Hospital and Philadelphia Hospital. The job involves managing communication and media strategy for the department.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is hiring Assistant Director: Communication posts. These posts are based in Pietersburg Hospital, Letaba Hospital, Mokopane Hospital and Philadelphia Hospital. The role involves managing communication and media strategy for the department.",
   "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus NQF level 6 qualification in Communication/Marketing Studies/Journalism or equivalent. They must have at least 5 years of experience, including 3 years at supervisory level. A valid driver's license is required, except for people with disabilities.",
   "duties": [
    "Implement communication and media strategy.",
@@ -31,23 +27,20 @@
    "A valid driver's license, except for people with disabilities.",
    "Understanding of domestic and international media industry, including media coverage of the Department.",
    "Broad knowledge of the Department’s programmes and priorities.",
-   "Sound knowledge of relevant prescripts and application of communication and marketing strategies, as well as understanding of legislative framework governing public service.",
-   "Negotiation, problem solving, planning and organizing, good communication, leadership, managerial, co-ordination, marketing and research skills.",
+   "Sound knowledge of relevant prescripts and application of communication and marketing strategies, as well as understanding of the legislative framework governing the public service.",
+   "Negotiation, problem solving, planning and organizing, good communication, leadership, managerial, co-ordination, marketing, and research skills.",
    "Time management.",
    "Strategic planning.",
    "Integrity and professionalism."
   ],
   "documents": [
-   "Z83 form",
-   "detailed CV"
+   "detailed CV. new Z83 form"
   ],
   "about_employer": "The Department of Health (Limpopo) is responsible for health services in the Limpopo province.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as instructed."
-  ],
-  "Not attaching a detailed CV. Include a detailed CV with your application.": [
-   "Not using the new Z83 form. Use the new Z83 form as instructed.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
+   "Not attaching a detailed CV. Include a detailed CV with your application. Not using the new Z83 form. Use the new Z83 form as instructed."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

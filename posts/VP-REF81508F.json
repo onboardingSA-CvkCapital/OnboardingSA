@@ -8,35 +8,39 @@
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Including certificated train driver. Remove this as it is not required.",
-  "not supported by the advert: Including certificate of competency for specific locomotive classes. Remove this as it is not required.",
-  "not supported by the advert: Including certificate of competency for train handling. Remove this as it is not required.",
-  "not supported by the advert: Including knowledge organising, planning and control. Remove this as it is not required.",
-  "not supported by the advert: Including administrative procedures. Remove this as it is not required.",
-  "not supported by the advert: Including communication protocol. Remove this as it is not required.",
-  "not supported by the advert: Including yard and siding layout and working. Remove this as it is not required."
+  "CV is not in the advert",
+  "ID is not in the advert"
  ],
  "post": null,
  "draft": {
-  "intro": "Valterra Platinum is hiring a Transport Controller in Thabazimbi, Limpopo. The role involves organizing, planning, and monitoring the performance of logistics drivers.",
-  "read_first": "Applicants must have Grade 12. They must have passed area specific training modules for transport controllers’ role.",
+  "intro": "Valterra Platinum is hiring a Transport Controller in Thabazimbi, Limpopo. The role involves organizing, planning, and monitoring the performance of Central logistics drivers.",
+  "read_first": "You need Grade 12. You must have 2 years’ experience on heavy vehicles (EC). You must have a valid driver’s license.",
   "duties": [
-   "Check road worthy certificates"
+   "Check road worthy certificates.",
+   "Check public driving permits.",
+   "Organize vehicle services.",
+   "Inspect vehicles daily using check lists.",
+   "Monitor and organize mine transport logistics."
   ],
-  "Check public driving permits”, ": "Organize vehicle services",
-  "Perform daily vehicle inspections using check lists”, ": "Monitor and organize mine transport logistics",
   "requirements": [
-   "Grade 12"
+   "Grade 12.",
+   "Passed area specific training modules for transport controllers’ role.",
+   "Certificated train driver (Advantageous).",
+   "Complete and passed Surface Railways Rules and Regulations as amended (Advantageous).",
+   "Certificate of competency for specific locomotive classes.",
+   "Certificate of competency for train handling (Advantageous). 2 years’ experience on heavy vehicles (EC). 2 years’ operating a surface locomotive experience (Advantageous).",
+   "Knowledge Organising, Planning and Control.",
+   "Valid driver’s license.",
+   "Administrative procedures.",
+   "Communication protocol.",
+   "Yard and Siding Layout and Working.",
+   "Administrative procedures."
   ],
-  "Passed area specific training modules for transport controllers’ role”, ": "Certificated train driver (Advantageous)",
-  "Complete and passed Surface Railways Rules and Regulations as amended (Advantageous)”, ": "Certificate of competency for specific locomotive classes. Certificate of competency for train handling (Advantageous)",
   "documents": [],
-  "about_employer": "Valterra Platinum is a company based in Thabazimbi, Limpopo.",
+  "about_employer": "Valterra Platinum is hiring for a Transport Controller role in Thabazimbi, Limpopo.",
   "mistakes": [
-   "Including certificated train driver. Remove this as it is not required."
-  ],
-  "Including certificate of competency for specific locomotive classes. Remove this as it is not required.": "Including certificate of competency for train handling. Remove this as it is not required.",
-  "Including knowledge organising, planning and control. Remove this as it is not required.": "Including administrative procedures. Remove this as it is not required.",
-  "Including communication protocol. Remove this as it is not required.": "Including yard and siding layout and working. Remove this as it is not required."
- }
+   "Mentioning a CV. The advert does not mention a CV. Mentioning documents like ID or driver’s licence. The advert does not ask for these. Mentioning salary or benefits. The advert does not mention salary or benefits."
+  ]
+ },
+ "rules": 2
 }

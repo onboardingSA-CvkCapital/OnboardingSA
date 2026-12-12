@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is looking for an Assistant Director: Bookkeeping & Financial Accounting Services in Polokwane. The role involves managing financial records and ensuring proper financial reporting.",
   "read_first": "Applicants must have Matric and an undergraduate qualification in Financial Accounting or related field. They must have at least 3 years of relevant experience and a valid driver’s license. People with disabilities are exempt from the driver’s license requirement.",
   "duties": [
@@ -31,5 +28,7 @@
   "mistakes": [
    "Not using the new Z83 form. Use the new Z83 form as specified. Not attaching a detailed CV. Include a detailed CV with your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

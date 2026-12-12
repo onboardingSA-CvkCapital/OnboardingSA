@@ -2,48 +2,52 @@
  "id": "PSV-2026-44-681",
  "hash": "3ff6539c714ddf6d",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Applying after 12 January 2027 will result in disqualification.",
-  "not supported by the advert: Submitting the application without the Z83 form will result in disqualification."
+  "not supported by the advert: Knowledge of Ability to interpret and apply policy.",
+  "not supported by the advert: Knowledge of Analytical and communication skills.",
+  "not supported by the advert: Knowledge of Financial Management."
  ],
  "post": null,
  "draft": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring a Deputy Director for Mopani SCM Services. The role involves supporting supply chain management activities for government and external stakeholders.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Supply Chain Management or related field. They must have 5 years’ experience, including 3 years at junior managerial level. A valid driver’s license is required unless the applicant has a disability.",
+  "intro": "The Provincial Treasury (Limpopo) is hiring a Deputy Director for Mopani SCM Services. The role is based in Mopani SCM Services and is a permanent position.",
+  "read_first": "Applicants must have a National Senior Certificate plus an NQF level 7 qualification in Supply Chain Management or related field. They must have 5 years’ experience, including 3 years at junior managerial level. A valid vehicle driver’s license is required.",
   "duties": [
-   "Provide support to government and external stakeholders in supply chain management.",
-   "Build capacity for suppliers in supply chain management.",
+   "Provide support to government and external stakeholders in Supply Chain Management.",
+   "Build capacity for suppliers in Supply Chain Management.",
    "Support districts-based organs of state.",
-   "Implement the central supplier database.",
+   "Help implement the central supplier database.",
    "Manage resources and HRM in the sub-directorate.",
-   "Manage risks for sub-directorate activities."
+   "Handle risk management for sub-directorate activities."
   ],
   "requirements": [
-   "National Senior Certificate.",
-   "NQF level 7 qualification in Supply Chain Management/Financial Management or related field as recognized by SAQA. 5 years’ experience in the field. 3 years’ functional experience at junior managerial level or Assistant Director level in Supply Chain Management.",
-   "Valid vehicle driver’s license (with exception for persons with disabilities).",
+   "National Senior Certificate plus NQF level 7 qualification in Supply Chain Management/Financial Management or related field as recognized by SAQA. 5 years’ experience, including 3 years at junior managerial level or Assistant Director level in Supply Chain Management.",
+   "Valid vehicle driver’s license (with exception of persons with disabilities).",
    "Knowledge of Public Sector SCM Policies and procedures.",
-   "Technical/Standards/Procedure.",
-   "Finance.",
-   "Planning & organising.",
-   "Computer (Microsoft Word, Advanced Excel and PowerPoint).",
-   "Needs and priorities of the department.",
-   "Legal background.",
-   "Ability to interpret and apply policy.",
-   "Analytical and communication skills."
+   "Knowledge of Technical/Standards/Procedure.",
+   "Knowledge of Finance.",
+   "Knowledge of Planning & organising.",
+   "Knowledge of Computer (Microsoft Word, Advanced Excel and PowerPoint).",
+   "Knowledge of Needs and priorities of the department.",
+   "Knowledge of Legal background.",
+   "Knowledge of Ability to interpret and apply policy.",
+   "Knowledge of Analytical and communication skills.",
+   "Knowledge of Financial Management."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is a government department responsible for managing financial and administrative functions in the province.",
+  "about_employer": "The Provincial Treasury (Limpopo) is looking for a Deputy Director for Mopani SCM Services in SCM Client Services.",
   "mistakes": [
-   "Applying after 12 January 2027 will result in disqualification. Use the reference number LPT/366 when applying. Submitting the application without the Z83 form will result in disqualification."
+   "Including knowledge of Ability to interpret and apply policy. Remove this and only include what is stated in the advert.",
+   "Including knowledge of Analytical and communication skills. Remove this and only include what is stated in the advert.",
+   "Including knowledge of Needs and priorities of the department. Remove this and only include what is stated in the advert."
   ]
- }
+ },
+ "rules": 2
 }

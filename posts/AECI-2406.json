@@ -4,46 +4,42 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning a Mining degree or diploma as an advantage. The advert does not say this.",
-  "not supported by the advert: Including 'Minimum of 5 years opencast experience, of which a minimum of two years has been in a supervisory position' as a requirement. The advert does not say this.",
-  "not supported by the advert: Including 'Surface Blasting certificate is essential' as a requirement. The advert does not say this."
- ],
- "post": null,
- "draft": {
-  "intro": "AECI is hiring a Site Manager in Emalahleni, Mpumalanga. The role involves managing site operations and ensuring compliance with World Class and ISO standards.",
-  "read_first": "Applicants must have a Grade 12. They must also have a valid Code 08 Drivers Licence (B). They must be able to obtain a Red Ticket and a PrDP.",
+ "problems": [],
+ "post": {
+  "intro": "AECI is hiring a Site Manager in Emalahleni, Mpumalanga. The role involves managing site operations and ensuring compliance with technical and quality standards.",
+  "read_first": "Applicants must have a Grade 12. They must have a valid Code 08 Drivers Licence (B). They must be able to obtain a Red Ticket and a PrDP. Minimum of 3 years in an explosives & mining environment. Minimum of 5 years opencast experience, of which a minimum of two years has been in a supervisory position.",
   "duties": [
-   "Work safely and efficiently at company and customer sites",
-   "Provide technical support to customers",
-   "Manage people and equipment resources effectively",
-   "Research and develop improved blasting practices",
-   "Operate technical blasting tools",
-   "Handle logistics for supply of explosives products",
+   "Operate safely and efficiently at company and customer sites",
+   "Generate Explosive Engineering recommendations to customers",
+   "Coordinate effective use of people and equipment resources",
+   "Conduct research for improved blasting practices",
+   "Operate technical blasting tools competently",
+   "Manage logistics for supply of explosives products",
    "Maintain compliance with World Class Standards",
-   "Evaluate post blast activities",
-   "Identify opportunities to improve customer operations",
-   "Compile monthly Environmental Reports"
+   "Conduct post blast evaluations",
+   "Identify opportunities for value adding services",
+   "Compile monthly Environmental Report and maintain ISO14001 compliance"
   ],
   "requirements": [
    "Grade 12",
    "Valid Code 08 Drivers Licence (B)",
-   "Ability to obtain a Red Ticket and a PrDP",
+   "Must be able to obtain a Red Ticket and a PrDP",
    "Mechanical aptitude",
    "Diploma in Explosives Technology or Level Two of Technical Development Program",
-   "Minimum of 3 years in an explosives & mining environment",
-   "Personal attributes including sense of urgency, ability to work under pressure, good communication skills, problem solving skills, accuracy, ability to meet deadlines, flexibility, team player, follow-up on actions, work independently, self-starter",
-   "Living the AECI values"
+   "Surface Blasting certificate is essential",
+   "Minimum of 5 years opencast experience, of which a minimum of two years has been in a supervisory position"
   ],
   "documents": [],
   "about_employer": "AECI is a company that provides technical support and maintains compliance with World Class and ISO standards.",
   "mistakes": [
-   "Mentioning a Mining degree or diploma as an advantage. The advert does not say this.",
-   "Including 'Minimum of 5 years opencast experience, of which a minimum of two years has been in a supervisory position' as a requirement. The advert does not say this.",
-   "Including 'Surface Blasting certificate is essential' as a requirement. The advert does not say this."
+   "Mentioning a Mining degree / diploma as an advantage. Do not include this as it is not stated as a requirement.",
+   "Including 'Personal attributes Competencies: (skills, knowledge and characteristics): Applicable'. Do not include this as it is not a requirement.",
+   "Including 'Follow up on actions for completion'. Do not include this as it is not a requirement."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

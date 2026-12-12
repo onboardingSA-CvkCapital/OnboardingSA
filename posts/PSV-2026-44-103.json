@@ -6,49 +6,52 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Assuming applicants must live in the Eastern Cape. The advert does not mention this requirement.",
-  "not supported by the advert: Assuming no experience is needed. The advert does not specify experience requirements.",
-  "not supported by the advert: Believing a licence is required. The advert does not mention any licence."
+  "model error: timed out"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Higher Education and Training is hiring a Finance Clerk for a permanent post at Admin Hub in East London, Eastern Cape. The role involves handling financial documents, processing transactions, and providing administrative support.",
-  "read_first": "Applicants must have a senior certificate or National Senior Certificate. No specific years of experience are mentioned. A National Diploma in Financial Management, Financial Accounting, Accounting, or Public Finance is an added advantage.",
+  "intro": "The Department of Higher Education and Training is hiring a Finance Clerk in East London. The role involves handling financial documents and supporting financial operations.",
+  "read_first": "Applicants must have a senior certificate. No specific years of experience are mentioned.",
   "duties": [
-   "Receive and process financial documents and transactions.",
-   "Capture financial transactions on the relevant financial system.",
-   "Process payments, journals, and other financial transactions.",
-   "Maintain proper filing and safekeeping of financial records.",
-   "Provide expenditure administration support.",
-   "Receive and verify invoices, claims, and payment requests.",
-   "Check invoices against supporting documentation and approved authorizations.",
-   "Assist with processing and monitoring supplier payments.",
-   "Maintain expenditure-related records and registers.",
-   "Provide revenue and receipt administration support."
+   "Receive and process financial documents and transactions",
+   "Capture financial transactions on the relevant financial system",
+   "Process payments, journals and other financial transactions",
+   "Maintain proper filing and safekeeping of financial records",
+   "Provide expenditure administration support",
+   "Receive and verify invoices, claims and payment requests",
+   "Check invoices against supporting documentation and approved authorizations",
+   "Assist with processing and monitoring of supplier payments",
+   "Maintain expenditure-related records and registers",
+   "Provide revenue and receipt administration support"
   ],
   "requirements": [
-   "A senior certificate (Grade 12) or National Senior Certificate.",
-   "An undergraduate National Diploma in Financial Management, Financial Accounting, Accounting or Public Finance.",
-   "Knowledge of Public sector financial administration.",
-   "Knowledge of basic accounting principles.",
-   "Understanding of PFMA.",
-   "Knowledge of financial functions, practices, data capturing, computer operation, and financial statistics.",
-   "Knowledge of basic financial operating systems (PERSAL, BAS, LOGIS and related Management prescripts).",
-   "Knowledge of Public Service financial legislations, procedures, and treasury regulations (PFMA, DORA, PSA, PSR, PPPFA, Financial Manual).",
-   "Computerized financial systems.",
-   "Financial administration skills.",
-   "Numerical skills.",
-   "Data capturing skills."
+   "A senior certificate (Grade 12) or National Senior Certificate",
+   "An undergraduate National Diploma in Financial Management, Financial Accounting, Accounting or Public Finance",
+   "Knowledge of Public sector financial administration",
+   "Basic accounting principle",
+   "Understanding of PFMA",
+   "Basic knowledge of financial functions, practices",
+   "Ability to capture data",
+   "Ability to operate computer and collate financial statistics",
+   "Knowledge of basic financial operating systems (PERSAL, BAS, LOGIS and related Management prescripts)",
+   "Knowledge of Public Service financial legislations, procedures and treasury regulations (PFMA, DORA, PSA, PSR, PPPFA, Financial Manual)",
+   "Computerized financial systems",
+   "Financial administration"
   ],
   "documents": [
-   "signed and fully completed NEW Z83 form",
-   "detailed CV including at least three contactable references"
+   "Z83 form",
+   "CV",
+   "Certified copies of qualifications",
+   "Other relevant documents"
   ],
-  "about_employer": "The Department of Higher Education and Training is looking to fill this post in line with its approved Employment Equity Plan and is committed to equal opportunities and affirmative action employment.",
+  "about_employer": "The Department of Higher Education and Training is hiring for a permanent post in East London.",
   "mistakes": [
-   "Assuming applicants must live in the Eastern Cape. The advert does not mention this requirement. Assuming no experience is needed. The advert does not specify experience requirements. Believing a licence is required. The advert does not mention any licence."
+   "Mentioning a senior certificate as a requirement. The advert does not say it is required. Only state that a senior certificate is needed.",
+   "Including certified copies of qualifications. The advert says shortlisted candidates must bring these, not that they are required.",
+   "Listing other relevant documents. The advert says shortlisted candidates must bring these, not that they are required."
   ]
- }
+ },
+ "rules": 2
 }

@@ -3,47 +3,50 @@
  "hash": "cc4414b1f6628578",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number RECRUIT 2026/448. Quote the reference number when applying.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified.",
-  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV as requested."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The National Prosecuting Authority is hiring a Director: Employment Relations in Pretoria Head Office. The role involves managing employee relations and labour disputes across the organisation.",
   "read_first": "Candidates must have a qualification at NQF level 7 in Law, Labour Relations, Human Resources or a related field. They must have at least 10 years’ experience in Human Resources, including labour relations. A valid driver’s license is required.",
   "duties": [
-   "Provide strategic leadership for employee relations."
+   "Provide strategic leadership for employee relations.",
+   "Manage labour relations policies and practices.",
+   "Oversee labour disputes and litigation.",
+   "Manage misconduct and disciplinary matters.",
+   "Use Alternative Dispute Resolutions.",
+   "Advise leadership on employee relations.",
+   "Provide employee relations information.",
+   "Manage directorate resources.",
+   "Lead the Employee Relations function.",
+   "Manage operational activities."
   ],
-  "Manage labour relations policies and practices.": "Oversee labour disputes and litigation.",
-  "Manage misconduct and disciplinary matters.": "Manage Alternative Dispute Resolutions processes.",
-  "Provide employee relations advice to leadership.": "Provide employee relations management information.",
-  "Manage directorate resources for service delivery.": "Lead the Employee Relations function.",
-  "Manage directorate operational activities.": "Promote ethical conduct and organisational values.",
   "requirements": [
-   "Qualification at NQF level 7 as recognised by SAQA in Law, Labour Relations, Human Resources or a related field."
+   "Qualification at NQF level 7 as recognised by SAQA in Law, Labour Relations, Human Resources or a related field.",
+   "Postgraduate qualification in Labour Relations/Employment Law/Law will be an added advantage.",
+   "Nyukela Certificate from the National School of Government.",
+   "At least 5 years’ experience at middle/senior management level.",
+   "At least 10 years’ experience in Human Resources, including labour relations.",
+   "Demonstrable competency in acting independently, professionally, accountably, and with Credibility.",
+   "Extensive knowledge of legislative and regulatory framework for employee relations in the Public Service.",
+   "Knowledge of the Public Service Act and Regulations and other prescripts, the NPA Act and other NPA policies.",
+   "Willingness to travel.",
+   "Written and verbal communication skills.",
+   "Research skills and interpersonal skills.",
+   "Good administration skills."
   ],
-  "A postgraduate qualification in Labour Relations/Employment Law/Law will be an added advantage.": "Nyukela Certificate (Certificate for entry into the senior management service from the National School of Government).",
-  "At least 5 years’ experience at middle/senior management level, with extensive experience in employee/labour relations in a large and complex organisation.": "At least 10 years’ experience in Human Resources, which must include direct experience in labour /employee relations environment.",
-  "Demonstrable competency in acting independently, professionally, accountably, and with Credibility.": "To be considered, candidates must demonstrate extensive knowledge and practical application of the legislative and regulatory framework governing employee relations in the Public Service.",
-  "Knowledge of the Public Service Act and Regulations and other prescripts, the NPA Act and other NPA policies.": "Willingness to travel.",
-  "Written and verbal communication skills.": "Research skills and interpersonal skills.",
-  "Good administration skills.": "People management and empowerment.",
-  "Strategic capability and leadership.": "Planning and prioritizing skills.",
-  "Customer focus and responsiveness.": "Problem Solving and Decision Making.",
-  "Valid driver’s license.": "",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The National Prosecuting Authority is based in Pretoria Head Office and operates in Gauteng.",
+  "about_employer": "The National Prosecuting Authority is a public body responsible for prosecuting serious crimes in South Africa.",
   "mistakes": [
-   "Not quoting the reference number RECRUIT 2026/448. Quote the reference number when applying."
-  ],
-  "Not using the new Z83 form. Use the new Z83 form as specified.": "Not attaching a detailed CV. Attach a detailed CV as requested."
- }
+   "Not using the new Z83 form. Use the new Z83 form as specified.",
+   "Not attaching a detailed CV. Attach a detailed CV as requested."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -2,17 +2,18 @@
  "id": "PSV-2026-44-790",
  "hash": "d193068a17ec381c",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form.",
+  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Sport Promotion Officer: Recreation. The post is based in Mopani District and involves promoting sport and recreation in schools, wards and local areas.",
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Sport Promotion Officer: Recreation. The post is based in Mopani District and involves supporting sport and recreation structures in schools, wards and local areas.",
   "read_first": "Applicants must have a Grade 12 certificate or equivalent. They must have at least 2 years’ experience in a sport environment. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
    "Coordinate the establishment of sport and recreation structures in schools, wards and local areas."
@@ -26,25 +27,25 @@
   "Plan and develop school and community sport programmes.": "Formulate and administer league related sports programmes.",
   "Promote health and fitness in communities.": "Provide oversight in the implementation of sports academy programmes.",
   "Encourage community participation in different sports codes.": "Coordinate flagship programmes through sport and recreation activities.",
-  "Monitor compliance with transformational policies in sport and recreation.": "Promote gender mainstreaming in sport and recreation.",
-  "Promote integrated programmes with relevant stakeholders.": "Promote awareness and participation across all age groups and capabilities.",
-  "Render administrative functions for implemented programmes.": "Collect and analyse data on sport and recreation activities.",
-  "Provide administrative and technical support for facilities and infrastructure.": "Administer the system for storage, maintenance and return of equipment.",
-  "Monitor transfer payments for funded projects.": "",
+  "Monitor compliance with sport and recreation transformational policies.": "Promote gender mainstreaming in sport and recreation.",
+  "Promote integrated programmes with relevant stakeholders.": "Promote awareness and participation across all ages and capabilities.",
+  "Render administrative functions for implemented programmes.": "Collect, analyse and update data on sport and recreation activities.",
+  "Provide administrative and technical support for facilities and infrastructure.": "Administer the system for storage, maintenance and return of sport equipment.",
+  "Examine and compile transfer payments for funded projects.": "",
   "requirements": [
    "NQF level 4/Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education."
   ],
-  "An undergraduate Qualification (NQF level 06/07) in Sport Management /Sport Administration or equivalent qualification related to the field as recognized by SAQA.": "At least 2 years’ experience in Sport Environment.",
+  "Undergraduate Qualification (NQF level 06/07) in Sport Management /Sport Administration or equivalent qualification related to the field as recognized by SAQA.": "At least 2 years’ experience in Sport Environment.",
   "A valid driver’s License (except for persons with disabilities).": "Knowledge of relevant legislations governing Sport and Recreation Services, Public Service Act and legislative frameworks.",
-  "Problem solving, leadership, conflict resolution, project management, planning and organising.": "Computer literacy, report writing and good communication.",
+  "Problem solving, leadership, conflict resolution, project management, planning and organising, computer literacy, report writing and good communication.": "",
   "documents": [
-   "Use the new Z83 form."
+   "Z83 form, detailed CV."
   ],
-  "Attach a detailed CV.": "",
   "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is an equal opportunity, affirmative action employer with clear employment equity targets.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form."
+   "Not quoting the reference number DSAC 2026/19 when applying. Quote DSAC 2026/19 when applying."
   ],
-  "Not attaching a detailed CV. Attach a detailed CV.": "Not quoting the reference number DSAC 2026/19. Quote DSAC 2026/19 when applying."
- }
+  "Not using the new Z83 form. Use the new Z83 form.": "Not attaching a detailed CV. Attach a detailed CV."
+ },
+ "rules": 2
 }

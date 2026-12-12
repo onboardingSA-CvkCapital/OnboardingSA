@@ -2,11 +2,40 @@
  "id": "PSV-2026-44-687",
  "hash": "b2933e41fd96580c",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
+  "not supported by the advert: Knowledge of managerial functions, finance, human resource matters, planning and organizing, report compilation, research and analyzing, computer literacy, technical standards, department needs, public service regulations, Public Service Act, DPSA directives, policy interpretation, analytical thinking, report writing, workshop presentation, Microsoft Word, Advanced Excel, PowerPoint, leadership, organizing, project management, conflict management, financial management, strategic management, policy formulation."
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Provincial Treasury (Limpopo) is hiring for an Assistant Director: Risk Based Auditing internship. The position is based in Polokwane. The role involves auditing and risk management.",
+  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Internal Audit or related field. They must have 3 years of supervisory experience in auditing. A valid driver’s license is required.",
+  "duties": [
+   "Facilitate auditing services.",
+   "Populate risk profiles for annual plans.",
+   "Prepare and review audit project plans.",
+   "Execute approved audit projects.",
+   "Review and prepare exception reports.",
+   "Manage personnel and project hours."
+  ],
+  "requirements": [
+   "National Senior Certificate.",
+   "NQF level 7 qualification in Internal Audit or related field as recognized by SAQA. 3 years’ functional experience at supervisory level in Internal/External Auditing or related field.",
+   "Valid vehicle driver’s license.",
+   "Knowledge of managerial functions, finance, human resource matters, planning and organizing, report compilation, research and analyzing, computer literacy, technical standards, department needs, public service regulations, Public Service Act, DPSA directives, policy interpretation, analytical thinking, report writing, workshop presentation, Microsoft Word, Advanced Excel, PowerPoint, leadership, organizing, project management, conflict management, financial management, strategic management, policy formulation."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Provincial Treasury (Limpopo) is offering an internship in Risk Based Auditing. The position is based in Polokwane.",
+  "mistakes": [
+   "Not quoting the reference number LPT/504. Always include the reference number in your application. Not using the new Z83 form. Use the new Z83 form as specified."
+  ]
+ },
+ "rules": 2
 }

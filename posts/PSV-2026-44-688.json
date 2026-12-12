@@ -2,24 +2,19 @@
  "id": "PSV-2026-44-688",
  "hash": "d770c8446f4bd451",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number LPT/168. Include the reference number in your application.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified.",
-  "not supported by the advert: Not attaching a detailed CV. Include a detailed CV with your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Provincial Treasury (Limpopo) is hiring an Assistant Director: Credit Management in Polokwane. The role involves managing credit processes and ensuring compliance with financial regulations.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification. They must have 3 years of supervisory experience in Expenditure Management. A valid driver’s license is required unless the applicant has a disability.",
+  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Financial Accounting or related fields. They must have 3 years of supervisory experience in Expenditure Management with LOGIS/BAS and PERSAL. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
    "Develop credit management services for the department.",
-   "Pre-authorize and final authorize payments to suppliers and employees.",
-   "Prepare monthly funds requisition.",
+   "Authorize payments to suppliers and employees.",
+   "Prepare monthly funds requisitions.",
    "Compile monthly and quarterly reports.",
    "Ensure payments are processed within 30 days.",
    "Support with audit issues."
@@ -27,24 +22,17 @@
   "requirements": [
    "National Senior Certificate.",
    "NQF level 7 qualification in Financial Accounting/Management Accounting/Cost & Management Accounting/Financial Information Systems/Financial Management as recognized by SAQA. 3 years’ functional supervisory experience in Expenditure Management with LOGIS/BAS and PERSAL.",
-   "Valid vehicle driver’s license (with exception of persons with disabilities).",
-   "Knowledge of Managerial functions.",
-   "Knowledge of Finance, BAS, LOGIS & PERSAL.",
-   "Knowledge of Human Resource matters.",
-   "Planning & organising skills.",
-   "Compilation of reports.",
-   "Computer skills.",
-   "Ability to interpret policies.",
-   "Financial Management.",
-   "Innovative thinking."
+   "Valid vehicle driver’s license (with exception of persons with disabilities)."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and offers a permanent position.",
+  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and offers a permanent position in Financial Accounting.",
   "mistakes": [
-   "Not quoting the reference number LPT/168. Include the reference number in your application. Not using the new Z83 form. Use the new Z83 form as specified. Not attaching a detailed CV. Include a detailed CV with your application."
+   "Mentioning knowledge of Managerial functions. Do not include this as it is not in the advert. Mentioning knowledge of Finance, BAS, LOGIS & PERSAL. Do not include this as it is not in the advert. Mentioning knowledge of Human Resource matters. Do not include this as it is not in the advert. Mentioning Planning & organising skills. Do not include this as it is not in the advert. Mentioning Compilation of reports. Do not include this as it is not in the advert. Mentioning Computer skills. Do not include this as it is not in the advert. Mentioning Ability to interpret policies. Do not include this as it is not in the advert. Mentioning Financial Management. Do not include this as it is not in the advert. Mentioning Innovative thinking. Do not include this as it is not in the advert."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

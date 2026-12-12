@@ -3,41 +3,37 @@
  "hash": "c3b570759de80c74",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 83 is not in the advert",
-  "Z83 is not in the advert",
-  "CV is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "Sasol is looking for a Princ Specialist Commercial Portfolio in Secunda, Mpumalanga. The role involves providing commercial and financial expertise to support strategic mining investment decisions and long-term coal supply arrangements.",
-  "read_first": "Applicants must have a relevant university degree or B Tech degree. The advert does not specify any minimum years of experience, licence, registration, place of residence or age.",
+ "problems": [],
+ "post": {
+  "intro": "Sasol is looking for a Princ Specialist Commercial Portfolio in Secunda, Mpumalanga. The role involves providing commercial and financial expertise to support strategic mining investment decisions.",
+  "read_first": "Applicants must have a relevant university degree or B Tech degree.",
   "duties": [
-   "Provide commercial and financial expertise for strategic mining opportunities",
-   "Develop commercial models for coal supply and partnership agreements",
-   "Create financial valuation models for acquisitions and investments",
-   "Conduct feasibility assessments and financial scenario analyses",
-   "Structure long-term coal supply agreements with pricing and risk details",
-   "Assess alternative commercial and partnership structures",
-   "Support business development studies with commercial and financial insights",
-   "Work with Corporate Finance, M&A, Legal and other stakeholders",
-   "Develop frameworks for joint ventures and coal supply arrangements",
-   "Provide input into negotiations with suppliers and partners"
+   "Support evaluation and structuring of strategic mining growth opportunities",
+   "Develop commercial models for long-term coal supply arrangements",
+   "Create financial valuation models to assess acquisitions and investments",
+   "Conduct commercial feasibility assessments and financial scenario modelling",
+   "Provide input into structuring long-term coal supply agreements",
+   "Develop alternative commercial and partnership structures",
+   "Support business development studies with commercial valuation expertise",
+   "Interface with Corporate Finance, M&A, Treasury, Legal and other stakeholders",
+   "Develop commercial frameworks for joint ventures and supply arrangements",
+   "Provide input into negotiations with external parties"
   ],
   "requirements": [
-   "Relevant University Degree / B Tech Degree"
+   "Relevant University Degree / B Tech Degree /no_think"
   ],
   "documents": [],
-  "about_employer": "Sasol is a leading integrated energy and chemical company with operations in South Africa.",
+  "about_employer": "Sasol is a leading integrated energy and chemical company in South Africa.",
   "mistakes": [
-   "Mentioning a CV. The advert does not ask for a CV.",
-   "Mentioning the number 83. The advert does not mention this number.",
-   "Mentioning Z83. The advert does not mention this form."
+   "Not including a relevant university degree or B Tech degree. Ensure you have one.",
+   "Not providing commercial and financial expertise. Make sure you have the necessary skills.",
+   "Not aligning with enterprise requirements. Ensure your proposals match the company's needs."
   ]
  },
- "draft": null
+ "draft": null,
+ "rules": 2
 }

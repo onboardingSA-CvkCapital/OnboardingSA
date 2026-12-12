@@ -3,27 +3,46 @@
  "hash": "b8bb661894a15630",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 1,
+ "tries": 2,
  "failed": false,
+ "verified": true,
+ "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring Driver/Messenger posts. The roles are based in Polokwane and Mopani district. The job involves driving and delivering items, as well as clerical support.",
-  "read_first": "Applicants must have a NQF level 04 qualification. They need 7 to 12 months of relevant experience. A valid driver’s license is required, except for disabled applicants. You must live in Limpopo.",
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring Driver/Messenger posts. The posts are based in Polokwane and Mopani district. The job involves driving and delivering items, as well as clerical support.",
+  "read_first": "Applicants must have a qualification at NQF level 04. They must have 7 to 12 months of relevant experience. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
-   "Drive vehicles to transport people and deliver items. Maintain vehicles and report defects. Complete vehicle and goods logs. Deliver and collect documents. Copy and fax papers. Assist in the registry."
+   "Drive light and medium motor vehicles to transport passengers and deliver items",
+   "Deliver mail and documents to various locations",
+   "Perform routine vehicle maintenance and report defects",
+   "Complete vehicle and goods handling records and logs",
+   "Provide clerical support and messenger services",
+   "Collect and deliver documentation within the department",
+   "Copy and fax documents as needed",
+   "Assist in the registry process"
   ],
   "requirements": [
-   "Qualification at NQF level 04 as recognized by SAQA. 7 to 12 months relevant experience. Valid driver’s license, with exception for disabled applicants. Knowledge of vehicle operating procedures. Ability to complete logbooks. Understanding of vehicle consumables and services. Knowledge of vehicle prescripts. Skills in vehicle maintenance procedures. Confidentiality. Good communication skills."
+   "Qualification at NQF level 04 as recognized by SAQA",
+   "7 to 12 months relevant experience",
+   "Valid driver’s license, with exception for applicants with disabilities",
+   "Knowledge of procedures to operate motor vehicles",
+   "Ability to complete logbooks",
+   "Knowledge of consumables and basic vehicle services",
+   "Understanding of prescripts for motor vehicle use",
+   "Procedure to maintain vehicle properly",
+   "Confidentiality skills",
+   "Good communication skills"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring for Driver/Messenger posts in Records and Knowledge Management.",
+  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for managing public works, roads, and infrastructure in the province.",
   "mistakes": [
-   "Not quoting the correct reference numbers. Include S.4/3/8/33 and S.4/3/8/57.",
-   "Not using the new Z83 form. Use the latest version of the form.",
-   "Not including the NQF level 04 qualification. State your qualification exactly as required."
+   "Not quoting the correct reference numbers. Quote S.4/3/8/33 or S.4/3/8/57.",
+   "Not using the new Z83 form. Use the latest version of the Z83 form as specified."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

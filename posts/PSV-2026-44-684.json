@@ -2,24 +2,22 @@
  "id": "PSV-2026-44-684",
  "hash": "9cb2bf90ddb24e44",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A Certificate in Supply Chain Management will be an added advantage.",
-  "not supported by the advert: Use the new Z83 form and attach a detailed CV.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting reference numbers. Quote LPT/340 or LPT/343. Not submitting by the closing date. Submit applications by 12 January 2027 at 16H00."
+  "not supported by the advert: A Certificate in Supply Chain Management will be an added advantage."
  ],
  "post": null,
  "draft": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring for two Deputy Director: SCM Governance & Compliance posts. The role is based in Polokwane and is a permanent position.",
+  "intro": "The Provincial Treasury (Limpopo) is hiring for two Deputy Director: SCM Governance & Compliance posts. The role is based in Polokwane and involves managing compliance and governance in supply chain management.",
   "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Supply Chain Management, Accounting, Financial Management or related field. They must have 5 years’ experience, including 3 years at junior managerial level. A valid driver’s license is required.",
   "duties": [
    "Manage SCM Compliance monitoring systems.",
    "Conduct reviews of bid committees and contract awards.",
-   "Monitor SCM processes for compliance with PFMA and Treasury Regulations.",
+   "Monitor SCM processes in assigned departments.",
    "Review compliance reports for accuracy.",
    "Evaluate SCM monitoring system performance.",
    "Implement performance monitoring frameworks.",
@@ -46,9 +44,10 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and is responsible for managing financial and procurement processes in the province.",
+  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and is responsible for managing financial matters in the province.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting reference numbers. Quote LPT/340 or LPT/343. Not submitting by the closing date. Submit applications by 12 January 2027 at 16H00."
+   "Mentioning the Certificate in Supply Chain Management as an advantage. The advert does not say this. Attaching a CV without the Z83 form. The advert says to use the new Z83 form and attach a CV."
   ]
- }
+ },
+ "rules": 2
 }

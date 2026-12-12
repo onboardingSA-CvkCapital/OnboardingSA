@@ -3,44 +3,38 @@
  "hash": "027773c1131c36c2",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Use the new Z83 form.",
-  "not supported by the advert: Quote DARDEA 18/12/26 when applying.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not quoting the reference number. Quote DARDEA 18/12/26 when applying."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Environmental Officer Production Grade A: Education and Awareness: Fezile Dabi. The post is based in Fezile Dabi and involves promoting environmental education and awareness.",
-  "read_first": "Applicants must have a Bachelor’s degree in Environmental Management, Environmental Science, Geography or a related field. They must also have a valid driver’s license.",
+  "read_first": "Applicants must have a Bachelor’s degree in Environmental Management, Environmental Science, Geography or a related field. A valid driver’s license is required.",
   "duties": [
    "Promote environmental education for sustainable development.",
    "Implement environmental education programs in schools and other education structures.",
-   "Identify and implement environmental capacity building programs.",
+   "Identify and run environmental capacity building programs.",
    "Develop community-based projects for sustainable development.",
-   "Initiate and monitor environmental school programs.",
+   "Support environmental school programs and projects.",
    "Promote environmental quality and protection.",
-   "Liaise with stakeholders and build professional networks.",
-   "Perform administrative functions related to environmental education."
+   "Liaise with external and internal stakeholders.",
+   "Do administrative work related to environmental education."
   ],
   "requirements": [
    "An appropriate Bachelor’s degree as recognised by SAQA in Environmental Management/Environmental Science/Geography or natural resources related field.",
    "Computer literacy.",
-   "A valid driver’s license.",
-   "Use the new Z83 form.",
-   "Quote DARDEA 18/12/26 when applying."
+   "A valid driver’s license."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
+  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is based in Fezile Dabi.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not quoting the reference number. Quote DARDEA 18/12/26 when applying."
+   "Not using the correct reference number. Use DARDEA 18/12/26 when applying. Not attaching a detailed CV. Include a full CV with your application."
   ]
  },
- "draft": null
+ "draft": null,
+ "rules": 2
 }

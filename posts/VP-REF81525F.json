@@ -3,52 +3,48 @@
  "hash": "adbc8a50a1865e3a",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 83 is not in the advert",
-  "CV is not in the advert",
-  "Z83 is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "Valterra Platinum is hiring six Protection Services Officers Specialised (Surveillance) in Rustenburg, North West. The role involves using surveillance technologies to prevent crime, theft, and safety incidents.",
-  "read_first": "Applicants must have a Grade 12 qualification. They need 4 years’ experience in security and 2 years’ experience in a control room. A valid EB/Code 08 driver’s licence is required. They must be registered with the PSIRA on grade B or A.",
+ "problems": [],
+ "post": {
+  "intro": "Valterra Platinum is hiring six Protection Services Officers Specialised (Surveillance) in Rustenburg, North West. The role involves using surveillance technologies to prevent crime, theft, and health and safety incidents.",
+  "read_first": "Applicants must have Grade 12 and be registered with the PSIRA on grade B or A. They must have a valid EB/Code 08 driver’s licence and at least 4 years’ experience in security or equivalent.",
   "duties": [
-   "Monitor high-risk areas using CCTV and X-ray systems.",
-   "Detect and analyse anomalies and incidents.",
-   "Communicate incident details to the protection services team.",
-   "Support the safety of people and assets.",
-   "Identify potential threats and suspicious behaviour.",
-   "Investigate incidents and gather evidence.",
-   "Verify personnel in risk areas.",
-   "Ensure only approved staff are present."
+   "Monitor high-risk areas using CCTV, X-ray, and electronic access control",
+   "Detect and assess anomalies, incidents, and risk conditions",
+   "Identify potential threats and gather relevant information",
+   "Communicate incident details to the Protection Services team",
+   "Direct appropriate responses during emergencies",
+   "Ensure only approved staff are in designated risk areas",
+   "Verify personnel in high-risk areas",
+   "Conduct visual investigations and evidence gathering",
+   "Maintain accurate security logs and surveillance records",
+   "Recommend improvements to surveillance procedures"
   ],
   "requirements": [
-   "Registered with the PSIRA on grade B or A.",
-   "Valid EB/Code 08 driver’s licence.",
-   "Grade 12.",
-   "Minimum 4 years’ experience in security. 2 years’ experience in a control room.",
-   "Computer literacy.",
-   "Communications in English.",
-   "Writing of statements.",
-   "Handling emergency situations in a control room.",
-   "Excellent interpersonal skills.",
-   "No criminal record.",
-   "Pass polygraph test.",
-   "Protection Services Induction."
+   "CCTV Advanced Surveillance Skills and body language Course",
+   "Additional technical certifications/diplomas or short courses in electronics, security systems, or security related fields",
+   "Valid EB/Code 08 driver’s licence",
+   "Grade 12",
+   "Registered with the PSIRA on grade B or A",
+   "Minimum 4 years’ experience in Security or equivalent environment",
+   "2 years’ experience in Control Room / Surveillance environment",
+   "Computer literacy",
+   "Communications in English (spoken, written and reading)",
+   "Writing of statements",
+   "Handling of various emergency situations in a Control Room context",
+   "Excellent interpersonal skills"
   ],
-  "documents": [
-   "CV",
-   "certified copies",
-   "Z83 form",
-   "licence"
-  ],
-  "about_employer": "Valterra Platinum is a company that prioritises safety and security. It takes a strong stand against gender-based violence and all forms of violence.",
+  "documents": [],
+  "about_employer": "Valterra Platinum is a company that takes a stand against gender-based violence and all forms of violence, creating a respectful, inclusive and safe working environment.",
   "mistakes": [
-   "Not completing the Vision and SAMAE assessments. Make sure you can successfully complete them. Not passing the polygraph test. Ensure you are prepared to pass it."
+   "Not completing the Vision and SAMAE assessments. Complete them as required.",
+   "Failing to pass the polygraph test. Ensure you are eligible before applying.",
+   "Not passing the Medical Fitness Test. Make sure you meet the health requirements."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

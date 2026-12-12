@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the correct reference numbers. Quote S.4/3/8/37 and S.4/3/8/34."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is looking for a Deputy Director: Corporate Services. The role is based in Sekhukhune and Waterberg districts. The job involves managing human resources, employee wellness, auxiliary services, telecommunications, office services and records management.",
   "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 06 as recognized by SAQA. They must have 5 years’ relevant experience, including 3 years at junior management or ASD level in Corporate Services. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
@@ -48,5 +45,7 @@
   "mistakes": [
    "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the correct reference numbers. Quote S.4/3/8/37 and S.4/3/8/34."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

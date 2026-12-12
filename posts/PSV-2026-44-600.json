@@ -2,28 +2,38 @@
  "id": "PSV-2026-44-600",
  "hash": "0c04425a8a108063",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 1,
  "failed": false,
+ "verified": true,
+ "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Health (Limpopo) is hiring Professional Nursing Hospital (Specialty) (Various) Grade 1 - 2 (Pn - B1) (Shifts) posts. The job involves providing nursing care in district hospitals across Limpopo.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus Basic R425 qualification in nursing. They must have at least 4 years experience for Grade 1 and 14 years for Grade 2. They must be registered with the South African Nursing Council [SANC] as Professional Nurse.",
+  "intro": "The Department of Health (Limpopo) is hiring Professional Nursing Hospital (Specialty) (Various) Grade 1 - 2 (Pn - B1) (Shifts) posts. These are permanent roles at various district hospitals in Limpopo.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus Basic R425 qualification in nursing or equivalent. They must also have a post-basic nursing qualification in one of the specified specialties with at least 1 year of experience. Candidates must be registered with the South African Nursing Council [SANC] as Professional Nurse.",
   "duties": [
-   "Provide direction for the Nursing plan. Implement standards for quality Nursing. Practice nursing according to laws and regulations. Maintain good relationships with stakeholders. Use resources efficiently."
+   "Provide direction and supervision for the implementation of the Nursing plan.",
+   "Implement standards, practices, criteria and indicators for quality Nursing.",
+   "Practice nursing & health care in accordance with relevant laws and regulations.",
+   "Maintain a constructive working relationship with nursing and other stakeholders.",
+   "Utilize human, material and physical resources efficiently and effectively."
   ],
   "requirements": [
-   "Qualification and Experience: National Senior Certificate/Grade 12/Matric plus Basic R425 qualification in nursing or equivalent. Post basic nursing qualification in one of the specialties with at least 1 year. Current registration with the South African Nursing Council [SANC] as Professional Nurse. Experience for Grade 1: at least 4 years nursing experience after registration. Experience for Grade 2: at least 14 years nursing experience after registration and at least 10 years in specialty area. Must be able to work shifts including night duty and public holidays. Willingness to work extra hours on short notice. Knowledge of nursing care processes and procedures. Knowledge of Nursing Act. Knowledge of Health Act. Knowledge of Occupational Health and Safety Act. Knowledge of Patients’ right charter. Knowledge of Batho Pele principles. Knowledge of Public service regulations 2016. Knowledge of Labour Relations Act 1995. Knowledge of Disciplinary code and procedure. Knowledge of Grievance procedure. Good communication. Report writing. Facilitation. Liaison. Networking and Problem-Solving Skills. Information Management. Knowledge of Management, Planning and organizing. Personal Attributes: Integrity and professionalism. Attention to detail and accuracy. Accountability and reliability. Proactive and results oriented. Calm under pressure and adaptable to change. Respectful and diplomatic with stakeholders. Team player. Committed to continuous learning and Batho Pele principles"
+   "Qualification and Experience: A National Senior Certificate/Grade 12/Matric plus Basic R425 qualification (i.e. diploma/degree) in nursing or equivalent qualification that allows registration with the South African Nursing Council as Professional Nurse.",
+   "A post basic nursing qualification in one of the above specialty nursing areas with duration of at least 1 year, accredited with the SANC in one of the specialties referred to.",
+   "Current registration with the South African Nursing Council [SANC] as Professional Nurse.",
+   "Experience for Grade 1: at least 4 years appropriate /recognisable nursing experience after registration as Professional Nurse with the South African Nursing Committee [SANC] in General Nursing.",
+   "Experience for Grade 2: at least 14 years appropriate/recognizable nursing experience after registration as Professional Nurse with the SANC in General Nursing and at least 10 years of the period referred to above must be appropriate/recognizable experience after obtaining the 1-year post-basic qualification in Speciality."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is hiring for district hospital centres.",
+  "about_employer": "The Department of Health (Limpopo) is hiring for various district hospitals in the province.",
   "mistakes": [
-   "Not including the SANC registration number in the CV. Add your number at the top of your CV.",
-   "Not attaching the Z83 form. Include the Z83 form with your application.",
-   "Not specifying the specialty in the application. Mention the required specialty in your application."
+   "Mentioning knowledge of the Nursing Act. The advert does not require this. Mentioning knowledge of the Health Act. The advert does not require this. Mentioning knowledge of the Occupational Health and Safety Act. The advert does not require this. Mentioning knowledge of the Patients’ right charter. The advert does not require this."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

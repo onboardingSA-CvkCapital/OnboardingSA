@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the National Diploma in the requirements. Add the qualification as stated.",
-  "not supported by the advert: Not using the Z83 form. Use the new Z83 form as instructed."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture is hiring a Deputy Director: Administration Support in Pretoria, Gauteng. The role involves supporting intergovernmental relations and coordination across government departments.",
   "read_first": "Applicants must have a Grade 12 Certificate and a National Diploma in Public Administration/Public Management/Business Administration/Business Management. They must have at least 3 years’ experience at Assistant Director level.",
   "duties": [
@@ -50,5 +46,7 @@
    "Not including the National Diploma in the requirements. Add the qualification as stated.",
    "Not using the Z83 form. Use the new Z83 form as instructed."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

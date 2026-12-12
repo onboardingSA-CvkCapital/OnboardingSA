@@ -2,20 +2,18 @@
  "id": "PSV-2026-44-719",
  "hash": "2a6641f49f763a10",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Applicants must live in Limpopo. The advert says they must live in Limpopo.",
-  "not supported by the advert: Applicants must use the Z83 form. Use the Z83 form as specified.",
-  "not supported by the advert: Applicants must include a detailed CV. Include a detailed CV with your application."
+  "not supported by the advert: Valid driver’s license, with the exception of applicants with disabilities."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring Civil/ Structural Engineer [grade A-C] posts. The job is based in Polokwane and involves planning, designing and managing civil engineering projects.",
-  "read_first": "Applicants must have a qualification at NQF level 07 in Civil Engineering. They must have 03 years’ experience. A valid driver’s license is required, except for disabled applicants. They must apply using the Z83 form and include a detailed CV.",
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring two Civil/ Structural Engineer [grade A-C] posts. The job is based in Polokwane and involves planning, designing and managing civil engineering projects.",
+  "read_first": "Applicants must have a qualification at NQF level 07 in Civil Engineering. They must have 03 years’ experience in Civil Engineering. A valid driver’s license is required, unless the applicant has a disability. They must apply through the e-recruitment website or by hand delivering the application to the specified addresses.",
   "duties": [
    "Design systems to solve civil engineering challenges",
    "Plan and manage civil engineering projects",
@@ -26,31 +24,31 @@
    "Train and develop technicians and engineers",
    "Supervise civil engineering work",
    "Administer performance management",
-   "Manage resources and prepare budget plans"
+   "Manage resources and prepare budget inputs"
   ],
   "requirements": [
    "Grade 12/Matric certificate",
    "Qualification at NQF level 07 in Civil Engineering",
    "03 years’ experience in Civil Engineering",
-   "Compulsory valid registration with ECSA as Professional Engineer",
-   "Valid driver’s license, with exception for disabled applicants",
-   "Programme and project management",
+   "Valid registration with ECSA as Professional Engineer",
+   "Valid driver’s license, unless applicant has a disability",
+   "Programme and project management skills",
    "Engineering design and analysis knowledge",
-   "Research and development",
-   "Computer-aided engineering applications",
+   "Research and development skills",
+   "Computer-aided engineering applications knowledge",
    "Knowledge of legal compliance",
-   "Technical report writing",
-   "Creating high performance culture"
+   "Technical report writing skills",
+   "Creating high performance culture skills"
   ],
   "documents": [
    "Z83 form",
    "Detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for infrastructure delivery in health and education.",
+  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for infrastructure delivery in health and education sectors.",
   "mistakes": [
-   "Applicants must live in Limpopo. The advert says they must live in Limpopo.",
-   "Applicants must use the Z83 form. Use the Z83 form as specified.",
-   "Applicants must include a detailed CV. Include a detailed CV with your application."
+   "Not using the Z83 form. Use the new Z83 form as specified.",
+   "Not including the reference number S.4/3/13/6. Quote the reference number when applying."
   ]
- }
+ },
+ "rules": 2
 }

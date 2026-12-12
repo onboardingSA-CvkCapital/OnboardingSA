@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not stating FAIS Fit and Proper compliance status. Include your compliance status clearly in the application. Not including the National Certificate or equivalent NQF 5 qualification details. Add your qualification details in the application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Standard Bank is hiring a Universal Banker in Cape Town, Western Cape. The role involves engaging clients, providing banking solutions and contributing to sales growth in a branch banking environment.",
   "read_first": "Applicants must have a National Certificate or equivalent NQF 5 FAIS-aligned qualification. They must also meet FAIS Fit and Proper requirements.",
   "duties": [
@@ -38,5 +35,7 @@
   "mistakes": [
    "Not stating FAIS Fit and Proper compliance status. Include your compliance status clearly in the application. Not including the National Certificate or equivalent NQF 5 qualification details. Add your qualification details in the application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

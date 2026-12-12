@@ -2,18 +2,15 @@
  "id": "PSV-2026-44-933",
  "hash": "ad7aef747e3a89b6",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Including skills not mentioned in the advert, such as communication, computer, writing, problem solving, management and policy interpretation. Only include qualifications and experience stated. Sending an application without the reference number NWP/OOP/2026/51. Include the reference number in your email."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Office of the Premier (North West) is hiring a Deputy Director: Conflict Prevention and Management in Mmabatho. The role involves managing conflict prevention and ensuring strategies are implemented effectively.",
-  "read_first": "Applicants must have a three-year tertiary qualification in Labour Relations/Labour Law and/or Human Resource Management at NQF level 6. They must have 6 years’ experience, with 3 years at Assistant Director level. A valid driver’s license is required.",
+  "read_first": "Applicants must have a three-year tertiary qualification in Labour Relations/Labour Law and/or Human Resource Management at NQF level 6. They must have 6 years’ experience in conflict prevention and management, with 3 years at Assistant Director level. A valid driver’s license is required.",
   "duties": [
    "Facilitate conflict management and resolution.",
    "Conduct advocacy on dispute, conflict and strike management procedures.",
@@ -22,16 +19,27 @@
    "Disseminate information on labour cases and laws."
   ],
   "requirements": [
-   "Three-year tertiary qualification in Labour Relations/Labour Law and/or Human Resource Management at NQF level 6 (NQF level and credits) as accredited by SAQA. 6 years’ experience in conflict prevention and management. 3 years’ experience in conflict prevention and management at Assistant Director level.",
-   "A valid driver’s license."
+   "Three-year tertiary qualification in Labour Relations/Labour Law and/or Human Resource Management at NQF level 6 (NQF level and credits) as accredited by SAQA. 6 years’ experience in conflict prevention and management of which 3 years should be in conflict prevention and management at Assistant Director level.",
+   "A valid driver’s license.",
+   "Knowledge of public service labour relations policies, prescripts practices and related fields.",
+   "Knowledge of labour legislation.",
+   "Knowledge of dispute resolutions and Project Management.",
+   "Good Communication skills.",
+   "Computer skills.",
+   "Writing skills.",
+   "Problem solving skills.",
+   "Management skills.",
+   "Ability to interpret and apply policy and relevant legislation."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Office of the Premier (North West) is based in Mmabatho and offers a permanent position.",
+  "about_employer": "The Office of the Premier (North West) is based in Mmabatho and offers a permanent position paying R932,292 a year.",
   "mistakes": [
-   "Including skills not mentioned in the advert, such as communication, computer, writing, problem solving, management and policy interpretation. Only include qualifications and experience stated. Sending an application without the reference number NWP/OOP/2026/51. Include the reference number in your email."
+   "Listing skills like Communication, Computer and Writing skills as requirements. The advert does not say these are required. Mentioning Knowledge of public service labour relations policies, labour legislation, dispute resolutions and Project Management as requirements. The advert does not say these are required. Including 'Ability to interpret and apply policy and relevant legislation' as a requirement. The advert does not say this is required."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

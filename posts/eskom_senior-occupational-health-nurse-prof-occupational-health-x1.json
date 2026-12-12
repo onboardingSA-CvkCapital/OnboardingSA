@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Dispensing Licensing Certificate. 4 Years Related Experience in Occupational health and primary health care experience."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is looking for a Senior Occupational Health Nurse in Witbank, Mpumalanga. The role involves providing occupational health and primary health services according to Eskom's policies and legal requirements.",
   "read_first": "Applicants must have a Bachelor of Nursing at NQF8 with 480 credits, a Postgraduate qualification in Occupational Health at NQF8 with 120 credits, and a Dispensing Licensing Certificate. They must also be registered with the South African Nursing Council (SANC).",
   "duties": [
@@ -37,5 +34,7 @@
   "mistakes": [
    "Not having a Dispensing Licensing Certificate. Ensure you include this in your application. Not being registered with SANC. Make sure your registration number is included in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

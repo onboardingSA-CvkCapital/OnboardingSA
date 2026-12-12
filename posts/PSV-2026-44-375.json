@@ -2,7 +2,7 @@
  "id": "PSV-2026-44-375",
  "hash": "3afcd7902265bc8d",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
@@ -14,7 +14,7 @@
  "post": null,
  "draft": {
   "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring cleaners. The job involves cleaning offices, corridors, restrooms and kitchens in various locations across the Free State.",
-  "read_first": "You must have ABET Training. No experience is required. You must apply via the e-Recruitment System using the new Z83 form.",
+  "read_first": "You must have ABET Training. No experience is required. Apply via the e-Recruitment System using the reference number CLEANER.",
   "duties": [
    "Clean offices and corridors.",
    "Dust and wax furniture.",
@@ -34,9 +34,10 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is responsible for agricultural and environmental affairs in the province.",
+  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is responsible for agricultural development, rural support and environmental affairs in the province.",
   "mistakes": [
-   "Applying without the Z83 form. Include the Z85 form with your application. Not using the e-Recruitment System. Apply via the online link provided."
+   "Using the wrong reference number. Use CLEANER instead of Z85. Not using the Z83 form. Include the Z83 form with your application."
   ]
- }
+ },
+ "rules": 2
 }

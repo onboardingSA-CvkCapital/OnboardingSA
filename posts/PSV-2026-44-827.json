@@ -2,18 +2,41 @@
  "id": "PSV-2026-44-827",
  "hash": "2ee24799c467db91",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Control Veterinary Technologist in Ermelo. The role involves managing quality systems and supporting laboratory operations.",
-  "read_first": "Applicants must have a National Diploma or BTech NQF Level 6 in Veterinary Technology. They must be registered with the South African Veterinary Council. At least 5 years of lab experience is needed.",
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Control Veterinary Technologist in Ermelo. The job involves managing quality control and ensuring the lab runs smoothly.",
+  "read_first": "Applicants must have a National Diploma or BTech NQF Level 6 in Veterinary Technology. They must be registered with the South African Veterinary Council. They must have at least 5 years' lab experience and a valid driver’s license.",
   "duties": [
-   "Provide a Quality Management System for the lab. Coordinate Quality Assurance activities. Compile standard working manuals. Review and adapt quality control manuals. Maintain lab equipment. Keep quality documentation. Liaise with audit bodies."
+   "Provide a Quality Management System for the lab.",
+   "Coordinate Quality Assurance activities.",
+   "Document and compile standard working manuals.",
+   "Review and adapt quality control manuals quarterly.",
+   "Apply quality control measures.",
+   "Maintain lab equipment.",
+   "Keep quality documentation.",
+   "Liaise with audit bodies."
   ],
   "requirements": [
-   "Grade 12 plus a National Diploma or BTech NQF Level 6 in Veterinary Technology. Registration with the South African Veterinary Council as a Veterinary Technologist. Copy of SAVC registration certificate. Proof of up-to-date registration. At least 5 years lab bench work experience. At least 3 years Quality Assurance experience. Analytical skills. Problem solving skills. Organising skills. People skills. Good communication skills. Computer literacy. Conflict management. Ability to work under pressure. Report writing. Sound knowledge of ISO 17025:2017 requirements. DoA approval. SANAS requirements for accreditation. Valid driver’s license"
+   "Grade 12 plus a National Diploma, BTech NQF Level 6 or equivalent in Veterinary Technology.",
+   "Registration with the South African Veterinary Council as a Veterinary Technologist (copy of SAVC registration certificate and proof of up-to-date registration).",
+   "At least 5 years' laboratory bench work experience in Veterinary Laboratory Diagnostics.",
+   "Skills And Competencies: Analytical skills.",
+   "Problem solving skills.",
+   "Organising skills.",
+   "People skills.",
+   "Good communication skills (verbal and written).",
+   "Computer literacy.",
+   "Conflict management.",
+   "Ability to work under pressure and report writing.",
+   "Sound knowledge of ISO 17025:2017 requirements, DoA approval and SANAS requirements for accreditation."
   ],
   "documents": [
    "recent comprehensive CV",
@@ -24,11 +47,10 @@
    "identity document",
    "driver's license"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is based in Ermelo. It is hiring for a permanent post in Veterinary Diagnostic Services.",
+  "about_employer": "The employer is the Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga).",
   "mistakes": [
-   "Not including the SAVC registration number in the CV. Add your registration number at the top of your CV.",
-   "Failing to attach a detailed CV. Use the new Z83 form and include a detailed CV.",
-   "Not submitting certified copies of qualifications. Attach certified copies of all qualifications on the day of the interview."
+   "Not including the SAVC registration number in the application. Add your registration number at the top of your CV. Not attaching certified copies of qualifications. Make sure to include all required documents in your application."
   ]
- }
+ },
+ "rules": 2
 }

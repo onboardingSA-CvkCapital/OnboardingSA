@@ -2,11 +2,51 @@
  "id": "PSV-2026-44-749",
  "hash": "c1d0334adecf3fba",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring Administrative Officer: Acquisition Management posts. These posts are based in Mopani District and Sekhukhune district, Limpopo.",
+  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 in Supply Chain Management, Logistics Management, Finance, Marketing, Economics or related field. They must have at least 03 years’ experience in Supply Chain Management environment.",
+  "duties": [
+   "Provide district demand for goods and services.",
+   "Facilitate development of procurement plan.",
+   "Facilitate approval of procurement plan.",
+   "Communicate procurement plan.",
+   "Provide goods and services according to procurement plan.",
+   "Provide costing of procurement plan.",
+   "Procure goods and services in line with procurement plan.",
+   "Advise on performance of procurement in line with plan.",
+   "Implement supply chain management policy, strategies and processes.",
+   "Acquire goods and service as per transversal contract."
+  ],
+  "requirements": [
+   "Grade 12/Matric.",
+   "Qualification at NQF level 6 in Supply Chain Management/Logistics Management/Finance/Marketing/Economics as recognized by SAQA.",
+   "At least 03 years’ experience in Supply Chain Management environment.",
+   "Valid Driver’s license, with the exception of applicants with disabilities.",
+   "Knowledge and understanding of policy analysis, development and interpretation.",
+   "Knowledge and understanding of Treasury Regulations.",
+   "Knowledge and understanding of Supply Chain Management procedures, Procurement Procedures, PFMA, DORA, PPPFA.",
+   "Problem solving and analysis.",
+   "Decision making.",
+   "Team leadership.",
+   "Creativity.",
+   "Financial management."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for managing public works, roads and infrastructure in Limpopo.",
+  "mistakes": [
+   "Not quoting the correct reference numbers. Quote S.4/3/9/212 and S.4/3/9/216.",
+   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

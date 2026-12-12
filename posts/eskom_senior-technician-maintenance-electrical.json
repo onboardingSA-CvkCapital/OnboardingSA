@@ -3,17 +3,14 @@
  "hash": "eb2a0835087153eb",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "PCMS is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is looking for a Senior Technician Maintenance (Electrical) in Lephalale or Ellisras, Limpopo. The role involves developing and implementing optimised systems and processes for electrical maintenance at the Medupi Power Station.",
-  "read_first": "Applicants must have a National Diploma Technical at NQF6 with 240 credits and 3 years of technical services experience.",
+  "read_first": "Applicants must have a National Diploma Technical at NQF6 with 240 credits. They must have at least 3 years of technical services experience.",
   "duties": [
    "Recommend maintenance improvements.",
    "Provide guidance to the maintenance team.",
@@ -26,22 +23,22 @@
   ],
   "requirements": [
    "National Diploma Technical at NQF6 with 240 credits. 3 Years Technical services.",
-   "Knowledge of Operating Regulations for High Voltage Systems (ORHVS) and Plant Safety Regulations (PSR) regulations.",
-   "Knowledge of Systems Applications and Products (SAP) materials management (MM).",
-   "Knowledge of SAP plant maintenance (PM).",
-   "Knowledge of Contracts management.",
-   "Knowledge of Quality control.",
-   "Knowledge of Maintenance process control manuals (PCMs).",
-   "Knowledge of Development of scope of work.",
-   "Knowledge of Development of work packages.",
-   "Skills in Analytical thinking.",
-   "Skills in Negotiation.",
-   "Skills in Communication."
+   "Operating Regulations for High Voltage Systems (ORHVS) and Plant Safety Regulations (PSR) regulations.",
+   "Project management.",
+   "Systems Applications and Products (SAP) materials management (MM).",
+   "SAP plant maintenance (PM).",
+   "Contracts management.",
+   "Quality control.",
+   "Maintenance process control manuals (PCMs).",
+   "Development of scope of work.",
+   "Development of work packages."
   ],
   "documents": [],
-  "about_employer": "Eskom is a major electricity generation and distribution company in South Africa.",
+  "about_employer": "Eskom is the national electricity utility of South Africa.",
   "mistakes": [
-   "Listing knowledge of Project management. Remove this as it is not supported by the advert. Listing knowledge of Systems Applications and Products (SAP) materials management (MM). Remove this as it is not supported by the advert. Listing knowledge of SAP plant maintenance (PM). Remove this as it is not supported by the advert. Listing knowledge of Contracts management. Remove this as it is not supported by the advert. Listing knowledge of Quality control. Remove this as it is not supported by the advert. Listing knowledge of Maintenance process control manuals (PCMS). Remove this as it is not supported by the advert. Listing knowledge of Development of scope of work. Remove this as it is not supported by the advert. Listing knowledge of Development of work packages. Remove this as it is not supported by the advert. Listing skills in Analytical thinking. Remove this as it is not supported by the advert. Listing skills in Negotiation. Remove this as it is not supported by the advert."
+   "Mentioning PCMs instead of PCMs. Use the exact term from the advert. Not including the location in the application. Include both Lephalale and Ellisras in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

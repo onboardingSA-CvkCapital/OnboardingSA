@@ -2,11 +2,45 @@
  "id": "PSV-2026-44-409",
  "hash": "e645c210d6bb1223",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Director: Crop Science. The post is based in Polokwane. The role involves managing research and administrative services in agriculture.",
+  "read_first": "Applicants must have a Grade 12 and an NQF level 7 qualification in Agricultural Science. They must have at least 5 years of managerial experience. A valid driver's license is required unless the applicant has a disability. The reference number LDARD 1/12/2026 must be quoted.",
+  "duties": [
+   "Facilitate research services in crop breeding and genetics.",
+   "Coordinate horticulture and crop science projects.",
+   "Manage farm operations at Towoomba Research Station.",
+   "Build relationships with internal and external stakeholders.",
+   "Use resources according to laws and regulations."
+  ],
+  "requirements": [
+   "Grade 12 and NQF level 7 qualification in Agricultural Science or equivalent.",
+   "At least 5 years of middle/senior managerial experience.",
+   "Valid driver's license (unless disabled).",
+   "Proof of SMS pre-entry certificate.",
+   "Knowledge of public service legislation.",
+   "Understanding of department vision and strategy.",
+   "Knowledge of agricultural science and research.",
+   "Understanding of corporate governance.",
+   "Background in change management.",
+   "Strategic leadership.",
+   "People management.",
+   "Financial management."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Polokwane and operates in the Limpopo province.",
+  "mistakes": [
+   "Not using the Z83 form. Use the new Z83 form and attach it with your application. Not quoting the reference number. Quote LDARD 1/12/2026 on your application."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

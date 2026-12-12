@@ -6,41 +6,41 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Not including the reference number in the subject line. Add the reference number to the subject line of your email.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form when submitting your application.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form when submitting your application."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Trade, Industry and Competition is hiring a Director: South African Development Community (Sadc) in Pretoria. The role involves managing policies and strategies for trade-related agreements.",
+  "intro": "The Department of Trade, Industry and Competition is hiring a Director: South African Development Community (Sadc) in Pretoria. The job involves managing policies and strategies for trade-related agreements.",
   "read_first": "Applicants must have a qualification at NQF level 7 in Economics, International Relations/Law or a relevant field. They must have 5 years’ experience in trade and industrial policy or economics. Preference is given to African males, Coloured females, White males and persons with disabilities.",
   "duties": [
    "Manage development and implementation of regional trade strategies, policies and procedures."
   ],
-  "Develop policy positions to advance the SADC regional integration agenda and its implications for continental integration.', ": "Coordinate the DTIC’s positions for SADC trade negotiations with third parties.",
-  "Manage quarterly analysis of work programme performance and priorities, guide economic and trade research and data analysis on regional trends and developments.', ": "Consolidate findings to inform South African positions and manage development of evidence-based negotiating recommendations.",
-  "Prepare briefings and reports on SADC and TFTA matters and assess developments in bilateral trade policy and their effects on SADC and South Africa’s economy.', ": "Create platforms for continuous engagement with departmental divisions, government departments, tiers of government and external stakeholders.",
-  "Work with diplomatic stakeholders to inform and implement strategy, liaise and consult on joint programmes to improve SADC competitiveness.', ": "Initiate and participate in meetings with potential partners and initiate or conclude partnership agreements.",
-  "Manage review of policies and methodologies, benchmark against international best practice and national priorities, and support programme implementation.', ": "Manage financial and human resources and assets, strategic planning and execution of operational plans.",
-  "Report on business plan implementation and provide Directorate inputs into MTSF, MTEF, budget adjustment estimates and other compliance reporting.', ": "Ensure effective administration, records and filing, approval of procurement and expenditure and compliance with reporting requirements.",
+  "Develop policy positions to advance the SADC regional integration agenda and its implications for continental integration.": "Coordinate the DTIC’s positions for SADC trade negotiations with third parties.",
+  "Manage quarterly analysis of work programme performance and priorities.": "Guide economic and trade research and data analysis on regional trends and developments.",
+  "Consolidate findings to inform South African positions and manage development of evidence-based negotiating recommendations.": "Prepare briefings and reports on SADC and TFTA matters.",
+  "Assess developments in bilateral trade policy and their effects on SADC and South Africa’s economy.": "Create platforms for continuous engagement with departmental divisions, government departments, tiers of government and external stakeholders.",
+  "Work with diplomatic stakeholders to inform and implement strategy.": "Liaise and consult on joint programmes to improve SADC competitiveness.",
+  "Initiate and participate in meetings with potential partners and initiate or conclude partnership agreements.": "Manage review of policies and methodologies, benchmark against international best practice and national priorities.",
+  "Support programme implementation.": "Manage financial and human resources and assets, strategic planning and execution of operational plans.",
+  "Report on business plan implementation and provide Directorate inputs into MTSF, MTEF, budget adjustment estimates and other compliance reporting.": "Ensure effective administration, records and filing, approval of procurement and expenditure and compliance with reporting requirements.",
   "requirements": [
    "A qualification at NQF level 7 as recognised by the SAQA in Economics, International Relations/Law or relevant qualification."
   ],
-  "5 years’ experience at a middle/senior managerial level in trade and industrial policy or economics related matters in the public/private sector.', ": "Management experience in developing, reviewing and implementing trade and industrial policies, regional trade strategies, procedures and related programmes.",
-  "Experience in advancing regional economic integration, trade policy and trade negotiation processes, including formulating negotiating positions and coordinating inputs on negotiations with third parties.', ": "Experience in directing economic and trade research, analysing regional trade data, trends and developments, consolidating evidence and advising on policy implications.",
-  "Experience in preparing and quality assuring briefing documents, policy positions and reports on regional or continental trade and economic integration, including relevance to SADC and the TFTA.', ": "Experience in developing and managing stakeholder engagement platforms and partnerships with government, diplomatic stakeholders and other organisations, and coordinating joint programmes to improve competitiveness.",
-  "Experience in monitoring and evaluating work programmes, policy implementation and methodology, and benchmarking against national priorities and international best practice.', ": "Experience in strategic and operational planning, managing human and financial resources, procurement, expenditure and compliance reporting.",
-  "Knowledge of international trade policy, regional integration and international protocols, and relevant public service and financial management prescripts, computer literacy (MS Office packages) and training in project management.": "",
+  "5 years’ experience at a middle/senior managerial level in trade and industrial policy or economics related matters in the public/private sector.": "Management experience in developing, reviewing and implementing trade and industrial policies, regional trade strategies, procedures and related programmes.",
+  "Experience in advancing regional economic integration, trade policy and trade negotiation processes, including formulating negotiating positions and coordinating inputs on negotiations with third parties.": "Experience in directing economic and trade research, analysing regional trade data, trends and developments, consolidating evidence and advising on policy implications.",
+  "Experience in preparing and quality assuring briefing documents, policy positions and reports on regional or continental trade and economic integration, including relevance to SADC and the TFTA.": "Experience in developing and managing stakeholder engagement platforms and partnerships with government, diplomatic stakeholders and other organisations, and coordinating joint programmes to improve competitiveness.",
+  "Experience in monitoring and evaluating work programmes, policy implementation and methodology, and benchmarking against national priorities and international best practice.": "Experience in strategic and operational planning, managing human and financial resources, procurement, expenditure and compliance reporting.",
+  "Knowledge of international trade policy, regional integration and international protocols, and relevant public service and financial management prescripts, computer literacy (MS Office packages) and training in project management.": "Knowledge of international trade policy, regional integration and international protocols, and relevant public service and financial management prescripts, computer literacy (MS Office packages) and training in project management.",
   "documents": [
    "Use the new Z83 form and attach a detailed CV."
   ],
-  "about_employer": "The Department of Trade, Industry and Competition is based in Pretoria and is responsible for managing trade-related policies and agreements.",
+  "about_employer": "The Department of Trade, Industry and Competition is responsible for managing trade-related policies and agreements.",
   "mistakes": [
-   "Not including the reference number in the subject line. Add the reference number to the subject line of your email.",
-   "Not using the new Z83 form. Use the new Z83 form when submitting your application."
+   "Not including the reference number in the subject line. Add the reference number to the subject line of your email."
   ],
-  "Not using the new Z83 form. Use the new Z83 form when submitting your application.": ""
- }
+  "Not using the new Z83 form. Use the new Z83 form when submitting your application.": "Not attaching a detailed CV. Include a detailed CV with your application."
+ },
+ "rules": 2
 }

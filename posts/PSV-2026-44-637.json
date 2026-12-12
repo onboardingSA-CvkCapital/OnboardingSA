@@ -2,11 +2,44 @@
  "id": "PSV-2026-44-637",
  "hash": "ca7fe67cb7e291ad",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is hiring Emergency Care Officer: Grade 3 (Shifts) in various locations across Limpopo. The job involves treating and transporting patients in emergency situations.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric and completed an Intermediate Life Support Course (ILS). They must also be registered with the Health Professions Council of South Africa (HPCSA) as an Ambulance Emergency Assistant (AEA).",
+  "duties": [
+   "Treat and transport patients to health facilities.",
+   "Conduct planned patient transfers.",
+   "Change and replenish medical supplies.",
+   "Keep the base and vehicles clean.",
+   "Follow clinical best practices.",
+   "Work shifts as required.",
+   "Attend training and refresher courses."
+  ],
+  "requirements": [
+   "A National Senior Certificate/Grade 12/Matric.",
+   "Completed an appropriate Intermediate Life Support Course (ILS).",
+   "Registration with the Health Professions Council of South Africa (HPCSA) as an Ambulance Emergency Assistant (AEA).",
+   "Willingness to do after-hours work and shift work.",
+   "Valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers.",
+   "Understanding of Emergency Medical Services.",
+   "Good communication and presentation skills.",
+   "Knowledge of Planned Patient Transport service."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV",
+   "copy of Intermediate Life Support Course (ILS)"
+  ],
+  "about_employer": "The Department of Health (Limpopo) is responsible for health services in the province.",
+  "mistakes": [
+   "Mentioning knowledge of clinical practice at ILS level. The advert does not mention this, so do not include it."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

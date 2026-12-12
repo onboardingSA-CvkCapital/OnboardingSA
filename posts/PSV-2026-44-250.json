@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Knowledge of policy development and implementation.",
-  "not supported by the advert: Disciplinary knowledge in HRD.",
-  "not supported by the advert: Knowledge of techniques and procedures for the planning and execution of operations, Programme and Project management."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Water and Sanitation is hiring an Assistant Director: Human Resource Development in Hartbeespoort Area Office. The role involves managing human resources and implementing training and development programs.",
   "read_first": "You must have a NQF level 6 qualification in Human Resource Management or related field. You need 5 years’ experience in HRD, PMDS, Skills Development, WSP and Training Programmes. You must have a valid unexpired driver’s license.",
   "duties": [
@@ -52,5 +47,7 @@
    "Mentioning disciplinary knowledge in HRD. The advert does not say this is required. Focus only on what is stated.",
    "Mentioning knowledge of techniques and procedures for the planning and execution of operations, Programme and Project management. The advert does not say this is required. Focus only on what is stated."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

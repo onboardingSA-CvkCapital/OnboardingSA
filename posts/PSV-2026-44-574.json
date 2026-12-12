@@ -2,14 +2,14 @@
  "id": "PSV-2026-44-574",
  "hash": "7c65644ba514f4f5",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Sending an incomplete CV. Include all relevant details in your CV.",
-  "not supported by the advert: Not including the SANC registration number. Add your registration number to your CV."
+  "not supported by the advert: Post graduate degree in management or administrative management (added advantage).",
+  "not supported by the advert: Valid driver's license (except for people with disabilities)."
  ],
  "post": null,
  "draft": {
@@ -18,14 +18,14 @@
   "duties": [
    "Plan and manage clinical and administrative services.",
    "Coordinate with the Executive Management team.",
-   "Represent the hospital at provincial and public forums.",
-   "Develop a strategic plan for the hospital.",
+   "Represent the hospital at public forums.",
+   "Improve operational efficiency.",
+   "Prepare a strategic plan for the hospital.",
    "Maximize hospital revenue.",
    "Manage financial resources within budget.",
-   "Ensure facilities and equipment are maintained.",
+   "Ensure facility maintenance and equipment management.",
    "Develop human resource policies.",
-   "Procure goods and services efficiently.",
-   "Oversee clinical governance."
+   "Implement procurement systems."
   ],
   "requirements": [
    "Undergraduate qualification at NQF Level 7 recognized by SAQA.",
@@ -34,7 +34,7 @@
    "Post graduate degree in management or administrative management (added advantage).",
    "Computer literacy with MS Outlook, Word, Excel and PowerPoint.",
    "Virtual meeting platforms literacy.",
-   "Valid driver's license except for people with disabilities.",
+   "Valid driver's license (except for people with disabilities).",
    "Knowledge of the National Health Act, Public Finance Management Act (PFMA), and related regulations.",
    "Strategic capability and leadership.",
    "Programme and Project Management.",
@@ -47,8 +47,8 @@
   ],
   "about_employer": "The Department of Health (Limpopo) is responsible for managing health services in the province.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as instructed."
-  ],
-  "Sending an incomplete CV. Include all relevant details in your CV.": "Not including the SANC registration number. Add your registration number to your CV."
- }
+   "Mentioning a valid driver's license for people with disabilities. The advert says a valid driver's license is required except for people with disabilities. Include your driver's license details unless you have a disability. Mentioning Strategic capability and leadership Programme and Project Management. The advert does not say these are required. Focus on what is stated. Mentioning Service delivery innovation. The advert does not say this is required. Focus on what is stated. Mentioning Knowledge Management. The advert does not say this is required. Focus on what is stated."
+  ]
+ },
+ "rules": 2
 }

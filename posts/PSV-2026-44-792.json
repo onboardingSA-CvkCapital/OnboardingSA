@@ -2,11 +2,51 @@
  "id": "PSV-2026-44-792",
  "hash": "6e5576ac54406039",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
+ "verified": false,
+ "model_error": false,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "not supported by the advert: Not attaching a detailed CV. Attach a detailed CV as required."
  ],
- "post": null
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Librarian for the Vhembe District Library and Drankensig Library. The role involves managing library operations and providing information services to the community.",
+  "read_first": "Applicants must have a Grade 12 certificate or equivalent. They must have at least 2 years’ experience in a library environment. A valid driver's license is required, except for persons with disabilities.",
+  "duties": [
+   "Promote library services"
+  ],
+  "Classify library material and catalogue it properly”, ": "Provide reference and information services",
+  "Develop a new library”, ": "Offer professional library and information services to the community",
+  "Identify maintenance needs for the building and equipment”, ": "Manage daily library operations",
+  "Market and advocate for library services”, ": "Facilitate book club activities",
+  "Perform library administrative tasks”, ": "Conduct library orientation for users",
+  "Provide information to library users”, ": "Monitor user statistics and compile reports”, ",
+  "Assist with asset verification”, ": "Liaise with stakeholders and district libraries”, ",
+  "Compile monthly, quarterly and annual reports”, ": "Supervise library staff",
+  "requirements": [
+   "NQF level 4/Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education"
+  ],
+  "Undergraduate Qualification (NQF level 06/07) in Library & Information Studies/Information Science or equivalent qualification related to the field as recognized by SAQA”, ": "At least 2 years’ experience in the library environment”, ",
+  "A valid driver's license (except for persons with disabilities)”, ": "Knowledge of Batho Pele principles, Public Service Regulations, policies, and procedures”, ",
+  "Administration procedures including norms and standards”, ": ", ",
+  "Basic numeracy”, ": ", ",
+  "Organizing and planning”, ": ", ",
+  "Computer literacy”, ": ", ",
+  "Basic interpersonal relations”, ": ", ",
+  "Problem solving”, ": ", ",
+  "Maintaining discipline”": "",
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is an equal opportunity, affirmative action employer with clear employment equity targets.",
+  "mistakes": [
+   "Not using the new Z83 form. Use the new Z83 form as instructed.",
+   "Not attaching a detailed CV. Attach a detailed CV as required."
+  ],
+  "Not attaching a detailed CV. Attach a detailed CV as required.": ""
+ },
+ "rules": 2
 }

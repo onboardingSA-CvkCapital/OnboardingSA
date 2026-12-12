@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Sport, Arts and Culture (Limpopo) is looking for a Deputy Director: Debt and Revenue Management. The role is based in Polokwane and is a permanent position.",
   "read_first": "Applicants must have a NQF level 4/grade 12 certificate or equivalent. They must have at least three (3) - 5 years of experience in Debt and Revenue Management, with 3 years at Assistant Director level. A valid driver’s License is required (except for persons with disabilities).",
   "duties": [
@@ -48,5 +45,7 @@
   "mistakes": [
    "Not quoting the reference number DSAC 2026/09. Include the reference number in the application. Not using the new Z83 form. Use the new Z83 form as specified. Not attaching a detailed CV. Include a detailed CV with the application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

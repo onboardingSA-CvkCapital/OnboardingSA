@@ -3,39 +3,34 @@
  "hash": "7a2de94285b89939",
  "model": "qwen3:8b",
  "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Including a Degree/Diploma in Nursing Administration. The advert does not mention this qualification.",
-  "not supported by the advert: Sending a CV without the SANC registration number. Add your number at the top of your CV.",
-  "not supported by the advert: Not including proof of work experience endorsed by Human Resource. Attach the Certificate of Service."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Deputy Manager Nursing. The post is based at R.K KHAN HOSPITAL in KwaZulu-Natal. The role involves managing nursing care and supporting hospital operations.",
-  "read_first": "You must have a Senior Certificate and a Degree or Diploma in General Nursing and Midwifery. You need at least 9 years of nursing experience, with 4 years in a management role. You must have a current Driver’s License and be registered with SANC.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Deputy Manager Nursing. The post is based in R.K KHAN HOSPITAL and involves managing nursing care programs and ensuring compliance with standards.",
+  "read_first": "Applicants must have a Senior Certificate, a Degree or Diploma in General Nursing and Midwifery, and a minimum of 9 years of nursing experience. At least 4 of those years must be at a management level. A current SANC registration is required.",
   "duties": [
    "Provide leadership in nursing.",
-   "Implement nursing policies and standards.",
-   "Manage patient care programs.",
-   "Ensure compliance with national standards.",
+   "Implement nursing policies and practices.",
+   "Plan and manage nursing care programs.",
+   "Ensure compliance with standards.",
    "Coordinate quality improvement projects.",
-   "Control nursing staff recruitment and retention.",
-   "Train nursing staff.",
+   "Manage nursing staff recruitment and training.",
    "Handle disciplinary and grievance issues.",
    "Work with multidisciplinary teams.",
-   "Manage resources effectively."
+   "Use resources efficiently.",
+   "Manage information and statistics."
   ],
   "requirements": [
    "Senior Certificate.",
    "Degree or Diploma in General Nursing and Midwifery.",
    "Registration certificate with SANC as a Professional Nurse & Midwife.",
    "Minimum of 9 years nursing experience after registration.",
-   "At least 4 years of that experience at management level.",
-   "Current registration with SANC (2026 receipt).",
-   "Proof of work experience endorsed by Human Resource (Certificate of Service).",
+   "At least 4 years of management experience.",
+   "Current SANC registration (2026 receipt).",
+   "Proof of work experience endorsed by Human Resource.",
    "Driver’s License.",
    "Working knowledge of Public Services Policies, legislation and Regulations.",
    "Knowledge of nursing care policies and procedures, statutory regulations and guidelines - including Nursing Act, OHS Act.",
@@ -44,14 +39,13 @@
   ],
   "documents": [
    "Z83 form",
-   "CV",
-   "Certificate of Service"
+   "detailed CV"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is responsible for health services in the province.",
+  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent position at R.K KHAN HOSPITAL.",
   "mistakes": [
-   "Including a Degree/Diploma in Nursing Administration. The advert does not mention this qualification.",
-   "Sending a CV without the SANC registration number. Add your number at the top of your CV.",
-   "Not including proof of work experience endorsed by Human Resource. Attach the Certificate of Service."
+   "Including a Degree/Diploma in Nursing Administration. Remove this requirement as it is not stated in the advert."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

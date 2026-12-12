@@ -2,11 +2,38 @@
  "id": "PSV-2026-44-561",
  "hash": "14ea215bfc3b3140",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Education (Limpopo) is hiring Human Resource Clerk: Condition of Services posts. These are permanent roles in Corporate Management across several districts in Limpopo.",
+  "read_first": "You need a Matric or Grade 12/NQF 4 qualification. You must know Public Service regulations, policies and legislations. You must be able to use MS Word, PowerPoint, Excel and Outlook.",
+  "duties": [
+   "Provide clerical support for personnel administration.",
+   "Administer conditions of service for educators and public service staff.",
+   "Handle termination of service for educators and public service staff."
+  ],
+  "requirements": [
+   "Matric/Grade 12/NQF 4 level qualification as recognized by SAQA.",
+   "A qualification in Public Administration/Human Resource Management/Public Management will be an added advantage.",
+   "Knowledge of Public Service regulations, policies and legislations.",
+   "Report writing.",
+   "Good communication skills (verbal and written).",
+   "Good organizing skills.",
+   "Functional computer literacy (MS Word, PowerPoint, Excel and Outlook)"
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": "The Department of Education (Limpopo) is looking for clerical support in Corporate Management across several districts in Limpopo.",
+  "mistakes": [
+   "Not using the Z83 form. Use the Z83 form when applying. Not quoting the correct reference numbers. Include the reference numbers in your application."
+  ]
+ },
+ "draft": null,
+ "rules": 2
 }

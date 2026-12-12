@@ -8,17 +8,12 @@
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Grade 01 requires no experience. Grade 02 needs no experience. Grade 03 needs ten years of experience after registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Internal Medicine.",
-  "not supported by the advert: Grade 01.",
-  "not supported by the advert: No experience required.",
-  "not supported by the advert: Grade 02.",
-  "not supported by the advert: Grade 03.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Missing the reference number NGWE 06/2026. Include the reference number in your application."
+  "not supported by the advert: Applicants must have a Senior Certificate / Grade 12. They must have a tertiary qualification in Health Science (MBChB). They must be registered with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Internal Medicine."
  ],
  "post": null,
  "draft": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring a Medical Specialist Grade 1, 2 &3 for Ngwelezane Hospital. The role involves providing specialist care in internal medicine and managing patient care.",
-  "read_first": "Applicants must have a Senior Certificate / Grade 12. Grade 01 requires no experience. Grade 02 needs no experience. Grade 03 needs ten years of experience after registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Internal Medicine.",
+  "read_first": "Applicants must have a Senior Certificate / Grade 12. They must have a tertiary qualification in Health Science (MBChB). They must be registered with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Internal Medicine.",
   "duties": [
    "Provide specialist care to patients needing internal medicine services.",
    "Provide specialist care in outpatient clinics.",
@@ -26,24 +21,24 @@
    "Train undergraduate and postgraduate medical students.",
    "Support clinical research and CPD activities.",
    "Conduct regular ward rounds and manage patient care.",
-   "Provide outreach to surrounding district hospitals.",
+   "Provide outreach to referring district hospitals.",
    "Participate in quality improvement programs.",
-   "Set protocols for patient management and equipment.",
+   "Set protocols for patient management.",
    "Ensure equipment is maintained."
   ],
   "requirements": [
    "Senior Certificate / Grade 12.",
    "Appropriate qualification for registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Internal Medicine.",
-   "Appropriate tertiary qualification in Health Science (MBChB).",
+   "Tertiary qualification in Health Science (MBChB).",
    "Initial and current registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Internal Medicine.",
-   "Proof of current and previous working experience endorsed by Human Resource department (certificate of service).",
-   "Applicants must submit confirmation letter of relevant experience from their supervisors in an official letterhead of the employer when they apply.",
-   "Grade 01.",
-   "No experience required.",
-   "Grade 02.",
-   "A minimum of five (05) years relevant experience after registration with the Health Profession Council of South Africa (HPCSA) as a Medical Specialist in Internal Medicine.",
-   "Grade 03.",
-   "A minimum of ten (10) years relevant experience after registration with the Health Profession Council of South Africa (HPCSA) as a Medical Specialist in Internal Medicine."
+   "Proof of current and previous working experience.",
+   "Applicants must submit confirmation letter of relevant experience from their supervisors in an official letterhead of the employer.",
+   "A minimum of five (05) years relevant experience after registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Internal Medicine.",
+   "Sound clinical concept within the specific domain.",
+   "Ability to work in multidisciplinary team.",
+   "Teaching and supervisory skills.",
+   "Ability to diagnose and manage most common psychiatry conditions, including emergencies.",
+   "Good verbal and written communication skills and interpersonal skills."
   ],
   "documents": [
    "Z83 form",
@@ -51,7 +46,10 @@
   ],
   "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post at Ngwelezane Hospital.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Missing the reference number NGWE 06/2026. Include the reference number in your application."
+   "Mentioning Grade 01, Grade 02 and Grade 03. The advert does not mention these grades. Remove them.",
+   "Mentioning a minimum of ten (10) years relevant experience. The advert says Grade 03 requires five (05) years. Use the correct experience requirement.",
+   "Mentioning proof of current and previous working experience and a confirmation letter from a supervisor. The advert does not require these. Remove them."
   ]
- }
+ },
+ "rules": 2
 }

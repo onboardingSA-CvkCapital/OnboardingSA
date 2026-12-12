@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning a postgraduate qualification as required instead of stating it is an added advantage. Add the postgraduate qualification as an advantage. Referencing the wrong location. The advert says the post is based in Rietvlei, Glenvista, not Glenvista alone. Include both locations in the application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Rand Water is hiring three Corporate Compliance Officers for a full-time role based in Rietvlei, Glenvista. The job involves supporting the Group Regulatory and Compliance Services Division with compliance risk management and regulatory adherence.",
   "read_first": "Applicants must have a minimum of 3 or 4 years of relevant tertiary qualification in law or a related field. They must have at least 2 years of proven experience in a Legal or Compliance Risk Management role.",
   "duties": [
@@ -45,5 +42,7 @@
   "mistakes": [
    "Mentioning a postgraduate qualification as required instead of stating it is an added advantage. Add the postgraduate qualification as an advantage. Referencing the wrong location. The advert says the post is based in Rietvlei, Glenvista, not Glenvista alone. Include both locations in the application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

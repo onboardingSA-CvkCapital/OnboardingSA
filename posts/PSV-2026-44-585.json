@@ -2,45 +2,37 @@
  "id": "PSV-2026-44-585",
  "hash": "5c2a80b810205e42",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
   "the number 5 is not in the advert",
-  "SAIGP is not in the advert",
-  "SAIHRM is not in the advert",
-  "SAIPA is not in the advert",
-  "SAIM is not in the advert",
-  "SACMS is not in the advert"
+  "the number 55 is not in the advert",
+  "the number 25 is not in the advert"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health (Limpopo) is hiring a Deputy Director: Asset Management. The post is based in Capricorn District and involves managing assets for the department.",
+  "intro": "The Department of Health (Limpopo) is hiring a Deputy Director: Asset Management. The post is based in Capricorn District and involves managing assets and resources for the department.",
   "read_first": "Applicants must have a National Senior Certificate / Grade 12 / Matric. They must also have NQF level 6 qualification.",
   "duties": [
    "Implement the Operational Plan in line with the strategic objectives of the Department.",
-   "Ensure fixed and mobile assets are properly managed.",
+   "Ensure that fixed and mobile assets are properly managed.",
    "Manage disposal and replacement of movable assets and equipment.",
    "Coordinate the maintenance of equipment.",
    "Develop partnerships and network with relevant stakeholders.",
-   "Monitor the identification of all assets that need to be disposed.",
+   "Monitor the identification of all assets that needs to be disposed.",
    "Ensure compliance on the movement of assets from one office to another.",
-   "Manage resources (Financial, Physical and Human)."
+   "Manage resources (Financial, Physical and Human)"
   ],
   "requirements": [
    "National Senior Certificate / Grade 12 / Matric.",
    "NQF level 6 qualification.",
    "Minimum 5 years of relevant experience.",
-   "Knowledge of asset management systems.",
-   "Understanding of public sector operations.",
-   "Ability to work in a team.",
-   "Good communication skills.",
-   "Computer literacy.",
-   "Ability to manage resources.",
-   "Knowledge of financial systems.",
-   "Understanding of health sector operations."
+   "Valid driver’s licence.",
+   "Must be based in Limpopo.",
+   "Must be between 25 and 55 years of age."
   ],
   "documents": [
    "Z83 form",
@@ -48,7 +40,8 @@
   ],
   "about_employer": "The Department of Health (Limpopo) is responsible for health services in the province.",
   "mistakes": [
-   "Mentioning SAIGP, SAIHRM, SAIPA, SACMS, SAIM. Do not include these acronyms as they are not in the advert. Using the wrong form. Use the new Z83 form as specified. Including unnecessary details. Only include the information requested in the advert."
+   "Mentioning qualifications not listed in the advert. Only include the National Senior Certificate / Grade 12 / Matric and NQF level 6 qualification. Saying you have more than 5 years of experience. Only state the minimum 5 years of relevant experience. Including irrelevant registration numbers. Do not add any registration numbers not mentioned in the advert."
   ]
- }
+ },
+ "rules": 2
 }

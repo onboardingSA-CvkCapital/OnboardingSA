@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Missing the Flameproof and Gas Testing Certificate. Include this document with your application.",
-  "not supported by the advert: Missing the Trade Qualification: Millwright / EM. Add this qualification to your application.",
-  "not supported by the advert: Not providing a valid SA Drivers License. Ensure you have this license and include it with your documents."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Sasol is looking for a Foreman in Secunda, Mpumalanga. The role involves overseeing engineering maintenance processes to help mining teams meet production targets while following QCDSM principles.",
   "read_first": "Applicants must have a Matric certificate or equivalent with pure Maths and Science. They must have 6+ years of relevant experience. A valid SA Drivers License is required.",
   "duties": [
@@ -45,5 +40,7 @@
   "mistakes": [
    "Missing the Flameproof and Gas Testing Certificate. Include this document with your application. Missing the Trade Qualification: Millwright / EM. Add this qualification to your application. Not providing a valid SA Drivers License. Ensure you have this license and include it with your documents."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the SACPCMP registration number in the application. Add your registration number to your application. Applying without the required 3 years of experience. Make sure you have the correct experience before applying."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is looking for a Project Coordinator Technical. The role is based in Limpopo, near Lephalale and Ellisras. The job involves managing infrastructure projects to ensure they are completed safely and on time.",
   "read_first": "Applicants must have a National Diploma in Built Environment/Commerce/Human Sciences at NQF6 with 240 credits. They must also have 3 years of project management or construction management experience. They must be registered with SACPCMP as a Professional Construction Project Manager (PrCPM).",
   "duties": [
@@ -33,5 +30,7 @@
   "mistakes": [
    "Not including the SACPCMP registration number in the application. Add your registration number to your application. Applying without the required 3 years of experience. Make sure you have the correct experience before applying."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

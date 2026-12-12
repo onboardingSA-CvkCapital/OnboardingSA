@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Education (Limpopo) is hiring an Administrative Officer: Assets Management Services. The job is in Limpopo and involves managing assets and ensuring compliance with policies.",
   "read_first": "Applicants must have Matric/Grade 12 and NQF level 6 in Public Administration, Supply Chain Management, Asset Management, Logistics, Financial Management or any relevant qualification. They must have at least 02 years’ experience in Assets Management Services or related field.",
   "duties": [
@@ -45,5 +42,7 @@
   "mistakes": [
    "Not using the new Z83 form. Use the new Z83 form as specified."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

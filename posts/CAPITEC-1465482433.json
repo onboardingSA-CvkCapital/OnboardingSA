@@ -4,48 +4,46 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including RE5 qualification. Add RE5 to your application.",
-  "not supported by the advert: Not mentioning FAIS accreditation. Include FAIS accreditation details.",
-  "not supported by the advert: Not providing a criminal record. Submit a criminal record as required."
- ],
- "post": null,
- "draft": {
-  "intro": "Capitec is hiring a Consultant: Forex Client Relationship in Sandton, Gauteng. The role involves building and managing foreign exchange and cross-border banking relationships with clients.",
-  "read_first": "Applicants must have RE5 qualification. They must also be FAIS accredited as Key Individual and approved by FSCA. A clear criminal record is required.",
+ "problems": [],
+ "post": {
+  "intro": "Capitec is hiring a Consultant: Forex Client Relationship in Sandton, Gauteng. The role involves building, growing and managing foreign exchange and cross-border banking relationships with clients.",
+  "read_first": "You need 5 to 8 years' experience in Commercial / Business Banking or Retail/Personal Banking. You must have a clear criminal and credit record.",
   "duties": [
-   "Build client relationships.",
-   "Grow client portfolios.",
-   "Provide Forex solutions.",
-   "Support onboarding processes.",
-   "Work with internal teams.",
-   "Deliver client outcomes.",
-   "Generate revenue through solutions.",
-   "Ensure regulatory compliance."
+   "Build foreign exchange relationships with clients",
+   "Grow cross-border banking relationships",
+   "Manage existing client relationships",
+   "Identify client needs",
+   "Provide Forex and transactional banking solutions",
+   "Support onboarding processes",
+   "Service client accounts",
+   "Partner with internal teams",
+   "Deliver revenue growth",
+   "Ensure regulatory compliance"
   ],
   "requirements": [
-   "5 to 8 years' experience in Commercial or Retail Banking.",
-   "Relationship Management in Forex, cross-border banking or treasury.",
-   "Acquire and retain clients.",
-   "Provide Forex and cross-border solutions.",
-   "Work with internal stakeholders.",
-   "Support onboarding and service delivery.",
-   "Generate revenue through portfolio growth.",
-   "RE5 qualification.",
-   "FAIS accredited as Key Individual and approved by FSCA.",
-   "Knowledge of Commercial or Retail Banking products.",
-   "Client engagement skills.",
-   "Forex and cross-border solutions knowledge."
+   "5 to 8 years' experience in managing and developing client relationships within Commercial / Business Banking or Retail/Personal Banking",
+   "Relationship Management within foreign exchange, cross-border banking, transactional banking or treasury-related environments",
+   "Acquiring, retaining and growing client portfolios",
+   "Forex and cross-border banking solutioning - identifying and delivering financial solutions aligned to client needs",
+   "Working with internal stakeholders to deliver client outcomes",
+   "Supporting client onboarding and service delivery processes",
+   "Generating revenue through solution adoption and portfolio growth",
+   "Regulatory Exam for Representatives (RE5)",
+   "FAIS accredited as Key Individual and approved by FSCA",
+   "Products and services related to Commercial / Business Banking or Retail/Personal Banking",
+   "Client engagement and consultative selling",
+   "Foreign exchange and cross-border banking solutions"
   ],
-  "documents": [
-   "criminal record"
-  ],
-  "about_employer": "Capitec is hiring for a full-time position in Sandton, Gauteng.",
+  "documents": [],
+  "about_employer": "Capitec is hiring for a Consultant: Forex Client Relationship role in Sandton, Gauteng.",
   "mistakes": [
-   "Not including RE5 qualification. Add RE5 to your application. Not mentioning FAIS accreditation. Include FAIS accreditation details. Not providing a criminal record. Submit a criminal record as required."
+   "Not including the RE5 qualification. Add the Regulatory Exam for Representatives (RE5) to your application.",
+   "Not mentioning the FAIS accreditation. Include your FAIS accreditation as Key Individual and approval by FSCA in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

@@ -6,10 +6,19 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "\"requirements\" is missing or empty",
+  "\"mistakes\" is missing or empty"
  ],
  "post": null,
- "draft": null
+ "draft": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring an Admin Officer: Secretariat of the House of Traditional Leaders in Polokwane. The role involves supporting the House of Traditional Leaders through administrative and secretarial duties.",
+  "read_first": "Applicants must have Matric plus an undergraduate qualification (NQF Level 6) in Public Management/Office Admin or related. At least 1 year relevant experience and a valid driver’s license is required (exception for persons with disability).",
+  "duties": [
+   "Render house procedures during the official sitting"
+  ],
+  "Facilitate communication services of the Provincial House”, ": "Render secretariat services of Portfolio Committees”, "
+ },
+ "rules": 2
 }

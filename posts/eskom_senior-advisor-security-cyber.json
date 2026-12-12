@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not including the NQF7 level in the qualification. Add the NQF7 level when listing your qualification.",
-  "not supported by the advert: Not mentioning cloud security experience. Include cloud security experience in your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is hiring a Senior Advisor Security Cyber in Cape Town, Western Cape. The role involves managing cyber security risk and ensuring critical infrastructure is secured.",
   "read_first": "Applicants must have a B Degree/B Tech/Advanced Diploma in Information Technology/Information Systems/Computer Science/Computer Systems at NQF7 with 360 credits. They must have 5 years’ specific experience in information/cyber security /Digital I&C Systems discipline including cloud security.",
   "duties": [
@@ -41,5 +37,7 @@
   "mistakes": [
    "Not including the NQF7 level in the qualification. Add the NQF7 level when listing your qualification. Not mentioning cloud security experience. Include cloud security experience in your application."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }

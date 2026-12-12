@@ -2,18 +2,15 @@
  "id": "PSV-2026-44-573",
  "hash": "8a818b2fb5109953",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-12",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as specified. Not attaching a detailed CV. Include a detailed CV with your application."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (Limpopo) is hiring for two District Executive Manager posts. The roles involve managing health services in the Mopani and Sekhukhune districts.",
-  "read_first": "Applicants must have a National Senior Certificate / Grade 12 / Matric. No minimum years of experience are stated.",
+  "read_first": "Applicants must have a National Senior Certificate / Grade 12 / Matric. The rest of the requirements are not specified in the advert.",
   "duties": [
    "Provide leadership and set strategic goals for the district.",
    "Manage health care services in specific geographic areas.",
@@ -33,9 +30,12 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is responsible for health services in the Limpopo province.",
+  "about_employer": "The Department of Health (Limpopo) is hiring for two District Executive Manager posts. The roles are permanent and pay R1,554,696 a year.",
   "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as specified. Not attaching a detailed CV. Include a detailed CV with your application."
+   "Mentioning minimum years of experience. The advert does not state any. Focus only on what is required.",
+   "Assuming the rest of the requirements are specified. The advert says 'plus…' but does not list them. Do not guess. Only include what is stated."
   ]
- }
+ },
+ "draft": null,
+ "rules": 2
 }
