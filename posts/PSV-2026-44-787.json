@@ -2,28 +2,49 @@
  "id": "PSV-2026-44-787",
  "hash": "1a035eec2c0d83d8",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Arts and Culture (Limpopo) is looking for an Assistant Director: Ethics and Integrity Management. The post is based in Polokwane and is permanent.",
-  "read_first": "Applicants must have a Grade 12 certificate or equivalent. They must have at least 03 years’ supervisory experience in Ethics and Integrity Management at salary level 7/8. A valid driver’s license is required.",
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Applicants must have a Grade 12 certificate or equivalent. They must have at least 03 years’ supervisory experience. A valid driver’s license level is required, except for persons with disabilities."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring an Assistant Director: Ethics and Integrity Management. The post is based in Polokwane and is permanent.",
+  "read_first": "Applicants must have a Grade 12 certificate or equivalent. They must have at least 03 years’ supervisory experience. A valid driver’s license level is required, except for persons with disabilities.",
   "duties": [
-   "Coordinate and implement National Anti-Corruption Strategy and related policies. Prepare implementation reports on ethics policies. Promote financial disclosure framework. Conduct investigations and monitor disciplinary processes. Review impact of fraud and corruption with stakeholders. Coordinate Ethics Committee and provide secretarial services. Develop and maintain anti-corruption systems. Advise on anti-fraud and corruption matters. Analyze corruption and fraud cases. Facilitate procurement of promotional material. Review Anti-Fraud and Corruption framework. Draft progress reports on fraud and corruption cases."
+   "Coordinate and implement anti-corruption and ethics strategies.",
+   "Prepare reports on ethics policies.",
+   "Promote financial disclosure.",
+   "Investigate reported cases and monitor disciplinary actions.",
+   "Conduct reviews on fraud and corruption.",
+   "Coordinate Ethics Committee.",
+   "Develop anti-corruption systems.",
+   "Advise on anti-fraud and corruption matters.",
+   "Analyze corruption cases and provide awareness.",
+   "Facilitate procurement of promotional material."
   ],
   "requirements": [
-   "NQF level 4/Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education. Undergraduate Qualification (NQF level 06/07) in Risk Management/Auditing or equivalent qualification related to the field. Certificate in Criminal Justice and Forensic investigations is an added advantage. At least 03 years’ supervisory experience in Ethics and Integrity Management environment at salary level 7/8. A valid driver’s license level (except for persons with disabilities). Knowledge of Public Service transformation and management issues. Knowledge of White Paper on transformation of Public Service. Knowledge of Public Service Act. Ability to convert policy into action. Knowledge of Public Service Regulations and relevant prescripts. Knowledge of Departmental policies and procedures. Knowledge of Batho Pele principles. Knowledge of Treasury Regulations. Knowledge of Minimum Information Security Standards. Knowledge of Public Finance Management Act. Knowledge of National Anti-Corruption Strategy. Skills in Diplomacy. Skills in Project Management. Skills in Interpersonal relations. Skills in Communication. Skills in Conflict Management. Skills in Problem solving"
+   "Grade 12 certificate or equivalent qualification.",
+   "Undergraduate qualification in Risk Management/Auditing or related field.",
+   "Certificate in Criminal Justice and Forensic investigations is an added advantage.",
+   "At least 03 years’ supervisory experience in Ethics and Integrity Management environment at salary level 7/8.",
+   "Valid driver’s license level (except for persons with disabilities).",
+   "Knowledge of Public Service Act and Public Service Regulations.",
+   "Knowledge of National Anti-Corruption Strategy.",
+   "Knowledge of Public Finance Management Act.",
+   "Knowledge of Batho Pele principles.",
+   "Knowledge of Treasury Regulations.",
+   "Knowledge of Minimum Information Security Standards.",
+   "Knowledge of Departmental policies and procedures."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Sport, Arts and Culture is an equal opportunity, affirmative action employer with clear employment equity targets.",
-  "mistakes": [
-   "Not quoting the reference number DSAC 2026/16. Quote the reference number when applying.",
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
-  ]
- }
+  "about_employer": ""
+ },
+ "rules": 3
 }

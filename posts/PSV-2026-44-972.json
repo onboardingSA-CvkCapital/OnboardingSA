@@ -2,28 +2,54 @@
  "id": "PSV-2026-44-972",
  "hash": "12951fe0c89ed30f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Cultural Affairs and Sport (Western Cape) is hiring a Museum Assistant for the Satellite Museum Cape Medical Museum. The job is based in the Western Cape Government and is a permanent position.",
-  "read_first": "You must have Grade 12 or equivalent. You need at least 1 year of relevant experience.",
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Knowledge of History.",
+  "not supported by the advert: Knowledge of the purpose and functions of museums in society.",
+  "not supported by the advert: Knowledge of their potential for national building and tourism development.",
+  "not supported by the advert: Knowledge of museum ethics.",
+  "not supported by the advert: Knowledge of current primary, secondary and field history research techniques of selection.",
+  "not supported by the advert: Knowledge of evaluation and exhibition of objects of material culture or the presentation of living history.",
+  "not supported by the advert: Knowledge of collections management (information management) and preventive conservation.",
+  "not supported by the advert: Knowledge of education methodology in museums.",
+  "not supported by the advert: Knowledge of project planning and management including financial management.",
+  "not supported by the advert: Knowledge of legislation, policy and regulations relating to sector."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Cultural Affairs and Sport (Western Cape) is hiring a Museum Assistant for the Satellite Museum Cape Medical Museum. The post is based in the Western Cape Government and is permanent.",
+  "read_first": "Applicants must have Grade 12 (Senior Certificate or equivalent). They must have at least 1 year of relevant experience. No other conditions are mentioned.",
   "duties": [
-   "Assist with museum administration. Facilitate public programmes. Present public programmes. Implement public programmes. Maintain public relations. Facilitate educational programmes. Present educational programmes. Implement outreach programmes. Engage in research. Arrange exhibitions. Promote the museum."
+   "Help with museum administration and related activities.",
+   "Organize and run public programs.",
+   "Maintain public relations.",
+   "Run educational and outreach programs.",
+   "Do research and arrange exhibitions.",
+   "Promote and market the museum."
   ],
   "requirements": [
-   "Grade 12 (Senior Certificate or equivalent qualification). At least 1 year relevant experience. Knowledge of History. Knowledge of Purpose and functions of museums in society. Knowledge of their potential for national building and tourism development. Knowledge of Museum ethics. Knowledge of Current primary. Knowledge of Secondary and field history research techniques of selection. Knowledge of Evaluation and exhibition of objects of material culture or the presentation of living history. Knowledge of Collections management (information management) and preventive conservation. Knowledge of Education methodology in museums. Knowledge of Project planning and management. Knowledge of Financial management. Knowledge of Legislation. Knowledge of Policy and regulations relating to sector. Knowledge of Government-driven service improvement initiatives such as \"Batho Pele\". Skills in Numeracy. Skills in Literacy. Skills in Computer Literacy. Skills in Language skills. Skills in Ability to motivate own ideas and approaches. Skills in Ability to breakdown problems into manageable parts and identify solutions. Skills in Ability to listen well and be receptive to the ideas of others. Skills in Ability to manage conflict. Skills in Ability to communicate (verbally or in writing) with ease and confidence"
+   "Grade 12 (Senior Certificate or equivalent qualification).",
+   "At least 1 year relevant experience.",
+   "Knowledge of History.",
+   "Knowledge of the purpose and functions of museums in society.",
+   "Knowledge of their potential for national building and tourism development.",
+   "Knowledge of museum ethics.",
+   "Knowledge of current primary, secondary and field history research techniques of selection.",
+   "Knowledge of evaluation and exhibition of objects of material culture or the presentation of living history.",
+   "Knowledge of collections management (information management) and preventive conservation.",
+   "Knowledge of education methodology in museums.",
+   "Knowledge of project planning and management including financial management.",
+   "Knowledge of legislation, policy and regulations relating to sector."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Cultural Affairs and Sport (Western Cape) is based in the Western Cape Government.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Applying after the closing date. Apply before 25 January 2027."
-  ]
- }
+  "about_employer": ""
+ },
+ "rules": 3
 }

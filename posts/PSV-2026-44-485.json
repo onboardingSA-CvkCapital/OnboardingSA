@@ -4,13 +4,38 @@
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is looking for a Deputy Director: Resource Centre and Knowledge Management in Polokwane. The role involves managing the resource centre and knowledge harvesting.",
+  "read_first": "Applicants must have Matric plus an undergraduate qualification (NQF Level 6) in Library Science/Information Science or related. They must have at least 5 years’ experience, with 3 years at Assistant Director/Junior Management level. A valid driver’s license is required unless the applicant has a disability.",
+  "duties": [
+   "Manage resource centre",
+   "Manage knowledge harvesting",
+   "Manage the institutional knowledge management programme"
+  ],
+  "requirements": [
+   "Matric plus an undergraduate qualification (NQF Level 6) in Library Science/Information Science or related as recognized by SAQA",
+   "At least 5 years’ experience within the environment, of which 3 years MUST be at Assistant Director/Junior Management level",
+   "A valid driver’s license (with the exception of a person with disability)",
+   "Sound and in-depth knowledge of relevant prescripts",
+   "Application of the legislative framework governing the public service e.g Public Service Act",
+   "Labour Relation Act",
+   "PFMA",
+   "PPPFA, etc Public Service Regulation",
+   "POPIA",
+   "PAIA",
+   "Core Cataloguing and Classification skills (AACR2 & DDC22)",
+   "SABINET databases"
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": ""
+ },
  "draft": null,
  "rules": 3
 }

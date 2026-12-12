@@ -3,50 +3,44 @@
  "hash": "1d4283bb9994cd0f",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: A National Senior Certificate/Grade 12/Matric at NQF level 4.NQF level 6 qualification in Financial Management Accounting Auditing Public Management or an equivalent qualification at NQF level 6 as recognized by SAQA will be an added advantage"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Health (Limpopo) is hiring Administration Clerk: Patient Administration (Hospitals) posts. These are permanent roles at hospitals across Limpopo.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric at NQF level 4. They must also be willing to work extra hours on short notice.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric. They must be willing to work shifts including night duty, weekends, and public holidays. A valid driver's license is required unless the applicant has a disability.",
   "duties": [
-   "Capture patients’ information on PHIS/DHIS and maintain health information in relevant systems.",
+   "Capture patients’ information on PHIS/DHIS and maintain health information in the system.",
    "Ensure ICD10 codes are captured for each diagnosis.",
    "Admit and discharge patients.",
    "Maintain patient appointments and schedule them.",
-   "Ensure all admitted patients are correctly discharged in the system.",
-   "Perform inter-wards and inter-hospitals patient transfers.",
-   "Manage movement of patient files.",
+   "Ensure patients are correctly discharged in the system.",
+   "Perform patient transfers between wards and hospitals.",
+   "Manage patient file movement.",
    "Bill services rendered to patients.",
    "Prepare patient invoices.",
-   "Reconcile patients’ statistics with admission and discharge registers."
+   "Reconcile patient admission and discharge numbers."
   ],
   "requirements": [
-   "National Senior Certificate/Grade 12/Matric at NQF level 4",
-   "NQF level 6 qualification in Financial Management",
-   "NQF level 6 qualification in Accounting",
-   "NQF level 6 qualification in Auditing",
-   "NQF level 6 qualification in Public Management or equivalent",
-   "Willingness to work extra hours on short notice",
-   "Valid driver's license except for people with disabilities",
-   "Computer literacy with MS Outlook, Word, Excel and PowerPoint",
-   "Literacy in virtual meeting platforms",
-   "Knowledge of record keeping and patient billing",
-   "Ability to work independently and unsupervised"
+   "A National Senior Certificate/Grade 12/Matric.",
+   "Computer literacy in MS Outlook, Word, Excel and PowerPoint.",
+   "Literacy in virtual meeting platforms.",
+   "Willingness to work extra hours on short notice.",
+   "Valid driver's license except for people with disabilities.",
+   "Knowledge of record keeping/archive procedures/patient billing.",
+   "Ability to accept accountability and responsibility.",
+   "Ability to work independently and unsupervised."
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is responsible for healthcare services in the province.",
-  "mistakes": [
-   "Mentioning NQF level 6 qualifications in Financial Management, Accounting, Auditing and Public Management. These are not stated in the advert. Remove them.",
-   "Including qualifications not mentioned in the advert. Only include qualifications stated in the advert.",
-   "Listing NQF level 6 qualifications as required. The advert does not say they are required, only that they are an advantage. Remove them."
-  ]
+  "about_employer": ""
  },
- "draft": null,
  "rules": 3
 }

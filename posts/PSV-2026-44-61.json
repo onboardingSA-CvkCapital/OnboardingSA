@@ -4,19 +4,16 @@
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Priority will be given to persons with disability, Indians and Whites"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Employment and Labour is hiring a Practitioner: HR Operations in Pretoria. The role involves managing recruitment, updating records and supervising staff.",
-  "read_first": "You must have an undergraduate qualification in Human Resource Management or Personnel Management. You must have 1 year of experience in recruitment and selection. Priority will be given to persons with disability, Indians and Whites.",
+  "read_first": "Applicants must have an undergraduate qualification in Human Resource Management or Personnel Management. They must have 1 year of experience in recruitment.",
   "duties": [
-   "Manage recruitment and selection processes.",
-   "Update records with statistics on entrants.",
+   "Implement recruitment and selection processes.",
+   "Update database with entrant statistics.",
    "Monitor transactions uploaded by subordinates.",
    "Place employees in the CF.",
    "Supervise staff."
@@ -39,10 +36,8 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is hiring for a permanent position in the Compensation Fund, Pretoria.",
-  "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form as instructed. Not attaching a detailed CV. Include a detailed CV with your application."
-  ]
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

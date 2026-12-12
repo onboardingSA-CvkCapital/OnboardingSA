@@ -4,21 +4,18 @@
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: You must have Grade 12. You must be registered with the SANC as an Enrolled Nurse. You must have a Driver’s license. You must have at least 10 years’ experience in nursing after registration with the SANC for Grade 2, or at least 20 years’ experience for Grade 3."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Education (Free State) is hiring a Staff Nurse Grade 1 to Grade 3 for Jimmie Roos Special School in Dewetsdorp. The post is permanent and pays between R229,440 and R256,671 a year.",
-  "read_first": "You must have Grade 12. You must be registered with the SANC as an Enrolled Nurse. You must have a Driver’s license. You must have at least 10 years’ experience in nursing after registration with the SANC for Grade 2, or at least 20 years’ experience for Grade 3.",
+  "read_first": "Applicants must have Grade 12. They must be registered with the SANC as an Enrolled Nurse. Experience requirements vary by grade: Grade 1 needs none, Grade 2 needs at least 10 years, and Grade 3 needs at least 20 years.",
   "duties": [
-   "Demonstrate understanding of nursing legislation and legal and ethical practices.",
+   "Demonstrate understanding of nursing legislation and legal practices.",
    "Perform clinical nursing practice according to nursing standards.",
    "Promote quality nursing care as directed.",
-   "Communicate with patients, supervisors and other clinicians.",
+   "Communicate with patients, supervisors and clinicians.",
    "Work with a multidisciplinary team.",
    "Work effectively with people of diverse backgrounds.",
    "Show concern for patients and respond to their needs."
@@ -26,8 +23,7 @@
   "requirements": [
    "Grade 12.",
    "Qualification that allows registration with the SANC as Staff Nurse.",
-   "Registration with the SANC as an Enrolled Nurse.",
-   "Driver’s license. 3 years’ experience in working with youth with severe emotional and behavioural challenges will be an added advantage.",
+   "Registration with the SANC as an Enrolled Nurse. 3 years’ experience in working with youth with severe emotional and behavioural challenges will be an added advantage.",
    "SN 1: None.",
    "SN 2: at least 10 years appropriate/recognisable experience in nursing after registration with the SANC.",
    "SN 3: at least 20 years appropriate/recognisable experience in nursing after registration with the SANC."
@@ -36,10 +32,8 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Education (Free State) is hiring for a permanent post at Jimmie Roos Special School in Dewetsdorp.",
-  "mistakes": [
-   "Not quoting the reference number PS15/2026/02. Always include the reference number when applying. Applying after the closing date of 08 January 2027. Apply before the closing date. Not using the new Z83 form. Use the new Z83 form as instructed."
-  ]
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

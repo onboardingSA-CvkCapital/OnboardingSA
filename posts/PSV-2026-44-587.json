@@ -3,47 +3,41 @@
  "hash": "66989abe437c041d",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 5 is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (Limpopo) is hiring a Deputy Director: ICT Infrastructure and Operations. The post is based at the Head Office in Polokwane and involves managing IT infrastructure and operations.",
-  "read_first": "Applicants must have a National Senior Certificate / Grade 12 / Matric plus NQF level 6 qualification. They must have at least 5 years of relevant experience.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is hiring a Deputy Director: ICT Infrastructure and Operations. The post is based at the Head Office in Polokwane and is permanent.",
+  "read_first": "Applicants must have a National Senior Certificate / Grade 12 / Matric. They must also have NQF level 6 qualification. No other qualifications are mentioned.",
   "duties": [
-   "Develop policies and guidelines.",
-   "Ensure implementation of procedures.",
-   "Manage IT infrastructure maintenance and upgrades.",
-   "Develop database structures.",
-   "Support enterprise servers.",
-   "Manage human and physical resources."
+   "Develop and ensure the implementation of policies, guidelines and procedures.",
+   "Manage the maintenance and upgrade of IT infrastructure.",
+   "Develop database structures and content.",
+   "Support and implement enterprise servers for the department.",
+   "Manage resources (human and physical)"
   ],
   "requirements": [
    "National Senior Certificate / Grade 12 / Matric.",
    "NQF level 6 qualification.",
-   "At least 5 years of relevant experience.",
-   "Knowledge of IT infrastructure.",
-   "Understanding of database management.",
-   "Experience with enterprise servers.",
-   "Ability to manage resources.",
+   "Experience in ICT infrastructure and operations.",
+   "Knowledge of IT systems and databases.",
+   "Ability to manage human and physical resources.",
    "Good communication skills.",
-   "Teamwork skills.",
-   "Problem-solving skills.",
+   "Ability to work in a team.",
+   "Understanding of health sector operations.",
    "Computer literacy.",
-   "Familiarity with health sector operations."
+   "Familiarity with enterprise servers.",
+   "Leadership skills.",
+   "Problem-solving skills."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is responsible for health services in the province.",
-  "mistakes": [
-   "Mentioning SACICT as a qualification. SACICT is not in the advert. Including the number 5 without confirming it is required. The advert says 'at least 5 years of relevant experience' but does not mention the number 5 as a qualification."
-  ]
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

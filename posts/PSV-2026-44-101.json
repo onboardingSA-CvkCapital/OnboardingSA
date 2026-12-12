@@ -1,16 +1,32 @@
 {
  "id": "PSV-2026-44-101",
- "hash": "27ac6599e069e5e2",
+ "hash": "9ea980f14ee67f5a",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Higher Education and Training is hiring a State Accountant (Financial Accounting) in East London. The job involves managing financial records, payments, and compliance with financial regulations.",
-  "read_first": "Applicants must have a National Senior Certificate or equivalent plus a National Diploma or bachelor’s degree in Accounting or a related field. They must have at least 2 to 3 years of relevant experience.",
+ "problems": [
+  "not supported by the advert: Knowledge of financial management systems will be an added advantage.",
+  "not supported by the advert: Only shortlisted candidates will be required to submit certified documents/copies of qualifications and other relevant documents to support the application on or before the day of the interviews.",
+  "not supported by the advert: Candidates whose appointment promote representativity in terms of race, gender, and disability will receive preference.",
+  "not supported by the advert: The candidate(s) will be required to sign an annual performance agreement, disclose his/her financial interests, and be subjected to security clearance.",
+  "not supported by the advert: If you have not been contacted within three (3) months of the closing date of this advertisement, please accept that your application was unsuccessful.",
+  "not supported by the advert: Suitable candidates will be subjected to personnel suitability checks (criminal record check, citizenship verification, qualification/study verification, and previous employment verification).",
+  "not supported by the advert: The filling of the post will be done in terms of Department approved Employment Equity Plan.",
+  "not supported by the advert: EC CET College is committed to providing equal opportunities and practicing affirmative action employment.",
+  "not supported by the advert: All shortlisted candidates, including SMS, shall undertake two pre-entry assessments. One must be a practical exercise, and the other must be an integrity (ethical conduct) assessment.",
+  "not supported by the advert: Selection panels shall score both technical exercises as an additional criterion in the interview process.",
+  "not supported by the advert: The College reserves the right not to make an appointment.",
+  "not supported by the advert: It is our intention to promote representation: race, gender, and disability in the department through the filling of posts, and candidates whose appointment will promote representation will receive preference.",
+  "not supported by the advert: Correspondence will be limited to shortlisted candidates only.",
+  "not supported by the advert: Applications received after the closing date will not be considered."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Higher Education and Training is hiring a State Accountant (Financial Accounting) in East London, Eastern Cape. The role involves managing financial accounting services and supporting payroll, expenditure, and asset management.",
+  "read_first": "Applicants must have a National Senior Certificate or equivalent (NQF level 4) plus a National Diploma (NQF Level 6) or bachelor’s degree (NQF Level 7) in Accounting or a relevant field. They must have at least 2 to 3 years’ experience in financial management. A valid driver’s license is compulsory. No specific residence is required.",
   "duties": [
    "Provide payroll and salary administration service.",
    "Provide expenditure and general payments services.",
@@ -26,23 +42,22 @@
   "requirements": [
    "A National Senior Certificate /an equivalent qualification in (NQF level 4) plus an appropriate National Diploma (NQF Level 6) or bachelor’s degree (NQF Level 7) in Accounting, Financial Management, Accounting Sciences, Cost and Management Accounting or a relevant qualification.",
    "At least 2 to 3 years' relevant experience in management accounting, budgeting or financial management.",
-   "Knowledge of financial management systems will be an added advantage.",
    "A valid driver’s license.",
    "Knowledge of financial functions, practices as well as the ability to capture data, operate computer and collate financial statistics.",
    "Knowledge of financial accounting procedure, methods and principle established for the processing of specific salary/financial transactions.",
    "Knowledge of the Public Service financial legislations, procedures and Treasury Regulations (PFMA, DORA, PSA, PSR, PPPFA, Treasury Regulations Financial Manual and applicable public-sector financial management prescripts).",
-   "Computer skills, Planning and organizing, good verbal and written communication, Ability to perform routine tasks, Ability to operate office equipment, Flexibility, Interpersonal Relations, Accuracy, Aptitudes of figures, problem solving."
+   "Computer skills.",
+   "Planning and organizing.",
+   "Good verbal and written communication.",
+   "Ability to perform routine tasks.",
+   "Ability to operate office equipment.",
+   "Flexibility."
   ],
   "documents": [
-   "Z83 form",
-   "CV",
-   "certified documents/copies of qualifications and other relevant documents"
+   "signed and fully completed NEW Z83 form",
+   "detailed CV including at least three contactable references"
   ],
-  "about_employer": "The Department of Higher Education and Training is looking to fill this post in line with its Employment Equity Plan to promote representation in terms of race, gender, and disability.",
-  "mistakes": [
-   "Using the wrong reference number. Quote ECCET when applying. Sending an incomplete application. Include a signed Z83 form and a detailed CV with three contactable references."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

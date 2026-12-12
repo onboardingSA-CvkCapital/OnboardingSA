@@ -3,42 +3,34 @@
  "hash": "f5c4a5b282082c2f",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
- "draft": {
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
   "intro": "The Department of Cooperative Governance is hiring a Director for the Community Work Programme (CWP) Implementation in the Eastern Cape. The post is based in Pretoria and is a permanent position.",
-  "read_first": "Applicants must have an undergraduate qualification in Social Sciences, Public Administration or equivalent at NQF Level 7. They must also have 5 years of relevant managerial experience.",
+  "read_first": "Applicants must have an undergraduate qualification in Social Sciences, Public Administration or equivalent at NQF Level 7. They must have 5 years of relevant experience at middle or senior managerial level. They must complete the Nyukela Senior Management Pre-Entry Programme before appointment. A valid driver’s license is required. Intensive travelling is needed.",
   "duties": [
-   "Coordinate the implementation of CWP processes, policies, frameworks, norms and standards."
+   "Coordinating the implementation of CWP processes, policies, frameworks, norms and standards and maintenance of work opportunities",
+   "Ensuring implementation of CWP training programme",
+   "Ensuring implementation and reporting of CWP to ensure contract management compliance",
+   "Coordinating and monitoring CWP site inception, implementation and management",
+   "Facilitating the implementation of partnerships and special projects in the assigned provinces"
   ],
-  "Ensure CWP training programme is implemented properly.": "Ensure CWP implementation and reporting for contract management compliance.",
-  "Coordinate and monitor CWP site inception, implementation and management.": "Facilitate partnerships and special projects in assigned provinces.",
   "requirements": [
-   "Undergraduate qualification in Social Sciences, Public Administration or equivalent at NQF Level 7 as recognised by SAQA."
+   "Undergraduate qualification in Social Sciences, Public Administration or equivalent qualification at NQF Level 7 as recognised by SAQA",
+   "5 years of relevant experience at middle/senior managerial level",
+   "Nyukela Senior Management Pre-Entry Programme is to be completed before appointment to the post",
+   "A valid driver’s license",
+   "Intensive travelling"
   ],
-  "5 years of relevant experience at middle/senior managerial level.": "Completed Nyukela Senior Management Pre-Entry Programme before appointment.",
-  "Valid driver’s license.": "Intensive travelling.",
-  "Strategic Capacity and Leadership.": "People Management and Empowerment.",
-  "Programme and Project Management.": "Financial Management.",
-  "Change Management.": "Knowledge Management.",
-  "Service Delivery Innovation.": "Problem Solving and Analysis.",
-  "Client Orientation and Customer Focus.": "Communication.",
-  "Technical Competencies: Extensive knowledge in Community Work Programme.": "",
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Cooperative Governance is responsible for coordinating community work programmes in the Eastern Cape.",
-  "mistakes": [
-   "Not completing the Nyukela Senior Management Pre-Entry Programme before applying. Complete it first."
-  ],
-  "Not attaching a Z83 form. Include it with your application.": "Not quoting the reference number DCWP05. Include it in your email."
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

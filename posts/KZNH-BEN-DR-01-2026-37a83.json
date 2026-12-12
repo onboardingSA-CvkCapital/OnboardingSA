@@ -1,27 +1,34 @@
 {
  "id": "KZNH-BEN-DR-01-2026-37a83",
- "hash": "ee30035817ed80e9",
+ "hash": "1401c7c88943c768",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Diagnostic Radiographer for a permanent post at BENEDICTINE DISTRICT HOSPITAL. The role involves providing diagnostic radiographic services and ensuring patient care.",
-  "read_first": "Applicants must have a National Diploma or Degree in Diagnostic Radiography. Minimum experience varies by grade: Grade 1 requires 1 year, Grade 2 requires 10 years, and Grade 3 requires 20 years. Registration with HPCSA is required.",
+ "problems": [
+  "not supported by the advert: Current and previous experience endorsed by Human Resources department will be required from shortlisted candidates were applicable. ¢ All successful candidates will have to spend minimum one year in service.",
+  "not supported by the advert: Sound knowledge of radiation control and safety measures for all radiography modalities. ¢ Sound knowledge of Diagnostic Radiography procedures and general equipment.",
+  "not supported by the advert: Computer Literacy",
+  "not supported by the advert: Knowledge of relevant Health and Safety Acts. « - Ability to communicate effectively and problem-solving skills. ¢ Good interpersonal relations and ability to perform well within a team.",
+  "not supported by the advert: Ability to perform basic quality assurance tests. 7 ¢ Sound knowledge in PACS/RIS operation."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Diagnostic Radiographer. The post is based at Benedictine District Hospital in KwaZulu-Natal. The role involves providing radiographic services to patients.",
+  "read_first": "Applicants must have a National Diploma or Degree in Diagnostic Radiography. They must be registered with HPCSA as a Diagnostic Radiographer. Minimum experience required is 10 years after registration for RSA qualified candidates who have done community service. Foreign nationals do not need to do community service but must have 1 year of experience after registration.",
   "duties": [
-   "Provide diagnostic radiographic services according to patient needs.",
-   "Promote good health practices and ensure optimal patient care.",
+   "Provide diagnostic radiographic services to patients.",
+   "Promote good health practices and ensure patients receive optimal care.",
    "Execute clinical procedures to prevent complications.",
    "Provide 24-hour radiographic services including weekends and public holidays.",
    "Perform reception and clerical duties as needed.",
    "Compile shift reports.",
    "Comply with radiation protection standards.",
-   "Contribute to the overall work process.",
-   "Comply with Batho Pele Principles.",
-   "Inspect and use equipment professionally."
+   "Contribute to the work process in the component.",
+   "Promote Batho Pele Principles.",
+   "Inspect and use equipment professionally to ensure safety."
   ],
   "requirements": [
    "Grade 1: Nil experience after registration with HPCSA in respect of RSA qualified who have performed community service and 1 year appropriate recognized experience after registration as a Radiographer with HPCSA in respect of foreign nationals are not required to perform community service.",
@@ -31,18 +38,13 @@
    "National Diploma/Degree in Diagnostic Radiography.",
    "Registration with HPCSA as a Diagnostic Radiographer.",
    "Current registration with HPC.",
-   "Current and previous experience endorsed by Human Resources department will be required from shortlisted candidates where applicable.",
-   "All successful candidates will have to spend minimum one year in service."
+   "SA as a Diagnostic Radiographer."
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is responsible for providing healthcare services in the province.",
-  "mistakes": [
-   "Including requirements not stated in the advert, such as sound knowledge of radiation control and safety measures. Add only what is stated. Including requirements not stated in the advert, such as ability to perform basic quality assurance tests. Add only what is stated. Including requirements not stated in the advert, such as sound knowledge in PACS/RIS operation. Add only what is stated."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

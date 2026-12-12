@@ -3,55 +3,34 @@
  "hash": "b2933e41fd96580c",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Knowledge of work ranges and procedures such as managerial functions.",
-  "not supported by the advert: Knowledge of finance.",
-  "not supported by the advert: Knowledge of human resource matters.",
-  "not supported by the advert: Knowledge of planning and organizing.",
-  "not supported by the advert: Knowledge of compilation of reports.",
-  "not supported by the advert: Knowledge of research and analyzing.",
-  "not supported by the advert: Knowledge of technical standards and procedures.",
-  "not supported by the advert: Knowledge of needs and priorities of the Department.",
-  "not supported by the advert: Knowledge of Public Service Regulations."
- ],
- "post": null,
- "draft": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring an Assistant Director: Risk Based Auditing. The role is based in Polokwane. The job involves auditing and risk management.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Internal Audit or related field. They must have 3 years of supervisory experience in auditing. A valid driver’s license is required unless the applicant has a disability.",
+ "problems": [],
+ "post": {
+  "intro": "The Provincial Treasury (Limpopo) is hiring an Assistant Director: Risk Based Auditing. The role is based in Polokwane. The job involves auditing and risk management in internal audit services.",
+  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Internal Audit or related field. They must have 3 years of supervisory experience in auditing. A valid driver’s license is required. Membership of the Institute of Internal Auditors South Africa (IIA SA) is an advantage.",
   "duties": [
    "Facilitate auditing services.",
    "Provide inputs for risk profiles in annual plans.",
-   "Prepare or review project plans.",
+   "Plan and review audit projects.",
    "Execute approved audit projects.",
-   "Review or prepare exception reports.",
+   "Prepare reports on project outcomes.",
    "Manage personnel and project hours."
   ],
   "requirements": [
    "National Senior Certificate.",
    "NQF level 7 qualification in Internal Audit or related field as recognized by SAQA. 3 years’ functional experience at supervisory level in Internal/External Auditing or related field.",
    "Valid vehicle driver’s license (with exception of persons with disabilities).",
-   "Knowledge of work ranges and procedures such as managerial functions.",
-   "Knowledge of finance.",
-   "Knowledge of human resource matters.",
-   "Knowledge of planning and organizing.",
-   "Knowledge of compilation of reports.",
-   "Knowledge of research and analyzing.",
-   "Knowledge of technical standards and procedures.",
-   "Knowledge of needs and priorities of the Department.",
-   "Knowledge of Public Service Regulations."
+   "Membership of the Institute of Internal Auditors South Africa (IIA SA) will be an added advantage."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is offering an internship in Risk Based Auditing. The position is based in Polokwane.",
-  "mistakes": [
-   "Mentioning knowledge of managerial functions, finance, human resource matters, planning and organizing, compilation of reports, research and analyzing, technical standards and procedures, and needs and priorities of the Department. These are not supported by the advert. Only include what is stated in the advert."
-  ]
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

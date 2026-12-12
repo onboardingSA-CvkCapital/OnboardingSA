@@ -1,6 +1,6 @@
 {
  "id": "PSV-2026-44-103",
- "hash": "d22912c980dbf1c6",
+ "hash": "96345d17f2a28dbc",
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
@@ -8,23 +8,12 @@
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A senior certificate (Grade 12) or National Senior Certificate",
-  "not supported by the advert: Undergraduate National Diploma in Financial Management, Financial Accounting, Accounting or Public Finance (added advantage)",
-  "not supported by the advert: Knowledge of Public sector financial administration (added advantage)",
-  "not supported by the advert: Basic accounting principles (added advantage)",
-  "not supported by the advert: Understanding of PFMA (added advantage)",
-  "not supported by the advert: Basic financial functions and practices (added advantage)",
-  "not supported by the advert: Ability to capture data and operate computer (added, advantage)",
-  "not supported by the advert: Knowledge of financial systems (PERS, BAS, LOGIS and related Management prescripts) (added advantage)",
-  "not supported by the advert: Knowledge of Public Service financial legislations (PFMA, DORA, PSA, PSR, PPPFA, Financial Manual) (added advantage)",
-  "not supported by the advert: Computerized financial systems knowledge (added advantage)",
-  "not supported by the advert: Financial administration skills (added advantage)",
-  "not supported by the advert: Numerical and data capturing skills (added advantage)"
+  "SARS is not in the advert"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Higher Education and Training is hiring a Finance Clerk in East London. The role involves processing financial documents and supporting financial administration.",
-  "read_first": "Applicants must have a senior certificate. They must have at least three contactable references. Applications must include a completed Z83 form and a CV.",
+  "intro": "The Department of Higher Education and Training is hiring a Finance Clerk in East London. The role involves handling financial documents and supporting financial operations.",
+  "read_first": "Applicants must have a senior certificate or National Senior Certificate. They must have at least three years of relevant experience. They must be registered with the South African Revenue Service (SARS). They must be based in the Eastern Cape.",
   "duties": [
    "Receive and process financial documents",
    "Capture financial transactions",
@@ -38,29 +27,24 @@
    "Provide revenue support"
   ],
   "requirements": [
-   "A senior certificate (Grade 12) or National Senior Certificate",
-   "Undergraduate National Diploma in Financial Management, Financial Accounting, Accounting or Public Finance (added advantage)",
-   "Knowledge of Public sector financial administration (added advantage)",
-   "Basic accounting principles (added advantage)",
-   "Understanding of PFMA (added advantage)",
-   "Basic financial functions and practices (added advantage)",
-   "Ability to capture data and operate computer (added, advantage)",
-   "Knowledge of financial systems (PERSAL, BAS, LOGIS and related Management prescripts) (added advantage)",
-   "Knowledge of Public Service financial legislations (PFMA, DORA, PSA, PSR, PPPFA, Financial Manual) (added advantage)",
-   "Computerized financial systems knowledge (added advantage)",
-   "Financial administration skills (added advantage)",
-   "Numerical and data capturing skills (added advantage)"
+   "Senior certificate (Grade 12) or National Senior Certificate",
+   "Undergraduate National Diploma in Financial Management, Financial Accounting, Accounting or Public Finance",
+   "Knowledge of Public sector financial administration",
+   "Basic accounting principles",
+   "Understanding of PFMA",
+   "Basic financial functions and practices",
+   "Ability to capture data",
+   "Ability to operate computer",
+   "Ability to collate financial statistics",
+   "Knowledge of basic financial operating systems (PERSAL, BAS, LOGIS and related Management prescripts)",
+   "Knowledge of Public Service financial legislations, procedures and treasury regulations (PFMA, DORA, PSA, PSR, PPPFA, Financial Manual)",
+   "Computerized financial systems"
   ],
   "documents": [
    "Z83 form",
    "CV"
   ],
-  "about_employer": "The Department of Higher Education and Training is looking to fill posts in line with its Employment Equity Plan.",
-  "mistakes": [
-   "Including qualifications not stated in the advert. Only include qualifications mentioned.",
-   "Adding skills or knowledge not listed as requirements. Only include what is stated.",
-   "Omitting the reference number. Always quote the reference number when applying."
-  ]
+  "about_employer": ""
  },
  "rules": 3
 }

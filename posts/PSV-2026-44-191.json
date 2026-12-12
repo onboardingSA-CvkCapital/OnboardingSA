@@ -3,14 +3,46 @@
  "hash": "ca38b2c29d4546c0",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Trade, Industry and Competition is hiring a Director: Manufacturing Industries in Pretoria. The role involves managing investment strategies and promoting manufacturing sectors.",
+  "read_first": "Applicants must have a qualification at NQF level 7 in Natural Sciences, Business Management, Investment, Finance, Economics or related fields. No specific years of experience are mentioned.",
+  "duties": [
+   "Manage investment recruitment strategy",
+   "Identify countries and companies to attract investment",
+   "Quality assure speeches and memos",
+   "Promote manufacturing investor projects",
+   "Update investor projects database",
+   "Advocate for investment climate policies",
+   "Target countries and meet potential investors",
+   "Provide strategic information to investors",
+   "Plan for investors across the investment life cycle",
+   "Conduct investment research and analysis"
+  ],
+  "requirements": [
+   "Qualification at NQF level 7 in Natural Sciences, Business Management / Investment / Finance / Economics /…",
+   "Experience in investment promotion and policy development",
+   "Knowledge of industrial policy and incentives",
+   "Ability to represent the department at events and meetings",
+   "Skills in managing investment projects and risk",
+   "Experience in stakeholder management and relationship building",
+   "Ability to manage customer relations and investment enquiries",
+   "Experience in financial advice and guidance",
+   "Knowledge of site location analysis for investors",
+   "Ability to manage staff leave and performance agreements",
+   "Skills in financial resource management",
+   "Ability to manage human resources"
+  ],
+  "documents": [
+   "Z83 form",
+   "Detailed CV"
+  ],
+  "about_employer": ""
+ },
  "draft": null,
  "rules": 3
 }

@@ -1,33 +1,48 @@
 {
  "id": "KZNH-NGWE-09-2026-4cd7a",
- "hash": "d87914910c698562",
+ "hash": "15e77178e61348d3",
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Operational Manager Nursing (Primary Health Care) at NGWELEZANA TERTIARY HOSPITAL. The role involves managing nursing services and ensuring quality care in primary health care.",
-  "read_first": "Applicants must have a Senior Certificate / Grade 12. They must have a Diploma / Degree in General nursing and be registered with SANC as a Professional Nurse. They must have at least 9 years of nursing experience after registration, with 5 years in the relevant field. They must live in KwaZulu-Natal.",
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Operational Manager Nursing (Primary Health Care). The post is based at NGWELEZANA TERTIARY HOSPITAL and is permanent.",
+  "read_first": "Applicants must have a Senior Certificate / Grade 12. They must have a Diploma / Degree in General nursing that allows registration with SANC as a Professional Nurse. They must be registered with SANC as a Professional Nurse. They must have a post basic qualification with a duration of at least one year in Clinical Nursing Science, Health Assessment, Treatment and Care (Primary Health Care). They must have current SANC receipt. They must have a minimum of 9 years appropriate/recognizable experience in nursing after registration as a Professional Nurse with the SANC in General Nursing. At least 5 years of the period referred to above must be appropriate / recognizable experience after obtaining the one- year post-basic qualification in the relevant field.",
   "duties": [
-   "Work with internal and external stakeholders."
+   "Ensure effective clinical governance through quality improvement processes",
+   "Monitor and evaluate the performance of primary health care services",
+   "Analyse health policies and programs to develop implementation strategies",
+   "Ensure effective performance management of staff",
+   "Manage complaints, ideal clinic, and norms and standards initiatives",
+   "Implement disciplinary code and procedures fairly and equally",
+   "Manage records and submit quality monthly reports / stats",
+   "Ensure facility acquires clean audits",
+   "Implement disciplinary measures according to labour relations act",
+   "Reduce the burden of diseases"
   ],
   "requirements": [
-   "Good interpersonal relations and basic computer skills."
+   "Senior Certificate / Grade 12",
+   "Diploma / Degree in General nursing that allows registration with SANC as a Professional Nurse",
+   "Registration with the SANC as a Professional Nurse",
+   "A post basic qualification with a duration of at least one year in Clinical Nursing Science, Health Assessment, Treatment and Care (Primary Health Care)",
+   "Current SANC receipt",
+   "A minimum of 9 years appropriate/recognizable experience in nursing after registration as a Professional Nurse with the SANC in General Nursing",
+   "At least 5 years of the period referred to above must be appropriate / recognizable experience after obtaining the one- year post-basic qualification in the relevant field",
+   "Proof of current and previous working experience endorsed by Human Resource department (certificate of service)",
+   "Applicants must submit confirmation letter of relevant experience from their supervisors in an official letterhead of the employer when they apply",
+   "Basic Computer Skills",
+   "In depth understanding of nursing legislation and related legal and ethical nursing practices and how it impacts on service delivery",
+   "Nursing Act, Health Act"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "CV"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is responsible for health services in the province.",
-  "mistakes": [
-   "Not attaching a detailed CV. Attach a detailed CV as requested."
-  ]
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

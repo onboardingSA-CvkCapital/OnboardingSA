@@ -3,22 +3,14 @@
  "hash": "0962c600ecc5af3b",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Order stock, report faults and process replacements and repairs of machinery and equipment.",
-  "not supported by the advert: Detailed application for employment (Z83) and Curriculum Vitae. Certified copies - MUST NOT BESUBMITTED WHEN APPLYING FOR EMPLOYMENT.",
-  "not supported by the advert: All shortlisted candidates, including the SMS, shall undertake two pre-entry assessments",
-  "not supported by the advert: One will be a practical exercise to determine a candidate’s suitability based on the post’s technical and generic requirements and the other must be an integrity (Ethical Conduct) assessment",
-  "not supported by the advert: Selection panels shall score both technical exercises as an additional criterion in the interview process.",
-  "not supported by the advert: ONLY SHORTLISTED CANDIDATES WILL BE REQUESTED TO SUBMIT PROOF OF"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Human Resource Practitioner: Staff Relations- (Level 7) to work at PORT SHEPSTONE REGIONAL HOSPITAL. The role involves managing staff relations and ensuring compliance with relevant policies and regulations.",
-  "read_first": "Applicants must have a degree or national diploma in Human Resources Management, Public Administration, Public Management, or Labour Law. They must have 2 years’ experience in Labour Relations within the Public Service environment.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Human Resource Practitioner: Staff Relations- (Level 7) at PORT SHEPSTONE REGIONAL HOSPITAL. The role involves managing staff relations and ensuring compliance with relevant policies and regulations.",
+  "read_first": "Applicants must have a Degree or National Diploma in Human Resources Management, Public Administration, Public Management or Labour Law. They must have 2 years’ experience in Labour Relations within the Public Service. A valid Code EB Driver’s Licence (Code 8) is required. They must have a Certificate/s of service from current or previous employers.",
   "duties": [
    "Maintain staff relations in the hospital.",
    "Formulate and review staff relations procedures.",
@@ -35,7 +27,7 @@
    "Grade 12 / Matric or Equivalent.",
    "Degree / National Diploma in Human Resources Management, Public Administration, Public Management or Labour Law. 2 years’ experience in Labour Relations acquired within the Public Service environment.",
    "Unendorsed valid Code EB Driver’s Licence (Code 8).",
-   "Certificate/s of service from current and or previous employer endorsed and stamped by HR.",
+   "Certificate/s of service (Proof of work experience) from current and or previous employer endorsed and stamped by HR.",
    "Sound knowledge of Human Resource Management with emphasis on Staff Relations.",
    "In-Depth knowledge of relevant prescripts.",
    "Good verbal & communication skills, minute taking, presentation and report writing skills.",
@@ -44,13 +36,12 @@
    "Ability to maintain a high level of confidentiality."
   ],
   "documents": [
-   "Z83 form",
-   "Curriculum Vitae"
+   "Detailed application for employment (Z83)",
+   "Curriculum Vitae",
+   "Certified copies"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent position at PORT SHEPSTONE REGIONAL HOSPITAL.",
-  "mistakes": [
-   "Including duties not mentioned in the advert, such as ordering stock and repairing equipment. Mentioning the need to submit certified copies when applying. Including details about pre-entry assessments and integrity tests. Mentioning the use of courier services or email for applications. Including information about submitting proof of documents only for shortlisted candidates."
-  ]
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

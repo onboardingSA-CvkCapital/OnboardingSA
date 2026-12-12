@@ -2,21 +2,19 @@
  "id": "PSV-2026-44-864",
  "hash": "a5b7966543f6398e",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
   "not supported by the advert: A driver's licence is required.",
-  "not supported by the advert: Not including the reference number DARDLEA/EHN/2026/12/70. Add the reference number to your application.",
-  "not supported by the advert: Not attaching a detailed CV. Make sure your CV is comprehensive.",
-  "not supported by the advert: Not having foreign qualifications evaluated by SAQA. Ensure this is done before applying."
+  "not supported by the advert: Certified copies of qualifications, Senior Certificate, identity document, and driver's licence must be submitted on the day of the interview."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer: Supply Chain Management Services in Ehlanzeni South District. The role involves managing purchase orders, supplier communication, and recordkeeping for supply chain activities.",
-  "read_first": "Applicants must have a National Diploma or Undergraduate NQF Level 6 in Supply Chain Management or Finance. They must have at least 1-2 years of related experience. A driver's licence is required. Foreign qualifications must be evaluated by SAQA.",
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer: Supply Chain Management Services in Ehlanzeni South District. The role involves managing supply chain activities and supporting procurement processes.",
+  "read_first": "Applicants must have a Grade 12 and a National Diploma or Undergraduate NQF Level 6 in Supply Chain Management or Finance. They must have at least 1-2 years of related experience. A driver's licence is required. Certified copies of qualifications, Senior Certificate, identity document, and driver's licence must be submitted on the day of the interview.",
   "duties": [
    "Receive and process purchase requisitions.",
    "Create and track purchase orders.",
@@ -28,28 +26,24 @@
    "Grade 12.",
    "National Diploma or Undergraduate NQF Level 6 in Supply Chain Management or Finance.",
    "At least 1-2 years related experience.",
-   "Financial Accounting knowledge.",
-   "Strong communication skills.",
-   "Numerical and computer literacy.",
-   "Planning and problem-solving abilities.",
-   "Organisational skills.",
-   "High attention to detail.",
+   "Driver's licence.",
+   "High level of attention to detail.",
    "Adaptability.",
-   "Ability to manage procurement and recordkeeping tasks."
+   "Ability to manage administrative tasks related to procurement, logistics, and recordkeeping.",
+   "Strong communication skills.",
+   "Numerical skills.",
+   "Computer literacy.",
+   "Planning abilities.",
+   "Problem-solving skills."
   ],
   "documents": [
-   "recent comprehensive CV",
-   "ID",
-   "certified copies of all qualifications",
+   "CV",
+   "certified copies of qualifications",
    "Senior Certificate",
    "identity document",
-   "driver's license"
+   "driver's licence"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is based in Ehlanzeni South District. It is hiring for a permanent post in the Ehlanzeni South District Financial Services Sub Directorate.",
-  "mistakes": [
-   "Not including the reference number DARDLEA/EHN/2026/12/70. Add the reference number to your application.",
-   "Not attaching a detailed CV. Make sure your CV is comprehensive.",
-   "Not having foreign qualifications evaluated by SAQA. Ensure this is done before applying."
-  ]
- }
+  "about_employer": ""
+ },
+ "rules": 3
 }

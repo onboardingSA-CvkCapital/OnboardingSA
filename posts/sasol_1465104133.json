@@ -3,37 +3,35 @@
  "hash": "29f0afa8fffc94bf",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Sasol is looking for a Process Operator Gr 1 in Secunda, Mpumalanga. The role involves operating production machinery and supporting maintenance to keep the production environment running efficiently.",
-  "read_first": "Applicants must have a National Senior Certificate/N3. No mention is made of where you must live, age, or any specific certificates.",
+ "problems": [
+  "not supported by the advert: Work overtime as and when required",
+  "not supported by the advert: Handle process chemicals and explosives safely"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Sasol is looking for a Process Operator Gr 1 in Secunda, Mpumalanga. The role involves setting up and operating production machinery to ensure efficient production.",
+  "read_first": "Applicants must have a National Senior Certificate/N3. No experience is mentioned. A working at heights permit is required for some tasks.",
   "duties": [
-   "Clean machines, benches, floors, PPE, and other areas according to routine.",
-   "Pack materials in storage areas as per routine.",
-   "Handle, pack, and store raw materials, hazardous chemicals, and gas cylinders safely.",
-   "Keep the area of responsibility neat and tidy.",
-   "Perform painting tasks as part of Sasol Nitro Employee Induction.",
-   "Do ad hoc job-related tasks when asked by senior personnel.",
-   "Work overtime when required.",
-   "Use hand tools and equipment safely.",
-   "Handle process chemicals and explosives safely.",
-   "Offload tankers when applicable."
+   "Clean machines, benches, floors, PPE, etc. according to planned routine",
+   "Pack materials in storage areas according to planned routine",
+   "Handle, pack and store raw materials, hazardous chemicals, gas cylinders",
+   "Load and off load vehicles",
+   "Ensure general neatness of area of responsibility",
+   "Perform painting tasks as planned Sasol Nitro Employee Induction including Emergency Preparedness",
+   "Do ad hoc job related tasks on request of more senior personnel",
+   "Work overtime as and when required",
+   "Use hand tools and equipment safely",
+   "Handle process chemicals and explosives safely"
   ],
   "requirements": [
    "National Senior Certificate/N3"
   ],
   "documents": [],
-  "about_employer": "Sasol is a major employer in South Africa, known for its operations in the energy and chemicals sector.",
-  "mistakes": [
-   "Claiming to live in Secunda. The advert does not mention this requirement.",
-   "Including Sasol registration number. The advert does not ask for this.",
-   "Mentioning Sasol Nitro Employee Induction certificate. The advert does not require this."
-  ]
+  "about_employer": ""
  },
- "draft": null,
  "rules": 3
 }

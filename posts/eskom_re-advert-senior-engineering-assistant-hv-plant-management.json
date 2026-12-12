@@ -3,14 +3,17 @@
  "hash": "2f84613702697aea",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Eskom is hiring a Senior Engineering Assistant for HV Plant Management. The role is based in South Africa. The job involves maintaining and managing high voltage plant and associated equipment.",
-  "read_first": "Applicants must have a Trade Certificate Electrical (Light Current/ Heavy Current) at NQF4 with 120 credits. They must have 3 years of electrical experience.",
+ "problems": [
+  "ECA is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Eskom is hiring a Senior Engineering Assistant for HV Plant Management. The role is based in South Africa, specifically at Outeniqua CLN and Mosselbay. The job involves maintaining and managing high voltage plant and associated equipment.",
+  "read_first": "Applicants must have a Trade Certificate Electrical (Light Current/ Heavy Current) at NQF4 with 120 credits. They must have 3 years of electrical experience. They must be registered with the Electrical Contractors Association (ECA).",
   "duties": [
    "Execute maintenance tasks",
    "Provide operating service to HV plant",
@@ -21,17 +24,21 @@
    "Provide documentation and configuration management"
   ],
   "requirements": [
-   "Trade Certificate Electrical (Light Current/ Heavy Current) at NQF4 with 120 credits",
-   "3 years Electrical experience"
+   "Trade Certificate Electrical (Light Current/ Heavy Current) at NQF4 with 120 credits. 3 years Electrical experience.",
+   "Registered with Electrical Contractors Association (ECA).",
+   "Knowledge of plant, equipment and local operating procedures requirements.",
+   "Certificate to execute maintenance according to HV plant verification requirements.",
+   "Planning procedures.",
+   "Operating procedures.",
+   "Switchgear maintenance according to HV plant certification requirements.",
+   "Work site requirements.",
+   "Operating Regulations for High Voltage Systems (ORHVS) and Occupational Health and Safety (OHS) Act.",
+   "Skills in organising and planning.",
+   "Computer literate.",
+   "Analytical."
   ],
   "documents": [],
-  "about_employer": "Eskom is a major electricity provider in South Africa.",
-  "mistakes": [
-   "Mentioning knowledge of HV plant verification requirements. The advert does not state this is required.",
-   "Mentioning knowledge of switchgear maintenance certification requirements. The advert does not state this is required.",
-   "Mentioning knowledge of work site requirements. The advert does not state this is required."
-  ]
+  "about_employer": ""
  },
- "draft": null,
  "rules": 3
 }

@@ -2,11 +2,43 @@
  "id": "PSV-2026-44-610",
  "hash": "6c9379f8e50786b3",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is hiring two Assistant Directors: Corporate Services. The job is based in Limpopo and involves managing corporate services and supporting the department's operations.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus a qualification at NQF level 6. They must have at least 5 years of experience, including 3 years at a supervisory level in Corporate Services. A valid driver's license is required unless the applicant has a disability.",
+  "duties": [
+   "Develop policies and ensure they are implemented.",
+   "Coordinate Human Resource Management.",
+   "Manage Human Resource Development.",
+   "Facilitate operation services.",
+   "Manage security services.",
+   "Supervise subordinates."
+  ],
+  "requirements": [
+   "A National Senior Certificate/Grade 12/Matric plus appropriate qualification at NQF level 6 as recognised by SAQA.",
+   "At least 5 years of experience of which 3 years should be at supervisory level within Corporate Services.",
+   "Computer literacy including MS Outlook, Word, Excel and PowerPoint.",
+   "Literacy in virtual meeting platforms.",
+   "A valid driver's license except for people with disabilities.",
+   "Knowledge of Public Service 1994.",
+   "Knowledge of Public Service Regulations 2016.",
+   "Knowledge of Labour Relations Act 1995.",
+   "Knowledge of Public Finance Management 1999.",
+   "Knowledge of Basic Conditions of Employment.",
+   "Knowledge of Employment Equity 1998.",
+   "Knowledge of Skills Development Act 1998."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": ""
+ },
+ "draft": null,
+ "rules": 3
 }

@@ -3,33 +3,26 @@
  "hash": "58371bc369cae728",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Have a Senior Certificate or Certificate in Office Administration."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Protected Areas Clerk. The post is based in Willem Pretorius Nature Reserve, Ventersburg, and is permanent.",
-  "read_first": "Applicants must be residents of Ventersburg or adjacent Farms. They must have a Senior Certificate or Certificate in Office Administration.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Protected Areas Clerk. The post is based in Willem Pretorius Nature Reserve, Ventersburg, Free State. The role involves managing entrance control and handling revenue.",
+  "read_first": "Applicants must be residents of Ventersburg or adjacent farms. They must have a Senior Certificate or Certificate in Office Administration.",
   "duties": [
-   "Handle revenue according to Treasury Regulations."
+   "Manage entrance control to the Reserve. Handle revenue according to Treasury Regulations. Answer enquiries. Make bookings. Protect the building and equipment."
   ],
-  "Manage entrance control to the Reserve.": "Handle enquiries and bookings.",
-  "Safeguard the building and equipment under their control.": "",
   "requirements": [
-   "Have a Senior Certificate or Certificate in Office Administration."
+   "Senior Certificate or Certificate in Office Administration."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
-  "mistakes": [
-   "Not quoting the reference number DARDEA 27/11/26. Always include the reference number in your application. Applying without the Z83 form. Use the new Z83 form as specified."
-  ]
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

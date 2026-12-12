@@ -4,16 +4,13 @@
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A driver's licence will be an added advantage."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring 4 Handyman posts. The job involves maintaining office buildings, equipment and supplies, and inspecting buildings.",
-  "read_first": "Applicants must have ABET/AET Level 04 or equivalent qualification. At least 0-6 months' experience is required.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring 4 Handyman posts. The posts are based in Vhembe District; Tompi Seleka College.",
+  "read_first": "Applicants must have ABET/AET Level 04 or equivalent qualification. At least 0-6 months' experience is required. A driver's licence is an added advantage.",
   "duties": [
    "Maintain office buildings and furniture.",
    "Conduct regular building inspections.",
@@ -35,10 +32,8 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Vhembe District; Tompi Seleka College.",
-  "mistakes": [
-   "Not quoting the reference number. Always quote the reference number on the application. Sending a CV without the Z83 form. Attach the Z83 form with your CV."
-  ]
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

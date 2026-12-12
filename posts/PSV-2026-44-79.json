@@ -4,33 +4,13 @@
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Certification in ITIL, Prince2 or COBIT will serve as an added advantage.",
-  "not supported by the advert: Shortlisted candidates will be required to submit certified copies of qualifications, identity document and driver’s license on or before the day of the interview.",
-  "not supported by the advert: It is the applicant’s responsibility to have foreign qualifications evaluated by the South African Qualification Authority (SAQA).",
-  "not supported by the advert: Preference may be given to appointable applicants from the underrepresented designated groups in terms of the Department’s equity plan.",
-  "not supported by the advert: Persons with disabilities are encouraged to apply.",
-  "not supported by the advert: Correspondence will be limited to successful candidates only.",
-  "not supported by the advert: Short-listed candidates will be subjected to screening and security vetting to determine their suitability for employment, including but not limited to: Criminal records; Citizenship status; Credit worthiness; Previous employment (reference checks); and Qualification verification.",
-  "not supported by the advert: Short-listed candidates will be expected to avail themselves at the Department’s convenience.",
-  "not supported by the advert: Entry level requirements for SMS posts: In terms of the Directive on Compulsory Capacity Development, Mandatory Training Days & Minimum Entry Requirements for SMS that was introduced on 1 April 2015, a requirement for all applicants for SMS posts from 1 April 2020 is a successful completion of the Senior Management Pre-Entry Programme as endorsed by the National School of Government (NSG) prior to appointment.",
-  "not supported by the advert: The course is available at the NSG under the name Certificate for entry into SMS and the full details can be obtained by following the below link: https://www.thensg.gov.za/training-course/sms-pre-entryprogramme.",
-  "not supported by the advert: All shortlisted candidates, including SMS, shall undertake two pre-entry assessments. One must be a practical exercise, and the other must be an Integrity (Ethical Conduct) Assessment.",
-  "not supported by the advert: Selection panels shall score both technical exercises as an additional criterion in the interview process.",
-  "not supported by the advert: All shortlisted candidates for SMS posts will be subjected to a technical exercise and interview.",
-  "not supported by the advert: Following the technical exercise and interview, a maximum of three (3) SMS candidates will undergo psychometric assessments to assess cognitive capabilities, behavioural preferences, emotional intelligence, and integrity.",
-  "not supported by the advert: Persons appointed will be subjected to a security clearance, the signing of performance agreement and employment contract.",
-  "not supported by the advert: The Department reserves the right not to make an appointment.",
-  "not supported by the advert: If you have not been contacted within three 3 months after the closing date of the advertisement, please accept that your application was unsuccessful.",
-  "not supported by the advert: By submitting the employment application form, you agree and consent in terms of Section 11(1) of the Protection of Personal Information Act (POPIA), 2013 (Act 4 of 2013), for your personal information which you provide to the DFFE to being processed by the department and its employees, agents, Cabinet committees, and subcontractors for recruitment purposes, in accordance with the POPIA of 2013."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Forestry, Fisheries and the Environment is hiring an IT Support Specialist in Pretoria. The role involves providing technical support for IT systems and networks.",
-  "read_first": "Applicants must have a National Diploma (NQF6) in Information Technology or relevant qualification. They must have at least 3 years’ experience in ICT environment.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Forestry, Fisheries and the Environment is looking for an IT Support Specialist in Pretoria. The role involves providing technical support for IT systems and networks.",
+  "read_first": "Applicants must have a National Diploma (NQF6) in Information Technology or relevant qualification. They must have at least 3 years’ experience in ICT. Foreign qualifications must be evaluated by SAQA. Shortlisted candidates must bring certified copies of qualifications, identity document and driver’s license to the interview.",
   "duties": [
    "Provide LAN and desktop operations, administration and technical support services",
    "Install, configure, troubleshoot and maintain Windows and IOS environments",
@@ -45,6 +25,7 @@
   ],
   "requirements": [
    "National Diploma (NQF6) in Information Technology or relevant qualification recognized by SAQA",
+   "Certification in ITIL, Prince2 or COBIT will serve as an added advantage",
    "At least 3 years’ experience in ICT environment",
    "Adequate experience in providing LAN and Desktop support services",
    "Knowledge of Information Technology, laptop tracking solutions, Microsoft Intune, Video conferencing systems, Microsoft 365 suite, administrative procedure, financial Management, project Management, monitoring and control, Public Service Act, SITA Act, departmental procedures and policies, ICT Governance and compliance, and contract Management",
@@ -54,19 +35,17 @@
    "Planning and organising skills",
    "Communication skills (written and spoken)",
    "Good interpersonal relations skills and Report writing skills",
-   "Ability to collect and interpret information",
-   "Ability to gather and analyse information"
+   "Ability to collect and interpret information"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "detailed CV",
+   "certified copies of qualifications",
+   "identity document",
+   "driver’s license"
   ],
-  "about_employer": "The Department of Forestry, Fisheries and the Environment is a government department based in Pretoria.",
-  "mistakes": [
-   "Mentioning ITIL, Prince2 or COBIT certification. These are advantages, not requirements.",
-   "Including details about security vetting and screening. These are not requirements for the job itself.",
-   "Adding information about psychometric assessments and pre-entry assessments. These are part of the selection process, not job requirements."
-  ]
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

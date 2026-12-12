@@ -3,33 +3,43 @@
  "hash": "9f5abf1b2a91257b",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "Standard Bank is hiring a Distribution Manager in Mthatha, Eastern Cape. The role involves overseeing branches, PORs, and ATMs to ensure sustainable and profitable distribution.",
-  "read_first": "Applicants must have a First Degree in Business Commerce. They need 5-7 years of experience in Personal and Private Banking. A Relevant FAIS qualification is required.",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "Standard Bank is hiring a Distribution Manager based in Mthatha, Eastern Cape. The role involves overseeing the effective functioning and delivery of branches, PORs, ATMs, and other distribution channels.",
+  "read_first": "Applicants must have a First Degree in Business Commerce. They must have 5-7 years of experience in Personal and Private Banking. A Relevant FAIS qualification is required.",
   "duties": [
-   "Oversee branches"
+   "Oversee the functioning of branches and distribution channels.",
+   "Ensure distribution mix remains sustainable.",
+   "Ensure distribution mix remains profitable.",
+   "Manage income statement.",
+   "Manage sales aspects.",
+   "Manage service aspects.",
+   "Monitor performance of distribution channels.",
+   "Ensure compliance with policies.",
+   "Support branch management.",
+   "Ensure customer satisfaction."
   ],
-  "oversee PORs”, ": "oversee ATMs”, ",
-  "ensure distribution mix is sustainable”, ": "ensure distribution mix is profitable”",
   "requirements": [
-   "First Degree in Business Commerce"
+   "First Degree in Business Commerce. 5-7 years of experience in Personal and Private Banking.",
+   "Relevant FAIS qualification.",
+   "Experience in branch management.",
+   "Experience in income statement management.",
+   "Experience in sales and service aspects.",
+   "Adopting Practical Approaches.",
+   "Convincing People.",
+   "Developing Expertise.",
+   "Directing People.",
+   "Embracing Change.",
+   "Generating Ideas.",
+   "Interacting with People."
   ],
-  "Field of Study: Business Commerce”, ": "Relevant FAIS qualification”, ",
-  "5-7 years of experience in Personal and Private Banking”, ": "Experience in branch management”, ",
-  "income statement management”, ": "sales and service aspects”",
   "documents": [],
-  "about_employer": "Standard Bank is a financial services provider.",
-  "mistakes": [
-   "Mentioning Business Acumen (Audit), Financial Acumen, People Strategy Development, Product Knowledge (Consumer Banking), Risk Management, and Verbal Communication. These are not in the advert. Do not include them. Only include requirements stated in the advert."
-  ]
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

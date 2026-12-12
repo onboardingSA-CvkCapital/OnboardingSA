@@ -3,37 +3,33 @@
  "hash": "8a0a35ce6f0edfd0",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Proof of current and previous work experience endorsed by Human resource Department (Certificate of Service) will be required when shortlisted"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Clinical Nurse Practitioner. The post is based in KwaNdaba and Zamazama Clinics. The role involves providing nursing care and managing clinic operations.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Clinical Nurse Practitioner. The post is based in KwaNdaba and Zamazama Clinics. The role involves providing nursing care and managing clinic operations.",
   "read_first": "Applicants must have a Senior Certificate/Grade 12. They must have a Diploma/Degree in General nursing/Midwifery plus 1 year post basic qualification. They must have 5 years experience in Primary Health Care nursing. They must be registered with the South African Nursing Council as General Nurse with Midwifery and Primary Health Care Nurse (2026).",
   "duties": [
-   "Provide directions and supervision for nursing care",
-   "Implement standards for quality nursing care",
-   "Manage complaints, compliments and suggestions",
-   "Ensure facility compliance with infection control policies",
-   "Promote ethics, professionalism and Batho Pele principles",
-   "Participate in staff development programmes",
-   "Manage accurate data and understand clinic targets",
-   "Plan and implement outreach programmes",
-   "Handle administration and clinical functions including HIV and AIDS management",
-   "Maintain complete nursing records"
+   "Provide directions and supervision for nursing practice and quality patient care",
+   "Implement standards and practices for quality nursing care programmes",
+   "Strengthen complaints, compliment and suggestion management",
+   "Ensure the facility complies with infection prevention and control policies",
+   "Strengthen ethics, professionalism and Batho Pele principles",
+   "Participate in staff development using EPMDS system and other training programmes",
+   "Ensure accurate data management and understanding of clinic target needs",
+   "Engage in planning and implementation of outreach programmes",
+   "Manage administration and clinical functions including EMTC and HIV and AIDS management",
+   "Maintain complete and accurate nursing records according to legal requirements"
   ],
   "requirements": [
    "Senior Certificate/Grade 12",
    "Diploma/Degree in General nursing/Midwifery plus 1 year post basic qualification",
-   "5 years experience in Primary Health Care nursing",
-   "Minimum of 4 years appropriate experience in Nursing after registration as Professional Nurse with the SANC in General Nursing",
+   "Primary Health Care nursing of 05 years recognizable experience",
+   "Minimum of 4 years appropriate/recognizable experience in Nursing after registration as Professional Nurse with the SANC in General Nursing",
    "Current registration with South African Nursing Council as General Nurse with Midwifery and Primary Health Care Nurse (2026)",
-   "Proof of current and previous work experience endorsed by Human resource Department (Certificate of Service) will be required when shortlisted",
-   "Computer literacy (MS word, Power point, Excel)",
+   "Computer literacy (MS word, Power point, Excel) due to digital programmes in PHC level",
    "Demonstrate understanding of Nursing Legislation and related Ethical Nursing Practices",
    "Demonstrate a basic understanding of H.R and Financial Policies and Practices",
    "Good communication skills and ability to function well within a team",
@@ -43,12 +39,8 @@
    "Z83 form",
    "Detailed CV"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is responsible for healthcare services in the province.",
-  "mistakes": [
-   "Including Grade 1 and Grade 2 experience requirements. The advert does not mention these grades. Remove them.",
-   "Including a requirement for 10 years of PHC experience. The advert does not mention this. Remove it.",
-   "Including a requirement for 14 years of experience as General Nurse. The advert does not mention this. Remove it."
-  ]
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

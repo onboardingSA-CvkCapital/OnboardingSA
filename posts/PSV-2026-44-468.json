@@ -4,34 +4,28 @@
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring general workers for Redline Gate/ Guard/Fence Patroler posts. The roles are based in several areas across Limpopo and involve controlling animal movement and conducting fence patrols.",
-  "read_first": "Applicants must have ABET level 2 or equivalent qualification. No specific experience is mentioned. No licence or registration is required.",
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring 26 General Worker (Redline Gate/ Guard/Fence Patroler posts. These posts are based in Vhembe Far North, Vhembe Central, Vhembe East and Mopani North. The job involves controlling movement of cloven hooved animals, conducting fence patrol, controlling quarantined animals and keeping records.",
+  "read_first": "Applicants must have basic literacy and numeracy at ABET level 2 or equivalent qualification as recognised by SAQA. No experience, licence, compulsory registration, specific place of residence or age is required.",
   "duties": [
-   "Control movement of cloven hooved animals"
+   "Control movement of cloven hooved animals",
+   "Conduct fence patrol",
+   "Control quarantined animals",
+   "Keep records"
   ],
-  "Conduct fence patrol activities”, ": "Control movement of quarantined animals",
-  "Keep detailed records of activities performed”": "",
   "requirements": [
-   "Basic literacy and numeracy at ABET level 2 or equivalent qualification as recognised by SAQA"
+   "Basic literacy and numeracy (ABET level 2) or equivalent appropriate qualification as recognised by SAQA"
   ],
-  "Knowledge and understanding of legislative, Acts and policies that governs Public Service”, ": "Planning skills”, ",
-  "Communication skills”": "",
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is responsible for managing agricultural and rural development initiatives in the province.",
-  "mistakes": [
-   "Mentioning applicants must live in Limpopo. The advert does not state this requirement. Mentioning supervisory skills. The advert does not mention this as a requirement. Mentioning communication skills. The advert does not mention this as a requirement."
-  ]
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

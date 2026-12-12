@@ -3,25 +3,35 @@
  "hash": "527f6ca80e14a7e8",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Transnet is hiring a Senior Specialist: Risk & Compliance in Parktown. The role involves managing governance, risk, audit and compliance for ICT operations to support business strategies.",
-  "read_first": "Applicants must have a relevant bachelor's degree. They need 5 to 8 years of ICT experience, including at least 3 years in ICT governance, risk and compliance.",
+ "problems": [
+  "not supported by the advert: Postgraduate qualification is advantageous",
+  "not supported by the advert: COBIT and/or ITIL Foundation required",
+  "not supported by the advert: ISO27000, and TOGAF Certification preferred",
+  "not supported by the advert: Certifications in CRISC, CISA and CGEIT would be advantageous",
+  "not supported by the advert: Quality management ISO 20 000 and Lean Six Sigma advantageous",
+  "not supported by the advert: Functional Competencies: Service Change Management",
+  "not supported by the advert: Functional Competencies: Service Change Design",
+  "not supported by the advert: Functional Competencies: Emerging Technology Monitoring"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Transnet is hiring a Snr Specialist: Risk & Compliance in Parktown. The role involves managing governance, risk, audit and compliance for ICT within the TRIM organisation.",
+  "read_first": "Applicants must have a relevant Bachelors' Degree in Information Systems and/or Computer Science or related. They need 5 - 8 years related experience in the ICT environment, with at least 3 years in ICT Governance, Risk and Compliance. Certifications in COBIT and/or ITIL Foundation are required.",
   "duties": [
-   "Direct activities related to governance, risk, audit and compliance",
-   "Implement best practices governance frameworks",
-   "Provide assurance services to ICT areas",
+   "Direct and control activities related to Governance, Risk, Audit and Compliance",
+   "Ensure best practices governance frameworks are implemented, monitored, measured and reported on",
+   "Provide assurance services to all ICT Functional areas",
    "Review ICT process controls effectiveness",
+   "Monitor internal controls and improve the IT control environment",
+   "Encourage management and process owners to take ownership of control improvement",
    "Identify and report control deficiencies",
-   "Ensure assurance entities are independent and competent",
-   "Plan and execute assurance initiatives",
-   "Identify external compliance requirements",
-   "Confirm compliance with legal and regulatory requirements",
-   "Evaluate and monitor risk management"
+   "Ensure entities performing assurance are independent and competent",
+   "Plan, scope and execute assurance initiatives",
+   "Identify external compliance requirements"
   ],
   "requirements": [
    "Relevant Bachelors' Degree in Information Systems and/or Computer Science or related",
@@ -32,19 +42,12 @@
    "Certifications in CRISC, CISA and CGEIT would be advantageous",
    "Quality management ISO 20 000 and Lean Six Sigma advantageous",
    "Standard Job Requirements Driver's license",
-   "Service Change Management: Develops, documents and implements changes based on requests for change. Applies change control procedures",
-   "Service Change Design: Contributes to the improvement of service design activities",
-   "Emerging Technology Monitoring: Contributes to the creation of reports, technology road mapping and the sharing of knowledge and insights",
-   "Innovation: Supports innovation. Shares creative ideas and solutions. Assists with the implementation of innovation process"
+   "Functional Competencies: Service Change Management",
+   "Functional Competencies: Service Change Design",
+   "Functional Competencies: Emerging Technology Monitoring"
   ],
   "documents": [],
-  "about_employer": "Transnet is hiring for a role in the ICT governance, risk, audit and compliance department.",
-  "mistakes": [
-   "Mentioning postgraduate qualification as advantageous. The advert does not say this.",
-   "Mentioning COBIT and/or ITIL Foundation as required. The advert does not say this.",
-   "Mentioning ISO27000, and TOGAF Certification as preferred. The advert does not say this."
-  ]
+  "about_employer": ""
  },
- "draft": null,
  "rules": 3
 }

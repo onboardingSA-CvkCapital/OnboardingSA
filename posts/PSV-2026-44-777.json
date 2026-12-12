@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not quoting the reference number DSAC 2026/06. Always include the reference number when applying. Not using the new Z83 form. Use the new Z83 form as specified."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Deputy Director: Logistics. The post is based in Polokwane and involves managing logistics operations for the department.",
   "read_first": "Applicants must have a NQF level 4/Grade 12 certificate or equivalent. They must have at least three to five years of logistics experience, with three years at an Assistant Director level. A valid driver’s license is required, except for persons with disabilities.",
   "duties": [
@@ -48,5 +45,7 @@
   "mistakes": [
    "Not quoting the reference number DSAC 2026/06. Always include the reference number when applying. Not using the new Z83 form. Use the new Z83 form as specified."
   ]
- }
+ },
+ "draft": null,
+ "rules": 3
 }

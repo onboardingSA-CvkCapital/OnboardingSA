@@ -4,48 +4,42 @@
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: NQF level 6 qualification in Financial Management, Accounting, Auditing, Public Management as recognized by SAQA is an added advantage"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (Limpopo) is hiring three Accounting Clerk-Revenue Management posts. The roles are based in Pietersburg hospital, Tshilidzini Hospital, and Voortrekker Hospital. The job involves managing revenue and debt transactions.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric. They must also have a valid driver's license unless they have a disability. No specific age or residence requirement is mentioned.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric at NQF level 4. A NQF level 6 qualification in Financial Management, Accounting, Auditing, Public Management is an added advantage. A valid driver's license is required except for people with disabilities.",
   "duties": [
-   "Receive and record debts creation forms.",
-   "Capture revenue and debt transactions in the financial system.",
-   "Create debts on BAS system and implement PERSAL deductions.",
-   "Open and maintain debt files.",
-   "Issue reminder letters and make telephonic follow-ups on outstanding debts.",
-   "Compile files for debt collectors and reconcile payments received.",
-   "Clear revenue and debt suspense accounts through journals.",
-   "Perform daily revenue and debt reconciliation.",
-   "Safeguard state resources and registers.",
-   "Handle and update accounting records."
+   "Receive and record debts creation forms",
+   "Capture revenue and debt transactions in the financial system",
+   "Create debts on BAS system and implement PERSAL deductions",
+   "Open and maintain debt files",
+   "Issue reminder letters and make telephonic follow-ups on outstanding debts",
+   "Compile files to be handed over to debt collectors",
+   "Reconcile payments received",
+   "Clear Revenue and debt related suspense accounts through passing of relevant journals",
+   "Perform daily revenue and debt reconciliation",
+   "Safeguard state resources/books and registers"
   ],
   "requirements": [
-   "A National Senior Certificate/Grade 12/Matric at NQF level 4.",
-   "NQF level 6 qualification in Financial Management, Accounting, Auditing, Public Management as recognized by SAQA is an added advantage.",
-   "Computer literacy with MS Outlook, Word, Excel and PowerPoint.",
-   "Literacy in virtual meeting platforms.",
-   "Valid driver's license except for people with disabilities.",
-   "Basic understanding of Public Sector Financial Administration and PFMA and Treasury Regulations.",
-   "Basic understanding of BAS and PERSAL.",
-   "Communication skills and good interpersonal relations.",
-   "Ability to accept responsibility and work independently."
+   "National Senior Certificate/Grade 12/Matric at NQF level 4",
+   "NQF level 6 qualification in Financial Management, Accounting, Auditing, Public Management as recognized by SAQA will be an added advantage",
+   "Computer literacy including MS Outlook, Word, Excel and PowerPoint",
+   "Literacy in virtual meeting platforms",
+   "Valid driver's license except for people with disabilities",
+   "Basic understanding of Public Sector Financial Administration and the prescription/provision of PFMA and Treasury Regulations",
+   "Basic understanding of BAS and PERSAL",
+   "Communication skills and good interpersonal relations",
+   "Ability to accept responsibility and to work independently"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is responsible for healthcare services in the Limpopo province.",
-  "mistakes": [
-   "Claiming residence in Limpopo when it is not required. Ignore this requirement.",
-   "Omitting the driver's license unless disabled. Include your license unless you have a disability."
-  ]
+  "about_employer": ""
  },
- "rules": 2
+ "draft": null,
+ "rules": 3
 }

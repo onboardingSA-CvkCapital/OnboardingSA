@@ -3,55 +3,43 @@
  "hash": "94b188ce64b033e7",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Have a Diploma in Banking.",
-  "not supported by the advert: Have a First Degree in Business Commerce.",
-  "not supported by the advert: Have 5-7 years of experience.",
-  "not supported by the advert: Experience in all product categories in terms of FAIS for SBFC including Business Assurance.",
-  "not supported by the advert: Have Financial Acumen.",
-  "not supported by the advert: Have Financial Analysis skills.",
-  "not supported by the advert: Know Financial Industry Regulatory Framework.",
-  "not supported by the advert: Have Financial Planning skills.",
-  "not supported by the advert: Interpret Financial Statements.",
-  "not supported by the advert: Ensure Legal Compliance."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Standard Bank is hiring an Executive Financial Planner in Sandton, Gauteng. The role involves providing financial and estate planning advice to Private and Business Banking Clients.",
-  "read_first": "You must have a Diploma in Banking or a First Degree in Business Commerce. You need 5-7 years of experience in all product categories in terms of FAIS for SBFC including Business Assurance.",
+  "read_first": "Applicants must have a Diploma in Banking or a First Degree in Business Commerce. They need 5-7 years of experience in FAIS for SBFC including Business Assurance.",
   "duties": [
-   "Provide financial and estate planning advice.",
-   "Solve complex financial needs.",
-   "Communicate with Private Banking clients.",
-   "Communicate with Commercial Banking clients.",
-   "Work with High Net Worth individuals.",
-   "Work with Consumer clients.",
-   "Develop financial plans.",
-   "Analyse financial data.",
-   "Interpret financial statements.",
-   "Ensure compliance with regulations."
+   "Provide financial and estate planning advice",
+   "Support Private Banking Signature clients",
+   "Support Premium clients",
+   "Support Growth clients",
+   "Support Commercial Banking clients",
+   "Solve complex financial needs",
+   "Communicate financial information clearly",
+   "Build relationships with clients",
+   "Make informed decisions",
+   "Manage tasks effectively"
   ],
   "requirements": [
-   "Have a Diploma in Banking.",
-   "Have a First Degree in Business Commerce.",
-   "Have 5-7 years of experience.",
-   "Experience in all product categories in terms of FAIS for SBFC including Business Assurance.",
-   "Have Financial Acumen.",
-   "Have Financial Analysis skills.",
-   "Know Financial Industry Regulatory Framework.",
-   "Have Financial Planning skills.",
-   "Interpret Financial Statements.",
-   "Ensure Legal Compliance."
+   "Diploma in Banking",
+   "First Degree in Business Commerce",
+   "5-7 years of experience",
+   "Experience in all product categories in terms of FAIS for SBFC including Business Assurance",
+   "Articulating Information",
+   "Convincing People",
+   "Developing Expertise",
+   "Documenting Facts",
+   "Establishing Rapport",
+   "Examining Information",
+   "Exploring Possibilities",
+   "Following Procedures"
   ],
   "documents": [],
-  "about_employer": "Standard Bank is a financial services company based in South Africa.",
-  "mistakes": [
-   "Claiming a Diploma in Banking when you have a different qualification. State your exact qualification. Claiming a First Degree in Business Commerce when you have a different qualification. State your exact qualification. Saying you have less than 5 or more than 7 years of experience. State your exact number of years."
-  ]
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

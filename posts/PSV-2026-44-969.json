@@ -2,13 +2,13 @@
  "id": "PSV-2026-44-969",
  "hash": "d258d56287f03120",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": true,
  "problems": [
-  "model error: timed out"
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
@@ -41,5 +41,6 @@
    "Not quoting the reference number CAS 36/2026. Always include the reference number in your application.",
    "Not using the new Z83 form. Use the new Z83 form as specified in the advert."
   ]
- }
+ },
+ "rules": 3
 }

@@ -3,37 +3,38 @@
  "hash": "64aefd31ef6bdfa3",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Experience in lending, credit processes, financial analysis and client reviews will be advantageous."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Standard Bank is hiring a Private Banking Relationship Banker in Cape Town, Western Cape. The role involves building relationships with clients and offering tailored financial solutions.",
-  "read_first": "Applicants must have a Bachelor of Commerce, Advanced Diploma or equivalent NQF 7 or higher qualification in Finance, Business Commerce, Accounting or a related field. They must also have 2 to 4 years’ experience in the financial services industry.",
+  "read_first": "Applicants must have a Bachelor of Commerce, Advanced Diploma or equivalent NQF 7 or higher qualification in Finance, Business Commerce, Accounting or a related field. They must also have a FAIS recognised or FAIS aligned qualification.",
   "duties": [
    "Build and maintain relationships with clients.",
    "Drive portfolio growth through retention and sales.",
    "Understand client needs and recommend solutions.",
-   "Support credit applications and portfolio management.",
+   "Support credit applications and reviews.",
    "Manage client queries and compliance requirements."
   ],
   "requirements": [
+   "Have knowledge of banking processes and procedures.",
+   "Understand customer needs and products.",
+   "Show financial and commercial acumen.",
+   "Identify and report risks.",
+   "Have a Bachelor of Commerce, Advanced Diploma or equivalent NQF 7 or higher qualification in Finance, Business Commerce, Accounting or a related field.",
    "Qualification must be FAIS recognised or FAIS aligned.",
-   "The incumbent must meet the Fit and Proper requirements.",
-   "Experience in sales, service, relationship management, credit applications and financial solutioning.",
-   "Experience in lending, credit processes, financial analysis and client reviews will be advantageous.",
-   "Proven ability to identify sales opportunities and deliver value-adding solutions.",
-   "Bachelor of Commerce, Advanced Diploma or equivalent NQF 7 or higher qualification in Finance, Business Commerce, Accounting or a related field."
+   "Meet Fit and Proper requirements.",
+   "Have 2 to 4 years’ experience in private banking or relationship management.",
+   "Have experience in sales, service, credit applications and financial solutions.",
+   "Have exposure to portfolio management and client retention.",
+   "Have experience in lending, credit processes and financial analysis.",
+   "Prove ability to identify sales opportunities."
   ],
   "documents": [],
-  "about_employer": "Standard Bank is hiring for a Private Banking Relationship Banker role in Cape Town, Western Cape.",
-  "mistakes": [
-   "Including experience in lending, credit processes, financial analysis and client reviews as a requirement. This is an advantage, not a requirement. Remove it from your application. Mentioning qualifications that are not stated in the advert. Only include the stated qualifications."
-  ]
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

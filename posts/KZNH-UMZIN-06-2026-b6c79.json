@@ -3,50 +3,48 @@
  "hash": "1fd71c77e13cd4d1",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: Attach Proof of previous and / or Current Employment verified, signed and stamped by HR Department/ Employer."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Health (KwaZulu-Natal) is looking for a Clinical Programme Coordinator - Healthy lifestyle, School Health and Oral Health. The post is based in UMZINYATHI HEALTH DISTRICT OFFICE and is permanent.",
-  "read_first": "You must have a B Degree or National Diploma in Nursing. You need at least 7 years of nursing experience after registration with SANC. You must have a valid Driver's License - Code 8.",
+  "read_first": "Applicants must have a Grade 12/Matric certificate. They must have a B Degree or National Diploma in Nursing. They must have at least 7 years of nursing experience after being registered with SANC. They must be currently registered with SANC. They must have a valid Driver's License - Code 8 plus.",
   "duties": [
-   "Provide leadership for School Health, healthy lifestyle, and oral health programmes.",
-   "Develop the District School Health Plan.",
-   "Coordinate the Integrated School Health Programme.",
-   "Align programme priorities with Annual Performance Plans.",
-   "Review programmes and engage stakeholders.",
-   "Guide school health teams.",
-   "Screen learners in priority grades.",
-   "Strengthen health screenings for vision, hearing, oral health, nutrition, and growth.",
-   "Identify learners needing referrals.",
-   "Support health campaigns in schools."
+   "Provide strategic leadership for School Health, healthy lifestyle and Oral Health programmes.",
+   "Ensure integrated preventative and promotive health services for learners, educators and school communities.",
+   "Develop the District School Health, Healthy Lifestyle and Oral Health Plan.",
+   "Coordinate the Integrated School Health Programme (ISHP).",
+   "Align programme health priorities with Annual Performance Plans.",
+   "Coordinate Programme Review and Stakeholder engagements.",
+   "Provide technical guidance to school health teams.",
+   "Ensure learner screening in priority grades.",
+   "Strengthen screening for vision, hearing, oral health, nutrition, growth and development.",
+   "Identify referrals for health conditions and development challenges."
   ],
   "requirements": [
-   "Grade 12/Mattic certificate.",
+   "Grade 12/Matric certificate.",
    "B Degree or National Diploma in Nursing.",
-   "Minimum 7 years nursing experience after registration with SANC in General Nursing.",
+   "Minimum of 7 years nursing experience after registration as a Professional Nurse with SANC in General Nursing.",
    "Current Registration with SANC.",
    "Valid Driver's License - Code 8.",
    "Proof of Computer Literacy - Ms Office (Word, Excel, Outlook & PowerPoint).",
-   "Attach verified employment proof.",
-   "Primary Health Care experience in School Health.",
+   "Attach Proof of previous and / or Current Employment verified, signed and stamped by HR Department/ Employer.",
+   "Primary Health Care Experience in School Health.",
    "Experience in Health Promotion.",
-   "Empathy and counseling skills.",
-   "Ability to make independent decisions.",
-   "Ability to prioritize and comply with timeframes."
+   "Project Management.",
+   "Excellent management, facilitation, communication and interpersonal skills.",
+   "Report writing abilities."
   ],
   "documents": [
    "Z83 form",
-   "detailed CV",
-   "proof of previous or current employment verified and stamped by HR Department/ Employer"
+   "CV"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post in UMZINYATHI HEALTH DISTRICT OFFICE.",
-  "mistakes": [
-   "Mentioning Project Management. Do not include skills not in the advert. Mentioning Excellent management, facilitation, communication and interpersonal skills. Do not include skills not in the advert. Mentioning Report writing abilities. Do not include skills not in the advert. Mentioning Computer Skills. Do not include skills not in the advert."
-  ]
+  "about_employer": ""
  },
- "draft": null,
  "rules": 3
 }

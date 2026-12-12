@@ -6,10 +6,9 @@
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Certificate of competency for specific locomotive classes.",
-  "not supported by the advert: Certificate of competency for train handling (Advantageous). 2 years’ experience on heavy vehicles (EC). 2 years’ operating a surface locomotive experience (Advantageous)."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {

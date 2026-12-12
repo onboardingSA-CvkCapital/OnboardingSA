@@ -3,17 +3,14 @@
  "hash": "cf42190d0b026c27",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "HR is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Personnel Practitioner for a permanent post in Polokwane. The role involves managing employee benefits, service terminations, leave administration and long service awards.",
-  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 in Human Resource Management or related field. They must have at least 03 years’ experience in HR. A valid driver’s license is required unless the applicant has a disability.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Personnel Practitioner: Conditions of Services and Human Resource Provisioning. The post is based in Polokwane and involves managing employee benefits, service termination and leave administration.",
+  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 in Human Resource Management/Personnel Management/Public Management/Administration as recognised by SAQA. They must have at least 03 years’ experience in Human Resource environment. A valid driver’s license is required, except for applicants with disabilities.",
   "duties": [
    "Process service termination applications.",
    "Conduct exit interviews.",
@@ -32,24 +29,20 @@
    "At least 03 years’ experience in Human Resource environment.",
    "Valid driver’s license, with the exception of applicants with disabilities.",
    "Computer literacy.",
-   "Knowledge of relevant Public Service Acts, Regulations and frameworks.",
+   "Knowledge of relevant Public Service Acts.",
+   "Knowledge of Regulations and frameworks.",
    "Knowledge and understanding of policy analysis, development and interpretation.",
    "Knowledge of PERSAL system.",
    "Problem solving and analysis.",
    "Decision making.",
-   "Creativity.",
-   "Customer focus and responsiveness."
+   "Creativity."
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is based in Polokwane and offers a permanent post paying R338,106 a year.",
-  "mistakes": [
-   "Not quoting the reference number S.4/3/8/145. Quote the reference number when applying.",
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
-  ]
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

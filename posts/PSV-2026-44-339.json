@@ -3,25 +3,28 @@
  "hash": "b44880657ff6afa9",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Environmental Officer Production Grade A: Environmental Impact Assessment (Eia) posts in Bloemfontein. The job involves handling environmental impact assessments and providing technical advice.",
-  "read_first": "Applicants must have a Bachelors’ Degree in Natural Science/Environmental Science/Management or related field. They must have at least 1 year experience in environmental management. A valid driver’s license is required.",
+ "problems": [
+  "not supported by the advert: Registered at least as an EAP Candidate with EAPASA is an added advantage."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Environmental Officer Production Grade A: Environmental Impact Assessment (Eia) posts. The posts are based in Bloemfontein and are permanent.",
+  "read_first": "Applicants must have a Bachelors’ Degree in Natural Science/Environmental Science/Management or environmental related field. They must have at least 1 year experience in environmental management field. A valid driver’s license is compulsory.",
   "duties": [
    "Handle EIA application(s).",
    "Provide technical and procedural advice to stakeholders and applicants.",
-   "Attend Environmental Management Committee meetings for project presentations.",
-   "Develop environmental advice notes for stakeholders.",
+   "Attend Environmental Management Committee meetings for project presentations and technical advice.",
+   "Develop environmental advice notes for relevant stakeholders.",
    "Handle environmental impact management enquiries.",
-   "Conduct site inspections and draft environmental authorization recommendations.",
-   "Develop EIA project submissions for stakeholder decisions.",
-   "Ensure all EIA projects are completed within timeframes.",
-   "Provide information to internal clients for effective environmental management.",
-   "Perform administrative functions and follow correct protocols."
+   "Conduct site inspections, draft and recommend environmental authorization(s).",
+   "Develop EIA related project submissions for decision-making by relevant stakeholders.",
+   "Ensure all EIA projects are processed and completed within legislated timeframes.",
+   "Provide information to internal clients for effective cross functioning of integrated environmental management.",
+   "Perform all administrative functions and follow correct protocols for the Impact Assessment Unit."
   ],
   "requirements": [
    "An appropriate Bachelors’ Degree as recognised by SAQA in Natural Science/Environmental Science/Management or environmental related field.",
@@ -35,11 +38,7 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as specified. Not quoting the reference number DARDEA 17/12/26. Include the reference number in your application."
-  ]
+  "about_employer": ""
  },
- "draft": null,
  "rules": 3
 }

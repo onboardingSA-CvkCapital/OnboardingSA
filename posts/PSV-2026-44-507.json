@@ -3,14 +3,17 @@
  "hash": "f6c9a6a274ea7cbc",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
- "model_error": false,
- "problems": [],
- "post": {
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Disaster Practitioner: Risk Assessment & Reduction in Polokwane. The role involves managing risks and reducing disaster impacts.",
-  "read_first": "Applicants must have Matric and an undergraduate qualification in Disaster Management (NQF 6) or related field. At least 2 years of relevant experience is needed. A valid South African driver’s license is required, except for persons with disability.",
+  "read_first": "Applicants must have Matric and an undergraduate qualification in Disaster Management (NQF 6) or related field. They must have at least 2 years of relevant experience. A valid South African driver’s license is required, except for persons with disability. Core and Process registration is compulsory.",
   "duties": [
    "Conduct risk assessment.",
    "Develop integrated disaster risk management plans.",
@@ -22,23 +25,20 @@
    "Undergraduate qualification Disaster Management (NQF 6) or related as recognized by SAQA.",
    "At least 2 years relevant experience.",
    "Valid South African driver’s license (with exception of person with disability).",
-   "Core and Process.",
+   "Core registration.",
+   "Process registration.",
    "Sound and in-depth knowledge of relevant prescripts.",
    "Application of the legislative framework governing the public service e.g.",
    "Batho Pele principles.",
    "Public service act.",
    "Dynamics.",
-   "Culture and language of the target Community.",
-   "Disaster Management Act National Disaster Management Framework."
+   "Culture and language of the target Community."
   ],
   "documents": [
-   "Z83 form. Detailed CV."
+   "Z83 form",
+   "detailed CV"
   ],
-  "about_employer": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is based in Polokwane.",
-  "mistakes": [
-   "Not quoting the reference number COGHSTA 81/26. Make sure to include it in your application. Not using the new Z83 form. Use the correct form as specified."
-  ]
+  "about_employer": ""
  },
- "draft": null,
  "rules": 3
 }

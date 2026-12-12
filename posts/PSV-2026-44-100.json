@@ -1,6 +1,6 @@
 {
  "id": "PSV-2026-44-100",
- "hash": "cee6e07f3ab3a311",
+ "hash": "c059682257631985",
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
@@ -12,10 +12,17 @@
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Higher Education and Training is looking for a State Accountant (Management Accounting) based in Admin Hub (East London). The role involves managing budgets, financial reports and ensuring financial compliance.",
-  "read_first": "Applicants must have a bachelor’s degree (NQF Level 7) in Accounting or a relevant field. They must have at least 2 to 3 years' experience in management accounting or financial management.",
+  "intro": "The Department of Higher Education and Training is hiring a State Accountant (Management Accounting) in East London, Eastern Cape. The role involves managing financial processes and supporting budgeting and reporting.",
+  "read_first": "Applicants must have a National Diploma (NQF Level 6) or bachelor’s degree (NQ3 Level 7) in Accounting or a relevant field. They must have at least 2 to 3 years' experience in management accounting or financial management. A valid driver’s license is required.",
   "duties": [
-   "Prepare and adjust annual budgets."
+   "Prepare and adjust annual budgets.",
+   "Monitor spending and analyse monthly budgets.",
+   "Analyse expenditure trends and compare actual spending with budgets.",
+   "Prepare management reports and conduct variance analysis.",
+   "Forecast finances and plan resource use.",
+   "Ensure financial compliance and maintain records.",
+   "Supervise staff and provide administrative support.",
+   "Manage staff development and performance."
   ],
   "Monitor monthly expenditure and budget analysis.": "Conduct variance analysis to support financial decisions.",
   "Prepare management accounting reports and financial forecasts.": "Ensure financial compliance and maintain accurate records.",
@@ -23,7 +30,16 @@
   "Analyse expenditure trends and reconcile actual spending against budgets.": "Analyse cash-flow statements and projections.",
   "Support audits and reconciliations.": "Provide operational support in financial management.",
   "requirements": [
-   "Grade 12 (Matric) or equivalent qualification."
+   "Grade 12 (Matric) or equivalent.",
+   "National Diploma (NQF Level 6) or bachelor’s degree (NQF Level 7) in Accounting, Financial Management, Accounting Sciences, Cost and Management Accounting or a relevant qualification.",
+   "At least 2 to 3 years' relevant experience in management accounting, budgeting or financial management.",
+   "A valid driver’s license.",
+   "Knowledge of financial functions, practices, data capture, computer operation and financial statistics.",
+   "Knowledge of financial accounting procedures, methods and principles for salary/financial transactions.",
+   "Knowledge of Public Service financial legislations, procedures and Treasury Regulations (PFMA, DORA, PSA, PSR, PPPFA, Treasury Regulations Financial Manual and applicable public-sector financial management prescripts).",
+   "Knowledge of budget preparation, expenditure monitoring, financial planning and management reporting.",
+   "Understanding of budgeting, cash-flow management and financial analysis.",
+   "Proficiency in MS Office, particularly advanced Excel."
   ],
   "National Diploma (NQF Level 6) or bachelor’s degree (NQ3 Level 7) in Accounting, Financial Management, Accounting Sciences, Cost and Management Accounting or a relevant qualification.": "At least 2 to 3 years' relevant experience in management accounting, budgeting or financial management.",
   "Knowledge of financial management systems will be an added advantage.": "A valid driver’s license.",
@@ -32,12 +48,11 @@
   "Understanding of budgeting, cash-flow management and financial analysis.": "Proficiency in MS Office, particularly advanced Excel.",
   "documents": [
    "Z83 form",
-   "CV with at least three contactable references"
+   "CV",
+   "certified copies of qualifications",
+   "other relevant documents"
   ],
-  "about_employer": "The Department of Higher Education and Training is responsible for managing education and training in South Africa.",
-  "mistakes": [
-   "Mentioning living in the Eastern Cape. The advert does not state this requirement. Do not assume or include it."
-  ]
+  "about_employer": ""
  },
  "rules": 3
 }

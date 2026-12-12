@@ -2,38 +2,43 @@
  "id": "PSV-2026-44-959",
  "hash": "cad1f7e5817f6126",
  "model": "qwen3:8b",
- "written": "2026-12-10",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture (Western Cape) is hiring an Agricultural Advisor for Garden Route (George). The role involves providing agricultural support services and technical advice to producers and stakeholders.",
-  "read_first": "Applicants must have a 4 year qualification in Agriculture or equivalent. They must be registered with SACNASP or another recognised professional body. A valid code B driving license is required.",
+ "written": "2026-12-12",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: A valid code B driving license is required.",
+  "not supported by the advert: Working knowledge of Agricultural sector: Extension methodology, National acts and guidelines.",
+  "not supported by the advert: Skills in Numeracy, Language, Communication/presentation, Computer literacy, Report writing, Interpersonal, Planning and organising, Problem solving and analytical skills."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture (Western Cape) is hiring an Agricultural Advisor in George. The post is based in the Department of Agriculture, Infrastructure Western Cape Government. The job involves providing agricultural support and technical advice.",
+  "read_first": "Applicants must have a 4 year qualification (NQF level 8) in Agriculture or equivalent. They must be registered with SACNASP or any other recognised professional body. A valid code B driving license is required.",
   "duties": [
-   "Provide agricultural support services to producers",
-   "Offer extension and advisory services",
-   "Support food security and development projects",
-   "Give scientific and technical advice to clients",
-   "Plan and provide after care for agriculture stakeholders",
-   "Support government funded agricultural projects",
-   "Promote sustainable agricultural production",
-   "Take part in research activities",
-   "Handle administrative tasks"
+   "Provide agricultural support to producers.",
+   "Offer extension and advisory services.",
+   "Support food security and development projects.",
+   "Give scientific and technical advice.",
+   "Plan and advise on agriculture projects.",
+   "Provide technical support for government projects.",
+   "Promote sustainable agricultural production.",
+   "Conduct research activities.",
+   "Perform administrative tasks."
   ],
   "requirements": [
-   "4 year qualification in Agriculture or equivalent",
-   "Registered with SACNASP or other recognised body",
-   "Valid code B driving license",
-   "Working knowledge of extension methodology",
-   "Knowledge of national acts and guidelines",
-   "Numeracy skills",
-   "Language skills",
-   "Communication and presentation skills"
+   "An appropriate 4 year qualification (NQF level 8) in Agriculture or equivalent qualification within Agricultural field as recognised by SAQA.",
+   "Registered with SACNASP or any other recognised professional body.",
+   "A valid code B driving license.",
+   "Working knowledge of Agricultural sector: Extension methodology, National acts and guidelines.",
+   "Skills in Numeracy, Language, Communication/presentation, Computer literacy, Report writing, Interpersonal, Planning and organising, Problem solving and analytical skills."
   ],
-  "mistakes": [
-   "Applying without a valid code B driving license",
-   "Not using the Z83 form with the application",
-   "Failing to attach a detailed CV"
-  ]
- }
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": ""
+ },
+ "rules": 3
 }

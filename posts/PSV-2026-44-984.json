@@ -2,32 +2,33 @@
  "id": "PSV-2026-44-984",
  "hash": "a0b53e0addd04804",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "\"mistakes\" is missing or empty"
+  "not supported by the advert: Provide logistics and secretariat services to stakeholders",
+  "not supported by the advert: Offer financial administration support to the component",
+  "not supported by the advert: Perform supervisory functions",
+  "not supported by the advert: Knowledge of legislation, regulations, policies and prescripts relevant to the Department and the component"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of the Environmental Affairs and Development Planning, Western Cape is hiring an Administrative Officer: Security Support Services and Accommodation. The role involves providing administrative and logistical support to the department.",
-  "read_first": "Applicants must have a qualification at NQF level 6. They must have at least 1 year of relevant experience.",
+  "intro": "The Department of the Environmental Affairs and Development Planning (Western Cape) is hiring an Administrative Officer: Security Support Services and Accommodation. The role involves providing administrative support to the department.",
+  "read_first": "Applicants must have a qualification at NQF level 6 as recognised by SAQA. They must have at least 1 year of relevant experience.",
   "duties": [
-   "Provide administrative support to the department"
+   "Provide general administrative support to the component"
   ],
-  "Support databases and information management tasks”, ": "Offer logistics and secretariat services to stakeholders",
-  "Assist with financial administration tasks”, ": "Perform supervisory functions",
+  "Support databases and information management tasks within the component”, ": "Provide logistics and secretariat services to stakeholders",
+  "Offer financial administration support to the component”, ": "Perform supervisory functions",
   "requirements": [
    "A relevant qualification at NQF level 6 as recognised by SAQA"
   ],
   "At least 1-year relevant experience”, ": "Knowledge of financial and administrative prescripts governing the public sector",
-  "Knowledge of the Western Cape Government and the Department”, ": "Knowledge of legislation, regulations, policies and prescripts relevant to the Department and the component",
-  "Knowledge of general office administration processes”, ": "Knowledge of database and information management processes",
-  "Knowledge of project administration processes”, ": "Knowledge of records management legislation, policies, prescripts and processes",
-  "Knowledge of people management prescripts, policies and processes”, ": "Knowledge of supply chain management principles, policies and processes",
-  "Skills in numeracy, literacy and computer literacy”, ": "Language proficiency",
-  "Skills in accounting, finance and auditing”, ": "Skills in project management, interpersonal relations and analytical thinking”, "
- }
+  "Knowledge of legislation, regulations, policies and prescripts relevant to the Department and the component”, ": ", ",
+  "documents": [],
+  "about_employer": ""
+ },
+ "rules": 3
 }

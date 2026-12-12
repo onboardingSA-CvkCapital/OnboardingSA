@@ -3,14 +3,40 @@
  "hash": "bd1ad38527b44693",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring an Assistant Director: General Records in Polokwane. The job is permanent and pays R487,197 a year.",
+  "read_first": "Applicants must have Matric plus an undergraduate qualification (NQF Level 6) in Information Science, Archives and Records Management or related as recognized by SAQA. They must have a valid driver’s license unless they have a disability. Minimum 3 years relevant experience at supervisory level is required.",
+  "duties": [
+   "Coordinate the implementation of general records management practices",
+   "Coordinate the implementation of records management-related legislation",
+   "Coordinate the implementation and maintenance of the departmental file plan",
+   "Coordinate records disposal and archival repository transfer"
+  ],
+  "requirements": [
+   "Matric plus an undergraduate qualification (NQF Level 6) in Information Science",
+   "Archives and Records Management or related as recognized by SAQA",
+   "Minimum 3 years relevant experience at supervisory level",
+   "Valid driver’s license (with exception of person with disability)",
+   "Sound and in-depth knowledge of relevant prescripts",
+   "Legislative framework governing the public service e.g: Public Service Regulation",
+   "Public Service Act",
+   "Public Finance Management Act",
+   "Employment equity act",
+   "Basic Conditions of Employment Act",
+   "Promotion of Access to Information Act",
+   "PAJA"
+  ],
+  "documents": [
+   "Z83 form",
+   "Detailed CV"
+  ],
+  "about_employer": ""
+ },
  "draft": null,
  "rules": 3
 }

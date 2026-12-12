@@ -3,46 +3,48 @@
  "hash": "559154cdaba3f0ca",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring an Assistant Director: Facilities & Office Management in Polokwane. The role involves managing office and facilities services for the department.",
-  "read_first": "Applicants must have a Matric and an undergraduate qualification (NQF Level 6) in Facilities Management or related field. Minimum 3 years of supervisory experience is required. A valid driver’s license is needed unless the applicant has a disability.",
+ "problems": [
+  "not supported by the advert: Core And Process"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring an Assistant Director: Facilities & Office Management in Polokwane. The role involves managing office and facilities services.",
+  "read_first": "Applicants must have Matric and an undergraduate qualification (NQF Level 6) in Facilities Management/Property Management/Built Environment/Public Management/Public Administration or related field. They must have at least 3 years of supervisory experience and a valid driver’s license.",
   "duties": [
-   "Coordinate office space and parking.",
-   "Coordinate building maintenance.",
-   "Coordinate office furniture and equipment.",
-   "Coordinate telephone and cellphone services.",
-   "Coordinate municipal service use.",
-   "Coordinate invoice payments.",
-   "Coordinate cleaning services."
+   "Coordinate the provision of office space",
+   "Coordinate the provision of residential space",
+   "Coordinate the provision of parking bay",
+   "Coordinate the maintenance of facilities/buildings",
+   "Coordinate the provision of office furniture",
+   "Coordinate the provision of labour saving devices and equipment’s",
+   "Coordinate the provision and maintenance of telephone/cellphone services",
+   "Coordinate the consumption of municipal services",
+   "Coordinate the payment of invoices",
+   "Coordinate the provision of cleaning services"
   ],
   "requirements": [
-   "Matric plus an undergraduate qualification (NQF Level 6) in Facilities Management/Property Management/Built Environment/Public Management/Public Administration or related as recognized by SAQA.",
-   "Minimum 3 years relevant experience at supervisory level.",
-   "Valid driver’s license (with exception of person with disability).",
-   "Core And Process.",
-   "Sound and in-depth knowledge of relevant prescripts.",
-   "Negotiation skills.",
-   "Presentation skills.",
-   "People management skills.",
-   "Time management.",
-   "Communication (both formal and informal).",
-   "Project management.",
-   "Financial Management."
+   "Matric",
+   "Undergraduate qualification (NQF Level 6) in Facilities Management/Property Management/Built Environment/Public Management/Public Administration or related as recognized by SAQA",
+   "Minimum (3) years relevant experience at supervisory level",
+   "Valid driver’s license (with exception of person with disability)",
+   "Core And Process",
+   "Sound and in-depth knowledge of relevant prescripts",
+   "Application of the legislative framework governing the public service eg Public Service Act",
+   "Labour Relation Act",
+   "PFMA",
+   "PPPFA, etc",
+   "Negotiation skills",
+   "Presentation skills"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is based in Polokwane and provides services related to co-operative governance, human settlements, and traditional affairs.",
-  "mistakes": [
-   "Mentioning legislative framework knowledge in requirements. Remove this from your application. Using incorrect formatting for qualifications. Write qualifications exactly as stated in the advert."
-  ]
+  "about_employer": ""
  },
- "draft": null,
  "rules": 3
 }

@@ -3,28 +3,25 @@
  "hash": "af14390ebadb1544",
  "model": "qwen3:8b",
  "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Cooperative Governance is hiring a Deputy Director: Recruitment and Selection in Pretoria. The role involves managing recruitment and selection processes and human resource strategies.",
-  "read_first": "Applicants must have a 3-Year National Diploma or Bachelor’s Degree in Human Resources Management/Public Administration/Public Management at NQF Level 6/7. They must have 3-5 years’ experience in HR recruitment and selection.",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Cooperative Governance is hiring a Deputy Director: Recruitment and Selection in Pretoria. This is a permanent position involving managing recruitment and selection processes.",
+  "read_first": "Applicants must have a 3-Year National Diploma or Bachelor’s Degree in Human Resources Management/Public Administration/Public Management at NQF Level 6/7. They must have 3-5 years’ experience in a Human Resource Recruitment and Selection environment. A Driver’s License is compulsory.",
   "duties": [
-   "Manage recruitment and selection processes.",
-   "Manage HR strategies, policies, systems and guidelines.",
-   "Manage service providers for advertising and checks.",
-   "Facilitate exit interviews and report on them."
+   "Manage recruitment and selection processes, including acting appointments.",
+   "Manage development and implementation of Human Resource Strategies, Policies, Systems and guidelines.",
+   "Manage service providers for advertising vacant posts, response handling, and criminal, credit and citizenship checks.",
+   "Manage and facilitate exit interview processes and reporting thereof."
   ],
   "requirements": [
    "A 3-Year National Diploma or Bachelor’s Degree Human Resources Management/Public Administration/Public Management at NQF Level 6/7 as recognised by SAQA. 3-5 years’ experience in Human Resource Recruitment and Selection environment.",
    "Proficient in Microsoft Office packages (MS Word, MS PowerPoint, MS Teams, MS Excel and Outlook etc.).",
-   "Driver’s License.",
-   "Planning and Organising.",
+   "Other requirement: Driver’s License.",
+   "Generic Competencies: Planning and Organising.",
    "Problem Solving & Decision Making.",
    "People Management & Empowerment.",
    "Team Leadership.",
@@ -38,10 +35,8 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Cooperative Governance is based in Pretoria and offers a permanent position.",
-  "mistakes": [
-   "Not quoting the reference number DD- RS/04. Quote the reference number in your email. Sending an application without the Z83 form. Use the new Z83 form and attach it."
-  ]
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

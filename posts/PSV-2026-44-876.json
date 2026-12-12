@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Including a driver's license in requirements. It is an added advantage, not a requirement.",
-  "not supported by the advert: Sending a CV without the reference number. Include DARDLEA/HO/2026/12/82 in your application.",
-  "not supported by the advert: Not attaching a detailed CV. The advert asks for a detailed CV to be included."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Secretary: Chief Financial Officer (CFO) in Head Office. The role involves providing secretarial and administrative support to the CFO.",
   "read_first": "Applicants must have a Grade 12 and a recognised Secretarial Diploma/Certificate NQF Level 5 or related qualification. Experience in secretarial/administrative support is required. A driver's license is an added advantage.",
   "duties": [
@@ -56,5 +51,7 @@
    "Sending a CV without the reference number. Include DARDLEA/HO/2026/12/82 in your application.",
    "Not attaching a detailed CV. The advert asks for a detailed CV to be included."
   ]
- }
+ },
+ "draft": null,
+ "rules": 3
 }

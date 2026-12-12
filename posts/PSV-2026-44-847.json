@@ -2,33 +2,28 @@
  "id": "PSV-2026-44-847",
  "hash": "4c15a6389cf64121",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-12",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Must be computer literate",
-  "not supported by the advert: Good communication and organisational skills",
-  "not supported by the advert: Valid driver's license",
-  "not supported by the advert: certified copies of all qualifications",
-  "not supported by the advert: Senior Certificate",
-  "not supported by the advert: identity document"
+  "not supported by the advert: Valid driver's license"
  ],
  "post": null,
  "draft": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Agricultural Advisor: Crop Production in Chief Albert Luthuli Municipality. The role involves advising farmers on crop production and irrigation to ensure optimal output.",
-  "read_first": "Applicants must have a Grade 12 and a 4-year BSc Degree in Agriculture or Post Graduate Diploma in Agriculture NQF Level 8, majoring in Crop/Plant Science. They must have at least 2 years of experience in extension and advisory services. Registration with SACNASP is required.",
+  "read_first": "Applicants must have a Grade 12 and a 4-year BSc Degree in Agriculture or Post Graduate Diploma in Agriculture NQF Level 8, majoring in Crop/Plant Science. They must have at least 2 years of experience in extension and advisory services. They must be registered with SACNASP.",
   "duties": [
-   "Advise farmers on crop production and irrigation.",
-   "Help farmers use soil and water efficiently.",
+   "Give advice to farmers on crop production and irrigation.",
+   "Advise on efficient use of soil and water.",
    "Supervise officials and coordinate departmental activities.",
    "Support farmers through CASP, Land Care, ILIMA/LETSEMA.",
-   "Promote best farming practices and new technologies.",
-   "Give practical advice to farmers.",
+   "Promote best farming practices and technologies.",
+   "Provide practical advice.",
    "Coordinate agricultural activities.",
    "Transfer farming skills to farms, feedlots and abattoirs.",
-   "Do newly assigned tasks under senior staff guidance.",
+   "Undertake new tasks under senior staff guidance.",
    "Stay updated on policies and technologies."
   ],
   "requirements": [
@@ -37,11 +32,9 @@
    "Registered with SACNASP.",
    "Knowledge of extension methodology.",
    "Knowledge of project planning and implementation process, communication skills and report writing.",
-   "Compulsory registration with SACNASP.",
-   "Must be computer literate.",
+   "Computer literate.",
    "Good communication and organisational skills.",
-   "Valid driver's license.",
-   "Registered with SACNASP."
+   "Valid driver's license."
   ],
   "documents": [
    "recent comprehensive CV",
@@ -52,9 +45,7 @@
    "identity document",
    "driver's license"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is based in Chief Albert Luthuli Municipality and is responsible for agricultural services in the Gert Sibande District.",
-  "mistakes": [
-   "Including 'Must be computer literate' as a requirement. Remove this line. Including 'Good communication and organisational skills' as a requirement. Remove this line. Including 'Valid driver's license' as a requirement. Remove this line. Including 'certified copies of all qualifications' in requirements. Remove this line. Including 'Senior Certificate' in requirements. Remove this line. Including 'identity document' in requirements. Remove this line."
-  ]
- }
+  "about_employer": ""
+ },
+ "rules": 3
 }
