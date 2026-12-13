@@ -280,6 +280,12 @@ def fix_ref_missing_multi(j):
     about = j.get("about_role") or ""
     if re.search(r"^Reference numbers? to quote:", about, re.M):
         return
+    if not (j.get("location") or "").strip() and re.search(r"^[^\n]*\bhiring \d+ ", about) and \
+            not re.search(r"relevant Cent(?:er|re)s", about):
+        line = "Centres: the official advert lists where each post is based."
+        new = re.sub(r"^(How to apply:.*)$", lambda m: m.group(1) + "\n" + line, about, count=1, flags=re.M)
+        j["about_role"] = new if new != about else re.sub(r"^([^\n]*)", lambda m: m.group(1) + "\n" + line, about, count=1)
+        return
     if not (j.get("location") or "").strip() and re.search(r"relevant Cent(?:er|re)s", about):
         line = "Centre and reference number: not stated in the circular text. Copy them from the official advert."
         new = re.sub(r"^(How to apply:.*)$", lambda m: m.group(1) + "\n" + line, about, count=1, flags=re.M)
@@ -465,7 +471,7 @@ def fix_title(j):
         m = re.search(r"Medical Specialist in ([A-Z][a-z]+(?:\s+(?:and\s+|&\s+)?[A-Z][a-z]+){0,3})", j.get("requirements") or "")
         if m:
             t = f"{t} ({m.group(1)})"
-    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps|Igr|Mpp|Idp|Coid|Coida|Rpl|Emis|Lurits|Sasams|Pmds|Persal|Ltsm|Nsnp)\b", lambda m: m.group(1).upper(), t)
+    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps|Igr|Mpp|Idp|Coid|Coida|Rpl|Emis|Lurits|Sasams|Pmds|Persal|Ltsm|Nsnp|Pn)\b", lambda m: m.group(1).upper(), t)
     def _acr(m):                                              # "South African Development Community (Sadc)"
         ab = m.group(1)
         words = [w for w in re.findall(r"[A-Za-z]+", t[:m.start()]) if w[0].isupper()]
@@ -1081,7 +1087,7 @@ def unglue(text):
     text = re.sub(r"(?<=\w) ,(?=[A-Za-z])", ", ", text)
     text = re.sub(r"\bGrade(\d)\b", r"Grade \1", text)
     text = re.sub(r"\b(Skills|Knowledge) and\.?\s*\n\s*(Competencies|Skills|Knowledge):", r"\1 and \2:", text)  # "Skills and.\nCompetencies:"
-    text = re.sub(r"(?:(?<=[a-z]{2})|(?<=/s))\.(?=(?:PhD|[A-Z][a-z]{3,})\b)", ".\n", text)   # "publication/s.PhD", "etc.The"                                 # "face value documents ,Perform"
+    text = re.sub(r"(?:(?<=[a-z]{2})|(?<=/s))\.(?=(?:PhD|[A-Z][a-z]{3,}|[A-Z]{2,}(?=[(/]))\b)", ".\n", text)   # "publication/s.PhD", "management.CA(SA)"                                 # "face value documents ,Perform"
     text = re.sub(r"(?<=\w) \.(?=[A-Z][a-z])", ".\n", text)                            # "or equivalent .Exposure in ..."
     text = re.sub(r"(?<=experience) (?=Driving test)", ".\n", text)
     text = re.sub(r"(?m)^(Skills|Knowledge|Competencies)\.$(?=\n\S)", r"\1:", text)
