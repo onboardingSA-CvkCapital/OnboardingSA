@@ -473,6 +473,16 @@ def fix_title(j):
             t = f"{t} ({m.group(1)})"
     t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps|Igr|Mpp|Idp|Coid|Coida|Rpl|Emis|Lurits|Sasams|Pmds|Persal|Ltsm|Nsnp|Pn|Pnd)\b", lambda m: m.group(1).upper(), t)
     t = re.sub(r"\s+\(?1 Post\)?$", "", t)                                    # "... Administration 1 Post"
+    t = re.sub(r"(?<=\w) /(?=\w)|(?<=\w)/ (?=\w)", "/", t)                          # "Driver /Messenger"
+    t = re.sub(r"\[\s*[Gg]rade ([^\]]+)\]", r"(Grade \1)", t)                      # "Civil Engineer [grade A-C]"
+    t = re.sub(r"\b(Anti|Co|Non|Pre|Post|Re|Sub|Inter|Multi|Socio|Cross) ?- ?(?=[A-Z][a-z])", r"\1-", t)   # "Anti -Corruption"
+    t = re.sub(r"(?<=\w) -(?=[A-Z][a-z])", " - ", t)                                # "IT/OT -Group Technology"
+    t = re.sub(r"(?<=[a-z]) (And|Of|The|In|For|To|With|On|At) (?=[A-Z])", lambda m: " " + m.group(1).lower() + " ", t)   # "Risk And Accounting"
+    m_re = re.match(r"Re-?\s*Advert(?:isement)?\s*:?\s*", t, flags=re.I)              # "Re - Advert: Risk and Accounting Officer"
+    if m_re:
+        t = t[m_re.end():]
+        if not re.search(r"re-?advert", j.get("about_role") or "", re.I):
+            j["about_role"] = re.sub(r"^([^\n]*)", r"\1\nThis is a re-advertisement.", j.get("about_role") or "", count=1)
     t = re.sub(r"\bGrade ([1-3A-C])\s*-\s*([1-3A-C])\b", r"Grade \1-\2", t)            # "Grade 1 -3", "Grade A - C"
     t = re.sub(r"\bMr(\d)\b", r"MR\1", t)                                        # "(Mr3 to Mr5)" legal salary levels
     if re.search(r"[:\s]Grade$", t):                                          # "Professional Nurse (PN-A2): Grade" (cut off)
@@ -852,6 +862,9 @@ def fix_category(j):
         j["category"] = new if new not in ("Internship", "Government", "Other", "") else (
             "Education" if re.search(r"learner|college|school", title, re.I) else "Government")
         return
+    if cat == "Admin" and re.match(r"(?:Deputy |Chief )?Director(?:[ -]General)?\b|Head of\b", title):
+        j["category"] = "Management"                      # "Director General: Limpopo Provincial Administration"
+        return
     if re.match(r"(?:HR|Human Resources?)\b", title) and cat != "HR":
         j["category"] = "HR"                              # "HR Registry Clerk: Security & Work Environment"
         return
@@ -1124,6 +1137,7 @@ def unglue(text):
     text = re.sub(r"(?m)^\[(?=[^\]\n]*$)", "", text)                                   # "[Reconcile patients’ statistics."
     text = re.sub(r"(?<=[ .])\[(?=[A-Z][^\]\n]*$)", "", text, flags=re.M)
     text = re.sub(r"\bDe[lL](?= and Compensation Fund)", "DEL", text)
+    text = re.sub(r"\bTradesmen AIDS\b", "Tradesmen", text)
     text = re.sub(r"(?<=level \d\.) (an?|the) ", lambda m: "\n" + m.group(1).title() + " ", text)   # "NQF level 4. an undergraduate"
     text = re.sub(r"(?<=added advantage) (?=[A-Z][a-z]+ )", ".\n", text)                # "... added advantage Computer literacy ..."
     text = re.sub(r"(MS Outlook, [Ww]ord)\s*\n\s*(Excel and PowerPoint)", r"\1, \2", text)
