@@ -1011,6 +1011,7 @@ def fix_place(j):
     new = re.sub(r"\bJOE Gqabi\b", "Joe Gqabi", new)
     new = re.sub(r"\bEms\b", "EMS", new)
     new = re.sub(r"\bWF\. ", "WF ", new)
+    new = re.sub(r"\.\s*;", ";", new)                                          # "Matlala Hospital.; Evuxakeni"
     new = re.sub(r"\s*\[(\d+)\]", r" (\1 posts)", new)                     # "Pietersburg Hospital [2]"
     if new.count("[") != new.count("]"):                                 # "Ba-Phalaborwa (M) Ems [; Tzaneen"
         new = re.sub(r"\s*[\[\]]\s*(?=;|$)", "", new).replace(" [;", ";")
@@ -1122,7 +1123,11 @@ def unglue(text):
     text = re.sub(r"(?m)^(Grade [1-3A-C]):?\s*\n(?=\d)", r"\1: ", text)                 # "Grade C:" / "33 years and above ..."
     text = re.sub(r"(?m)^\[(?=[^\]\n]*$)", "", text)                                   # "[Reconcile patients’ statistics."
     text = re.sub(r"(?<=[ .])\[(?=[A-Z][^\]\n]*$)", "", text, flags=re.M)
-    text = re.sub(r"\bDe[lL](?= and Compensation Fund)", "DEL", text)  # "Skills and.\nCompetencies:"
+    text = re.sub(r"\bDe[lL](?= and Compensation Fund)", "DEL", text)
+    text = re.sub(r"(?<=level \d\.) (an?|the) ", lambda m: "\n" + m.group(1).title() + " ", text)   # "NQF level 4. an undergraduate"
+    text = re.sub(r"(?<=added advantage) (?=[A-Z][a-z]+ )", ".\n", text)                # "... added advantage Computer literacy ..."
+    text = re.sub(r"(MS Outlook, [Ww]ord)\s*\n\s*(Excel and PowerPoint)", r"\1, \2", text)
+    text = re.sub(r"[ .]+(?=Shortlisted candidates)", ".\n", text)  # "Skills and.\nCompetencies:"
     text = re.sub(r"(?<=\.)\s+(knowledge and skills|skills and competencies|knowledge, skills and competencies)\s*:\s*",
                   lambda m: "\n" + m.group(1).title().replace(" And ", " and ") + ":\n", text, flags=re.I)
     text = re.sub(r"(?<=\d{4})\.(?=[A-Z][a-z]{3,})", ".\n", text)                     # "Act 15 of 1973.Good interpersonal"
@@ -1242,6 +1247,10 @@ def clean_job(j):
     HEAD = (r"(?:Personal Attributes|Knowledge and Skills|Skills and Competencies|Knowledge, Competencies and Skills|"
             r"Competencies|Skills|Knowledge|Core competencies|Inherent requirements(?: of the job)?|"
             r"Qualifications? and Experience)\s*[:.]?")
+    if j.get("requirements"):                               # "MS Outlook, word" / "Excel and PowerPoint" / "Literacy in virtual ..."
+        j["requirements"] = re.sub(r"(MS Outlook, [Ww]ord)\s*\n\s*(Excel and PowerPoint)\s*\n\s*(Literacy in virtual meeting platforms)?",
+                                   lambda m: m.group(1) + ", " + m.group(2) + (", " + m.group(3)[0].lower() + m.group(3)[1:] if m.group(3) else ""),
+                                   j["requirements"])
     for k in ("requirements", "responsibilities"):          # a heading left with nothing under it ("Personal Attributes")
         lines = (j.get(k) or "").rstrip().split("\n")
         while len(lines) > 1 and re.fullmatch(HEAD, lines[-1].strip(), flags=re.I):
