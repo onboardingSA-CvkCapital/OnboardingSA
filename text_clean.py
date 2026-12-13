@@ -471,7 +471,7 @@ def fix_title(j):
         m = re.search(r"Medical Specialist in ([A-Z][a-z]+(?:\s+(?:and\s+|&\s+)?[A-Z][a-z]+){0,3})", j.get("requirements") or "")
         if m:
             t = f"{t} ({m.group(1)})"
-    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps|Igr|Mpp|Idp|Coid|Coida|Rpl|Emis|Lurits|Sasams|Pmds|Persal|Ltsm|Nsnp|Pn)\b", lambda m: m.group(1).upper(), t)
+    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps|Igr|Mpp|Idp|Coid|Coida|Rpl|Emis|Lurits|Sasams|Pmds|Persal|Ltsm|Nsnp|Pn|Pnd)\b", lambda m: m.group(1).upper(), t)
     t = re.sub(r"\]\)", ")", t)                                              # "(PN - B3])(shifts)"
     t = re.sub(r"\)\(", ") (", t)
     t = re.sub(r"\((shifts?)\)", lambda m: "(" + m.group(1).title() + ")", t)
@@ -1102,6 +1102,9 @@ def unglue(text):
     text = re.sub(r"(?<=\.)\s+(knowledge and skills|skills and competencies|knowledge, skills and competencies)\s*:\s*",
                   lambda m: "\n" + m.group(1).title().replace(" And ", " and ") + ":\n", text, flags=re.I)
     text = re.sub(r"(?<=\d{4})\.(?=[A-Z][a-z]{3,})", ".\n", text)                     # "Act 15 of 1973.Good interpersonal"
+    text = re.sub(r"\betc\. (?=[A-Z][a-z])", "etc.\n", text)                            # "Grievance procedure etc. Good communication"
+    text = re.sub(r"(experience)\n((?:Knowledge and Skills|Knowledge|Skills):?)\n(as an? [^\n]+)",
+                  lambda m: m.group(1) + " " + m.group(3)[:1].lower() + m.group(3)[1:] + "\n" + m.group(2), text, flags=re.I)                                                    # heading put between "experience" and "As an Artisan"
     text = re.sub(r"(?<=[a-z]{2}\.) (sound|good|ability|knowledge|basic|able|computer|excellent|strong) ",
                   lambda m: "\n" + m.group(1).title() + " ", text)                    # "independently. sound understanding"
     text = re.sub(r"(?<=[a-z]):\.$", ".", text, flags=re.M)                              # "at facility level:."
