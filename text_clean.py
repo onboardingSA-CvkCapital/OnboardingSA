@@ -837,6 +837,7 @@ def join_words(t):
 def join_fragments(t):
     t = re.sub(r"Knowledge and\.\s*\n\s*Requirements\s*\n", "Knowledge and requirements:\n", t)
     t = re.sub(r"\b(Bibl|Hons|Dipl|Adv)\.\s*\n\s*(?=[A-Z])", r"\1. ", t)         # "or Bibl." / "Degree/B Tech"
+    t = re.sub(r"\b(?:STD|Std|Standard)\.?\s*\n\s*(?=\d)", "Std ", t)             # "STD." / "8 or ABET level 4"
     """Rejoin list items that a comma split broke apart ("Knowledge of public" / "Scholar" / "Rural transport")
     and abbreviations split at their full stop ("Financial Management/B." / "Com in Accounting")."""
     out, joined = [], False
@@ -897,6 +898,9 @@ def fix_place(j):
     new = re.sub(r"\s*[,\-]\s*;\s*|\s*;\s*(?=[,)])", ", ", loc).replace(", )", ")")
     new = re.sub(r"[\s.,;]+$", "", new).strip()
     new = re.sub(r"\s*\(\s*\)", "", new)                                 # "Joe Gqabi (); OR Tambo ()"
+    if re.search(r"\(\s*;", new):                                          # "South Central (; Towoomba ...; Vhembe West)"
+        new = re.sub(r"\s*\(\s*;", ";", new)
+        new = re.sub(r"\)\s*$", "", new) if new.count(")") > new.count("(") else new
     new = re.sub(r"\s+-\s+\(", " (", new)                                 # "EL Museum - (KU-Gompo City)"
     new = re.sub(r"-\s*(?=,|;|$)", "", new)                                  # "Pinetown District-"
     new = "; ".join(re.sub(r"\s*\)$", "", x.strip()) if x.count(")") > x.count("(") else x.strip()
