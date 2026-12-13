@@ -497,6 +497,7 @@ def fix_title(j):
     t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps|Igr|Mpp|Idp|Coid|Coida|Rpl|Emis|Lurits|Sasams|Pmds|Persal|Ltsm|Nsnp|Pn|Pnd|Oda|Aprm)\b", lambda m: m.group(1).upper(), t)
     t = re.sub(r"\s+\(?1 Post\)?$", "", t)                                    # "... Administration 1 Post"
     t = re.sub(r"(?<=\w) /(?=\w)|(?<=\w)/ (?=\w)", "/", t)                          # "Driver /Messenger"
+    t = re.sub(r"^((?:Deputy |Chief |Assistant )?Director) (?!General\b|of\b|-)(?=[A-Z])", r"\1: ", t)   # "Deputy Director Risk Based ..."
     t = re.sub(r"\[\s*[Gg]rade ([^\]]+)\]", r"(Grade \1)", t)                      # "Civil Engineer [grade A-C]"
     t = re.sub(r"\b(Anti|Co|Non|Pre|Post|Re|Sub|Inter|Multi|Socio|Cross) ?- ?(?=[A-Z][a-z])", r"\1-", t)   # "Anti -Corruption"
     t = re.sub(r"(?<=\w) -(?=[A-Z][a-z])", " - ", t)                                # "IT/OT -Group Technology"
@@ -1119,6 +1120,7 @@ def split_duties(text):
         if ";" in line or re.search(r"(?:^|\s)\d{1,2}\.\s", line):
             out.append(line)
             continue
+        line = re.sub(rf"(?<=[a-z]{{2}}\.) ({DUTY_VERB}) (?=[a-z])", lambda m: " " + m.group(1)[:1].upper() + m.group(1)[1:] + " ", line)
         sent = re.split(rf"(?<=[a-z]{{2}}\.|[A-Z]{{2}}\.)\s+(?=(?:{CAP_VERB}|Supervision)\s+[a-z(A-Z])", line)  # "... in the CF. Monitor the ..."
         if len(sent) >= 2 and all(len(p) >= 20 for p in sent) and not re.search(r"\b(?:e\.g|i\.e|etc)\.$", sent[0]):
             out += [split_duties(p) for p in sent]
@@ -1165,6 +1167,7 @@ def unglue(text):
     text = re.sub(r"\bGrade(\d)\b", r"Grade \1", text)
     text = re.sub(r"\b(Skills|Knowledge|Qualifications?) [Aa]nd\.?\s*\n\s*(Competencies|Skills|Knowledge|Experience):?", r"\1 and \2:", text)
     text = re.sub(r"\bLegislative[.,]?\s*\n?\s*Requirements\s*:?\s*", "Legislative requirements: ", text)
+    text = re.sub(r"\bCore\s*(?:&|and)\s*Process(?:es)?\.?\s*\n?\s*Competencies\s*:?", "Core and Process Competencies:", text)
     text = re.sub(r"(?<=\))\.(?=\d)", ".\n", text)                                       # "(AEA).3 Years’ experience"
     text = re.sub(r"(?<=level \d)\.(?=[A-Z])", ".\n", text, flags=re.I)                 # "NQF level 4.NQF level 6"
     text = re.sub(r"(?m)^(Grade [1-3A-C]):?\s*\n(?=\d)", r"\1: ", text)                 # "Grade C:" / "33 years and above ..."
@@ -1172,6 +1175,8 @@ def unglue(text):
     text = re.sub(r"(?<=[ .])\[(?=[A-Z][^\]\n]*$)", "", text, flags=re.M)
     text = re.sub(r"\bDe[lL](?= and Compensation Fund)", "DEL", text)
     text = re.sub(r"\bTradesmen AIDS\b", "Tradesmen", text)
+    text = re.sub(r"\bSupply Cain\b", "Supply Chain", text)
+    text = re.sub(r"\b(Labour|Time|Cost) - [Ss]aving\b", r"\1-Saving", text)
     text = re.sub(r"(?<=level \d\.) (an?|the) ", lambda m: "\n" + m.group(1).title() + " ", text)   # "NQF level 4. an undergraduate"
     text = re.sub(r"(?<=added advantage) (?=[A-Z][a-z]+ )", ".\n", text)                # "... added advantage Computer literacy ..."
     text = re.sub(r"(MS Outlook, [Ww]ord)\s*\n\s*(Excel and PowerPoint)", r"\1, \2", text)
