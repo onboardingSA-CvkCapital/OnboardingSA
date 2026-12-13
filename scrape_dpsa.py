@@ -261,6 +261,8 @@ def _sentences(text):
     prot = re.sub(r"\b(" + ABBREV[3:-1] + r")\.", lambda m: m.group(1) + "\u2024", text, flags=re.I)
     prot = re.sub(r"\betc\u2024\s+(?=[A-Z][A-Za-z ,&/'’\-]{2,60}:\s)", "etc. ", prot)
     prot = re.sub(r"\s*/\s+", "/", prot)
+    prot = re.sub(r"\.\s*(?=NET\b)", "\u2024", prot)          # ".NET", "ASP.NET" are names, not sentence ends
+    prot = re.sub(r"\b(ASP|VB|Node)\.(?=\s)", lambda m: m.group(1) + "\u2024", prot)
     parts = re.split(r"(?<=[.!?])\s+(?=[A-Z(•\-\d])", prot)
     return [x.replace("\u2024", ".").strip(" •-") for x in parts if x.strip(" •-.")]
 

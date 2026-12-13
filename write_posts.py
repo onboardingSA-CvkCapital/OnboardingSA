@@ -17,7 +17,7 @@ import argparse, hashlib, json, os, re, sys, time, urllib.request
 
 MODEL = os.environ.get("POST_MODEL", "qwen3:8b")
 OLLAMA = os.environ.get("OLLAMA_URL", "http://localhost:11434")
-RULES_VERSION = 3   # raise when the checks change, so earlier failures are checked again under the new rules
+RULES_VERSION = 4   # raise when the checks change, so earlier failures are checked again under the new rules
 POSTS = "posts"
 OUT = os.environ.get("POSTS_OUT", POSTS)     # each runner writes only its own new files here
 RETRIES = 2
@@ -126,6 +126,11 @@ def check(post, src):
     for e in set(re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", text)):
         if e.lower() not in src.lower():
             probs.append(f"the email {e} is not in the advert")
+    sents = re.split(r"(?<=[.\n])\s", src)
+    for m in re.finditer(r"\bregist\w*\s+(?:with|at|by)\s+(?:the\s+)?([^.,;\"]+)", text, re.I):
+        toks = [t for t in re.findall(r"[A-Za-z]+", m.group(1)) if t[0].isupper()]
+        if toks and not any(re.search(r"regist", x, re.I) and any(t.lower() in x.lower() for t in toks) for x in sents):
+            probs.append(f'"{m.group(0).strip()}": the advert does not ask for this registration')
     low = text.lower()
     for w in BANNED:
         if w in low and w not in src.lower():

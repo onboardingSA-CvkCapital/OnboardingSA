@@ -278,6 +278,8 @@ GUIDE_RULES = [
 
 def guides(j, src):
     hay = f"{j.get('employer', '')} | {j.get('job_title', '')}"
+    if (j.get("employment_type") or "").lower() in ("internship", "learnership"):
+        hay += f" | {j['employment_type'].lower()}"          # "Budget Office" is an internship too
     picks = []
     for pat, slug, title in GUIDE_RULES:
         target = j.get("employer", "") if pat.startswith("^") else hay
@@ -304,9 +306,11 @@ def similar(j, all_jobs, safe_id, group_for):
     if len(same) < 3:
         same += [x for x in all_jobs if x.get("id") != me and x not in same and x.get("status", "live") == "live" and g
                  and group_for(x.get("employer")) == g and x.get("province") == j.get("province")]
-    if len(same) < 3:
+    gov = lambda x: str(x.get("id", "")).upper().startswith(("PSV-", "KZNH-", "SAPS-"))
+    if len(same) < 3:                                   # a public-service director is not helped by a store manager post
         same += [x for x in all_jobs if x.get("id") != me and x not in same and x.get("status", "live") == "live" and
-                 x.get("province") == j.get("province") and x.get("category") and x.get("category") == j.get("category")]
+                 x.get("province") == j.get("province") and x.get("category") and x.get("category") == j.get("category")
+                 and gov(x) == gov(j)]
     same.sort(key=lambda x: x.get("closing_date") or "9999")
     rows = []
     for x in same[:5]:

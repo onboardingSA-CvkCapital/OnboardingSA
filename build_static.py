@@ -414,6 +414,12 @@ def _unsupported(s, j, where_only=False):
         return None
     full = " " + _norm(" ".join(str(j.get(k) or "") for k in ("job_title", "employer", "location", "province",
                                                                 "about_role", "requirements", "responsibilities"))) + " "
+    m = re.search(r"\bregist\w*\s+(?:with|at|by)\s+(?:the\s+)?([^.,;]+)", s, re.I)
+    if m:                                               # "must be registered with SAQA": the advert must say registration
+        toks = [t for t in re.findall(r"[A-Za-z]+", m.group(1)) if t[0].isupper()]
+        sents = re.split(r"(?<=[.\n])\s", " ".join(str(j.get(k) or "") for k in ("requirements", "about_role", "responsibilities")))
+        if toks and not any(re.search(r"regist", x, re.I) and any(t.lower() in x.lower() for t in toks) for x in sents):
+            return m.group(0)
     for m in _BODY.finditer(s):                         # councils, boards, institutes: by full name or initials
         name = m.group(0)
         initials = "".join(w[0] for w in name.split() if w[0].isupper()).lower()

@@ -293,6 +293,19 @@ def fix_salary(j):
     if nums and max(nums) > 3_500_000:           # no public-service post pays this; it is a misread figure
         j["salary"] = "See the official advert"
         j["about_role"] = re.sub(r",\s*paying\s+R[\d, ]+(?:\s*a\s*year)?(?=\.)", "", j.get("about_role", ""))
+        return
+    about = j.get("about_role", "") or ""
+    m = re.fullmatch(r"(R[\d,]+)\s+to\s+(R[\d,]+)(.*)", sal.strip())
+    if m and len(nums) == 2 and nums[1] < nums[0]:           # "R1,317,108 to R1,504": the top figure was cut off
+        new = m.group(1) + m.group(3)
+        j["about_role"] = about.replace(sal.strip(), new, 1)
+        j["salary"] = sal = new
+        about = j["about_role"]
+        nums = nums[:1]
+    if nums and min(nums) >= 60_000 and re.fullmatch(r"R[\d,]+(?:\s+to\s+R[\d,]+)?", sal.strip()):
+        new = sal.strip() + " a year"                          # a public-service package is yearly
+        j["salary"] = new
+        j["about_role"] = re.sub(re.escape(sal.strip()) + r"(?!\s*a\s*(?:year|month))", new, about, count=1)
 
 
 def fix_closing(j):
@@ -316,6 +329,9 @@ def fix_summary(j):
     about = j.get("about_role") or ""
     first = about.split("\n", 1)[0]
     new = re.sub(r"\s+\(\s*(?=in |, based|\.|$)", " ", first)
+    new = re.sub(r"\bCd:\s*", "Chief Directorate: ", new)          # DWS units: "Corporate Support Services Cd: ..."
+    new = re.sub(r"\bDir:\s*", "Directorate: ", new)
+    new = re.sub(r"(?<=[a-z] )And(?= [A-Z])", "and", new)
     t = j.get("job_title") or ""
     m = re.search(r"\b(?:hiring|offering) .*?(?<!based) in ([^.]+?)(?=, based in|\. )", new)
     if m and t and m.group(1).strip().lower() in t.lower():
@@ -346,6 +362,15 @@ def fix_title(j):
         if m:
             t = f"{t} ({m.group(1)})"
     t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps)\b", lambda m: m.group(1).upper(), t)
+    def _acr(m):                                              # "South African Development Community (Sadc)"
+        ab = m.group(1)
+        words = [w for w in re.findall(r"[A-Za-z]+", t[:m.start()]) if w[0].isupper()]
+        return f"({ab.upper()})" if "".join(w[0] for w in words[-len(ab):]).lower() == ab.lower() else m.group(0)
+    t = re.sub(r"\(([A-Z][a-z]{1,5})\)", _acr, t)
+    t = re.sub(r"\bB-?Bbee\b", "B-BBEE", t)
+    body = " ".join(str(j.get(k) or "") for k in ("about_role", "responsibilities", "requirements"))
+    t = re.sub(r"\b([A-Z][a-z]{2,5})\b",                    # "Assistant Director: Mcep" when the advert says "(MCEP)"
+               lambda m: m.group(1).upper() if re.search(rf"\({m.group(1).upper()}\)", body) else m.group(1), t)
     if t != o:
         j["job_title"] = t.strip()
         j["about_role"] = (j.get("about_role") or "").replace(o, j["job_title"], 1)
@@ -432,6 +457,58 @@ def fix_ref_from_mailbox(j):
     j["about_role"] = new if new != about else about.rstrip() + "\n" + line
 
 
+def fix_stipend_leak(j):
+    """'... in Economic Services STIPEND R140 139 per annum CENTRE Pretoria.': the next table cells ran into the summary."""
+    about = j.get("about_role") or ""
+    m = re.search(r"\s+STIPEND\s+R\s?(\d{1,3}(?:[ ,]\d{3})+)\s+per annum\s+CENTRE\s+([A-Z][A-Za-z' -]+?)\.", about)
+    if not m:
+        return
+    amt = "R" + f"{int(re.sub(r'[ ,]', '', m.group(1))):,}"
+    place = m.group(2).strip()
+    j["about_role"] = about.replace(m.group(0), f", based in {place}. The stipend is {amt} a year.", 1)
+    if not (j.get("salary") or "").startswith("R"):
+        j["salary"] = f"{amt} a year"
+    if not j.get("location"):
+        j["location"] = place
+    if j.get("province") in ("", "National"):
+        j["province"] = province_of(place) or j.get("province", "")
+
+
+def fix_intern_table(j):
+    """Treasury's internship table gives a division and a unit: 'Budget Office' / 'Public Sector Remuneration Analysis'.
+    The title becomes 'Budget Office Intern: Public Sector Remuneration Analysis & Forecasting', and the
+    'Undergraduate Law Undergraduate Finance' cell becomes a readable list."""
+    if (j.get("employment_type") or "") != "Internship":
+        return
+    about = j.get("about_role") or ""
+    m = re.search(r"is offering (an internship|\d+ internships) in (.+?) in (.+?)(?=, based in|\. The stipend)", about)
+    if not m:
+        return
+    div, unit = re.sub(r"\s+Intern$", "", m.group(2).strip()), m.group(3).strip()
+    title = j.get("job_title") or ""
+    if not (title.startswith(div) and (":" not in title)):
+        return
+    new_title = f"{div} Intern: {unit}"
+    j["job_title"] = new_title
+    j["about_role"] = about.replace(m.group(0), f"is offering {m.group(1)} in {unit} ({div})", 1)
+    req = (j.get("requirements") or "").strip().rstrip(".")
+    LEVEL = r"(?:Undergraduate/Postgraduate|Undergraduate|Postgraduate|Diploma|Degree|Honours|Masters)"
+    parts = re.findall(rf"({LEVEL})\s+(.+?)(?=\s+{LEVEL}\s|$)", req)
+    if parts and "\n" not in req:
+        groups = {}
+        llb = any(re.search(r"\s+LLB$", f) for _, f in parts)
+        parts = [(l, re.sub(r"\s+LLB$", "", f)) for l, f in parts]
+        for lvl, field in parts:
+            groups.setdefault(lvl, []).append(field.strip())
+        def words(xs):
+            return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " or " + xs[-1]
+        name = {"Undergraduate/Postgraduate": "An undergraduate or postgraduate qualification",
+                "Undergraduate": "An undergraduate qualification", "Postgraduate": "A postgraduate qualification",
+                "Diploma": "A diploma", "Degree": "A degree", "Honours": "An Honours degree", "Masters": "A Master's degree"}
+        lines = [f"{name[l]} in {words(f)}." for l, f in groups.items()] + (["An LLB degree."] if llb else [])
+        j["requirements"] = ("One of these qualifications:\n" if len(lines) > 1 else "") + "\n".join(lines)
+
+
 def fix_province(j):
     """A missing province hides the job from province filters: fill it from the town."""
     loc = j.get("location") or ""
@@ -454,6 +531,9 @@ def fix_province(j):
             j["about_role"] = (j.get("about_role") or "").replace(loc, new, 1)
             j["location"], j["province"] = new, ""
             return
+    if j.get("province") == "National" and province_of(loc):   # "King William's Town, National"
+        j["province"] = province_of(loc)
+        return
     if j.get("province"):
         return
     low = loc.lower()
@@ -660,7 +740,7 @@ def fix_place(j):
     m = re.search(r";\s*I?REQUI\w*\b\s*:?\s*(.*)$", loc)           # "Groote Schuur Hospital; REQUIREMETNS Minimum ..."
     if m and len(loc[:m.start()].strip()) > 2:
         if not (j.get("requirements") or "").strip():
-            part = m.group(1).rstrip("…. ").strip()
+            part = re.sub(r"\s*/\s*;\s*", " / ", m.group(1)).rstrip("…. /").strip()
             j["requirements"] = part + ("\nThe full requirements are in the official advert." if loc.endswith("…") else "")
         loc2 = loc[:m.start()].strip(" ;,")
         j["about_role"] = (j.get("about_role") or "").replace(loc, loc2, 1)
@@ -687,18 +767,82 @@ DUTY_VERB = (r"provide|carry out|analyse|analyze|prepare|review|evaluate|researc
              r"verify|check|receive|record|file|arrange|plan|organise|organize|advise|investigate|report|submit|handle")
 
 
-def split_duties(text):
-    """A whole duties list written as one comma-separated paragraph ('provide support ..., carry out research ...,
-    prepare and compile legal opinions, ...'): one duty per line."""
+REQ_HEAD = (r"Knowledge|Training|Ability|Experience|Understanding|Familiarity|Proficiency|Strong|Good|Excellent|"
+            r"Advanced|Basic|Sound|Analytical|Planning|Conceptualising|Innovative|Consistent|Committed|Customer|Detailed|"
+            r"Intensive|Extensive|Systems|Technical|Hardworking|Reliable|Self-motivated|Must|Should|A valid|Valid|"
+            r"Computer|Communication|Report|Problem|Project|Time|Interpersonal|\d+(?:\s*-\s*\d+)?\s+years")
+
+
+def split_requirements(text):
+    """'A Bachelor's degree in X, Training in MS Office, 5 years of experience ..., Knowledge of ...' on one line:
+    one requirement per line."""
     out = []
     for line in (text or "").split("\n"):
-        pieces = re.split(rf"[,.]\s+(?=(?:{DUTY_VERB})\s+(?!and\b|or\b)[a-z(])", line, flags=re.I)
-        if len(line) > 400 and len(pieces) >= 5 and ";" not in line and not re.search(r"(?:^|\s)\d{1,2}\.\s", line) \
-                and all(len(p) >= 20 for p in pieces):
-            out += [p[:1].upper() + p[1:].rstrip(" ,.") + "." for p in pieces if p.strip()]
+        pieces = re.split(rf",\s+(?=(?:{REQ_HEAD})\b)", line)
+        if len(line) > 300 and len(pieces) >= 4 and all(len(p) >= 12 for p in pieces):
+            out += [p.rstrip(" ,.") + "." for p in pieces]
         else:
             out.append(line)
     return "\n".join(out)
+
+
+CAP_VERB = (DUTY_VERB.title() + r"|Drive|Champion|Conceptualise|Lead|Promote|Establish|Design|Create|Deliver|Execute|"
+            r"Define|Direct|Participate|Undertake|Investigate|Collaborate|Deploy")
+
+
+def split_duties(text):
+    """A whole duties list written as one comma-separated paragraph ('provide support ..., carry out research ...,
+    prepare and compile legal opinions, ...' or '..., Develop and review frameworks, Manage staff'): one duty per line."""
+    out = []
+    for line in (text or "").split("\n"):
+        if ";" in line or re.search(r"(?:^|\s)\d{1,2}\.\s", line):
+            out.append(line)
+            continue
+        caps = re.split(rf",\s+(?=(?:{CAP_VERB})\s+(?!and\b|or\b)[A-Za-z(])", line)
+        if not (len(caps) >= 3 and all(len(p) >= 15 for p in caps)):
+            caps = [line]
+        for piece in caps:
+            parts = re.split(rf"[,.]\s+(?=(?:{DUTY_VERB})\s+(?!and\b|or\b)[a-z(])", piece, flags=re.I)
+            if not (len(piece) > 400 and len(parts) >= 5 and all(len(p) >= 20 for p in parts)):
+                parts = [piece]
+            if len(caps) == 1 and len(parts) == 1:
+                out.append(line)
+            else:
+                out += [p[:1].upper() + p[1:].rstrip(" ,.") + "." for p in parts if p.strip()]
+    return "\n".join(out)
+
+
+def join_slash(text):
+    """'... Business Management /' / 'Investment / Finance / Economics /': a list cut at its slashes."""
+    text = re.sub(r"/\s*;\s*", "/ ", text or "")
+    return re.sub(r"\s*/\s*\n\s*(?=\S)", " / ", text)
+
+
+def drop_repeats(text):
+    """The same duty listed twice ('Design, implement and oversee ...' under two headings): keep it once.
+    A heading in front of the repeat ('Customer Care & Experience Management: Design ...') stays as a heading."""
+    norm = lambda x: re.sub(r"[^a-z0-9 ]", "", x.lower())
+    out, seen = [], []
+    for line in (text or "").split("\n"):
+        m = re.match(r"([A-Z][^:]{3,80}):\s+(.+)$", line)
+        body = m.group(2) if m else line
+        w = set(norm(body).split())
+        nums = tuple(re.findall(r"\d+", body))
+        dup = len(w) >= 6 and any(n == nums and len(w & x) / len(w | x) >= 0.85 for x, n in seen)
+        if dup:
+            if m:
+                out.append(m.group(1))
+            continue
+        if len(w) >= 6:
+            seen.append((w, nums))
+        out.append(line)
+    return "\n".join(out)
+
+
+def join_tech(text):
+    """'...Microsoft development framework.' / 'NET, ASP.' / 'Java, ...': the scraper split '.NET' and 'ASP.'"""
+    text = re.sub(r"\.\n(NET\b)", r" .\1", text or "")
+    return re.sub(r"\b(ASP|VB)\.\n(?=[A-Z])", r"\1.NET, ", text)
 
 
 def split_sentences(text):
@@ -739,9 +883,11 @@ def clean_job(j):
                 new = fix_apply(new, scanned)
             else:
                 new = re.sub(r"^\s*\(key result areas?/outputs?\)\s*:\s*", "", new, flags=re.I | re.M)
-                new = split_sentences(join_fragments(new))
+                new = drop_repeats(split_sentences(join_fragments(join_tech(join_slash(new)))))
                 if k == "responsibilities":
                     new = split_duties(new)
+                if k == "requirements":
+                    new = split_requirements(new)
                 if k == "requirements" and str(j.get("id", "")).startswith("PSV-"):
                     new = join_words(new)
             new = tidy(new)
@@ -756,6 +902,8 @@ def clean_job(j):
     fix_truncated_centres(j)
     fix_ref_from_mailbox(j)
     fix_location_label(j)
+    fix_stipend_leak(j)
+    fix_intern_table(j)
     fix_province(j)
     fix_internship(j)
     fix_contract(j)
