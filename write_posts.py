@@ -93,7 +93,7 @@ def tidy(post):
             for x in v:
                 x = str(x).strip()
                 # one long line holding several sentences becomes one line per sentence
-                parts = re.split(r"(?<=[.;])\s+(?=[A-Z])", x) if k in ("duties", "requirements") and len(x) > 160 else [x]
+                parts = re.split(r"(?<=[.;])\s+(?=[A-Z])|;\s+", x) if k in ("duties", "requirements") and len(x) > 160 else [x]
                 items += [s.strip() for s in parts if s.strip()]
             post[k] = items[:n]
     return post

@@ -264,6 +264,12 @@ def our_post(j):
         # Only when the advert itself lists requirements and duties: with nothing to go on, the model invents them.
         if len((j.get("requirements") or "").split()) < 15 or len(post.get("duties") or []) < 2:
             return None
+        # A compulsory registration always belongs in "Read this first", copied from the post's own requirement line.
+        adv = (j.get("requirements") or "") + " " + (j.get("about_role") or "")
+        if re.search(r"compulsory registration|registration with (the )?[A-Z]", adv) and "regist" not in post["read_first"].lower():
+            reg = next((r for r in post.get("requirements", []) if "regist" in r.lower()), "")
+            if reg:
+                post["read_first"] = post["read_first"].rstrip() + " " + reg.rstrip(".") + "."
         return post
     return None
 
