@@ -280,11 +280,24 @@ def fix_ref_missing_multi(j):
     about = j.get("about_role") or ""
     if re.search(r"^Reference numbers? to quote:", about, re.M) or ";" not in (j.get("location") or ""):
         return
-    if not re.search(r"Hand[ -]deliver|post(?:ed)? to|e-?mail", about, re.I):
+    if not re.search(r"Hand[ -]deliver|post(?:ed)? to|e-?mail|forwarded|Private Bag", about, re.I):
         return
     line = "Reference numbers to quote: each centre has its own number. Copy it from the official advert."
     new = re.sub(r"^(How to apply:.*)$", lambda m: m.group(1) + "\n" + line, about, count=1, flags=re.M)
     j["about_role"] = new if new != about else about.rstrip() + "\n" + line
+
+
+def fix_duties_in_requirements(j):
+    """'... prescripts. DUTIES Coordinate and implement employee performance management ...' in the requirements:
+    the duties go to the duties list."""
+    req = j.get("requirements") or ""
+    m = re.search(r"(?:^|\n|\.\s)\s*(?:DUTIES|KEY RESPONSIBILITIES|RESPONSIBILITIES)\s*[:,]?\s*(?:Key result areas?/outputs?\s*:\s*)?(?=[A-Z])", req)
+    if not m:
+        return
+    duties = req[m.end():].strip()
+    j["requirements"] = req[:m.start() + (1 if req[m.start()] == "." else 0)].strip()
+    if not (j.get("responsibilities") or "").strip():
+        j["responsibilities"] = duties
 
 
 def fix_ref_repeat(j):
@@ -458,7 +471,9 @@ def fix_title(j):
     t = re.sub(r"\s+:\s", ": ", t)
     t = re.sub(r":\s([a-z]{2,4})$", lambda m: ": " + m.group(1).upper(), t)   # a short lowercase unit is an acronym (MID)
     for bad, good in (("Surveyour", "Surveyor"), ("Investement", "Investment"), ("Accomodation", "Accommodation"),
-                      ("Technican", "Technician"), ("Clek", "Clerk"), ("Intergovermental", "Intergovernmental")):
+                      ("Technican", "Technician"), ("Clek", "Clerk"), ("Intergovermental", "Intergovernmental"),
+                      ("Remuniration", "Remuneration"), ("Offcer", "Officer"), ("Patroler", "Patroller"),
+                      ("Administrative Office(?=:)", "Administrative Officer")):
         t = re.sub(rf"\b{bad}\b", good, t)                   # misspelt titles ("Quantity Surveyour")
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)   # "IGR, MPP, Rr"
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)
@@ -858,6 +873,7 @@ def join_fragments(t):
     t = re.sub(r"\b(?:STD|Std|Standard)\.?\s*\n\s*(?=\d)", "Std ", t)             # "STD." / "8 or ABET level 4"
     t = re.sub(r"(\bAct)\s*\n\s*((?:No\.?\s*)?\d+\s+of\s+\d{4})\s*$", r"\1 \2", t, flags=re.M)   # "Skills Development Act" / "No 97 of 1998"
     t = re.sub(r"(?<=\.)\s+((?:Generic|Core|Technical|Process) Competencies)\s*:?\s+", r"\n\1:\n", t)       # heading run into a line
+    t = re.sub(r"(?<=[a-z])\s+(Skills and Competencies|Knowledge and [Ss]kills)\s*:?\s+(?=[A-Z])", r"\n\1:\n", t)
     """Rejoin list items that a comma split broke apart ("Knowledge of public" / "Scholar" / "Rural transport")
     and abbreviations split at their full stop ("Financial Management/B." / "Com in Accounting")."""
     out, joined = [], False
@@ -1080,6 +1096,7 @@ def clean_job(j):
     fix_reference(j)
     fix_ref_without_number(j)
     fix_ref_repeat(j)
+    fix_duties_in_requirements(j)
     for k in TEXT:
         v = j.get(k)
         if isinstance(v, str) and v:
