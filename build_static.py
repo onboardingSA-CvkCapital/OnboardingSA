@@ -613,6 +613,10 @@ def render(j):
     reqs=[] if post else to_list(j.get("requirements"))
     if reqs:
         sections+='<div class="section"><h2>Requirements</h2><ul>'+li_items(reqs)+'</ul></div>'
+    elif not post and not re.search(r"(?i)qualification|experience|degree|diploma|matric|grade 12",
+                                    (j.get("about_role") or "")+(j.get("responsibilities") or "")):
+        sections+=('<div class="section"><h2>Requirements</h2><p>The advert text we could read does not list the '
+                   'requirements. Read them in the official advert before you apply.</p></div>')
 
     foot_meta=""
     if j.get("reference_no") and not str(j.get("reference_no")).startswith(("OMNIA-", "HEINEKEN-", "TFG-")): foot_meta+=f'<span>Ref: {esc(re.sub(r"^(TRANSNET|AECI|CAPITEC|SAB|PNP|FRB|SB|VP|OUT|RW)-", "", j.get("reference_no")))}</span>'

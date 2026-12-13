@@ -472,6 +472,18 @@ def fix_title(j):
         if m:
             t = f"{t} ({m.group(1)})"
     t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps|Igr|Mpp|Idp|Coid|Coida|Rpl|Emis|Lurits|Sasams|Pmds|Persal|Ltsm|Nsnp|Pn)\b", lambda m: m.group(1).upper(), t)
+    t = re.sub(r"\]\)", ")", t)                                              # "(PN - B3])(shifts)"
+    t = re.sub(r"\)\(", ") (", t)
+    t = re.sub(r"\((shifts?)\)", lambda m: "(" + m.group(1).title() + ")", t)
+    t = re.sub(r"\bPN\s*-\s*([AB]\d+)\b", r"PN-\1", t)
+    out, depth = [], 0                                                       # "Grade 1-2 )(shift": brackets that do not pair
+    for ch in t:
+        if ch == ")" and depth == 0:
+            continue
+        depth += (ch == "(") - (ch == ")")
+        out.append(ch)
+    t = re.sub(r"\s+\)", ")", re.sub(r"\s{2,}", " ", "".join(out).rstrip() + ")" * depth))
+    t = re.sub(r"\((shifts?)\)", lambda m: "(" + m.group(1).title() + ")", t)
     def _acr(m):                                              # "South African Development Community (Sadc)"
         ab = m.group(1)
         words = [w for w in re.findall(r"[A-Za-z]+", t[:m.start()]) if w[0].isupper()]
@@ -1086,7 +1098,13 @@ def unglue(text):
     text = re.sub(r"\bSAQA (?=A qualification|Qualification as|An? (?:[Dd]iploma|[Dd]egree|relevant)|Valid driver)", "SAQA.\n", text)
     text = re.sub(r"(?<=\w) ,(?=[A-Za-z])", ", ", text)
     text = re.sub(r"\bGrade(\d)\b", r"Grade \1", text)
-    text = re.sub(r"\b(Skills|Knowledge) and\.?\s*\n\s*(Competencies|Skills|Knowledge):", r"\1 and \2:", text)  # "Skills and.\nCompetencies:"
+    text = re.sub(r"\b(Skills|Knowledge|Qualifications?) and\.?\s*\n\s*(Competencies|Skills|Knowledge|Experience):?", r"\1 and \2:", text)  # "Skills and.\nCompetencies:"
+    text = re.sub(r"(?<=\.)\s+(knowledge and skills|skills and competencies|knowledge, skills and competencies)\s*:\s*",
+                  lambda m: "\n" + m.group(1).title().replace(" And ", " and ") + ":\n", text, flags=re.I)
+    text = re.sub(r"(?<=\d{4})\.(?=[A-Z][a-z]{3,})", ".\n", text)                     # "Act 15 of 1973.Good interpersonal"
+    text = re.sub(r"(?<=[a-z]{2}\.) (sound|good|ability|knowledge|basic|able|computer|excellent|strong) ",
+                  lambda m: "\n" + m.group(1).title() + " ", text)                    # "independently. sound understanding"
+    text = re.sub(r"(?<=[a-z]):\.$", ".", text, flags=re.M)                              # "at facility level:."
     text = re.sub(r"(?:(?<=[a-z]{2})|(?<=/s))\.(?=(?:PhD|[A-Z][a-z]{3,}|[A-Z]{2,}(?=[(/]))\b)", ".\n", text)   # "publication/s.PhD", "management.CA(SA)"                                 # "face value documents ,Perform"
     text = re.sub(r"(?<=\w) \.(?=[A-Z][a-z])", ".\n", text)                            # "or equivalent .Exposure in ..."
     text = re.sub(r"(?<=experience) (?=Driving test)", ".\n", text)
@@ -1194,6 +1212,14 @@ def clean_job(j):
             new = tidy(new)
             if not _same(new, v):          # only real changes: whitespace alone would void the written post
                 j[k] = new
+    for k in ("requirements", "responsibilities"):          # a heading left with nothing under it ("Personal Attributes")
+        lines = (j.get(k) or "").rstrip().split("\n")
+        while len(lines) > 1 and re.fullmatch(r"(?:Personal Attributes|Knowledge and Skills|Skills and Competencies|"
+                                              r"Competencies|Skills|Knowledge|Core competencies|Inherent requirements"
+                                              r"(?: of the job)?)\s*[:.]?", lines[-1].strip(), flags=re.I):
+            lines.pop()
+        if "\n".join(lines) != (j.get(k) or "").rstrip():
+            j[k] = "\n".join(lines)
     fix_salary(j)
     fix_salary_line(j)
     fix_closing(j)
