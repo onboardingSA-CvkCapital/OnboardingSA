@@ -301,6 +301,11 @@ def fix_ref_without_number(j):
     m = re.search(r"^Reference number to quote:\s*(.+)$", about, re.M)
     if m and re.fullmatch(r"[A-Z][a-z]+(?:-[A-Z][a-z]+)+", m.group(1).strip()):
         return                                             # "Wage-Admin" is a whole reference, not one cut short
+    mm = re.fullmatch(r"([A-Z]{4,})\s+\d{1,2}", m.group(1).strip()) if m else None
+    if mm:                                                 # "DARDEA 18": cut before "/12/26"
+        j["about_role"] = about.replace(m.group(0), "Reference number to quote: copy it from the official advert "
+                                        f"(it starts with {mm.group(1)}).")
+        return
     if m and not re.search(r"\d", m.group(1)):
         word = m.group(1).split()[0].strip("/- ")
         if word.lower() == "copy":                       # already rewritten on an earlier run
@@ -419,13 +424,19 @@ def fix_title(j):
     t = re.sub(r"\bKwazulu[- ]Natal\b", "KwaZulu-Natal", t)
     t = re.sub(r"\bGisc\b", "GISc", t)
     for bad, good in (("Surveyour", "Surveyor"), ("Investement", "Investment"), ("Accomodation", "Accommodation"),
-                      ("Technican", "Technician")):
+                      ("Technican", "Technician"), ("Clek", "Clerk")):
         t = re.sub(rf"\b{bad}\b", good, t)                   # misspelt titles ("Quantity Surveyour")
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)   # "IGR, MPP, Rr"
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)
     body = " ".join(str(j.get(k) or "") for k in ("about_role", "responsibilities", "requirements"))
     t = re.sub(r"\b([A-Z][a-z]{2,5})\b",                    # "Assistant Director: Mcep" when the advert says "(MCEP)"
                lambda m: m.group(1).upper() if re.search(rf"\({m.group(1).upper()}\)", body) else m.group(1), t)
+    mx = re.search(r"\s*\(\s*[Xx]\s*(\d+)\s*Posts?\s*\)", t)                  # "... Monitoring (X2 Posts)"
+    if mx:
+        t = (t[:mx.start()] + t[mx.end():]).strip()
+        j["about_role"] = re.sub(r"\bhiring an? " + re.escape(o) + r"(?=[,.])",
+                                 f"hiring {mx.group(1)} {t} posts", j.get("about_role") or "", count=1)
+        o2 = o
     m = re.search(r"\s*\(Ref(?:erence)?\.?\s*(?:No\.?)?\s*:\s*([^)]+)\)", t)      # "Wage Administrator (Ref: Wage-Admin)"
     if m:
         t = (t[:m.start()] + t[m.end():]).strip()
@@ -593,8 +604,12 @@ def fix_province(j):
         loc = "Kimberley"
     # Several centres in different provinces ("Bellville; Durban"): name each province and set none,
     # so the job is not filed under one province it only partly belongs to.
+    named = [p for p in PROVINCES if p.lower() in loc.lower()]
+    if len(named) >= 2:                                    # "Limpopo, Mpumalanga and North West region"
+        j["province"] = ""
+        return
     parts = [x.strip() for x in loc.split(";") if x.strip()]
-    if len(parts) > 1:
+    if len(parts) > 1 and not re.search(r"region\s*:", loc, re.I):   # "X region: A; B" names its own areas
         provs = [province_of(x) for x in parts]
         if all(provs) and len(set(provs)) > 1:
             named = lambda x, p: p.lower() in x.lower() or (p == "KwaZulu-Natal" and re.search(r"\bKZN\b", x))
@@ -637,7 +652,7 @@ def fix_location(j):
         j["about_role"] = (j.get("about_role") or "").replace(loc, j["location"], 1)
         return
     for p in PROVINCES:
-        if loc.startswith(p + " ") and len(loc) > len(p) + 2 and not loc[len(p) + 1:].startswith(("Province", "Government", "Department")):
+        if loc.startswith(p + " ") and len(loc) > len(p) + 2 and not loc[len(p) + 1:].startswith(("Province", "Government", "Department", "region", "Region", "and ")):
             new = loc[len(p) + 1:].strip(" ,")
             j["location"] = new
             j["about_role"] = (j.get("about_role") or "").replace(f"based in {loc}", f"based in {new}", 1)
@@ -720,7 +735,8 @@ FALSE_CATEGORY = {                     # category given by a keyword that means 
 
 def fix_category(j):
     cat, title = j.get("category") or "", j.get("job_title") or ""
-    if re.search(r"\banimal health\b|\bveterinar", title, re.I) and cat != "Agriculture":
+    if re.search(r"\banimal health\b|\bveterinar|^environmental officer|\bbiodiversity officer|\bnature conservation",
+                 title, re.I) and cat != "Agriculture":
         j["category"] = "Agriculture"                     # "Animal Health Technician" is not a medical post
         return
     if re.match(r"(?:HR|Human Resources?)\b", title) and cat != "HR":
@@ -843,6 +859,9 @@ def fix_place(j):
     new = re.sub(r"[\s.,;]+$", "", new).strip()
     new = re.sub(r"\s*\(\s*\)", "", new)                                 # "Joe Gqabi (); OR Tambo ()"
     new = re.sub(r"\s+-\s+\(", " (", new)                                 # "EL Museum - (KU-Gompo City)"
+    new = re.sub(r"\s*\(\s*[Xx]\s*\d+\s*;?\s*Posts?\s*\)", "", new)            # "Thaba Nchu (X2; Posts)"
+    if ";" in new and all(re.fullmatch(r"\([^()]+\)", x.strip()) for x in new.split(";")):
+        new = "; ".join(x.strip()[1:-1] for x in new.split(";"))           # "(Bloemfontein); (Thabo-Mofutsanyana)"
     new = re.sub(r"\bJOE Gqabi\b", "Joe Gqabi", new)
     new = re.sub(r":\s*;\s*", ": ", new)                                   # "Amathole DSC:; Amahlathi ..."
     if new.endswith("…") and new.count(";") >= 2:                       # a long list cut off by the source
@@ -993,6 +1012,8 @@ def clean_job(j):
                 new = fix_apply(new, scanned)
             else:
                 new = re.sub(r"^\s*\(key result areas?/outputs?\)\s*:\s*", "", new, flags=re.I | re.M)
+                new = re.sub(r"\A\s*(?:Key\s+)?(?:Responsibilities|Duties|Requirements)\s*:?\s+(?=[A-Z])(?!Analysis|Gathering|Engineering|Management|Elicitation)", "", new)   # own heading
+                new = re.sub(r"^(?:Required|Essential|Ability|Advantageous)\.?\s*$\n?", "", new, flags=re.M)        # stray word
                 new = drop_repeats(split_sentences(join_fragments(join_tech(join_slash(unglue(new))))))
                 if k == "responsibilities":
                     new = split_duties(new)

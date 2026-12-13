@@ -428,6 +428,13 @@ def _unsupported(s, j, where_only=False):
     return None
 
 
+DUTY_START = (r"(?:supervise|provide|carry out|analyse|prepare|review|evaluate|research|ensure|correct|keep|study|compile|"
+              r"manage|maintain|monitor|conduct|develop|coordinate|co-ordinate|facilitate|liaise|implement|draft|assist|"
+              r"support|attend|administer|render|oversee|identify|perform|capture|process|update|verify|check|receive|"
+              r"record|file|arrange|plan|organise|organize|advise|investigate|report|submit|handle|send|sort|open|"
+              r"operate|hand|lock|undertake|electronic|distribute|frank|scan)\b")
+
+
 def _clean_post(post, j):
     """Deterministic checks against the advert: preferred is never shown as required, no invented
     location rules, no filler, and benefits or equity statements are not listed as requirements."""
@@ -464,10 +471,16 @@ def _clean_post(post, j):
     for k in ("intro", "read_first"):
         if isinstance(post.get(k), str):
             post[k] = A_AN(post[k])
+    req_lines = [(l.strip(), "") for l in (j.get("requirements") or "").split("\n") if l.strip()]
+    duty_lines = [(l.strip(), "") for l in (j.get("responsibilities") or "").split("\n") if l.strip()]
     reqs = []
     for r in post.get("requirements") or []:
         if BOILER.search(r):
             continue
+        dh = _match(r, duty_lines) if duty_lines and str(j.get("id", "")).startswith(("PSV-", "KZNH-")) else None
+        if dh and not _match(r, req_lines) and re.match(DUTY_START, dh[0], re.I) and \
+                not re.search(r"knowledge|skill|experience|abilit|qualif|degree|diploma|licen|certificate", r, re.I):
+            continue                                   # a duty turned into a requirement ("Must be able to scan files")
         hit = _match(r, lines)
         if hit and BENEFIT_HEAD.search(hit[1]):
             continue
