@@ -272,6 +272,18 @@ def fix_reference(j):
         j["about_role"] = about.replace(m.group(0), "Reference number to quote: " + right)
 
 
+def fix_ref_missing_multi(j):
+    """A post advertised at several centres lost its per-centre reference numbers: say where to find them."""
+    about = j.get("about_role") or ""
+    if re.search(r"^Reference numbers? to quote:", about, re.M) or ";" not in (j.get("location") or ""):
+        return
+    if not re.search(r"Hand[ -]deliver|post(?:ed)? to|e-?mail", about, re.I):
+        return
+    line = "Reference numbers to quote: each centre has its own number. Copy it from the official advert."
+    new = re.sub(r"^(How to apply:.*)$", lambda m: m.group(1) + "\n" + line, about, count=1, flags=re.M)
+    j["about_role"] = new if new != about else about.rstrip() + "\n" + line
+
+
 def fix_ref_repeat(j):
     """'Reference number to quote: 0121 0121' -> '0121'."""
     about = j.get("about_role") or ""
@@ -287,6 +299,8 @@ def fix_ref_without_number(j):
     """A reference that lost its number ("DEDAT", "LDARD", "RECRUIT") would be quoted wrong: say where to find it."""
     about = j.get("about_role") or ""
     m = re.search(r"^Reference number to quote:\s*(.+)$", about, re.M)
+    if m and re.fullmatch(r"[A-Z][a-z]+(?:-[A-Z][a-z]+)+", m.group(1).strip()):
+        return                                             # "Wage-Admin" is a whole reference, not one cut short
     if m and not re.search(r"\d", m.group(1)):
         word = m.group(1).split()[0].strip("/- ")
         if word.lower() == "copy":                       # already rewritten on an earlier run
@@ -403,14 +417,30 @@ def fix_title(j):
     t = re.sub(r"\(([A-Z][a-z]{1,5})\)", _acr, t)
     t = re.sub(r"\bB-?Bbee\b", "B-BBEE", t)
     t = re.sub(r"\bKwazulu[- ]Natal\b", "KwaZulu-Natal", t)
+    t = re.sub(r"\bGisc\b", "GISc", t)
+    for bad, good in (("Surveyour", "Surveyor"), ("Investement", "Investment"), ("Accomodation", "Accommodation"),
+                      ("Technican", "Technician")):
+        t = re.sub(rf"\b{bad}\b", good, t)                   # misspelt titles ("Quantity Surveyour")
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)   # "IGR, MPP, Rr"
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)
     body = " ".join(str(j.get(k) or "") for k in ("about_role", "responsibilities", "requirements"))
     t = re.sub(r"\b([A-Z][a-z]{2,5})\b",                    # "Assistant Director: Mcep" when the advert says "(MCEP)"
                lambda m: m.group(1).upper() if re.search(rf"\({m.group(1).upper()}\)", body) else m.group(1), t)
+    m = re.search(r"\s*\(Ref(?:erence)?\.?\s*(?:No\.?)?\s*:\s*([^)]+)\)", t)      # "Wage Administrator (Ref: Wage-Admin)"
+    if m:
+        t = (t[:m.start()] + t[m.end():]).strip()
+        about = j.get("about_role") or ""
+        if not re.search(r"^Reference numbers? to quote:", about, re.M):
+            line = f"Reference number to quote: {m.group(1).strip()}"
+            new = re.sub(r"^(How to apply:.*)$", lambda x: x.group(1) + "\n" + line, about, count=1, flags=re.M)
+            j["about_role"] = new if new != about else about.rstrip() + "\n" + line
     if t != o:
         j["job_title"] = t.strip()
-        j["about_role"] = (j.get("about_role") or "").replace(o, j["job_title"], 1)
+        about = j.get("about_role") or ""
+        first, _, rest = about.partition("\n")
+        pat = r"\s*".join(re.escape(c) for c in o if not c.isspace())         # same title, other spacing or case
+        first = re.sub(pat, lambda x: j["job_title"], first, count=1, flags=re.I)
+        j["about_role"] = first + ("\n" + rest if rest or about.endswith("\n") else "")
 
 
 # ------------------------------------------------------------------ location
@@ -690,11 +720,20 @@ FALSE_CATEGORY = {                     # category given by a keyword that means 
 
 def fix_category(j):
     cat, title = j.get("category") or "", j.get("job_title") or ""
+    if re.search(r"\banimal health\b|\bveterinar", title, re.I) and cat != "Agriculture":
+        j["category"] = "Agriculture"                     # "Animal Health Technician" is not a medical post
+        return
     if re.match(r"(?:HR|Human Resources?)\b", title) and cat != "HR":
         j["category"] = "HR"                              # "HR Registry Clerk: Security & Work Environment"
         return
     if cat == "Security" and re.search(r"\binspector\b.*\bmin(?:e|ing)\b|\bmine\b.*\binspector\b|mine survey", title, re.I):
         j["category"] = "Engineering"                     # "Inspector: Mine Surveying" works in mining, not security
+        return
+    if cat in ("Government", "Other", ""):                 # a fixed title can now be placed ("Quantity Surveyor")
+        from scrape_dpsa import guess_category
+        new = guess_category(title, j.get("employer", ""))
+        if new not in ("Government", "Other", ""):
+            j["category"] = new
         return
     pat = FALSE_CATEGORY.get(cat)
     if not pat or not pat.search(title):
@@ -742,6 +781,7 @@ def join_words(t):
 
 def join_fragments(t):
     t = re.sub(r"Knowledge and\.\s*\n\s*Requirements\s*\n", "Knowledge and requirements:\n", t)
+    t = re.sub(r"\b(Bibl|Hons|Dipl|Adv)\.\s*\n\s*(?=[A-Z])", r"\1. ", t)         # "or Bibl." / "Degree/B Tech"
     """Rejoin list items that a comma split broke apart ("Knowledge of public" / "Scholar" / "Rural transport")
     and abbreviations split at their full stop ("Financial Management/B." / "Com in Accounting")."""
     out, joined = [], False
@@ -802,6 +842,8 @@ def fix_place(j):
     new = re.sub(r"\s*[,\-]\s*;\s*|\s*;\s*(?=[,)])", ", ", loc).replace(", )", ")")
     new = re.sub(r"[\s.,;]+$", "", new).strip()
     new = re.sub(r"\s*\(\s*\)", "", new)                                 # "Joe Gqabi (); OR Tambo ()"
+    new = re.sub(r"\s+-\s+\(", " (", new)                                 # "EL Museum - (KU-Gompo City)"
+    new = re.sub(r"\bJOE Gqabi\b", "Joe Gqabi", new)
     new = re.sub(r":\s*;\s*", ": ", new)                                   # "Amathole DSC:; Amahlathi ..."
     if new.endswith("…") and new.count(";") >= 2:                       # a long list cut off by the source
         new = re.sub(r";?\s*[^;]*…$", "", new).rstrip(" ;,") + " and other places listed in the official advert"
@@ -867,7 +909,8 @@ def split_duties(text):
 
 
 def unglue(text):
-    """'Computercomputer literacy': a word pasted twice."""
+    """'Computercomputer literacy': a word pasted twice. Also 'Abet Level 4' -> 'ABET Level 4'."""
+    text = re.sub(r"\bAbet\b", "ABET", text or "")
     text = re.sub(r"\b([A-Za-z]{4,})(\1)\b", r"\1", text or "", flags=re.I)
     def one(m):                                         # "At least at least" (not "from time to time to", "one on one")
         p = m.group(1)
@@ -969,6 +1012,7 @@ def clean_job(j):
     fix_truncated_centres(j)
     fix_ref_from_mailbox(j)
     fix_location_label(j)
+    fix_ref_missing_multi(j)
     fix_stipend_leak(j)
     fix_intern_table(j)
     fix_province(j)
