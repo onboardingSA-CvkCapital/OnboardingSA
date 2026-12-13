@@ -330,10 +330,10 @@ def fix_ref_without_number(j):
     m = re.search(r"^Reference number to quote:\s*(.+)$", about, re.M)
     if m and re.fullmatch(r"[A-Z][a-z]+(?:-[A-Z][a-z]+)+", m.group(1).strip()):
         return                                             # "Wage-Admin" is a whole reference, not one cut short
-    mm = re.fullmatch(r"([A-Z]{4,})\s+\d{1,2}|([A-Z]{3}:)\s*\d{1,2}", m.group(1).strip()) if m else None
+    mm = re.fullmatch(r"([A-Z]{4,})\s+\d{1,2}|([A-Z]{3}:)\s*\d{1,2}|(OTP:? ?\d{1,2}/\d{2})", m.group(1).strip()) if m else None
     if mm:                                                 # "DARDEA 18": cut before "/12/26"
         j["about_role"] = about.replace(m.group(0), "Reference number to quote: copy it from the official advert "
-                                        f"(it starts with {(mm.group(1) or mm.group(2)).rstrip(':')}).")
+                                        f"(it starts with {(mm.group(1) or mm.group(2) or mm.group(3)).rstrip(':')}).")
         return
     if m and not re.search(r"\d", m.group(1)):
         word = m.group(1).split()[0].strip("/- ")
@@ -422,7 +422,17 @@ def fix_summary(j):
     about = j.get("about_role") or ""
     for ab, full in (("Cd", "Chief Directorate"), ("Dir", "Directorate"), ("Sd", "Sub-directorate"), ("Div", "Division")):
         about = re.sub(rf"(?<=\s){ab}:\s*", full + ": ", about)     # DWS units: "Corporate Support Services Cd: ..."
-    about = re.sub(r"^(\((?i:Re-?advertisement)[^)]*\))\s+Branch:.*$", r"\1", about, flags=re.M)   # unit repeats the summary
+    first0 = about.split("\n", 1)[0]
+    def _readv(m):                                     # "(Re-advertisement) Sub Directorate: X" / "(Re-Advertisement Applicants who ...)"
+        note, rest = m.group(1).strip(" )"), m.group(2).strip()
+        out = "This is a re-advertisement."
+        if note:
+            out += " " + note[0].upper() + note[1:].rstrip(".") + "."
+        unit = re.match(r"(?:Branch|Division|(?:Chief |Sub[- ]?)?Directorate|Unit|Component|Programme)\s*:\s*(.+)$", rest)
+        if rest and not (unit and unit.group(1).strip().lower() in first0.lower()):
+            out += "\n" + re.sub(r"\s+(?=Purpose:\s)", "\n", rest)
+        return out
+    about = re.sub(r"(?mi)^\(Re-?advertisement\b[ :,-]*([^)\n]*)\)?[ \t]*(.*)$", _readv, about)
     if about != (j.get("about_role") or ""):
         j["about_role"] = about
     first = about.split("\n", 1)[0]
