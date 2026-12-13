@@ -135,7 +135,7 @@ CATEGORY_RULES = [
     ("Agriculture", r"agricultur|veterinar|animal|farm|crop|soil|forestry|fisheries|(?<!work )environment|land reform|biodiversity|conservation|nature reserve"),
     ("Logistics", r"transport officer|logistic|dock|harbour|fleet|warehouse|stores|driver"),
     ("Security", r"security|safety|correctional|police|traffic (?:officer|warden|police|law|control)|enforcement|(?<!mine )inspector(?!:? mine)|firefight"),
-    ("HR", r"human resource|\bhr\b|labour relations|employee relations|recruitment|organisational development|"
+    ("HR", r"human resource|\bhr\b|labour relations?\b|employee relations|recruitment|organisational development|"
            r"skills development|personnel"),
     ("Admin", r"admin|clerk|secretar|registry|receptionist|office aid|messenger|typist|librar|telecom|"
               r"customer|client service|employer services|coordinator|co-ordinator|facilitator|programme officer|"

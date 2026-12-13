@@ -465,7 +465,7 @@ def fix_title(j):
         m = re.search(r"Medical Specialist in ([A-Z][a-z]+(?:\s+(?:and\s+|&\s+)?[A-Z][a-z]+){0,3})", j.get("requirements") or "")
         if m:
             t = f"{t} ({m.group(1)})"
-    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps|Igr|Mpp|Idp|Coid|Coida|Rpl)\b", lambda m: m.group(1).upper(), t)
+    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps|Igr|Mpp|Idp|Coid|Coida|Rpl|Emis|Lurits|Sasams|Pmds|Persal)\b", lambda m: m.group(1).upper(), t)
     def _acr(m):                                              # "South African Development Community (Sadc)"
         ab = m.group(1)
         words = [w for w in re.findall(r"[A-Za-z]+", t[:m.start()]) if w[0].isupper()]
@@ -880,10 +880,13 @@ def join_fragments(t):
     t = re.sub(r"\b(?:STD|Std|Standard)\.?\s*\n\s*(?=\d)", "Std ", t)             # "STD." / "8 or ABET level 4"
     t = re.sub(r"(\bAct)\s*\n\s*((?:No\.?\s*)?\d+\s+of\s+\d{4})\s*$", r"\1 \2", t, flags=re.M)   # "Skills Development Act" / "No 97 of 1998"
     t = re.sub(r"(?<=\.)\s+((?:Generic|Core|Technical|Process) Competencies)\s*:?\s+", r"\n\1:\n", t)       # heading run into a line
-    _h = r"(?:Knowledge|Competencies|Skills|Abilities)"
+    _h = r"(?:Knowledge|Competencies|Skills?|Abilities)"
     t = re.sub(r"(?<=[a-z.])\s+(" + _h + r"(?:(?:,\s*|\s+(?:[Aa]nd|&)\s+|,\s*(?:[Aa]nd|&)\s+)" + _h + r"){1,3})"
                r"\s*:?\s+(?=[A-Z])", r"\n\1:\n", t)
     t = re.sub(r"(?<=[a-z]) And (Skills|Knowledge|Competencies):", r" and \1:", t)
+    t = re.sub(r"(?m)^(Knowledge|Skills|Competencies)\s+(?=(?:Understanding|Sound|Ability|Good|Extensive|Thorough|Working|Basic|Advanced|In-depth)\b)",
+               r"\1:\n", t)                                                       # "Knowledge Understanding and application of ..."
+    t = re.sub(r"(?<=[A-Z]\))(?=[A-Z][a-z])", " ", t)                                  # "(CET)Computer literacy"
     t = re.sub(r"(?<=\. )‘(?=[A-Z][^‘]*?[a-z]’[a-z])", "", t)                         # stray opening quote before a sentence
     t = re.sub(r"(?<=[a-z]\.)[ \t]+(?=(?:A |Must have a )?[Vv]alid (?:\w+ )?[Dd]river)", "\n", t)           # licence: its own line
     """Rejoin list items that a comma split broke apart ("Knowledge of public" / "Scholar" / "Rural transport")
@@ -1017,8 +1020,16 @@ def split_duties(text):
             out.append(line)
             continue
         caps = re.split(rf",\s+(?=(?:{CAP_VERB})\s+(?!and\b|or\b)[A-Za-z(])", line)
-        if len(caps) < 3 and len(line) > 500:                # items run together with no commas at all
-            caps = re.split(rf"(?<=[a-z0-9)])\s+(?=(?:{CAP_VERB}|Improve|Formulate|Responsible|The management|The overall)\s+[a-z(])", line)
+        if len(caps) < 3 and len(line) > 150:                # items run together with no commas at all
+            nc, last = [], 0                                 # split only after a lowercase word ("transport Coordinate"),
+            for m in re.finditer(rf"(?<=[a-z0-9)])\s+(?=(?:{CAP_VERB}|Improve|Formulate|Responsible|The management|The overall|Supervision|Management)\s+[a-z(])", line):
+                prev = re.search(r"(\S+)$", line[:m.start()]).group(1)
+                if prev[:1].isupper() and len(line) <= 500:    # not inside a name ("(a) Animal Research and ...")
+                    continue
+                nc.append(line[last:m.start()]); last = m.end()
+            nc.append(line[last:])
+            if len(line) > 500 or len(nc) >= 4:
+                caps = nc
         if not (len(caps) >= 3 and all(len(p) >= 15 for p in caps)):
             caps = [line]
         for piece in caps:
