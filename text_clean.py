@@ -199,7 +199,14 @@ def unscramble_apply(j):
         j["about_role"] = about.replace(m.group(0), "How to apply: " + cand)
 
 
+APP_ENQ = re.compile(r"\s*(?:For\s+)?(?:application\s+)?enquiries\s+contact\s*:\s*[^\n]*?Tel\.?\s*No\.?\s*:?\s*\(?0\d{2}\)?[\s-]?\d{3}[\s-]?\d{4}\.?", re.I)
+
+
 def fix_apply(t, scanned=False):
+    # "For application enquiries contact: Vanessa Cox Tel No: (010) 593 1998": a person and a direct line
+    t = APP_ENQ.sub("", t)
+    t = re.sub(r"\s*For application enquiries contact:\s*(?=Reference)", "\n", t)
+    t = re.sub(r"\s*For application enquiries contact:\s*$", "", t, flags=re.M)
     # "ALL APPLICATIONS SHOULD BE EMAILED TO : or Hand delivered to" -> mailbox was personal and removed
     t = re.sub(r"(?:all\s+)?applications?\s+(?:should|can|must|may)\s+be\s+e-?mailed\s+(?:to|at)\s*:?\s*(?:or\s+)?(?=(?:hand|application|or\b)|$)",
                "", t, flags=re.I)
@@ -338,7 +345,7 @@ def fix_title(j):
         m = re.search(r"Medical Specialist in ([A-Z][a-z]+(?:\s+(?:and\s+|&\s+)?[A-Z][a-z]+){0,3})", j.get("requirements") or "")
         if m:
             t = f"{t} ({m.group(1)})"
-    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc)\b", lambda m: m.group(1).upper(), t)
+    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps)\b", lambda m: m.group(1).upper(), t)
     if t != o:
         j["job_title"] = t.strip()
         j["about_role"] = (j.get("about_role") or "").replace(o, j["job_title"], 1)
@@ -350,12 +357,10 @@ PROVINCES = ("Eastern Cape", "Free State", "Gauteng", "KwaZulu-Natal", "Limpopo"
              "North West", "Western Cape")
 
 
-TOWN_PROVINCE = {
-    "jan kempdorp": "Northern Cape", "colesberg": "Northern Cape", "kimberly": "Northern Cape", "kimberley": "Northern Cape",
-    "umbogintwini": "KwaZulu-Natal", "parktown": "Gauteng", "kilner park": "Gauteng", "alrode": "Gauteng",
-    "ibhayi": "Eastern Cape", "graaff reinet": "Eastern Cape", "graaff-reinet": "Eastern Cape",
-    "schweizer-reneke": "North West", "schweizer reneke": "North West",
-}
+try:
+    from sa_places import province_of
+except ImportError:                                        # pragma: no cover
+    province_of = lambda loc: ""
 
 
 def fix_ref_in_location(j):
@@ -375,6 +380,58 @@ def fix_ref_in_location(j):
     j["about_role"] = about
 
 
+def fix_truncated_centres(j):
+    """'CPP Bloemfontein; CPP Queenstown (Elliot); ...; CPP…' was cut off: the apply line names every centre
+    ('CPP: Bloemfontein e-mail: ...; CPP: Komani (Queenstown) e-mail: ...')."""
+    loc = j.get("location") or ""
+    if not (loc.endswith("…") and ";" in loc):
+        return
+    about = j.get("about_role") or ""
+    apply = next((l for l in about.split("\n") if l.startswith("How to apply:")), "")
+    centres = re.findall(r"\b([A-Z]{2,4}):\s*([A-Z][\w' -]*?(?:\s*\([^)]*\))?)\s+e[- ]?mail", apply)
+    if len(centres) < 2:
+        return
+    new = "; ".join(f"{a} {b.strip()}" for a, b in centres)
+    j["location"] = new
+    j["about_role"] = about.replace(loc, new, 1)
+
+
+def fix_location_label(j):
+    """Eskom gives 'South Africa' as the place but the advert says 'Location: South CLN, Mpumalanga'."""
+    loc = (j.get("location") or "").strip()
+    if loc not in ("", "South Africa") or j.get("province"):
+        return
+    m = re.search(r"\bLocation:\s*([^.\n]+)", j.get("about_role") or "")
+    if not m:
+        return
+    for p in PROVINCES:
+        if p.lower() in m.group(1).lower():
+            j["province"] = p
+            return
+
+
+def fix_readvert_in_location(j):
+    loc = j.get("location") or ""
+    new = re.sub(r"\s*\((?:re-?advert(?:isement)?|readvertised)\)", "", loc, flags=re.I).strip()
+    if new != loc:
+        j["location"] = new
+        j["about_role"] = (j.get("about_role") or "").replace(loc, new)
+
+
+def fix_ref_from_mailbox(j):
+    """NPA adverts name each post's mailbox after its ref (Recruit2026460@npa.gov.za = RECRUIT 2026/460)."""
+    about = j.get("about_role") or ""
+    if re.search(r"^Reference numbers? to quote:", about, re.M):
+        return
+    boxes = re.findall(r"\b[Rr]ecruit(20\d\d)(\d{2,4})@npa\.gov\.za", about)
+    if not boxes:
+        return
+    refs = list(dict.fromkeys(f"RECRUIT {y}/{n}" for y, n in boxes))
+    line = ("Reference numbers to quote: " if len(refs) > 1 else "Reference number to quote: ") + ", ".join(refs)
+    new = re.sub(r"^(How to apply:.*)$", lambda m: m.group(1) + "\n" + line, about, count=1, flags=re.M)
+    j["about_role"] = new if new != about else about.rstrip() + "\n" + line
+
+
 def fix_province(j):
     """A missing province hides the job from province filters: fill it from the town."""
     loc = j.get("location") or ""
@@ -382,6 +439,21 @@ def fix_province(j):
         j["location"] = "South Africa"
         j["about_role"] = (j.get("about_role") or "").replace(loc, "South Africa", 1)
         loc = "South Africa"
+    if loc.strip().lower() == "kimberly":
+        j["location"] = "Kimberley"
+        j["about_role"] = (j.get("about_role") or "").replace("Kimberly", "Kimberley")
+        loc = "Kimberley"
+    # Several centres in different provinces ("Bellville; Durban"): name each province and set none,
+    # so the job is not filed under one province it only partly belongs to.
+    parts = [x.strip() for x in loc.split(";") if x.strip()]
+    if len(parts) > 1:
+        provs = [province_of(x) for x in parts]
+        if all(provs) and len(set(provs)) > 1:
+            named = lambda x, p: p.lower() in x.lower() or (p == "KwaZulu-Natal" and re.search(r"\bKZN\b", x))
+            new = "; ".join(x if named(x, p) else f"{x}, {p}" for x, p in zip(parts, provs))
+            j["about_role"] = (j.get("about_role") or "").replace(loc, new, 1)
+            j["location"], j["province"] = new, ""
+            return
     if j.get("province"):
         return
     low = loc.lower()
@@ -389,13 +461,9 @@ def fix_province(j):
         if p.lower() in low:
             j["province"] = p
             return
-    for town, p in TOWN_PROVINCE.items():
-        if town in low:
-            j["province"] = p
-            if low.strip() == "kimberly":
-                j["location"] = "Kimberley"
-                j["about_role"] = (j.get("about_role") or "").replace("Kimberly", "Kimberley")
-            return
+    p = province_of(loc)
+    if p:
+        j["province"] = p
 
 
 def fix_location(j):
@@ -603,10 +671,47 @@ def fix_place(j):
         j["location"] = loc = loc2
     new = re.sub(r"\s*[,\-]\s*;\s*|\s*;\s*(?=[,)])", ", ", loc).replace(", )", ")")
     new = re.sub(r"[\s.,;]+$", "", new).strip()
+    if new.count(")") > new.count("(") and new.endswith(")"):     # "Pretoria Head Office)"
+        new = new[:-1].rstrip()
+    elif new.count("(") > new.count(")"):                          # "Head Office (Pretoria"
+        new = new + ")"
     if new != loc:
         j["location"] = new
         about = (j.get("about_role") or "").replace(loc, new, 1).replace(new + "..", new + ".")
         j["about_role"] = re.sub(r"(based in [^.\n]+?)\s+(This is|The stipend)", r"\1. \2", about, count=1)
+
+
+DUTY_VERB = (r"provide|carry out|analyse|analyze|prepare|review|evaluate|research|ensure|quality assure|correct|proofread|"
+             r"keep|study|compile|manage|maintain|monitor|conduct|develop|coordinate|co-ordinate|facilitate|liaise|"
+             r"implement|draft|assist|support|attend|administer|render|oversee|identify|perform|capture|process|update|"
+             r"verify|check|receive|record|file|arrange|plan|organise|organize|advise|investigate|report|submit|handle")
+
+
+def split_duties(text):
+    """A whole duties list written as one comma-separated paragraph ('provide support ..., carry out research ...,
+    prepare and compile legal opinions, ...'): one duty per line."""
+    out = []
+    for line in (text or "").split("\n"):
+        pieces = re.split(rf"[,.]\s+(?=(?:{DUTY_VERB})\s+(?!and\b|or\b)[a-z(])", line, flags=re.I)
+        if len(line) > 400 and len(pieces) >= 5 and ";" not in line and not re.search(r"(?:^|\s)\d{1,2}\.\s", line) \
+                and all(len(p) >= 20 for p in pieces):
+            out += [p[:1].upper() + p[1:].rstrip(" ,.") + "." for p in pieces if p.strip()]
+        else:
+            out.append(line)
+    return "\n".join(out)
+
+
+def split_sentences(text):
+    """'Grade 10 or ABET. Good verbal and written communication. Customer service orientation.' is a list
+    written on one line: one item per line, like every other advert."""
+    out = []
+    for line in (text or "").split("\n"):
+        parts = [x for x in re.split(r"(?<=[a-z)])\.\s+(?=[A-Z])", line.strip()) if x]
+        if len(parts) >= 3 and all(len(x) <= 90 for x in parts) and ":" not in line and not re.search(r"\b(?:e\.g|i\.e|etc|No|St)\.\s", line):
+            out += [x.rstrip(".") + "." for x in parts]
+        else:
+            out.append(line)
+    return "\n".join(out)
 
 
 def _same(a, b):
@@ -634,7 +739,9 @@ def clean_job(j):
                 new = fix_apply(new, scanned)
             else:
                 new = re.sub(r"^\s*\(key result areas?/outputs?\)\s*:\s*", "", new, flags=re.I | re.M)
-                new = join_fragments(new)
+                new = split_sentences(join_fragments(new))
+                if k == "responsibilities":
+                    new = split_duties(new)
                 if k == "requirements" and str(j.get("id", "")).startswith("PSV-"):
                     new = join_words(new)
             new = tidy(new)
@@ -645,6 +752,10 @@ def clean_job(j):
     fix_place(j)
     fix_location(j)
     fix_ref_in_location(j)
+    fix_readvert_in_location(j)
+    fix_truncated_centres(j)
+    fix_ref_from_mailbox(j)
+    fix_location_label(j)
     fix_province(j)
     fix_internship(j)
     fix_contract(j)

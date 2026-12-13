@@ -173,7 +173,7 @@ def title_case(s):
     for i, w in enumerate(s.lower().split()):
         if w.upper().strip("()[],.:;") in {"MIS", "ECM", "CHC", "CDC", "TVET", "NQF", "ICT", "HR", "IT", "UIF", "SMS", "EE", "PPP", "CEO", "CFO", "SCM", "GIS",
                          "OSD", "PHC", "ICU", "TB", "HIV", "NSG", "SAPS", "ECD", "MEC", "DDG",
-                         "IPD", "EMS", "EHP", "PA", "UI", "PIC", "DSD", "HOD", "EPWP", "OHS", "PFMA", "MCWH", "HRD",
+                         "IPD", "EMS", "EHP", "PA", "UI", "PIC", "DSD", "HOD", "EPWP", "CWP", "WC", "NC", "DCRS", "NPA", "DPP", "CPP", "OCJ", "OHS", "PFMA", "MCWH", "HRD",
                          "IDP", "SITA", "CYCC", "LOGIS", "BAS", "PERSAL"}:
             words.append(w.upper())
         elif i and w in small:

@@ -393,6 +393,35 @@ def _preferred(text, hit):
     return False
 
 
+_BODY = re.compile(r"\b(?:[A-Z][a-z’']+\s+(?:(?:of|for|and)\s+)?)+(?:Council|Board|Institute|Authority|Association|Agency|"
+                   r"Commission|Society)(?:\s+(?:of|for)\s+(?:[A-Z][a-z]+\s?)+)?")
+_PROVS = ("Eastern Cape", "Free State", "Gauteng", "KwaZulu-Natal", "Limpopo", "Mpumalanga", "North West",
+          "Northern Cape", "Western Cape")
+
+
+def _norm(t):
+    return re.sub(r"[^a-z0-9]+", " ", t.lower().replace("’", "'"))
+
+
+def _unsupported(s, j, where_only=False):
+    """A name in our sentence (a council, a body, a place) that the advert never mentions was made up:
+    'They must be registered with the Legal Practice Council' when the advert names no council."""
+    where = _norm(" ".join(str(j.get(k) or "") for k in ("location", "province", "job_title")))
+    for p in _PROVS:                                    # a province the post is not in
+        if p in s and _norm(p) not in where:
+            return p
+    if where_only:
+        return None
+    full = " " + _norm(" ".join(str(j.get(k) or "") for k in ("job_title", "employer", "location", "province",
+                                                                "about_role", "requirements", "responsibilities"))) + " "
+    for m in _BODY.finditer(s):                         # councils, boards, institutes: by full name or initials
+        name = m.group(0)
+        initials = "".join(w[0] for w in name.split() if w[0].isupper()).lower()
+        if f" {_norm(name).strip()} " not in full and f" {initials} " not in full:
+            return name
+    return None
+
+
 def _clean_post(post, j):
     """Deterministic checks against the advert: preferred is never shown as required, no invented
     location rules, no filler, and benefits or equity statements are not listed as requirements."""
@@ -406,6 +435,8 @@ def _clean_post(post, j):
             continue
         if FILLER.search(s):
             continue
+        if _unsupported(s, j):
+            continue                                   # names a body, place or document the advert does not
         if RULE_WHERE.search(s) and not lives:
             continue                                   # "You must live in Limpopo": the advert sets no such rule
         hit = _match(s, lines)
@@ -418,6 +449,12 @@ def _clean_post(post, j):
         keep[0] = re.sub(r"^They (must|should|need to) also\b", r"Applicants \1", keep[0])
         keep[0] = re.sub(r"^They also\b", "Applicants", keep[0])
     post["read_first"] = " ".join(keep)
+    if isinstance(post.get("intro"), str):              # a province the post is not in
+        sents = [x for x in re.split(r"(?<=[.!?])\s+", post["intro"].strip()) if x]
+        ok = [x for x in sents if not _unsupported(x, j, where_only=True)]
+        post["intro"] = " ".join(ok if ok else sents[:1])
+        if ok != sents and not ok:
+            post["intro"] = ""
     for k in ("intro", "read_first"):
         if isinstance(post.get(k), str):
             post[k] = A_AN(post[k])
