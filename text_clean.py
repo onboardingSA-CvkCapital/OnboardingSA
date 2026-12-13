@@ -394,6 +394,7 @@ def fix_summary(j):
     first = about.split("\n", 1)[0]
     new = re.sub(r"\s+\(\s*(?=in |, based|\.|$)", " ", first)
     new = re.sub(r"(?<=[a-z] )And(?= [A-Z])", "and", new)
+    new = re.sub(r"\s+,", ",", new)                                    # "Land Use Planner , based"
     if re.search(r"\s+This is a re-?advertisement(?: of the post)?(?=, based|\.)", new):   # notice caught in the unit
         new = re.sub(r"\s+This is a re-?advertisement(?: of the post)?(?=, based|\.)", "", new)
         about = about.replace(first, first + "\nThis is a re-advertisement.", 1) if "re-advert" not in about.split("\n", 1)[-1].lower() else about
@@ -427,6 +428,8 @@ def fix_title(j):
         t = re.sub(r"\s*\(\s*\)|\s*\(\s*$", "", t)
     t = re.sub(r"\s+OBR\s*$", "", t)
     t = t + ")" * (t.count("(") - t.count(")"))               # "Grade1 (uThukela Health District (Various"
+    if t.count(")") > t.count("(") and t.endswith(")"):       # "Asset and Inventory Management)"
+        t = t[:-1].rstrip()
     t = re.sub(r"(?<!\[)\]\s*$", "", t) if t.count("]") > t.count("[") else t
     t = re.sub(r"\s+(?:with|and|of|for|in|&|-)\s*$", "", t, flags=re.I)   # "Professional Nurse General with"
     if re.fullmatch(r"Medical Specialists?(?:\s*(?:Grade|Gr)\.?\s*[\d,&\s/and-]+)?", t, re.I):
@@ -981,7 +984,7 @@ def unglue(text):
     """'Computercomputer literacy': a word pasted twice. Also 'Abet Level 4' -> 'ABET Level 4', and
     'Driver’s license.3 years’ experience' (two items glued at the full stop)."""
     text = re.sub(r"\bAbet\b", "ABET", text or "")
-    text = re.sub(r"(?<=[a-z])\.(?=\d+\s*(?:years?|months?)\b)", ".\n", text)
+    text = re.sub(r"(?<=[A-Za-z’'])\.(?=\d+(?:\s*-\s*\d+)?\s*(?:years?|months?)\b)", ".\n", text)
     text = re.sub(r"\b([A-Za-z]{4,})(\1)\b", r"\1", text or "", flags=re.I)
     def one(m):                                         # "At least at least" (not "from time to time to", "one on one")
         p = m.group(1)
@@ -1067,6 +1070,9 @@ def clean_job(j):
                 new = re.sub(r"\A\s*(?:Key\s+)?(?:Responsibilities|Duties|Requirements)\s*:?\s+(?=[A-Z])(?!Analysis|Gathering|Engineering|Management|Elicitation)", "", new)   # own heading
                 new = re.sub(r"^(?:Required|Essential|Ability|Advantageous|PLUS|Plus)\.?\s*$\n?", "", new, flags=re.M)   # stray word
                 new = re.sub(r"\s+PLUS\.?\s*$", ".", new, flags=re.M)                       # "Grade 12 (Senior Certificate) PLUS."
+                new = re.sub(r"^PLUS\s+(?=[A-Za-z])", "", new, flags=re.M)                      # "PLUS A Pre-entry SMS certificate"
+                new = re.sub(r"^Knowledge\.\s*$\n?", "", new, flags=re.M)                          # a heading cut off its list
+                new = re.sub(r"(?<=[a-z)])\.,\s*", ", ", new)                                       # "equipment., Facilitate"
                 new = re.sub(r"\.\.$", ".", new, flags=re.M)
                 new = drop_repeats(split_sentences(join_fragments(join_tech(join_slash(unglue(new))))))
                 if k == "responsibilities":
