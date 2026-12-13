@@ -167,6 +167,23 @@ COVERED = re.compile(r"z83|\bcv\b|curriculum|r[eé]sum[eé]|identity|\bid\b|cert
                      r"qualification|degree|diploma|registration|licen[cs]e|credit|criminal|check|vetting|reference|application form", re.I)
 
 
+def _optional(line, pat):
+    """True when every mention of the item in this line is worded as optional. Each mention is judged on its own
+    clause: 'Bachelor's Degree in HRM (NQF 7), Honours Degree will be an added advantage, plus a driver's license'
+    needs the degree and the licence; only the Honours degree is optional."""
+    ms = list(re.finditer(pat, line, re.I))
+    if not ms:
+        return bool(OPTIONAL.search(line))
+    bounds = [x.end() for x in re.finditer(r"[.;]\s|,\s*(?:plus|and)\b|\bplus\b|,\s+(?=[A-Z])|,\s+(?=at least|minimum|with\b|coupled|and\b)", line)]
+    for k, m in enumerate(ms):
+        start = max([0] + [b for b in bounds if b <= m.start()])
+        nxt = ms[k + 1].start() if k + 1 < len(ms) else len(line)
+        end = min([nxt] + [b for b in bounds if b > m.end()])
+        if not OPTIONAL.search(line[start:end]):
+            return False
+    return True
+
+
 def documents(j, src, extra=()):
     lines = _lines(j)
     items = ["Your South African ID (or passport and work permit, if the advert accepts them).", "An up-to-date CV."]
@@ -179,7 +196,7 @@ def documents(j, src, extra=()):
             hits = [i for i in hits if not NOT_LICENCE.search(lines[i])]
         if not hits:
             continue
-        optional = all(OPTIONAL.search(lines[i]) for i in hits)
+        optional = all(_optional(lines[i], pat) for i in hits)
         if pat.startswith("driver"):
             hit_text = " ".join(lines[i] for i in hits)
             m = re.search(r"\bcodes?\s*\(?\s*((?:EB|B|EC1|C1|EC|C|A1|A|08|8|10|14)\b(?:\s*(?:and|&|/|,|or)\s*(?:EB|B|EC1|C1|EC|C|A1|A|08|8|10|14)\b)*)", hit_text, re.I)
@@ -255,7 +272,7 @@ GUIDE_RULES = [
     (r"^(pick n pay|tfg)", "guide-retail-jobs", "Getting a retail job"),
     (r"learnership", "guide-learnership-stipends", "Learnership allowances"),
     (r"\bintern(?:s|ships?)?\b|graduate|trainee|in training", "guide-graduate-programmes", "Graduate programmes and internships"),
-    (r"artisan|apprentice|electrician|fitter|boilermaker|millwright|plumber|mechanic|welder|rigger", "guide-artisan-trade-test", "Becoming a qualified artisan"),
+    (r"artisan|apprentice|electrician|\bfitter|boilermaker|millwright|plumber|\bmechanic\b|\bdiesel mechanic|welder|rigger", "guide-artisan-trade-test", "Becoming a qualified artisan"),
 ]
 
 

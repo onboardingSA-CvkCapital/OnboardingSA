@@ -241,11 +241,38 @@ def fix_reference(j):
         j["about_role"] = about.replace(m.group(0), "Reference number to quote: " + right)
 
 
+def fix_ref_repeat(j):
+    """'Reference number to quote: 0121 0121' -> '0121'."""
+    about = j.get("about_role") or ""
+    m = re.search(r"^(Reference numbers? to quote:\s*)(.+)$", about, re.M)
+    if m:
+        toks = m.group(2).split()
+        half = len(toks) // 2
+        if half and len(toks) % 2 == 0 and toks[:half] == toks[half:]:
+            j["about_role"] = about.replace(m.group(0), m.group(1) + " ".join(toks[:half]), 1)
+
+
 def fix_ref_without_number(j):
     """A reference that lost its number ("DEDAT", "LDARD", "RECRUIT") would be quoted wrong: say where to find it."""
     about = j.get("about_role") or ""
     m = re.search(r"^Reference number to quote:\s*(.+)$", about, re.M)
     if m and not re.search(r"\d", m.group(1)):
+        word = m.group(1).split()[0].strip("/- ")
+        if word.lower() == "copy":                       # already rewritten on an earlier run
+            mm = re.search(r"\(it starts with ([^)]+)\)", m.group(1))
+            word = mm.group(1) if mm and mm.group(1) != "copy" else ""
+        # NPA: the ref is the mailbox name ("Recruit2026441@npa.gov.za" = RECRUIT 2026/441)
+        boxes = set(re.findall(r"\b([A-Za-z]+)(20\d\d)(\d{2,4})@", about))
+        if word and len(boxes) == 1:
+            w, y, n = boxes.pop()
+            if w.lower() == word.lower():
+                j["about_role"] = about.replace(m.group(0), f"Reference number to quote: {w.upper()} {y}/{n}")
+                return
+        if m.group(1).startswith("copy it from"):
+            if word:
+                return
+            j["about_role"] = about.replace(m.group(0), "Reference number to quote: copy it from the official advert.")
+            return
         start = re.sub(r"[\s/\-]+$", "", m.group(1).split()[0])
         j["about_role"] = about.replace(m.group(0), "Reference number to quote: copy it from the official advert"
                                         + (f" (it starts with {start})" if start else "") + ".")
@@ -323,10 +350,68 @@ PROVINCES = ("Eastern Cape", "Free State", "Gauteng", "KwaZulu-Natal", "Limpopo"
              "North West", "Western Cape")
 
 
+TOWN_PROVINCE = {
+    "jan kempdorp": "Northern Cape", "colesberg": "Northern Cape", "kimberly": "Northern Cape", "kimberley": "Northern Cape",
+    "umbogintwini": "KwaZulu-Natal", "parktown": "Gauteng", "kilner park": "Gauteng", "alrode": "Gauteng",
+    "ibhayi": "Eastern Cape", "graaff reinet": "Eastern Cape", "graaff-reinet": "Eastern Cape",
+    "schweizer-reneke": "North West", "schweizer reneke": "North West",
+}
+
+
+def fix_ref_in_location(j):
+    """'CPP Cape Town - Recruit 2026/453; CPP Wynberg - Recruit 2026/454': the refs belong in the reference line."""
+    loc = j.get("location") or ""
+    refs = re.findall(r"\s*-\s*((?:RECRUIT|Recruit|REF|Ref)\s*\d{4}/\d+)", loc)
+    if not refs:
+        return
+    new = re.sub(r"\s*-\s*(?:RECRUIT|Recruit|REF|Ref)\s*\d{4}/\d+", "", loc)
+    about = (j.get("about_role") or "").replace(loc, new)
+    j["location"] = new
+    if not re.search(r"^Reference numbers? to quote:", about, re.M):
+        line = ("Reference numbers to quote: " if len(refs) > 1 else "Reference number to quote: ") + ", ".join(refs)
+        about = re.sub(r"^(How to apply:.*)$", lambda m: m.group(1) + "\n" + line, about, count=1, flags=re.M)
+        if line not in about:
+            about = about.rstrip() + "\n" + line
+    j["about_role"] = about
+
+
+def fix_province(j):
+    """A missing province hides the job from province filters: fill it from the town."""
+    loc = j.get("location") or ""
+    if loc.strip().lower() in ("south africa default location", "default location"):
+        j["location"] = "South Africa"
+        j["about_role"] = (j.get("about_role") or "").replace(loc, "South Africa", 1)
+        loc = "South Africa"
+    if j.get("province"):
+        return
+    low = loc.lower()
+    for p in PROVINCES:
+        if p.lower() in low:
+            j["province"] = p
+            return
+    for town, p in TOWN_PROVINCE.items():
+        if town in low:
+            j["province"] = p
+            if low.strip() == "kimberly":
+                j["location"] = "Kimberley"
+                j["about_role"] = (j.get("about_role") or "").replace("Kimberly", "Kimberley")
+            return
+
+
 def fix_location(j):
     """'Department of Agriculture, Western Cape Government' is the employer, not a place;
     'Gauteng Pretoria' is 'Pretoria' (the province is shown next to it)."""
     loc = j.get("location") or ""
+    if re.match(r"(?:[A-Z][\w-]*\s+)?Region,\s+[A-Z]", loc):  # "Region, Klerksdorp", "North-West Region, Klerksdorp"
+        new = loc.split(",", 1)[1].strip()
+        j["location"] = new
+        j["about_role"] = (j.get("about_role") or "").replace(f"based in {loc}", f"based in {new}", 1)
+        return
+    m = re.fullmatch(r"(?:Directorate\s+)?District Office\s+(?:[A-Z][\w-]+\s+)?\(([A-Z][^()]+)\)", loc.strip())
+    if m:                                                   # "Directorate District Office Limpopo (Waterberg)"
+        j["location"] = m.group(1).strip()
+        j["about_role"] = (j.get("about_role") or "").replace(loc, j["location"], 1)
+        return
     for p in PROVINCES:
         if loc.startswith(p + " ") and len(loc) > len(p) + 2 and not loc[len(p) + 1:].startswith(("Province", "Government", "Department")):
             new = loc[len(p) + 1:].strip(" ,")
@@ -410,6 +495,9 @@ FALSE_CATEGORY = {                     # category given by a keyword that means 
 
 def fix_category(j):
     cat, title = j.get("category") or "", j.get("job_title") or ""
+    if cat == "Security" and re.search(r"\binspector\b.*\bmin(?:e|ing)\b|\bmine\b.*\binspector\b|mine survey", title, re.I):
+        j["category"] = "Engineering"                     # "Inspector: Mine Surveying" works in mining, not security
+        return
     pat = FALSE_CATEGORY.get(cat)
     if not pat or not pat.search(title):
         return
@@ -534,6 +622,7 @@ def clean_job(j):
         unscramble_apply(j)
     fix_reference(j)
     fix_ref_without_number(j)
+    fix_ref_repeat(j)
     for k in TEXT:
         v = j.get(k)
         if isinstance(v, str) and v:
@@ -555,6 +644,8 @@ def clean_job(j):
     fix_closing(j)
     fix_place(j)
     fix_location(j)
+    fix_ref_in_location(j)
+    fix_province(j)
     fix_internship(j)
     fix_contract(j)
     fix_summary(j)

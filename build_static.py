@@ -296,6 +296,11 @@ def our_post(j):
             code = re.search(r"\bcodes?\s*\(?\s*(EB|B|EC1|C1|EC|C|A1|A|08|10)\b", " ".join(req_lines), re.I)
             post["read_first"] = post["read_first"].rstrip() + " A valid driver's licence" + \
                 (f" (code {code.group(1).upper()})" if code else "") + " is required."
+        # An SMS post needs the Nyukela certificate: say so when the advert asks for it.
+        if re.search(r"nyukela|pre-?entry (?:certificate|programme)|senior management (?:service )?pre-?entry",
+                     j.get("requirements") or "", re.I) and post.get("read_first") \
+                and not re.search(r"nyukela|pre-?entry", post["read_first"], re.I):
+            post["read_first"] = post["read_first"].rstrip() + " A Nyukela certificate (SMS pre-entry programme) is required before appointment."
         return post if post.get("read_first") else None
     return None
 
