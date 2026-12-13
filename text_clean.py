@@ -610,6 +610,16 @@ def fix_intern_table(j):
         j["requirements"] = ("One of these qualifications:\n" if len(lines) > 1 else "") + "\n".join(lines)
 
 
+def fix_employer(j):
+    """'Public Service (KwaZulu-Natal)' for posts of the KZN Department of Education (kzndoe.gov.za, KZNDOE refs)."""
+    if (j.get("employer") or "") == "Public Service (KwaZulu-Natal)" and \
+            re.search(r"kzndoe\.gov\.za|\bKZNDOE/|Head of Department of Education", " ".join(
+                str(j.get(k) or "") for k in ("about_role", "responsibilities")), re.I):
+        j["employer"] = "Department of Education (KwaZulu-Natal)"
+        j["about_role"] = (j.get("about_role") or "").replace("Public Service (KwaZulu-Natal) is hiring",
+                                                              "The Department of Education (KwaZulu-Natal) is hiring", 1)
+
+
 def fix_province(j):
     """A missing province hides the job from province filters: fill it from the town."""
     loc = j.get("location") or ""
@@ -758,6 +768,13 @@ def fix_category(j):
                  title, re.I) and cat != "Agriculture":
         j["category"] = "Agriculture"                     # "Animal Health Technician" is not a medical post
         return
+    if cat == "Internship" and (j.get("employment_type") or "") not in ("Internship", "Learnership"):
+        from scrape_dpsa import guess_category              # "Deputy Director: Learner Support" is not an internship
+        bare = re.sub(r"\blearner\w*|\bintern\w*|\bgraduate\w*|\btrainee\w*", "", title, flags=re.I)
+        new = guess_category(bare, j.get("employer", ""))
+        j["category"] = new if new not in ("Internship", "Government", "Other", "") else (
+            "Education" if re.search(r"learner|college|school", title, re.I) else "Government")
+        return
     if re.match(r"(?:HR|Human Resources?)\b", title) and cat != "HR":
         j["category"] = "HR"                              # "HR Registry Clerk: Security & Work Environment"
         return
@@ -878,6 +895,9 @@ def fix_place(j):
     new = re.sub(r"[\s.,;]+$", "", new).strip()
     new = re.sub(r"\s*\(\s*\)", "", new)                                 # "Joe Gqabi (); OR Tambo ()"
     new = re.sub(r"\s+-\s+\(", " (", new)                                 # "EL Museum - (KU-Gompo City)"
+    new = re.sub(r"-\s*(?=,|;|$)", "", new)                                  # "Pinetown District-"
+    new = "; ".join(re.sub(r"\s*\)$", "", x.strip()) if x.count(")") > x.count("(") else x.strip()
+                    for x in new.split(";")) if ";" in new else new          # "Waterberg East );"
     new = re.sub(r"\s*\(\s*[Xx]\s*\d+\s*;?\s*Posts?\s*\)", "", new)            # "Thaba Nchu (X2; Posts)"
     new = re.sub(r"(?:FS\s+)?CSRT\s+\d+/\d+/\d{4}\s*", "", new)                     # refs inside the place list
     new = re.sub(r"\(([^()]*?)\s+X\s*\d+\s+Posts?\)", r"\1", new)                 # "(Botshabelo X1 Post)"
@@ -920,6 +940,8 @@ def split_requirements(text):
     out = []
     for line in (text or "").split("\n"):
         pieces = re.split(rf",\s+(?=(?:{REQ_HEAD})\b)", line)
+        if len(pieces) < 4 and len(line) > 500:              # "...leadership Significant ... Extensive knowledge ..."
+            pieces = re.split(rf"(?<=[a-z])(?<!\band)(?<!\bor)(?<!\bof)(?<!\bin)\s+(?=(?:{REQ_HEAD}|Significant|Ability|Experience|Sound|Facilitation|Good)\s)", line)
         if len(line) > 300 and len(pieces) >= 4 and all(len(p) >= 12 for p in pieces):
             out += [p.rstrip(" ,.") + "." for p in pieces]
         else:
@@ -940,6 +962,8 @@ def split_duties(text):
             out.append(line)
             continue
         caps = re.split(rf",\s+(?=(?:{CAP_VERB})\s+(?!and\b|or\b)[A-Za-z(])", line)
+        if len(caps) < 3 and len(line) > 500:                # items run together with no commas at all
+            caps = re.split(rf"(?<=[a-z0-9)])\s+(?=(?:{CAP_VERB}|Improve|Formulate|Responsible|The management|The overall)\s+[a-z(])", line)
         if not (len(caps) >= 3 and all(len(p) >= 15 for p in caps)):
             caps = [line]
         for piece in caps:
@@ -1041,7 +1065,9 @@ def clean_job(j):
             else:
                 new = re.sub(r"^\s*\(key result areas?/outputs?\)\s*:\s*", "", new, flags=re.I | re.M)
                 new = re.sub(r"\A\s*(?:Key\s+)?(?:Responsibilities|Duties|Requirements)\s*:?\s+(?=[A-Z])(?!Analysis|Gathering|Engineering|Management|Elicitation)", "", new)   # own heading
-                new = re.sub(r"^(?:Required|Essential|Ability|Advantageous)\.?\s*$\n?", "", new, flags=re.M)        # stray word
+                new = re.sub(r"^(?:Required|Essential|Ability|Advantageous|PLUS|Plus)\.?\s*$\n?", "", new, flags=re.M)   # stray word
+                new = re.sub(r"\s+PLUS\.?\s*$", ".", new, flags=re.M)                       # "Grade 12 (Senior Certificate) PLUS."
+                new = re.sub(r"\.\.$", ".", new, flags=re.M)
                 new = drop_repeats(split_sentences(join_fragments(join_tech(join_slash(unglue(new))))))
                 if k == "responsibilities":
                     new = split_duties(new)
@@ -1062,6 +1088,7 @@ def clean_job(j):
     fix_truncated_centres(j)
     fix_ref_from_mailbox(j)
     fix_location_label(j)
+    fix_employer(j)
     fix_ref_missing_multi(j)
     fix_stipend_leak(j)
     fix_intern_table(j)
