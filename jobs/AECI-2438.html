@@ -45,6 +45,7 @@ main{padding:22px 0 60px}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 4px}
 .chip{font-size:12.5px;color:var(--text);background:var(--tint);border:1px solid var(--line-2);border-radius:6px;padding:5px 10px;white-space:nowrap}
 .close-soon{color:#B23B3B;font-weight:600}
+.closed-note{background:#FDECEC;border:1px solid #F3C4C4;color:#8A2A2A;padding:10px 12px;border-radius:8px;margin:10px 0}
 .actions{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 6px}
 .apply{display:inline-flex;align-items:center;gap:8px;font-family:Poppins;font-weight:600;font-size:15px;background:var(--gold);color:var(--navy);border-radius:10px;padding:13px 24px;text-decoration:none}
 .apply:hover{background:var(--gold-600);color:#fff}
@@ -130,7 +131,7 @@ footer.site a{color:var(--navy);text-decoration:none;font-weight:500}
           <div class="d-loc">Modderfontein, Gauteng</div>
         </div>
       </div>
-      <div class="chips"><span class="chip">Full-time</span><span class="chip">Market related</span><span class="chip">Admin</span><span class="chip ">Closes 26 Dec 2026</span></div>
+      <div class="chips"><span class="chip">Full-time</span><span class="chip">Market related</span><span class="chip">Admin</span><span class="chip " id="closeChip" data-close="2026-12-26">Closes 26 Dec 2026</span></div>
       <div class="actions"><a class="apply" href="https://jobs.aeciworld.com/job/Modderfontein-Approvals-Coordinator-GP-1609/1379883257/" target="_blank" rel="noopener">Apply on AECI's official site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></a><button class="share" id="shareBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v7a1 1 0 001 1h14a1 1 0 001-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v14"/></svg><span id="shareLabel">Share this job</span></button></div>
       <p class="handoff">You'll be taken to AECI's official careers page to apply. OnboardingSA never charges you and never collects your application.</p>
       <div class="section"><p>AECI is looking for an Approvals Coordinator based in Modderfontein. The role involves supporting the execution and maintenance of global product approvals and certifications for the company&#x27;s electronic and software products.</p><p><strong>Read this first:</strong> Applicants must have a degree in Business Administration, Engineering, Technical Administration, Project Management, or a related field. They need 2-5 years&#x27; experience in a project coordination, technical administration, compliance administration, or approvals support role.</p></div><div class="section"><h2>What the role involves</h2><ul><li>Support multiple product approval and certification projects across global markets</li><li>Coordinate activities with external testing laboratories, certification bodies, and homologation partners</li><li>Maintain approval documentation, submissions, reports, and certification records</li><li>Act as an administrative and coordination link between internal project teams and external approval service providers</li><li>Support the Product Compliance &amp; Certification team in meeting certification schedules and project milestones</li><li>Compile, organize, and maintain approval documentation required for certification submissions</li><li>Ensure technical files, reports, certificates, and supporting records are stored in accordance with company procedures</li><li>Assist with updating and maintaining approval databases and tracking tools</li><li>Prepare application packages and supporting documentation for certification submissions</li><li>Support the submission of new approval applications and maintenance updates</li></ul></div><div class="section"><h2>Minimum requirements</h2><ul><li>Degree in Business Administration, Engineering, Technical Administration, Project Management, or a related field</li><li>Minimum 2-5 years&#x27; experience in a project coordination, technical administration, compliance administration, or approvals support role</li><li>Experience working with technical documentation and external service providers is advantageous</li><li>Exposure to product certification, regulatory approvals, quality assurance, or engineering environments would be beneficial</li><li>Strong organisational and planning skills</li><li>Excellent administrative and document management capabilities</li><li>Strong attention to detail and accuracy</li><li>Good written and verbal communication skills</li><li>Ability to manage multiple activities simultaneously and meet deadlines</li><li>Ability to work effectively with both technical and non-technical stakeholders</li><li>Professional, customer-focused approach when interacting with internal and external partners</li></ul></div>
@@ -161,6 +162,23 @@ footer.site a{color:var(--navy);text-decoration:none;font-weight:500}
     document.getElementById('shareLabel').textContent='Link copied!';
     setTimeout(function(){ btn.classList.remove('copied'); document.getElementById('shareLabel').textContent='Share this job'; },2000);
   });
+})();
+</script>
+<script>
+(function(){
+  var c=document.getElementById('closeChip'); if(!c) return;
+  var d=c.getAttribute('data-close'); if(!/^\d{4}-\d{2}-\d{2}$/.test(d)) return;
+  var now=new Date(Date.now()+2*3600*1000).toISOString().slice(0,10);   // South African date
+  var left=Math.round((Date.parse(d)-Date.parse(now))/86400000);
+  var base=c.textContent.split(' · ')[0];
+  if(left<0){
+    c.textContent='Closed'; c.className='chip close-soon';
+    var n=document.createElement('p'); n.className='closed-note';
+    n.textContent='This post closed on '+base.replace('Closes ','')+'. Applications are no longer accepted. See the latest jobs on the home page.';
+    var h=document.querySelector('main h1'); if(h&&h.parentNode) h.parentNode.insertBefore(n,h.nextSibling);
+  } else if(left<=7){
+    c.textContent=base+(left===0?' · closes today':' · '+left+' day'+(left===1?'':'s')+' left'); c.className='chip close-soon';
+  } else { c.textContent=base; c.className='chip'; }
 })();
 </script>
 <script type="module" src="../applied.js"></script>

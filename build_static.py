@@ -72,7 +72,7 @@ def to_list(text):
     parts = re.split(r'[\n;]|•', text)
     out = []
     for p in parts:
-        p = re.sub(r"<[a-zA-Z/][^>]*>?$|^[^<]*?>|<[^>]*$", "", p.strip()).strip()   # stray HTML fragments
+        p = re.sub(r"<[a-zA-Z/][^>]*>?$|^\s*(?:[a-z\-]+=\"[^\"]*\"\s*)+/?>|<[a-zA-Z/][^>]*$", "", p.strip()).strip()   # stray HTML tag fragments only: "Co>Op" is text
         if p and not re.fullmatch(r"[<>/\w\s=\"'-]*<\w*|<\w+", p):
             out.append(p)
     return out
@@ -141,6 +141,7 @@ main{{padding:22px 0 60px}}
 .chips{{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 4px}}
 .chip{{font-size:12.5px;color:var(--text);background:var(--tint);border:1px solid var(--line-2);border-radius:6px;padding:5px 10px;white-space:nowrap}}
 .close-soon{{color:#B23B3B;font-weight:600}}
+.closed-note{{background:#FDECEC;border:1px solid #F3C4C4;color:#8A2A2A;padding:10px 12px;border-radius:8px;margin:10px 0}}
 .actions{{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 6px}}
 .apply{{display:inline-flex;align-items:center;gap:8px;font-family:Poppins;font-weight:600;font-size:15px;background:var(--gold);color:var(--navy);border-radius:10px;padding:13px 24px;text-decoration:none}}
 .apply:hover{{background:var(--gold-600);color:#fff}}
@@ -244,6 +245,23 @@ FOOT = """    </div>
   }});
 }})();
 </script>
+<script>
+(function(){{
+  var c=document.getElementById('closeChip'); if(!c) return;
+  var d=c.getAttribute('data-close'); if(!/^\d{{4}}-\d{{2}}-\d{{2}}$/.test(d)) return;
+  var now=new Date(Date.now()+2*3600*1000).toISOString().slice(0,10);   // South African date
+  var left=Math.round((Date.parse(d)-Date.parse(now))/86400000);
+  var base=c.textContent.split(' \u00b7 ')[0];
+  if(left<0){{
+    c.textContent='Closed'; c.className='chip close-soon';
+    var n=document.createElement('p'); n.className='closed-note';
+    n.textContent='This post closed on '+base.replace('Closes ','')+'. Applications are no longer accepted. See the latest jobs on the home page.';
+    var h=document.querySelector('main h1'); if(h&&h.parentNode) h.parentNode.insertBefore(n,h.nextSibling);
+  }} else if(left<=7){{
+    c.textContent=base+(left===0?' \u00b7 closes today':' \u00b7 '+left+' day'+(left===1?'':'s')+' left'); c.className='chip close-soon';
+  }} else {{ c.textContent=base; c.className='chip'; }}
+}})();
+</script>
 <script type="module" src="../applied.js"></script>
 </body>
 </html>
@@ -270,8 +288,129 @@ def our_post(j):
             reg = next((r for r in post.get("requirements", []) if "regist" in r.lower()), "")
             if reg:
                 post["read_first"] = post["read_first"].rstrip() + " " + reg.rstrip(".") + "."
-        return post
+        post = _clean_post(post, j)
+        return post if post.get("read_first") else None
     return None
+
+
+PREF = re.compile(r"\b(prefer\w*|ideal\w*|advantage\w*|beneficial|desirable|nice to have|bonus|will be an asset)\b", re.I)
+# Words that mark the clause BEFORE them as preferred ("X will be an advantage", "X (preferable)").
+# "preferably", "ideally" and "preference will be given" qualify what follows, not what came before.
+POSTFIX = re.compile(r"\b(preferred|preferable|advantage|advantageous|beneficial|desirable|nice to have|will be an asset)\b", re.I)
+PREF_HEAD = re.compile(r"^\W*(?:[A-Za-z&]+\s*){0,2}[\(:\-]?\s*(ideal|preferred|advantageous|beneficial|desirable|nice to have|added advantage|bonus)\b", re.I)
+HEADING_LINE = re.compile(r"^[^.]{0,80}:\s*$")
+NEED = re.compile(r"\b(must|required|require[sd]?|need|needs|essential|compulsory|mandatory)\b", re.I)
+FILLER = re.compile(r"\b(no|not)\b[^.]*\b(mentioned|specified|stated|listed|given)\b|\bthere is no mention\b|\bno mention of\b", re.I)
+NEGATIVE = re.compile(r"\b(no|not|none|without)\b", re.I)
+RULE_WHERE = re.compile(r"\b(must|should|need to|required to|applicants?)\b[^.]*\b(be based|live|living|reside|residing|stay|staying|be from)\b"
+                        r"|\b(must|should)\s+(?:be\s+)?(?:a\s+)?resident", re.I)
+RESIDE = re.compile(r"\bresid\w*|\blive (?:in|within)|living (?:in|within)|staying (?:in|within)|within a radius|\blocal (?:resident|applicant|candidate)s?"
+                    r"|from the (?:local )?(?:area|community|municipality)|\bproof of (?:residence|address)", re.I)
+BENEFIT_HEAD = re.compile(r"(you will have access to|we offer|what we offer|benefits|you will get)", re.I)
+BOILER = re.compile(r"(employment equity (plan|target)s?\b|equity plan and targets|equal opportunit|encourage[sd]? .{0,40}disabilit|committed to an organisational culture)", re.I)
+WORD = re.compile(r"[A-Za-z][A-Za-z+#]{3,}")
+STOP = {"with","from","that","this","have","must","will","your","their","they","applicants","candidates","required","need","needs","experience","years","least","minimum","relevant","appropriate","equivalent","qualification","also","should","able"}
+
+
+def _words(s):
+    return {w.lower() for w in WORD.findall(s or "")} - STOP
+
+
+def _advert_lines(j):
+    """Each advert line with the heading it sits under, so 'Ideal or Preferred' sections are known."""
+    out, head = [], ""
+    for part in ("requirements", "about_role", "responsibilities"):
+        for l in (j.get(part) or "").split("\n"):
+            l = l.strip()
+            if not l:
+                continue
+            if HEADING_LINE.match(l):
+                head = l
+                continue
+            out.append((l, head))
+    return out
+
+
+def _match(text, lines):
+    """The advert line this text was taken from, if one clearly matches."""
+    w = _words(text)
+    best, score = None, 0.0
+    for l, h in lines:
+        lw = _words(l)
+        if not lw or not w:
+            continue
+        common = len(w & lw)
+        sc = common / min(len(w), len(lw)) + common / len(w | lw)
+        nums = set(re.findall(r"\d+", text))
+        if nums and nums <= set(re.findall(r"\d+", l)):
+            sc += 1
+        if sc > score:
+            best, score = (l, h), sc
+    if not best:
+        return None
+    bw = _words(best[0])
+    common = len(w & bw)
+    if (common >= 3 and common / min(len(w), len(bw)) >= 0.6) or (common >= 2 and w == bw):
+        return best
+    # a short sentence ("A tertiary qualification in IT is required") whose every word is in one advert line
+    if 1 <= len(w) <= 2 and w <= bw:
+        return best
+    return None
+
+
+def _preferred(text, hit):
+    """True when the advert marks this item as preferred: under a preferred heading such as
+    "Qualifications (Ideal or Preferred):", or in the clause that ends "will be an advantage"."""
+    line, head = hit
+    if head and PREF_HEAD.search(head):
+        return True
+    w = _words(text)
+    for m in POSTFIX.finditer(line):
+        before = line[:m.start()]
+        clause = re.split(r"(?<=[.;,])\s+|\.(?=[A-Z])|\s+(?=(?:A|An) [a-z]+ )", before)[-1]
+        cw = _words(" ".join(clause.split()[-14:]))
+        if w and cw and len(w & cw) >= 2 and len(w & cw) / min(len(w), len(cw)) >= 0.6:
+            return True
+    return False
+
+
+def _clean_post(post, j):
+    """Deterministic checks against the advert: preferred is never shown as required, no invented
+    location rules, no filler, and benefits or equity statements are not listed as requirements."""
+    lines = _advert_lines(j)
+    advert = " ".join([j.get("requirements") or "", j.get("responsibilities") or ""]
+                      + (j.get("about_role") or "").split("\n")[1:])      # not our own "is hiring ... based in" line
+    lives = RESIDE.search(advert)
+    keep = []
+    for s in re.split(r"(?<=[.!?])\s+", (post.get("read_first") or "").strip()):
+        if not s:
+            continue
+        if FILLER.search(s):
+            continue
+        if RULE_WHERE.search(s) and not lives:
+            continue                                   # "You must live in Limpopo": the advert sets no such rule
+        hit = _match(s, lines)
+        if NEGATIVE.search(s) and not (hit and NEGATIVE.search(hit[0])):
+            continue                                   # "No licence is needed": the advert does not say so
+        if hit and NEED.search(s) and not PREF.search(s) and _preferred(s, hit):
+            continue
+        keep.append(s)
+    if keep:
+        keep[0] = re.sub(r"^They (must|should|need to) also\b", r"Applicants \1", keep[0])
+        keep[0] = re.sub(r"^They also\b", "Applicants", keep[0])
+    post["read_first"] = " ".join(keep)
+    reqs = []
+    for r in post.get("requirements") or []:
+        if BOILER.search(r):
+            continue
+        hit = _match(r, lines)
+        if hit and BENEFIT_HEAD.search(hit[1]):
+            continue
+        if hit and not PREF.search(r) and _preferred(r, hit):
+            r = r.rstrip(". ") + " (preferred)"
+        reqs.append(r)
+    post["requirements"] = reqs
+    return post
 
 
 def apply_lines(j):
@@ -351,7 +490,7 @@ def render(j):
     if j.get("closing_date"):
         cd=esc(fmt_date(j.get("closing_date")))
         extra=(" · closes today" if dl==0 else f" · {dl} day{'s' if dl!=1 else ''} left") if (soon and dl is not None and dl>=0) else ""
-        chips+=f'<span class="chip {"close-soon" if soon else ""}">Closes {cd}{extra}</span>'
+        chips+=f'<span class="chip {"close-soon" if soon else ""}" id="closeChip" data-close="{esc(j.get("closing_date",""))[:10]}">Closes {cd}{extra}</span>'
     else:
         chips+='<span class="chip">Open until filled</span>'
 
@@ -382,8 +521,7 @@ def render(j):
         how=apply_lines(j)
         if how:
             sections+='<div class="section"><h2>How to apply</h2>'+"".join(f'<p>{esc(l)}</p>' for l in how)+'</div>'
-        if post.get("documents"):
-            sections+='<div class="section"><h2>Documents to prepare</h2><ul>'+li_items(post["documents"])+'</ul></div>'
+        # the post's own document list is merged into "Documents to have ready" below, so a page has one list
         # "Common application mistakes" and "About the employer" are not shown: in checks the model wrote
         # nonsense advice and invented company facts (for example AECI "in construction and manufacturing").
     elif j.get("about_role"):
@@ -404,7 +542,8 @@ def render(j):
                     if j.get("featured","").lower()=="yes" else "")
 
     from job_extras import render_extras
-    extras=render_extras(j, ALL_JOBS, lambda i: re.sub(r'[^A-Za-z0-9_\-]', '-', i or ''), group_for)
+    extras=render_extras(j, ALL_JOBS, lambda i: re.sub(r'[^A-Za-z0-9_\-]', '-', i or ''), group_for,
+                         extra_docs=(post or {}).get("documents") or [])
     grp=group_for(j.get("employer"))
     more=(f'<div class="section"><a href="../employers/{grp["slug"]}.html" style="font-family:Poppins;font-weight:600;font-size:14.5px;color:var(--navy)">'
           f'See all {esc(grp["short"])} jobs →</a></div>') if grp else ""

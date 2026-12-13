@@ -118,18 +118,19 @@ CATEGORY_RULES = [
                 r"psychometr|laborator|"
                 r"dental|health|emergency care|psycholog|occupational therap|speech|audiolog|optometr"),
     ("Legal", r"legal|attorney|advocate|prosecutor|magistrate|law\b|litigation|court"),
-    ("IT", r"\bict\b|information technology|software|network|systems? admin|programmer|developer|"
+    ("IT", r"\bict\b|information technology|software|network (?:admin|engineer|specialist|technician|support|security|controller|analyst)|"
+           r"networking|systems? admin|programmer|developer|"
            r"\bit\b|cyber|data(base)? |business intelligence"),
     ("Engineering", r"engineer|technician|technologist|artisan|electrician|plumber|mechanic|"
                     r"draughts|surveyor|built environment|infrastructure|architect"),
     ("Finance", r"financ|account|audit|budget|treasury|revenue|supply chain|procurement|sourcing|forensic|"
                 r"remuneration|payroll|asset|bookkeep|economist|salar"),
     ("Education", r"educator|teacher|lecturer|principal|education|curriculum|training"),
-    ("Social Services", r"social work|social auxiliary|community development|child and youth care|rehabilitation|"
+    ("Social Services", r"social work|social auxiliary|community development|child and youth care|(?<!credit )(?<!debt )rehabilitation|"
                         r"probation"),
     ("Agriculture", r"agricultur|veterinar|animal|farm|crop|soil|forestry|fisheries|environment|land reform"),
     ("Logistics", r"transport officer|logistic|dock|harbour|fleet|warehouse|stores|driver"),
-    ("Security", r"security|safety|correctional|police|traffic|enforcement|inspector|firefight"),
+    ("Security", r"security|safety|correctional|police|traffic (?:officer|warden|police|law|control)|enforcement|inspector|firefight"),
     ("HR", r"human resource|\bhr\b|labour relations|employee relations|recruitment|organisational development|"
            r"skills development|personnel"),
     ("Admin", r"admin|clerk|secretar|registry|receptionist|office aid|messenger|typist|librar|telecom|"
@@ -289,6 +290,8 @@ def _split_list(item):
     for o in (x for x in out if x):
         if merged and re.match(r"(?:and|or|etc)\b", o, re.I):      # "theory, principles, and practices"
             merged[-1] += ", " + o
+        elif merged and (re.match(r"[a-z]", o) and len(o.split()) <= 3 or re.match(r"\d{4}\s*:", o)):
+            merged[-1] += ", " + o      # "public, scholar, rural transport" / "policies, prescripts, legislation" is one item
         else:
             merged.append(o)
     return merged

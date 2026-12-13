@@ -44,6 +44,7 @@ main{padding:22px 0 60px}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 4px}
 .chip{font-size:12.5px;color:var(--text);background:var(--tint);border:1px solid var(--line-2);border-radius:6px;padding:5px 10px;white-space:nowrap}
 .close-soon{color:#B23B3B;font-weight:600}
+.closed-note{background:#FDECEC;border:1px solid #F3C4C4;color:#8A2A2A;padding:10px 12px;border-radius:8px;margin:10px 0}
 .actions{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 6px}
 .apply{display:inline-flex;align-items:center;gap:8px;font-family:Poppins;font-weight:600;font-size:15px;background:var(--gold);color:var(--navy);border-radius:10px;padding:13px 24px;text-decoration:none}
 .apply:hover{background:var(--gold-600);color:#fff}
@@ -129,7 +130,7 @@ footer.site a{color:var(--navy);text-decoration:none;font-weight:500}
           <div class="d-loc">Secunda, Mpumalanga</div>
         </div>
       </div>
-      <div class="chips"><span class="chip">Market related</span><span class="chip">Engineering</span><span class="chip ">Closes 30 Dec 2026</span></div>
+      <div class="chips"><span class="chip">Market related</span><span class="chip">Engineering</span><span class="chip " id="closeChip" data-close="2026-12-30">Closes 30 Dec 2026</span></div>
       <div class="actions"><a class="apply" href="https://jobs.sasol.com/job/Secunda-Section-Engineer/1465204933/" target="_blank" rel="noopener">Apply on Sasol's official site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></a><button class="share" id="shareBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v7a1 1 0 001 1h14a1 1 0 001-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v14"/></svg><span id="shareLabel">Share this job</span></button></div>
       <p class="handoff">You'll be taken to Sasol's official careers page to apply. OnboardingSA never charges you and never collects your application.</p>
       <div class="section"><h2>About the role</h2><p>To validate correct design methodology and parameters in excavation design and to support overall mine design, to ascertain coal mines stability of Sasol Group mining in line with mine health and safety act.</p></div><div class="section"><h2>Responsibilities</h2><ul><li>Provides expert advice on Operational and Long Term balance regarding safety, cost and production.</li><li>No failures of excavations.</li><li>Create systems (e.g. ground management standard, equipment retrieval standard, mine stability and layout, etc.) which embed safe practices as a natural way of doing things.</li><li>Training and enabling functional specialists as well as operating personnel to understand rock mass risks and lead indicators.</li><li>Distil complicated concepts into simple, visible, practical training material.</li><li>Ensures Long Term stability of critical capital structures and environmentally sensitive areas by the selection of appropriate excavation and pillar design parameters in consideration of the local geological and geotechnical environment.</li><li>Identify, develop and introduce best practices regarding mine design/pillar design, mining methods, support design and monitoring methods, tools and equipment.</li><li>Remain competitive compared to our competitors.</li><li>Solutions established and embedded in the long term.</li><li>Prime responsibility for annual Rock Engineering budget and significant secondary impact on mining cost, production rate-and cost and reserve utilization.</li><li>Delivery against budget and reporting calendar vs target.</li><li>Working capital &amp; cash position vs target, cash flow vs forecast.</li><li>Price and TCO performance vs index and benchmarks.</li><li>Overall accountability for strategy to strive towards best in class safety performance and continuous improvement of key safety metrics to maintain license to operate.</li></ul></div>
@@ -160,6 +161,23 @@ footer.site a{color:var(--navy);text-decoration:none;font-weight:500}
     document.getElementById('shareLabel').textContent='Link copied!';
     setTimeout(function(){ btn.classList.remove('copied'); document.getElementById('shareLabel').textContent='Share this job'; },2000);
   });
+})();
+</script>
+<script>
+(function(){
+  var c=document.getElementById('closeChip'); if(!c) return;
+  var d=c.getAttribute('data-close'); if(!/^\d{4}-\d{2}-\d{2}$/.test(d)) return;
+  var now=new Date(Date.now()+2*3600*1000).toISOString().slice(0,10);   // South African date
+  var left=Math.round((Date.parse(d)-Date.parse(now))/86400000);
+  var base=c.textContent.split(' · ')[0];
+  if(left<0){
+    c.textContent='Closed'; c.className='chip close-soon';
+    var n=document.createElement('p'); n.className='closed-note';
+    n.textContent='This post closed on '+base.replace('Closes ','')+'. Applications are no longer accepted. See the latest jobs on the home page.';
+    var h=document.querySelector('main h1'); if(h&&h.parentNode) h.parentNode.insertBefore(n,h.nextSibling);
+  } else if(left<=7){
+    c.textContent=base+(left===0?' · closes today':' · '+left+' day'+(left===1?'':'s')+' left'); c.className='chip close-soon';
+  } else { c.textContent=base; c.className='chip'; }
 })();
 </script>
 <script type="module" src="../applied.js"></script>

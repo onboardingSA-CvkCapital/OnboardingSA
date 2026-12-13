@@ -45,6 +45,7 @@ main{padding:22px 0 60px}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 4px}
 .chip{font-size:12.5px;color:var(--text);background:var(--tint);border:1px solid var(--line-2);border-radius:6px;padding:5px 10px;white-space:nowrap}
 .close-soon{color:#B23B3B;font-weight:600}
+.closed-note{background:#FDECEC;border:1px solid #F3C4C4;color:#8A2A2A;padding:10px 12px;border-radius:8px;margin:10px 0}
 .actions{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 6px}
 .apply{display:inline-flex;align-items:center;gap:8px;font-family:Poppins;font-weight:600;font-size:15px;background:var(--gold);color:var(--navy);border-radius:10px;padding:13px 24px;text-decoration:none}
 .apply:hover{background:var(--gold-600);color:#fff}
@@ -163,6 +164,23 @@ Experience operating within retail and omni-channel fulfilment environments woul
     document.getElementById('shareLabel').textContent='Link copied!';
     setTimeout(function(){ btn.classList.remove('copied'); document.getElementById('shareLabel').textContent='Share this job'; },2000);
   });
+})();
+</script>
+<script>
+(function(){
+  var c=document.getElementById('closeChip'); if(!c) return;
+  var d=c.getAttribute('data-close'); if(!/^\d{4}-\d{2}-\d{2}$/.test(d)) return;
+  var now=new Date(Date.now()+2*3600*1000).toISOString().slice(0,10);   // South African date
+  var left=Math.round((Date.parse(d)-Date.parse(now))/86400000);
+  var base=c.textContent.split(' · ')[0];
+  if(left<0){
+    c.textContent='Closed'; c.className='chip close-soon';
+    var n=document.createElement('p'); n.className='closed-note';
+    n.textContent='This post closed on '+base.replace('Closes ','')+'. Applications are no longer accepted. See the latest jobs on the home page.';
+    var h=document.querySelector('main h1'); if(h&&h.parentNode) h.parentNode.insertBefore(n,h.nextSibling);
+  } else if(left<=7){
+    c.textContent=base+(left===0?' · closes today':' · '+left+' day'+(left===1?'':'s')+' left'); c.className='chip close-soon';
+  } else { c.textContent=base; c.className='chip'; }
 })();
 </script>
 <script type="module" src="../applied.js"></script>

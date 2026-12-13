@@ -1,5 +1,6 @@
 import json, sys, csv, io, datetime, urllib.request
 import privacy_clean
+import text_clean
 from sa_places import province_of
 import re as _re
 
@@ -55,7 +56,7 @@ def main():
         if not r.get("salary"):
             r["salary"]="Market related"                   # company adverts that don't publish pay
         r["id"]=stable_id(r.get("reference_no",""), title, r.get("employer",""))
-        out.append(privacy_clean.clean_job(r))   # never publish personal contact details
+        out.append(text_clean.clean_job(privacy_clean.clean_job(r)))   # no personal contact details, no OCR junk
     # Two posts must never share an id: they would share one page and all but one would vanish.
     # Eskom's YES posts reuse one reference across towns, so the town makes each id unique.
     from collections import Counter

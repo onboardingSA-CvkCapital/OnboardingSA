@@ -2,7 +2,7 @@ name: Daily job scrape
 
 on:
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '23 22 * * *'   # 00:23 SAST, off the busy hour so GitHub does not delay it by hours
   workflow_dispatch:
 
 permissions:

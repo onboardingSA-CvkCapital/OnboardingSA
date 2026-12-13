@@ -122,38 +122,107 @@ DOCS = [
     (r"\bhpcsa\b|health professions council", "Proof of registration with the Health Professions Council of South Africa (HPCSA)."),
     (r"\bsace\b|council for educators", "Proof of registration with the South African Council for Educators (SACE)."),
     (r"\bsacssp\b|social service professions", "Proof of registration with the South African Council for Social Service Professions (SACSSP)."),
-    (r"\becsa\b|engineering council", "Proof of registration with the Engineering Council of South Africa (ECSA), if you are registered."),
+    (r"\becsa\b|engineering council", "Proof of registration with the Engineering Council of South Africa (ECSA)."),
     (r"\bsapc\b|pharmacy council", "Proof of registration with the South African Pharmacy Council (SAPC)."),
     (r"\bpsira\b", "Your PSIRA registration certificate."),
-    (r"\bsacpcmp\b", "Proof of registration with the SACPCMP, if you are registered."),
-    (r"\bsacnasp\b", "Proof of registration with SACNASP, if you are registered."),
+    (r"\bsacpcmp\b", "Proof of registration with the SACPCMP."),
+    (r"\bsacnasp\b", "Proof of registration with SACNASP."),
+    (r"\beapa\b", "Proof of registration with the Employee Assistance Professionals Association (EAPA-SA)."),
     (r"legal practice council|admitted (as an )?attorney|\blpc\b", "Proof of admission as an attorney or advocate, or registration with the Legal Practice Council."),
     (r"trade test|red seal", "Your trade test certificate (Red Seal). Our <a href=\"../guide-artisan-trade-test.html\">artisan guide</a> explains it."),
-    (r"\bre ?5\b|regulatory exam", "Your RE5 regulatory exam certificate, if you have passed it."),
-    (r"\bfais\b", "Proof of FAIS accreditation or a FAIS-recognised qualification, if you have one."),
-    (r"first aid", "Your first aid certificate, if you have one."),
+    (r"\bre ?5\b|regulatory exam", "Your RE5 regulatory exam certificate."),
+    (r"\bfais\b", "Proof of FAIS accreditation or a FAIS-recognised qualification."),
+    (r"nyukela|sms pre-?entry|senior management service pre-?entry|pre-?entry certificate", "Your Nyukela certificate (SMS pre-entry programme of the National School of Government). It must be in hand before appointment."),
+    (r"persal (?:certificate|course|training)", "Your PERSAL training certificate."),
+    (r"first aid", "Your first aid certificate."),
     (r"security clearance|vetting", None),
 ]
+REGISTER = ("SANC", "HPCSA", "SACE", "SACSSP", "ECSA", "SAPC", "PSIRA", "SACPCMP", "SACNASP", "EAPA-SA")
+OPTIONAL = re.compile(r"advantage|preferab|preferred|preference will be given|desir|beneficial|\bideal|recommended|would be nice|not essential|"
+                      r"if (?:you are |applicable|available)|where applicable|\bmay\b", re.I)
+# a unit or a service, not a requirement: "Driving License Card Account", "driving licence testing"
+NOT_LICENCE = re.compile(r"driving licen[cs]e card account|\bdlca\b|licen[cs]e (?:testing|centre|card)|driving licen[cs]e test", re.I)
+OPTIONAL_NOTE = {"Your RE5": ", if you have passed it", "Proof of FAIS": ", if you have one", "Your first aid": ", if you have one"}
 
 
-def documents(j, src):
-    text = " ".join([j.get("requirements") or "", j.get("about_role") or "", j.get("job_title") or ""])
+def _lines(j):
+    about = (j.get("about_role") or "").split("\n")[1:]          # not the summary line we wrote ("is hiring ... based in ...")
+    text = "\n".join([j.get("requirements") or ""] + about)
+    return [l for l in re.split(r"\n|(?<=[.;])\s+(?=[A-Z])", text) if l.strip()]
+
+
+COVERED = re.compile(r"z83|\bcv\b|curriculum|r[eé]sum[eé]|identity|\bid\b|certified cop|copies|matric|grade 12|senior certificate|"
+                     r"qualification|degree|diploma|registration|licen[cs]e|credit|criminal|check|vetting|reference|application form", re.I)
+
+
+def documents(j, src, extra=()):
+    lines = _lines(j)
     items = ["Your South African ID (or passport and work permit, if the advert accepts them).", "An up-to-date CV."]
     if src == "gov":
         items.insert(0, "A completed and signed Z83 form for this post.")
+    regs = []                                                     # (line index, body name, text)
     for pat, line in DOCS:
-        if not re.search(pat, text, re.I):
-            continue
+        hits = [i for i, l in enumerate(lines) if re.search(pat, l, re.I)]
         if pat.startswith("driver"):
-            code = re.search(r"\bcode\s*\(?\s*(EB|B|EC1|C1|EC|C|A1|A)\b", text, re.I)
+            hits = [i for i in hits if not NOT_LICENCE.search(lines[i])]
+        if not hits:
+            continue
+        optional = all(OPTIONAL.search(lines[i]) for i in hits)
+        if pat.startswith("driver"):
+            code = re.search(r"\bcode\s*\(?\s*(EB|B|EC1|C1|EC|C|A1|A)\b", " ".join(lines[i] for i in hits), re.I)
             line = f"Your valid driver's licence{' (code ' + code.group(1).upper() + ')' if code else ''}. An expired card does not count."
+            if optional:
+                line = "Your driver's licence, if you have one (the advert lists it as an advantage)."
         elif pat.startswith("security"):
             line = "Be ready for security vetting. The employer checks your criminal record and verifies your qualifications."
+        else:
+            body = next((b for b in REGISTER if re.search(r"\(" + re.escape(b) + r"\)|\b" + re.escape(b) + r"\b", line)), None)
+            if body:
+                regs.append((hits, body, line, optional))
+                continue
+            if optional:
+                tail = next((v for k, v in OPTIONAL_NOTE.items() if line.startswith(k)), ", if you have one")
+                line = line.rstrip(".") + tail + " (the advert lists it as an advantage)."
+            else:
+                tail = next((v for k, v in OPTIONAL_NOTE.items() if line.startswith(k) and k in ("Your RE5",)), "")
+                line = line.rstrip(".") + tail + "."
         if line not in items:
             items.append(line)
+    # registrations: "HPCSA or SACSSP or EAPA-SA" in one line means any one of them
+    shared = {}
+    for hits, body, line, optional in regs:
+        for i in hits:
+            shared.setdefault(i, []).append(body)
+    done = set()
+    for hits, body, line, optional in regs:
+        if body in done:
+            continue
+        group = next((shared[i] for i in hits if len(shared[i]) > 1 and re.search(r"\bor\b|/", lines[i], re.I)), None)
+        if group:
+            names = [b for b in group if b not in done]
+            done.update(group)
+            items.append("Proof of registration with one of these bodies: " + ", ".join(names[:-1]) + " or " + names[-1]
+                         + " (the advert accepts any one).")
+            continue
+        done.add(body)
+        if optional:
+            line = line.rstrip(".") + ", if you are registered (the advert lists it as an advantage)."
+        items.append(line)
+    for d in extra:                                               # asked for in this advert, not covered above
+        d = re.sub(r"\s+", " ", str(d)).strip(" .;")
+        if len(d) > 3 and not COVERED.search(d):
+            line = d[0].upper() + d[1:] + "."
+            if line not in items:
+                items.append(esc(line))
     out = "".join(f"<li>{x}</li>" for x in items)
     if src == "gov":
-        out += '<li>Certified copies only if the advert asks for them at this stage. See our <a href="../guide-certified-copies.html">certified copies guide</a>.</li>'
+        alltext = " ".join(j.get(k) or "" for k in ("about_role", "responsibilities", "requirements"))
+        never = re.search(r"certified copies\W+(?:must|should|will)\s*not\s*be\s*submitted|do not (?:submit|attach) (?:any )?certified copies"
+                          r"|certified copies[^.]{0,40}must\s*not", alltext, re.I)
+        if never:
+            out += "<li>Do not attach certified copies: this advert says they must not be sent with the application. Shortlisted candidates bring them later.</li>"
+        else:
+            out += '<li>Certified copies only if the advert asks for them at this stage. See our <a href="../guide-certified-copies.html">certified copies guide</a>.</li>'
     return out
 
 
@@ -163,11 +232,11 @@ GUIDE_RULES = [
     (r"^transnet", "guide-transnet-careers", "Transnet careers explained"),
     (r"\bnurs", "guide-public-sector-nursing", "Nursing posts in the public sector"),
     (r"correctional", "guide-correctional-services-jobs", "Correctional Services jobs"),
-    (r"traffic", "guide-traffic-officer", "Becoming a traffic officer"),
+    (r"traffic (?:officer|warden|police|law)|law enforcement officer|examiner of (?:vehicles|driving)", "guide-traffic-officer", "Becoming a traffic officer"),
     (r"^(capitec|firstrand|standard bank|outsurance)", "guide-bank-jobs", "Getting a job at a bank"),
     (r"^(pick n pay|tfg)", "guide-retail-jobs", "Getting a retail job"),
     (r"learnership", "guide-learnership-stipends", "Learnership allowances"),
-    (r"intern|graduate|trainee|in training", "guide-graduate-programmes", "Graduate programmes and internships"),
+    (r"\bintern(?:s|ships?)?\b|graduate|trainee|in training", "guide-graduate-programmes", "Graduate programmes and internships"),
     (r"artisan|apprentice|electrician|fitter|boilermaker|millwright|plumber|mechanic|welder|rigger", "guide-artisan-trade-test", "Becoming a qualified artisan"),
 ]
 
@@ -211,7 +280,7 @@ def similar(j, all_jobs, safe_id, group_for):
     return "".join(rows)
 
 
-def render_extras(j, all_jobs, safe_id, group_for):
+def render_extras(j, all_jobs, safe_id, group_for, extra_docs=()):
     src = source_of(j)
     pay = what_it_pays(j, src)
     g = guides(j, src)
@@ -221,7 +290,7 @@ def render_extras(j, all_jobs, safe_id, group_for):
     out.append('<div class="prep-grid">')
     if pay:
         out.append(f'<div class="prep-block"><h3>What it pays</h3>{pay}</div>')
-    out.append(f'<div class="prep-block"><h3>Documents to have ready</h3><ul class="chk">{documents(j, src)}</ul></div>')
+    out.append(f'<div class="prep-block"><h3>Documents to have ready</h3><ul class="chk">{documents(j, src, extra_docs)}</ul></div>')
     out.append('</div>')
     if g:
         out.append(f'<div class="prep-block"><h3>Read first</h3><ul class="gl">{g}</ul></div>')

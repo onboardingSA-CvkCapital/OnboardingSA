@@ -44,6 +44,7 @@ main{padding:22px 0 60px}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 4px}
 .chip{font-size:12.5px;color:var(--text);background:var(--tint);border:1px solid var(--line-2);border-radius:6px;padding:5px 10px;white-space:nowrap}
 .close-soon{color:#B23B3B;font-weight:600}
+.closed-note{background:#FDECEC;border:1px solid #F3C4C4;color:#8A2A2A;padding:10px 12px;border-radius:8px;margin:10px 0}
 .actions{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 6px}
 .apply{display:inline-flex;align-items:center;gap:8px;font-family:Poppins;font-weight:600;font-size:15px;background:var(--gold);color:var(--navy);border-radius:10px;padding:13px 24px;text-decoration:none}
 .apply:hover{background:var(--gold-600);color:#fff}
@@ -129,10 +130,10 @@ footer.site a{color:var(--navy);text-decoration:none;font-weight:500}
           <div class="d-loc">Motheo District; CSRT 26/10/2026 (Botshabelo X1 Post); CSRT 27/10/2026 (Ladybrand X1 Post); CSRT 28/10/2026 (Dewetsdorp X1 Post); CSRT…, Free State</div>
         </div>
       </div>
-      <div class="chips"><span class="chip">Permanent</span><span class="chip">Market related</span><span class="chip">Security</span><span class="chip ">Closes 22 Dec 2026</span></div>
+      <div class="chips"><span class="chip">Permanent</span><span class="chip">Market related</span><span class="chip">Security</span><span class="chip " id="closeChip" data-close="2026-12-22">Closes 22 Dec 2026</span></div>
       <div class="actions"><a class="apply" href="https://www.dpsa.gov.za/dpsa2g/documents/vacancies/2026/44/y.pdf" target="_blank" rel="noopener">View the official advert (PDF) <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></a><button class="share" id="shareBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v7a1 1 0 001 1h14a1 1 0 001-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v14"/></svg><span id="shareLabel">Share this job</span></button></div>
       <p class="handoff">Follow the “How to apply” instructions below and quote the reference number. Government posts are free to apply for. OnboardingSA never charges you and never collects your application.</p>
-      <div class="section"><p>The Department of Community Safety, Roads and Transport (Free State) is hiring Provincial Inspector posts in the Free State. These are permanent roles focused on enforcing road traffic and public transport laws.</p><p><strong>Read this first:</strong> You must have a Matric Certificate and a Traffic Officer&#x27;s Diploma. You need 1 year of experience as a registered Traffic Officer. You must have a valid driving licence (code B/C/C/EB/EC/EC1).</p></div><div class="section"><h2>What the role involves</h2><ul><li>Enforce road traffic and public transport laws.</li><li>Implement traffic law enforcement activities.</li><li>Control traffic flow at congested areas.</li><li>Safeguard accident scenes.</li><li>Identify hazardous locations.</li><li>Participate in traffic policing projects.</li><li>Carry out duties of a Peace Officer.</li><li>Issue notices and execute arrests.</li><li>Attend court proceedings.</li><li>Escort abnormal vehicles.</li></ul></div><div class="section"><h2>Minimum requirements</h2><ul><li>Matric Certificate.</li><li>Traffic Officer&#x27;s Diploma. 1 year of practical experience in traffic law enforcement.</li><li>Registered as a Traffic Officer.</li><li>Valid driving licence (code B/C/C/EB/EC/EC1).</li><li>No criminal record.</li><li>Good customer relationship management abilities.</li><li>Knowledge of road traffic and public transport policies.</li><li>Completion of law enforcement documents.</li><li>Knowledge of vehicle inspections and impoundment.</li><li>Knowledge of Firearms and ammunition Act 60/100.</li><li>Knowledge of departmental guidelines on overload control and escort duties (Transport Handbook).</li><li>Ability to work under pressure.</li></ul></div><div class="section"><h2>How to apply</h2><p>How to apply: Motheo District: can also be emailed to this address: E-Recruitment Email: MotheoPI@freetrans.gov.za Xharie District: Applications can also be emailed to this address: E- Recruitment Email: XhariepPI@freetrans.gov.za Lejweleputswa District:can also be emailed to this address: E-Recruitment Email: LejweleputswaPI@freetrans.gov.za Fezile Dabi District: can also be emailed to this address: E-Recruitment Email: FezileDabiPI@freetrans.gov.za Thabo Mofutsanyana District: Applications can also be emailed to this address: E-Recruitment Email: ThaboMofutsanyanaPI@freetrans.gov.za</p><p>Closing date: 22 December 2026 at 16h00.</p></div><div class="section"><h2>Documents to prepare</h2><ul><li>Z83 form</li><li>detailed CV</li></ul></div>
+      <div class="section"><p>The Department of Community Safety, Roads and Transport (Free State) is hiring Provincial Inspector posts in the Free State. These are permanent roles focused on enforcing road traffic and public transport laws.</p><p><strong>Read this first:</strong> You must have a Matric Certificate and a Traffic Officer&#x27;s Diploma. You need 1 year of experience as a registered Traffic Officer. You must have a valid driving licence (code B/C/C/EB/EC/EC1).</p></div><div class="section"><h2>What the role involves</h2><ul><li>Enforce road traffic and public transport laws.</li><li>Implement traffic law enforcement activities.</li><li>Control traffic flow at congested areas.</li><li>Safeguard accident scenes.</li><li>Identify hazardous locations.</li><li>Participate in traffic policing projects.</li><li>Carry out duties of a Peace Officer.</li><li>Issue notices and execute arrests.</li><li>Attend court proceedings.</li><li>Escort abnormal vehicles.</li></ul></div><div class="section"><h2>Minimum requirements</h2><ul><li>Matric Certificate.</li><li>Traffic Officer&#x27;s Diploma. 1 year of practical experience in traffic law enforcement.</li><li>Registered as a Traffic Officer.</li><li>Valid driving licence (code B/C/C/EB/EC/EC1).</li><li>No criminal record.</li><li>Good customer relationship management abilities.</li><li>Knowledge of road traffic and public transport policies.</li><li>Completion of law enforcement documents.</li><li>Knowledge of vehicle inspections and impoundment.</li><li>Knowledge of Firearms and ammunition Act 60/100.</li><li>Knowledge of departmental guidelines on overload control and escort duties (Transport Handbook).</li><li>Ability to work under pressure.</li></ul></div><div class="section"><h2>How to apply</h2><p>How to apply: Motheo District: can also be emailed to this address: E-Recruitment Email: MotheoPI@freetrans.gov.za Xharie District: Applications can also be emailed to this address: E- Recruitment Email: XhariepPI@freetrans.gov.za Lejweleputswa District:can also be emailed to this address: E-Recruitment Email: LejweleputswaPI@freetrans.gov.za Fezile Dabi District: can also be emailed to this address: E-Recruitment Email: FezileDabiPI@freetrans.gov.za Thabo Mofutsanyana District: Applications can also be emailed to this address: E-Recruitment Email: ThaboMofutsanyanaPI@freetrans.gov.za</p><p>Closing date: 22 December 2026 at 16h00.</p></div>
       <div class="section"><a href="../employers/public-works-and-roads-jobs.html" style="font-family:Poppins;font-weight:600;font-size:14.5px;color:var(--navy)">See all Public Works and Roads jobs →</a></div>
       <div class="d-foot"><span>Ref: PSV-2026-44-383</span><span>Posted 4 Dec 2026</span></div>
     </div>
@@ -160,6 +161,23 @@ footer.site a{color:var(--navy);text-decoration:none;font-weight:500}
     document.getElementById('shareLabel').textContent='Link copied!';
     setTimeout(function(){ btn.classList.remove('copied'); document.getElementById('shareLabel').textContent='Share this job'; },2000);
   });
+})();
+</script>
+<script>
+(function(){
+  var c=document.getElementById('closeChip'); if(!c) return;
+  var d=c.getAttribute('data-close'); if(!/^\d{4}-\d{2}-\d{2}$/.test(d)) return;
+  var now=new Date(Date.now()+2*3600*1000).toISOString().slice(0,10);   // South African date
+  var left=Math.round((Date.parse(d)-Date.parse(now))/86400000);
+  var base=c.textContent.split(' · ')[0];
+  if(left<0){
+    c.textContent='Closed'; c.className='chip close-soon';
+    var n=document.createElement('p'); n.className='closed-note';
+    n.textContent='This post closed on '+base.replace('Closes ','')+'. Applications are no longer accepted. See the latest jobs on the home page.';
+    var h=document.querySelector('main h1'); if(h&&h.parentNode) h.parentNode.insertBefore(n,h.nextSibling);
+  } else if(left<=7){
+    c.textContent=base+(left===0?' · closes today':' · '+left+' day'+(left===1?'':'s')+' left'); c.className='chip close-soon';
+  } else { c.textContent=base; c.className='chip'; }
 })();
 </script>
 <script type="module" src="../applied.js"></script>

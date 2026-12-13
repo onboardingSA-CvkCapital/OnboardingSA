@@ -9,12 +9,15 @@ Checks:
   5. no em or en dashes in page text
   6. nothing links to apply.html (not public yet)
   7. job pages built from a post show every post section
+  8. no officer's name (Mr/Mrs/Ms + initials + surname) and no cellphone number on any page
 """
 import glob, html, json, os, re, sys
 
 SITE = "https://www.onboardingsa.co.za"
 AD_OK = re.compile(r"^(guide-[\w-]+|z83)\.html$")
 problems = []
+PERSON = re.compile(r"\b(?i:Mr|Mrs|Ms|Miss)\b\.?\s*/?\s*(?:[A-Z]{1,3}(?:[./]\s*|\s+))+(?:[A-Z][a-z'\-]{2,}|[A-Z]{3,})\b")
+CELL = re.compile(r"(?<!\d)(?:\+27\s?|0)(?:6\d|7\d|8[1-4])[\s.\-]?(?!000[\s.\-]?0000)\d{3}[\s.\-]?\d{4}(?!\d)")   # "072 000 0000" is a guide example
 
 
 def bad(page, msg):
@@ -43,6 +46,9 @@ for p, t in texts.items():
     visible = html.unescape(re.sub(r"<[^>]+>", " ", body))
     if "—" in visible or "–" in visible:
         bad(p, "contains an em or en dash")
+    m = PERSON.search(visible) or CELL.search(visible)
+    if m:
+        bad(p, f"shows a person's name or cellphone number: {m.group(0)!r}")
     has_ads = "adsbygoogle" in t
     if has_ads and not AD_OK.match(os.path.basename(p)) or (has_ads and "/" in p):
         bad(p, "carries ads but is not a guide or the Z83 tool")

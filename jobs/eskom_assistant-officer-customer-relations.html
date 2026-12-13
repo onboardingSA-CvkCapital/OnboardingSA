@@ -44,6 +44,7 @@ main{padding:22px 0 60px}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 4px}
 .chip{font-size:12.5px;color:var(--text);background:var(--tint);border:1px solid var(--line-2);border-radius:6px;padding:5px 10px;white-space:nowrap}
 .close-soon{color:#B23B3B;font-weight:600}
+.closed-note{background:#FDECEC;border:1px solid #F3C4C4;color:#8A2A2A;padding:10px 12px;border-radius:8px;margin:10px 0}
 .actions{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 6px}
 .apply{display:inline-flex;align-items:center;gap:8px;font-family:Poppins;font-weight:600;font-size:15px;background:var(--gold);color:var(--navy);border-radius:10px;padding:13px 24px;text-decoration:none}
 .apply:hover{background:var(--gold-600);color:#fff}
@@ -129,7 +130,7 @@ footer.site a{color:var(--navy);text-decoration:none;font-weight:500}
           <div class="d-loc">Pinetown, KwaZulu-Natal</div>
         </div>
       </div>
-      <div class="chips"><span class="chip">Full-time</span><span class="chip">Market Related</span><span class="chip">Other: Engineering, Technical, Production and Manufacturing</span><span class="chip close-soon">Closes 13 Dec 2026 · closes today</span></div>
+      <div class="chips"><span class="chip">Full-time</span><span class="chip">Market Related</span><span class="chip">Other: Engineering, Technical, Production and Manufacturing</span><span class="chip close-soon" id="closeChip" data-close="2026-12-13">Closes 13 Dec 2026 · closes today</span></div>
       <div class="actions"><a class="apply" href="https://eskomcareers.ci.hr/applicant/index.php?controller=Listings&amp;method=view&amp;listingid=b9763834-5e51-4aee-993f-14b5f4a72762" target="_blank" rel="noopener">Apply on Eskom's official site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></a><button class="share" id="shareBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12v7a1 1 0 001 1h14a1 1 0 001-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v14"/></svg><span id="shareLabel">Share this job</span></button></div>
       <p class="handoff">You'll be taken to Eskom's official careers page to apply. OnboardingSA never charges you and never collects your application.</p>
       <div class="section"><h2>About the role</h2><p>Area of specialization: To establish and maintain customer relations and stakeholder expectations by informing, negotiating and promoting public awarenes on Eskom Transmission business, by liaising between the Transmission Grid, internal and external stakeholders to promote respect by the public of Eskom assets and awareness on safety issues pertaining to supply of electricity. T10</p></div><div class="section"><h2>Responsibilities</h2><ul><li>Key Responsibilities</li><li>Customer interface/Safety/Environment Awareness</li><li>Liaise with internal customers</li><li>Stakeholder/customer relations management</li><li>Skills and Competencies Required</li><li>Behavioural</li><li>Trustworthiness</li><li>Honesty</li><li>Integrity</li><li>Professionalism</li><li>Leadership</li><li>Team Player</li><li>Developing</li><li>Coaching</li><li>Mentoring</li><li>Knowledge</li><li>Transmission maintenance practices and procedures</li><li>Customer relations practices</li><li>Business Management System</li><li>Eskom servitude rights and practices</li><li>Knowledge of OHS act</li><li>Skills</li><li>Communication skills</li><li>Organisational ability</li><li>Negotiation skills</li><li>Leadership skills</li><li>Interpersonal skills</li><li>Computer literate</li><li>Presentation Skills</li><li>Customer interface</li><li>Analytical skills</li><li>Conflict management</li><li>Administration skills</li><li>Driver’s licence code 8 and advanced 4x4 driving skills</li></ul></div><div class="section"><h2>Requirements</h2><ul><li>Minimum Requirements</li><li>Qualification(s)</li><li>National Diploma Marketing/Finance/Commerce/Engineering/Social Science/</li><li>Business Management/Customer Services at NQF 6 with 240 Credits</li><li>Minimum Related Experience</li><li>3 Years Lines &amp; Servitudes Inspections dealing with various stakeholders</li><li>especially in communications and public administration</li></ul></div>
@@ -160,6 +161,23 @@ footer.site a{color:var(--navy);text-decoration:none;font-weight:500}
     document.getElementById('shareLabel').textContent='Link copied!';
     setTimeout(function(){ btn.classList.remove('copied'); document.getElementById('shareLabel').textContent='Share this job'; },2000);
   });
+})();
+</script>
+<script>
+(function(){
+  var c=document.getElementById('closeChip'); if(!c) return;
+  var d=c.getAttribute('data-close'); if(!/^\d{4}-\d{2}-\d{2}$/.test(d)) return;
+  var now=new Date(Date.now()+2*3600*1000).toISOString().slice(0,10);   // South African date
+  var left=Math.round((Date.parse(d)-Date.parse(now))/86400000);
+  var base=c.textContent.split(' · ')[0];
+  if(left<0){
+    c.textContent='Closed'; c.className='chip close-soon';
+    var n=document.createElement('p'); n.className='closed-note';
+    n.textContent='This post closed on '+base.replace('Closes ','')+'. Applications are no longer accepted. See the latest jobs on the home page.';
+    var h=document.querySelector('main h1'); if(h&&h.parentNode) h.parentNode.insertBefore(n,h.nextSibling);
+  } else if(left<=7){
+    c.textContent=base+(left===0?' · closes today':' · '+left+' day'+(left===1?'':'s')+' left'); c.className='chip close-soon';
+  } else { c.textContent=base; c.className='chip'; }
 })();
 </script>
 <script type="module" src="../applied.js"></script>

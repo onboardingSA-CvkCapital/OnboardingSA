@@ -79,6 +79,32 @@ def same_post_elsewhere(jobs):
     return kept
 
 
+def readvertised(jobs):
+    """A post advertised again in a later circular (same employer, same reference, same title) replaces the
+    earlier copy: the new advert often adds requirements, so the old page would show outdated ones.
+    Posts from the same circular (same posted date) are never merged."""
+    newest = {}
+    for j in jobs:
+        for r in quoted_refs(j):
+            if len(r) < 5:
+                continue
+            key = (norm(j.get("employer")), r)
+            newest.setdefault(key, []).append(j)
+    drop = set()
+    for group in newest.values():
+        if len(group) < 2:
+            continue
+        group = sorted(group, key=lambda x: x.get("posted_date") or "", reverse=True)
+        top = group[0]
+        tw = _words(top.get("job_title"))
+        for old in group[1:]:
+            ow = _words(old.get("job_title"))
+            if (old.get("posted_date") or "") < (top.get("posted_date") or "") and tw and ow \
+                    and len(tw & ow) / len(tw | ow) >= 0.6:
+                drop.add(id(old))
+    return [j for j in jobs if id(j) not in drop]
+
+
 def tidy_title(t):
     """'Professional Nurse- Specialty' / 'A - B' -> 'A – B' (leaves 'Pre-Audit' and 'Grade 1 -3' alone)."""
     t = re.sub(r"(?<=[A-Za-z)])-\s+(?=[A-Za-z])|(?<=\w)\s+-\s+(?=\w)", " - ", str(t or ""))
@@ -166,6 +192,7 @@ def main():
         kept.append(j)
 
     kept = same_post_elsewhere(kept)
+    kept = readvertised(kept)
     kept = distinguish_titles(kept)
     removed = before - len(kept)
     with open(SRC, "w", encoding="utf-8") as f:
