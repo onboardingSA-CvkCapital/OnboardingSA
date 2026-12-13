@@ -1,51 +1,55 @@
 {
  "id": "KZNH-NE01-2026-80336",
- "hash": "e195ac86f39a3ad6",
+ "hash": "6fc8089ddb1537f9",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Medical Specialist (Obstetrics & Gynaecology) for a permanent post at Newcastle Regional Hospital. The role involves providing specialist care in Obstetrics & Gynaecology and supporting clinical services.",
-  "read_first": "Applicants must have a tertiary qualification in Health Science (MBChB) and be registered with the HPCSA as a Medical Specialist in Obstetrics & Gynaecology. They must have 5 to 10 years of experience as a Medical Specialist after registration.",
+ "problems": [
+  "not supported by the advert: Medical Specialist Grade 1: R1 395 528.00 to R1 479 723.00 pa",
+  "not supported by the advert: Medical Specialist Grade 2: R1 592 274.00 to R1 688 553.00 pa",
+  "not supported by the advert: Medical Specialist Grade 3: R1 844 151.00 to R2 301 186.00 pa",
+  "not supported by the advert: Employee must sign the commuted overtime contract form annually",
+  "not supported by the advert: Rural allowance 18% of basic salary",
+  "not supported by the advert: Certificate of Service (Proof of Work Experience) from previous and current employer endorsed and stamped by HR must be attached"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Medical Specialist (Grade 1-3) in Obstetrics & Gynaecology. The post is based at Newcastle Regional Hospital in KwaZulu-Natal. The role involves providing specialist care and supporting clinical services in the department.",
+  "read_first": "Applicants must have a Senior Certificate / Grade 12. They must have a tertiary qualification in Health Science (MBChB). They must be registered with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Obstetrics & Gynaecology. They must have 5 years experience for Grade 2 and 10 years experience for Grade 3.",
   "duties": [
-   "Provide care for patients in outpatient and inpatient settings.",
-   "Strengthen Neonatal clinical services.",
-   "Assist with Obstetrics & Gynaecology services coordination.",
-   "Participate in academic training programs.",
-   "Perform and supervise operational research.",
-   "Participate in multi-disciplinary team discussions.",
-   "Provide outreach to PCHs, CHCs and District Hospitals.",
-   "Assist in quality improvement activities.",
-   "Participate in clinical audit and data management.",
-   "Report on key indicators related to Obstetrics and Gynaecology."
+   "Provide specialist care for patients in outpatient and inpatient settings",
+   "Support coordination of Obstetrics & Gynaecology services across different care levels",
+   "Participate in quality improvement activities like clinical audits and data management",
+   "Contribute to academic training for undergraduate and postgraduate students",
+   "Supervise and conduct Obstetrics & Gynaecology research",
+   "Work overtime when required",
+   "Attend meetings and discussions in the Obstetrics & Gynaecology department",
+   "Provide outreach services to PCHs, CHCs and district hospitals",
+   "Deliver neonatal clinical services",
+   "Participate in teaching and academic programs"
   ],
   "requirements": [
-   "Senior Certificate / Grade 12.",
-   "Appropriate qualification for registration with the HPCSA as a Medical Practitioner.",
-   "Appropriate tertiary qualification in Health Science (MBChB).",
-   "Appropriate qualification for registration with the HPCSA as a Medical Specialist in Obstetrics & Gynaecology.",
-   "Current or pending registration with the HPCSA as a Medical Specialist.",
-   "Full registration with the HPCSA as a Medical Specialist required for appointment.",
-   "Sound knowledge within Obstetrics & Gynaecology.",
-   "Knowledge of health and public service legislations, regulations and policies.",
-   "Good communication, leadership, decision making and clinical skills.",
-   "Ability to teach junior doctors and participate in continuing professional development.",
-   "Sound knowledge of clinical procedures and protocols.",
-   "Assessment and management of patients."
+   "Senior Certificate / Grade 12",
+   "Appropriate qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a Medical Practitioner",
+   "Appropriate tertiary qualification in the Health Science (MBChB)",
+   "Appropriate qualification that allows registration with the HPCSA as a Medical Specialist in Obstetrics & Gynaecology",
+   "Current or pending registration with the HPCSA as a Medical Specialist",
+   "Full registration with the HPCSA as a Medical Specialist",
+   "Certificate of Service from previous and current employer endorsed and stamped by HR",
+   "Medical Specialist Grade 1: R1 395 528.00 to R1 479 723.00 pa",
+   "Medical Specialist Grade 2: R1 592 274.00 to R1 688 553.00 pa",
+   "Medical Specialist Grade 3: R1 844 151.00 to R2 301 186.00 pa",
+   "5 years appropriate experience as a Medical Specialist after registration with the HPCSA as a Medical Specialist in Obstetrics & Gynaecology",
+   "10 years appropriate experience as a Medical Specialist after registration with the HPCSA as a Medical Specialist in Obstetrics & Gynaecology"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post at Newcastle Regional Hospital.",
-  "mistakes": [
-   "Including the Certificate of Service (Proof of Work Experience) from previous and current employer, endorsed and stamped by HR. The advert does not mention this as a requirement, so it is not needed."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

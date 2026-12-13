@@ -1,53 +1,50 @@
 {
  "id": "PSV-2026-44-698",
- "hash": "8e5c7d7f1fc6c240",
+ "hash": "00e7395ebb6574aa",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring a Senior Admin Officer: SCM Client Support (Mopani) in Mopani SCM Client Support. The role involves supporting suppliers and managing tendering processes.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 6 qualification in Financial Management or Supply Chain Management. They must have 2 years’ experience in Supply Chain Management or related field.",
+ "problems": [
+  "SACMS is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Provincial Treasury (Limpopo) is hiring a Senior Admin Officer: SCM Client Support (Mopani) based in Mopani SCM Client Support. The role involves providing support to suppliers and managing tendering processes.",
+  "read_first": "Applicants must have a National Senior Certificate. They must have 2 years’ functional experience in Supply Chain Management or related field. They must be registered with the South African Council of Management Scientists (SACMS).",
   "duties": [
-   "Provide tendering advisory support to SMMEs.",
-   "Give information, advice, training and help to suppliers during events.",
-   "Help suppliers access business information from other government institutions.",
-   "Assist walk-ins with tender documents daily.",
-   "Organize community outreach workshops and roadshows.",
-   "Help with logistics during workshops.",
-   "Keep records.",
-   "Support online supplier registration on NCSD.",
-   "Help suppliers update their NCSD profiles.",
-   "Handle CSD registration queries through the call centre."
+   "Provide tendering advisory support to SMME’s",
+   "Give information, advice, training and help to suppliers during Provincial Events",
+   "Help suppliers access business information from other government institutions",
+   "Help walk-ins complete tender documents daily",
+   "Bring together stakeholders for tendering workshops and roadshows",
+   "Help with logistics during tendering workshops",
+   "Keep records",
+   "Support online registration of suppliers on NCSD",
+   "Help walk-in suppliers register on NCSD",
+   "Help walk-in suppliers update their NCSD profile"
   ],
   "requirements": [
-   "National Senior Certificate.",
-   "NQF level 6 qualification in Financial Management/Supply Chain Management or related field as recognized by SAQA. 2 years’ functional experience in Supply Chain Management or related field.",
-   "Knowledge of Public Sector SCM Policies and procedures.",
-   "Knowledge of technical/standards/procedures.",
-   "Knowledge of finance.",
-   "Planning & organising skills.",
-   "Computer skills.",
-   "Knowledge of needs and priorities of department.",
-   "Legal background.",
-   "Ability to interpret and apply policy.",
-   "Communication skills.",
-   "Adaptability during changes to meet goals."
+   "National Senior Certificate",
+   "NQF level 6 qualification in Financial Management/Supply Chain Management or related field as recognized by SAQA",
+   "2 years’ functional experience in Supply Chain Management or related field",
+   "Knowledge of Public Sector SCM Policies and procedures",
+   "Knowledge of technical/standards/procedures",
+   "Knowledge of finance",
+   "Planning & organising",
+   "Computer skills",
+   "Knowledge of needs and priorities of department",
+   "Knowledge of legal background",
+   "Ability to interpret and apply policy",
+   "Communication skill"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is hiring for a permanent post in SCM Client Support.",
-  "mistakes": [
-   "Not quoting the reference number LPT/368. Quote the reference number in your application.",
-   "Not using the new Z83 form. Use the new Z83 form when submitting your application.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

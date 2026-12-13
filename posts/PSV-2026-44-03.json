@@ -1,37 +1,38 @@
 {
  "id": "PSV-2026-44-03",
- "hash": "80d4a4e6ff63bae2",
+ "hash": "5f46a197b391fd4d",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-13",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A valid driver’s license is required."
+  "not supported by the advert: Use the new Z83 form and attach a detailed CV.",
+  "not supported by the advert: Note: EE Target: African Male, Coloured Male, Indian Male and Coloured Female, White Female and Persons with disability."
  ],
  "post": null,
  "draft": {
   "intro": "The Department of Agriculture is hiring a Senior Farm Manager in Stellenbosch, Western Cape. The role involves managing natural resources and agricultural activities on a farm.",
-  "read_first": "Applicants must have a National Diploma in Agriculture (NQF6). They must have at least 2 years’ experience. A valid driver’s license is required. The advert says: EE Target: African Male, Coloured Male, Indian Male and Coloured Female, White Female and Persons with disability.",
+  "read_first": "Applicants must have a National Diploma in Agriculture (NQF6). They must have at least 2 years’ experience. A valid driver’s license is required.",
   "duties": [
    "Manage natural resources",
    "Implement veld management systems",
    "Implement soil conservation",
    "Provide sufficient water supply",
    "Implement crop production systems",
-   "Maintain environmental legislative compliance",
+   "Maintain environmental compliance",
    "Manage day-to-day agricultural activities",
-   "Implement livestock and horticulture management programs",
-   "Cultivate land",
-   "Dispose of farm waste material"
+   "Implement livestock and horticulture programs",
+   "Cultivate land and manage farm waste",
+   "Manage infrastructure projects and facilities"
   ],
   "requirements": [
    "National Diploma in Agriculture (NQF6)",
    "At least 2 years’ appropriate experience",
-   "Operating tools and equipment",
+   "Knowledge of operating tools and equipment",
    "Knowledge of applicable farming methods",
-   "Supervisory and Management",
+   "Supervisory and management skills",
    "Knowledge of project planning",
    "Good communication skills",
    "Planning and organising skills",
@@ -41,7 +42,7 @@
   ],
   "documents": [
    "Z83 form",
-   "CV"
+   "Detailed CV"
   ],
   "about_employer": ""
  },

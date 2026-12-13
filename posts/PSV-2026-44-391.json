@@ -1,44 +1,38 @@
 {
  "id": "PSV-2026-44-391",
- "hash": "132e69f0b4fc0ef9",
+ "hash": "c49e9385dfdc66a0",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Provincial Treasury (Gauteng) is hiring Assistant Directors for Accounting Compliance (Statutory Deductions Management) in Johannesburg. The role involves managing staff, reviewing claim letters, and ensuring compliance with regulations.",
-  "read_first": "Candidates must have a three-year tertiary qualification (NQF level 7) in Accounting or Finance. They must have 3-5 years of experience in Statutory Deductions Management. Experience with PERSAL, BAS and SAP is required.",
+ "problems": [
+  "SAICA is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Provincial Treasury (Gauteng) is hiring two Assistant Director: Accounting Compliance (Statutory Deductions Management) posts in Johannesburg. The job involves managing compliance and ensuring proper handling of statutory deductions.",
+  "read_first": "Applicants must have a three-year tertiary qualification (NQF level 7) in Accounting or Finance. They must have 3-5 years experience in a Statutory Deductions Management environment. Registration with the South African Institute of Chartered Accountants (SAICA) is compulsory.",
   "duties": [
-   "Contribute to innovation and project implementation.",
-   "Manage staff and ensure achievement of Operational Plan targets.",
-   "Review and approve claim letters to each owing department.",
-   "Analyse, identify and break down for each department.",
-   "Recover Interdepartmental debts and facilitate payments to 3rd party creditors.",
-   "Implement process improvement processes.",
-   "Ensure compliancy to ISO 9001, PFMA, Treasury Regulations and other legislations in relations to Statutory Deductions Management and Human Resources Management.",
-   "Prepare inter-departmental statements.",
-   "Provide CFO’s, HR & Finance managers in GPG departments with monthly management reports in relations to Statutory Deductions.",
-   "Identify and prevent or recover fraudulent or incorrect payments."
+   "Contribute to innovation and project implementation."
   ],
+  "Manage staff and ensure achievement of Operational Plan targets.": "Review and approve claim letters to each owing department.",
+  "Analyse, identify and break down for each department.": "Recover Interdepartmental debts and facilitate payments to 3rd party creditors.",
+  "Implement process improvement processes.": "Ensure compliancy to ISO 9001, PFMA, Treasury Regulations and other legislations in relations to Statutory Deductions Management and Human Resources Management.",
+  "Prepare inter-departmental statements.": "Provide CFO’s, HR & Finance managers in GPG departments with monthly management reports in relations to Statutory Deductions.",
+  "Identify and prevent or recover fraudulent or incorrect payments.": "Monthly & Bi-Annual Tax and UIF Reconciliation.",
+  "Resolve challenges on unresolved cases as reported by the Practitioner.": "",
   "requirements": [
-   "A three-year tertiary qualification (NQF level 7) in Accounting/Finance. 3-5 years experience in Statutory Deductions Management environment.",
-   "Experience in use of PERSAL, BAS and SAP.",
-   "Project management will be an advantage."
+   "A three-year tertiary qualification (NQF level 7) in Accounting/Finance."
   ],
+  "3-5 years experience in Statutory Deductions Management environment.": "Experience in use of PERSAL, BAS and SAP.",
+  "Registration with the South African Institute of Chartered Accountants (SAICA) is compulsory.": "",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Gauteng) is based in Johannesburg and is hiring for permanent posts.",
-  "mistakes": [
-   "Mentioning project management as an advantage instead of a requirement. Do not include it as an advantage.",
-   "Not including the reference number REFS/057547 in the application. Include it when submitting your application.",
-   "Not using the new Z83 form. Use the new Z83 form when applying."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

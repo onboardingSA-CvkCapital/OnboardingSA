@@ -1,44 +1,49 @@
 {
  "id": "SB-80406857A-0002",
- "hash": "35005627cc20a922",
+ "hash": "ee6ddb2fecc10676",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-13",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Standard Bank is hiring an Insurance Sales Consultant in Roodepoort, Gauteng. The role involves selling funeral and life insurance products and ensuring quality service.",
-  "read_first": "You must have a NQF 5 qualification in long term insurance. You need 1-2 years experience in funeral or life cover insurance.",
+ "problems": [
+  "not supported by the advert: Completed Matric",
+  "not supported by the advert: NQF 5 (Long term insurance)",
+  "not supported by the advert: 1-2 years experience in funeral or life cover insurance"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Standard Bank is hiring an Insurance Sales Consultant in Roodepoort, Gauteng. The role involves selling funeral and life insurance products and ensuring quality service to customers.",
+  "read_first": "Applicants must have a Matric and NQF 5 qualification in Long term insurance. They must have 1-2 years experience in funeral or life cover insurance.",
   "duties": [
-   "Sell funeral insurance products.",
-   "Sell life insurance products.",
-   "Ensure quality service.",
-   "Develop customer loyalty.",
-   "Manage customer relationships.",
-   "Represent corporate image."
+   "Sell funeral insurance products",
+   "Sell life insurance products",
+   "Provide quality service to customers",
+   "Develop customer relationships",
+   "Maintain a professional corporate image",
+   "Ensure customer loyalty",
+   "Manage customer interactions",
+   "Support sales targets",
+   "Handle customer complaints",
+   "Follow company procedures"
   ],
   "requirements": [
-   "Completed Matric.",
-   "NQF 5 (Long term insurance) qualification.",
-   "Re 5: FAIS aligned qualifications.",
-   "Application & Submission Verification.",
-   "Business Administration Skills.",
-   "Financial Acumen.",
-   "Financial and Accounting Control.",
-   "Financial Management.",
-   "Written Communication.",
-   "Checking Things.",
-   "Developing Expertise.",
-   "Documenting Facts."
+   "Completed Matric",
+   "NQF 5 (Long term insurance)",
+   "1-2 years experience in funeral or life cover insurance",
+   "Business Administration Skills",
+   "Financial Acumen",
+   "Financial and Accounting Control",
+   "Financial Management",
+   "Written Communication",
+   "Application & Submission Verification",
+   "Checking Things",
+   "Developing Expertise",
+   "Documenting Facts"
   ],
   "documents": [],
-  "about_employer": "Standard Bank is a financial services provider.",
-  "mistakes": [
-   "Mentioning FAIS aligned qualifications as a requirement. The advert says it is a Re 5 requirement, not a requirement. Sending an application without the NQF 5 qualification. You must include this qualification in your application."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

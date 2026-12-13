@@ -1,25 +1,21 @@
 {
  "id": "KZNH-UMZIN08-2026-04214",
- "hash": "b6ab205a399eb044",
+ "hash": "d3601bb3d4be542a",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-13",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Attach Proof of previous and/or Current Employment verified, signed and stamped by HR Department/ Employer",
-  "not supported by the advert: Proof of Computer Literacy -- Ms Office (Word, Excel, Outlook & PowerPoint)"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Clinical Programme Coordinator (MCWH). The post is based in Umzinyathi Health District Office, KwaZulu-Natal. The role involves managing maternal, newborn, child and women’s health services.",
-  "read_first": "Applicants must have a Grade 12/Matric certificate. They must have a B Degree or National Diploma in Nursing. They must have at least 7 years of nursing experience after registration with SANC in General Nursing. They must be registered as a Midwife/Accoucheur with SANC. They must have a valid Driver's License - Code 8.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Clinical Programme Coordinator (MCWH). The post is based in Umzinyathi Health District Office and is permanent.",
+  "read_first": "Applicants must have a Grade 12/Matric certificate. They must have a B Degree or National Diploma in Nursing. They must have at least 7 years of nursing experience after registration with SANC. They must be registered as a Midwife/Accoucheur with SANC. They must have a valid Driver's License - Code 8.",
   "duties": [
-   "Provide strategic leadership for Maternal, Newborn, Child and Women’s Health services",
+   "Provide strategic leadership and technical support for Maternal, Newborn, Child and Women’s Health services",
    "Ensure equitable and quality healthcare services for maternal, neonatal, child and women’s health",
    "Develop and monitor the District MNCWH Operational Plan",
-   "Coordinate MNCWH programme activities across Hospitals, CHC and Primary Health Care facilities",
+   "Coordinate MNC,WH programme activities across Hospitals, CHC and Primary Health Care facilities",
    "Provide technical guidance to facility MNCWH coordinators and clinical teams",
    "Coordinate MNCWH review meetings and performance monitoring",
    "Coordinate maternal mortality reviews and monitor implementation of recommendations",
@@ -29,13 +25,13 @@
   ],
   "requirements": [
    "Grade 12/Matric certificate",
-   "B Degree or National Diploma in Nursing",
-   "Minimum of 7 years nursing experience after registration as a Professional Nurse with SANC in General Nursing",
+   "B Degree or National Diploma or equivalent qualification in Nursing",
+   "Minimum of 7 years appropriate nursing experience after registration as a Professional Nurse with SANC in General Nursing",
    "Registration as a Midwife/Accoucheur with SANC",
    "Current Registration with SANC",
    "Valid Driver's License - Code 8",
    "Proof of Computer Literacy -- Ms Office (Word, Excel, Outlook & PowerPoint)",
-   "Attach Proof of previous and/or Current Employment verified, signed and stamped by HR Department/ Employer",
+   "Attach Proof of previous and / or Current Employment verified, signed and stamped by HR Department/ Employer",
    "Supervision and management in a maternity setting",
    "Advanced Midwifery qualification",
    "Strong interpersonal and communication skills",
@@ -43,10 +39,10 @@
   ],
   "documents": [
    "Z83 form",
-   "detailed CV",
-   "Proof of previous and / or Current Employment verified, signed and stamped by HR Department/ Employer"
+   "CV"
   ],
   "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

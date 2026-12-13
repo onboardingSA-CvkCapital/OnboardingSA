@@ -1,15 +1,18 @@
 {
  "id": "PSV-2026-44-490",
- "hash": "9ea9ba9d38cc16bc",
+ "hash": "d603a8a0a31193d0",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-13",
  "tries": 3,
- "failed": false,
- "verified": true,
- "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring an Assistant Director: Local Economic Development in Sekhukhune District. The role involves coordinating LED initiatives and strategies at the municipal and provincial level.",
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring an Assistant Director: Local Economic Development in Sekhukhune District. The role involves coordinating LED initiatives and strategies within the district.",
   "read_first": "Applicants must have Matric plus an undergraduate qualification (NQF Level 6) in Economics/Developmental Studies/Town & Regional Planning or related. They must have at least 3 years of relevant supervisory experience and a valid driver’s license.",
   "duties": [
    "Coordinate the functionality of municipal and provincial LED Forum"
@@ -21,10 +24,8 @@
   ],
   "Minimum (3) years relevant experience at supervisory level”, ": "valid driver’s license”, ",
   "Sound and in-depth knowledge of relevant prescripts”, ": "Application of the legislative framework governing the public service e.g Public Service Act”, ",
-  "Labour Relation Act”, ": "National/LED framework”, ",
-  "MSDP”, ": "Municipal LED strategies”, ",
-  "Provincial Spatial Rationale”, ": "PFMA/MFMA”, ",
-  "Constitution”, ": "White Paper on Local Govt”, ",
+  "Labour Relation Act, National/LED framework, MSDP”, ": "Municipal LED strategies”, ",
+  "Provincial Spatial Rationale, PFMA/MFMA, constitution”, ": "White Paper on Local Govt”, ",
   "National Development Plan & Limpopo Development Plan”, ": "Negotiation skills”, ",
   "Presentation skills”, ": "People management skills”, ",
   "Time management”, ": "Communication, both formal, and informal”, ",
@@ -37,6 +38,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
  "rules": 3
 }

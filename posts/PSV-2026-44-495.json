@@ -1,41 +1,53 @@
 {
  "id": "PSV-2026-44-495",
- "hash": "912750c711fed3e5",
+ "hash": "de8b10d512398339",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-13",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: Coordinate evaluation of Departmental plans, programmes, policies and projects",
+  "not supported by the advert: Coordinate reporting process of the Department",
+  "not supported by the advert: Core And Process",
+  "not supported by the advert: Competencies: Sound and in-depth knowledge of relevant prescripts",
+  "not supported by the advert: Legislative framework governing the public service e.g. Public Service Act",
+  "not supported by the advert: Labour Relation Act, PFMA",
+  "not supported by the advert: Understanding of the public services environment, Strategic Management, HR Matters, finance",
+  "not supported by the advert: Planning and organizing, applicable legislations",
+  "not supported by the advert: Skills & Competencies: Problem solving, Financial Management",
+  "not supported by the advert: Proven Managerial skills, accomplished leader",
+  "not supported by the advert: Advanced strategic planning skills",
+  "not supported by the advert: Research orientated person, confident communicator, information management, data analysis",
+  "not supported by the advert: People management skills, networking skills, innovative thinking",
+  "not supported by the advert: Strategic and conceptual orientation, organisational skills",
+  "not supported by the advert: Adapt,ability to meet the goal during changes, policy formulation"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring an Assistant Director: Institutional Monitoring & Evaluation in Polokwane. The role involves coordinating performance plans and reporting processes for the Department.",
-  "read_first": "Applicants must have Matric plus an undergraduate qualification (NQF Level 6) in Business Management/Social Science/Economic Science/Development Studies or related as recognized by SAQA. They must have a minimum of 3 years relevant experience at supervisory level and a valid driver’s license (with exception of person with disability).",
+  "read_first": "Applicants must have Matric plus an undergraduate qualification (NQF Level 6) in Business Management/Social Science/Economic Science/Development Studies or related. Minimum 3 years relevant experience at supervisory level. A valid driver’s license is required, except for persons with disability.",
   "duties": [
-   "Coordinate Departmental performance plans",
-   "Coordinate evaluation of Departmental plans, programmes, policies and projects",
-   "Coordinate reporting process of the Department"
+   "Coordinate Departmental performance plans"
   ],
+  "Coordinate evaluation of Departmental plans, programmes, policies and projects”, ": "Coordinate reporting process of the Department",
   "requirements": [
-   "Matric plus an undergraduate qualification (NQF Level 6) in Business Management/Social Science/Economic Science/Development Studies or related as recognized by SAQA",
-   "Minimum (3) years relevant experience at supervisory level",
-   "Valid driver’s license (with exception of person with disability)",
-   "Core And Process",
-   "Sound and in-depth knowledge of relevant prescripts",
-   "Legislative framework governing the public service e.g. Public Service Act",
-   "Labour Relation Act",
-   "PFMA",
-   "Understanding of the public services environment",
-   "Strategic Management",
-   "HR Matters",
-   "Finance"
+   "Matric plus an undergraduate qualification (NQF Level 6) in Business Management/Social Science/Economic Science/Development Studies or related as recognized by SAQA"
   ],
+  "Minimum (3) years relevant experience at supervisory level”, ": "valid driver’s license (with exception of person with disability)”, ",
+  "Core And Process”, ": "Competencies: Sound and in-depth knowledge of relevant prescripts”, ",
+  "Legislative framework governing the public service e.g. Public Service Act”, ": "Labour Relation Act, PFMA”, ",
+  "Understanding of the public services environment, Strategic Management, HR Matters, finance”, ": "Planning and organizing, applicable legislations”, ",
+  "Skills & Competencies: Problem solving, Financial Management”, ": "Proven Managerial skills, accomplished leader”, ",
+  "Advanced strategic planning skills”, ": "Research orientated person, confident communicator, information management, data analysis”, ",
+  "People management skills, networking skills, innovative thinking”, ": "Strategic and conceptual orientation, organisational skills”, ",
+  "Adaptability to meet the goal during changes, policy formulation”": "",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
   "about_employer": ""
  },
- "draft": null,
  "rules": 3
 }

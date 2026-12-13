@@ -1,43 +1,32 @@
 {
  "id": "PSV-2026-44-689",
- "hash": "3c0b558465f5a9b1",
+ "hash": "a2b16366dd4b6770",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-13",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Knowledge of fleet management functions.",
-  "not supported by the advert: Interpretation of reports.",
-  "not supported by the advert: Report writing.",
-  "not supported by the advert: Investigation.",
-  "not supported by the advert: Interpretation of policies.",
-  "not supported by the advert: People management.",
-  "not supported by the advert: Planning and organizing.",
-  "not supported by the advert: Time management.",
-  "not supported by the advert: Strategic planning."
- ],
- "post": null,
- "draft": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring an Assistant Director: Transport Services in Polokwane. The role involves managing transport services for the province.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 6 qualification in Transport Management/Logistics. They must have 3 years’ experience in Transport Management. A valid driver’s license is required, except for persons with disabilities.",
+ "problems": [],
+ "post": {
+  "intro": "The Provincial Treasury (Limpopo) is looking for an Assistant Director: Transport Services. The post is based in Polokwane and is permanent.",
+  "read_first": "Applicants must have a National Senior Certificate and an NQF level 6 qualification in Transport Management or Logistics. They must have 3 years of experience in Transport Management. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
    "Manage and maintain GG vehicles. Provide fleet vehicles. Use GG vehicles effectively. Handle accidents on GG vehicles. Manage fleet and fuel claims."
   ],
   "requirements": [
    "National Senior Certificate.",
    "NQF level 6 qualification in Transport Management/Logistics as recognized by SAQA. 3 years’ functional experience in Transport Management.",
-   "Valid vehicle driver’s license (with exception of persons with disabilities).",
+   "Valid vehicle driver’s license.",
    "Knowledge of fleet management functions.",
-   "Interpretation of reports.",
-   "Report writing.",
-   "Investigation.",
+   "Interpretation of reports and report writing.",
    "Interpretation of policies.",
    "People management.",
    "Planning and organizing.",
    "Time management.",
-   "Strategic planning."
+   "Strategic planning.",
+   "Policy analysis.",
+   "Good communication skills."
   ],
   "documents": [
    "Z83 form",
@@ -45,5 +34,6 @@
   ],
   "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

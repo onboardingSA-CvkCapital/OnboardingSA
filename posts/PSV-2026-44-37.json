@@ -1,30 +1,33 @@
 {
  "id": "PSV-2026-44-37",
- "hash": "2d0714d445426552",
+ "hash": "a938807af608e011",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
- "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Correctional Services is looking for a Director: Area Commissioner. The role is based in the Free State and Northern Cape regions. The job involves managing correctional services and ensuring safety within the area.",
-  "read_first": "Applicants must have an undergraduate qualification at NQF level 7 in Public Administration, Law, Criminology, Criminal Justice, Social Sciences or equivalent. They must have 5 years of middle or senior managerial experience. A valid driver’s licence is required.",
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Correctional Services is hiring a Director: Area Commissioner. The post is based in the Free State province, covering areas in the Northern Cape and Western Cape regions. The role involves managing correctional services and ensuring safety within the management area.",
+  "read_first": "Applicants must have an undergraduate qualification at NQF level 7 in Public Administration, Law, Criminology, Criminal Justice, Social Sciences or equivalent. They must also have a certificate for entry into the Senior Management Services from the National School of Government. Five years of experience at a middle or senior managerial level is required.",
   "duties": [
-   "Oversee correctional services and parole boards.",
+   "Oversee the functioning of correctional services and parole boards.",
    "Manage security systems and risk assessments.",
-   "Ensure policies are followed.",
+   "Ensure policies and procedures are followed.",
    "Build relationships with stakeholders.",
    "Handle court appearances for remand detainees.",
    "Manage operational risks.",
-   "Handle human resources, finance and assets.",
+   "Handle human resources, finances, and assets.",
    "Promote social responsibility for offenders.",
    "Manage performance information."
   ],
   "requirements": [
    "Undergraduate qualification at NQF level 7 in Public Administration/Law/Criminology/Criminal Justice/Social Sciences or equivalent as recognized by SAQA.",
-   "Certificate for entry into the Senior Management Services (SMS) from the National School of Government (NSG). 5 years of experience at a middle/senior managerial level.",
+   "Certificate for entry into the Senior Management Services (SMS) obtained from the National School of Government (NSG). 5 years of experience at a middle/senior managerial level.",
    "Computer literate.",
    "Valid driver’s licence.",
    "Knowledge of the South African Criminal Justice System and Correctional Services architecture.",
@@ -40,12 +43,7 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Correctional Services is responsible for managing correctional services and ensuring the effective functioning of incarceration and related programmes.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not quoting the reference numbers. Include HO 2026/12/06, HO 2026/12/07, HO 2026/12/08, HO 2026/12/09 in your application.",
-   "Sending applications by email, post or hand delivery. Submit applications online only at https://careers.dcs.gov.za/"
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 3
 }

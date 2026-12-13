@@ -1,46 +1,52 @@
 {
  "id": "KZNH-KWANDABA-MAN05-2026-4eda6",
- "hash": "8a0a35ce6f0edfd0",
+ "hash": "0c4e648b7aa98da5",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: Grade 1: 4 years experience as General Nurse.",
+  "not supported by the advert: Grade 2: 14 years experience as General Nurse. 10 years experience in PHC after post basic qualification.",
+  "not supported by the advert: Proof of current and previous work experience endorsed by Human resource Department (Certificate of Service) will be required when shortlisted"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Health (KwaZulu-Natal) is looking for a Clinical Nurse Practitioner. The post is based in KwaNdaba and Zamazama Clinics. The role involves providing nursing care and managing clinic operations.",
-  "read_first": "Applicants must have a Senior Certificate/Grade 12. They must have a Diploma/Degree in General nursing/Midwifery plus 1 year post basic qualification. They must have 5 years experience in Primary Health Care nursing. They must be registered with the South African Nursing Council as General Nurse with Midwifery and Primary Health Care Nurse (2026).",
+  "read_first": "Applicants must have a Senior Certificate/Grade 12 and a Diploma/Degree in General nursing or Midwifery. They must have 5 years of experience in Primary Health Care nursing. They must be registered with the South African Nursing Council as a General Nurse with Midwifery and Primary Health Care Nurse. They must have current registration with the SANC.",
   "duties": [
-   "Provide directions and supervision for nursing practice and quality patient care",
-   "Implement standards and practices for quality nursing care programmes",
-   "Strengthen complaints, compliment and suggestion management",
-   "Ensure the facility complies with infection prevention and control policies",
-   "Strengthen ethics, professionalism and Batho Pele principles",
-   "Participate in staff development using EPMDS system and other training programmes",
-   "Ensure accurate data management and understanding of clinic target needs",
-   "Engage in planning and implementation of outreach programmes",
-   "Manage administration and clinical functions including EMTC and HIV and AIDS management",
-   "Maintain complete and accurate nursing records according to legal requirements"
+   "Provide directions and supervision for nursing care.",
+   "Implement quality patient care standards.",
+   "Manage complaints and compliments.",
+   "Ensure infection control and safety policies are followed.",
+   "Promote ethics and professionalism.",
+   "Participate in staff development programs.",
+   "Manage clinic data and target needs.",
+   "Plan and implement outreach programs.",
+   "Handle administrative and clinical functions.",
+   "Maintain nursing records."
   ],
   "requirements": [
-   "Senior Certificate/Grade 12",
-   "Diploma/Degree in General nursing/Midwifery plus 1 year post basic qualification",
-   "Primary Health Care nursing of 05 years recognizable experience",
-   "Minimum of 4 years appropriate/recognizable experience in Nursing after registration as Professional Nurse with the SANC in General Nursing",
-   "Current registration with South African Nursing Council as General Nurse with Midwifery and Primary Health Care Nurse (2026)",
-   "Computer literacy (MS word, Power point, Excel) due to digital programmes in PHC level",
-   "Demonstrate understanding of Nursing Legislation and related Ethical Nursing Practices",
-   "Demonstrate a basic understanding of H.R and Financial Policies and Practices",
-   "Good communication skills and ability to function well within a team",
-   "Good interpersonal skills, good negotiation skills and problem solving skills"
+   "Senior Certificate/Grade 12.",
+   "Diploma/Degree in General nursing/Midwifery. 1 year post basic qualification. 5 years Primary Health Care nursing experience. 4 years experience as General Nurse after registration with SANC.",
+   "Current registration with South African Nursing Council as General Nurse with Midwifery and Primary Health Care Nurse (2026).",
+   "Grade 1: 4 years experience as General Nurse.",
+   "Grade 2: 14 years experience as General Nurse. 10 years experience in PHC after post basic qualification.",
+   "Computer literacy with MS word, Power point, Excel.",
+   "Understanding of Nursing Legislation and ethical practices.",
+   "Understanding of HR and Financial Policies.",
+   "Good communication skills.",
+   "Good interpersonal skills.",
+   "Good negotiation skills.",
+   "Problem solving skills."
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "CV"
   ],
   "about_employer": ""
  },
- "draft": null,
  "rules": 3
 }

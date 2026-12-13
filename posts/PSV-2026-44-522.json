@@ -1,36 +1,16 @@
 {
  "id": "PSV-2026-44-522",
- "hash": "818f797d35c6c1d5",
+ "hash": "f316e493a8fbeda0",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 2,
- "failed": false,
- "verified": true,
- "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring 3 Cleaner: Facilities posts in Polokwane. The job involves cleaning services and maintaining cleaning materials and equipment.",
-  "read_first": "You must have an ABET/AET qualification. You must use the new Z83 form. You must quote reference number COGHSTA 96/26 when applying.",
-  "duties": [
-   "Clean facilities. Maintain cleaning materials. Keep equipment in order. Request cleaning supplies."
-  ],
-  "requirements": [
-   "ABET/AET qualification.",
-   "Communication skills.",
-   "Interpersonal skills.",
-   "Planning skills and Initiative.",
-   "Ability to recognize safety hazards.",
-   "Operation of office equipment and problem solving.",
-   "Ability to work in a team."
-  ],
-  "documents": [
-   "Z83 form",
-   "detailed CV"
-  ],
-  "about_employer": "The employer is the Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo).",
-  "mistakes": [
-   "Not using the new Z83 form. Not attaching a detailed CV. Not quoting reference number COGHSTA 96/26."
-  ]
- },
- "draft": null
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": null,
+ "rules": 3
 }

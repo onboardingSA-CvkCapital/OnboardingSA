@@ -1,44 +1,44 @@
 {
  "id": "PSV-2026-44-334",
- "hash": "dacb1c8a2ed222e7",
+ "hash": "838b3c194b89660c",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring two Biodiversity Officers for Compliance and Monitoring posts. The roles are based in Bloemfontein and Thabo-Mofutsanyana - Sterkfontein Dam.",
-  "read_first": "Applicants must have a Bachelor’s degree or National Diploma in Conservation, Wildlife, Environmental Management, Environmental Sciences or Law. They must have a valid driver’s license.",
+ "problems": [
+  "not supported by the advert: They must have at least three years of relevant experience.",
+  "not supported by the advert: They must be based in the Free State."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring two Biodiversity Officers for Compliance and Monitoring posts. The roles are based in Bloemfontein and Thabo-Mofutsanyana - Sterkfontein Dam. The job involves monitoring compliance with environmental regulations and conducting inspections.",
+  "read_first": "Applicants must have a Bachelor’s degree or National Diploma in Conservation, Wildlife, Environmental Management, Environmental Sciences or Law. They must have at least three years of relevant experience. A valid driver’s license is compulsory. They must be based in the Free State.",
   "duties": [
-   "Monitor compliance with environmental requirements.",
-   "Review permit conditions.",
-   "Conduct site inspections.",
-   "Prepare reports and recommend actions.",
-   "Inspect sectors for compliance.",
-   "Provide input on policies and manuals.",
-   "Investigate complaints and incidents.",
-   "Consult with legal experts.",
-   "Draft compliance notices and fines.",
-   "Attend court proceedings."
+   "Monitor compliance with environmental regulations",
+   "Inspect sites to check for adherence to permits",
+   "Prepare reports on findings and suggest actions",
+   "Conduct inspections to ensure legal compliance",
+   "Respond to complaints and investigate incidents",
+   "Work with legal experts and environmental specialists",
+   "Handle enforcement actions like notices and fines",
+   "Prepare legal documents for court cases",
+   "Collaborate with law enforcement and other agencies",
+   "Promote environmental awareness and justice"
   ],
   "requirements": [
-   "An appropriate Bachelor’s degree or National Diploma in Conservation, Wildlife, Environmental Management, Environmental Sciences or Law.",
-   "Knowledge of the National Environmental Management: Biodiversity Act, 2004 (NEMBA) and other relevant policies.",
-   "Computer literacy.",
-   "A valid driver’s license.",
-   "Experience on investigations is an added advantage."
+   "Bachelor’s degree or National Diploma in Conservation, Wildlife, Environmental Management, Environmental Sciences or Law",
+   "Knowledge of the National Environmental Management: Biodiversity Act, 2004 (NEMBA) and other relevant policies",
+   "Computer literacy",
+   "Valid driver’s license",
+   "Experience in investigations is an added advantage"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is responsible for biodiversity compliance and monitoring in the province.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not quoting the reference numbers. Include DARDEA 10/12/26 and DARDEA 11/12/26 in your application."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 3
 }

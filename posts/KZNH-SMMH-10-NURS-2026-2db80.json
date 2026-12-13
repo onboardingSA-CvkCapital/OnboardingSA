@@ -1,52 +1,43 @@
 {
  "id": "KZNH-SMMH-10-NURS-2026-2db80",
- "hash": "12d542a5d9d4d47a",
+ "hash": "dce60b3841c14e2e",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "HPCSA is not in the advert"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Health (KwaZulu-Natal) is looking for a Professional Nurse General. The post is based at ST MARY’S DISTRICT HOSPITAL MARIANNHILL. The role involves providing quality nursing care and following hospital protocols.",
-  "read_first": "Applicants must have a Midwifery Diploma. They must also know about nursing care processes, the Nursing Act, Health Act, and other legal frameworks. They must be able to communicate well and use a computer.",
+  "read_first": "Applicants must have a Midwifery Diploma. They must have knowledge of nursing care processes and legal frameworks such as the Nursing Act and Health Act. They must be registered with the Health Professions Council of South Africa (HPCSA).",
   "duties": [
+   "Perform quality nursing practice based on evidence.",
    "Assess patient needs and plan care.",
-   "Administer medication and treatments.",
-   "Follow infection control rules.",
+   "Administer treatment and medication correctly.",
+   "Follow infection control and safety protocols.",
    "Keep accurate nursing records.",
-   "Monitor patient safety risks.",
-   "Coordinate professional development.",
-   "Support the Patients’ Rights Charter.",
-   "Manage hospital supplies and equipment.",
-   "Analyse statistics for planning.",
-   "Work with a team of different backgrounds."
+   "Ensure patient safety through good governance.",
+   "Maintain high standards of ethics and professionalism.",
+   "Take part in training and audits.",
+   "Support the Patients’ Rights Charter and Batho Pele Principles.",
+   "Manage surgical supplies and equipment."
   ],
   "requirements": [
    "Midwifery Diploma.",
-   "Knowledge of nursing care processes and procedures, nursing statues and other legal framework such as: Nursing Act, Health Act, Patient’s Rights Charter, Batho Pele Principles, Public Service Regulations, Labour Relation Act, Disciplinary Code and Procedure, etc.",
-   "Communication skills.",
-   "Report writing skills.",
-   "Facilitation skills.",
-   "Co-ordination skills.",
-   "Planning and organizing skills.",
-   "Decision making skills.",
-   "Computer usage skills.",
+   "Knowledge of nursing care processes and procedures, nursing statues and other legal framework such as: Nursing Act, Health Act, Patient’s Rights Charter, Batho Pele Principles, Public Service Regulations, Labour Relation Act, Disciplinary Code and Procedure, etc. Communication, report writing, facilitation, co-ordination, planning & organizing, decision making, computer usage.",
    "Ability to formulate patient related policies.",
    "Basic understanding of HR and Financial policies and procedures.",
-   "Team building skills."
+   "Team building and cross cultural awareness."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent position at ST MARY’S DISTRICT HOSPITAL MARIANNHILL.",
-  "mistakes": [
-   "Not including the reference number SMMH /10/NURS/2026. Add the reference number to your application.",
-   "Not using the new Z83 form. Use the new Z83 form when submitting your application.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 3
 }

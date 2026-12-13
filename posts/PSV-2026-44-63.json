@@ -1,16 +1,22 @@
 {
  "id": "PSV-2026-44-63",
- "hash": "cb493f022250bc9a",
+ "hash": "6ace2c16681001fc",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-13",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Employment and Labour is hiring a Legal Administration Officer in Pretoria. The role involves legal work for the Compensation Fund.",
-  "read_first": "Applicants must have an LLB/BPROC/BCOM LAW/BA LAW degree. They need 2-8 years of legal experience. They must be admitted as an Advocate or Attorney. Priority is given to persons with disability, Indians and Whites.",
+ "problems": [
+  "not supported by the advert: Skills in Legislative and Contract development.",
+  "not supported by the advert: Skills in Negotiation, consensus and Coalition Building.",
+  "not supported by the advert: Skills in Investigation and Critical Evaluation.",
+  "not supported by the advert: Skills in Programme/Project Management."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Employment and Labour is hiring a Legal Administration Officer (Mr3 to Mr5) in Pretoria. The role involves legal work for the Compensation Fund.",
+  "read_first": "Applicants must have an undergraduate qualification (NQF Level 6) in LLB/BPROC/BCOM LAW/BA LAW. They must have 2-8 years of legal experience. They must be admitted as an Advocate or Attorney of the High Court of South Africa.",
   "duties": [
    "Draft contracts for the Fund.",
    "Vet contracts for the Fund.",
@@ -23,28 +29,17 @@
   "requirements": [
    "Undergraduate qualification (NQF Level 6) as recognized by SAQA in LLB/BPROC/BCOM LAW/BA LAW. 2-8 years appropriate post qualification legal experience.",
    "Admission as an Advocate or Attorney of the High Court of South Africa.",
-   "Knowledge of Data Gathering and Analysis.",
-   "Knowledge of Stakeholder Development and Management.",
-   "Knowledge of Litigation Management.",
-   "Knowledge of Compliance and Governance.",
-   "Knowledge of Del and Compensation Fund business strategies and goals.",
-   "Knowledge of COID Act.",
-   "Knowledge of Public Service Regulations.",
-   "Knowledge of Labour Law.",
-   "Knowledge of Constitution Act 108 of 1996 (amended).",
-   "Knowledge of Promotion of Access to Information Act."
+   "Knowledge of Legislative and Law Enforcement.",
+   "Skills in Legislative and Contract development.",
+   "Skills in Negotiation, consensus and Coalition Building.",
+   "Skills in Investigation and Critical Evaluation.",
+   "Skills in Programme/Project Management."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is hiring for a permanent post in the Compensation Fund in Pretoria.",
-  "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not quoting the reference number. Quote HR 5/1/2/3/54."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

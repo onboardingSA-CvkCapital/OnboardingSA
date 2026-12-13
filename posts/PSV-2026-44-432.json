@@ -1,16 +1,19 @@
 {
  "id": "PSV-2026-44-432",
- "hash": "5032cc9df156ec95",
+ "hash": "f7d88b577d89a934",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-13",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Senior Administrative Officer: Asset and Inventory Management. The post is based in Polokwane and involves managing inventory and assets.",
-  "read_first": "Applicants must have a Grade 12 certificate and an NQF level 6 qualification in Logistics Management, Public Management, or Administration. They must have 2-3 years of experience in asset and inventory management.",
+ "problems": [
+  "not supported by the advert: Grade 12."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Senior Administrative Officer: Asset and Inventory Management. The post is based in Polokwane and is permanent.",
+  "read_first": "Applicants must have a Grade 12 certificate and an undergraduate qualification at NQF level 6 in Logistics Management, Public Management, or Administration. They must have 2-3 years’ experience in asset and inventory management.",
   "duties": [
    "Administer inventory database.",
    "Administer capturing of order on Logis System.",
@@ -22,27 +25,23 @@
   ],
   "requirements": [
    "Grade 12.",
-   "NQF level 6 qualification in Logistics Management/Public Management/Administration as recognized by SAQA. 2-3 years’ experience in asset and inventory management.",
-   "Basic knowledge of Asset and Inventory Management Duties, Practices.",
+   "Undergraduate qualification at NQF level 6 in Logistics Management/Public Management/Administration as recognized by SAQA. 2-3 years’ experience in asset and inventory management.",
+   "Knowledge of Asset and Inventory Management Duties, Practices.",
    "Ability to capture data.",
    "Operate a computer and collect statistics.",
-   "Basic knowledge of legislative framework governing the Public Service.",
-   "Basic knowledge of work procedures in terms of the working environment.",
-   "Job Knowledge.",
-   "Computer skills.",
-   "Communication skills.",
+   "Basic knowledge of the legislative framework governing the Public Service.",
+   "Basic knowledge of work procedures in terms of the working environment, Job Knowledge, computer skills, communication skills.",
    "Planning and Organization.",
-   "Interpersonal Relations skills."
+   "Interpersonal Relations skills.",
+   "Flexibility.",
+   "Good verbal and written, teamwork, problem-solving skills.",
+   "Customer service skills."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Polokwane and is responsible for agriculture and rural development in the province.",
-  "mistakes": [
-   "Not quoting the reference number LDARD 56/12/2026. Add the reference number to your application. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

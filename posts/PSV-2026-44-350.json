@@ -1,39 +1,39 @@
 {
  "id": "PSV-2026-44-350",
- "hash": "57b4bee109ffbeff",
+ "hash": "089dbe77333880de",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 2,
- "failed": false,
- "verified": true,
- "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Supply Chain Clerk posts. The job is based in Glen Supply Chain Management and is a permanent position.",
-  "read_first": "Applicants must have Grade 12 or NQF equivalent. No experience or other requirements are mentioned.",
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Supply Chain Clerk posts. The job is based in Glen Supply Chain Management, Free State, and is a permanent position.",
+  "read_first": "Applicants must have Grade 12 or NQF equivalent. No experience is mentioned. No registration is required. No licence is needed. No specific place of residence is mentioned. No age is specified.",
   "duties": [
    "Implement supply chain management practices.",
    "Administer logistics and stores.",
-   "Maintain supply chain processes.",
-   "Handle supply chain enquiries.",
-   "Manage ordering and payments.",
+   "Maintain supply chain management processes.",
+   "Handle ordering and payments.",
    "Track transit in and out.",
    "Manage warehouse operations.",
    "Deal with quotations.",
    "Handle asset disposals.",
-   "Monitor loss control demands."
+   "Control loss demands.",
+   "Manage acquisitions."
   ],
   "requirements": [
-   "Grade 12 or NQF equivalent"
+   "Grade 12 or NQF equivalent."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as specified. Not quoting the reference number SCC/SCM. Include the reference number in your application."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 3
 }

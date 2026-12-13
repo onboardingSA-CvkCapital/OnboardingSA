@@ -1,52 +1,50 @@
 {
  "id": "KZNH-NE09-2026-dc60e",
- "hash": "98d83a52daa534cc",
+ "hash": "a99956357f0ef3c2",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: Certificate of Service (Proof of Work Experience) from previous and current employer endorsed and stamped by HR must be attached"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse Speciality (Grade 1-2) (Paediatrics) at NEWCASTLE REGIONAL HOSPITAL. The role involves providing nursing care to patients in a paediatric specialty unit.",
-  "read_first": "Applicants must have a Diploma or degree in General Nursing. They must be registered with the South African Council as a General Nurse and Midwifery. They must have one year of Post Basic qualification in Child Nursing Science or Neonatology Nursing Science. They must have at least 4 years of experience as a Professional Nurse with SANC.",
+  "read_first": "Applicants must have Matric/Senior Certificate and a Diploma/degree in General Nursing. They must be registered with the South African Council as a General Nurse and Midwifery. Proof of current SANC receipt (2026) is needed. They must have one year Post Basic qualification in Child Nursing Science/Neonatology Nursing Science. Minimum 4 years experience as a Professional Nurse with SANC in General Nursing.",
   "duties": [
-   "Provide nursing care to patients.",
-   "Assist in planning and organizing the specialty unit.",
-   "Manage resources effectively.",
-   "Plan and organize work for yourself and support staff.",
-   "Show concern for patients and advocate for their needs.",
-   "Work with a multi-disciplinary team.",
-   "Communicate effectively with patients, relatives, and colleagues.",
-   "Follow national and professional guidelines.",
-   "Help shape nursing policies.",
-   "Support staff training and development."
+   "Provide nursing care to patients in a paediatric specialty unit",
+   "Plan and organize the objectives of the specialized unit",
+   "Manage resources in the unit to ensure good service delivery",
+   "Plan and organize work for support personnel",
+   "Promote proper treatment and care for patients",
+   "Work with a multi-disciplinary team to provide good nursing care",
+   "Communicate effectively with patients, relatives, supervisors and clinicians",
+   "Follow national, provincial and professional guidelines for safe patient care",
+   "Participate in developing nursing policies and procedures",
+   "Help evaluate staff and monitor training needs"
   ],
   "requirements": [
-   "Matric/ Senior Certificate PLUS.",
-   "Diploma/ degree in General Nursing.",
-   "Registration with the South African Council as a General Nurse and Midwifery.",
-   "Proof of current SANC receipt (2026).",
-   "One (01) year Post Basic qualification in Child Nursing Science/ Neonatology Nursing Science.",
-   "Minimum of 4 years appropriate / recognizable experience in nursing after registration as a Professional Nurse with SANC in General Nursing.",
-   "Certificate of Service (Proof of Work Experience) from previous and current employer endorsed and stamped by HR.",
-   "Knowledge of nursing care process and procedures, and other legal frameworks.",
-   "Good verbal, written communication and report writing skills.",
-   "Decision making and problem-solving skills.",
-   "Conflict management and negotiation skills.",
-   "Knowledge of EPOC."
+   "Matric/Senior Certificate",
+   "Diploma/degree in General Nursing",
+   "Registration with the South African Council as a General Nurse and Midwifery",
+   "E =©Proof of current SANC receipt (2026)",
+   "One (01) year Post Basic qualification in Child Nursing Science/Neonatology Nursing Science",
+   "Minimum 4 years appropriate / recognizable experience in nursing after registration as a Professional Nurse with SANC in General Nursing",
+   "Certificate of Service (Proof of Work Experience) from previous and current employer endorsed and stamped by HR must be attached",
+   "Knowledge of nursing care process and procedures, and other legal frameworks",
+   "Good verbal, written communication and report writing skills",
+   "Decision making and problem-solving skills",
+   "Conflict management and negotiation skills",
+   "Bea team leader"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV",
-   "Certificate of Service (Proof of Work Experience) from previous and current employer endorsed and stamped by HR"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post at NEWCASTLE REGIONAL HOSPITAL.",
-  "mistakes": [
-   "Mentioning 'Bea team leader' which is not in the advert. Remove this from your application."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

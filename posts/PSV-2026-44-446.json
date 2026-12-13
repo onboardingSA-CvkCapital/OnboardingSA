@@ -1,29 +1,32 @@
 {
  "id": "PSV-2026-44-446",
- "hash": "2318e0268e3ef191",
+ "hash": "f3d408a967f41717",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Human Resource Clerk: Personnel Administration. The post is based in Madzivhandila College and involves providing human resources support.",
-  "read_first": "Applicants must have a Grade 12 or equivalent qualification. No specific years of experience are mentioned.",
+ "problems": [
+  "not supported by the advert: Knowledge of Human Resource policies and legislations.",
+  "not supported by the advert: Knowledge of report writing."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is looking for a Human Resource Clerk: Personnel Administration. The post is based in Madzivhandila College, Limpopo, and is permanent.",
+  "read_first": "Applicants must have a Grade 12 or equivalent qualification. No specific years of experience are mentioned. No compulsory registration is required. No licence is needed. No specific place of residence is required. No age is mentioned.",
   "duties": [
-   "Provide human resources support.",
+   "Provide human resources provisioning and utilization services.",
    "Recruit personnel and handle placements.",
    "Facilitate transfers and translations.",
-   "Provide clerical support for personnel administration.",
-   "Implement conditions of service.",
-   "Manage performance reviews."
+   "Provide personnel administration clerical support services.",
+   "Implement conditions of services.",
+   "Manage performance management."
   ],
   "requirements": [
    "Grade 12 or equivalent qualification.",
-   "Relevant appropriate tertiary qualification recognised by SAQA will be an added advantage.",
    "Knowledge of Human Resource policies and legislations.",
-   "Report writing.",
+   "Knowledge of report writing.",
    "Good communication skills (verbal and written).",
    "Computer literacy (MS Office).",
    "Good organizing skills.",
@@ -33,11 +36,7 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Madzivhandila College.",
-  "mistakes": [
-   "Not quoting the reference number LDARD 77/12/2026. Always include the reference number on your application. Not using the new Z83 form. Use the Z83 form as specified."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

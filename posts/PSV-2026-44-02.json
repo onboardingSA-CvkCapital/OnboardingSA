@@ -1,42 +1,23 @@
 {
  "id": "PSV-2026-44-02",
- "hash": "7c19bd0e10022e78",
+ "hash": "160fa55e3598b777",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-13",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "\"requirements\" is missing or empty"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture is hiring a Chief Food Service Manager in Eastern Cape Middelburg. The role involves managing food services at the Grootfontein Agricultural Development Institute.",
+  "intro": "The Department of Agriculture is looking for a Chief Food Service Manager in Middelburg, Eastern Cape. The role involves managing food services at the Grootfontein Agricultural Development Institute.",
   "read_first": "Applicants must have a Grade 12 Certificate and a National Diploma in Hospitality Management (NQF Level 6). They must have at least 3 years’ experience in food service operations. A valid driver’s license is required.",
   "duties": [
-   "Provide nutritious and wholesome meals for the college",
-   "Develop a menu for the hostel",
-   "Address complaints regarding food quality or service",
-   "Ensure food in storage meets adequate levels of nutrition and substance",
-   "Ensure dining experience is satisfactory",
-   "Work with local health unit to eliminate any areas of concern",
-   "Inspect all work areas to ensure that health and safety procedures are maintained",
-   "Manage day to day operations of the college",
-   "Oversee all tasks related to the presentation of food and beverage services",
-   "Organize schedules"
+   "Provide nutritious meals for the college"
   ],
-  "requirements": [
-   "Grade 12 Certificate",
-   "National Diploma in Hospitality Management (NQF Level 6)",
-   "At least 3 years’ experience in food service operations",
-   "Valid driver’s license"
-  ],
-  "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+  "Develop a menu for the hostel”, ": "requirements”: "
  },
  "rules": 3
 }

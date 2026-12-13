@@ -1,46 +1,43 @@
 {
  "id": "PSV-2026-44-433",
- "hash": "a9dacbf70a21b6ee",
+ "hash": "2f4b3d6278676e10",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-13",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Z83 form"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Senior Personnel Practitioner: Human Resource Services. The post is based in Sekhukhune District, Limpopo. The role involves human resource provisioning and utilisation.",
-  "read_first": "Applicants must have a Grade 12 certificate and an undergraduate (NQF level 6) qualification in Human Resource Management, Public Management/Administration or equivalent as recognised by SAQA. They must have at least 2-3 years’ experience in Human Resource Management. A Certificate in PERSAL Training is compulsory. They must use the new Z83 form and attach a detailed CV.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Senior Personnel Practitioner: Human Resource Services. The post is based in Sekhukhune District, Limpopo and is permanent.",
+  "read_first": "Applicants must have a Grade 12 and an undergraduate qualification in Human Resource Management, Public Management/Administration or equivalent. They must have at least 2-3 years’ experience in Human Resource Management. A Certificate in PERSAL Training is compulsory. They must use the new Z83 form and attach a detailed CV.",
   "duties": [
-   "Provide human resource provisioning",
-   "Provide conditions of service",
-   "Provide human resource planning",
-   "Provide human resource information",
-   "Supervise subordinates",
-   "Utilise resources in accordance with relevant directives and legislation"
+   "Provide human resource provisioning and utilisation.",
+   "Provide conditions of service.",
+   "Provide human resource planning and information.",
+   "Supervise subordinates.",
+   "Utilise resources in accordance with relevant directives and legislation."
   ],
   "requirements": [
-   "Grade 12",
-   "Undergraduate (NQF level 6) qualification in Human Resource Management, Public Management/Administration or equivalent as recognised by SAQA",
-   "Certificate in PERSAL Training",
-   "At least 2-3 years’ experience in Human Resource Management environment",
-   "Sound and in-depth knowledge of relevant prescripts and understanding of the legislative framework governing the Public Service i.e Public Service Act, Public Service Regulations, Labour Relations Act, Public Finance Management Act, Pension Law Act, Basic Conditions of Employment Act",
-   "Experience of, and insight into legislation which impacts on Human Resource Management",
-   "Proven extensive experience in Human Management",
-   "Thorough understanding of policy analysis",
-   "People Management",
-   "Financial Management",
-   "Problem Solving",
-   "Planning & organizing"
+   "Grade 12.",
+   "Undergraduate (NQF level 6) qualification in Human Resource Management, Public Management/Administration or equivalent as recognised by SAQA.",
+   "Certificate in PERSAL Training.",
+   "At least 2-3 years’ experience in Human Resource Management environment.",
+   "Sound and in-depth knowledge of relevant prescripts and understanding of the legislative framework governing the Public Service.",
+   "Knowledge of Public Service Act, Public Service Regulations, Labour Relations Act, Public Finance Management Act, Pension Law Act, Basic Conditions of Employment Act.",
+   "Experience of, and insight into legislation which impacts on Human Resource Management.",
+   "Proven extensive experience in Human Management.",
+   "Thorough understanding of policy analysis, People Management, Financial Management, Problem Solving.",
+   "Planning & organizing.",
+   "Time Management.",
+   "Policy analysis and development."
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
   "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

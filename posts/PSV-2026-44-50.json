@@ -1,50 +1,42 @@
 {
  "id": "PSV-2026-44-50",
- "hash": "297c15c4d3681e6f",
+ "hash": "b5a8bc8de7e9963a",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-13",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Manage financial system operations for accurate reporting.",
-  "not supported by the advert: Ensure management of resources in the Directorate.",
-  "not supported by the advert: Requirements: National Treasury Regulations.",
-  "not supported by the advert: White paper on transformation of public services.",
-  "not supported by the advert: Financial Management."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Employment and Labour is hiring a Director: Financial Reporting in Pretoria. The role involves managing financial reporting and compliance within the Compensation Fund.",
-  "read_first": "Applicants must have an undergraduate qualification in Accounting, Finance, Business Management or Administration at NQF level 7. They must have 5 years of managerial experience. No specific residence or age is mentioned.",
+  "read_first": "Applicants must have an undergraduate qualification (NQF level 7) in Accounting/Finance/Business Management or (Administration). They must have 5 years’ functional experience at middle/senior managerial level in financial management environment.",
   "duties": [
-   "Manage the implementation of legislative prescripts and policies."
+   "Manage the implementation and compliance of legislative prescripts, policies and procedures within Financial Reporting Directorate.",
+   "Manage the operations of the financial system and its sub modules to ensure complete and accurate financial reporting.",
+   "Manage a process of compliance with statutory requirements, audit and the policies and procedures management processes.",
+   "Management of the resources in the Directorate."
   ],
-  "Manage financial system operations for accurate reporting.": "Manage compliance with statutory requirements and audit processes.",
-  "Ensure management of resources in the Directorate.": "",
   "requirements": [
-   "Undergraduate qualification (NQF level 7) in Accounting/Finance/Business Management or (Administration)."
+   "Undergraduate qualification (NQF level 7) in Accounting/Finance/Business Management or (Administration). 5 years’ functional experience at middle/senior managerial level in financial management environment.",
+   "Knowledge of Compensation Fund policies, procedures and processes, technical knowledge, relevant stakeholders.",
+   "Financial management models processes and techniques.",
+   "Data and records management.",
+   "Customer Service (Batho Pele Principles).",
+   "Fund Governance and Risk Management.",
+   "Budgeting and Financial Management, COIDA.",
+   "Public Service Regulation.",
+   "Public Service Act.",
+   "Legislative, requirements: National Treasury Regulations.",
+   "Public Finance Management Act (PFMA).",
+   "White paper on transformation of public services."
   ],
-  "5 years’ functional experience at middle/senior managerial level in financial management environment.": "Knowledge of Compensation Fund policies, procedures and processes.",
-  "Technical knowledge.": "Relevant stakeholders.",
-  "Financial management models processes and techniques.": "Data and records management.",
-  "Customer Service (Batho Pele Principles).": "Fund Governance and Risk Management.",
-  "Budgeting and Financial Management.": "COIDA.",
-  "Public Service Regulation.": "Public Service Act.",
-  "Legislative.": "Requirements: National Treasury Regulations.",
-  "Public Finance Management Act (PFMA).": "White paper on transformation of public services.",
-  "Skills: Technical proficiency.": "Communication (verbal and written).",
-  "Managing interpersonal conflict.": "Problem solving.",
-  "People and Performance Management.": "Planning and organising.",
-  "Analytical thinking.": "Decision making.",
-  "Team leadership.": "Negotiation.",
-  "Programme and Project Management.": "Financial Management.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
   "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

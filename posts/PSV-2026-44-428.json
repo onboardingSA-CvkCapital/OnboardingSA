@@ -1,18 +1,15 @@
 {
  "id": "PSV-2026-44-428",
- "hash": "d4126fc7941048ef",
+ "hash": "ce5ea48963f2b380",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-13",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Valid driver’s licence (with the exception of people with disabilities)."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an Epwp Coordinator: Landcare and Landuse Management. The post is based in Vhembe District and involves managing EPWP functions and supporting land rehabilitation activities.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is looking for an EPWP Coordinator: Landcare and Landuse Management. The post is based in Vhembe District, Limpopo, and is permanent.",
   "read_first": "Applicants must have Grade 12 and an NQF level 6 qualification in Natural Resource Management, Environmental Management, Project Management, Agricultural Management, Public Management or an equivalent tertiary qualification. Experience in EPWP environment is an advantage. A valid driver’s licence is required, except for people with disabilities.",
   "duties": [
    "Implement EPWP functions for sector departments and municipalities.",
@@ -22,8 +19,9 @@
   ],
   "requirements": [
    "Grade 12.",
-   "NQF level 6 qualification in Natural Resource Management/Environmental Management/Project Management/Agricultural Management/Public Management or an equivalent tertiary qualification.",
-   "Valid driver’s licence (with the exception of people with disabilities).",
+   "NQF level 6 qualification in Natural Resource Management/Environmental Management/Project Management/Agricultural Management/Public Management or equivalent tertiary qualification.",
+   "Exposure in EPWP environment is an advantage.",
+   "Valid driver’s licence (exception for people with disabilities).",
    "Knowledge of Natural Resource Management and Environmental Management.",
    "Understanding of governmental service delivery environment, teamwork, PFMA, LRA, IDPS, LEGDP, land care, conflict resolution, community development.",
    "Project Management.",
@@ -31,8 +29,7 @@
    "Computer proficiency.",
    "Report writing.",
    "Negotiation skills.",
-   "People Management.",
-   "Financial Management."
+   "People Management."
   ],
   "documents": [
    "Z83 form",
@@ -40,5 +37,6 @@
   ],
   "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

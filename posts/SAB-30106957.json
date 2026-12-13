@@ -1,44 +1,45 @@
 {
  "id": "SAB-30106957",
- "hash": "0c1328884677fe58",
+ "hash": "aeb5cb67d68ecdfa",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 2,
+ "written": "2026-12-13",
+ "tries": 1,
  "failed": false,
  "verified": true,
  "model_error": false,
  "problems": [],
  "post": {
-  "intro": "SAB is hiring a Brewing Electrician based in Alrode Brewery. The role involves ensuring safe, health and environmental procedures are followed and locating plant, equipment, spares and relevant documentation.",
-  "read_first": "Applicants must have Trade Tested N4 Electrical and Electrical Artisan - Trade Tested Training. Minimum 2-3 months on the job training. Ideally 3-6 months on the job training. Manufacturing Basic Maintenance Training Experience.",
+  "intro": "SAB is hiring a Brewing Electrician based in Alrode Brewery. The role involves ensuring electrical systems and equipment operate safely and efficiently in a brewing environment.",
+  "read_first": "Applicants must have a Trade Tested N4 Electrical qualification and be registered as an Electrical Artisan. Minimum 2-3 months on-the-job training is required. Experience of 1-2 years as an Electrical Artisan in a similar industry is compulsory.",
   "duties": [
    "Follow safe, health and environmental procedures.",
    "Locate plant, equipment, spares and relevant documentation.",
-   "Develop shutdown plans related to equipment.",
-   "Present shutdown plans to Planner, Controller and Eng.",
+   "Develop shutdown plans and present to Planner, Controller and Eng.",
    "Work closely with suppliers to ensure components are durable.",
-   "Ensure components last the specified time."
+   "Use Microsoft, SAP and Flow.",
+   "Understand and manage risk related to medium voltage systems.",
+   "Maintain production equipment.",
+   "Support project management activities.",
+   "Ensure compliance with AWS, ATO and 5s standards.",
+   "Understand maintenance pillars."
   ],
   "requirements": [
-   "Trade Tested N4 Electrical.",
+   "Trade Tested N4 Electrical qualification.",
    "Electrical Artisan - Trade Tested Training.",
    "Minimum 2-3 months on the job training.",
    "Ideally 3-6 months on the job training.",
    "Manufacturing Basic Maintenance Training Experience.",
    "Good verbal, sight and hearing abilities. 1-2 years as an Electrical Artisan in similar industry.",
    "Worked on medium voltage (1000v-33 000v).",
-   "Experience in switching and understand risk & mitigation.",
+   "Experience in switching and understanding risk & mitigation.",
+   "Knowledge or experience of working in a production environment particularly in FMCG.",
    "Good project management skills.",
    "Good understanding of AWS, ATO, 5s and Maintenance pillar.",
-   "Ability to use Microsoft, SAP, Flow.",
-   "Management or leadership skills."
+   "Ability to use Microsoft, SAP, Flow."
   ],
   "documents": [],
-  "about_employer": "SAB is hiring for a Brewing Electrician role at Alrode Brewery.",
-  "mistakes": [
-   "Including good verbal, sight and hearing abilities as a requirement. Remove this. Including 1-2 years as an Electrical Artisan in similar industry as a requirement. Remove this. Including worked on medium voltage (1000v-33 000v) as a requirement. Remove this. Including experience in switching and understand risk & mitigation as a requirement. Remove this. Including good project management skills as a requirement. Remove this. Including good understanding of AWS, ATO, 5s and Maintenance pillar as a requirement. Remove this. Including ability to use Microsoft, SAP, Flow as a requirement. Remove this."
-  ]
+  "about_employer": ""
  },
  "draft": null,
- "rules": 2
+ "rules": 3
 }

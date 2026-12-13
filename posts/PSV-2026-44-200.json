@@ -1,50 +1,50 @@
 {
  "id": "PSV-2026-44-200",
- "hash": "86aa6a33695fb9fb",
+ "hash": "465a31bb7e88bcde",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Trade, Industry and Competition is looking for a Deputy Director: Hrm (Conditions of Service) in Pretoria. The role involves managing HRM conditions of service and staff movements.",
-  "read_first": "Applicants must have a qualification at NQF level 7 in Human Resource Management or related field. They must have 3-5 years’ management experience in HR. Preference is given to Coloured males, Coloured females and White males.",
+ "problems": [
+  "not supported by the advert: Registration with the South African Association of Personnel Management is compulsory."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Trade, Industry and Competition is looking for a Deputy Director: Hrm (Conditions of Service) in Pretoria. This is a permanent position that involves managing HRM conditions of service and staff movements.",
+  "read_first": "Applicants must have a qualification at NQF level 7 in Human Resource Management or related field. They must have 3-5 years’ management experience in HR. Registration with the South African Association of Personnel Management is compulsory. Preference will be given to Coloured males, Coloured females and White males.",
   "duties": [
-   "Manage implementation of conditions of service and staff movements.",
-   "Manage turnaround times for appointments, transfers, promotions, allowances, secondments, pensions, etc.",
-   "Process and reconcile leave applications.",
-   "Ensure employees are paid correctly.",
-   "Payout pensions to employees leaving.",
-   "Liaise with stakeholders for employee benefits.",
-   "Manage Service Level Agreement with PILIR Health Risk Manager.",
-   "Provide inputs for annual report and financial statements.",
-   "Maintain personnel data records.",
-   "Report on turnaround times and leave utilisation."
+   "Manage the implementation of conditions of service and staff movements",
+   "Process and reconcile leave applications",
+   "Ensure employees are paid on the correct salary levels",
+   "Payout pensions to employees leaving the DTIC",
+   "Liaise with stakeholders to improve employee benefits",
+   "Manage the Service Level Agreement with the PILIR Health Risk Manager",
+   "Provide inputs for the DTIC annual report",
+   "Compile statistical reports on personnel data",
+   "Report on turnaround times and transaction nature",
+   "Develop and review HR policies and procedures"
   ],
   "requirements": [
-   "Qualification at NQF level 7 in Human Resource Management/Public Management or relevant qualification. 3-5 years’ management experience in HR environment.",
-   "Computer Literacy (Microsoft Office Packages).",
-   "Competency-based interview training.",
-   "Project Management.",
-   "Knowledge of legislative and regulatory framework.",
-   "Management experience in conditions of service and employee benefits.",
-   "Experience with appointments, promotions, transfers, secondments, salary adjustments, allowances, leave, pensions, job evaluation and performance management.",
-   "Experience in leave administration, reconciliation, liabilities, incapacity leave and service provider performance.",
-   "Experience in managing HR information systems, including PERSAL, data integrity, reconciliations, exception reporting and discrepancy correction.",
-   "Experience in compiling and analysing HR statistics, management reports, financial statement inputs, and reports on employee benefits, leave and service delivery turnaround times.",
-   "Experience in HR policy research, development and review of conditions of service policies, delegations and standard operating procedures, and advising management on their application.",
-   "Experience in managing HR audit findings, implementing corrective action plans, assessing operational risks and developing internal controls, including segregation of duties, system access controls and records management."
+   "Qualification at NQF level 7 in Human Resource Management/Public Management or relevant qualification",
+   "3-5 years’ management experience in HR environment",
+   "Computer Literacy (Microsoft Office Packages)",
+   "Competency-based interview training, Project Management",
+   "Knowledge of legislative and regulatory framework",
+   "Management experience in conditions of service and employee benefits",
+   "Experience in managing leave administration and reconciliation",
+   "Experience in managing HR information systems, including PERSAL",
+   "Experience in compiling and analysing HR statistics and reports",
+   "Experience in HR policy research and development",
+   "Experience in managing HR audit findings and corrective action plans",
+   "Knowledge of Public Service Act, Public Service Regulations, DPSA prescripts, PFMA, Treasury Regulations and PAJA"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Trade, Industry and Competition is based in Pretoria and offers a permanent position paying R932,292 a year.",
-  "mistakes": [
-   "Not including the reference number in the subject line. Add the reference number when sending the application. Sending an incomplete application. Ensure you include the Z83 form and detailed CV."
-  ]
+  "about_employer": ""
  },
- "verified": true
+ "rules": 3
 }

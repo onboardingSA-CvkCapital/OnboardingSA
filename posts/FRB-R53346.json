@@ -1,47 +1,47 @@
 {
  "id": "FRB-R53346",
- "hash": "6b58545256dc90db",
+ "hash": "105721c1c5c9540e",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
- "model_error": false,
- "problems": [],
- "post": {
-  "intro": "FirstRand is hiring a Business External Sales and Service Advisor Lead in Johannesburg. The role involves driving sales performance and building customer relationships.",
-  "read_first": "You must have completed a FSCA recognized FAIS relevant NQF Level 5 Qualification or high qualification. You must have completed First Level Regulatory Examination.",
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: timed out"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "FirstRand is hiring a Business External Sales and Service Advisor Lead in Johannesburg, Gauteng. The role involves driving sales performance and building customer relationships.",
+  "read_first": "Applicants must have completed a FSCA recognized FAIS relevant NQF Level 5 Qualification or high qualification. They must also have completed the First Level Regulatory Examination.",
   "duties": [
-   "Apply sales processes to achieve targets and build client relationships.",
-   "Build and sustain customer relationships through effective engagement.",
-   "Contribute to team success by meeting objectives.",
-   "Deliver exceptional service that exceeds client expectations.",
-   "Maximize cross sell opportunities and strengthen client relationships.",
-   "Maintain expert knowledge on products and processes.",
-   "Understand and comply with governance requirements.",
-   "Retrieve qualified leads and make contact with customers.",
-   "Contact prospective clients and sell banking products.",
-   "Deliver end-to-end client management process."
+   "Apply sales processes to achieve targets and build client relationships",
+   "Engage with customers to deliver exceptional service",
+   "Support team success by meeting objectives",
+   "Maintain expert knowledge on products and processes",
+   "Retrieve qualified leads from internal sales pipeline",
+   "Contact existing or new customers to generate sales",
+   "Sell banking products to achieve targets",
+   "Manage end-to-end client processes from application to post-sale",
+   "Analyse competitor information and market trends",
+   "Track and control sales activities to meet targets"
   ],
   "requirements": [
-   "Completed a FSCA recognized FAIS relevant NQF Level 5 Qualification or high qualification.",
-   "Completed First Level Regulatory Examination.",
-   "Credit record check in accordance with National Credit Act (NCA).",
-   "Understand, read, and anticipate the market and clients’ needs to design and deliver innovative, customized value adding solutions to portfolio of clients.",
-   "Deliver exceptional service that exceeds clients’ expectations through proactive, innovative, and appropriate solutions.",
-   "Maximise Business Portfolio cross sell opportunities and strengthen client relationships.",
-   "Maintenance of expert knowledge on specific products, pricing, application procedure, processing, and timelines in order to drive and achieve relevant sales targets.",
-   "Understand reasons for and comply with governance in terms of legislation and audit requirements.",
-   "Retrieve all qualified leads from internal channel sales pipeline and make contact with existing or new customer to generate a sale.",
-   "Source new leads through external contacts and other channels to increase customer base if required.",
-   "Contact prospective clients and sell appropriate banking products in order to achieve sales targets.",
-   "Deliver the end-to-end client management process through continuous engagement with the client on process milestones, selling the FNB value proposition, facilitating the application process on behalf of the client, prepare the proposal to credit, manage internal dependencies, close the deal and manage post sales queries when relevant."
+   "Completed a FSCA recognized FAIS relevant NQF Level 5 Qualification or high qualification",
+   "Completed First Level Regulatory Examination",
+   "Achievement of targets for business",
+   "Understand, read, and anticipate the market and clients’ needs to design and deliver innovative, customized value adding solutions to portfolio of clients",
+   "Deliver exceptional service that exceeds clients’ expectations through proactive, innovative, and appropriate solutions",
+   "Maximise Business Portfolio cross sell opportunities and strengthen client relationships",
+   "Maintenance of expert knowledge on specific products, pricing, application procedure, processing, and timelines in order to drive and achieve relevant sales targets",
+   "Understand reasons for and comply with governance in terms of legislation and audit requirements",
+   "Retrieve all qualified leads from internal channel sales pipeline and make contact with existing or new customer to generate a sale",
+   "Source new leads through external contacts and other channels to increase customer base if required",
+   "Contact prospective clients and sell appropriate banking products in order to achieve sales targets",
+   "Deliver the end-to-end client management process through continuous engagement with the client on process milestones, selling the FNB value proposition, facilitating the application process on behalf of the client, prepare the proposal to credit, manage internal dependencies, close the deal and manage post sales queries when relevant"
   ],
   "documents": [],
-  "about_employer": "FirstRand is a financial services company based in Johannesburg.",
-  "mistakes": [
-   "Not completing the FSCA recognized FAIS relevant NQF Level 5 Qualification or high qualification. Not completing First Level Regulatory Examination. Not providing credit record check in accordance with National Credit Act (NCA)."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 3
 }

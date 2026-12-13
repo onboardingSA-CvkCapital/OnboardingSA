@@ -1,20 +1,23 @@
 {
  "id": "PSV-2026-44-470",
- "hash": "3c90104aaaa61f12",
+ "hash": "a67cd504ffe0298e",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring cleaners. The job involves cleaning offices, storerooms, and other areas. The post is permanent.",
-  "read_first": "Applicants must have a Grade 10 qualification or equivalent. They must be able to read and write. No specific experience is mentioned.",
+ "problems": [
+  "not supported by the advert: Must know Batho Pele Principles"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring 9 cleaners. The job involves cleaning offices, storerooms, and other areas in different districts and the head office in Polokwane.",
+  "read_first": "Applicants must have a Grade 10 or equivalent qualification. No experience is required. Must know Batho Pele Principles. Must be able to read and write.",
   "duties": [
    "Clean offices, storerooms, corridors, elevators, and boardrooms",
    "Dust and take out waste during meetings",
-   "Refill aqua coolers",
+   "Refill aqua cooler/s",
    "Wash walls and windows",
    "Clean equipment and machinery",
    "Clean windows and kitchen utensils",
@@ -27,27 +30,21 @@
    "Grade 10 or equivalent qualification",
    "Ability to read and write",
    "Communication skills",
-   "Good interpersonal relations and knowledge of Batho Pele Principles",
+   "Good interpersonal relations",
+   "Knowledge of Batho Pele Principles",
    "Knowledge of cleaning products/materials and equipment",
    "Knowledge of operating cleaning equipment",
    "Good interpersonal skills",
    "Ability to work under pressure",
    "Teamwork",
    "Client focus and responsiveness",
-   "Be able to perform manual work",
-   "Show commitment and loyalty"
+   "Ability to perform manual work"
   ],
   "documents": [
    "Z83 form",
    "Detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is hiring 9 Cleaner posts. This is a permanent post, paying R144,024 a year.",
-  "mistakes": [
-   "Not quoting the reference number. Quote LDARD 129/12/2026, LDARD 130/12/2026, LDARD 131/12/2026, LDARD 132/12/2026, LDARD 133/12/2026, or LDARD 134/12/2026.",
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-   "Not applying by the closing date. Apply by 21 December 2026 at 16:00 (walk-in) or 00:00 (online)."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

@@ -1,48 +1,47 @@
 {
  "id": "PSV-2026-44-626",
- "hash": "178e8a9e8a596544",
+ "hash": "675901c06dfa8c55",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-13",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (Limpopo) is hiring Artisan Grade A - C (Shifts) in Vhembe District Office, Plumber, Carpenter, Pietersburg Hospital, Elim Hospital, Mopani District. The job involves maintaining and repairing technical faults in different areas.",
-  "read_first": "Applicants must have a Trade Test Certificate. Grade A requires 0 - 16 years of experience. Grade B requires 18 to 32 years of experience. Grade C requires 33 years and above of experience. Use the new Z83 form and attach a detailed CV.",
+ "problems": [
+  "not supported by the advert: Willingness to perform standby duties after hours, over weekends, public holidays and Overtime or when the need arises",
+  "not supported by the advert: Knowledge and Skills Technical analysis knowledge, technical report writing skills",
+  "not supported by the advert: Computer-aided technical applications, good communication, and computer literacy skills. (Word, Excel, Outlook).",
+  "not supported by the advert: Knowledge of legal compliance, Production, process knowledge and skill, Able to read and interpret manufacturing and architectural drawings.",
+  "not supported by the advert: Knowledge and experience regarding compliance with Occupational Health and Safety Act workplace is essential."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (Limpopo) is hiring Artisan Grade A - C (Shifts) posts. These are permanent roles in Vhembe District Office, Plumber, Carpenter, Pietersburg Hospital, Elim Hospital, and Mopani District.",
+  "read_first": "Applicants must have a Trade Test Certificate. Grade A requires 0 - 16 years of experience. Grade B requires 18 to 32 years of experience. Grade C requires 33 years and above of experience. A valid driver’s license is required, except for people with disabilities.",
   "duties": [
    "Maintain and repair technical faults.",
-   "Test repair equipment against specifications.",
-   "Service equipment.",
-   "Keep job records of maintained and repaired faults.",
-   "Manage and supervise Human Resources."
+   "Test repair equipment and facilities.",
+   "Service equipment and facilities.",
+   "Keep a record of maintained and repaired faults.",
+   "Manage Human Resources."
   ],
   "requirements": [
-   "Qualification and Experience: Appropriate Trade Test Certificate.",
+   "Appropriate Trade Test Certificate.",
    "Grade A: 0 - 16 years of appropriate experience in the area after obtaining the relevant trade experience.",
    "Grade B: 18 to 32 years of appropriate experience in the area after obtaining the relevant Trade experience.",
    "Grade C: 33 years and above appropriate experience in the area after obtaining the relevant Trade experience.",
    "Willingness to perform standby duties after hours, over weekends, public holidays and Overtime or when the need arises.",
    "Computer literacy, including MS Outlook, Word, Excel and PowerPoint, as well as Proficiency in Virtual Meeting Platforms.",
-   "Valid driver’s license, except for people with disabilities.",
    "Knowledge and Skills Technical analysis knowledge, technical report writing skills.",
    "Computer-aided technical applications, good communication, and computer literacy skills. (Word, Excel, Outlook).",
    "Knowledge of legal compliance, Production, process knowledge and skill, Able to read and interpret manufacturing and architectural drawings.",
-   "Knowledge and experience regarding compliance with Occupational Health and Safety Act workplace is essential.",
-   "Budgeting and Financial Management."
+   "Knowledge and experience regarding compliance with Occupational Health and Safety Act workplace is essential."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is hiring Artisan Grade A - C (Shifts) posts. This is a permanent post, paying R253,341 a year.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not including the Trade Test Certificate. Include the Trade Test Certificate."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

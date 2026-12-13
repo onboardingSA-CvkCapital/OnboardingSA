@@ -1,36 +1,40 @@
 {
  "id": "PSV-2026-44-314",
- "hash": "5034054e356e235c",
+ "hash": "596c7f1034c0c2ec",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring a Registry Clerk Asset Management (Production) in Chris Hani District (Komani). The role involves managing registry services and handling mail and correspondence.",
-  "read_first": "Applicants must have a National Senior Certificate. A Diploma/Degree (NQF level 6) in Records Management, Public Administration or Public Management is an added advantage. A valid driving license is an added advantage.",
+ "problems": [
+  "not supported by the advert: A Diploma/Degree (NQF level 6) in Records Management, Public Administration or Public Management will be an added advantage.",
+  "not supported by the advert: Exposure in the field will be an added advantage.",
+  "not supported by the advert: A valid driving license will be an added advantage.",
+  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is looking for a Registry Clerk Asset Management (Production). The post is based in Chris Hani District (Komani), Eastern Cape. The role involves managing registry services and handling mail and correspondence.",
+  "read_first": "Applicants must have a National Senior Certificate. No minimum years of experience are stated. No compulsory registration is mentioned. No specific licence is required. No mention of where you must live. No age requirement is stated.",
   "duties": [
    "Provide registry counter services",
    "Attend to clients",
-   "Handle telephonic and other enquiries",
+   "Handle telephonic and other enquiries received",
    "Receive and register hand delivered mail/files",
    "Handle incoming and outgoing correspondence",
    "Receive all mail",
    "Sort, register and dispatch mail",
    "Distribute notices on registry issues",
    "Render effective filing and record management services",
-   "Open and close files according to record classification system"
+   "Opening and close files according to record classification system"
   ],
   "requirements": [
    "National Senior Certificate",
-   "A Diploma/Degree (NQF level 6) in Records Management, Public Administration or Public Management will be an added advantage",
-   "Exposure in the field will be an added advantage",
    "Knowledge of SCM procedures and processes, registry duties, practices as well as the ability to capture data, and operate computer",
    "Working knowledge and understanding of the legislative framework governing the Public Service",
    "Knowledge of storage and retrieval procedures in terms of the working environment",
-   "Understanding of the work in Good written and verbal communication",
+   "Good written and verbal communication",
    "Acceptable report writing skills",
    "Computer literacy",
    "Ability to ensure maximum level of confidentiality"
@@ -39,11 +43,7 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is responsible for managing sport, recreation, arts and culture services in the Eastern Cape.",
-  "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form and attach it with your application.",
-   "Sending applications after the closing date. Applications received after 21 December 2026 will not be considered."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 3
 }

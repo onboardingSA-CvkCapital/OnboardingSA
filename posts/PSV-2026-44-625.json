@@ -1,50 +1,52 @@
 {
  "id": "PSV-2026-44-625",
- "hash": "5bc146783608814f",
+ "hash": "d903330d03b7eb80",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-13",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A National Senior Certificate/Grade 12/Matric plus an appropriate qualification that allows registration with South African Pharmacy Council as Pharmacist Assistant (Post Basic).",
-  "not supported by the advert: Current registration with the South African Pharmacy Council (SAPC) as a Pharmacist Assistant Post Basic.",
-  "not supported by the advert: Valid driver’s license except for people with disabilities."
+  "not supported by the advert: Valid driver’s license except for people with disabilities",
+  "not supported by the advert: Knowledge of Pharmacy Act and Regulations",
+  "not supported by the advert: Knowledge of Medicines and Related Substances Control Act"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health (Limpopo) is hiring Pharmacist Assistant (Post Basic): Grade 1 -3 (Shifts) in Limpopo. The job involves managing stock, ordering items, and providing reports.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus a qualification for registration with the South African Pharmacy Council as Pharmacist Assistant (Post Basic). They must also be currently registered with the South African Pharmacy Council (SAPC) as a Pharmacist Assistant Post Basic.",
+  "intro": "The Department of Health (Limpopo) is hiring Pharmacist Assistant (Post Basic): Grade 1 -3 (Shifts) in Limpopo. The role involves managing stock, issuing medication, and supporting pharmacy operations.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus a qualification for registration with the South African Pharmacy Council as Pharmacist Assistant (Post Basic). They must be currently registered with the South African Pharmacy Council (SAPC) as a Pharmacist Assistant Post Basic.",
   "duties": [
-   "Order items as authorized by the Nursing Manager.",
-   "Confirm and follow up on all orders with DEPOT.",
-   "Provide weekly reports on stock availability.",
-   "Receive stock from depot/hospitals.",
-   "Issue stock to cubicles and patients.",
-   "Receive and issue stock using picking lists.",
-   "Record and report excessive stock and deviations to the Depot.",
-   "Assist in maintaining a pharmaceutical stock control system.",
-   "Manage stock to avoid expired stock.",
-   "Coordinate pay-point helpdesk services."
+   "Order items as authorized by the Nursing Manager",
+   "Confirm and follow up on all orders with DEPOT",
+   "Provide weekly reports on stock availability",
+   "Receive stock from depot/hospitals",
+   "Capture stock on the stock cards",
+   "Issue stock to cubicles and patients",
+   "Record and report excessive stock and deviations to the Depot",
+   "Assist in maintaining a pharmaceutical stock control system",
+   "Manage stock to avoid expired stock",
+   "Coordinate pay-point helpdesk services"
   ],
   "requirements": [
-   "A National Senior Certificate/Grade 12/Matric plus an appropriate qualification that allows registration with South African Pharmacy Council as Pharmacist Assistant (Post Basic).",
-   "Current registration with the South African Pharmacy Council (SAPC) as a Pharmacist Assistant Post Basic.",
-   "Ability to travel to all facilities within the cluster.",
-   "Willingness to do after-hours work and be on call including shift work.",
-   "Computer literacy including MS Outlook, Word, Excel and PowerPoint.",
-   "Literacy in virtual meeting platforms.",
-   "Valid driver’s license except for people with disabilities."
+   "A National Senior Certificate/Grade 12/Matric plus an appropriate qualification that allows registration with South African Pharmacy Council as Pharmacist Assistant (Post Basic)",
+   "Current registration with the South African Pharmacy Council (SAPC) as a Pharmactic Assistant Post Basic",
+   "Ability to travel to all facilities within the cluster",
+   "Valid driver’s license except for people with disabilities",
+   "Computer literacy including MS Outlook, Word, Excel and PowerPoint",
+   "Literacy in virtual meeting platforms",
+   "Knowledge of Pharmacy Act and Regulations",
+   "Knowledge of Medicines and Related Substances Control Act",
+   "Good Communication Skills",
+   "Support to public health initiatives",
+   "Safe preparation and dispensing support",
+   "Stock control and supply support"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is responsible for providing healthcare services in Limpopo.",
-  "mistakes": [
-   "Mentioning knowledge of Pharmacy Act and Regulations. Do not include this as it is not stated in the advert. Mentioning good communication skills. Do not include this as it is not stated in the advert. Mentioning support to public health initiatives. Do not include this as it is not stated in the advert. Mentioning safe preparation and dispensing support. Do not include this as it is not stated in the advert. Mentioning stock control and supply support. Do not include this as it is not stated in the advert. Mentioning operational and workflow support. Do not include this as it is not stated in the advert. Mentioning professional and ethical conduct. Do not include this as it is not stated in the advert. Mentioning continuous learning and workplace training. Do not include this as it is not stated in the advert. Mentioning integrity and professionalism. Do not include this as it is not stated in the advert. Mentioning attention to detail and accuracy. Do not include this as it is not stated in the advert."
-  ]
+  "about_employer": ""
  },
  "rules": 3
 }

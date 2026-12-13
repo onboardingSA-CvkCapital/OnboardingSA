@@ -1,38 +1,43 @@
 {
  "id": "PSV-2026-44-206",
- "hash": "25410828e8af7c97",
+ "hash": "a3476bd59bff6cfb",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-13",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "SAIE is not in the advert"
+  "not supported by the advert: A Bachelor’s Degree is an advantage.",
+  "not supported by the advert: Knowledge of policy analysis is required.",
+  "not supported by the advert: Knowledge of policy formulation is required.",
+  "not supported by the advert: Knowledge of drafting briefing notes and policy documents is required."
  ],
  "post": null,
  "draft": {
-  "intro": "National Treasury is hiring for a Deputy Director: G20 internship in Pretoria. The role involves supporting South Africa's participation in G20 economic policy and international cooperation.",
-  "read_first": "Applicants must have a Grade 12 and a National Diploma (NQF level 6) in Economics or Development Economics. At least 4 years' experience is needed, including 2 years at Assistant Director level or equivalent. Registration with the South African Institute of Economics (SAIE) is compulsory.",
+  "intro": "The National Treasury is looking for a Deputy Director: G20 in Pretoria. The role involves supporting South Africa's positions on G20 agenda items and managing G20 processes.",
+  "read_first": "Applicants must have a Grade 12 and a National Diploma in Economics or Development Economics. They must have at least 4 years’ experience, including 2 years at Assistant Director level or equivalent. A Bachelor’s Degree is an advantage.",
   "duties": [
-   "Coordinate with government departments and agencies for G20 agenda development."
+   "Coordinate with government departments and agencies to support South Africa's G20 positions.",
+   "Facilitate information sharing between the National Treasury and G20 stakeholders.",
+   "Coordinate consultations with Germany and CwA Partners.",
+   "Engage with the African Union and AfDB to advance G20 initiatives.",
+   "Conduct research on economic and development issues.",
+   "Monitor global policy developments and their implications.",
+   "Support policy positions by preparing briefs and reports.",
+   "Analyse G20 meeting outcomes.",
+   "Provide technical support for G20 Presidency priorities.",
+   "Coordinate CwA Annual Work Programme and AAG agenda."
   ],
-  "Facilitate information sharing between National Treasury and G20 stakeholders for collaboration on priorities.": "Coordinate consultations with Germany and CwA Partners on annual programme implementation.",
-  "Engage African Union and AfDB to advance G20 legacy initiatives.": "Conduct research on economic and development issues under G20 Finance Track.",
-  "Monitor global policy developments and assess their impact on South Africa.": "Prepare policy briefs and reports for G20 agenda items.",
-  "Analyse G20 meeting outcomes and their implications for South Africa and Africa.": "Support G20 Presidency priorities by identifying opportunities to advance national objectives.",
-  "Develop and implement CwA Annual Work Programme with stakeholders.": "Prepare briefing materials for Minister of Finance and delegations at G20 meetings.",
-  "Maintain records of G20 engagements for continuity and effective participation.": "Support benchmarking and research with international institutions for G20 contributions.",
-  "Monitor global trends and assess their implications for South Africa's policy objectives.": "Engage stakeholders to identify issues influencing G20 agenda and South Africa's participation.",
-  "Provide research findings and recommendations for G20 strategic planning.": "",
   "requirements": [
-   "Grade 12 is required.",
-   "National Diploma (NQF level 6) in Economics or Development Economics is required.",
-   "Bachelor’s Degree (NQF level 7) is an advantage.",
+   "A Grade 12 is required.",
+   "A National Diploma in Economics or Development Economics is required.",
+   "A Bachelor’s Degree is an advantage.",
    "At least 4 years’ experience is required. 2 years’ experience at Assistant Director level or equivalent is required.",
-   "Knowledge of policy analysis, policy formulation, and drafting briefing notes and policy documents is required.",
-   "Proven knowledge and experience of benchmarking and research with recognised institutions is required.",
-   "Registration with South African Institute of Economics (SAIE) is compulsory."
+   "Knowledge of policy analysis is required.",
+   "Knowledge of policy formulation is required.",
+   "Knowledge of drafting briefing notes and policy documents is required.",
+   "Proven knowledge and experience of benchmarking and research with recognised institutions is required."
   ],
   "documents": [
    "Z83 form",

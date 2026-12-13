@@ -1,50 +1,48 @@
 {
  "id": "PSV-2026-44-316",
- "hash": "6af91c7f17aca22e",
+ "hash": "58f104b8712ce126",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-13",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid driver’s licence is required"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring two Mpp Sport Administrator posts. The roles are based in Chris Hani District and Joe Gqabi District. The job involves supporting sport and recreation programs in the Eastern Cape.",
-  "read_first": "Applicants must have a National Senior Certificate. No specific years of experience are mentioned. A valid driver’s licence is required. No age or residence requirements are stated.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring two Mpp Sport Administrator posts. The roles are based in Chris Hani District (Komani) and Joe Gqabi District (Maletswai). The job involves supporting sport and recreation events, data collection, and administrative tasks.",
+  "read_first": "Applicants must have a National Senior Certificate. A Diploma/Degree (NQF Level 6) in Sport Management or Human Movement Science or Sport Administration or Recreation and Leisure Studies is an added advantage. Experience in a sport and recreation environment with a focus on school sport is an added advantage. A valid driver’s licence is required.",
   "duties": [
    "Organize sport and recreation events",
-   "Receive information on sport and recreation for disadvantaged communities",
+   "Receive information targeting disadvantaged communities",
    "Promote youth participation in clubs and at-risk youth",
    "Collect data on participants with disabilities",
    "Promote active participation in federations, clubs and communities",
-   "Collect inputs from IDRP priority areas, rural and high crime communities",
+   "Collect inputs for IDRP priority nodes, rural and high crime areas",
    "Compile databases for MPP recreation programmes",
-   "Support Conditional Grant compliance matters",
+   "Execute Conditional Grant compliance matters",
    "Receive district monthly reports",
    "Check validity of submitted evidence"
   ],
   "requirements": [
    "National Senior Certificate",
    "Diploma/Degree (NQF Level 6) in Sport Management or Human Movement Science or Sport Administration or Recreation and Leisure Studies will be an added advantage",
-   "Exposure in a sport and recreation environment with a focus on school sport will be an added advantage",
-   "Fair understanding of the MPP Conditional Grant framework",
+   "Exposure within a sport and recreation environment with a focus on school sport will be an added advantage",
+   "A fair understanding of the MPP Conditional Grant framework",
    "Good presentation, verbal and writing skills",
    "Willingness to work under pressure",
    "Computer skills",
    "A valid driver’s licence is required",
-   "Basic understanding of government financial administration, procurement processes, records management, report compilation and compliance with departmental policies",
-   "Ability to collect, capture, verify, organize and maintain programme information and statistics with attention to accuracy and record-keeping",
+   "Basic understanding of government financial administration, procurement processes, records management, report compilation and compliance with departmental policies, procedures and applicable prescripts",
+   "Ability to collect, capture, verify, organise and maintain programme information and statistics with attention to accuracy, completeness and proper record-keeping",
    "Good interpersonal and organisational skills",
-   "Ability to communicate effectively with schools, sport federations, municipalities, community structures, service providers and stakeholders"
+   "Ability to communicate effectively and liaise with schools, sport federations, municipalities, community structures, service providers and other relevant stakeholders"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
   "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

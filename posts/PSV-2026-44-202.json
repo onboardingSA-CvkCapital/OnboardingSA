@@ -1,27 +1,30 @@
 {
  "id": "PSV-2026-44-202",
- "hash": "def4252367462418",
+ "hash": "219a1a52c6644a89",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Trade, Industry and Competition is hiring Assistant Director: Mcep posts in Pretoria. These are permanent roles focused on managing the Manufacturing Competitiveness Enhancement Programme.",
-  "read_first": "Applicants must have a qualification at NQF level 7 in Economics/Business Administration/Financial Administration or related field. They must have 3-5 years’ experience in Incentive Administration.",
+ "problems": [
+  "not supported by the advert: Registration with the Public Service Commission is compulsory."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Trade, Industry and Competition is hiring an Assistant Director: Mcep in Pretoria. The role involves managing the Manufacturing Competitiveness Enhancement Programme by processing claims and applications accurately and on time.",
+  "read_first": "Applicants must have a qualification at NQF level 7 in Economics/Business Administration/Financial Administration or related field. They must have 3-5 years’ experience in Incentive Administration. Registration with the Public Service Commission is compulsory.",
   "duties": [
-   "Evaluate MCEP applications against quality standards.",
+   "Evaluate MCEP applications against quality standards and turnaround times.",
    "File applications through the Documentum system.",
-   "Verify accuracy of figures before submitting to the Adjudication Committee.",
-   "Check company information on application forms.",
+   "Compare and verify accuracy of figures before submitting to the Adjudication Committee.",
+   "Verify company information on the application form.",
    "Conduct business site visits.",
-   "Prepare application packs for the Adjudication Committee.",
-   "Attend and present applications to the Adjudication Committee.",
+   "Prepare and recommend application packs for the Adjudication Committee.",
+   "Attend and present applications to the Adjudication Committee monthly.",
    "Interact with customers on their applications.",
-   "Prepare approval letters to be signed by the Manager.",
-   "File letters and minutes on the Documentum system."
+   "Prepare approval/rejection letters and send to companies.",
+   "File letters, minutes and documents on the Documentum system."
   ],
   "requirements": [
    "Qualification at NQF level 7 in Economics/Business Administration/Financial Administration or related qualification. 3-5 years’ experience in Incentive Administration in public or private sector environment.",
@@ -41,12 +44,7 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Trade, Industry and Competition is based in Pretoria and is responsible for managing the Manufacturing Competitiveness Enhancement Programme.",
-  "mistakes": [
-   "Not including the reference number in the subject line. Add the reference number to the subject line of your email.",
-   "Not using the Z83 form. Use the new Z83 form when submitting your application.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 3
 }

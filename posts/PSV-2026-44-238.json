@@ -1,30 +1,41 @@
 {
  "id": "PSV-2026-44-238",
- "hash": "2e3d29349049fd21",
+ "hash": "d51843a66c67e2ef",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-13",
  "tries": 1,
  "failed": false,
+ "verified": true,
+ "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Water and Sanitation wants a Director: Water Resources Management Support in Kimberley. The job is about managing water resources and providing technical support in the Northern Cape.",
-  "read_first": "You need a NQF level 7 qualification in Natural Science or Engineering. You must have 5 years of middle or senior managerial experience. You also need 6 to 10 years of experience in water resources management.",
+  "intro": "The Department of Water and Sanitation is hiring a Director: Water Resources Management Support in Kimberley, Northern Cape. The role involves managing water resources and providing strategic direction for water information and planning.",
+  "read_first": "Applicants must have a NQF level 7 qualification in Natural Science/Engineering or equivalent. They must have 5 years of middle/senior managerial experience and 6 to 10 years in water resources management. They must also have completed the Pre-entry Certificate for the Senior Management Service (SMS).",
   "duties": [
-   "Provide strategic direction for surface water management. Support collection and processing of hydrological data. Manage groundwater information. Support groundwater monitoring network. Ensure data integration for water resource information. Provide technical support for water sector planning. Support development of integrated water monitoring programmes. Provide strategic leadership and business planning. Ensure operational planning and reporting."
+   "Provide strategic direction for surface water information management.",
+   "Support generation, collection, processing and archiving of hydrological data.",
+   "Manage groundwater information.",
+   "Support establishment and maintenance of a groundwater monitoring network.",
+   "Ensure data integration and provide water resource information.",
+   "Provide planning and support for the water sector through technical engineering.",
+   "Support development and maintenance of integrated water resource monitoring programmes.",
+   "Provide strategic leadership and business planning.",
+   "Ensure operational planning and reporting is done."
   ],
   "requirements": [
-   "A relevant NQF level 7 qualification in Natural Science/Engineering or equivalent. 5 years of experience at a middle/senior managerial level. Six (6) to 10 years’ experience in Water Resources Management environment, policy and strategy development and project management. Successful completion of the Pre-entry Certificate for the Senior Management Service (SMS) as endorsed by the National School of Government. Good understanding of hydrology, geohydrology and information management. Knowledge of GIS and resource planning. General management, presentation, communication and interpersonal skills."
+   "A relevant NQF level 7 qualification in Natural Science/Engineering or equivalent. 5 years of experience at a middle/senior managerial level.",
+   "Six (6) to 10 years’ experience in Water Resources Management environment, policy and strategy development and project management.",
+   "Successful completion of the Pre-entry Certificate for the Senior Management Service (SMS) as endorsed by the National School of Government.",
+   "Good understanding of hydrology, geohydrology and information management.",
+   "Knowledge of GIS and resource planning.",
+   "General management, presentation, communication and interpersonal skills."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is looking for someone to manage water resources in the Northern Cape.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not quoting the reference number 211226/03. Quote the reference number when applying.",
-   "Not attaching a detailed CV. Attach a detailed CV with your application."
-  ]
+  "about_employer": ""
  },
- "verified": true
+ "draft": null,
+ "rules": 3
 }

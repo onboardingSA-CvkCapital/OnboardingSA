@@ -1,49 +1,48 @@
 {
  "id": "KZNH-GJC08-2026-91fa6",
- "hash": "006da2fb0085e789",
+ "hash": "a5438f1875bfbcbc",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-13",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning a Degree/Diploma in Nursing Management as an advantage. The advert does not state this is required."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Operational Manager General Stream (Female Medical Ward) at GJ Crookers Hospital. The role involves managing staff, patient care and hospital operations.",
-  "read_first": "Applicants must have a Grade 12 qualification and at least 7 years of nursing experience. They must be registered with SANC and have proof of current registration. Applications must include a Z83 form and detailed CV.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Operational Manager General Stream (Female Medical Ward). The post is based at GJ Crookers Hospital in KwaZulu-Natal and is permanent.",
+  "read_first": "Applicants must have a Grade 12 qualification. They must have a Diploma/ Degree in General Nursing Science and Midwifery. They must be registered with SANC as a General Nurse and Midwifery/Accoucheur. They must have at least 7 years of experience in nursing after registration. They must provide proof of current registration with SANC for 2026.",
   "duties": [
-   "Ensure staff are supervised and patients receive proper care",
-   "Develop systems for effective patient care",
-   "Maintain good relationships with nursing staff and stakeholders",
-   "Plan and monitor the implementation of hospital objectives",
-   "Promote patient care and adherence to Batho Pele principles",
-   "Lead the implementation of hospital standards",
-   "Manage data and ensure timely submission",
-   "Resolve conflicts and manage absenteeism",
-   "Ensure adherence to infection control practices",
-   "Manage resources for efficient service delivery"
+   "Ensure staff are supervised and patients are cared for properly.",
+   "Supervise service delivery and develop systems for effective patient care.",
+   "Maintain good relationships with nursing and other stakeholders.",
+   "Help plan, organise and monitor the institution's objectives.",
+   "Show concern for patients and promote proper treatment.",
+   "Provide leadership in implementing hospital standards.",
+   "Ensure data is managed and submitted on time.",
+   "Resolve conflicts and manage absenteeism.",
+   "Follow IPC practices in the hospital.",
+   "Manage resources to ensure good service delivery."
   ],
   "requirements": [
-   "Grade 12 qualification",
-   "Diploma/ Degree in General Nursing Science and Midwifery",
-   "Registration certificate with SANC as a General Nurse and Midwifery/ Accoucheur",
-   "Minimum of 7 years appropriate/ recognizable experience in nursing after registration as a Professional Nurse with SANC in general nursing and Midwifery",
-   "Proof of current registration with SANC (2026 receipt)",
-   "Previous and current work experience /certificate of Service endorsed by your Human resource department",
-   "Proof of computer literacy"
+   "Grade 12 qualification.",
+   "Diploma/ Degree in General Nursing Science and Midwifery.",
+   "Registration certificate with SANC as a General Nurse and Midwifery/Accoucheur.",
+   "Minimum of 7 years appropriate experience in nursing after registration with SANC in general nursing and Midwifery.",
+   "Proof of current registration with SANC (2026 receipt).",
+   "Previous and current work experience/certificate of Service endorsed by Human resource department.",
+   "Degree/Diploma in Nursing Management will be an advantage.",
+   "Proof of computer literacy.",
+   "Knowledge, skills training and competencies required.",
+   "Knowledge of public services Policies, Act and Regulations.",
+   "Knowledge of Code of Conduct, Labour Relations, conflict management and negotiation skills.",
+   "Skills in planning, organising, leading and control."
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent position at GJ Crookers Hospital.",
-  "mistakes": [
-   "Not including the reference number GJC08/2026. Always include the reference number when applying.",
-   "Mentioning a Degree/Diploma in Nursing Management as an advantage. The advert does not state this is required."
-  ]
+  "about_employer": ""
  },
- "verified": true
+ "draft": null,
+ "rules": 3
 }

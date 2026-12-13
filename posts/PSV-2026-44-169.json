@@ -1,49 +1,44 @@
 {
  "id": "PSV-2026-44-169",
- "hash": "6c9410f3061d3521",
+ "hash": "1ad39d01b261691f",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-13",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Superior Court or litigation experience and a driver’s license will serve as an added advantage.",
-  "not supported by the advert: Use the new Z83 form and attach a detailed CV.",
-  "not supported by the advert: Note: The Organisation will give preference to candidates in line with the Employment Equity goals."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "The Office of the Chief Justice is hiring two Law Researcher posts in Gauteng Division of The High Court Johannesburg. The role involves supporting Judges and Court officials with legal research and analysis.",
-  "read_first": "Applicants must have a degree in LLB at NQF level eight (8) with 480 credits as recognised by SAQA. They must have at least 3 years’ experience in the related field.",
+  "intro": "The Office of the Chief Justice is hiring two Law Researcher posts in Johannesburg, Gauteng. The role involves supporting Judges and Court officials with legal research and analysis.",
+  "read_first": "Applicants must have a degree in LLB at NQF level eight (8) with 480 credits as recognised by SAQA.",
   "duties": [
    "Support legal research for Judges and Court officials"
   ],
-  "Provide research on legal issues, statutes, rules, regulations, and case law”, ": "Analyse and apply complex legal principles",
-  "Prepare summaries for Judges”, ": "Research and retrieve material from all sources",
-  "Prepare legal opinions”, ": "Support legal arguments analysis submitted by litigants”, ",
-  "Evaluate merits of each argument”, ": "Research supporting and opposing case law and provide recommendations”, ",
-  "Review legal issues, arguments, and case law in legal memos”, ": "Prepare comprehensive memoranda on legal research outcomes”, ",
-  "Support drafting of clear and comprehensive judgments”, ": "Support reviewing and proofreading draft judgments for clarity and accuracy”, ",
-  "Proofread judgments, articles, speeches, and conference papers for spelling and grammar”, ": "Quality assure references and footnotes in judgments and legal articles”, ",
-  "Correct mistakes in text using track changes”, ": "Ensure Judges are up to date on recent legal developments”, ",
-  "Quality assure maintenance of knowledge on legal developments and case law”, ": "Support monitoring of legal journals”, ",
-  "Ensure Judges have access to latest legal information”, ": "Keep up to date with recent developments in relevant areas of law”",
+  "Provide research on legal issues, statutes, rules, regulations, and case law”, ": "Analyse and summarise complex legal principles for Judges",
+  "Support Judges in preparing hearings and trials with research material”, ": "Retrieve legal material from hard copy and electronic sources as requested",
+  "Study relevant material and provide thorough analysis thereof”, ": "Prepare and compile legal opinions",
+  "Support Judges with analysis of legal arguments submitted by litigants”, ": "Evaluate the merits of each argument and research case law",
+  "Provide recommendations to Judges based on legal research”, ": "Review legal issues, arguments, and case law in legal memos”, ",
+  "Prepare comprehensive memoranda on legal research outcomes”, ": "Support drafting of clear and accurate judgments”, ",
+  "Assist Judges in reviewing and proofreading draft judgments”, ": "Proofread judgments, articles, speeches, and conference papers for spelling and grammar”, ",
+  "Quality assure references and footnotes in judgments and legal articles”, ": "Correct mistakes using track changes for Judges to accept or decline changes”, ",
+  "Ensure Judges are up to date on recent legal developments and legislation”, ": "Quality assure knowledge of legal developments, legislation, and case law”, ",
+  "Support monitoring of legal journals for Judges”, ": "Ensure Judges have access to the latest legal information”, ",
+  "Keep up to date with recent developments in relevant areas of law”": "",
   "requirements": [
    "A degree in LLB at NQF level eight (8) with 480 credits as recognised by SAQA"
   ],
-  "At least 3 years’ experience in the related field”, ": "Knowledge of Basic Conditions of Employment Act and related Labour laws and Departmental Policies”, ",
-  "Knowledge of Labour Relations Act 66 of 1995”, ": ", ",
-  "Knowledge of Labour and Labour Appeal Court Rules and Practice Manual”, ": ", ",
-  "Knowledge of Employment Equity Act”, ": ", ",
-  "Knowledge of Practice Manual of the Court”, ": ", ",
-  "Sound understanding of South African law and judicial system”, ": ", ",
-  "Interpretation and application of the law and Batho Pele Principles”, ": ", ",
-  "Skilled in communication (verbal and written), problem solving and decision-making, research and analytical, report writing and editing, financial management, strategic, analytical, presentation, planning and organising”, ": ", ",
-  "Computer literacy with (Word, PowerPoint & Excel)”, ": ", ",
+  "Knowledge of Basic Conditions of Employment Act and related Labour laws and Departmental Policies”, ": "Knowledge of Labour Relations Act 66 of 1995”, ",
+  "Knowledge of Labour and Labour Appeal Court Rules and Practice Manual”, ": "Knowledge of Employment Equity Act”, ",
+  "Knowledge of Practice Manual of the Court”, ": "Sound understanding of South African law and judicial system”, ",
+  "Interpretation and application of the law and Batho Pele Principles”, ": "Skilled in communication (verbal and written), problem solving and decision-making, research and analytical, report writing and editing, financial management, strategic, analytical, presentation, planning and organising, computer literacy with (Word, PowerPoint & Excel)”, ",
   "Applied strategic thinking, budgeting and financial management, communication and information management, customer focus and responsiveness, developing others, diversity management, impact and influence, managing interpersonal conflict and resolving problems, networking and building bonds, planning and organising, problem solving and decision making, project management and team leadership”": "",
   "documents": [
-   "Z83 form"
+   "Z83 form",
+   "detailed CV"
   ],
   "about_employer": ""
  },

@@ -1,30 +1,48 @@
 {
  "id": "PSV-2026-44-133",
- "hash": "9c426fdf2f6182bc",
+ "hash": "c32277e8cb286eb9",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Mineral and Petroleum Resources wants an Environmental Officer in Klerksdorp. The job is permanent and pays R413,001 a year.",
-  "read_first": "Applicants must have a Bachelor’s Degree/BTech Degree/Advanced Diploma in Environmental Management/Environmental Science/Natural Science NQF 7. They must have at least 1 year experience in the mining industry and environmental related field. A valid driver’s licence is required.",
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Knowledge of environmental principles and application of management.",
+  "not supported by the advert: Integration of social, economic, bio-physical, and cultural-historical impacts.",
+  "not supported by the advert: Personnel management skills."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Mineral and Petroleum Resources is hiring an Environmental Officer in Klerksdorp, North West. The role involves assessing environmental documents and managing mine closure processes.",
+  "read_first": "Applicants must have a Bachelor’s Degree/BTech Degree/Advanced Diploma in Environmental Management/Environmental Science/Natural Science NQF 7. They must have at least 1 year experience in the mining industry or environmental field. A valid driver’s licence is required.",
   "duties": [
-   "Assess environmental management plans and reports. Conduct environmental inspections. Monitor mine closure processes. Identify environmental liabilities. Investigate and resolve environmental concerns. Support rehabilitation of liquidated mines."
+   "Assess environmental management plans, impact assessments, and closure plans.",
+   "Conduct environmental inspections.",
+   "Monitor mine closure processes.",
+   "Identify environmental liabilities.",
+   "Investigate and resolve environmental concerns.",
+   "Support mine rehabilitation."
   ],
   "requirements": [
-   "Bachelor’s Degree/BTech Degree/Advanced Diploma in Environmental Management/Environmental Science/Natural Science NQF 7. At least 1 year experience in mining or environmental field. Valid driver’s licence. Knowledge of integrated environmental management. Knowledge of impact assessment and remediation methods. Knowledge of environmental legislation. Knowledge of mining methods and waste disposal. Knowledge of new computer software. Knowledge of management principles. Good negotiation skills. Good research skills. Integration of social, economic, bio-physical, and cultural-historical impacts. Personnel management skills. Communication skills. Excellent English reading and writing skills. Computer skills. Planning and organisation skills. Analytical thinking. Fair and defensible decision making. Problem solving and innovation. Risk judgement. Integrity and independence. Pragmatic problem-solving. Innovative thinking. Ability to manage diverse public demands."
+   "An appropriate Bachelor’s Degree/BTech Degree/Advanced Diploma in Environmental Management/Environmental Science/Natural Science NQF 7.",
+   "At least 1 year experience in the mining industry or environmental field.",
+   "Valid driver’s licence.",
+   "Knowledge of integrated environmental management.",
+   "Knowledge of impact assessment and remediation methods.",
+   "Knowledge of environmental legislation.",
+   "Knowledge of mining methods and waste disposal.",
+   "Knowledge of environmental principles and application of management.",
+   "Good negotiation skills.",
+   "Good research skills.",
+   "Integration of social, economic, bio-physical, and cultural-historical impacts.",
+   "Personnel management skills."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Mineral and Petroleum Resources is based in Klerksdorp, North West. It offers a permanent position paying R413,001 a year.",
-  "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form instead.",
-   "Not quoting the reference number 0121. Always quote reference number 0121.",
-   "Not applying via the DMPR E-Recruitment System. Apply via the DMPR E-Recruitment System or by post/courier."
-  ]
+  "about_employer": ""
  },
- "verified": true
+ "rules": 3
 }

@@ -1,19 +1,19 @@
 {
  "id": "PSV-2026-44-134",
- "hash": "ad4d9a823c393d05",
+ "hash": "513af4fd8e335e5a",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-13",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
+  "model error: timed out"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Mineral and Petroleum Resources is hiring a Senior Security Risk Officer in Cape Town, Western Cape. The role involves managing security risks and ensuring the safety of Departmental buildings and assets.",
-  "read_first": "Applicants must have a Grade B PSIRA Certificate and at least 3 years’ experience as a Security Risk Officer. A valid driver’s licence is required. Applications must be submitted via the DMPR E-Recruitment System or by post to the Director-General.",
+  "intro": "The Department of Mineral and Petroleum Resources is hiring a Senior Security Risk Officer in Region, Cape Town. The role involves managing security risks and ensuring the safety of Departmental buildings and assets.",
+  "read_first": "Applicants must have a Grade 12 Certificate (NQF 4) and a Grade B PSIRA Certificate. They must have at least 3 years’ experience as a Security Risk Officer and a valid driver’s licence.",
   "duties": [
    "Oversee access control.",
    "Monitor movement at Departmental buildings.",
@@ -27,6 +27,7 @@
    "Supervise and develop staff."
   ],
   "requirements": [
+   "Grade 12 Certificate (NQF 4).",
    "Grade B PSIRA Certificate.",
    "At least 3 years’ experience as a Security Risk Officer.",
    "Valid driver’s licence.",
@@ -37,8 +38,7 @@
    "Firearm regulation.",
    "Problem solving skills.",
    "Communication skills.",
-   "Analytical mind.",
-   "Innovative and pro-active thinking."
+   "Analytical mind."
   ],
   "documents": [
    "Z83 form",

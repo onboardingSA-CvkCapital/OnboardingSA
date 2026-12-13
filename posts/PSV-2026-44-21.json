@@ -1,47 +1,55 @@
 {
  "id": "PSV-2026-44-21",
- "hash": "1c624be602e7c662",
+ "hash": "7d8a09df61e582ac",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-13",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Listing core competencies as requirements. Only include qualifications and experience stated in the advert. Mentioning knowledge of specific laws and systems as requirements. Only include what is stated in the advert."
+  "not supported by the advert: The Nyukela Senior Management Pre-Entry Programme is to be completed before appointment to the post.",
+  "not supported by the advert: A Driver’s License is required.",
+  "not supported by the advert: Knowledge of Public Service Management Framework.",
+  "not supported by the advert: Knowledge of Public Service Act.",
+  "not supported by the advert: Knowledge of Public Service Regulations.",
+  "not supported by the advert: Knowledge of collective agreements.",
+  "not supported by the advert: Knowledge of Labour Relations Act.",
+  "not supported by the advert: Knowledge of Gender and Disability Mainstreaming.",
+  "not supported by the advert: Knowledge of Employee Health and Wellness.",
+  "not supported by the advert: Knowledge of PERSAL."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Cooperative Governance is hiring a Director: Specialised HR Services in Pretoria. The role involves managing human resources and supporting organisational development.",
-  "read_first": "Applicants must have an undergraduate qualification in specific fields at NQF Level 7. They must have 5 years of managerial experience. A driver’s license is required. Applications must be sent electronically.",
+  "intro": "The Department of Cooperative Governance is hiring a Director: Specialised HR Services in Pretoria. The role involves managing human resource strategies and services for the department.",
+  "read_first": "Applicants must have an undergraduate qualification in Work Study/Human Resource Management/Management Services/Industrial Psychology/Labour Relations at NQF Level 7 as recognised by SAQA or equivalent. They must have 5 years of relevant experience in middle/senior managerial level in the relevant field. The Nyukela Senior Management Pre-Entry Programme is to be completed before appointment to the post. A Driver’s License is required.",
   "duties": [
-   "Direct organisational design and job evaluation services.",
-   "Oversee human resource planning.",
-   "Promote employee health and wellness.",
-   "Manage labour relations.",
+   "Direct the development and implementation of organisational design and job descriptions.",
+   "Oversee the development and implementation of human resource plan.",
+   "Oversee the promotion of employee health and wellness initiatives.",
+   "Manage the implementation of gender mainstreaming.",
+   "Provide sound labour relations services.",
    "Ensure sound corporate governance."
   ],
   "requirements": [
-   "Undergraduate qualification in Work Study/Human Resource Management/Management Services/Industrial Psychology/Labour Relations at NQF Level 7 as recognised by SAQA or equivalent. 5 years of relevant experience in middle/senior managerial level.",
-   "Proficient in Microsoft Office packages.",
-   "Nyukela Senior Management Pre-Entry Programme completed before appointment.",
-   "Driver’s License.",
+   "Undergraduate qualification in Work Study/Human Resource Management/Management Services/Industrial Psychology/Labour Relations at NQF Level 7 as recognised by SAQA or equivalent. 5 years of relevant experience in middle/senior managerial level in the relevant field.",
+   "Proficient in Microsoft Office packages (MS Word, MS PowerPoint, MS Teams, MS Excel and Outlook etc.).",
+   "Complete the Nyukela Senior Management Pre-Entry Programme before appointment.",
+   "Have a Driver’s License.",
    "Knowledge of Public Service Management Framework.",
    "Knowledge of Public Service Act.",
    "Knowledge of Public Service Regulations.",
-   "Knowledge of Collective agreements.",
+   "Knowledge of collective agreements.",
    "Knowledge of Labour Relations Act.",
    "Knowledge of Gender and Disability Mainstreaming.",
-   "Knowledge of Employee Health and Wellness."
+   "Knowledge of Employee Health and Wellness.",
+   "Knowledge of PERSAL."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Cooperative Governance is based in Pretoria and offers a permanent position.",
-  "mistakes": [
-   "Listing core competencies as requirements. Only include qualifications and experience stated in the advert. Mentioning knowledge of specific laws and systems as requirements. Only include what is stated in the advert."
-  ]
+  "about_employer": ""
  },
- "verified": true
+ "rules": 3
 }

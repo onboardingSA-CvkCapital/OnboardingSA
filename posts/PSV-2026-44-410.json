@@ -1,48 +1,46 @@
 {
  "id": "PSV-2026-44-410",
- "hash": "e228ad637f4b2ada",
+ "hash": "eb943a07902d8f7a",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-13",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is looking for a Director: Veterinary Services. The post is based in Polokwane and involves managing veterinary services and animal health.",
-  "read_first": "Applicants must have a Grade 12 and a BVMCH/BVSC Degree or equivalent. They must have at least 5 years of managerial experience. A valid driver's license is required unless the applicant has a disability.",
+ "problems": [
+  "not supported by the advert: Proof of completion of SMS pre-entry certificate must be submitted before appointed."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is looking for a Director: Veterinary Services. The post is based in Polokwane and is permanent.",
+  "read_first": "Applicants must have a Grade 12 and an undergraduate degree in BVMCH/BVSC or equivalent. They must also be registered with SAVC. They need at least 5 years of managerial experience. A valid driver's license is required unless the applicant has a disability.",
   "duties": [
    "Prevent and control animal disease.",
    "Provide veterinary public health services.",
    "Coordinate veterinary laboratory services.",
    "Regulate trade in animals and animal products.",
-   "Ensure primary animal health care.",
-   "Manage resources according to legislation.",
-   "Provide animal welfare and advisory services."
+   "Ensure primary animal health care is provided.",
+   "Manage resources according to directives and legislation."
   ],
   "requirements": [
    "Grade 12.",
-   "BVMCH/BVSC Degree or equivalent (NQF level 7).",
-   "Valid registration with SAVC.",
+   "Undergraduate degree in BVMCH/BVSC or equivalent (NQF level 7).",
+   "Registration with SAVC.",
    "At least 5 years of managerial experience.",
-   "Valid driver's license (unless disabled).",
-   "Proof of SMS pre-entry certificate completion.",
-   "Knowledge of legislative framework.",
-   "Ability to develop department vision.",
+   "Valid driver's license (exception for people with disabilities).",
+   "Proof of completion of SMS pre-entry certificate.",
+   "Knowledge of legislative framework for public service.",
+   "Ability to develop department’s vision, mission, and strategy.",
    "Knowledge of veterinary services.",
    "Understanding of corporate governance.",
-   "Background in change management.",
+   "Background in turnaround and change management.",
    "Experience in agriculture and rural development."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Polokwane and is responsible for managing veterinary services and animal health in the province.",
-  "mistakes": [
-   "Not including the reference number LDARD 2/12/2026. Make sure to quote it on your application. Not using the Z83 form. Use the new Z83 form as specified."
-  ]
+  "about_employer": ""
  },
- "draft": null,
  "rules": 3
 }

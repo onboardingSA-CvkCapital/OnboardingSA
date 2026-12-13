@@ -1,46 +1,34 @@
 {
  "id": "PSV-2026-44-409",
- "hash": "e645c210d6bb1223",
+ "hash": "852422cde9ea170a",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-13",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Director: Crop Science. The post is based in Polokwane. The role involves managing research and administrative services in agriculture.",
-  "read_first": "Applicants must have a Grade 12 and an NQF level 7 qualification in Agricultural Science. They must have at least 5 years of managerial experience. A valid driver's license is required unless the applicant has a disability. The reference number LDARD 1/12/2026 must be quoted.",
+ "problems": [
+  "not supported by the advert: Proof of completion of SMS pre- entry certificate must be submitted before appointed.",
+  "not supported by the advert: A valid driver s license (with exception of people with disabilities).",
+  "not supported by the advert: Grade 12",
+  "not supported by the advert: Undergraduate qualification in Agricultural Science or equivalent at NQF level 7 as recognized by SAQA",
+  "not supported by the advert: At least 5 years of experience in middle or senior managerial roles"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is looking for a Director: Crop Science. The post is based in Polokwane. The role involves managing research and administrative services in agriculture.",
+  "read_first": "Applicants must have a Grade 12 and an undergraduate qualification in Agricultural Science or equivalent. They must have at least 5 years of managerial experience. A valid driver's license is required, except for people with disabilities. Proof of SMS pre-entry certificate must be submitted before appointment.",
   "duties": [
-   "Facilitate research services in crop breeding and genetics.",
-   "Coordinate horticulture and crop science projects.",
-   "Manage farm operations at Towoomba Research Station.",
-   "Build relationships with internal and external stakeholders.",
-   "Use resources according to laws and regulations."
+   "Facilitate research services in crop breeding and genetics"
   ],
+  "Coordinate horticulture and crop science services”, ": "Oversee farm management and administrative support at Towoomba Research Station",
+  "Maintain good relations within the department and with external stakeholders”, ": "Manage financial, human and physical resources according to directives and legislation",
   "requirements": [
-   "Grade 12 and NQF level 7 qualification in Agricultural Science or equivalent.",
-   "At least 5 years of middle/senior managerial experience.",
-   "Valid driver's license (unless disabled).",
-   "Proof of SMS pre-entry certificate.",
-   "Knowledge of public service legislation.",
-   "Understanding of department vision and strategy.",
-   "Knowledge of agricultural science and research.",
-   "Understanding of corporate governance.",
-   "Background in change management.",
-   "Strategic leadership.",
-   "People management.",
-   "Financial management."
+   "Grade 12"
   ],
-  "documents": [
-   "Z83 form",
-   "detailed CV"
-  ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Polokwane and operates in the Limpopo province.",
-  "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form and attach it with your application. Not quoting the reference number. Quote LDARD 1/12/2026 on your application."
-  ]
+  "Undergraduate qualification in Agricultural Science or equivalent at NQF level 7 as recognized by SAQA”, ": "At least 5 years of experience in middle or senior managerial roles”, ",
+  "documents": [],
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

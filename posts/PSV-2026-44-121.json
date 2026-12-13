@@ -1,22 +1,25 @@
 {
  "id": "PSV-2026-44-121",
- "hash": "b096eb8c5fca7bae",
+ "hash": "ea3ae44f3184a80f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-13",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Land Reform and Rural Development is hiring a Principal Cadastral Officer in East London. The role involves managing and updating cadastral data and documents.",
+ "problems": [
+  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Land Reform and Rural Development is looking for a Principal Cadastral Officer in East London, Eastern Cape. The role involves managing and updating cadastral data and records.",
   "read_first": "Applicants must have a Grade 12 Certificate and a National Certificate in Geomatics or Survey Officer Certificate (NQF Level 5). They must have at least 6 years of geomatics experience. A valid driver’s licence is required.",
   "duties": [
    "Capture cadastral data from documents.",
    "Maintain and update cadastral records.",
    "Verify data for new land parcels.",
    "Update survey databases.",
-   "Attend to maintenance of cadastral documents.",
+   "Capture historical documents.",
    "Cancel or withdraw documents as instructed.",
    "Amend approved cadastral documents.",
    "Archive new documents.",
@@ -41,11 +44,7 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Land Reform and Rural Development is responsible for land reform and rural development in the Eastern Cape.",
-  "mistakes": [
-   "Not including the reference number 3/1/1/1/2026/426. Add the reference number to your application. Not using the new Z83 form. Use the new Z83 form when submitting your application. Not attaching a detailed CV. Include a detailed CV with your application."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

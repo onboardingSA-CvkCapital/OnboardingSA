@@ -1,44 +1,40 @@
 {
  "id": "PSV-2026-44-447",
- "hash": "1f1bb2aac9edb0f3",
+ "hash": "b60e4876f4e8f8cb",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring Administrative Clerk: Administrative Support Services posts. These are permanent roles providing clerical support across different areas.",
-  "read_first": "Applicants must have a Grade 12 or NQF Level 4 qualification. No experience is stated as required, but exposure is an advantage.",
+ "problems": [
+  "not supported by the advert: Exposure in the field will be an added advantage.",
+  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring 7 Administrative Clerk: Administrative Support Services posts. The role involves providing clerical support across various departments and stations.",
+  "read_first": "Applicants must have a Grade 12 or an equivalent NQF Level 4 qualification. No specific years of experience are mentioned. No compulsory registration is required.",
   "duties": [
-   "Provide clerical support services.",
-   "Support supply chain activities.",
-   "Support personnel administration.",
-   "Support financial administration.",
-   "Support transport activities."
+   "Provide general clerical support services.",
+   "Provide supply chain clerical support services.",
+   "Provide personnel administration clerical support services.",
+   "Provide financial administration support services.",
+   "Provide transport support services."
   ],
   "requirements": [
    "Grade 12 or an equivalent appropriate NQF Level 4 qualification as recognised by SAQA.",
-   "Exposure in the field will be an added advantage.",
    "Knowledge of clerical duties, practices as well as the ability to capture data, operate computer and collecting statistics.",
    "Knowledge and understanding of the legislative framework governing the Public Service.",
    "Knowledge of working procedures in terms of the working environment.",
-   "Good verbal and written communication skills.",
-   "Interpersonal relations.",
-   "Flexibility.",
-   "Teamwork.",
-   "Computer literacy.",
-   "Planning and organizational skills"
+   "Good verbal and written communication skills, interpersonal relations, flexibility, teamwork, computer literacy.",
+   "Planning and organizational skills."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is a government department responsible for agricultural and rural development in the province.",
-  "mistakes": [
-   "Not quoting the correct reference number. Check the reference numbers provided in the advert. Not using the new Z83 form. Use the Z83 form as stated in the advert."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 3
 }

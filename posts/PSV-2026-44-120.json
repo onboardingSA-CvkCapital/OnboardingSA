@@ -1,53 +1,50 @@
 {
  "id": "PSV-2026-44-120",
- "hash": "036048924416713b",
+ "hash": "302bb34164c0b7dc",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-13",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Land Reform and Rural Development is looking for a Senior Supply Chain Practitioner. The post is based in Kimberley, Northern Cape. The role involves managing procurement and supply chain processes.",
-  "read_first": "You must have a Grade 12 certificate. You must have a National Diploma in Supply Chain Management, Public Management, Public Administration, Logistics, Purchasing Management or a related equivalent qualification. You must have 2 years’ experience in a Supply Chain Management environment.",
+ "problems": [
+  "not supported by the advert: Registration with the Public Procurement and Disposal of Public Assets Regulations Authority is compulsory"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Land Reform and Rural Development is hiring a Senior Supply Chain Practitioner in Kimberley, Northern Cape. The role involves managing procurement, contracts, and asset verification.",
+  "read_first": "Applicants must have a National Diploma in Supply Chain Management or related field. They need 2 years’ experience in a Supply Chain Management environment. Registration with the Public Procurement and Disposal of Public Assets Regulations Authority is compulsory.",
   "duties": [
-   "Administer procurement of goods and services.",
-   "Consolidate inputs and compile DMP.",
-   "Preview specifications/terms of reference for goods and services.",
-   "Evaluate/Review quotations and submit for adjudication.",
-   "Review receipting of goods and services rendered.",
-   "Review payment batch on the system.",
-   "Verify invoices with purchase order and liaise with service provider with regards to discrepancies on invoices.",
-   "Verify/provide comments on the outstanding requisition, purchase order and accrual report.",
-   "Administer the stores.",
-   "Conduct spot check to determine deficits/surpluses and redundant items and compile disposal/write-off memorandum."
+   "Administer procurement of goods and services",
+   "Compile DMP inputs",
+   "Preview specifications for goods and services",
+   "Evaluate quotations and submit for adjudication",
+   "Review receipting of goods and services",
+   "Review payment batch on the system",
+   "Verify invoices with purchase order",
+   "Provide comments on requisition and accrual reports",
+   "Administer the stores",
+   "Conduct spot checks for stock deficits"
   ],
   "requirements": [
-   "Have a Grade 12 certificate.",
-   "Have a National Diploma in Supply Chain Management, Public Management, Public Administration, Logistics, Purchasing Management or a related equivalent qualification.",
-   "Have 2 years’ experience in a Supply Chain Management environment.",
-   "Know Public Finance Management Act (PMFA).",
-   "Know Treasury Regulations.",
-   "Know Preferential Procurement Policy Framework Act (PPPFA).",
-   "Know Preferential Procurement Regulations.",
-   "Know Supply Chain Management Framework.",
-   "Know Black Broad-based Economic Empowerment Act.",
-   "Be computer literate.",
-   "Have interpersonal skills.",
-   "Have administration skills."
+   "Grade 12 certificate",
+   "National Diploma in Supply Chain Management/Public Management/Public Administration/Logistics/Purchasing Management or related equivalent qualification",
+   "2 years’ experience in Supply Chain Management environment",
+   "Knowledge of Public Finance Management Act (PMFA), Treasury Regulations",
+   "Preferential Procurement Policy Framework Act (PPPFA)",
+   "Preferential Procurement Regulations",
+   "Supply Chain Management Framework",
+   "Black Broad-based Economic Empowerment Act",
+   "Computer Literacy",
+   "Interpersonal skills",
+   "Administration skills",
+   "Written and verbal communication skills"
   ],
   "documents": [
-   "Use the new Z83 form",
-   "Attach a detailed CV"
+   "Z83 form",
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Land Reform and Rural Development is based in Northern Cape Deeds Registry (Kimberley).",
-  "mistakes": [
-   "Mentioning Grade 12 certificate as a requirement. The advert says you must have a Grade 12 certificate.",
-   "Mentioning National Diploma in Supply Chain Management, Public Management, Public Administration, Logistics, Purchasing Management or a related equivalent qualification as a requirement. The advert says you must have a National Diploma in Supply Chain Management, Public Management, Public Administration, Logistics, Purchasing Management or a related equivalent qualification.",
-   "Mentioning 2 years’ experience in a Supply Chain Management environment as a requirement. The advert says you must have 2 years’ experience in a Supply Chain Management environment."
-  ]
+  "about_employer": ""
  },
- "draft": null,
  "rules": 3
 }

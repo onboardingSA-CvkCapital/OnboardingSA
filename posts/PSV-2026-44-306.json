@@ -1,16 +1,23 @@
 {
  "id": "PSV-2026-44-306",
- "hash": "3f355282de646c07",
+ "hash": "6dc2c4c62c5f089b",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is looking for a Deputy Director: Research & Policy Development. The role is based in Qonce and involves managing research and policy work for the department.",
-  "read_first": "Applicants must have a National Senior Certificate plus a National Diploma or Bachelor’s Degree (NQF L6 or L7) as recognized by SAQA. They must have at least 3 years’ experience in a Research and Policy Development environment at an Assistant Director level (Junior Management).",
+ "problems": [
+  "not supported by the advert: All shortlisted candidates shall undertake a pre-entry practical exercise as part of the assessment method to determine the candidate's suitability based on the post's technical and generic requirements.",
+  "not supported by the advert: Use the new Z83 form and attach a detailed CV.",
+  "not supported by the advert: Do not send any applications to this email address should you do so, your applications/CV will be regarded as lost and will not be considered.",
+  "not supported by the advert: Technical support is limited to working hours: (08:00-16:30 Mon-Thursday and 08,00- 16:00 on Friday).",
+  "not supported by the advert: Applications received after the closing date will not be considered. Faxed/ eMailed/ Posted/ applications will not be accepted"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is looking for a Deputy Director: Research & Policy Development. The post is based in Qonce, Eastern Cape. The role involves managing research and policy development to support organisational goals.",
+  "read_first": "Applicants must have a National Senior Certificate plus a National Diploma or Bachelor’s Degree (NQF L6 or L7) in Social Sciences, Public Administration/Management, Research and Political Studies. They must have at least 3 years’ experience in a Research and Policy Development environment at an Assistant Director level. A valid code 08 driving license is required.",
   "duties": [
    "Coordinate research management services",
    "Oversee research projects aligned with organisational priorities",
@@ -24,8 +31,18 @@
    "Provide regular reports on researched products through established reporting lines and mechanisms"
   ],
   "requirements": [
-   "National Senior Certificate plus a National Diploma or Bachelor’s Degree (NQF L6 or L7) as recognized by SAQA in Social Sciences, Public Administration/Management, Research and Political Studies",
-   "At least 3 years’ experience in a Research and Policy Development environment at an Assistant Director level (Junior Management)"
+   "National Senior Certificate",
+   "National Diploma or Bachelor’s Degree (NQF L6 or L7) as recognized by SAQA in Social Sciences, Public Administration/Management, Research and Political Studies",
+   "At least 3 years’ experience in a Research and Policy Development environment at an Assistant Director level (Junior Management)",
+   "Valid code 08 driving license",
+   "Knowledge of PFMA",
+   "Knowledge of government planning framework",
+   "Knowledge of government planning cycle (MTEF and strategic planning)",
+   "Knowledge of public service legislation and policy frameworks",
+   "Knowledge of national and provincial development plans",
+   "Knowledge of research development frameworks, strategic planning",
+   "Knowledge of policy development processes and research processes",
+   "Understanding of Batho Pele Principles"
   ],
   "documents": [
    "Z83 form",
@@ -33,6 +50,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
  "rules": 3
 }

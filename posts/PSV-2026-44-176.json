@@ -1,51 +1,50 @@
 {
  "id": "PSV-2026-44-176",
- "hash": "27e31e1f641c9c4e",
+ "hash": "57bccc6f027c05ea",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-13",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Office of the Chief Justice wants a Handyman. The post is based in Gqeberha, Eastern Cape. The job involves general maintenance and repair work at the Labour And Labour Appeals Court.",
-  "read_first": "You must have a grade ten (10)/ABET level three (3) or equivalent qualification. You need relevant experience. You must be physically healthy.",
+ "problems": [
+  "not supported by the advert: Must be physically healthy."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Office of the Chief Justice is hiring a Handyman in Gqeberha, Eastern Cape. The post is permanent and involves providing maintenance and repair services at the Labour And Labour Appeals Court.",
+  "read_first": "Applicants must have a grade ten (10)/ABET level three (3) or equivalent qualification. Relevant experience is required. Must be able to perform plumbing, electrical, bricklaying, carpentry or mechanical tasks. Must be physically healthy.",
   "duties": [
-   "Fix broken furniture and equipment.",
-   "Unblock toilets, basins and drains.",
-   "Repair electrical systems.",
+   "Provide handyman services at the court.",
+   "Relocate office equipment as needed.",
+   "Coordinate removal of damaged office disposal.",
+   "Repair/replace broken furniture.",
+   "Ensure all work complies with the Occupational Health and Safety Act.",
    "Fit and fix doors and locks.",
-   "Conduct routine building inspections.",
-   "Report breakages to the supervisor.",
-   "Attend to minor plumbing, electrical and carpentry work.",
-   "Ensure work complies with Occupational Health and Safety Act.",
-   "Oversee maintenance done by service providers.",
-   "Sign job cards for services rendered."
+   "Unblock toilets, basins and drains.",
+   "Fit and fix globes and plugs.",
+   "Ensure electrical systems are safe.",
+   "Conduct routine building inspections."
   ],
   "requirements": [
-   "Have a grade ten (10)/ABET level three (3) or equivalent qualification as recognized by SAQA.",
-   "Grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA is an added advantage.",
-   "Have relevant experience.",
-   "Be semiskilled in plumbing, electrical, bricklaying, carpentry or mechanical trades.",
-   "Be willing to learn other trades.",
-   "Be physically healthy.",
-   "Know the Occupational Health and Safety Act.",
-   "Know how to operate power tools.",
-   "Use MS Office package.",
-   "Have experience with Word processing, Outlook, Power Point and Excel.",
-   "Know office administration and building infrastructures layouts.",
-   "Understand legislative framework governing Public Service and Batho Pele principles."
+   "A grade ten (10)/ABET level three (3) or equivalent qualification as recognized by SAQA.",
+   "Grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA will serve as an added advantage.",
+   "Relevant experience is required.",
+   "Must at least be semiskilled with other trades of plumbing, electrical, bricklaying and carpentry or mechanical.",
+   "Willing to do all other trades and be keen to learn.",
+   "Must be physically healthy.",
+   "Knowledge of Occupational Health and Safety Act.",
+   "How to operate power tools.",
+   "The MS Office package.",
+   "Experience in Word processing, outlook, Power Point and Excel.",
+   "Office Administration.",
+   "Building infrastructures layouts."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Office of the Chief Justice is based in Gqeberha. It is looking for a permanent Handyman to work at the Labour And Labour Appeals Court.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the Z83 form as instructed. Not quoting the reference number 2026/200/OCJ. Include the reference number in your application."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

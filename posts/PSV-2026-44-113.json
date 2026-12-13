@@ -1,30 +1,42 @@
 {
  "id": "PSV-2026-44-113",
- "hash": "44b90e70a3a77801",
+ "hash": "e4b87a7a212ef235",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Land Reform and Rural Development is hiring an Assistant Registrar of Deeds: Tracking and Information Services in Kimberley, Northern Cape. The job involves managing deeds information and client relations.",
-  "read_first": "Applicants must have a Grade 12 Certificate. They must have 4 years’ experience at junior management level in Deeds environment. They must be based in Northern Cape.",
+ "problems": [
+  "not supported by the advert: Thorough knowledge of the interpretation of the Deeds Registries Act, Ordinances and other Acts",
+  "not supported by the advert: Computer literacy",
+  "not supported by the advert: Client Relations",
+  "not supported by the advert: The Constitution",
+  "not supported by the advert: Government decision-making processes",
+  "not supported by the advert: Internal performance evaluation and reporting",
+  "not supported by the advert: Good governance and Batho Pele Principles",
+  "not supported by the advert: Diversity Management",
+  "not supported by the advert: Labour and Employment Legislation"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Land Reform and Rural Development is hiring an Assistant Registrar of Deeds: Tracking and Information Services in Kimberley, Northern Cape. The role involves managing deeds information and supporting registration and information services.",
+  "read_first": "Applicants must have a Grade 12 Certificate and a National Diploma in Law/National Diploma Deeds Registration Law/Buris/B Proc/LLB or related equivalent qualification. They must have 4 years’ experience at junior management level in Deeds environment.",
   "duties": [
    "Manage deeds information",
-   "Manage workload and workflow",
-   "Manage statistics and exception reports",
-   "Manage updating of procedure manuals",
+   "Manage workload",
+   "Manage statistics",
    "Manage archiving of records",
-   "Manage filing system for information requests",
-   "Manage client relations",
-   "Monitor complaint register and draft action plan",
-   "Quality assure client satisfaction survey report",
-   "Manage outreach programmes and stakeholder meetings"
+   "Manage filing system of requests for information",
+   "Monitor complaint register",
+   "Manage correspondence",
+   "Analyse enquiries",
+   "Certify information and sign register",
+   "Manage subpoena register"
   ],
   "requirements": [
    "A Grade 12 Certificate",
+   "A National Diploma in Law/National Diploma Deeds Registration Law/Buris/B Proc/LLB or related equivalent qualification",
    "4 years’ experience at junior management level in Deeds environment",
    "Thorough knowledge of the interpretation of the Deeds Registries Act, Ordinances and other Acts",
    "Computer literacy",
@@ -34,20 +46,13 @@
    "Internal performance evaluation and reporting",
    "Good governance and Batho Pele Principles",
    "Diversity Management",
-   "Labour and Employment Legislation",
-   "Public Service Regulations"
+   "Labour and Employment Legislation"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Land Reform and Rural Development is based in Northern Cape (Kimberley).",
-  "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not quoting the reference number. Quote reference number 3/1/1/1/2026/419."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

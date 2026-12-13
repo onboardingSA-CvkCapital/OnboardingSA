@@ -1,27 +1,30 @@
 {
  "id": "PSV-2026-44-343",
- "hash": "54ac716d94d7d370",
+ "hash": "d6be60c29473cf7f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Internal Auditor intern. The post is based in Glen Internal Audit, Free State. The role involves auditing and checking how state money and goods are used.",
-  "read_first": "Applicants must have a NQF7 qualification in auditing. No experience is required. You must apply via the e-Recruitment System. Use the new Z83 form and attach a detailed CV.",
+ "problems": [
+  "not supported by the advert: You must apply via the e-Recruitment System."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Internal Auditor in Glen Internal Audit. The role involves auditing processes and ensuring funds are managed properly.",
+  "read_first": "Applicants must have a NQF7 qualification in auditing. No experience is required. You must apply via the e-Recruitment System.",
   "duties": [
    "Conduct audit assignments.",
    "Undertake auditing according to the audit methodology and IIA standards.",
    "Collect, analyse, interpret and document information.",
-   "Determine whether funds are regularly and correctly accounted for.",
-   "Check if state money and goods are used advantageously and efficiently.",
-   "Look for irregularities, deviations and shortcomings.",
+   "Determine whether funds are collected and spent correctly.",
    "Examine supporting vouchers and legal directives.",
-   "Examine and compare book entries, accounts, statements, vouchers and other records.",
-   "Visit offices to compare physical stock with records.",
-   "Assist in preparing draft reports."
+   "Compare book entries, accounts, statements, vouchers and other records.",
+   "Visit offices to check physical stock against records.",
+   "Assist in preparing draft reports for management review.",
+   "Write audit queries, submissions and letters.",
+   "Evaluate internal control measures."
   ],
   "requirements": [
    "NQF7 qualification in auditing. No experience required."
@@ -30,12 +33,7 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

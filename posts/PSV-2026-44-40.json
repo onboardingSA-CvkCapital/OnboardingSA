@@ -1,52 +1,48 @@
 {
  "id": "PSV-2026-44-40",
- "hash": "821c20e69ef65a83",
+ "hash": "000b36ce24629ca9",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-13",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Correctional Services is hiring a Regional Head: Facilities Management. The post is based in Limpopo, Mpumalanga and North West region. The role involves managing facilities and ensuring compliance with policies and standards.",
-  "read_first": "Applicants must have an undergraduate qualification in Building Science or equivalent. They must have five years of experience in a managerial role. A valid driver’s licence is required. Registration with a professional council is an added advantage.",
+ "problems": [
+  "not supported by the advert: Security clearance is required.",
+  "not supported by the advert: A valid driver’s licence is required.",
+  "not supported by the advert: Knowledge of South African Criminal Justice System and Correctional Services architecture",
+  "not supported by the advert: Understanding of public service policy and related legislative framework (Public Service Act and Regulations, Public Finance Management Act, with emphasis on the Correctional Services Act 111 of 1998 as amended)"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Correctional Services is hiring a Regional Head: Facilities Management. The post is based in Limpopo, Mpumalanga and North West region. The job involves managing facilities and ensuring compliance with policies and standards.",
+  "read_first": "Applicants must have an undergraduate qualification (NQF level 7) in Building Science or equivalent. They must have five [5] years of experience in a middle/senior managerial role. A certificate for entry into the Senior Management Services (SMS) from the National School of Government (NSG) is compulsory. Security clearance is required. A valid driver’s licence is required.",
   "duties": [
    "Coordinate policy implementation",
-   "Monitor policy effectiveness",
+   "Monitor effectiveness of policies and standards",
    "Maintain operational effectiveness",
-   "Implement maintenance strategies",
-   "Assess facility quality regularly",
+   "Implement maintenance strategy",
+   "Assess quality of facilities",
+   "Ensure proper maintenance and training",
    "Ensure adherence to OHS Act",
-   "Provide training as required by OHS Act",
+   "Ensure required training is provided",
    "Update building and maintenance programme",
-   "Ensure alignment with departmental strategies",
-   "Ensure timely payment for services"
+   "Ensure programme aligns with departmental strategies"
   ],
   "requirements": [
    "Undergraduate qualification (NQF level 7) in Building Science or equivalent",
-   "Certificate for entry into the Senior Management Services (SMS) from National School of Government (NSG)",
+   "Certificate for entry into the Senior Management Services (SMS) from the National School of Government (NSG)",
    "Five [5] years of experience at a middle/senior managerial level in a similar environment",
-   "Registration with the relevant professional council of South Africa (added advantage)",
    "Security clearance",
-   "Computer literate",
    "Valid driver’s licence",
    "Knowledge of South African Criminal Justice System and Correctional Services architecture",
-   "Understanding of Public Service Act and Correctional Services Act 111 of 1998",
-   "Programme and project management competencies",
-   "Engineering and operational compliance knowledge",
-   "Engineering and operational communication skills"
+   "Understanding of public service policy and related legislative framework (Public Service Act and Regulations, Public Finance Management Act, with emphasis on the Correctional Services Act 111 of 1998 as amended)"
   ],
   "documents": [
    "Z83 form",
    "Detailed CV"
   ],
-  "about_employer": "The Department of Correctional Services is responsible for managing correctional services in South Africa.",
-  "mistakes": [
-   "Using the wrong form. Use the new Z83 form.",
-   "Not quoting the reference number. Quote HO 2026/12/12.",
-   "Sending applications by email, post or hand delivery. Submit applications online only."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 3
 }

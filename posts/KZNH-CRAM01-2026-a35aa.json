@@ -1,24 +1,24 @@
 {
  "id": "KZNH-CRAM01-2026-a35aa",
- "hash": "d00a072a7b4278f0",
+ "hash": "4a335e31baa7c774",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-13",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: A diploma in HIV/AIDS Care or Family Medicine will be an advantage"
+  "model error: timed out"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Nhi Medical Officer: Sessional Doctor for Cramond Clinic. The role involves providing healthcare services in a clinic setting in KwaZulu-Natal.",
-  "read_first": "Applicants must have an MBCHB qualification. They must be registered with HPCSA as an independent practitioner and have their registration renewed for 2026/2027. They must have six years (6) relevant experience after registration as a Medical Practitioner with a recognized Foreign Health Professional Council.",
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Nhi Medical Officer: Sessional Doctor for Cramond Clinic. The post is a contract role in KwaZulu-Natal.",
+  "read_first": "Applicants must have an MBCHB qualification. They must be registered with HPCSA as an independent practitioner and have renewed their registration for 2026/2027. They must have six years of relevant experience after registration. Permanent employees of the KZN Department of Health are not eligible.",
   "duties": [
    "Provide promotive and preventive services as per Primary Health Care package.",
    "Use clinical algorithms as per APC 101 Clinical Guidelines for chronic diseases.",
    "Manage other minor ailments.",
-   "Manage the health of women and children, including reproductive health.",
+   "Manage the health of women and children, including reproductive health services.",
    "Provide rehabilitative services, including adherence to referral protocols.",
    "Provide essential consumables and information about rehabilitation services.",
    "Deliver services as per the health facility's service package.",
@@ -29,13 +29,16 @@
   "requirements": [
    "Qualifications - MBCHB.",
    "Registration with HPCSA as an independent practitioner and renewal for 2026/2027.",
+   "Can be a General Practitioner in private practice.",
    "Six years (6) relevant experience after registration as Medical Practitioner with a recognized Foreign Health Professional Council.",
-   "Sound knowledge, experience and clinical skills in General Medicine, especially in Primary Health Care, Antenatal and Postnatal care, Child Health and IMCI, HIV & AIDS and TB management, Communicable and Non-Communicable Diseases, Emergency Care.",
+   "Sound knowledge, experience and clinical skills in General Medicine, especially in Primary Health Care, Antenatal and Postnatal care, Child Health and IMCI, HIV & AIDS and TB management.",
+   "Experience in MMC recommended but not essential.",
+   "Knowledge of Communicable and Non-Communicable Diseases.",
+   "Experience in Emergency Care.",
    "Good communication and leadership skills.",
    "Knowledge of National Health Insurance, Batho Pele Principles and Medical Ethics.",
    "A passion for teaching, mentoring and coaching in the PHC field.",
-   "Fluency in the local languages.",
-   "General Practitioner within the District."
+   "Fluency in the local languages."
   ],
   "documents": [
    "Z83 form",

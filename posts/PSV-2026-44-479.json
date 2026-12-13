@@ -1,56 +1,41 @@
 {
  "id": "PSV-2026-44-479",
- "hash": "ba9bbe3059889829",
+ "hash": "a4c52cdb1ba02776",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-13",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Manage implementation of provincial growth points municipal programme",
-  "not supported by the advert: Manage implementation of integrated planning framework",
-  "not supported by the advert: Coordinate and monitor support to IDP stakeholders both internal and external"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Deputy Director: Idp Coordination in Sekhukhune District. The job involves managing development and review of IDP in line with legislation.",
-  "read_first": "Applicants must have a Matric plus an undergraduate qualification (NQF 6) in Public Administration/Development Studies or Town & Regional Planning or related. They must have at least 5 years’ experience, with 3 years at Assistant Director /Junior Management level. A valid driver’s license is required.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Deputy Director: Idp Coordination. The post is based in Sekhukhune District and is permanent.",
+  "read_first": "Applicants must have Matric plus an undergraduate qualification (NQF 6) in Public Administration/Development Studies or Town & Regional Planning or related as recognized by SAQA. They must have at least 5 years’ experience, of which 3 years MUST be at Assistant Director /Junior Management level. A valid driver’s license is required.",
   "duties": [
-   "Manage development and review of IDP"
+   "Manage the development and review of IDP in line with legislation"
   ],
-  "Manage implementation of provincial growth points municipal programme”, ": ", ",
-  "Manage implementation of integrated planning framework”, ": ", ",
-  "Coordinate support to IDP stakeholders”, ": ", ",
-  "Monitor support to IDP stakeholders”, ": ", ",
-  "Manage internal and external stakeholder coordination”": "",
+  "Manage the implementation of the provincial growth points municipal programme”, ": ", ",
+  "Manage the implementation of the integrated planning framework”, ": ", ",
+  "Coordinate and monitor support to IDP stakeholders both internal and external”": "",
   "requirements": [
    "Matric plus an undergraduate qualification (NQF 6) in Public Administration/Development Studies or Town & Regional Planning or related as recognized by SAQA"
   ],
   "At least 5 years’ experience within the environment, of which 3 years MUST be at Assistant Director /Junior Management level”, ": ", ",
   "valid driver’s license”, ": ", ",
-  "Core and Process”, ": ", ",
   "Sound and in-depth knowledge of relevant prescripts”, ": ", ",
   "Application of the legislative framework governing the public service”, ": ", ",
   "Public Service Act”, ": ", ",
   "Labour Relation Act”, ": ", ",
-  "PFMA, etc.”, ": ", ",
-  "Generic Competencies Negotiation skills”, ": ", ",
-  "Presentation skills”, ": ", ",
-  "People management skills”, ": ", ",
-  "Time management”, ": ", ",
-  "Communication (both formal and informal)”, ": ", ",
-  "Conflict Resolution skills”": "",
+  "PFMA, etc. Generic Competencies”, ": ", ",
+  "Negotiation skills, presentation skills”, ": ", ",
+  "People management skills, time management, communication”, ": ", ",
+  "Both formal, and informal, Conflict Resolution skills”": "",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is based in Sekhukhune District.",
-  "mistakes": [
-   "Mentioning 'Manage provincial growth points programme implementation' instead of 'Manage implementation of provincial growth points municipal programme'. Use the exact wording from the advert.",
-   "Mentioning 'Manage integrated planning framework implementation' instead of 'Manage implementation of integrated planning framework'. Use the exact wording from the advert.",
-   "Mentioning 'Coordinate support for IDP stakeholders' instead of 'Coordinate and monitor support to IDP stakeholders'. Use the exact wording from the advert."
-  ]
+  "about_employer": ""
  },
- "verified": true
+ "draft": null,
+ "rules": 3
 }

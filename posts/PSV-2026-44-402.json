@@ -1,52 +1,56 @@
 {
  "id": "PSV-2026-44-402",
- "hash": "5323718b2704e635",
+ "hash": "e325f765af2b8403",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-13",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse (Specialty) - Advanced Midwife. The post is based in Uthukela District Office. The role involves improving maternal and child health through nursing care and programs.",
-  "read_first": "Applicants must have a Degree/Diploma in General Nursing and current registration with SANC. They must have at least 14 years of nursing experience after registration, with 10 years in the specialty. They must live in KwaZulu-Natal.",
+ "problems": [
+  "not supported by the advert: At least 10 years appropriate/recognizable experience in the specialty after obtaining the 1 year post basic qualification in the relevant specialty.",
+  "not supported by the advert: Knowledge of Nursing Act.",
+  "not supported by the advert: Knowledge of Occupational Health and Safety Act.",
+  "not supported by the advert: Knowledge of Patients’ Rights Charter.",
+  "not supported by the advert: Knowledge of Batho Pele principles.",
+  "not supported by the advert: Knowledge of Public Service Regulations.",
+  "not supported by the advert: Knowledge of Labour Relations Act."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring Professional Nurse (Specialty) - Advanced Midwife posts. These are permanent roles based in Uthukela District Office. The job involves improving maternal and child health through nursing care and programs.",
+  "read_first": "Applicants must have at least 4 years of experience as a General Nurse. They must be registered with SANC. They must have 1 year of post-basic qualification in Midwifery and Neonatal Nursing Science (Advanced Midwifery).",
   "duties": [
    "Reduce infant, under-five, and maternal mortality.",
    "Improve women’s health.",
    "Provide high-quality nursing care to maternal clients.",
    "Implement CARMA, ESMOE, KINC, Helping Babies Breathe, and IMCI programs.",
-   "Implement BANC and antenatal care programs.",
-   "Manage and integrate HAST programs.",
+   "Manage antenatal care programs like BANC.",
+   "Integrate HAST programs into maternity units.",
    "Supervise resources.",
    "Provide training and research on maternal and child health.",
    "Encourage discipline and professionalism.",
    "Ensure compliance with quality and infection control programs."
   ],
   "requirements": [
-   "Grade 1 Experience: at least 4 years as a General Nurse.",
-   "Grade 2 Experience: at least 14 years in nursing after registration as a Professional Nurse with SANC in General Nursing.",
-   "At least 10 years in the specialty after obtaining 1 year post basic qualification in Midwifery and Neonatal Nursing Science (Advanced Midwifery).",
+   "At least 4 years appropriate/recognizable experience as a General Nurse.",
+   "At least 10 years appropriate/recognizable experience in the specialty after obtaining the 1 year post basic qualification in the relevant specialty.",
    "Grade 12 Certificate.",
-   "Degree/Diploma in General Nursing for SANC registration. 1 Year post basic /post graduate qualification in Midwifery and Neonatal Nursing Science (Advanced Midwifery).",
-   "Current registration with South African Nursing Council.",
-   "At least 4 years appropriate /recognizable experience in Nursing after registration as a Professional Nurse with SANC in General Nursing.",
+   "Degree/Diploma in General Nursing.",
+   "Current registration with South African Nursing Council. 1 Year post basic/post graduate qualification in Midwifery and Neonatal Nursing Science (Advanced Midwifery).",
    "Knowledge of nursing care processes and procedures.",
-   "Knowledge of Nursing Act and other legal frameworks.",
+   "Knowledge of Nursing Act.",
    "Knowledge of Occupational Health and Safety Act.",
    "Knowledge of Patients’ Rights Charter.",
-   "Knowledge of Batho Pele principles."
+   "Knowledge of Batho Pele principles.",
+   "Knowledge of Public Service Regulations.",
+   "Knowledge of Labour Relations Act."
   ],
   "documents": [
    "Application for Employment form (Z83)",
-   "Detailed Curriculum Vitae"
+   "detailed Curriculum Vitae"
   ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for nursing posts in Uthukela District Office.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not quoting the reference number. Include the reference number on the Z83 form and on the envelope.",
-   "Not attaching a detailed CV. Include a detailed Curriculum Vitae with your application."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 3
 }

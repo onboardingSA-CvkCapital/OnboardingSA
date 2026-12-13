@@ -1,30 +1,16 @@
 {
  "id": "PSV-2026-44-672",
- "hash": "d69da51dbcdbdf09",
+ "hash": "a8f95cabc3d1e95b",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-13",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: The role involves managing internal control and compliance processes.",
-  "not supported by the advert: Applicants must have a National Senior Certificate and an NQF level 7 qualification in Commerce/Accounting/Internal Auditing as recognized by SAQA. They must have 5 years of managerial experience. A valid driver’s license is required unless the applicant has a disability.",
-  "not supported by the advert: Knowledge of PFMA, Treasury Regulations and Public Sector Financial Management Policies.",
-  "not supported by the advert: Public Service Regulations.",
-  "not supported by the advert: Investment Management.",
-  "not supported by the advert: Budgeting.",
-  "not supported by the advert: Cash Flow Management.",
-  "not supported by the advert: Government Financial Systems (PERSAL & BAS).",
-  "not supported by the advert: Computer (Microsoft Word, Advanced Excel and PowerPoint).",
-  "not supported by the advert: Strategic Capability and Leadership.",
-  "not supported by the advert: People Management and Empowerment.",
-  "not supported by the advert: The Provincial Treasury (Limpopo) is based in Polokwane and offers an internship position."
- ],
- "post": null,
- "draft": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring for a Director: Internal Control & Compliance position based in Polokwane. The role involves managing internal control and compliance processes.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Commerce/Accounting/Internal Auditing as recognized by SAQA. They must have 5 years of managerial experience. A valid driver’s license is required unless the applicant has a disability.",
+ "problems": [],
+ "post": {
+  "intro": "The Provincial Treasury (Limpopo) is looking for a Director: Internal Control & Compliance. The post is based in Polokwane and is permanent.",
+  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Commerce/Accounting/Internal Auditing. They must have 5 years’ experience in a middle or senior managerial role. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
    "Ensure compliance with PFMA and Norms and Standards.",
    "Manage assurance services.",
@@ -35,26 +21,24 @@
   ],
   "requirements": [
    "National Senior Certificate.",
-   "NQF level 7 qualification in Commerce/Accounting/Internal Auditing as recognized by SAQA. 5 years’ working experience at a middle/senior managerial level in Commerce/Accounting/Financial Management/Internal Auditing.",
+   "NQF level 7 qualification in Commerce/Accounting/Internal Auditing. 5 years’ working experience at a middle/senior managerial level in Commerce/Accounting/Financial Management/Internal Auditing.",
    "Valid vehicle driver’s license (with exception of persons with disabilities).",
    "Knowledge of PFMA, Treasury Regulations and Public Sector Financial Management Policies.",
-   "Public Service Regulations.",
-   "Investment Management.",
-   "Budgeting.",
-   "Cash Flow Management.",
-   "Government Financial Systems (PERSAL & BAS).",
-   "Computer (Microsoft Word, Advanced Excel and PowerPoint).",
+   "Knowledge of public Service Regulations, investment Management, budgeting, cash Flow Management.",
+   "Knowledge of Government Financial Systems (PERSAL & BAS).",
+   "Computer skills in Microsoft Word, Advanced Excel and PowerPoint.",
    "Strategic Capability and Leadership.",
-   "People Management and Empowerment."
+   "People Management and Empowerment.",
+   "Programme and Project Management.",
+   "Financial Management.",
+   "Change Management."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and offers an internship position.",
-  "mistakes": [
-   "Calling the position an internship. Saying applicants must have a National Senior Certificate and an NQF level 7 qualification in Commerce/Accounting/Internal Auditing as recognized by SAQA. Saying applicants must have 5 years of managerial experience. Saying a valid driver’s license is required unless the applicant has a disability. Listing knowledge of PFMA, Treasury Regulations and Public Sector Financial Management Policies as a requirement. Listing Public Service Regulations as a requirement. Listing Investment Management as a requirement. Listing Budgeting as a requirement. Listing Cash Flow Management as a requirement. Listing Government Financial Systems (PERSAL & BAS) as a requirement. Listing Computer (Microsoft Word, Advanced Excel and PowerPoint) as a requirement. Listing Strategic Capability and Leadership as a requirement. Listing People Management and Empowerment as a requirement."
-  ]
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

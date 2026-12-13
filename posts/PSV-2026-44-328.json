@@ -1,25 +1,25 @@
 {
  "id": "PSV-2026-44-328",
- "hash": "75b453854a49eefa",
+ "hash": "fea7ea98d6ddce15",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
+ "written": "2026-12-13",
+ "tries": 1,
  "failed": false,
  "verified": true,
  "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Assistant Director: Asset Management. The post is based in Glen Asset Management and involves managing and monitoring physical assets.",
-  "read_first": "Applicants must live in the Free State. They must have a tertiary qualification at NQF level 7. They must have 3 years of supervisory experience in financial or asset management. They must have a valid driver’s license.",
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Assistant Director: Asset Management. The post is based in Glen Asset Management, Free State, and is permanent.",
+  "read_first": "Applicants must have a tertiary qualification at NQF level 7. They must have 3 years of related financial or asset management supervisory experience. A valid driver’s license is required.",
   "duties": [
-   "Monitor and review asset registers.",
-   "Perform quantity and quality control.",
-   "Allocate inventory and bar code to assets.",
-   "Capture asset information in registers.",
-   "Monitor asset allocation to holders.",
+   "Monitor and review asset records.",
+   "Perform quantity and quality checks.",
+   "Allocate inventory and bar code assets.",
+   "Capture asset details in registers.",
+   "Monitor asset allocation.",
    "Determine asset allocation according to policy.",
    "Capture asset information on room lists.",
-   "Issue asset and inventory lists to holders.",
+   "Issue asset and inventory lists.",
    "Deliver assets to holders.",
    "Approve register updates."
   ],
@@ -27,13 +27,11 @@
    "A relevant tertiary qualification at NQF level 7. 3 years related financial or asset management supervisory experience. A valid driver’s license."
   ],
   "documents": [
-   "Z83 form. Detailed CV."
+   "Z83 form",
+   "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is based in Glen Asset Management.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as instructed. Not quoting the reference number ASD/ASSET. Include the reference number ASD/ASSET."
-  ]
+  "about_employer": ""
  },
  "draft": null,
- "rules": 2
+ "rules": 3
 }

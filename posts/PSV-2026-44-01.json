@@ -1,31 +1,34 @@
 {
  "id": "PSV-2026-44-01",
- "hash": "91f697f3eef97417",
+ "hash": "94f6f651e1aae055",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-13",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture is hiring a Deputy Director: Administration Support in Pretoria, Gauteng. The role involves supporting intergovernmental relations and coordination across government departments.",
-  "read_first": "Applicants must have a Grade 12 Certificate and a National Diploma in Public Administration/Public Management/Business Administration/Business Management. They must have at least 3 years’ experience at Assistant Director level.",
+ "problems": [
+  "not supported by the advert: A valid driver’s licence is required."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture is looking for a Deputy Director: Administration Support in Pretoria. The role involves supporting intergovernmental relations and coordination across different government spheres.",
+  "read_first": "Applicants must have a Grade 12 Certificate and a National Diploma in Public Administration, Public Management, Business Administration or Business Management. They must have at least 3 years’ experience at Assistant Director level. A valid driver’s licence is required.",
   "duties": [
-   "Facilitate coordination between different sectors and spheres of government.",
+   "Facilitate coordination between different government sectors.",
    "Support the implementation of intergovernmental relations strategy.",
-   "Coordinate development and revision of Protocols/MOUs with government departments.",
-   "Monitor the implementation of approved MOUs/protocols.",
-   "Support reporting on integrated planning and implementation across spheres of government.",
-   "Act as a link between the department and spheres of government.",
+   "Develop and implement protocols and MOUs with government departments.",
+   "Monitor the progress of approved MOUs and protocols.",
+   "Support integrated planning and implementation across three spheres of government.",
+   "Act as a link between the department and other government spheres.",
    "Develop guidelines for intergovernmental relations strategy.",
-   "Support integrated planning, implementation and reporting in line with the IGR strategy.",
+   "Support integrated planning and reporting in line with the IGR strategy.",
    "Represent the department in collaboration teams.",
-   "Mobilize stakeholders to support programme implementation."
+   "Mobilize stakeholders to support departmental programmes."
   ],
   "requirements": [
    "A Grade 12 Certificate.",
-   "A National Diploma in Public Administration/Public Management/Business Administration/Business Management.",
+   "A National Diploma in Public Administration, Public Management, Business Administration or Business Management.",
    "At least 3 years’ experience at Assistant Director level.",
    "Knowledge of Supply Chain Management process.",
    "Knowledge of government systems and structure.",
@@ -41,12 +44,7 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture is based in Pretoria, Gauteng and is looking for someone to support intergovernmental relations and coordination across government departments.",
-  "mistakes": [
-   "Not including the National Diploma in the requirements. Add the qualification as stated.",
-   "Not using the Z83 form. Use the new Z83 form as instructed."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

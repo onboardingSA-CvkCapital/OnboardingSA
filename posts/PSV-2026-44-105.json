@@ -1,50 +1,65 @@
 {
  "id": "PSV-2026-44-105",
- "hash": "fd75db8b9e289156",
+ "hash": "4f339355cfedb8a5",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Home Affairs is hiring a Deputy Director: Business Intelligence in Tshwane. The role involves managing business intelligence operations and data analysis for the department.",
-  "read_first": "Applicants must have an undergraduate qualification at NQF level 6. They must have 3 years’ experience in a BI environment. A valid drivers’ license is an added advantage.",
+ "problems": [
+  "not supported by the advert: A valid drivers’ license is an added advantage.",
+  "not supported by the advert: Willingness to travel and work extended hours.",
+  "not supported by the advert: Required skills and competencies: Strategic capability and leadership",
+  "not supported by the advert: Service Delivery Innovation",
+  "not supported by the advert: Client Orientation and Customer Focus",
+  "not supported by the advert: People Management and Empowerment, financial reporting",
+  "not supported by the advert: Honesty and Integrity, change management",
+  "not supported by the advert: Programme and Project Management, decision-making, communication skill, knowledge management",
+  "not supported by the advert: Business continuity planning",
+  "not supported by the advert: Financial Risk Management, interpersonal skills",
+  "not supported by the advert: Problem Solving and Conflict Management",
+  "not supported by the advert: Performance monitoring systems, compliance management",
+  "not supported by the advert: Information security risk principles, presentation skills",
+  "not supported by the advert: Planning and organising skills",
+  "not supported by the advert: Strong analytical skills, facilitation skills, negotiation skills",
+  "not supported by the advert: Computer literacy skills"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Home Affairs is looking for a Deputy Director: Business Intelligence in Tshwane. The role involves managing business intelligence operations and supporting strategic decision-making.",
+  "read_first": "Applicants must have an undergraduate qualification in Business Management, Public Management, BSc Information Science or Social Sciences at NQF level 6. They must have 3 years’ experience in an Assistant Director level role in a BI environment.",
   "duties": [
-   "Manage coordination operations for Business Intelligence.",
-   "Collect, review and validate customer data.",
-   "Monitor analytics and implement new data analysis methods.",
-   "Review customer files to ensure data integrity.",
-   "Analyse department processes and report on analytics and financials.",
-   "Interact with data sources for tactical conclusions.",
-   "Audit data quality and make recommendations.",
-   "Extract insights from datasets and translate into business conclusions.",
-   "Conduct risk analysis and collect intelligence data.",
-   "Ensure sustainable BI solutions and data visualisation."
+   "Manage coordination operations for Business Intelligence",
+   "Collect, review and validate customer data",
+   "Monitor analytics and implement new data analysis methods",
+   "Review customer files to ensure data integrity",
+   "Analyse department processes and report on analytics and financials",
+   "Interact with data sources for tactical conclusions",
+   "Audit data quality and make recommendations",
+   "Extract insights from datasets and translate into business conclusions",
+   "Conduct risk analysis and collect intelligence data",
+   "Ensure sustainable BI solutions and data visualisation"
   ],
   "requirements": [
-   "Undergraduate qualification in Business Management, Public Management, BSc Information Science or Social Sciences at NQF level 6 as recognised by SAQA. 3 Years’ experience in an Assistant Director (Junior Management) level in a Business Intelligence (BI) environment.",
-   "Knowledge of the South African Constitution.",
-   "Knowledge of Immigration Act, Refugee Act and Citizenship Act.",
-   "Sound knowledge and understanding of the Citizenship Act and Identification Act.",
-   "Knowledge and understanding of Civic Services legislation and Prescripts.",
-   "Knowledge of the Public Service Regulations Act.",
-   "Knowledge of IT governance frameworks (COBIT, ITIL, ISO/IEC 20000).",
-   "Knowledge of Service Model, Operating Model, Revenue Model and Delivery Model Design.",
-   "Knowledge of the Public Finance Management Act (PFMA) and National Treasury Regulations.",
-   "Knowledge of International Immigration Practices.",
-   "Knowledge of Government Programme of Action and Medium-Term Expenditure Framework (MTEF)."
+   "Undergraduate qualification in Business Management, Public Management, BSc Information Science or Social Sciences at NQF level 6 as recognised by SAQA",
+   "3 Years’ experience in an Assistant Director (Junior Management) level in a Business Intelligence (BI) environment",
+   "Knowledge of the South African Constitution",
+   "Knowledge of Immigration Act, Refugee Act and Citizenship Act",
+   "Sound knowledge and understanding of the Citizenship Act and Identification Act",
+   "Knowledge and understanding of Civic Services legislation and Prescripts",
+   "Knowledge of the Public Service Regulations Act",
+   "Knowledge of IT governance frameworks (COBIT, ITIL, ISO/IEC 20000)",
+   "Knowledge of Service Model, Operating Model, Revenue Model and Delivery Model Design",
+   "Knowledge of the Public Finance Management Act (PFMA) and National Treasury Regulations",
+   "Knowledge of International Immigration Practices",
+   "Knowledge of Government Programme of Action and Medium-Term Expenditure Framework (MTEF)"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Home Affairs is responsible for managing immigration, citizenship, and identity services in South Africa.",
-  "mistakes": [
-   "Mentioning a valid drivers’ license as a requirement. It is an added advantage. Mentioning willingness to travel and work extended hours. These are not stated in the advert. Mentioning to use the new Z83 form and attach a detailed CV. These are instructions for how to apply, not requirements."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

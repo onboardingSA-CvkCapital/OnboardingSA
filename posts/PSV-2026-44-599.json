@@ -1,16 +1,16 @@
 {
  "id": "PSV-2026-44-599",
- "hash": "bf6fc11d6b4df073",
+ "hash": "fa93a8b37205fc54",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 2,
+ "written": "2026-12-13",
+ "tries": 1,
  "failed": false,
  "verified": true,
  "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Health (Limpopo) is hiring Professional Nurse Hospital posts in various specialties. These are permanent roles at different hospitals across Limpopo.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus Basic R425 qualification in nursing. They must have at least 4 years of nursing experience for Grade 1 and 14 years for Grade 2. They must also have a post-basic qualification in one of the specified specialties with at least 1 year of experience.",
+  "intro": "The Department of Health (Limpopo) is hiring Professional Nurse Hospital posts in various specialties. The job is based at several hospitals across Limpopo and is a permanent position.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus Basic R425 qualification in nursing or equivalent. They must be registered with the South African Nursing Council as Professional Nurse. They must have at least 4 years of nursing experience for Grade 1 and 14 years for Grade 2, with 10 years in a specialty for Grade 2.",
   "duties": [
    "Provide direction and supervision for the nursing plan.",
    "Implement standards for quality nursing.",
@@ -20,27 +20,24 @@
   ],
   "requirements": [
    "Qualification and Experience: National Senior Certificate/Grade 12/Matric plus Basic R425 qualification in nursing or equivalent.",
-   "Post-basic nursing qualification in one of the specified specialties with at least 1 year of experience.",
+   "Post basic nursing qualification in one of the specialties with at least 1 year.",
    "Current registration with the South African Nursing Council [SANC] as Professional Nurse.",
-   "Experience for Grade 1: at least 4 years of nursing experience after registration.",
-   "Experience for Grade 2: at least 14 years of nursing experience after registration and at least 10 years of experience after obtaining the 1-year post-basic qualification.",
+   "Experience for Grade 1: at least 4 years nursing experience after registration.",
+   "Experience for Grade 2: at least 14 years nursing experience after registration and at least 10 years in a specialty.",
+   "Must be able to work shifts including night duty and public holidays.",
+   "Willingness to work extra hours on short notice.",
    "Knowledge of nursing care processes and procedures.",
-   "Knowledge of nursing statutes and other relevant legal frameworks such as: Nursing Act.",
-   "Health Act.",
-   "Occupational Health and Safety Act.",
-   "Patients’ right charter.",
-   "Batho Pele principles.",
-   "Public service regulations 2016."
+   "Knowledge of Nursing Act, Health Act, Occupational Health and Safety Act, Patients’ right charter, Batho Pele principles, Public service regulations, 2016, Labour Relations Act, 1995, Disciplinary code and procedure, Grievance procedure.",
+   "Good communication, report writing, facilitation, liaison, networking and problem-solving skills.",
+   "Knowledge of Management, Planning and organizing.",
+   "Personal Attributes: Integrity and professionalism."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is hiring for various tertiary, regional and specialised hospitals across Limpopo.",
-  "mistakes": [
-   "Mentioning willingness to work extra hours on short notice. Do not include this as it is not in the advert. Mentioning ability to work shifts including night duty and public holidays. Do not include this as it is not in the advert."
-  ]
+  "about_employer": ""
  },
  "draft": null,
- "rules": 2
+ "rules": 3
 }

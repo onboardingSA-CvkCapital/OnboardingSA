@@ -1,23 +1,53 @@
 {
  "id": "PSV-2026-44-722",
- "hash": "6b2755311d800aea",
+ "hash": "bc73065ba6b72bfb",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Chief Artisan Grade A in Sekhukhune district. The post is based at Lebowakgomo Mechanical Workshop and involves managing roads maintenance.",
-  "read_first": "Applicants must have a Trade Test Certificate. They must have 10 years of experience as an Artisan or Artisan Foreman. A valid driver’s license is required, except for applicants with disabilities.",
+ "problems": [
+  "not supported by the advert: Manage technical services in roads maintenance.",
+  "not supported by the advert: Ensure safety standards are followed.",
+  "not supported by the advert: Update technical manuals and procedures.",
+  "not supported by the advert: Guarantee quality meets specifications.",
+  "not supported by the advert: Provide input for budgeting.",
+  "not supported by the advert: Submit required reports.",
+  "not supported by the advert: Update the technical database.",
+  "not supported by the advert: Manage artisans and assets.",
+  "not supported by the advert: Control spending within the budget.",
+  "not supported by the advert: Improve technical expertise through research."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Chief Artisan Grade A in Sekhukhune district. The post is based at Lebowakgomo Mechanical Workshop and is permanent.",
+  "read_first": "Applicants must have a Trade Test Certificate. They must have 10 years of experience after qualification. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
-   "Manage roads technical services"
+   "Manage technical services in roads maintenance.",
+   "Ensure safety standards are followed.",
+   "Update technical manuals and procedures.",
+   "Guarantee quality meets specifications.",
+   "Provide input for budgeting.",
+   "Submit required reports.",
+   "Update the technical database.",
+   "Manage artisans and assets.",
+   "Control spending within the budget.",
+   "Improve technical expertise through research."
   ],
   "requirements": [
-   "Appropriate Trade Test Certificate",
-   "10 years post qualification experience as an Artisan/Artisan Foreman",
-   "Valid driver’s license, with the exception of applicants with disabilities"
+   "Appropriate Trade Test Certificate. 10 years post qualification experience as an Artisan/Artisan Foreman.",
+   "Valid driver’s license, with the exception of applicants with disabilities.",
+   "Project Management.",
+   "Technical Design and analysis.",
+   "Computer aided technical applications, legal compliance.",
+   "Technical report writing, Technical Consulting, production.",
+   "Process knowledge and skills.",
+   "Problem solving and analysis.",
+   "Decision making.",
+   "Teamwork.",
+   "Creativity.",
+   "Change Management."
   ],
   "documents": [
    "Z83 form",
@@ -25,6 +55,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
  "rules": 3
 }

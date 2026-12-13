@@ -1,53 +1,50 @@
 {
  "id": "PSV-2026-44-123",
- "hash": "18c8b275747b44dc",
+ "hash": "0267988765a38a2f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Land Reform and Rural Development is looking for a Registry Clerk to work in Kimberley. The role involves handling registry services and managing documents.",
-  "read_first": "Applicants must have a Grade 12 Certificate. No experience is required. You must be able to work with computers and understand registry duties.",
+ "problems": [
+  "not supported by the advert: Registration with the South African Revenue Service is compulsory."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Land Reform and Rural Development is hiring a Registry Clerk in Kimberley, Northern Cape. The role involves providing registry services and managing correspondence and documents.",
+  "read_first": "Applicants must have a Grade 12 Certificate. No experience is required. Registration with the South African Revenue Service is compulsory.",
   "duties": [
-   "Provide services at the registry counter",
-   "Attend to clients",
-   "Handle phone and other enquiries",
-   "Receive and register hand delivered mail/files",
-   "Manage incoming and outgoing correspondence",
-   "Receive all mails",
-   "Sort, register and send out mail",
-   "Distribute notices on registry issues",
-   "Receive and record invoices",
-   "Manage filing and record systems"
+   "Provide registry counter services.",
+   "Attend to clients.",
+   "Handle telephonic and other enquiries.",
+   "Receive and register hand delivered mail/files.",
+   "Handle incoming and outgoing correspondence.",
+   "Receive all mails.",
+   "Sort, register and dispatch mail.",
+   "Distribute notices on registry issues.",
+   "Receive and capture invoices.",
+   "Render an effective filling and record management service."
   ],
   "requirements": [
-   "A Grade 12 Certificate",
-   "No experience required",
-   "Knowledge of registry duties, practices, data capture and computer use",
-   "Working knowledge of legislative framework for public service",
-   "Knowledge of storage and retrieval procedures",
-   "Understanding of registry work",
-   "Planning and organisation skills",
-   "Computer literacy",
-   "Good verbal and written communication skills",
-   "Interpersonal relations",
-   "Flexibility",
-   "Teamwork"
+   "A Grade 12 Certificate.",
+   "No experience required.",
+   "Knowledge of registry duties, practices as well as the ability to capture data, and operate computer.",
+   "Working knowledge and understanding of the legislative framework governing the Public Service.",
+   "Knowledge of storage and retrieval procedures in terms of the working environment.",
+   "Understanding of the work in registry.",
+   "Planning and organisation.",
+   "Computer literacy.",
+   "Language.",
+   "Good Verbal and written communication skills.",
+   "Interpersonal relations.",
+   "Flexibility."
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
-  "about_employer": "The Department of Land Reform and Rural Development is responsible for land reform and rural development in South Africa.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with your application.",
-   "Sending documents not specified in the advertisement. Only include documents mentioned in the advert."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

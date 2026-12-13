@@ -1,51 +1,50 @@
 {
  "id": "PSV-2026-44-115",
- "hash": "0dc67d1092ea061f",
+ "hash": "9eab6815ed8f5168",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-13",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Land Reform and Rural Development is hiring a Project Coordinator: Tenure Reform Implementation. The post is based in Limpopo and involves managing land tenure projects and supporting land rights initiatives.",
-  "read_first": "Applicants must have a National Diploma (NQF Level 6) in Humanities/Social Sciences/Legal Qualification or related field. They must have at least 3 years’ experience in the relevant field. A valid driver’s licence is required.",
+ "problems": [
+  "not supported by the advert: A National Diploma (NQF Level 6) in Humanities/Social Sciences/Legal Qualification or related equivalent Qualification."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Land Reform and Rural Development is hiring a Project Coordinator: Tenure Reform Implementation in Limpopo. The role involves managing land tenure projects and supporting land rights initiatives.",
+  "read_first": "Applicants must have a National Diploma (NQF Level 6) in Humanities/Social Sciences/Legal Qualification or related field. They must have at least 3 years’ experience. A valid driver’s licence is required.",
   "duties": [
-   "Implement communal land tenure projects.",
-   "Initiate awareness and training on land management and laws.",
+   "Implement communal land tenure project.",
+   "Initiate awareness on communal land management.",
    "Liaise with rights management structures.",
    "Facilitate land rights mediation.",
    "Conduct tenure upgrade programmes.",
    "Respond to land project queries.",
-   "Support rights management structures.",
-   "Facilitate mediation and adjudication.",
-   "Provide support to land rights management facility.",
-   "Implement communal property entities."
+   "Provide legal protection to rights structures.",
+   "Facilitate land rights adjudication.",
+   "Maintain CPA database.",
+   "Conduct CPA awareness."
   ],
   "requirements": [
    "A National Diploma (NQF Level 6) in Humanities/Social Sciences/Legal Qualification or related equivalent Qualification.",
    "At least 3 years’ experience in the relevant field.",
    "A valid driver’s licence.",
    "Thorough knowledge of land tenure security matters.",
-   "Knowledge of relevant tenure legislation and policies.",
-   "Strategic planning skills.",
-   "Human resource management skills.",
-   "Financial management skills.",
-   "Supply Chain Management skills.",
-   "Knowledge of economics.",
-   "Communication skills (verbal and written).",
-   "Negotiation and conflict resolution skills."
+   "Knowledge of relevant tenure legislation and policies, strategic planning, human resource management, financial management, supply Chain Management, knowledge of economics.",
+   "Communication (verbal and written).",
+   "Negotiation and Conflict resolution.",
+   "Strategic management.",
+   "Leadership ability.",
+   "Project management.",
+   "Networking and Team management.",
+   "Customer and client focus."
   ],
   "documents": [
-   "new Z83 form",
+   "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Land Reform and Rural Development is responsible for implementing land tenure reform and supporting rural development initiatives.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

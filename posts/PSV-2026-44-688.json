@@ -1,38 +1,54 @@
 {
  "id": "PSV-2026-44-688",
- "hash": "d770c8446f4bd451",
+ "hash": "506f4d5fe8ffcae5",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring an Assistant Director: Credit Management in Polokwane. The role involves managing credit processes and ensuring compliance with financial regulations.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Financial Accounting or related fields. They must have 3 years of supervisory experience in Expenditure Management with LOGIS/BAS and PERSAL. A valid driver’s license is required unless the applicant has a disability.",
+ "problems": [
+  "not supported by the advert: Knowledge of Managerial functions.",
+  "not supported by the advert: Knowledge of Finance, BAS, LOGIS & PERSAL.",
+  "not supported by the advert: Knowledge of Human Resource matters.",
+  "not supported by the advert: Planning & organising skills.",
+  "not supported by the advert: Compilation of reports and computer skills.",
+  "not supported by the advert: Ability to interpret policies.",
+  "not supported by the advert: Financial Management skills.",
+  "not supported by the advert: Innovative thinking.",
+  "not supported by the advert: Report writing skills."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Provincial Treasury (Limpopo) is looking for an Assistant Director: Credit Management in Polokwane. The role involves managing credit processes and ensuring compliance with financial regulations.",
+  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Financial Accounting or related fields. They must have 3 years of supervisory experience in Expenditure Management. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
    "Develop credit management services for the department.",
    "Authorize payments to suppliers and employees.",
-   "Prepare monthly funds requisitions.",
+   "Prepare monthly funds requisition reports.",
    "Compile monthly and quarterly reports.",
    "Ensure payments are processed within 30 days.",
-   "Support with audit issues."
+   "Support with audit-related issues."
   ],
   "requirements": [
    "National Senior Certificate.",
    "NQF level 7 qualification in Financial Accounting/Management Accounting/Cost & Management Accounting/Financial Information Systems/Financial Management as recognized by SAQA. 3 years’ functional supervisory experience in Expenditure Management with LOGIS/BAS and PERSAL.",
-   "Valid vehicle driver’s license (with exception of persons with disabilities)."
+   "Valid vehicle driver’s license (with exception of persons with disabilities).",
+   "Knowledge of Managerial functions.",
+   "Knowledge of Finance, BAS, LOGIS & PERSAL.",
+   "Knowledge of Human Resource matters.",
+   "Planning & organising skills.",
+   "Compilation of reports and computer skills.",
+   "Ability to interpret policies.",
+   "Financial Management skills.",
+   "Innovative thinking.",
+   "Report writing skills."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and offers a permanent position in Financial Accounting.",
-  "mistakes": [
-   "Mentioning knowledge of Managerial functions. Do not include this as it is not in the advert. Mentioning knowledge of Finance, BAS, LOGIS & PERSAL. Do not include this as it is not in the advert. Mentioning knowledge of Human Resource matters. Do not include this as it is not in the advert. Mentioning Planning & organising skills. Do not include this as it is not in the advert. Mentioning Compilation of reports. Do not include this as it is not in the advert. Mentioning Computer skills. Do not include this as it is not in the advert. Mentioning Ability to interpret policies. Do not include this as it is not in the advert. Mentioning Financial Management. Do not include this as it is not in the advert. Mentioning Innovative thinking. Do not include this as it is not in the advert."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

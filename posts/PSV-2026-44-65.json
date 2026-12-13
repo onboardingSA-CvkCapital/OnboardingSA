@@ -1,50 +1,48 @@
 {
  "id": "PSV-2026-44-65",
- "hash": "1df163049b08ba3d",
+ "hash": "dda920ee894527d6",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Employment and Labour is hiring Medical Claims Processors in Pretoria. The role involves checking and handling medical documents and payments.",
-  "read_first": "You need a Grade 12 Certificate. No experience is required. You must be able to work in Pretoria. Priority is given to persons with disability, Indians and Whites.",
+ "problems": [
+  "not supported by the advert: Priority will be given to persons with disability, Indians and Whites"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Employment and Labour is hiring Medical Claims Processors in Pretoria. The role involves verifying and processing medical claims for the Compensation Fund.",
+  "read_first": "Applicants must have a Grade 12 Certificate. No experience is required. Priority will be given to persons with disability, Indians and Whites.",
   "duties": [
    "Verify medical documents.",
-   "Analyse medical documents.",
+   "Analyse medical claims.",
    "Assess medical documents.",
    "Capture refund invoices.",
    "Administer financial activities.",
    "Process medical payments.",
    "Reject medical payments.",
-   "Deal with medical service providers."
+   "Communicate with medical service providers."
   ],
   "requirements": [
    "A Grade 12 Certificate.",
    "Knowledge of Compensation Fund objectives and business functions.",
    "Knowledge of Biology and medical anatomy.",
-   "Knowledge of Customer service (Batho Pele Principles).",
-   "Knowledge of Operations systems.",
-   "Knowledge of Risk awareness.",
+   "Knowledge of Customer service (Batho Pele Principles), operations systems, risk awareness.",
    "Knowledge of COIDA medical tariffs.",
    "Knowledge of Basic Conditions of Employment Act (BCEA).",
    "Knowledge of Legislative Requirements COIDA.",
    "Knowledge of Public Service Act.",
    "Knowledge of PFMA and National Treasury Regulations.",
-   "Skills in Clinical Excellence and advisory Information Analysis and Interpretation."
+   "Skills in Clinical Excellence and advisory.",
+   "Skills in Information Analysis and Interpretation.",
+   "Skills in Financial Account Management."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is hiring for a permanent post in Pretoria.",
-  "mistakes": [
-   "Not quoting the reference number HR 5/1/2/3/56. Quote the reference number in your application.",
-   "Not using the new Z83 form. Use the new Z83 form when applying.",
-   "Not attaching a detailed CV. Attach a detailed CV with your application."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 3
 }

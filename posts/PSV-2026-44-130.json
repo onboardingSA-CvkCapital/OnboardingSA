@@ -1,23 +1,25 @@
 {
  "id": "PSV-2026-44-130",
- "hash": "e5eda88c29d14bd0",
+ "hash": "f0fb4f0452d8fb02",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Mineral and Petroleum Resources is hiring a Deputy Director: Licence Analysis in Pretoria. The role involves managing licence analysis and related activities.",
-  "read_first": "Applicants must have a National Diploma at NQF 6 in specific fields and at least 3 years of experience. A valid driver’s licence is required.",
+ "problems": [
+  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Mineral and Petroleum Resources is hiring a Deputy Director: Licence Analysis. The post is based in Pretoria, Gauteng. The role involves managing licence analysis and related activities.",
+  "read_first": "Applicants must have a National Diploma at NQF 6 in Business Management, Economics, Accounting, Financial Management, Energy Studies, or Natural Science (Environmental Science). They must have at least 3 years of experience in a junior managerial role in petroleum or regulatory sectors. A valid Driver’s License is required.",
   "duties": [
-   "Manage the evaluation of applications and documents.",
+   "Manage the evaluation of applications and related documents.",
    "Conduct re-site visits.",
    "Monitor financial projections.",
-   "Conduct market research.",
-   "Analyse industry trends.",
-   "Engage with internal and external stakeholders.",
+   "Conduct market research and analyse industry trends.",
+   "Engage with internal and external stakeholders on petroleum licensing.",
    "Provide management activities."
   ],
   "requirements": [
@@ -27,22 +29,18 @@
    "Knowledge of Petroleum Products Act,1997 (Act 120 of 1977), as amended and regulations thereto.",
    "Working knowledge of regulatory and licence administrative systems.",
    "Experience in data manipulation and analysis as well as report writing.",
-   "Working knowledge of Petroleum and Liquid Fuels Charter.",
-   "Strategic understanding of the implementation potential and/or constraints thereof.",
+   "Working knowledge of Petroleum and Liquid Fuels Charter and a strategic understanding of the implementation potential and/or constraints thereof.",
    "Analytical skills.",
-   "Ability to convey PPAA knowledge to clients.",
-   "Organising, planning (strategic /business or operational/financial).",
-   "Interpersonal skills."
+   "Ability to convey PPAA knowledge to clients and direct clients on what supporting evidence is required.",
+   "Organising, planning (strategic /business or operational/financial), interpersonal skills.",
+   "Good communication skills (written and verbal).",
+   "Report writing."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Mineral and Petroleum Resources is a government department based in Pretoria.",
-  "mistakes": [
-   "Mentioning management activities in duties that are not clearly defined. Make sure to only include duties stated in the advert. Using the wrong Z83 form. Use the new Z83 form as specified."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

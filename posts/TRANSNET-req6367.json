@@ -1,8 +1,8 @@
 {
  "id": "TRANSNET-req6367",
- "hash": "5acc75201875d2b0",
+ "hash": "692add9a1794a82b",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-13",
  "tries": 3,
  "failed": true,
  "verified": false,
@@ -13,22 +13,21 @@
  "post": null,
  "draft": {
   "intro": "Transnet is hiring a Snr Specialist: Cyber Security Engineer in Parktown. The role involves protecting Transnet's digital systems and infrastructure from cyber threats.",
-  "read_first": "Applicants must have a Bachelor’s degree in computer science, information technology, or a related field. They must have at least 5 years of experience in information security. They must hold at least one of the following certifications: CISSP, CISM, CISA, SSCP, ISSAP, ISSEP, ISSMP, CCSA.",
+  "read_first": "Applicants must have a Bachelor’s degree in computer science, information technology, or related field. Minimum 5 years of experience in information security. Must have at least one of the following certifications: CISSP, CISM, CISA, SSCP, ISSAP, ISSEP, ISSMP, CCSA.",
   "duties": [
    "Implement security standards for Transnet's cyber security framework",
    "Develop and maintain information security strategies and policies",
-   "Benchmark industry best practices for threat detection and response",
+   "Benchmark industry best practices and technology trends",
    "Ensure cyber security research and development is included in business plans",
-   "Provide input on key performance indicators for cyber security",
-   "Implement cyber defence infrastructure through hardware installation and testing",
-   "Conduct security reviews and provide improvement reports",
-   "Administer antivirus and audit systems including VPN",
-   "Implement infrastructure for confidentiality, integrity, and authentication",
-   "Align with business architecture to avoid duplication of efforts"
+   "Provide input to key performance indicators for cyber security",
+   "Implement cyber defence infrastructure and conduct security reviews",
+   "Administer testing and configuration of managed platforms",
+   "Manage network access control lists on intrusion prevention systems",
+   "Identify conflicts with cyber defence tool implementations",
+   "Perform system administration on antivirus and audit tools"
   ],
   "requirements": [
-   "IT National Higher Diploma",
-   "Bachelor’s degree in computer science, information technology, software, computer engineering, information systems, cyber security, or related field",
+   "IT National Higher Diploma, Bachelor’s degree in computer science, information technology, software, computer engineering, information systems, cyber security, or related field",
    "At least one of the following certifications: CISSP, CISM, CISA, SSCP, ISSAP, ISSEP, ISSMP, CCSA",
    "ISO 27001 is an added advantage",
    "Minimum 5 years of experience in information security",
@@ -38,7 +37,8 @@
    "Experience in detection/prevention",
    "Experience in incident response",
    "Experience in attacks and counter measures",
-   "Experience in cryptography"
+   "Experience in cryptography",
+   "Experience in malicious code counter measures"
   ],
   "documents": [
    "CV",

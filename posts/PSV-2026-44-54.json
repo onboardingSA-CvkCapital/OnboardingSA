@@ -1,46 +1,44 @@
 {
  "id": "PSV-2026-44-54",
- "hash": "c0d1a6338ef6bd55",
+ "hash": "4b1bfea8afcd6e6f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-13",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Employment and Labour is hiring a Senior Practitioner: Human Resource Development. The post is based in Pretoria, Gauteng, and is permanent.",
-  "read_first": "Applicants must have an undergraduate qualification at NQF level 6 in Human Resources Management or related fields. They must have 2 years’ functional experience in HRD. Priority will be given to persons with disability, Indians and Whites.",
+ "problems": [
+  "not supported by the advert: Registration with SAQA is compulsory."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Employment and Labour is hiring a Senior Practitioner: Human Resource Development. The post is based in Pretoria, Gauteng. The role involves implementing bursary programs and training initiatives.",
+  "read_first": "Applicants must have an undergraduate qualification in Human Resources Management or related field. They must have 2 years’ experience in HRD. Registration with SAQA is compulsory. They must be based in Pretoria.",
   "duties": [
    "Implement bursary programs for the province and Fund.",
    "Coordinate Compulsory Induction Programmes and departmental orientation.",
-   "Facilitate training interventions based on personal development plans.",
+   "Facilitate training interventions as per personal development plans.",
    "Implement workplace Skills programs."
   ],
   "requirements": [
-   "Undergraduate qualification (NQF level 6) in Human Resources Management/Training & Development/Management of Training as recognised by SAQA. 2 years’ functional experience in Human Resource Development Environment.",
+   "Undergraduate qualification (NQF level 6) as recognised by SAQA in Human Resources Management/Training & Development/Management of Training. 2 years’ functional experience in Human Resource Development Environment.",
    "Knowledge of Performance Management Methodology, Principles and Strategies.",
-   "Knowledge of Digital Acumen/Relevant HRM systems/Learning Systems/Performance Systems etc.",
-   "DEL and Compensation Fund business strategies and goals.",
+   "Knowledge of Digital Acumen/Relevant HRM systems/Learning Systems/Performance Systems etc. DEL and Compensation Fund business strategies and goals.",
    "Knowledge of Customer Service (Batho Pele Principles).",
-   "Knowledge of COIDA Act, Regulations and Policies.",
-   "Knowledge of DPSA guidelines.",
-   "Knowledge of Labour Relations Act.",
+   "Knowledge of COIDA Act, Regulations and Policies, DPSA guidelines, labour Relations Act.",
    "Knowledge of PFMA and National Treasury Regulations.",
    "Knowledge of Public Service Act.",
    "Knowledge of Public Service Regulations.",
-   "Knowledge of Skills Development Levies Act, 1999 (Act No 9 of 1999)."
+   "Knowledge of Skills Development Levies Act, 1999 (Act No 9 of 1999).",
+   "Knowledge of South African Qualification Authority Act, 1995 (Act No 58 of 1995).",
+   "Knowledge of South African HRD Strategic Framework.",
+   "Knowledge of White paper on the transformation of the Public Service, 1995."
   ],
   "documents": [
    "Z83 form",
-   "CV"
+   "detailed CV"
   ],
-  "about_employer": "The Department of Employment and Labour is responsible for employment and labour-related matters in South Africa.",
-  "mistakes": [
-   "Mentioning priority groups in the application. Do not mention persons with disability, Indians or Whites in your application.",
-   "Sending a CV without the reference number. Add HR 5/1/2/3/47 to your CV.",
-   "Not using the new Z83 form. Use the new Z83 form and attach it with your CV."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 3
 }

@@ -1,52 +1,45 @@
 {
  "id": "PSV-2026-44-761",
- "hash": "3a6127a6a2028b3b",
+ "hash": "429f73070a028f87",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-13",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Valid driver’s license, with the exception of applicants with disabilities."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administration Clerk in Capricorn district. The role involves managing rental services and providing clerical support.",
-  "read_first": "Applicants must have a qualification at NQF level 04 as recognised by SAQA. They must also have a valid driver’s license, except for applicants with disabilities.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administration Clerk in Capricorn district. The role involves managing rental services and providing clerical support to the department.",
+  "read_first": "Applicants must have a qualification at NQF level 04 as recognised by SAQA. A valid driver’s license is required, except for applicants with disabilities. The job is based in Capricorn district.",
   "duties": [
-   "Administer rental services.",
-   "Update and issue monthly rental statements.",
-   "Update the rental register.",
-   "Capture and update rental payments system for cash payments.",
-   "Update register and statistics.",
-   "Provide safekeeping of rental documents by filing in the respective files.",
-   "Folio numbers the files.",
-   "Update the refund register.",
-   "Update the arrear rental register.",
-   "Write arrear notifications to tenants."
+   "Administer rental services",
+   "Update and issue monthly rental statements",
+   "Update the rental register",
+   "Capture and update rental payments system for cash payments",
+   "Update register and statistics",
+   "Provide safekeeping of rental documents by filing in the respective files",
+   "Folio numbers the files",
+   "Update the refund register",
+   "Update the arrear rental register",
+   "Write arrear notifications to tenants"
   ],
   "requirements": [
-   "A qualification at NQF level 04 as recognised by SAQA.",
-   "Valid driver’s license, with the exception of applicants with disabilities.",
-   "Knowledge of clerical duties.",
-   "Practices as well as the ability to capture data.",
-   "Operate computer and collecting statistics.",
-   "Knowledge and understanding of the legislative framework governing the Public Service.",
-   "Knowledge of working procedures in terms of the working environment.",
-   "Computer.",
-   "Planning and organising.",
-   "Language.",
-   "Good verbal and written communication."
+   "A qualification at NQF level 04 as recognised by SAQA",
+   "Valid driver’s license, with the exception of applicants with disabilities",
+   "Knowledge of clerical duties",
+   "Practices as well as the ability to capture data",
+   "Operate computer and collecting statistics",
+   "Knowledge and understanding of the legislative framework governing the Public Service",
+   "Knowledge of working procedures in terms of the working environment, computer",
+   "Planning and organising, language",
+   "Good verbal and written communication"
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for managing public works, roads and infrastructure in the province.",
-  "mistakes": [
-   "Not quoting the reference number S.4/3/3/136. Quote the reference number in your application. Not using the new Z83 form. Use the new Z83 form as specified."
-  ]
+  "about_employer": ""
  },
+ "draft": null,
  "rules": 3
 }

@@ -1,46 +1,50 @@
 {
  "id": "PSV-2026-44-418",
- "hash": "a56ec2a29651f7a2",
+ "hash": "f3301e404edeb2ef",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-13",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: Proven management competencies and experience.",
+  "not supported by the advert: Action-oriented and results-driven.",
+  "not supported by the advert: Ability to work in a highly pressured environment.",
+  "not supported by the advert: Sense of urgency to meet deadlines.",
+  "not supported by the advert: Client-focused on fleet strategist."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an Assistant Director: Fleet Management. The post is based in Polokwane and involves managing fleet vehicles and related systems.",
-  "read_first": "Applicants must have a Grade 12 and a NQF Level 6 qualification in Logistics Management or related field. They must have 3-5 years’ experience in fleet management at a supervisory level.",
+  "read_first": "Applicants must have Grade 12 and a NQF Level 6 qualification in Logistics Management or related field. They must have 3-5 years’ experience in fleet management at a supervisory level. A Valid driver's license is required, except for people with disabilities.",
   "duties": [
-   "Facilitate provisioning of GG and subsidized vehicles.",
-   "Facilitate payment and maintenance of GG and subsidized vehicles.",
-   "Conduct inspection of vehicles.",
+   "Provide GG and subsidized vehicles.",
+   "Pay and maintain GG and subsidized vehicles.",
+   "Inspect vehicles.",
    "Manage fleet internal control systems.",
-   "Manage and utilize resources in accordance with relevant directives and legislation."
+   "Manage and use resources.",
+   "Follow relevant directives and legislation."
   ],
   "requirements": [
-   "Grade 12 plus an appropriate (NQF Level 6) qualification in Logistics Management/Transport Management/Transport Economics/Public Management or an equivalent appropriate tertiary qualification as recognised by SAQA. 3-5 years’ experience in Fleet Management at supervisory level.",
-   "A Valid driver's license (with the exception of people with disabilities).",
+   "Grade 12.",
+   "NQF Level 6 qualification in Logistics Management/Transport Management/Transport Economics/Public Management or equivalent tertiary qualification. 3-5 years’ experience in Fleet Management at supervisory level.",
+   "Valid driver's license (except for people with disabilities).",
    "Knowledge of relevant prescripts.",
-   "Knowledge of application of Fleet management services.",
-   "Knowledge of understanding of the legislative framework governing the Public Service.",
-   "Experience of and insight into legislation which impacts on fleet management.",
-   "Proven extensive experience in Fleet management Procedures & Methods.",
+   "Understanding of legislative framework governing the Public Service.",
+   "Experience of legislation impacting fleet management.",
+   "Proven experience in fleet management procedures and methods.",
    "Proven management competencies and experience.",
    "Action-oriented and results-driven.",
    "Ability to work in a highly pressured environment.",
-   "Driven by a sense of urgency to meet deadlines.",
-   "Client-focused on Fleet strategist."
+   "Sense of urgency to meet deadlines.",
+   "Client-focused on fleet strategist."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Polokwane and is responsible for managing agricultural and rural development in the province.",
-  "mistakes": [
-   "Not quoting the reference number LDARD. Make sure to include it on your application. Not using the new Z83 form. Use the correct form as specified."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 3
 }

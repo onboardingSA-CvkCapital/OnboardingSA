@@ -1,47 +1,44 @@
 {
  "id": "PSV-2026-44-31",
- "hash": "803ccde40d5863af",
+ "hash": "572e55c9065c4701",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
+ "written": "2026-12-13",
+ "tries": 1,
  "failed": false,
  "verified": true,
  "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Cooperative Governance is hiring a Wage Administrator in Pretoria. The job is permanent and pays R237,453 a year.",
-  "read_first": "You must have a Senior Certificate or equivalent. No experience is required. You must use the new Z83 form when applying.",
+  "intro": "The Department of Cooperative Governance is looking for a Wage Administrator in Pretoria. The role involves managing wage payments for CWP participants.",
+  "read_first": "Applicants must have a Senior Certificate or equivalent. No experience is required. They must be proficient in MS Excel and MS Word.",
   "duties": [
    "Verify personal information of new CWP participants.",
-   "Check payment information for correctness.",
-   "Liaise with site management staff.",
-   "Follow up on payment progress.",
-   "Handle CWP wage payment queries.",
-   "Deactivate ineligible and ghost participants."
+   "Check payment details for accuracy.",
+   "Communicate with site staff about errors.",
+   "Follow up on payment issues.",
+   "Handle wage payment queries.",
+   "Remove ineligible participants from the system."
   ],
   "requirements": [
    "Senior Certificate or equivalent qualification.",
-   "No experience required.",
    "Proficient in MS Excel and MS Word.",
    "Knowledge of Data management administration.",
    "Knowledge of EPWP/CWP MIS.",
    "Knowledge of Public Finance Management Act.",
-   "Knowledge of Payroll system.",
-   "Generic Competencies: Quality of Work.",
-   "Generic Competencies: Initiative.",
-   "Generic Competencies: Interpersonal Relations.",
-   "Generic Competencies: Planning and Execution.",
-   "Generic Competencies: Reliability."
+   "Payroll system knowledge.",
+   "Quality of Work.",
+   "Initiative.",
+   "Interpersonal Relations.",
+   "Planning and Execution.",
+   "Reliability.",
+   "Communication."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Cooperative Governance is based in Pretoria and offers a permanent position.",
-  "mistakes": [
-   "Claiming knowledge of EPWP/CWP MIS when you don't. Only list qualifications you have. Sending a CV without the Z83 form. Always include the Z83 form with your application."
-  ]
+  "about_employer": ""
  },
  "draft": null,
- "rules": 2
+ "rules": 3
 }

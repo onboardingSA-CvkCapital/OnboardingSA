@@ -2,7 +2,7 @@
  "id": "VP-REF81508F",
  "hash": "1dc015ce66928b65",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-13",
  "tries": 3,
  "failed": true,
  "verified": false,
@@ -12,33 +12,19 @@
  ],
  "post": null,
  "draft": {
-  "intro": "Valterra Platinum is hiring a Transport Controller in Thabazimbi, Limpopo. The role involves organizing, planning, and monitoring the performance of Central logistics drivers.",
-  "read_first": "Applicants must have Grade 12. They must have 2 years’ experience on heavy vehicles (EC). They must have a valid driver’s license.",
+  "intro": "Valterra Platinum is hiring a Transport Controller in Thabazimbi, Limpopo. The role involves organizing, planning, scheduling and monitoring the performance of Central logistics drivers.",
+  "read_first": "Applicants must have Grade 12. They must have passed area specific training modules for transport controllers’ role. They must have a valid driver’s license.",
   "duties": [
-   "Check road worthy certificates.",
-   "Check public driving permits.",
-   "Organize vehicle services.",
-   "Inspect vehicles daily using check lists.",
-   "Monitor mine transport logistics movements."
+   "Check road worthy certificates"
   ],
+  "Check public driving permits”, ": "Organize vehicle services",
+  "Perform daily vehicle inspections using check lists”, ": "Monitor and organize mine transport logistics movements",
   "requirements": [
-   "Grade 12.",
-   "Passed area specific training modules for transport controllers’ role.",
-   "Certificated train driver (Advantageous).",
-   "Complete and passed Surface Railways Rules and Regulations as amended (Advantageous).",
-   "Certificate of competency for specific locomotive classes.",
-   "Certificate of competency for train handling (Advantageous). 2 years’ experience on heavy vehicles (EC). 2 years’ operating a surface locomotive experience (Advantageous).",
-   "Knowledge Organising, Planning and Control.",
-   "Valid driver’s license.",
-   "Administrative procedures.",
-   "Communication protocol.",
-   "Yard and Siding Layout and Working."
+   "Grade 12"
   ],
+  "Passed area specific training modules for transport controllers’ role”, ": "Valid driver’s license”, ",
   "documents": [],
-  "about_employer": "Valterra Platinum is hiring a Transport Controller based in Thabazimbi, Limpopo.",
-  "mistakes": [
-   "Including administrative procedures as a requirement. Remove it. Including communication protocol as a requirement. Remove it. Including yard and siding layout and working as a requirement. Remove it."
-  ]
+  "about_employer": ""
  },
  "rules": 3
 }
