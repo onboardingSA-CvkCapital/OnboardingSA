@@ -56,6 +56,18 @@ def main():
             r["salary"]="Market related"                   # company adverts that don't publish pay
         r["id"]=stable_id(r.get("reference_no",""), title, r.get("employer",""))
         out.append(privacy_clean.clean_job(r))   # never publish personal contact details
+    # Two posts must never share an id: they would share one page and all but one would vanish.
+    # Eskom's YES posts reuse one reference across towns, so the town makes each id unique.
+    from collections import Counter
+    seen=Counter(r["id"] for r in out)
+    for r in out:
+        if seen[r["id"]]>1:
+            r["id"]=r["id"]+"-"+_re.sub(r"[^a-z0-9]+","-",(r.get("location") or "x").lower()).strip("-")
+    seen=Counter(r["id"] for r in out)
+    for r in out:
+        if seen[r["id"]]>1:
+            seen[r["id"]]-=1
+            r["id"]=f'{r["id"]}-{seen[r["id"]]+1}'
     with open("jobs.json","w",encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",",":"))
     print(f"Wrote jobs.json with {len(out)} live jobs (from CSV).", file=sys.stderr)
