@@ -454,6 +454,9 @@ def fix_title(j):
     t = re.sub(r"\bB-?Bbee\b", "B-BBEE", t)
     t = re.sub(r"\bKwazulu[- ]Natal\b", "KwaZulu-Natal", t)
     t = re.sub(r"\bGisc\b", "GISc", t)
+    t = re.sub(r"\s*:(?=[A-Za-z])", ": ", t)                    # "Construction Project Manager:mid", "Director :Pharmaceutical"
+    t = re.sub(r"\s+:\s", ": ", t)
+    t = re.sub(r":\s([a-z]{2,4})$", lambda m: ": " + m.group(1).upper(), t)   # a short lowercase unit is an acronym (MID)
     for bad, good in (("Surveyour", "Surveyor"), ("Investement", "Investment"), ("Accomodation", "Accommodation"),
                       ("Technican", "Technician"), ("Clek", "Clerk"), ("Intergovermental", "Intergovernmental")):
         t = re.sub(rf"\b{bad}\b", good, t)                   # misspelt titles ("Quantity Surveyour")
@@ -469,11 +472,17 @@ def fix_title(j):
                                  f"hiring {mx.group(1)} {t} posts", j.get("about_role") or "", count=1)
         o2 = o
     m = re.search(r"\s*\(Ref(?:erence)?\.?\s*(?:No\.?)?\s*:\s*([^)]+)\)", t)      # "Wage Administrator (Ref: Wage-Admin)"
+    if not m:                                                  # "Asset Services No: Coghsta 71/26"
+        m = re.search(r"\s+(?:Ref(?:erence)?\.?\s*)?No\.?\s*:\s*([A-Za-z]+\s*\d+/\d+)$", t)
+        if m:
+            t2 = t[:m.start()] + t[m.end():]
+            j["_ref_from_title"] = m.group(1).upper()
     if m:
+        ref = j.pop("_ref_from_title", None) or m.group(1).strip()
         t = (t[:m.start()] + t[m.end():]).strip()
         about = j.get("about_role") or ""
         if not re.search(r"^Reference numbers? to quote:", about, re.M):
-            line = f"Reference number to quote: {m.group(1).strip()}"
+            line = f"Reference number to quote: {ref}"
             new = re.sub(r"^(How to apply:.*)$", lambda x: x.group(1) + "\n" + line, about, count=1, flags=re.M)
             j["about_role"] = new if new != about else about.rstrip() + "\n" + line
     if t != o:
