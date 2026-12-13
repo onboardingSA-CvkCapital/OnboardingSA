@@ -1011,6 +1011,11 @@ CAP_VERB = (DUTY_VERB.title() + r"|Drive|Champion|Conceptualise|Lead|Promote|Est
             r"Define|Direct|Participate|Undertake|Investigate|Collaborate|Deploy")
 
 
+FUNC_WORDS = {"to", "and", "or", "the", "of", "a", "an", "will", "shall", "must", "should", "can", "may", "be", "&", "/",
+              "on", "for", "in", "with", "by", "at", "from", "into", "under", "efficient", "effective", "in."}
+AMBIG_VERBS = {"Plan", "Support", "Research", "Management", "Control", "Process", "Report", "Record", "Service", "Supply"}
+
+
 def split_duties(text):
     """A whole duties list written as one comma-separated paragraph ('provide support ..., carry out research ...,
     prepare and compile legal opinions, ...' or '..., Develop and review frameworks, Manage staff'): one duty per line."""
@@ -1020,17 +1025,19 @@ def split_duties(text):
             out.append(line)
             continue
         caps = re.split(rf",\s+(?=(?:{CAP_VERB})\s+(?!and\b|or\b)[A-Za-z(])", line)
-        if len(caps) < 3 and len(line) > 150:                # items run together with no commas at all
+        ok = False
+        if len(caps) < 3 and len(line) > 50:                 # items run together with no commas at all
             nc, last = [], 0                                 # split only after a lowercase word ("transport Coordinate"),
-            for m in re.finditer(rf"(?<=[a-z0-9)])\s+(?=(?:{CAP_VERB}|Improve|Formulate|Responsible|The management|The overall|Supervision|Management)\s+[a-z(])", line):
+            for m in re.finditer(rf"(?<=[a-z0-9)])\s+(?=(?:{CAP_VERB}|Improve|Formulate|Responsible|The management|The overall|Supervision(?= of))\s+[a-z(])", line):
                 prev = re.search(r"(\S+)$", line[:m.start()]).group(1)
-                if prev[:1].isupper() and len(line) <= 500:    # not inside a name ("(a) Animal Research and ...")
-                    continue
+                nxt = line[m.end():].split(" ", 1)[0]
+                if prev[:1].isupper() or prev.lower() in FUNC_WORDS or nxt in AMBIG_VERBS:
+                    continue                                 # not inside a name ("(a) Animal Research"), not "to Monitor"
                 nc.append(line[last:m.start()]); last = m.end()
             nc.append(line[last:])
-            if len(line) > 500 or len(nc) >= 4:
-                caps = nc
-        if not (len(caps) >= 3 and all(len(p) >= 15 for p in caps)):
+            if len(line) > 500 or len(nc) >= 4 or (len(nc) >= 2 and all(len(p) >= 20 for p in nc)):
+                caps, ok = nc, len(nc) >= 2
+        if not ok and not (len(caps) >= 3 and all(len(p) >= 15 for p in caps)):
             caps = [line]
         for piece in caps:
             parts = re.split(rf"[,.]\s+(?=(?:{DUTY_VERB})\s+(?!and\b|or\b)[a-z(])", piece, flags=re.I)
@@ -1039,7 +1046,8 @@ def split_duties(text):
             if len(caps) == 1 and len(parts) == 1:
                 out.append(line)
             else:
-                out += [p[:1].upper() + p[1:].rstrip(" ,.") + "." for p in parts if p.strip()]
+                out += [p[:1].upper() + (p[1:].rstrip(" ,") if p.rstrip().endswith(":") else p[1:].rstrip(" ,.") + ".")
+                        for p in parts if p.strip()]
     return "\n".join(out)
 
 
@@ -1047,6 +1055,7 @@ def unglue(text):
     """'Computercomputer literacy': a word pasted twice. Also 'Abet Level 4' -> 'ABET Level 4', and
     'Driver’s license.3 years’ experience' (two items glued at the full stop)."""
     text = re.sub(r"\bAbet\b", "ABET", text or "")
+    text = re.sub(r"(?<=\d)\.(?=(?:Implementation|Implement|Manage|Management|Provide|Provision|Ensure|Develop|Coordinate|Monitor|Prepare)\b)", ".\n", text)
     text = re.sub(r"(?<=[A-Za-z’'])\s?\.(?=\d+(?:\s*-\s*\d+)?\s*(?:years?|months?)\b)", ".\n", text)
     text = re.sub(r"\b([A-Za-z]{4,})(\1)\b", r"\1", text or "", flags=re.I)
     def one(m):                                         # "At least at least" (not "from time to time to", "one on one")
