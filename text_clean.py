@@ -578,6 +578,8 @@ def fix_location_label(j):
 def fix_readvert_in_location(j):
     loc = j.get("location") or ""
     new = re.sub(r"\s*\((?:re-?advert(?:isement)?|readvertised)\)", "", loc, flags=re.I).strip()
+    new = re.sub(r"\s+[-–]?\s*Re-?advert(?:isement)?\b(?=\s*(?:;|$| and other))", "", new, flags=re.I)   # "Paediatrics Re-advert;"
+    new = re.sub(r"^(?:Discipline|Centre|Facility|Institution)\s+(?=[A-Z])", "", new)                      # table header
     if new != loc:
         j["location"] = new
         j["about_role"] = (j.get("about_role") or "").replace(loc, new)
@@ -1076,7 +1078,10 @@ def unglue(text):
     text = re.sub(r"\bAbet\b", "ABET", text or "")
     text = re.sub(r"(?:(?<=SAQA)|(?<=[A-Za-z]\)))\.([A-Za-z])(?=[a-z]*[ :])", lambda m: ".\n" + m.group(1).upper(), text)   # "SAQA.at least"
     text = re.sub(r"\bSAQA (?=A qualification|Qualification as|An? (?:[Dd]iploma|[Dd]egree|relevant)|Valid driver)", "SAQA.\n", text)
-    text = re.sub(r"(?<=\w) ,(?=[A-Za-z])", ", ", text)                                 # "face value documents ,Perform"
+    text = re.sub(r"(?<=\w) ,(?=[A-Za-z])", ", ", text)
+    text = re.sub(r"\bGrade(\d)\b", r"Grade \1", text)
+    text = re.sub(r"\b(Skills|Knowledge) and\.?\s*\n\s*(Competencies|Skills|Knowledge):", r"\1 and \2:", text)  # "Skills and.\nCompetencies:"
+    text = re.sub(r"(?:(?<=[a-z]{2})|(?<=/s))\.(?=(?:PhD|[A-Z][a-z]{3,})\b)", ".\n", text)   # "publication/s.PhD", "etc.The"                                 # "face value documents ,Perform"
     text = re.sub(r"(?<=\w) \.(?=[A-Z][a-z])", ".\n", text)                            # "or equivalent .Exposure in ..."
     text = re.sub(r"(?<=experience) (?=Driving test)", ".\n", text)
     text = re.sub(r"(?m)^(Skills|Knowledge|Competencies)\.$(?=\n\S)", r"\1:", text)
