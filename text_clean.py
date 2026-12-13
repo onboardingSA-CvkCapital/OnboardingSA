@@ -473,6 +473,8 @@ def fix_title(j):
             t = f"{t} ({m.group(1)})"
     t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps|Igr|Mpp|Idp|Coid|Coida|Rpl|Emis|Lurits|Sasams|Pmds|Persal|Ltsm|Nsnp|Pn|Pnd)\b", lambda m: m.group(1).upper(), t)
     t = re.sub(r"\s+\(?1 Post\)?$", "", t)                                    # "... Administration 1 Post"
+    t = re.sub(r"\bGrade ([1-3A-C])\s*-\s*([1-3A-C])\b", r"Grade \1-\2", t)            # "Grade 1 -3", "Grade A - C"
+    t = re.sub(r"\bMr(\d)\b", r"MR\1", t)                                        # "(Mr3 to Mr5)" legal salary levels
     if re.search(r"[:\s]Grade$", t):                                          # "Professional Nurse (PN-A2): Grade" (cut off)
         rq = j.get("requirements") or ""
         grades = sorted(set(re.findall(r"\bGrade\s?([1-3])\b", rq)))
@@ -1115,7 +1117,12 @@ def unglue(text):
     text = re.sub(r"\bGrade(\d)\b", r"Grade \1", text)
     text = re.sub(r"\b(Skills|Knowledge|Qualifications?) [Aa]nd\.?\s*\n\s*(Competencies|Skills|Knowledge|Experience):?", r"\1 and \2:", text)
     text = re.sub(r"\bLegislative[.,]?\s*\n?\s*Requirements\s*:?\s*", "Legislative requirements: ", text)
-    text = re.sub(r"(?<=\))\.(?=\d)", ".\n", text)                                       # "(AEA).3 Years’ experience"  # "Skills and.\nCompetencies:"
+    text = re.sub(r"(?<=\))\.(?=\d)", ".\n", text)                                       # "(AEA).3 Years’ experience"
+    text = re.sub(r"(?<=level \d)\.(?=[A-Z])", ".\n", text, flags=re.I)                 # "NQF level 4.NQF level 6"
+    text = re.sub(r"(?m)^(Grade [1-3A-C]):?\s*\n(?=\d)", r"\1: ", text)                 # "Grade C:" / "33 years and above ..."
+    text = re.sub(r"(?m)^\[(?=[^\]\n]*$)", "", text)                                   # "[Reconcile patients’ statistics."
+    text = re.sub(r"(?<=[ .])\[(?=[A-Z][^\]\n]*$)", "", text, flags=re.M)
+    text = re.sub(r"\bDe[lL](?= and Compensation Fund)", "DEL", text)  # "Skills and.\nCompetencies:"
     text = re.sub(r"(?<=\.)\s+(knowledge and skills|skills and competencies|knowledge, skills and competencies)\s*:\s*",
                   lambda m: "\n" + m.group(1).title().replace(" And ", " and ") + ":\n", text, flags=re.I)
     text = re.sub(r"(?<=\d{4})\.(?=[A-Z][a-z]{3,})", ".\n", text)                     # "Act 15 of 1973.Good interpersonal"
