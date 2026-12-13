@@ -330,10 +330,10 @@ def fix_ref_without_number(j):
     m = re.search(r"^Reference number to quote:\s*(.+)$", about, re.M)
     if m and re.fullmatch(r"[A-Z][a-z]+(?:-[A-Z][a-z]+)+", m.group(1).strip()):
         return                                             # "Wage-Admin" is a whole reference, not one cut short
-    mm = re.fullmatch(r"([A-Z]{4,})\s+\d{1,2}", m.group(1).strip()) if m else None
+    mm = re.fullmatch(r"([A-Z]{4,})\s+\d{1,2}|([A-Z]{3}:)\s*\d{1,2}", m.group(1).strip()) if m else None
     if mm:                                                 # "DARDEA 18": cut before "/12/26"
         j["about_role"] = about.replace(m.group(0), "Reference number to quote: copy it from the official advert "
-                                        f"(it starts with {mm.group(1)}).")
+                                        f"(it starts with {(mm.group(1) or mm.group(2)).rstrip(':')}).")
         return
     if m and not re.search(r"\d", m.group(1)):
         word = m.group(1).split()[0].strip("/- ")
@@ -471,13 +471,21 @@ def fix_title(j):
         m = re.search(r"Medical Specialist in ([A-Z][a-z]+(?:\s+(?:and\s+|&\s+)?[A-Z][a-z]+){0,3})", j.get("requirements") or "")
         if m:
             t = f"{t} ({m.group(1)})"
-    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps|Igr|Mpp|Idp|Coid|Coida|Rpl|Emis|Lurits|Sasams|Pmds|Persal|Ltsm|Nsnp|Pn|Pnd)\b", lambda m: m.group(1).upper(), t)
+    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps|Igr|Mpp|Idp|Coid|Coida|Rpl|Emis|Lurits|Sasams|Pmds|Persal|Ltsm|Nsnp|Pn|Pnd|Oda|Aprm)\b", lambda m: m.group(1).upper(), t)
     t = re.sub(r"\s+\(?1 Post\)?$", "", t)                                    # "... Administration 1 Post"
     t = re.sub(r"(?<=\w) /(?=\w)|(?<=\w)/ (?=\w)", "/", t)                          # "Driver /Messenger"
     t = re.sub(r"\[\s*[Gg]rade ([^\]]+)\]", r"(Grade \1)", t)                      # "Civil Engineer [grade A-C]"
     t = re.sub(r"\b(Anti|Co|Non|Pre|Post|Re|Sub|Inter|Multi|Socio|Cross) ?- ?(?=[A-Z][a-z])", r"\1-", t)   # "Anti -Corruption"
     t = re.sub(r"(?<=\w) -(?=[A-Z][a-z])", " - ", t)                                # "IT/OT -Group Technology"
     t = re.sub(r"(?<=[a-z]) (And|Of|The|In|For|To|With|On|At) (?=[A-Z])", lambda m: " " + m.group(1).lower() + " ", t)   # "Risk And Accounting"
+    for ln in (j.get("about_role") or "").split("\n")[1:]:   # the advert repeats the title with its acronyms: "IGR, ODA, IR & APRM"
+        if ln.strip().lower() == t.lower() and ln.strip() != t:
+            tw, lw = t.split(" "), ln.strip().split(" ")
+            if len(tw) == len(lw):
+                t = " ".join(l if re.fullmatch(r"[A-Z&]{2,6}[,:]?", l) else w for w, l in zip(tw, lw))
+            j["about_role"] = "\n".join(x for x in j["about_role"].split("\n") if x != ln)
+            break
+    t = re.sub(r"\bM&e\b", "M&E", t)
     m_re = re.match(r"Re-?\s*Advert(?:isement)?\s*:?\s*", t, flags=re.I)              # "Re - Advert: Risk and Accounting Officer"
     if m_re:
         t = t[m_re.end():]
