@@ -327,15 +327,24 @@ def fix_closing(j):
 def fix_summary(j):
     """"Legal Services and Parliamentary Affairs ( in Corporate Services": a bracket left by a cut title."""
     about = j.get("about_role") or ""
+    for ab, full in (("Cd", "Chief Directorate"), ("Dir", "Directorate"), ("Sd", "Sub-directorate"), ("Div", "Division")):
+        about = re.sub(rf"(?<=\s){ab}:\s*", full + ": ", about)     # DWS units: "Corporate Support Services Cd: ..."
+    about = re.sub(r"^(\(Re-?advertisement[^)]*\))\s+Branch:.*$", r"\1", about, flags=re.M)   # unit repeats the summary
+    if about != (j.get("about_role") or ""):
+        j["about_role"] = about
     first = about.split("\n", 1)[0]
     new = re.sub(r"\s+\(\s*(?=in |, based|\.|$)", " ", first)
-    new = re.sub(r"\bCd:\s*", "Chief Directorate: ", new)          # DWS units: "Corporate Support Services Cd: ..."
-    new = re.sub(r"\bDir:\s*", "Directorate: ", new)
     new = re.sub(r"(?<=[a-z] )And(?= [A-Z])", "and", new)
     t = j.get("job_title") or ""
     m = re.search(r"\b(?:hiring|offering) .*?(?<!based) in ([^.]+?)(?=, based in|\. )", new)
-    if m and t and m.group(1).strip().lower() in t.lower():
+    if m and t and m.group(1).strip().lower() in t.lower() and \
+            not re.search(r"internships?,", new.replace(" in " + m.group(1), "", 1)):
         new = new.replace(" in " + m.group(1), "", 1)          # "Marketing and Communication in Marketing and Communication"
+    m = re.search(r"\b(?:hiring|offering) .*(?<!based) in ([^.:]+?)(?=, based in|\. )", new)
+    if m and t and m.group(1).strip().lower() in t.lower() and new.count(" in ") > 1 and \
+            not re.search(r"internships?,", new[:m.start(1) - 4] + new[m.end(1):]):
+        new = new[:m.start(1) - 4] + new[m.end(1):]           # "internship in Private Office ...: Communications in Private Office ..."
+    new = re.sub(r"(Management: )(Fs|Ec|Nc|Mp|Lp|Nw|Gp|Kzn|Wc)\b", lambda x: x.group(1) + x.group(2).upper(), new)
     new = re.sub(r"\.\.(?=\s|$)", ".", new)
     new = re.sub(r"\b(hiring an?) \d+\s*:\s*", r"\1 ", new)          # "hiring a 1 : Registrar"
     new = re.sub(r"\b(hiring \d+) \d+\s*:\s*", r"\1 ", new)          # "hiring 8 5 : Professional Nurse ... posts"
@@ -361,13 +370,14 @@ def fix_title(j):
         m = re.search(r"Medical Specialist in ([A-Z][a-z]+(?:\s+(?:and\s+|&\s+)?[A-Z][a-z]+){0,3})", j.get("requirements") or "")
         if m:
             t = f"{t} ({m.group(1)})"
-    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps)\b", lambda m: m.group(1).upper(), t)
+    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps)\b", lambda m: m.group(1).upper(), t)
     def _acr(m):                                              # "South African Development Community (Sadc)"
         ab = m.group(1)
         words = [w for w in re.findall(r"[A-Za-z]+", t[:m.start()]) if w[0].isupper()]
         return f"({ab.upper()})" if "".join(w[0] for w in words[-len(ab):]).lower() == ab.lower() else m.group(0)
     t = re.sub(r"\(([A-Z][a-z]{1,5})\)", _acr, t)
     t = re.sub(r"\bB-?Bbee\b", "B-BBEE", t)
+    t = re.sub(r"\bKwazulu[- ]Natal\b", "KwaZulu-Natal", t)
     body = " ".join(str(j.get(k) or "") for k in ("about_role", "responsibilities", "requirements"))
     t = re.sub(r"\b([A-Z][a-z]{2,5})\b",                    # "Assistant Director: Mcep" when the advert says "(MCEP)"
                lambda m: m.group(1).upper() if re.search(rf"\({m.group(1).upper()}\)", body) else m.group(1), t)
@@ -488,13 +498,17 @@ def fix_intern_table(j):
     title = j.get("job_title") or ""
     if not (title.startswith(div) and (":" not in title)):
         return
-    new_title = f"{div} Intern: {unit}"
+    if unit.lower() in div.lower():                          # "Office of the Director-General in Office of the Director-General"
+        new_title, where = f"{div} Intern", div
+    else:
+        new_title, where = f"{div} Intern ({unit})", f"{div} ({unit})"
     j["job_title"] = new_title
-    j["about_role"] = about.replace(m.group(0), f"is offering {m.group(1)} in {unit} ({div})", 1)
+    j["about_role"] = about.replace(m.group(0), f"is offering {m.group(1)} in {where}", 1)
     req = (j.get("requirements") or "").strip().rstrip(".")
     LEVEL = r"(?:Undergraduate/Postgraduate|Undergraduate|Postgraduate|Diploma|Degree|Honours|Masters)"
     parts = re.findall(rf"({LEVEL})\s+(.+?)(?=\s+{LEVEL}\s|$)", req)
-    if parts and "\n" not in req:
+    clean_cells = re.match(rf"{LEVEL}\s+[A-Z]", req) and not any(re.match(r"(?:in|or)\b", f) for _, f in parts)
+    if parts and clean_cells and "\n" not in req:                # "Undergraduate Law Undergraduate Finance" only
         groups = {}
         llb = any(re.search(r"\s+LLB$", f) for _, f in parts)
         parts = [(l, re.sub(r"\s+LLB$", "", f)) for l, f in parts]
@@ -550,6 +564,11 @@ def fix_location(j):
     """'Department of Agriculture, Western Cape Government' is the employer, not a place;
     'Gauteng Pretoria' is 'Pretoria' (the province is shown next to it)."""
     loc = j.get("location") or ""
+    m = re.fullmatch(r"(.+?)\s+-\s+(" + "|".join(PROVINCES) + r")", loc.strip())
+    if m and (not j.get("province") or j.get("province") == m.group(2)):     # "Worcester - Western Cape"
+        j["location"], j["province"] = m.group(1), m.group(2)
+        j["about_role"] = (j.get("about_role") or "").replace(loc, m.group(1), 1)
+        return
     if re.match(r"(?:[A-Z][\w-]*\s+)?Region,\s+[A-Z]", loc):  # "Region, Klerksdorp", "North-West Region, Klerksdorp"
         new = loc.split(",", 1)[1].strip()
         j["location"] = new
@@ -812,6 +831,19 @@ def split_duties(text):
     return "\n".join(out)
 
 
+def unglue(text):
+    """'Computercomputer literacy': a word pasted twice."""
+    text = re.sub(r"\b([A-Za-z]{4,})(\1)\b", r"\1", text or "", flags=re.I)
+    def one(m):                                         # "At least at least" (not "from time to time to", "one on one")
+        p = m.group(1)
+        if re.match(r"(?i)(?:to|on|by|from|for|in)\b", p) or \
+                re.search(r"(?i)\b(?:time|day|one|step|side|back|face|hand|end|door|year|month|week|case|point|place|"
+                          r"page|row|line|dollar|rand|bit)\s+(?:to|on|by|after|for|in)$", p):
+            return m.group(0)
+        return p
+    return re.sub(r"\b((?:\w+ ){1,2}\w+) \1\b", one, text, flags=re.I)
+
+
 def join_slash(text):
     """'... Business Management /' / 'Investment / Finance / Economics /': a list cut at its slashes."""
     text = re.sub(r"/\s*;\s*", "/ ", text or "")
@@ -883,7 +915,7 @@ def clean_job(j):
                 new = fix_apply(new, scanned)
             else:
                 new = re.sub(r"^\s*\(key result areas?/outputs?\)\s*:\s*", "", new, flags=re.I | re.M)
-                new = drop_repeats(split_sentences(join_fragments(join_tech(join_slash(new)))))
+                new = drop_repeats(split_sentences(join_fragments(join_tech(join_slash(unglue(new))))))
                 if k == "responsibilities":
                     new = split_duties(new)
                 if k == "requirements":
