@@ -32,7 +32,11 @@ ATTN_PERSON = re.compile(r"\(?\s*(?i:(?:FOR\s+(?:THE\s+)?)?ATTENTION(?:\s+(?:TO|
 ROLE_WORDS = re.compile(r"director|manager|officer|hrm|human|recruit|section|department|unit|office|registry|"
                         r"assistant|deputy|chief|head|clerk|admin", re.I)
 # "ENQUIRIES Mrs. M.C Maqutu (039) 624 1545" up to the next heading
-ENQUIRIES = re.compile(r"(?:\b(?:ENQU?IR(?:IES|Y)|ENQURIES)\b\s*[:\-]?|\b(?:Enquir(?:ies|y)|Contact\s+person)\s*[:\-])"
+# "Ms Fikile Kwape": an honorific (exact case, so not "MS Word") and a full name with no initials
+FULL_PERSON = re.compile(r"\b(?:Mr|Mrs|Ms|Miss|Mnr|Mev)\.?\s+(?!(?:Word|Excel|Office|Outlook|PowerPoint|Power|Teams|Project|"
+                         r"Access|Visio|Windows|Exell|Dynamics|SharePoint|Sharepoint)\b)[A-Z][a-z]+(?:\s+[A-Z][a-z'\u2019\-]{2,})\b")
+ENQUIRIES = re.compile(r"(?:\b(?:ENQU?IR(?:IES|Y)|ENQURIES)\b\s*[:\-]?|\b(?:Enquir(?:ies|y)|Contact\s+person)\s*[:\-]|"
+                       r"\b(?:For\s+)?(?:application\s+)?[Ee]nquiries\s+contact\s*:)"
                        r".*?(?=\b(?:APPLICATIONS?|Applications?\s+(?:must|should|can|are)|CLOSING\s+DATE|FOR\s+ATTENTION|NOTE|NB|Hand\s+deliver|Courier)\b|\n|$)",
                        re.S)   # the heading only, never "handle enquiries" in a duty
 NAME_LIKE = re.compile(r"\b[A-Z]{1,3}\.?\s*[A-Z]?\.?\s+[A-Z][a-z]{2,}|\b[A-Z][a-z]{2,}\s+[A-Z]{1,3}\b")
@@ -59,7 +63,8 @@ def _attn(m):
 
 def _enq(m):
     seg = m.group(0)
-    return "" if (PERSON.search(seg) or PHONE.search(seg) or NAME_LIKE.search(seg.split(":", 1)[-1])) else seg
+    return "" if (PERSON.search(seg) or FULL_PERSON.search(seg) or PHONE.search(seg)
+                  or NAME_LIKE.search(seg.split(":", 1)[-1])) else seg
 
 
 def _mail(m):
@@ -73,8 +78,8 @@ def strip_people(t):
     t = SIGNED.sub("", t)
     t = SIGNATURE.sub(_signature, t)
     t = ATTN_PERSON.sub(_attn, t)
-    if PERSON.search(t):
-        t = PERSON.sub("", t)
+    if PERSON.search(t) or FULL_PERSON.search(t):
+        t = FULL_PERSON.sub("", PERSON.sub("", t))
         t = PHONE.sub("", t)            # a landline next to a named officer is that officer's line
         t = RESIDUE.sub("", t)
     t = EMPTY_LABEL.sub("", t)
@@ -370,7 +375,7 @@ def fix_title(j):
         m = re.search(r"Medical Specialist in ([A-Z][a-z]+(?:\s+(?:and\s+|&\s+)?[A-Z][a-z]+){0,3})", j.get("requirements") or "")
         if m:
             t = f"{t} ({m.group(1)})"
-    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps)\b", lambda m: m.group(1).upper(), t)
+    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps|Igr|Mpp|Idp)\b", lambda m: m.group(1).upper(), t)
     def _acr(m):                                              # "South African Development Community (Sadc)"
         ab = m.group(1)
         words = [w for w in re.findall(r"[A-Za-z]+", t[:m.start()]) if w[0].isupper()]
