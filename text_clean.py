@@ -465,7 +465,7 @@ def fix_title(j):
         m = re.search(r"Medical Specialist in ([A-Z][a-z]+(?:\s+(?:and\s+|&\s+)?[A-Z][a-z]+){0,3})", j.get("requirements") or "")
         if m:
             t = f"{t} ({m.group(1)})"
-    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps|Igr|Mpp|Idp|Coid|Coida|Rpl|Emis|Lurits|Sasams|Pmds|Persal)\b", lambda m: m.group(1).upper(), t)
+    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps|Igr|Mpp|Idp|Coid|Coida|Rpl|Emis|Lurits|Sasams|Pmds|Persal|Ltsm|Nsnp)\b", lambda m: m.group(1).upper(), t)
     def _acr(m):                                              # "South African Development Community (Sadc)"
         ab = m.group(1)
         words = [w for w in re.findall(r"[A-Za-z]+", t[:m.start()]) if w[0].isupper()]
@@ -881,7 +881,7 @@ def join_fragments(t):
     t = re.sub(r"(\bAct)\s*\n\s*((?:No\.?\s*)?\d+\s+of\s+\d{4})\s*$", r"\1 \2", t, flags=re.M)   # "Skills Development Act" / "No 97 of 1998"
     t = re.sub(r"(?<=\.)\s+((?:Generic|Core|Technical|Process) Competencies)\s*:?\s+", r"\n\1:\n", t)       # heading run into a line
     _h = r"(?:Knowledge|Competencies|Skills?|Abilities)"
-    t = re.sub(r"(?<=[a-z.])\s+(" + _h + r"(?:(?:,\s*|\s+(?:[Aa]nd|&)\s+|,\s*(?:[Aa]nd|&)\s+)" + _h + r"){1,3})"
+    t = re.sub(r"(?<=[A-Za-z.)])\s+(" + _h + r"(?:(?:,\s*|\s+(?:[Aa]nd|&)\s+|,\s*(?:[Aa]nd|&)\s+)" + _h + r"){1,3})"
                r"\s*:?\s+(?=[A-Z])", r"\n\1:\n", t)
     t = re.sub(r"(?<=[a-z]) And (Skills|Knowledge|Competencies):", r" and \1:", t)
     t = re.sub(r"(?m)^(Knowledge|Skills|Competencies)\s+(?=(?:Understanding|Sound|Ability|Good|Extensive|Thorough|Working|Basic|Advanced|In-depth)\b)",
@@ -1056,7 +1056,7 @@ def unglue(text):
     'Driver’s license.3 years’ experience' (two items glued at the full stop)."""
     text = re.sub(r"\bAbet\b", "ABET", text or "")
     text = re.sub(r"(?:(?<=SAQA)|(?<=[A-Za-z]\)))\.([A-Za-z])(?=[a-z]*[ :])", lambda m: ".\n" + m.group(1).upper(), text)   # "SAQA.at least"
-    text = re.sub(r"\bSAQA (?=A qualification|Qualification as|An? (?:[Dd]iploma|[Dd]egree))", "SAQA.\n", text)
+    text = re.sub(r"\bSAQA (?=A qualification|Qualification as|An? (?:[Dd]iploma|[Dd]egree|relevant))", "SAQA.\n", text)
     text = re.sub(r"(?<=[a-z])’(?:s-)?ordinate\b", ".\nCo-ordinate", text)                # PDF lost ". Co" ("schools’ordinate")
     text = re.sub(r"(?<=\d)\.(?=(?:Implementation|Implement|Manage|Management|Provide|Provision|Ensure|Develop|Coordinate|Monitor|Prepare)\b)", ".\n", text)
     text = re.sub(r"(?<=[A-Za-z’'])\s?\.(?=\d+(?:\s*-\s*\d+)?\s*(?:years?|months?)\b)", ".\n", text)
@@ -1175,6 +1175,11 @@ def clean_job(j):
             j["location"] = "; ".join(segs)
     fix_ref_in_location(j)
     fix_readvert_in_location(j)
+    if re.search(r"\s*[,;]\s*$", j.get("location") or ""):     # "Sekhukhune District; Waterberg District ,"
+        new = re.sub(r"[\s,;]+$", "", j["location"])
+        j["about_role"] = re.sub(re.escape(j["location"]) + r"(?=[.,])", new, j.get("about_role") or "")
+        j["about_role"] = (j["about_role"] or "").replace(new + ",.", new + ".")
+        j["location"] = new
     fix_truncated_centres(j)
     fix_ref_from_mailbox(j)
     fix_location_label(j)
@@ -1186,8 +1191,35 @@ def clean_job(j):
     fix_internship(j)
     fix_contract(j)
     fix_summary(j)
+    fix_posts_from_refs(j)
+    fix_plural_posts(j)
     fix_category(j)
     return j
+
+
+def fix_posts_from_refs(j):
+    """'is hiring an Administrative Clerk' with four reference numbers (one per centre): at least four posts."""
+    about = j.get("about_role") or ""
+    m = re.search(r"^Reference numbers to quote: (.+)$", about, re.M)
+    if not m:
+        return
+    refs = {r.strip() for r in m.group(1).split(",") if re.search(r"\d", r)}
+    if len(refs) < 2:
+        return
+    t = re.escape(j.get("job_title") or "")
+    j["about_role"] = re.sub(r"\bhiring an? (" + t + r")(?=[ ,.])", lambda x: f"hiring {len(refs)} {x.group(1)} posts",
+                             about, count=1)
+
+
+def fix_plural_posts(j):
+    """'is hiring 4 Clerk posts ... This is a permanent post, paying ...' -> 'These are permanent posts, paying ...'."""
+    about = j.get("about_role") or ""
+    first = about.split("\n", 1)[0]
+    if re.search(r"\bhiring (?:\d+|two|three|four|five|six|seven|eight|nine|ten) .+? posts\b", first):
+        new = re.sub(r"\bThis is an? ([\w -]+?) post\b", r"These are \1 posts", first, count=1)
+        new = re.sub(r"\bThese are an? ", "These are ", new)
+        if new != first:
+            j["about_role"] = new + about[len(first):]
 
 
 if __name__ == "__main__":
