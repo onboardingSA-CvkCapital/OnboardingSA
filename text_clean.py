@@ -708,6 +708,13 @@ def fix_location(j):
     """'Department of Agriculture, Western Cape Government' is the employer, not a place;
     'Gauteng Pretoria' is 'Pretoria' (the province is shown next to it)."""
     loc = j.get("location") or ""
+    for bad, good in ((r"\bCap (South|North)\b", r"Capricorn \1"), (r"\bMopan (East|West)\b", r"Mopani \1"),
+                      (r"\bSekhukune\b", "Sekhukhune")):             # cut-off Limpopo district names
+        if re.search(bad, loc):
+            loc2 = re.sub(bad, good, loc)
+            j["about_role"] = (j.get("about_role") or "").replace(loc, loc2)
+            j["location"] = loc = loc2
+    j["about_role"] = re.sub(r"\b(In|Pre|Post|Non) - (?=[A-Z])", r"\1-", j.get("about_role") or "")   # "Teacher In - Service"
     m = re.fullmatch(r"(.+?)\s+-\s+(" + "|".join(PROVINCES) + r")", loc.strip())
     if m and (not j.get("province") or j.get("province") == m.group(2)):     # "Worcester - Western Cape"
         j["location"], j["province"] = m.group(1), m.group(2)
@@ -938,7 +945,14 @@ def fix_place(j):
     if m and len(loc[:m.start()].strip()) > 2:
         if not (j.get("requirements") or "").strip():
             part = re.sub(r"\s*/\s*;\s*", " / ", m.group(1)).rstrip("…. /").strip()
-            j["requirements"] = part + ("\nThe full requirements are in the official advert." if loc.endswith("…") else "")
+            part = re.sub(r"^(?:Qualifications?|Minimum requirements)(?: and [Ee]xperience)?\s*:?\s*", "", part)
+            part = re.sub(r"\s*;\s*(?=(?:plus|and|or)\b)", " ", part)
+            part = re.sub(r"\s*;\s*", "\n", part)
+            if re.search(r"\s(?:plus|and|or)$", part):         # cut off mid-sentence: "Matric plus…"
+                part += " further requirements listed in the official advert."
+            elif loc.endswith("…"):
+                part += "\nThe full requirements are in the official advert."
+            j["requirements"] = part
         loc2 = loc[:m.start()].strip(" ;,")
         j["about_role"] = (j.get("about_role") or "").replace(loc, loc2, 1)
         j["location"] = loc = loc2
@@ -1008,7 +1022,7 @@ def split_requirements(text):
 
 
 CAP_VERB = (DUTY_VERB.title() + r"|Drive|Champion|Conceptualise|Lead|Promote|Establish|Design|Create|Deliver|Execute|"
-            r"Define|Direct|Participate|Undertake|Investigate|Collaborate|Deploy")
+            r"Define|Direct|Participate|Undertake|Investigate|Collaborate|Deploy|Complete|Perform|Receive|Render")
 
 
 FUNC_WORDS = {"to", "and", "or", "the", "of", "a", "an", "will", "shall", "must", "should", "can", "may", "be", "&", "/",
@@ -1024,9 +1038,14 @@ def split_duties(text):
         if ";" in line or re.search(r"(?:^|\s)\d{1,2}\.\s", line):
             out.append(line)
             continue
+        heads = re.split(r",\s+(?=[A-Z][a-z]+(?: [A-Za-z]+)?:\s+[A-Z])", line)     # "Planning: ..., Budgeting: ..., Reporting: ..."
+        if len(heads) >= 3 and all(len(p) >= 30 for p in heads):
+            out += [split_duties(p[:1].upper() + p[1:].rstrip(" ,.") + ".") for p in heads]
+            continue
         caps = re.split(rf",\s+(?=(?:{CAP_VERB})\s+(?!and\b|or\b)[A-Za-z(])", line)
+        two = len(caps) == 2 and all(len(p) >= 40 for p in caps)   # "..., at the beginning of each shift, Provide accurate ..."
         ok = False
-        if len(caps) < 3 and len(line) > 50:                 # items run together with no commas at all
+        if len(caps) < 3 and not two and len(line) > 50:     # items run together with no commas at all
             nc, last = [], 0                                 # split only after a lowercase word ("transport Coordinate"),
             for m in re.finditer(rf"(?<=[a-z0-9)])\s+(?=(?:{CAP_VERB}|Improve|Formulate|Responsible|The management|The overall|Supervision(?= of))\s+[a-z(])", line):
                 prev = re.search(r"(\S+)$", line[:m.start()]).group(1)
@@ -1037,7 +1056,7 @@ def split_duties(text):
             nc.append(line[last:])
             if len(line) > 500 or len(nc) >= 4 or (len(nc) >= 2 and all(len(p) >= 20 for p in nc)):
                 caps, ok = nc, len(nc) >= 2
-        if not ok and not (len(caps) >= 3 and all(len(p) >= 15 for p in caps)):
+        if not ok and not two and not (len(caps) >= 3 and all(len(p) >= 15 for p in caps)):
             caps = [line]
         for piece in caps:
             parts = re.split(rf"[,.]\s+(?=(?:{DUTY_VERB})\s+(?!and\b|or\b)[a-z(])", piece, flags=re.I)
@@ -1056,7 +1075,11 @@ def unglue(text):
     'Driver’s license.3 years’ experience' (two items glued at the full stop)."""
     text = re.sub(r"\bAbet\b", "ABET", text or "")
     text = re.sub(r"(?:(?<=SAQA)|(?<=[A-Za-z]\)))\.([A-Za-z])(?=[a-z]*[ :])", lambda m: ".\n" + m.group(1).upper(), text)   # "SAQA.at least"
-    text = re.sub(r"\bSAQA (?=A qualification|Qualification as|An? (?:[Dd]iploma|[Dd]egree|relevant))", "SAQA.\n", text)
+    text = re.sub(r"\bSAQA (?=A qualification|Qualification as|An? (?:[Dd]iploma|[Dd]egree|relevant)|Valid driver)", "SAQA.\n", text)
+    text = re.sub(r"(?<=\w) ,(?=[A-Za-z])", ", ", text)                                 # "face value documents ,Perform"
+    text = re.sub(r"(?<=\w) \.(?=[A-Z][a-z])", ".\n", text)                            # "or equivalent .Exposure in ..."
+    text = re.sub(r"(?<=experience) (?=Driving test)", ".\n", text)
+    text = re.sub(r"(?m)^(Skills|Knowledge|Competencies)\.$(?=\n\S)", r"\1:", text)
     text = re.sub(r"(?<=[a-z])’(?:s-)?ordinate\b", ".\nCo-ordinate", text)                # PDF lost ". Co" ("schools’ordinate")
     text = re.sub(r"(?<=\d)\.(?=(?:Implementation|Implement|Manage|Management|Provide|Provision|Ensure|Develop|Coordinate|Monitor|Prepare)\b)", ".\n", text)
     text = re.sub(r"(?<=[A-Za-z’'])\s?\.(?=\d+(?:\s*-\s*\d+)?\s*(?:years?|months?)\b)", ".\n", text)
