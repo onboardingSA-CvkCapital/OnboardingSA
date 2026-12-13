@@ -132,6 +132,12 @@ DOCS = [
     (r"\bsacpcmp\b", "Proof of registration with the SACPCMP."),
     (r"\bsacnasp\b", "Proof of registration with SACNASP."),
     (r"\beapa\b", "Proof of registration with the Employee Assistance Professionals Association (EAPA-SA)."),
+    (r"\bsacap\b|council for the architectural profession", "Proof of registration with the South African Council for the Architectural Profession (SACAP)."),
+    (r"\bsavc\b|veterinary council", "Proof of registration with the South African Veterinary Council (SAVC)."),
+    (r"\bsagc\b|geomatics council", "Proof of registration with the South African Geomatics Council (SAGC)."),
+    (r"\bsacqsp\b|quantity surveying profession", "Proof of registration with the SACQSP."),
+    (r"\bsaclap\b|landscape architectural profession", "Proof of registration with the SACLAP."),
+    (r"\bsacplan\b|council for planners", "Proof of registration with SACPLAN."),
     (r"legal practice council|admitted (as an )?attorney|\blpc\b", "Proof of admission as an attorney or advocate, or registration with the Legal Practice Council."),
     (r"trade test|red seal", "Your trade test certificate (Red Seal). Our <a href=\"../guide-artisan-trade-test.html\">artisan guide</a> explains it."),
     (r"\bre ?5\b|regulatory exam", "Your RE5 regulatory exam certificate."),
@@ -142,7 +148,8 @@ DOCS = [
     (r"first aid", "Your first aid certificate."),
     (r"security clearance|subject to (?:a |security )?(?:vetting|screening)|security vetting", None),
 ]
-REGISTER = ("SANC", "HPCSA", "SACE", "SACSSP", "ECSA", "SAPC", "PSIRA", "SACPCMP", "SACNASP", "EAPA-SA")
+REGISTER = ("SANC", "HPCSA", "SACE", "SACSSP", "ECSA", "SAPC", "PSIRA", "SACPCMP", "SACNASP", "EAPA-SA", "SACAP", "SAVC",
+            "SAGC", "SACQSP", "SACLAP", "SACPLAN")
 OPTIONAL = re.compile(r"advantage|preferab|preferred|preference will be given|desir|beneficial|\bideal|recommended|would be nice|not essential|"
                       r"if (?:you are |applicable|available)|where applicable|\bmay\b", re.I)
 # a unit or a service, not a requirement: "Driving License Card Account", "driving licence testing"

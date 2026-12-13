@@ -288,6 +288,9 @@ def fix_summary(j):
         new = new.replace(" in " + m.group(1), "", 1)          # "Marketing and Communication in Marketing and Communication"
     new = re.sub(r"\.\.(?=\s|$)", ".", new)
     new = re.sub(r"\b(hiring an?) \d+\s*:\s*", r"\1 ", new)          # "hiring a 1 : Registrar"
+    new = re.sub(r"\b(hiring \d+) \d+\s*:\s*", r"\1 ", new)          # "hiring 8 5 : Professional Nurse ... posts"
+    new = re.sub(r"\b(internships? in) \d+\s*:\s*", r"\1 ", new)
+    new = re.sub(r"is offering an internship in ((?:\w+ ){0,4}Internship)\b", r"is offering a \1", new)   # "an internship in Pharmacist Internship"
     new = re.sub(r"\bhiring an? ([aeiouAEIOU])", r"hiring an \1", new)
     new = re.sub(r"\bhiring an ([^aeiouAEIOU\d])", r"hiring a \1", new)
     if new != first:
@@ -308,9 +311,10 @@ def fix_title(j):
         m = re.search(r"Medical Specialist in ([A-Z][a-z]+(?:\s+(?:and\s+|&\s+)?[A-Z][a-z]+){0,3})", j.get("requirements") or "")
         if m:
             t = f"{t} ({m.group(1)})"
-    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Mec|Hod|Pic|Dsd|Ohs|Epwp)\b", lambda m: m.group(1).upper(), t)
+    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc)\b", lambda m: m.group(1).upper(), t)
     if t != o:
         j["job_title"] = t.strip()
+        j["about_role"] = (j.get("about_role") or "").replace(o, j["job_title"], 1)
 
 
 # ------------------------------------------------------------------ location
@@ -399,6 +403,7 @@ FALSE_CATEGORY = {                     # category given by a keyword that means 
     "Security": re.compile(r"\btraffic\b(?! (?:officer|warden|police|law|control))", re.I),
     "Social Services": re.compile(r"\b(?:credit|debt)\s+rehabilitation", re.I),
     "Legal": re.compile(r"\btraffic law\b", re.I),
+    "Finance": re.compile(r"\bforensic(?:s)? pathology\b", re.I),
     "Education": re.compile(r"^(?!.*\b(?:school|deputy)\s+principal)(?=.*\bprincipal\s+(?!educator|teacher)[a-z])", re.I),
 }
 
@@ -488,6 +493,34 @@ def join_fragments(t):
     return "\n".join(out)
 
 
+def fix_place(j):
+    """No names in titles or places; tidy punctuation left in a location ("Services,; Goodwood", "Pretoria.")."""
+    for k in ("job_title", "location"):
+        if isinstance(j.get(k), str):
+            j[k] = re.sub(r"\s+", " ", PERSON.sub("", j[k])).strip()
+    loc = j.get("location")
+    if not isinstance(loc, str):
+        return
+    m = re.search(r";\s*I?REQUI\w*\b\s*:?\s*(.*)$", loc)           # "Groote Schuur Hospital; REQUIREMETNS Minimum ..."
+    if m and len(loc[:m.start()].strip()) > 2:
+        if not (j.get("requirements") or "").strip():
+            part = m.group(1).rstrip("…. ").strip()
+            j["requirements"] = part + ("\nThe full requirements are in the official advert." if loc.endswith("…") else "")
+        loc2 = loc[:m.start()].strip(" ;,")
+        j["about_role"] = (j.get("about_role") or "").replace(loc, loc2, 1)
+        j["location"] = loc = loc2
+    if re.fullmatch(r"\(([^()]+)\)", loc.strip()):
+        loc2 = loc.strip()[1:-1].strip()
+        j["about_role"] = (j.get("about_role") or "").replace(loc, loc2, 1)
+        j["location"] = loc = loc2
+    new = re.sub(r"\s*[,\-]\s*;\s*|\s*;\s*(?=[,)])", ", ", loc).replace(", )", ")")
+    new = re.sub(r"[\s.,;]+$", "", new).strip()
+    if new != loc:
+        j["location"] = new
+        about = (j.get("about_role") or "").replace(loc, new, 1).replace(new + "..", new + ".")
+        j["about_role"] = re.sub(r"(based in [^.\n]+?)\s+(This is|The stipend)", r"\1. \2", about, count=1)
+
+
 def _same(a, b):
     """Equal apart from spaces and blank lines (line breaks still count: they split items on the page)."""
     n = lambda x: "\n".join(l.strip() for l in re.sub(r"[ \t]+", " ", x).split("\n") if l.strip())
@@ -511,6 +544,7 @@ def clean_job(j):
             if k == "about_role":
                 new = fix_apply(new, scanned)
             else:
+                new = re.sub(r"^\s*\(key result areas?/outputs?\)\s*:\s*", "", new, flags=re.I | re.M)
                 new = join_fragments(new)
                 if k == "requirements" and str(j.get("id", "")).startswith("PSV-"):
                     new = join_words(new)
@@ -519,6 +553,7 @@ def clean_job(j):
                 j[k] = new
     fix_salary(j)
     fix_closing(j)
+    fix_place(j)
     fix_location(j)
     fix_internship(j)
     fix_contract(j)

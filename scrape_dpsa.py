@@ -62,7 +62,8 @@ TOWN_PROVINCE = {
 
 FIELD_LABELS = {
     "SALARY": "salary", "STIPEND": "stipend", "CENTRE": "centre",
-    "REQUIREMENTS": "requirements", "DUTIES": "duties", "DUTES": "duties",
+    "REQUIREMENTS": "requirements", "REQUIREMETNS": "requirements", "REQUIRMENTS": "requirements",
+    "REQUIREMENT": "requirements", "REQUIREMNTS": "requirements", "DUTIES": "duties", "DUTES": "duties",
     "ENQUIRIES": "enquiries", "EENQUIRIES": "enquiries", "ENQUIRY": "enquiries",
     "APPLICATIONS": "applications", "APPLICATION": "applications",
     "NOTE": "note", "NOTES": "note", "CLOSING DATE": "closing",
@@ -70,7 +71,7 @@ FIELD_LABELS = {
 }
 LABEL_RE = re.compile(r"^\s*(" + "|".join(sorted(map(re.escape, FIELD_LABELS), key=len, reverse=True))
                       + r")\s*:\s?(.*)$")
-BARE_LABEL_RE = re.compile(r"^\s*(ENQUIRIES|APPLICATIONS|CLOSING DATE|FOR ATTENTION)\s+(?=[A-Z0-9(])(.*)$")
+BARE_LABEL_RE = re.compile(r"^\s*(ENQUIRIES|APPLICATIONS|CLOSING DATE|FOR ATTENTION|I?REQUIRE?ME?N?T?N?S?)\s+(?=[A-Z0-9(])(.*)$")
 POST_RE = re.compile(r"^\s*POST\s+(\d{1,2})\s*/\s*(\d{1,4})\s*:?\s*(.*)$")   # post numbers reach 4 digits (44/1089)
 ANNEX_RE = re.compile(r"^\s*ANNEXURE\s+([A-Z]{1,2})\s*$")
 PROVADMIN_RE = re.compile(r"^\s*PROVINCIAL ADMINISTRATION\s*:\s*([A-Z][A-Z \-]+?)\s*$")
@@ -126,7 +127,7 @@ CATEGORY_RULES = [
            r"\bit\b|cyber|data(base)? |business intelligence"),
     ("Engineering", r"engineer|technician|technologist|artisan|electrician|plumber|mechanic|"
                     r"draughts|surveyor|built environment|infrastructure|architect"),
-    ("Finance", r"financ|account|audit|budget|treasury|revenue|supply chain|procurement|sourcing|forensic|"
+    ("Finance", r"financ|account|audit|budget|treasury|revenue|supply chain|procurement|sourcing|forensic (?:audit|account|investigat)|"
                 r"remuneration|payroll|asset|bookkeep|economist|salar"),
     ("Education", r"educator|teacher|lecturer|(?:school|deputy) principal|^principal$|education|curriculum|training"),
     ("Social Services", r"social work|social auxiliary|community development|child and youth care|(?<!credit )(?<!debt )rehabilitation|"
@@ -488,7 +489,10 @@ def split_posts(text):
 
         m = LABEL_RE.match(line) or BARE_LABEL_RE.match(line)
         if m:
-            key = FIELD_LABELS[m.group(1).strip()]
+            lab = m.group(1).strip()
+            key = FIELD_LABELS.get(lab) or ("requirements" if "REQUI" in lab else None)
+            if key is None:
+                continue
             if post is None:
                 field = ("dept", key)
                 dept_fields[key] = m.group(2)
