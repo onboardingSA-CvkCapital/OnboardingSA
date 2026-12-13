@@ -473,6 +473,10 @@ def fix_title(j):
             t = f"{t} ({m.group(1)})"
     t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps|Igr|Mpp|Idp|Coid|Coida|Rpl|Emis|Lurits|Sasams|Pmds|Persal|Ltsm|Nsnp|Pn|Pnd)\b", lambda m: m.group(1).upper(), t)
     t = re.sub(r"\s+\(?1 Post\)?$", "", t)                                    # "... Administration 1 Post"
+    if re.search(r"[:\s]Grade$", t):                                          # "Professional Nurse (PN-A2): Grade" (cut off)
+        rq = j.get("requirements") or ""
+        grades = sorted(set(re.findall(r"\bGrade\s?([1-3])\b", rq)))
+        t = t + " " + "-".join([grades[0], grades[-1]]) if len(grades) >= 2 else re.sub(r"[:\s]+Grade$", "", t)
     t = re.sub(r"\]\)", ")", t)                                              # "(PN - B3])(shifts)"
     t = re.sub(r"\)\(", ") (", t)
     t = re.sub(r"\((shifts?)\)", lambda m: "(" + m.group(1).title() + ")", t)
@@ -1004,6 +1008,8 @@ def fix_place(j):
         new = "; ".join(x.strip()[1:-1] for x in new.split(";"))           # "(Bloemfontein); (Thabo-Mofutsanyana)"
     new = re.sub(r"\bJOE Gqabi\b", "Joe Gqabi", new)
     new = re.sub(r"\bEms\b", "EMS", new)
+    new = re.sub(r"\bWF\. ", "WF ", new)
+    new = re.sub(r"\s*\[(\d+)\]", r" (\1 posts)", new)                     # "Pietersburg Hospital [2]"
     if new.count("[") != new.count("]"):                                 # "Ba-Phalaborwa (M) Ems [; Tzaneen"
         new = re.sub(r"\s*[\[\]]\s*(?=;|$)", "", new).replace(" [;", ";")
     new = re.sub(r":\s*;\s*", ": ", new)                                   # "Amathole DSC:; Amahlathi ..."
@@ -1226,12 +1232,16 @@ def clean_job(j):
             new = tidy(new)
             if not _same(new, v):          # only real changes: whitespace alone would void the written post
                 j[k] = new
+    HEAD = (r"(?:Personal Attributes|Knowledge and Skills|Skills and Competencies|Knowledge, Competencies and Skills|"
+            r"Competencies|Skills|Knowledge|Core competencies|Inherent requirements(?: of the job)?|"
+            r"Qualifications? and Experience)\s*[:.]?")
     for k in ("requirements", "responsibilities"):          # a heading left with nothing under it ("Personal Attributes")
         lines = (j.get(k) or "").rstrip().split("\n")
-        while len(lines) > 1 and re.fullmatch(r"(?:Personal Attributes|Knowledge and Skills|Skills and Competencies|"
-                                              r"Competencies|Skills|Knowledge|Core competencies|Inherent requirements"
-                                              r"(?: of the job)?)\s*[:.]?", lines[-1].strip(), flags=re.I):
+        while len(lines) > 1 and re.fullmatch(HEAD, lines[-1].strip(), flags=re.I):
             lines.pop()
+        lines = [l for i, l in enumerate(lines)             # a heading straight after another heading
+                 if not (i + 1 < len(lines) and re.fullmatch(HEAD, l.strip(), flags=re.I)
+                         and re.fullmatch(HEAD, lines[i + 1].strip(), flags=re.I))]
         if "\n".join(lines) != (j.get(k) or "").rstrip():
             j[k] = "\n".join(lines)
     fix_salary(j)
