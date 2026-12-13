@@ -595,7 +595,10 @@ def render(j):
         sections+=(f'<div class="section"><p>{esc(post["intro"])}</p>'
                    f'<p><strong>Read this first:</strong> {esc(post["read_first"])}</p></div>')
         sections+='<div class="section"><h2>What the role involves</h2><ul>'+li_items(post["duties"])+'</ul></div>'
-        sections+='<div class="section"><h2>Minimum requirements</h2><ul>'+li_items(post["requirements"])+'</ul></div>'
+        # the advert's own requirement lines, all of them: the written post shortens lists and once left out a
+        # required driver's licence. Its own list is used only when the advert gave none.
+        adv_reqs=to_list(j.get("requirements"))
+        sections+='<div class="section"><h2>Requirements</h2><ul>'+li_items(adv_reqs or post["requirements"])+'</ul></div>'
         how=apply_lines(j)
         if how:
             sections+='<div class="section"><h2>How to apply</h2>'+"".join(f'<p>{esc(l)}</p>' for l in how)+'</div>'

@@ -226,6 +226,9 @@ def _centre(m):
 def fix_apply(t, scanned=False):
     # "For application enquiries contact: Vanessa Cox Tel No: (010) 593 1998": a person and a direct line
     t = APP_ENQ.sub("", t)
+    t = re.sub(r"^How to apply:\s*can (?:also )?be ", "How to apply: Applications can be ", t, flags=re.M)   # sentence lost its start
+    t = re.sub(r"(?:Applications\s+)?can also be emailed to this address:\s*E-?\s?Recruitment Email:\s*", "email ", t)
+    t = re.sub(r"(?<=, )REFERENCE NUMBER:\s*", "", t)
     if re.search(r"Hand[ -]deliver", t):
         t = "\n".join(CENTRE_CONTACT.sub(_centre, l) if l.startswith("How to apply") else l for l in t.split("\n"))
         t = re.sub(r"(?<=\.)\s\(\d{2,3}\)\s(?=[A-Z])", " ", t)            # "Komani Hospital. (07) Joe Gqabi"
@@ -351,6 +354,19 @@ def fix_salary(j):
         j["about_role"] = re.sub(re.escape(sal.strip()) + r"(?!\s*a\s*(?:year|month))", new, about, count=1)
 
 
+def fix_salary_line(j):
+    """'Market related' on the card while the advert says 'SALARY R280 278 per annum (Level 06)'."""
+    about = j.get("about_role") or ""
+    m = re.search(r"^SALARY\s+R\s?(\d{1,3}(?:[ ,]\d{3})+)\s+per annum(?:\s*\(Level\s*0?(\d+)\))?\.?\s*$\n?", about, re.M)
+    if not m or (j.get("salary") or "").startswith("R"):
+        return
+    amt = "R" + f"{int(re.sub(r'[ ,]', '', m.group(1))):,}"
+    j["salary"] = f"{amt} a year" + (f" (Level {m.group(2)})" if m.group(2) else "")
+    about = about.replace(m.group(0), "")
+    about = re.sub(r"(This is a permanent post)\.", rf"\1, paying {amt} a year.", about, count=1)
+    j["about_role"] = about
+
+
 def fix_closing(j):
     c = j.get("closing_date", "") or ""
     try:
@@ -378,6 +394,9 @@ def fix_summary(j):
     first = about.split("\n", 1)[0]
     new = re.sub(r"\s+\(\s*(?=in |, based|\.|$)", " ", first)
     new = re.sub(r"(?<=[a-z] )And(?= [A-Z])", "and", new)
+    if re.search(r"\s+This is a re-?advertisement(?: of the post)?(?=, based|\.)", new):   # notice caught in the unit
+        new = re.sub(r"\s+This is a re-?advertisement(?: of the post)?(?=, based|\.)", "", new)
+        about = about.replace(first, first + "\nThis is a re-advertisement.", 1) if "re-advert" not in about.split("\n", 1)[-1].lower() else about
     t = j.get("job_title") or ""
     m = re.search(r"\b(?:hiring|offering) .*?(?<!based) in ([^.]+?)(?=, based in|\. )", new)
     if m and t and m.group(1).strip().lower() in t.lower() and \
@@ -860,6 +879,13 @@ def fix_place(j):
     new = re.sub(r"\s*\(\s*\)", "", new)                                 # "Joe Gqabi (); OR Tambo ()"
     new = re.sub(r"\s+-\s+\(", " (", new)                                 # "EL Museum - (KU-Gompo City)"
     new = re.sub(r"\s*\(\s*[Xx]\s*\d+\s*;?\s*Posts?\s*\)", "", new)            # "Thaba Nchu (X2; Posts)"
+    new = re.sub(r"(?:FS\s+)?CSRT\s+\d+/\d+/\d{4}\s*", "", new)                     # refs inside the place list
+    new = re.sub(r"\(([^()]*?)\s+X\s*\d+\s+Posts?\)", r"\1", new)                 # "(Botshabelo X1 Post)"
+    new = re.sub(r"\bRef\.?\s*No\.?\s*", "", new)
+    for _ in range(2):
+        new = re.sub(r":\s*;\s*", ": ", new)                                     # "Motheo District:; Botshabelo"
+        new = re.sub(r";\s*:\s*", "; ", new)                                     # "; : Petrusburg"
+        new = re.sub(r";\s*;", ";", new)
     if ";" in new and all(re.fullmatch(r"\([^()]+\)", x.strip()) for x in new.split(";")):
         new = "; ".join(x.strip()[1:-1] for x in new.split(";"))           # "(Bloemfontein); (Thabo-Mofutsanyana)"
     new = re.sub(r"\bJOE Gqabi\b", "Joe Gqabi", new)
@@ -928,8 +954,10 @@ def split_duties(text):
 
 
 def unglue(text):
-    """'Computercomputer literacy': a word pasted twice. Also 'Abet Level 4' -> 'ABET Level 4'."""
+    """'Computercomputer literacy': a word pasted twice. Also 'Abet Level 4' -> 'ABET Level 4', and
+    'Driver’s license.3 years’ experience' (two items glued at the full stop)."""
     text = re.sub(r"\bAbet\b", "ABET", text or "")
+    text = re.sub(r"(?<=[a-z])\.(?=\d+\s*(?:years?|months?)\b)", ".\n", text)
     text = re.sub(r"\b([A-Za-z]{4,})(\1)\b", r"\1", text or "", flags=re.I)
     def one(m):                                         # "At least at least" (not "from time to time to", "one on one")
         p = m.group(1)
@@ -1025,6 +1053,7 @@ def clean_job(j):
             if not _same(new, v):          # only real changes: whitespace alone would void the written post
                 j[k] = new
     fix_salary(j)
+    fix_salary_line(j)
     fix_closing(j)
     fix_place(j)
     fix_location(j)
