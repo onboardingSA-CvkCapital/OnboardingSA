@@ -516,7 +516,7 @@ def fix_title(j):
         if not re.search(r"re-?advert", j.get("about_role") or "", re.I):
             j["about_role"] = re.sub(r"^([^\n]*)", r"\1\nThis is a re-advertisement.", j.get("about_role") or "", count=1)
     t = re.sub(r"\bGrade ([1-3A-C])\s*-\s*([1-3A-C])\b", r"Grade \1-\2", t)            # "Grade 1 -3", "Grade A - C"
-    t = re.sub(r"\bMr(\d)\b", r"MR\1", t)                                        # "(Mr3 to Mr5)" legal salary levels
+    t = re.sub(r"\bMr(-?\d)\b", r"MR\1", t)                                      # "(Mr3 to Mr5)", "(Mr-6)" legal salary levels
     if re.search(r"[:\s]Grade$", t):                                          # "Professional Nurse (PN-A2): Grade" (cut off)
         rq = j.get("requirements") or ""
         grades = sorted(set(re.findall(r"\bGrade\s?([1-3])\b", rq)))
@@ -1176,6 +1176,7 @@ def unglue(text):
     text = re.sub(r"\bDe[lL](?= and Compensation Fund)", "DEL", text)
     text = re.sub(r"\bTradesmen AIDS\b", "Tradesmen", text)
     text = re.sub(r"\bSupply Cain\b", "Supply Chain", text)
+    text = re.sub(r"\b([Ww]alk) - (ins?)\b", r"\1-\2", text)
     text = re.sub(r"\b(Labour|Time|Cost) - [Ss]aving\b", r"\1-Saving", text)
     text = re.sub(r"(?<=level \d\.) (an?|the) ", lambda m: "\n" + m.group(1).title() + " ", text)   # "NQF level 4. an undergraduate"
     text = re.sub(r"(?<=added advantage) (?=[A-Z][a-z]+ )", ".\n", text)                # "... added advantage Computer literacy ..."
@@ -1300,6 +1301,20 @@ def clean_job(j):
     HEAD = (r"(?:Personal Attributes|Knowledge and Skills|Skills and Competencies|Knowledge, Competencies and Skills|"
             r"Competencies|Skills|Knowledge|Core competencies|Inherent requirements(?: of the job)?|"
             r"Qualifications? and Experience)\s*[:.]?")
+    if j.get("responsibilities"):                           # "Strategic Planning" / "Provide inputs to ...": a heading on its own line
+        L = j["responsibilities"].split("\n")         # joined only when the heading has a single item under it
+        head = lambda x: re.fullmatch(rf"(?!(?:{CAP_VERB})\b)[A-Z][a-z]+(?: [A-Z][a-z]+){{0,2}}:?", x.strip()) is not None
+        item = lambda x: re.match(rf"(?:{CAP_VERB}|Transport|Carry|Take|Clean|Perform|Load)\b(?! reports)", x.strip()) is not None
+        out, i = [], 0
+        while i < len(L):
+            if head(L[i]) and i + 1 < len(L) and item(L[i + 1]) and (i + 2 >= len(L) or head(L[i + 2])
+                                                                        or re.match(r"[A-Z][a-z]+(?: [A-Z][a-z]+){0,2}: \S", L[i + 2].strip())):
+                out.append(L[i].strip().rstrip(":") + ": " + L[i + 1].strip()); i += 2
+            else:
+                out.append(L[i]); i += 1
+        j["responsibilities"] = "\n".join(out)
+    if j.get("requirements"):                               # "LLB/B." / "Iuris/B.Proc": a degree name cut at its full stop
+        j["requirements"] = re.sub(r"(?<=/)([A-Z])\.\n(?=[A-Z][a-z]+)", r"\1.", j["requirements"])
     if j.get("requirements"):                               # "MS Outlook, word" / "Excel and PowerPoint" / "Literacy in virtual ..."
         j["requirements"] = re.sub(r"(MS Outlook, [Ww]ord)\s*\n\s*(Excel and PowerPoint)\s*\n\s*(Literacy in virtual meeting platforms)?",
                                    lambda m: m.group(1) + ", " + m.group(2) + (", " + m.group(3)[0].lower() + m.group(3)[1:] if m.group(3) else ""),
