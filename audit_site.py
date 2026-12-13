@@ -19,6 +19,7 @@ problems = []
 PERSON = re.compile(r"\b(?i:Mr|Mrs|Ms|Miss)\b\.?\s*/?\s*(?:[A-Z]{1,3}(?:[./]\s*|\s+))+(?:[A-Z][a-z'\-]{2,}|[A-Z]{3,})\b")
 FULL_PERSON = re.compile(r"\b(?:Mr|Mrs|Ms|Miss)\.?\s+(?!(?:Word|Excel|Office|Outlook|PowerPoint|Power|Teams|Project|Access|"
                          r"Visio|Windows|Exell|Dynamics|SharePoint|Sharepoint)\b)[A-Z][a-z]+\s+[A-Z][a-z'\-]{2,}\b")
+NAMED = re.compile(r"\b(?:Mr|Mrs|Ms|Miss)\.\s+[A-Z][a-z]{2,}\b(?=\s*[/:])")     # "Ms. Ninifie / Ms. Fiki:"
 CONTACT = re.compile(r"(?i:enquiries|contact(?:\s+person)?)\s*:?\s*(?:(?i:Mr|Mrs|Ms|Dr)\.?\s+)?[A-Z][a-z]+(?:\s+[A-Z][a-z]+)?\s*,?\s*(?i:Tel)")
 CELL = re.compile(r"(?<!\d)(?:\+27\s?|0)(?:6\d|7\d|8[1-4])[\s.\-]?(?!000[\s.\-]?0000)\d{3}[\s.\-]?\d{4}(?!\d)")   # "072 000 0000" is a guide example
 
@@ -49,7 +50,7 @@ for p, t in texts.items():
     visible = html.unescape(re.sub(r"<[^>]+>", " ", body))
     if "—" in visible or "–" in visible:
         bad(p, "contains an em or en dash")
-    m = PERSON.search(visible) or FULL_PERSON.search(visible) or CELL.search(visible) or CONTACT.search(visible)
+    m = PERSON.search(visible) or FULL_PERSON.search(visible) or CELL.search(visible) or CONTACT.search(visible) or NAMED.search(visible)
     if m:
         bad(p, f"shows a person's name or cellphone number: {m.group(0)!r}")
     has_ads = "adsbygoogle" in t

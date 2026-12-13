@@ -132,7 +132,7 @@ CATEGORY_RULES = [
     ("Education", r"educator|teacher|lecturer|(?:school|deputy) principal|^principal$|education|curriculum|training"),
     ("Social Services", r"social work|social auxiliary|community development|child and youth care|(?<!credit )(?<!debt )rehabilitation|"
                         r"probation"),
-    ("Agriculture", r"agricultur|veterinar|animal|farm|crop|soil|forestry|fisheries|environment|land reform"),
+    ("Agriculture", r"agricultur|veterinar|animal|farm|crop|soil|forestry|fisheries|(?<!work )environment|land reform"),
     ("Logistics", r"transport officer|logistic|dock|harbour|fleet|warehouse|stores|driver"),
     ("Security", r"security|safety|correctional|police|traffic (?:officer|warden|police|law|control)|enforcement|(?<!mine )inspector(?!:? mine)|firefight"),
     ("HR", r"human resource|\bhr\b|labour relations|employee relations|recruitment|organisational development|"

@@ -207,9 +207,28 @@ def unscramble_apply(j):
 APP_ENQ = re.compile(r"\s*(?:For\s+)?(?:application\s+)?enquiries\s+contact\s*:\s*[^\n]*?Tel\.?\s*No\.?\s*:?\s*\(?0\d{2}\)?[\s-]?\d{3}[\s-]?\d{4}\.?", re.I)
 
 
+CENTRE_CONTACT = re.compile(r"(\b[A-Z][\w ]{2,40}?:)((?:[^.:]|\b(?:Mr|Ms|Mrs|Miss)\.|\b[A-Z]\.|Enquiries\.)*?"
+                            r"(?::(?:[^.:]|\b(?:Mr|Ms|Mrs|Miss)\.|\b[A-Z]\.)*?)?)\s*(?=Hand[ -]deliver)")
+
+
+def _centre(m):
+    """'Nelson Mandela District: / / : / 1232 / 1230 Hand deliver to': what is left of named officers and their
+    lines between a centre and its address goes; 'Head Office: Qonce Hand deliver to' stays."""
+    body = m.group(2)
+    if re.search(r"private\s+bag|p\.?\s?o\.?\s+box|\bbox\b|\bstreet\b|\broad\b|\bavenue\b|,\s*\d{4}\b", body, re.I):
+        return m.group(0)                                   # a postal address, not a contact
+    if re.search(r"Enquir|Attention|Tel\b|\bM(?:r|s|rs|iss)\b\.?|/\s*\d|\d\s*/|(?:^|\s)/(?=\s|$)", body):
+        keep = re.match(r"\s*([A-Z][a-z]+)(?=\s+(?:Enquir|Attention))", body)       # "Qonce Enquiries ..."
+        return m.group(1) + (" " + keep.group(1) if keep else "") + " "
+    return m.group(0)
+
+
 def fix_apply(t, scanned=False):
     # "For application enquiries contact: Vanessa Cox Tel No: (010) 593 1998": a person and a direct line
     t = APP_ENQ.sub("", t)
+    if re.search(r"Hand[ -]deliver", t):
+        t = "\n".join(CENTRE_CONTACT.sub(_centre, l) if l.startswith("How to apply") else l for l in t.split("\n"))
+        t = re.sub(r"(?<=\.)\s\(\d{2,3}\)\s(?=[A-Z])", " ", t)            # "Komani Hospital. (07) Joe Gqabi"
     t = re.sub(r"\s*For application enquiries contact:\s*(?=Reference)", "\n", t)
     t = re.sub(r"\s*For application enquiries contact:\s*$", "", t, flags=re.M)
     # "ALL APPLICATIONS SHOULD BE EMAILED TO : or Hand delivered to" -> mailbox was personal and removed
@@ -356,7 +375,8 @@ def fix_summary(j):
     new = re.sub(r"\b(internships? in) \d+\s*:\s*", r"\1 ", new)
     new = re.sub(r"is offering an internship in ((?:\w+ ){0,4}Internship)\b", r"is offering a \1", new)   # "an internship in Pharmacist Internship"
     new = re.sub(r"\bhiring an? ([aeiouAEIOU])", r"hiring an \1", new)
-    new = re.sub(r"\bhiring an ([^aeiouAEIOU\d])", r"hiring a \1", new)
+    new = re.sub(r"\bhiring a ([FHLMNRSX][A-Z]{1,5}\b)", r"hiring an \1", new)        # "an HR Registry Clerk"
+    new = re.sub(r"\bhiring an (?![FHLMNRSX][A-Z]{1,5}\b)([^aeiouAEIOU\d])", r"hiring a \1", new)
     if new != first:
         j["about_role"] = new + about[len(first):]
 
@@ -383,6 +403,8 @@ def fix_title(j):
     t = re.sub(r"\(([A-Z][a-z]{1,5})\)", _acr, t)
     t = re.sub(r"\bB-?Bbee\b", "B-BBEE", t)
     t = re.sub(r"\bKwazulu[- ]Natal\b", "KwaZulu-Natal", t)
+    t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)   # "IGR, MPP, Rr"
+    t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)
     body = " ".join(str(j.get(k) or "") for k in ("about_role", "responsibilities", "requirements"))
     t = re.sub(r"\b([A-Z][a-z]{2,5})\b",                    # "Assistant Director: Mcep" when the advert says "(MCEP)"
                lambda m: m.group(1).upper() if re.search(rf"\({m.group(1).upper()}\)", body) else m.group(1), t)
@@ -661,12 +683,16 @@ FALSE_CATEGORY = {                     # category given by a keyword that means 
     "Social Services": re.compile(r"\b(?:credit|debt)\s+rehabilitation", re.I),
     "Legal": re.compile(r"\btraffic law\b", re.I),
     "Finance": re.compile(r"\bforensic(?:s)? pathology\b", re.I),
+    "Agriculture": re.compile(r"\bwork environment\b", re.I),
     "Education": re.compile(r"^(?!.*\b(?:school|deputy)\s+principal)(?=.*\bprincipal\s+(?!educator|teacher)[a-z])", re.I),
 }
 
 
 def fix_category(j):
     cat, title = j.get("category") or "", j.get("job_title") or ""
+    if re.match(r"(?:HR|Human Resources?)\b", title) and cat != "HR":
+        j["category"] = "HR"                              # "HR Registry Clerk: Security & Work Environment"
+        return
     if cat == "Security" and re.search(r"\binspector\b.*\bmin(?:e|ing)\b|\bmine\b.*\binspector\b|mine survey", title, re.I):
         j["category"] = "Engineering"                     # "Inspector: Mine Surveying" works in mining, not security
         return
@@ -775,6 +801,10 @@ def fix_place(j):
         j["location"] = loc = loc2
     new = re.sub(r"\s*[,\-]\s*;\s*|\s*;\s*(?=[,)])", ", ", loc).replace(", )", ")")
     new = re.sub(r"[\s.,;]+$", "", new).strip()
+    new = re.sub(r"\s*\(\s*\)", "", new)                                 # "Joe Gqabi (); OR Tambo ()"
+    new = re.sub(r":\s*;\s*", ": ", new)                                   # "Amathole DSC:; Amahlathi ..."
+    if new.endswith("…") and new.count(";") >= 2:                       # a long list cut off by the source
+        new = re.sub(r";?\s*[^;]*…$", "", new).rstrip(" ;,") + " and other places listed in the official advert"
     if new.count(")") > new.count("(") and new.endswith(")"):     # "Pretoria Head Office)"
         new = new[:-1].rstrip()
     elif new.count("(") > new.count(")"):                          # "Head Office (Pretoria"
