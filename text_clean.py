@@ -357,7 +357,15 @@ def fix_salary(j):
 def fix_salary_line(j):
     """'Market related' on the card while the advert says 'SALARY R280 278 per annum (Level 06)'."""
     about = j.get("about_role") or ""
-    m = re.search(r"^SALARY\s+R\s?(\d{1,3}(?:[ ,]\d{3})+)\s+per annum(?:\s*\(Level\s*0?(\d+)\))?\.?\s*$\n?", about, re.M)
+    m = re.search(r"^SALARY\s*[;:]?\s*R\s?(\d{1,3}(?:[ ,]\d{3})+)\s+per annum(?:\s*\(Level\s*0?(\d+)\))?\.?\s*$\n?", about, re.M)
+    mi = re.search(r"\s+SALARY\s*[;:]?\s*R\s?(\d{1,3}(?:[ ,]\d{3})+)(?:\s+to\s+R\s?(\d{1,3}(?:[ ,]\d{3})+))?\s+per annum", about)
+    if not m and mi and not (j.get("salary") or "").startswith("R"):     # "... Services SALARY R144 024 to R169 656 per annum, based in"
+        f = lambda x: "R" + f"{int(re.sub(r'[ ,]', '', x)):,}"
+        amt = f(mi.group(1)) + (f" to {f(mi.group(2))}" if mi.group(2) else "")
+        j["salary"] = f"{amt} a year"
+        about = about.replace(mi.group(0), "", 1)
+        j["about_role"] = re.sub(r"(This is a permanent post)\.", rf"\1, paying {amt} a year.", about, count=1)
+        return
     if not m or (j.get("salary") or "").startswith("R"):
         return
     amt = "R" + f"{int(re.sub(r'[ ,]', '', m.group(1))):,}"
@@ -388,7 +396,7 @@ def fix_summary(j):
     about = j.get("about_role") or ""
     for ab, full in (("Cd", "Chief Directorate"), ("Dir", "Directorate"), ("Sd", "Sub-directorate"), ("Div", "Division")):
         about = re.sub(rf"(?<=\s){ab}:\s*", full + ": ", about)     # DWS units: "Corporate Support Services Cd: ..."
-    about = re.sub(r"^(\(Re-?advertisement[^)]*\))\s+Branch:.*$", r"\1", about, flags=re.M)   # unit repeats the summary
+    about = re.sub(r"^(\((?i:Re-?advertisement)[^)]*\))\s+Branch:.*$", r"\1", about, flags=re.M)   # unit repeats the summary
     if about != (j.get("about_role") or ""):
         j["about_role"] = about
     first = about.split("\n", 1)[0]
@@ -427,6 +435,7 @@ def fix_title(j):
         t = re.sub(r"\s*\((?:[^()]*\bTALENT\s?POOL\b[^()]*)\)|\s*\(\s*\(Open\)|\s*\(Open\)", "", t, flags=re.I)
         t = re.sub(r"\s*\(\s*\)|\s*\(\s*$", "", t)
     t = re.sub(r"\s+OBR\s*$", "", t)
+    t = re.sub(r"(?<=[a-z]{3})\.$", "", t.strip())                  # "Management and Development."
     t = t + ")" * (t.count("(") - t.count(")"))               # "Grade1 (uThukela Health District (Various"
     if t.count(")") > t.count("(") and t.endswith(")"):       # "Asset and Inventory Management)"
         t = t[:-1].rstrip()
@@ -436,7 +445,7 @@ def fix_title(j):
         m = re.search(r"Medical Specialist in ([A-Z][a-z]+(?:\s+(?:and\s+|&\s+)?[A-Z][a-z]+){0,3})", j.get("requirements") or "")
         if m:
             t = f"{t} ({m.group(1)})"
-    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps|Igr|Mpp|Idp)\b", lambda m: m.group(1).upper(), t)
+    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps|Igr|Mpp|Idp|Coid|Coida|Rpl)\b", lambda m: m.group(1).upper(), t)
     def _acr(m):                                              # "South African Development Community (Sadc)"
         ab = m.group(1)
         words = [w for w in re.findall(r"[A-Za-z]+", t[:m.start()]) if w[0].isupper()]
@@ -446,7 +455,7 @@ def fix_title(j):
     t = re.sub(r"\bKwazulu[- ]Natal\b", "KwaZulu-Natal", t)
     t = re.sub(r"\bGisc\b", "GISc", t)
     for bad, good in (("Surveyour", "Surveyor"), ("Investement", "Investment"), ("Accomodation", "Accommodation"),
-                      ("Technican", "Technician"), ("Clek", "Clerk")):
+                      ("Technican", "Technician"), ("Clek", "Clerk"), ("Intergovermental", "Intergovernmental")):
         t = re.sub(rf"\b{bad}\b", good, t)                   # misspelt titles ("Quantity Surveyour")
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)   # "IGR, MPP, Rr"
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)
@@ -838,6 +847,8 @@ def join_fragments(t):
     t = re.sub(r"Knowledge and\.\s*\n\s*Requirements\s*\n", "Knowledge and requirements:\n", t)
     t = re.sub(r"\b(Bibl|Hons|Dipl|Adv)\.\s*\n\s*(?=[A-Z])", r"\1. ", t)         # "or Bibl." / "Degree/B Tech"
     t = re.sub(r"\b(?:STD|Std|Standard)\.?\s*\n\s*(?=\d)", "Std ", t)             # "STD." / "8 or ABET level 4"
+    t = re.sub(r"(\bAct)\s*\n\s*((?:No\.?\s*)?\d+\s+of\s+\d{4})\s*$", r"\1 \2", t, flags=re.M)   # "Skills Development Act" / "No 97 of 1998"
+    t = re.sub(r"(?<=\.)\s+((?:Generic|Core|Technical|Process) Competencies)\s*:?\s+", r"\n\1:\n", t)       # heading run into a line
     """Rejoin list items that a comma split broke apart ("Knowledge of public" / "Scholar" / "Rural transport")
     and abbreviations split at their full stop ("Financial Management/B." / "Com in Accounting")."""
     out, joined = [], False
@@ -1075,7 +1086,7 @@ def clean_job(j):
                 new = re.sub(r"^(?:Required|Essential|Ability|Advantageous|PLUS|Plus)\.?\s*$\n?", "", new, flags=re.M)   # stray word
                 new = re.sub(r"\s+PLUS\.?\s*$", ".", new, flags=re.M)                       # "Grade 12 (Senior Certificate) PLUS."
                 new = re.sub(r"^PLUS\s+(?=[A-Za-z])", "", new, flags=re.M)                      # "PLUS A Pre-entry SMS certificate"
-                new = re.sub(r"^Knowledge\.\s*$\n?", "", new, flags=re.M)                          # a heading cut off its list
+                new = re.sub(r"^(?:Knowledge|Core [Aa]nd Process)\.\s*$\n?", "", new, flags=re.M)     # a heading cut off its list
                 new = re.sub(r"(?<=[a-z)])\.,\s*", ", ", new)                                       # "equipment., Facilitate"
                 new = re.sub(r"\.\.$", ".", new, flags=re.M)
                 new = drop_repeats(split_sentences(join_fragments(join_tech(join_slash(unglue(new))))))
