@@ -330,7 +330,8 @@ def fix_ref_without_number(j):
     m = re.search(r"^Reference number to quote:\s*(.+)$", about, re.M)
     if m and re.fullmatch(r"[A-Z][a-z]+(?:-[A-Z][a-z]+)+", m.group(1).strip()):
         return                                             # "Wage-Admin" is a whole reference, not one cut short
-    mm = re.fullmatch(r"([A-Z]{4,})\s+\d{1,2}|([A-Z]{3}:)\s*\d{1,2}|(OTP:? ?\d{1,2}/\d{2})", m.group(1).strip()) if m else None
+    mm = re.fullmatch(r"([A-Z]{4,})\s+\d{1,2}|([A-Z]{3}:)\s*\d{1,2}|(OTP:? ?\d{1,2}/\d{2}|[A-Z]{2,}:? ?[\d/]*\d(?=/$))/?",
+                      m.group(1).strip()) if m else None   # "OTP: 11", "OTP: 11/26", "OTP: 11/" were cut short
     if mm:                                                 # "DARDEA 18": cut before "/12/26"
         j["about_role"] = about.replace(m.group(0), "Reference number to quote: copy it from the official advert "
                                         f"(it starts with {(mm.group(1) or mm.group(2) or mm.group(3)).rstrip(':')}).")
@@ -433,6 +434,13 @@ def fix_summary(j):
             out += "\n" + re.sub(r"\s+(?=Purpose:\s)", "\n", rest)
         return out
     about = re.sub(r"(?mi)^\(Re-?advertisement\b[ :,-]*([^)\n]*)\)?[ \t]*(.*)$", _readv, about)
+    def _count(m):                                     # "(1x POST) Directorate: Office Of the Director General"
+        rest = m.group(1).strip()
+        unit = re.match(r"(?:Branch|Division|(?:Chief |Sub[- ]?)?Directorate|Unit|Component|Programme)\s*:\s*(.+)$", rest, re.I)
+        if not rest or (unit and unit.group(1).strip().lower() in (first0 + " " + (j.get("job_title") or "")).lower()):
+            return "\x00"
+        return rest
+    about = re.sub(r"(?mi)^\(\s*(?:X\s*)?\d+\s*(?:X\s*)?POSTS?\s*\)[ \t]*(.*)$", _count, about).replace("\x00\n", "").replace("\x00", "")
     if about != (j.get("about_role") or ""):
         j["about_role"] = about
     first = about.split("\n", 1)[0]
@@ -879,6 +887,9 @@ def fix_category(j):
         new = guess_category(bare, j.get("employer", ""))
         j["category"] = new if new not in ("Internship", "Government", "Other", "") else (
             "Education" if re.search(r"learner|college|school", title, re.I) else "Government")
+        return
+    if cat != "General Worker" and re.match(r"(?:General Worker|Cleaner|Groundsman|Gardener|Handyman)\b", title):
+        j["category"] = "General Worker"                  # "General Worker: Assets, Disposal and Financial Systems"
         return
     if cat == "Admin" and re.match(r"(?:Deputy |Chief )?Director(?:[ -]General)?\b|Head of\b", title):
         j["category"] = "Management"                      # "Director General: Limpopo Provincial Administration"
