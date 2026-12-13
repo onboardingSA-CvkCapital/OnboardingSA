@@ -120,7 +120,7 @@ CATEGORY_RULES = [
     ("Internship", r"\bintern(?:s|ships?)?\b|learner|graduate programme|trainee"),
     ("Medical", r"nurse|nursing|medical|doctor|pharmac|clinical|radiograph|physiotherap|dietitian|paramedic|"
                 r"psychometr|laborator|"
-                r"dental|health|emergency care|psycholog|occupational therap|speech|audiolog|optometr"),
+                r"dental|health|emergency care|\bems\b|ambulance|psycholog|occupational therap|speech|audiolog|optometr"),
     ("Legal", r"legal|attorney|advocate|prosecutor|magistrate|(?<!traffic )law\b|litigation|court"),
     ("IT", r"\bict\b|information technology|software|network (?:admin|engineer|specialist|technician|support|security|controller|analyst)|"
            r"networking|systems? admin|programmer|developer|"
@@ -142,7 +142,7 @@ CATEGORY_RULES = [
               r"data captur|personal assistant|executive assistant|records"),
     ("Management", r"director|manager|head of|chief executive|deputy director"),
     ("General Worker", r"cleaner|general worker|household aid|operator|food service|porter|gardener|handyman|"
-                       r"groundsman|laundry|housekeep|cook|tradesman aid"),
+                       r"groundsman|laundry|housekeep|cook|tradesman aid|ward attendant"),
 ]
 
 

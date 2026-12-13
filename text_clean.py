@@ -472,6 +472,7 @@ def fix_title(j):
         if m:
             t = f"{t} ({m.group(1)})"
     t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Hrm|Hrd|Mec|Hod|Pic|Dsd|Ohs|Epwp|Ec|Baa|Aea|Ecp|Ect|Cca|Ilс|Prdp|Cdc|Chc|Cwp|Wc|Nc|Dcrs|Npa|Dpp|Cpp|Ocj|Sita|Saps|Fosad|Jcps|Igr|Mpp|Idp|Coid|Coida|Rpl|Emis|Lurits|Sasams|Pmds|Persal|Ltsm|Nsnp|Pn|Pnd)\b", lambda m: m.group(1).upper(), t)
+    t = re.sub(r"\s+\(?1 Post\)?$", "", t)                                    # "... Administration 1 Post"
     t = re.sub(r"\]\)", ")", t)                                              # "(PN - B3])(shifts)"
     t = re.sub(r"\)\(", ") (", t)
     t = re.sub(r"\((shifts?)\)", lambda m: "(" + m.group(1).title() + ")", t)
@@ -498,7 +499,7 @@ def fix_title(j):
     for bad, good in (("Surveyour", "Surveyor"), ("Investement", "Investment"), ("Accomodation", "Accommodation"),
                       ("Technican", "Technician"), ("Clek", "Clerk"), ("Intergovermental", "Intergovernmental"),
                       ("Remuniration", "Remuneration"), ("Offcer", "Officer"), ("Patroler", "Patroller"),
-                      ("Administrative Office(?=:)", "Administrative Officer")):
+                      ("Administrative Office(?=:)", "Administrative Officer"), (r"\bComplianc\b", "Compliance")):
         t = re.sub(rf"\b{bad}\b", good, t)                   # misspelt titles ("Quantity Surveyour")
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)   # "IGR, MPP, Rr"
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)
@@ -911,6 +912,7 @@ def join_fragments(t):
     t = re.sub(r"(?<=[A-Za-z.)])\s+(" + _h + r"(?:(?:,\s*|\s+(?:[Aa]nd|&)\s+|,\s*(?:[Aa]nd|&)\s+)" + _h + r"){1,3})"
                r"\s*:?\s+(?=[A-Z])", r"\n\1:\n", t)
     t = re.sub(r"(?<=[a-z]) And (Skills|Knowledge|Competencies):", r" and \1:", t)
+    t = re.sub(r"(?<=[a-z.\]])\s+(Personal Attributes)\s*:?\s+(?=[A-Z])", r"\n\1:\n", t)
     t = re.sub(r"(?m)^(Knowledge|Skills|Competencies)\s+(?=(?:Understanding|Sound|Ability|Good|Extensive|Thorough|Working|Basic|Advanced|In-depth)\b)",
                r"\1:\n", t)                                                       # "Knowledge Understanding and application of ..."
     t = re.sub(r"(?<=[A-Z]\))(?=[A-Z][a-z])", " ", t)                                  # "(CET)Computer literacy"
@@ -1001,6 +1003,9 @@ def fix_place(j):
     if ";" in new and all(re.fullmatch(r"\([^()]+\)", x.strip()) for x in new.split(";")):
         new = "; ".join(x.strip()[1:-1] for x in new.split(";"))           # "(Bloemfontein); (Thabo-Mofutsanyana)"
     new = re.sub(r"\bJOE Gqabi\b", "Joe Gqabi", new)
+    new = re.sub(r"\bEms\b", "EMS", new)
+    if new.count("[") != new.count("]"):                                 # "Ba-Phalaborwa (M) Ems [; Tzaneen"
+        new = re.sub(r"\s*[\[\]]\s*(?=;|$)", "", new).replace(" [;", ";")
     new = re.sub(r":\s*;\s*", ": ", new)                                   # "Amathole DSC:; Amahlathi ..."
     if new.endswith("…") and new.count(";") >= 2:                       # a long list cut off by the source
         new = re.sub(r";?\s*[^;]*…$", "", new).rstrip(" ;,") + " and other places listed in the official advert"
@@ -1058,6 +1063,10 @@ def split_duties(text):
         if ";" in line or re.search(r"(?:^|\s)\d{1,2}\.\s", line):
             out.append(line)
             continue
+        sent = re.split(rf"(?<=[a-z]{{2}}\.|[A-Z]{{2}}\.)\s+(?=(?:{CAP_VERB}|Supervision)\s+[a-z(A-Z])", line)  # "... in the CF. Monitor the ..."
+        if len(sent) >= 2 and all(len(p) >= 20 for p in sent) and not re.search(r"\b(?:e\.g|i\.e|etc)\.$", sent[0]):
+            out += [split_duties(p) for p in sent]
+            continue
         heads = re.split(r",\s+(?=[A-Z][a-z]+(?: [A-Za-z]+)?:\s+[A-Z])", line)     # "Planning: ..., Budgeting: ..., Reporting: ..."
         if len(heads) >= 3 and all(len(p) >= 30 for p in heads):
             out += [split_duties(p[:1].upper() + p[1:].rstrip(" ,.") + ".") for p in heads]
@@ -1098,7 +1107,9 @@ def unglue(text):
     text = re.sub(r"\bSAQA (?=A qualification|Qualification as|An? (?:[Dd]iploma|[Dd]egree|relevant)|Valid driver)", "SAQA.\n", text)
     text = re.sub(r"(?<=\w) ,(?=[A-Za-z])", ", ", text)
     text = re.sub(r"\bGrade(\d)\b", r"Grade \1", text)
-    text = re.sub(r"\b(Skills|Knowledge|Qualifications?) and\.?\s*\n\s*(Competencies|Skills|Knowledge|Experience):?", r"\1 and \2:", text)  # "Skills and.\nCompetencies:"
+    text = re.sub(r"\b(Skills|Knowledge|Qualifications?) [Aa]nd\.?\s*\n\s*(Competencies|Skills|Knowledge|Experience):?", r"\1 and \2:", text)
+    text = re.sub(r"\bLegislative[.,]?\s*\n?\s*Requirements\s*:?\s*", "Legislative requirements: ", text)
+    text = re.sub(r"(?<=\))\.(?=\d)", ".\n", text)                                       # "(AEA).3 Years’ experience"  # "Skills and.\nCompetencies:"
     text = re.sub(r"(?<=\.)\s+(knowledge and skills|skills and competencies|knowledge, skills and competencies)\s*:\s*",
                   lambda m: "\n" + m.group(1).title().replace(" And ", " and ") + ":\n", text, flags=re.I)
     text = re.sub(r"(?<=\d{4})\.(?=[A-Z][a-z]{3,})", ".\n", text)                     # "Act 15 of 1973.Good interpersonal"
