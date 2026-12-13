@@ -278,7 +278,14 @@ def fix_reference(j):
 def fix_ref_missing_multi(j):
     """A post advertised at several centres lost its per-centre reference numbers: say where to find them."""
     about = j.get("about_role") or ""
-    if re.search(r"^Reference numbers? to quote:", about, re.M) or ";" not in (j.get("location") or ""):
+    if re.search(r"^Reference numbers? to quote:", about, re.M):
+        return
+    if not (j.get("location") or "").strip() and re.search(r"relevant Cent(?:er|re)s", about):
+        line = "Centre and reference number: not stated in the circular text. Copy them from the official advert."
+        new = re.sub(r"^(How to apply:.*)$", lambda m: m.group(1) + "\n" + line, about, count=1, flags=re.M)
+        j["about_role"] = new if new != about else about.rstrip() + "\n" + line
+        return
+    if ";" not in (j.get("location") or ""):
         return
     if not re.search(r"Hand[ -]deliver|post(?:ed)? to|e-?mail|forwarded|Private Bag", about, re.I):
         return
@@ -873,7 +880,12 @@ def join_fragments(t):
     t = re.sub(r"\b(?:STD|Std|Standard)\.?\s*\n\s*(?=\d)", "Std ", t)             # "STD." / "8 or ABET level 4"
     t = re.sub(r"(\bAct)\s*\n\s*((?:No\.?\s*)?\d+\s+of\s+\d{4})\s*$", r"\1 \2", t, flags=re.M)   # "Skills Development Act" / "No 97 of 1998"
     t = re.sub(r"(?<=\.)\s+((?:Generic|Core|Technical|Process) Competencies)\s*:?\s+", r"\n\1:\n", t)       # heading run into a line
-    t = re.sub(r"(?<=[a-z])\s+(Skills and Competencies|Knowledge and [Ss]kills)\s*:?\s+(?=[A-Z])", r"\n\1:\n", t)
+    _h = r"(?:Knowledge|Competencies|Skills|Abilities)"
+    t = re.sub(r"(?<=[a-z.])\s+(" + _h + r"(?:(?:,\s*|\s+(?:[Aa]nd|&)\s+|,\s*(?:[Aa]nd|&)\s+)" + _h + r"){1,3})"
+               r"\s*:?\s+(?=[A-Z])", r"\n\1:\n", t)
+    t = re.sub(r"(?<=[a-z]) And (Skills|Knowledge|Competencies):", r" and \1:", t)
+    t = re.sub(r"(?<=\. )‘(?=[A-Z][^‘]*?[a-z]’[a-z])", "", t)                         # stray opening quote before a sentence
+    t = re.sub(r"(?<=[a-z]\.)[ \t]+(?=(?:A |Must have a )?[Vv]alid (?:\w+ )?[Dd]river)", "\n", t)           # licence: its own line
     """Rejoin list items that a comma split broke apart ("Knowledge of public" / "Scholar" / "Rural transport")
     and abbreviations split at their full stop ("Financial Management/B." / "Com in Accounting")."""
     out, joined = [], False
@@ -1024,7 +1036,7 @@ def unglue(text):
     """'Computercomputer literacy': a word pasted twice. Also 'Abet Level 4' -> 'ABET Level 4', and
     'Driver’s license.3 years’ experience' (two items glued at the full stop)."""
     text = re.sub(r"\bAbet\b", "ABET", text or "")
-    text = re.sub(r"(?<=[A-Za-z’'])\.(?=\d+(?:\s*-\s*\d+)?\s*(?:years?|months?)\b)", ".\n", text)
+    text = re.sub(r"(?<=[A-Za-z’'])\s?\.(?=\d+(?:\s*-\s*\d+)?\s*(?:years?|months?)\b)", ".\n", text)
     text = re.sub(r"\b([A-Za-z]{4,})(\1)\b", r"\1", text or "", flags=re.I)
     def one(m):                                         # "At least at least" (not "from time to time to", "one on one")
         p = m.group(1)
