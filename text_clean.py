@@ -226,6 +226,11 @@ def _centre(m):
 def fix_apply(t, scanned=False):
     # "For application enquiries contact: Vanessa Cox Tel No: (010) 593 1998": a person and a direct line
     t = APP_ENQ.sub("", t)
+    # "All General enquiries should be directed to Mesdames, Kotze Elizba, ... & Mr. Nduli J.S. @ (015) 298 7000.": named officers
+    t = re.sub(r"\s*(?:All\s+)?(?:General\s+)?[Ee]nquiries\s+(?:should|must|may|can)\s+be\s+(?:directed|addressed)\s+to\b[^\n]*?"
+               r"(?:@\s*)?\(?0\d{2}\)?[\s-]?\d{3}[\s-]?\d{4}\.?", "", t)
+    t = re.sub(r"\s*(?:All\s+)?(?:General\s+)?[Ee]nquiries\s+(?:should|must|may|can)\s+be\s+(?:directed|addressed)\s+to\s+"
+               r"(?:Mesdames|Messrs|M(?:r|s|rs)\.?\s)[^\n]*?(?=$|\n)", "", t)
     t = re.sub(r"^How to apply:\s*can (?:also )?be ", "How to apply: Applications can be ", t, flags=re.M)   # sentence lost its start
     t = re.sub(r"(?:Applications\s+)?can also be emailed to this address:\s*E-?\s?Recruitment Email:\s*", "email ", t)
     t = re.sub(r"(?<=, )REFERENCE NUMBER:\s*", "", t)

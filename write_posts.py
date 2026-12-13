@@ -195,6 +195,35 @@ def write_one(j, old=None):
             "rules": RULES_VERSION}
 
 
+# Officer names and direct lines must never be stored, even in the problem notes of a failed check
+# ("not supported by the advert: All General enquiries should be directed to Mesdames, ... @ (015) 298 7000").
+PRIVATE = re.compile(r"(?:All\s+)?(?:General\s+)?[Ee]nquiries\s+(?:should|must|may|can)\s+be\s+(?:directed|addressed)\s+to\b"
+                     r"[^\"\n]*?(?:\(?0\d{2}\)?[\s-]?\d{3}[\s-]?\d{4}\.?|$)|\b(?:Mesdames|Messrs)\b[^\"\n]*")
+
+
+def scrub(o):
+    if isinstance(o, str):
+        return PRIVATE.sub("[contact details removed]", o)
+    if isinstance(o, list):
+        return [scrub(x) for x in o]
+    if isinstance(o, dict):
+        return {k: scrub(v) for k, v in o.items()}
+    return o
+
+
+def scrub_all():
+    """Rewrite any stored record that still holds private contact details."""
+    for name in os.listdir(POSTS) if os.path.isdir(POSTS) else []:
+        if name.endswith(".json"):
+            p = os.path.join(POSTS, name)
+            with open(p, encoding="utf-8") as f:
+                rec = json.load(f)
+            clean = scrub(rec)
+            if clean != rec:
+                with open(p, "w", encoding="utf-8") as f:
+                    json.dump(clean, f, ensure_ascii=False, indent=1)
+
+
 def load(jid):
     p = os.path.join(POSTS, page_id(jid) + ".json")
     try:
@@ -249,7 +278,7 @@ def main():
             print("time budget reached, the rest waits for the next run", file=sys.stderr)
             break
         t0 = time.time()
-        rec = write_one(j, load(j["id"]))
+        rec = scrub(write_one(j, load(j["id"])))
         with open(os.path.join(OUT, page_id(j["id"]) + ".json"), "w", encoding="utf-8") as f:
             json.dump(rec, f, ensure_ascii=False, indent=1)
         done += 1

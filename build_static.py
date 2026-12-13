@@ -272,6 +272,13 @@ ALL_JOBS = []
 APPLY_LINE = re.compile(r"^(How to apply|Reference number to quote|Closing date)\b", re.I)
 
 
+try:
+    from write_posts import scrub_all
+    scrub_all()                                   # stored post records never keep officer names or direct lines
+except Exception as e:
+    print("post scrub skipped:", e, file=sys.stderr)
+
+
 def our_post(j):
     """The OnboardingSA write-up of this advert (write_posts.py), if one passed its checks for this exact advert."""
     from write_posts import load, advert_hash
