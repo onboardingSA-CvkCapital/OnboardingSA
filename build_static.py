@@ -248,7 +248,7 @@ FOOT = """    </div>
 <script>
 (function(){{
   var c=document.getElementById('closeChip'); if(!c) return;
-  var d=c.getAttribute('data-close'); if(!/^\d{{4}}-\d{{2}}-\d{{2}}$/.test(d)) return;
+  var d=c.getAttribute('data-close'); if(!/^\\d{{4}}-\\d{{2}}-\\d{{2}}$/.test(d)) return;
   var now=new Date(Date.now()+2*3600*1000).toISOString().slice(0,10);   // South African date
   var left=Math.round((Date.parse(d)-Date.parse(now))/86400000);
   var base=c.textContent.split(' \u00b7 ')[0];
@@ -289,10 +289,24 @@ def our_post(j):
             if reg:
                 post["read_first"] = post["read_first"].rstrip() + " " + reg.rstrip(".") + "."
         post = _clean_post(post, j)
+        # A required driver's licence always belongs in "Read this first" too: it rules people out.
+        req_lines = [l for l in re.split(r"\n|(?<=[.;])\s+", j.get("requirements") or "") if re.search(r"driv\w*\s*licen[cs]e", l, re.I)]
+        if req_lines and not any(OPTIONAL_WORDS.search(l) for l in req_lines) and post.get("read_first") \
+                and not re.search(r"licen[cs]e", post["read_first"], re.I):
+            code = re.search(r"\bcodes?\s*\(?\s*(EB|B|EC1|C1|EC|C|A1|A|08|10)\b", " ".join(req_lines), re.I)
+            post["read_first"] = post["read_first"].rstrip() + " A valid driver's licence" + \
+                (f" (code {code.group(1).upper()})" if code else "") + " is required."
         return post if post.get("read_first") else None
     return None
 
 
+def A_AN(t):
+    """'a SS&C Analyst' -> 'an SS&C Analyst' (letters read out), 'an Personal' -> 'a Personal'."""
+    t = re.sub(r"\b([Aa]) (?=(?:[FHLMNRSX][A-Z&]{1,5}\b|[AEIO][a-z]+\b|[AEIOU][A-Z&]{1,5}\b))", lambda m: m.group(1) + "n ", t)
+    return re.sub(r"\b([Aa])n (?=[B-DF-HJ-NP-TV-Z][a-z])", lambda m: m.group(1) + " ", t)
+
+
+OPTIONAL_WORDS = re.compile(r"advantage|preferab|preferred|desir|beneficial|\bideal|recommended|if (?:applicable|available)|where applicable", re.I)
 PREF = re.compile(r"\b(prefer\w*|ideal\w*|advantage\w*|beneficial|desirable|nice to have|bonus|will be an asset)\b", re.I)
 # Words that mark the clause BEFORE them as preferred ("X will be an advantage", "X (preferable)").
 # "preferably", "ideally" and "preference will be given" qualify what follows, not what came before.
@@ -399,6 +413,9 @@ def _clean_post(post, j):
         keep[0] = re.sub(r"^They (must|should|need to) also\b", r"Applicants \1", keep[0])
         keep[0] = re.sub(r"^They also\b", "Applicants", keep[0])
     post["read_first"] = " ".join(keep)
+    for k in ("intro", "read_first"):
+        if isinstance(post.get(k), str):
+            post[k] = A_AN(post[k])
     reqs = []
     for r in post.get("requirements") or []:
         if BOILER.search(r):

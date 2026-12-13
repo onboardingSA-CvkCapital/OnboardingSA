@@ -107,7 +107,11 @@ def what_it_pays(j, src):
         n = int(lvl.group(1))
         mgmt = " Posts at Levels 11 and 12 are usually paid as an all-inclusive package, which already includes benefits." if n in (11, 12) else ""
         sms = " Levels 13 and above are Senior Management Service posts, paid as an all-inclusive package." if n >= 13 else ""
-        parts.append(f"<p>This is a <strong>Level {n}</strong> post on the public service salary scale. Permanent posts below management level usually come with benefits on top, such as the Government Employees Pension Fund, a medical aid subsidy and a housing allowance for qualifying employees.{mgmt}{sms} "
+        contract = re.search(r"contract", j.get("employment_type") or "", re.I)
+        perks = ("" if n >= 11 else
+                 " This is a contract post: check the advert for which benefits, if any, come with it." if contract else
+                 " Permanent posts at this level usually come with benefits on top, such as the Government Employees Pension Fund, a medical aid subsidy and a housing allowance for qualifying employees.")
+        parts.append(f"<p>This is a <strong>Level {n}</strong> post on the public service salary scale.{perks}{mgmt}{sms} "
                      'Our <a href="../guide-government-salary-levels.html">salary levels guide</a> explains notches, packages and benefits.</p>')
     elif src == "gov":
         parts.append('<p>Our <a href="../guide-government-salary-levels.html">government salary levels guide</a> explains how public service pay and benefits work.</p>')
@@ -132,10 +136,11 @@ DOCS = [
     (r"trade test|red seal", "Your trade test certificate (Red Seal). Our <a href=\"../guide-artisan-trade-test.html\">artisan guide</a> explains it."),
     (r"\bre ?5\b|regulatory exam", "Your RE5 regulatory exam certificate."),
     (r"\bfais\b", "Proof of FAIS accreditation or a FAIS-recognised qualification."),
-    (r"nyukela|sms pre-?entry|senior management service pre-?entry|pre-?entry certificate", "Your Nyukela certificate (SMS pre-entry programme of the National School of Government). It must be in hand before appointment."),
+    (r"nyukela|sms pre-?entry|senior management (?:service )?pre-?entry|pre-?entry (?:certificate|programme)|sms pre-?employment", "Your Nyukela certificate (SMS pre-entry programme of the National School of Government). It must be in hand before appointment."),
     (r"persal (?:certificate|course|training)", "Your PERSAL training certificate."),
+    (r"\bprdp\b|professional driv\w* permit", "Your professional driving permit (PrDP)."),
     (r"first aid", "Your first aid certificate."),
-    (r"security clearance|vetting", None),
+    (r"security clearance|subject to (?:a |security )?(?:vetting|screening)|security vetting", None),
 ]
 REGISTER = ("SANC", "HPCSA", "SACE", "SACSSP", "ECSA", "SAPC", "PSIRA", "SACPCMP", "SACNASP", "EAPA-SA")
 OPTIONAL = re.compile(r"advantage|preferab|preferred|preference will be given|desir|beneficial|\bideal|recommended|would be nice|not essential|"
@@ -169,8 +174,13 @@ def documents(j, src, extra=()):
             continue
         optional = all(OPTIONAL.search(lines[i]) for i in hits)
         if pat.startswith("driver"):
-            code = re.search(r"\bcode\s*\(?\s*(EB|B|EC1|C1|EC|C|A1|A)\b", " ".join(lines[i] for i in hits), re.I)
-            line = f"Your valid driver's licence{' (code ' + code.group(1).upper() + ')' if code else ''}. An expired card does not count."
+            hit_text = " ".join(lines[i] for i in hits)
+            m = re.search(r"\bcodes?\s*\(?\s*((?:EB|B|EC1|C1|EC|C|A1|A|08|8|10|14)\b(?:\s*(?:and|&|/|,|or)\s*(?:EB|B|EC1|C1|EC|C|A1|A|08|8|10|14)\b)*)", hit_text, re.I)
+            codes = re.split(r"\s*(?:and|&|/|,|or)\s*", m.group(1), flags=re.I) if m else []
+            codes = [c.upper() for c in codes if c]
+            joiner = " or " if m and re.search(r"\bor\b|/", m.group(1), re.I) else " and "
+            label = (" (code " + codes[0] + ")" if len(codes) == 1 else " (codes " + joiner.join(codes) + ")") if codes else ""
+            line = f"Your valid driver's licence{label}. An expired card does not count."
             if optional:
                 line = "Your driver's licence, if you have one (the advert lists it as an advantage)."
         elif pat.startswith("security"):
@@ -227,7 +237,8 @@ def documents(j, src, extra=()):
 
 
 GUIDE_RULES = [
-    (r"\bsaps\b|police service|police trainee|constable", "guide-saps-police-trainee", "Joining SAPS"),
+    (r"^(?:south african police service|saps)\b", "guide-saps-police-trainee", "Joining SAPS"),
+    (r"police trainee|\bconstable\b", "guide-saps-police-trainee", "Joining SAPS"),
     (r"^eskom", "guide-eskom-careers", "Eskom careers explained"),
     (r"^transnet", "guide-transnet-careers", "Transnet careers explained"),
     (r"\bnurs", "guide-public-sector-nursing", "Nursing posts in the public sector"),
@@ -263,8 +274,12 @@ def guides(j, src):
 def similar(j, all_jobs, safe_id, group_for):
     me = j.get("id")
     g = group_for(j.get("employer"))
-    same = [x for x in all_jobs if x.get("id") != me and x.get("status", "live") == "live" and
-            (x.get("employer") == j.get("employer") or (g and group_for(x.get("employer")) == g))]
+    # same employer first; a sister employer (same group) only in the same province: a KwaZulu-Natal nurse
+    # is not helped by Department of Health posts in Pretoria
+    same = [x for x in all_jobs if x.get("id") != me and x.get("status", "live") == "live" and x.get("employer") == j.get("employer")]
+    if len(same) < 3:
+        same += [x for x in all_jobs if x.get("id") != me and x not in same and x.get("status", "live") == "live" and g
+                 and group_for(x.get("employer")) == g and x.get("province") == j.get("province")]
     if len(same) < 3:
         same += [x for x in all_jobs if x.get("id") != me and x not in same and x.get("status", "live") == "live" and
                  x.get("province") == j.get("province") and x.get("category") and x.get("category") == j.get("category")]

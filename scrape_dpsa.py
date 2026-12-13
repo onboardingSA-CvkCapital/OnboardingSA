@@ -102,6 +102,9 @@ def line_refs(lines):
                 val = re.split(r"[()]", lines[i + 1])[0].strip(" .:;,")
             if val and i + 1 < len(lines) and len(val) <= 6 and re.fullmatch(r"[A-Z0-9/.\-:]{1,12}", lines[i + 1]):
                 val += " " + lines[i + 1]                       # "REF NO: DD" / "CPS"
+            elif val and not re.search(r"\d", val) and i + 1 < len(lines) \
+                    and re.match(r"[A-Z]{0,8}\s?[\d][\w/.\- ]{0,20}$", lines[i + 1]):
+                val += " " + lines[i + 1]                       # "REF NO: DEDAT" / "13/2026"
             val = re.sub(r"\s*:\s*", ": ", val)
             if val and len(val) <= 40:
                 out.append(val)
@@ -113,11 +116,11 @@ MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "
                                       "august", "september", "october", "november", "december"], 1)}
 
 CATEGORY_RULES = [
-    ("Internship", r"\bintern|learner|graduate programme|trainee"),
+    ("Internship", r"\bintern(?:s|ships?)?\b|learner|graduate programme|trainee"),
     ("Medical", r"nurse|nursing|medical|doctor|pharmac|clinical|radiograph|physiotherap|dietitian|paramedic|"
                 r"psychometr|laborator|"
                 r"dental|health|emergency care|psycholog|occupational therap|speech|audiolog|optometr"),
-    ("Legal", r"legal|attorney|advocate|prosecutor|magistrate|law\b|litigation|court"),
+    ("Legal", r"legal|attorney|advocate|prosecutor|magistrate|(?<!traffic )law\b|litigation|court"),
     ("IT", r"\bict\b|information technology|software|network (?:admin|engineer|specialist|technician|support|security|controller|analyst)|"
            r"networking|systems? admin|programmer|developer|"
            r"\bit\b|cyber|data(base)? |business intelligence"),
@@ -125,7 +128,7 @@ CATEGORY_RULES = [
                     r"draughts|surveyor|built environment|infrastructure|architect"),
     ("Finance", r"financ|account|audit|budget|treasury|revenue|supply chain|procurement|sourcing|forensic|"
                 r"remuneration|payroll|asset|bookkeep|economist|salar"),
-    ("Education", r"educator|teacher|lecturer|principal|education|curriculum|training"),
+    ("Education", r"educator|teacher|lecturer|(?:school|deputy) principal|^principal$|education|curriculum|training"),
     ("Social Services", r"social work|social auxiliary|community development|child and youth care|(?<!credit )(?<!debt )rehabilitation|"
                         r"probation"),
     ("Agriculture", r"agricultur|veterinar|animal|farm|crop|soil|forestry|fisheries|environment|land reform"),
@@ -169,7 +172,8 @@ def title_case(s):
     for i, w in enumerate(s.lower().split()):
         if w.upper().strip("()[],.:;") in {"MIS", "ECM", "CHC", "CDC", "TVET", "NQF", "ICT", "HR", "IT", "UIF", "SMS", "EE", "PPP", "CEO", "CFO", "SCM", "GIS",
                          "OSD", "PHC", "ICU", "TB", "HIV", "NSG", "SAPS", "ECD", "MEC", "DDG",
-                         "IPD", "EMS", "EHP", "PA", "UI"}:
+                         "IPD", "EMS", "EHP", "PA", "UI", "PIC", "DSD", "HOD", "EPWP", "OHS", "PFMA", "MCWH", "HRD",
+                         "IDP", "SITA", "CYCC", "LOGIS", "BAS", "PERSAL"}:
             words.append(w.upper())
         elif i and w in small:
             words.append(w)
@@ -214,9 +218,10 @@ def guess_category(title, dept):
 
 def employment_type(text):
     t = (text or "").lower()
-    if re.search(r"intern|learnership|graduate programme|trainee", t):
+    if re.search(r"\bintern(?:s|ships?)?\b|learnership|graduate programme|trainee", t):
         return "Internship"
-    if re.search(r"contract|fixed[- ]term|\d+\s*(months|years?)\b", t):
+    t2 = re.sub(r"contracts?\s+(?:management|manager|administrat\w*|officer|practitioner|specialist|law)", "", t)
+    if re.search(r"contract|fixed[- ]term|\d+\s*(months|years?)\b", t2):
         return "Contract"
     if "part-time" in t or "part time" in t:
         return "Part-time"
@@ -512,7 +517,11 @@ def split_posts(text):
 
 def build_row(p, circular_no, posted_date, source_url, pdf_url):
     f = {k: join_lines(v) for k, v in p["fields"].items()}
-    is_stipend = "stipend" in f and "salary" not in f
+    # a stipend is for interns and learners; a Level 7 to 13 post paid on a salary level is a job, whatever the field is called
+    is_stipend = ("stipend" in f and "salary" not in f
+                  and (re.search(r"\bintern(?:s|ships?)?\b|learner|graduate|trainee|in-?service|student|apprentic|bursar",
+                                 " ".join(p["title_lines"]), re.I)
+                       or not re.search(r"level\s*\d+", f.get("stipend", ""), re.I)))
     if is_stipend:
         f["salary"] = f["stipend"]
     title_block = [norm_ws(x) for x in p["title_lines"] if norm_ws(x)]

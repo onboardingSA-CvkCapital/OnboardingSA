@@ -241,6 +241,16 @@ def fix_reference(j):
         j["about_role"] = about.replace(m.group(0), "Reference number to quote: " + right)
 
 
+def fix_ref_without_number(j):
+    """A reference that lost its number ("DEDAT", "LDARD", "RECRUIT") would be quoted wrong: say where to find it."""
+    about = j.get("about_role") or ""
+    m = re.search(r"^Reference number to quote:\s*(.+)$", about, re.M)
+    if m and not re.search(r"\d", m.group(1)):
+        start = re.sub(r"[\s/\-]+$", "", m.group(1).split()[0])
+        j["about_role"] = about.replace(m.group(0), "Reference number to quote: copy it from the official advert"
+                                        + (f" (it starts with {start})" if start else "") + ".")
+
+
 # ------------------------------------------------------------------ numbers
 
 def fix_salary(j):
@@ -267,6 +277,23 @@ def fix_closing(j):
 
 # ------------------------------------------------------------------ titles
 
+def fix_summary(j):
+    """"Legal Services and Parliamentary Affairs ( in Corporate Services": a bracket left by a cut title."""
+    about = j.get("about_role") or ""
+    first = about.split("\n", 1)[0]
+    new = re.sub(r"\s+\(\s*(?=in |, based|\.|$)", " ", first)
+    t = j.get("job_title") or ""
+    m = re.search(r"\b(?:hiring|offering) .*?(?<!based) in ([^.]+?)(?=, based in|\. )", new)
+    if m and t and m.group(1).strip().lower() in t.lower():
+        new = new.replace(" in " + m.group(1), "", 1)          # "Marketing and Communication in Marketing and Communication"
+    new = re.sub(r"\.\.(?=\s|$)", ".", new)
+    new = re.sub(r"\b(hiring an?) \d+\s*:\s*", r"\1 ", new)          # "hiring a 1 : Registrar"
+    new = re.sub(r"\bhiring an? ([aeiouAEIOU])", r"hiring an \1", new)
+    new = re.sub(r"\bhiring an ([^aeiouAEIOU\d])", r"hiring a \1", new)
+    if new != first:
+        j["about_role"] = new + about[len(first):]
+
+
 def fix_title(j):
     t = j.get("job_title") or ""
     o = t
@@ -281,8 +308,88 @@ def fix_title(j):
         m = re.search(r"Medical Specialist in ([A-Z][a-z]+(?:\s+(?:and\s+|&\s+)?[A-Z][a-z]+){0,3})", j.get("requirements") or "")
         if m:
             t = f"{t} ({m.group(1)})"
+    t = re.sub(r"\b(Opd|Icu|Ems|Phc|Chc|Hiv|Tb|Scm|Ict|Hr|Mec|Hod|Pic|Dsd|Ohs|Epwp)\b", lambda m: m.group(1).upper(), t)
     if t != o:
         j["job_title"] = t.strip()
+
+
+# ------------------------------------------------------------------ location
+
+PROVINCES = ("Eastern Cape", "Free State", "Gauteng", "KwaZulu-Natal", "Limpopo", "Mpumalanga", "Northern Cape",
+             "North West", "Western Cape")
+
+
+def fix_location(j):
+    """'Department of Agriculture, Western Cape Government' is the employer, not a place;
+    'Gauteng Pretoria' is 'Pretoria' (the province is shown next to it)."""
+    loc = j.get("location") or ""
+    for p in PROVINCES:
+        if loc.startswith(p + " ") and len(loc) > len(p) + 2 and not loc[len(p) + 1:].startswith(("Province", "Government", "Department")):
+            new = loc[len(p) + 1:].strip(" ,")
+            j["location"] = new
+            j["about_role"] = (j.get("about_role") or "").replace(f"based in {loc}", f"based in {new}", 1)
+            return
+    if not re.match(r"(?:the\s+)?(?:department|office|government)\b|.*\bgovernment$", loc, re.I):
+        return
+    m = re.search(r"\(([A-Z][^()]{2,40})\)\s*$", j.get("job_title") or "")
+    if not m:
+        m = re.search(r"\s-\s([A-Z][A-Za-z ]+(?:Research Farm|Farm)?,\s*[A-Z][A-Za-z ]+)$", j.get("job_title") or "")
+    cand = m.group(1).strip() if m else ""
+    if re.search(r"management|level|governance|region\b|government|services?|unit\b|programme|office|support|directorate|"
+                 r"section|position|contract|posts?\b|grade|\d", cand, re.I) or re.fullmatch(r"[A-Z]{2,4}|[A-Z][a-z]{1,3}", cand):
+        cand = ""                                          # "(Records Management)", "(Production Level)", "(Gmt)" are not places
+    new = cand or (j.get("province") or "")
+    if new and new != loc:
+        j["location"] = new
+        j["about_role"] = (j.get("about_role") or "").replace(f"based in {loc}", f"based in {new}", 1)
+
+
+# ------------------------------------------------------------------ not a contract
+
+CONTRACT_WORDS = re.compile(r"\d+[- ]?(?:month|year)s?\W{0,3}contract|fixed[- ]term|contract (?:post|position|appointment|period|basis|of)|"
+                            r"\bon (?:a )?contract\b|\(\s*contract\s*\)|contract post|contract ends|until \d{4}", re.I)
+
+
+def fix_contract(j):
+    """'Director: Contract Management' is a permanent post: the word was in the title, not the terms."""
+    if j.get("employment_type") != "Contract":
+        return
+    t = j.get("job_title") or ""
+    if not re.search(r"contracts?\s+(?:management|manager|administrat|officer|practitioner|specialist|law)", t, re.I):
+        return
+    rest = re.sub(r"contracts?\s+(?:management|manager|administrat\w*|officer|practitioner|specialist|law)", "", t, flags=re.I)
+    text = " ".join(j.get(k) or "" for k in ("about_role", "requirements"))
+    text = re.sub(r"This is a contract post", "", text)
+    if re.search(r"contract", rest, re.I) or CONTRACT_WORDS.search(text):
+        return
+    j["employment_type"] = "Permanent"
+    j["about_role"] = (j.get("about_role") or "").replace("This is a contract post", "This is a permanent post", 1)
+
+
+# ------------------------------------------------------------------ not an internship
+
+TRAINEE = re.compile(r"\bintern(?:s|ships?)?\b|learner|graduate|trainee|in-?service|student|apprentic|bursar|\byes\b|youth", re.I)
+
+
+def fix_internship(j):
+    """'International Trade' matched 'intern', and Level 7-13 posts were read as stipends: these are jobs."""
+    if j.get("employment_type") != "Internship" or TRAINEE.search(j.get("job_title") or ""):
+        return
+    sal = j.get("salary") or ""
+    nums = [int(n.replace(",", "")) for n in re.findall(r"R\s?(\d{1,3}(?:,\d{3})+)", sal)]
+    if not (re.search(r"Level\s*\d+", sal) or (nums and max(nums) >= 250_000)):
+        return
+    about = j.get("about_role") or ""
+    kind = "contract" if re.search(r"\bcontract\b", about, re.I) else "permanent"
+    j["employment_type"] = kind.capitalize()
+    t = j.get("job_title") or ""
+    art = "an" if t[:1].lower() in "aeiou" else "a"
+    about = re.sub(r"is offering (?:an internship|\d+ internships) in " + re.escape(t), f"is hiring {art} {t}", about, count=1)
+    about = re.sub(r"The stipend is (R[^.]+)\.", lambda m: f"This is a {kind} post, paying {m.group(1)}.", about, count=1)
+    j["about_role"] = about
+    if j.get("category") in ("Internship", ""):
+        from scrape_dpsa import guess_category
+        j["category"] = guess_category(t, j.get("employer", ""))
 
 
 # ------------------------------------------------------------------ category
@@ -291,6 +398,8 @@ FALSE_CATEGORY = {                     # category given by a keyword that means 
     "IT": re.compile(r"\bnetwork\b(?! (?:admin|engineer|specialist|technician|support|security|controller|analyst))", re.I),
     "Security": re.compile(r"\btraffic\b(?! (?:officer|warden|police|law|control))", re.I),
     "Social Services": re.compile(r"\b(?:credit|debt)\s+rehabilitation", re.I),
+    "Legal": re.compile(r"\btraffic law\b", re.I),
+    "Education": re.compile(r"^(?!.*\b(?:school|deputy)\s+principal)(?=.*\bprincipal\s+(?!educator|teacher)[a-z])", re.I),
 }
 
 
@@ -319,7 +428,29 @@ def tidy(t):
 JOIN_AFTER = re.compile(r"\b(?:of|and|or|the|in|on|for|to|with|public|private|national|provincial|sector|policies)$", re.I)
 
 
+def _lc(s):
+    """Lower-case the first letter of a joined fragment, unless it is a name ("Nursing Act", "SANC")."""
+    if s[:2].isupper() or len(re.findall(r"\b[A-Z]", s)) > 1:
+        return s
+    return s[0].lower() + s[1:]
+
+
+def join_words(t):
+    """DPSA lists split at every comma leave one-word lines ("Develop" / "Families" / "Groups"):
+    put them back after the line they belong to."""
+    out = []
+    for l in t.split("\n"):
+        s = l.strip()
+        if out and s and len(s.split()) <= 2 and ":" not in s and not s.endswith(".") \
+                and not out[-1].rstrip().endswith((".", ":")) and len(out[-1].split()) >= 1:
+            out[-1] = out[-1].rstrip() + ", " + _lc(s)
+            continue
+        out.append(l)
+    return "\n".join(out)
+
+
 def join_fragments(t):
+    t = re.sub(r"Knowledge and\.\s*\n\s*Requirements\s*\n", "Knowledge and requirements:\n", t)
     """Rejoin list items that a comma split broke apart ("Knowledge of public" / "Scholar" / "Rural transport")
     and abbreviations split at their full stop ("Financial Management/B." / "Com in Accounting")."""
     out, joined = [], False
@@ -327,16 +458,28 @@ def join_fragments(t):
         s = l.strip()
         if out and s:
             prev = out[-1].rstrip()
-            if joined and len(s.split()) <= 4 and not prev.endswith((".", ":")) and not s.endswith(":"):
-                out[-1] = prev + ", " + (s[0].lower() + s[1:] if not s[:2].isupper() else s)
+            adjective_start = len(s.split()) <= 4 and re.search(r"(?:al|ic|ive|ary)$", s)
+            if joined and len(s.split()) <= 4 and not prev.endswith((".", ":")) and not s.endswith(":") and not adjective_start:
+                out[-1] = prev + ", " + _lc(s)
                 continue
             joined = False
             if re.search(r"(?:^|[\s/])[A-Z]\.$", prev) and re.match(r"(?:Com|Tech|Sc|Admin|Ed|Cur|Soc|Proc|Juris|A\b)", s):
                 out[-1] = prev + s
                 continue
             if JOIN_AFTER.search(prev) and not prev.endswith((".", ":")) and len(s.split()) <= 4:
-                out[-1] = prev + ", " + (s[0].lower() + s[1:] if not s[:2].isupper() else s)
+                out[-1] = prev + ", " + _lc(s)
                 joined = True
+                continue
+            if re.match(r"(?:Including|Particularly|Especially|Such as|E\.g\.)\b", s) and not prev.endswith((".", ":")):
+                out[-1] = prev + ", " + _lc(s)          # "... tools" / "Including the Dashboard"
+                continue
+            last = prev.split(":")[-1].strip()
+            if len(last.split()) <= 4 and re.search(r"(?:al|ic|ive|ary)$", last) and not prev.endswith((".", ":")):
+                out[-1] = prev + ", " + _lc(s)
+                joined = True                                          # "Regional and local political" / "Economic and social affairs"
+                continue
+            if re.match(r"(?:19|20)\d{2}\b(?!\s*[-/]\d)", s) and not prev.endswith((".", ":")):
+                out[-1] = prev + ", " + s                              # "National Road Traffic Act" / "1996 (Act 93 of 1996)"
                 continue
             if re.match(r"\d{4}\s*:", s) and not prev.endswith((".", ":")):
                 out[-1] = prev + " " + s
@@ -357,6 +500,7 @@ def clean_job(j):
     if scanned:
         unscramble_apply(j)
     fix_reference(j)
+    fix_ref_without_number(j)
     for k in TEXT:
         v = j.get(k)
         if isinstance(v, str) and v:
@@ -368,11 +512,17 @@ def clean_job(j):
                 new = fix_apply(new, scanned)
             else:
                 new = join_fragments(new)
+                if k == "requirements" and str(j.get("id", "")).startswith("PSV-"):
+                    new = join_words(new)
             new = tidy(new)
             if not _same(new, v):          # only real changes: whitespace alone would void the written post
                 j[k] = new
     fix_salary(j)
     fix_closing(j)
+    fix_location(j)
+    fix_internship(j)
+    fix_contract(j)
+    fix_summary(j)
     fix_category(j)
     return j
 
