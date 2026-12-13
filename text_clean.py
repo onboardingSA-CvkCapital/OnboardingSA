@@ -1055,6 +1055,9 @@ def unglue(text):
     """'Computercomputer literacy': a word pasted twice. Also 'Abet Level 4' -> 'ABET Level 4', and
     'Driver’s license.3 years’ experience' (two items glued at the full stop)."""
     text = re.sub(r"\bAbet\b", "ABET", text or "")
+    text = re.sub(r"(?:(?<=SAQA)|(?<=[A-Za-z]\)))\.([A-Za-z])(?=[a-z]*[ :])", lambda m: ".\n" + m.group(1).upper(), text)   # "SAQA.at least"
+    text = re.sub(r"\bSAQA (?=A qualification|Qualification as|An? (?:[Dd]iploma|[Dd]egree))", "SAQA.\n", text)
+    text = re.sub(r"(?<=[a-z])’(?:s-)?ordinate\b", ".\nCo-ordinate", text)                # PDF lost ". Co" ("schools’ordinate")
     text = re.sub(r"(?<=\d)\.(?=(?:Implementation|Implement|Manage|Management|Provide|Provision|Ensure|Develop|Coordinate|Monitor|Prepare)\b)", ".\n", text)
     text = re.sub(r"(?<=[A-Za-z’'])\s?\.(?=\d+(?:\s*-\s*\d+)?\s*(?:years?|months?)\b)", ".\n", text)
     text = re.sub(r"\b([A-Za-z]{4,})(\1)\b", r"\1", text or "", flags=re.I)
@@ -1162,6 +1165,14 @@ def clean_job(j):
     fix_closing(j)
     fix_place(j)
     fix_location(j)
+    if ";" in (j.get("location") or ""):                    # "Mopani West; Head Office; Mopani West": each place once
+        seen, segs = set(), []
+        for seg in j["location"].split(";"):
+            if seg.strip().lower() not in seen:
+                seen.add(seg.strip().lower()); segs.append(seg.strip())
+        if "; ".join(segs) != j["location"]:
+            j["about_role"] = (j.get("about_role") or "").replace(j["location"], "; ".join(segs))
+            j["location"] = "; ".join(segs)
     fix_ref_in_location(j)
     fix_readvert_in_location(j)
     fix_truncated_centres(j)
