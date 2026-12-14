@@ -1,43 +1,44 @@
 {
  "id": "PSV-2026-44-122",
- "hash": "a021d2e2a4594fb8",
+ "hash": "d6ebf0fb1088d2e5",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Land Reform and Rural Development is hiring a Secretary in Quality Assurance and Administration. The post is based in Pretoria, Gauteng, and is a permanent position.",
-  "read_first": "Applicants must have a Grade 12 Certificate. Computer literacy with Microsoft Word, Microsoft Excel, PowerPoint, etc., is required. Good telephone etiquette and sound organisational ability are needed. Good people skills and the ability to communicate well with people at different levels and from different backgrounds (both written and verbal) are required. Ability to act with tact and discretion is needed.",
+  "read_first": "Applicants must have a Grade 12 Certificate. They must also have computer literacy with Microsoft Word, Microsoft Excel, PowerPoint, etc. They must be able to communicate well with people at different levels and from different backgrounds, both written and verbal.",
   "duties": [
-   "Provide secretariat and receptionist support to the Director",
-   "Receive and refer telephone calls to the correct role players",
-   "Record appointments and events in the diary",
-   "Type documents for the senior manager and other staff",
-   "Operate office equipment like computers and photocopiers",
-   "Provide clerical support to the Senior Manager",
-   "Liaise with travel agencies to make travel arrangements",
-   "Check arrangements when relevant documents are received",
-   "Arrange meetings and events for the senior manager and staff",
-   "Identify venues, invite role players, organise refreshments and set up schedules for meetings and events"
+   "Provide secretariat and receptionist support to the Director.",
+   "Receive and refer telephone calls.",
+   "Record appointments and events.",
+   "Type documents for the senior manager and staff.",
+   "Operate office equipment.",
+   "Provide clerical support to the Senior Manager.",
+   "Liaise with travel agencies.",
+   "Check arrangements when documents are received.",
+   "Arrange meetings and events.",
+   "Identify venues, invite people, organise refreshments and set up schedules."
   ],
   "requirements": [
-   "A Grade 12 Certificate",
-   "Computer literacy (Microsoft Word, Microsoft Excel, PowerPoint, etc.)",
-   "Good telephone etiquette",
-   "Sound organisational ability",
-   "Good people skills",
-   "Ability to communicate well with people at different levels and from different backgrounds (both written and verbal)",
-   "Ability to act with tact and discretion"
+   "Minimum requirements: A Grade 12 Certificate.",
+   "Job related knowledge: Computer literacy (Microsoft Word, Microsoft Excel, PowerPoint, etc.).",
+   "Job related skills: Good telephone etiquette.",
+   "Sound organisational ability.",
+   "Good people skills, computer literacy.",
+   "Ability to communicate well with people at different levels and from different backgrounds (both written and verbal)."
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

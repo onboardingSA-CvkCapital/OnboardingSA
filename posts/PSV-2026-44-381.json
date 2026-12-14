@@ -1,25 +1,22 @@
 {
  "id": "PSV-2026-44-381",
- "hash": "d5eb714002601cef",
+ "hash": "3a7f5994e012bf3c",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Nyukela Pre-Entry SMS Certificate is required."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Community Safety, Roads and Transport (Free State) is hiring a Director: Civilian Oversight in Bloemfontein. The role involves providing strategic leadership and oversight of police operations.",
-  "read_first": "Applicants must have a NQF 7 Bachelor’s degree in Social Sciences, Law, Public Administration, Developmental Studies or Criminology. They must have at least 5 years of middle/senior management experience. A Nyukela Pre-Entry SMS Certificate is required. A valid driver’s license is also needed.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Community Safety, Roads and Transport (Free State) is looking for a Director: Civilian Oversight. The post is based in Bloemfontein and involves providing strategic leadership on police oversight and monitoring.",
+  "read_first": "Applicants must have a NQF 7 Bachelor’s degree in Social Sciences, Law, Public Administration, Developmental Studies or Criminology. They must have at least 5 years of middle or senior management experience. A valid driver’s license is required. The Nyukela Pre-Entry SMS Certificate is compulsory.",
   "duties": [
    "Provide strategic leadership and advice on police oversight.",
-   "Monitor police performance and compliance with regulations.",
+   "Monitor police performance and compliance with policies.",
    "Develop strategies for evaluating police programmes.",
-   "Manage the evaluation of police effectiveness.",
-   "Review complaints and recommend corrective measures.",
+   "Manage police effectiveness and efficiency.",
+   "Review complaints and recommend corrective actions.",
    "Produce objective oversight reports.",
    "Lead policing research and quality assessments.",
    "Coordinate with communities and oversight bodies.",
@@ -46,5 +43,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

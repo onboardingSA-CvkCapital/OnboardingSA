@@ -1,30 +1,48 @@
 {
  "id": "PSV-2026-44-383",
- "hash": "da5792ed76a0eb97",
+ "hash": "f169624734e18555",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
+ "written": "2026-12-14",
+ "tries": 2,
  "failed": false,
+ "verified": true,
+ "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Community Safety, Roads and Transport (Free State) is hiring Provincial Inspector posts in the Free State. These are permanent roles focused on enforcing road traffic and public transport laws.",
-  "read_first": "You must have a Matric Certificate and a Traffic Officer's Diploma. You need 1 year of experience as a registered Traffic Officer. You must have a valid driving licence (code B/C/C/EB/EC/EC1).",
+  "intro": "The Department of Community Safety, Roads and Transport (Free State) is hiring Provincial Inspectors. These are permanent posts in Motheo District, Botshabelo, Ladybrand, Dewetsdorp and other places. The job involves enforcing road traffic and public transport laws.",
+  "read_first": "You must have a Matric Certificate and a Traffic Officer's Diploma. You must have 1 year of experience in traffic law enforcement. You must be registered as a Traffic Officer. You must have a valid driving licence (code B/C/C/EB/EC/EC1). You must not have a criminal record.",
   "duties": [
-   "Enforce road traffic and public transport laws. Implement traffic law enforcement activities. Control traffic flow at congested areas. Safeguard accident scenes. Identify hazardous locations. Participate in traffic policing projects. Carry out duties of a Peace Officer. Issue notices and execute arrests. Attend court proceedings. Escort abnormal vehicles. Provide traffic control and crime prevention. Scan and validate vehicles. Advise non-paying drivers. Confiscate unauthorised tags. Issue toll infringement notices. Check roadworthy vehicles. Verify exemption status for toll-free vehicles."
+   "Enforce road traffic and public transport laws",
+   "Implement traffic law enforcement activities",
+   "Ensure traffic flows smoothly at busy areas",
+   "Coordinate activities at accident scenes",
+   "Identify dangerous locations and advise management",
+   "Participate in traffic policing and speed testing",
+   "Act as a Peace Officer",
+   "Issue notices and make arrests",
+   "Attend court and give evidence",
+   "Escort large vehicles and manage overload control"
   ],
   "requirements": [
-   "Matric Certificate. Traffic Officer's Diploma. 1 year of practical experience in traffic law enforcement. Registered as a Traffic Officer. Valid driving licence (code B/C/C/EB/EC/EC1). No criminal record. Good customer relationship management abilities. Knowledge of road traffic and public transport policies. Completion of law enforcement documents. Knowledge of vehicle inspections and impoundment. Knowledge of Firearms and ammunition Act 60/100. Knowledge of departmental guidelines on overload control and escort duties (Transport Handbook). Ability to work under pressure. Good observation skills. Good driving and negotiation skills. Sound interpersonal and conflict resolution skills. Good written and verbal communication skills in at least two provincial official languages."
+   "Matric Certificate",
+   "Traffic Officer's Diploma",
+   "1 year practical experience in traffic law enforcement",
+   "Registered as a Traffic Officer",
+   "Valid driving licence (code B/C/C/EB/EC/EC1)",
+   "No criminal record",
+   "Good customer relationship management abilities",
+   "Knowledge of road traffic and public transport policies and regulations",
+   "Completion of law enforcement documents",
+   "Knowledge of vehicle inspections and vehicle impoundment",
+   "Knowledge of Firearms and ammunition Act 60/100",
+   "Knowledge of departmental guidelines on overload control and escort duties (Transport Handbook)"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Community Safety, Roads and Transport (Free State) is hiring 20 Provincial Inspector posts. This is a permanent post.",
-  "mistakes": [
-   "Not quoting the correct reference number. Check the reference numbers listed in the advert.",
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
-  ]
+  "about_employer": ""
  },
- "verified": true
+ "draft": null,
+ "rules": 4
 }

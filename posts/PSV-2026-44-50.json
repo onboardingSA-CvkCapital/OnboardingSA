@@ -1,35 +1,39 @@
 {
  "id": "PSV-2026-44-50",
- "hash": "b5a8bc8de7e9963a",
+ "hash": "26200143c229d70f",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
- "failed": false,
- "verified": true,
- "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Employment and Labour is hiring a Director: Financial Reporting in Pretoria. The role involves managing financial reporting and compliance within the Compensation Fund.",
-  "read_first": "Applicants must have an undergraduate qualification (NQF level 7) in Accounting/Finance/Business Management or (Administration). They must have 5 years’ functional experience at middle/senior managerial level in financial management environment.",
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: timed out"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Employment and Labour is hiring a Director: Financial Reporting. The post is based in Pretoria, Gauteng. The role involves managing financial reporting and compliance.",
+  "read_first": "Applicants must have an undergraduate qualification (NQF level 7) in Accounting/Finance/Business Management or (Administration). They must have 5 years’ experience in a financial management environment. They must be registered with the South African Institute of Chartered Accountants or the Institute of Certified Public Accountants.",
   "duties": [
-   "Manage the implementation and compliance of legislative prescripts, policies and procedures within Financial Reporting Directorate.",
-   "Manage the operations of the financial system and its sub modules to ensure complete and accurate financial reporting.",
-   "Manage a process of compliance with statutory requirements, audit and the policies and procedures management processes.",
-   "Management of the resources in the Directorate."
+   "Manage the implementation of legislative prescripts, policies and procedures within Financial Reporting Directorate.",
+   "Manage the operations of the financial system and its sub modules.",
+   "Ensure complete and accurate financial reporting.",
+   "Manage compliance with statutory requirements, audit and policies.",
+   "Manage resources in the Directorate."
   ],
   "requirements": [
    "Undergraduate qualification (NQF level 7) in Accounting/Finance/Business Management or (Administration). 5 years’ functional experience at middle/senior managerial level in financial management environment.",
-   "Knowledge of Compensation Fund policies, procedures and processes, technical knowledge, relevant stakeholders.",
-   "Financial management models processes and techniques.",
-   "Data and records management.",
-   "Customer Service (Batho Pele Principles).",
-   "Fund Governance and Risk Management.",
-   "Budgeting and Financial Management, COIDA.",
-   "Public Service Regulation.",
-   "Public Service Act.",
-   "Legislative, requirements: National Treasury Regulations.",
-   "Public Finance Management Act (PFMA).",
-   "White paper on transformation of public services."
+   "Knowledge of Compensation Fund policies, procedures and processes.",
+   "Knowledge of technical knowledge, relevant stakeholders.",
+   "Knowledge of financial management models processes and techniques.",
+   "Knowledge of data and records management.",
+   "Knowledge of customer service (Batho Pele Principles).",
+   "Knowledge of fund governance and risk management.",
+   "Knowledge of budgeting and financial management, COIDA.",
+   "Knowledge of public service regulation.",
+   "Knowledge of public service act.",
+   "Knowledge of legislative requirements: National Treasury Regulations.",
+   "Knowledge of public finance management act (PFMA)."
   ],
   "documents": [
    "Z83 form",
@@ -37,6 +41,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

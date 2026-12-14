@@ -2,29 +2,48 @@
  "id": "KZNH-MOSV09-2026-786c0",
  "hash": "aef3a943606e4d89",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Operational Manager Gr1 specialty - (ICDM Department). The post is based at Mosvold Hospital in KwaZulu-Natal and is permanent.",
-  "read_first": "Applicants must have a National Diploma or Degree in General Nursing. They must also have a Matric Certificate. They must be registered with SANC and provide proof of current registration. They must have at least 9 years of nursing experience after registration. At least 5 of those years must be in the specific specialty after obtaining a 1year Post Basic qualification. A valid driver’s license is required.",
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Operational Manager Gr1 specialty for the ICDM Department. The post is based in Mosvold Hospital and involves managing operational aspects of healthcare services.",
+  "read_first": "Applicants must have a National Diploma or Degree in General Nursing. They must also have a valid driver’s license. Proof of current registration with SANC is required. Minimum 9 years of experience in nursing after registration is needed, with at least 5 years in the specific specialty after obtaining a 1year Post Basic qualification.",
   "duties": [
-   "Participate on sub-district assessments of National Core Standards and Ideal Clinics"
+   "Supervise Hast programme.",
+   "Implement, monitor and evaluate national strategic plan on HIV, STI’s and TB.",
+   "Ensure implementation of PHC package and all applicable guidelines.",
+   "Monitor financial resources with emphasis on cost containment and keeping of all records within the financial policies.",
+   "Execute disciplinary code and grievance procedure at her/his level.",
+   "Conduct orientation and induction to all new staff members.",
+   "Implement and maintain clinical competencies to ensure scientific of nursing process, policies and standards are maintained.",
+   "Provide effective management and professional leadership at the clinic.",
+   "Maintain client satisfaction through quality services, innovation and professional nursing care by holding Batho Pele principles and standards set by the accreditation unit.",
+   "Ensure that all administrative functions required in the component are performed to the required standards including performance management development system (EPMDS)."
   ],
   "requirements": [
-   "Knowledge on HIV / AIDS plus TB programme"
+   "Matric Certificate.",
+   "National Diploma / Degree in General Nursing.",
+   "Proof of current registration with SANC (2027 receipt).",
+   "Diploma in Primary Health Care.",
+   "A minimum of 9 years appropriate/ recognizable experience in nursing after registration as professional nurse with SANC in General Nursing.",
+   "At least 5 year of the period must be appropriate recognizable experience in the specific specialty after obtaining the 1year Post Basic qualification in the relevant specialty.",
+   "Proof of previous and current work experience (Certificate/s of Service) endorsed and stamped by HR office must be attached.",
+   "A valid driver’s license.",
+   "Computer Literacy.",
+   "Diploma in Nursing Management will be an added advantage.",
+   "Knowledge of Nursing Care and procedures.",
+   "Knowledge of disciplinary process and grievance procedures."
   ],
   "documents": [
    "Z83 form",
-   "CV"
+   "detailed CV",
+   "Certificate/s of Service endorsed and stamped by HR office"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

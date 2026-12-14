@@ -4,29 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-13",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid drivers’ license is an added advantage.",
-  "not supported by the advert: Willingness to travel and work extended hours.",
-  "not supported by the advert: Required skills and competencies: Strategic capability and leadership",
-  "not supported by the advert: Service Delivery Innovation",
-  "not supported by the advert: Client Orientation and Customer Focus",
-  "not supported by the advert: People Management and Empowerment, financial reporting",
-  "not supported by the advert: Honesty and Integrity, change management",
-  "not supported by the advert: Programme and Project Management, decision-making, communication skill, knowledge management",
-  "not supported by the advert: Business continuity planning",
-  "not supported by the advert: Financial Risk Management, interpersonal skills",
-  "not supported by the advert: Problem Solving and Conflict Management",
-  "not supported by the advert: Performance monitoring systems, compliance management",
-  "not supported by the advert: Information security risk principles, presentation skills",
-  "not supported by the advert: Planning and organising skills",
-  "not supported by the advert: Strong analytical skills, facilitation skills, negotiation skills",
-  "not supported by the advert: Computer literacy skills"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Home Affairs is looking for a Deputy Director: Business Intelligence in Tshwane. The role involves managing business intelligence operations and supporting strategic decision-making.",
   "read_first": "Applicants must have an undergraduate qualification in Business Management, Public Management, BSc Information Science or Social Sciences at NQF level 6. They must have 3 years’ experience in an Assistant Director level role in a BI environment.",
   "duties": [
@@ -61,5 +43,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

@@ -1,42 +1,40 @@
 {
  "id": "PSV-2026-44-425",
- "hash": "102dcf723ce7747c",
+ "hash": "29acb47837beb958",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Knowledge of Public Service Act.",
-  "not supported by the advert: Knowledge of Public Service Regulations.",
-  "not supported by the advert: Knowledge of Labour Relations Act.",
-  "not supported by the advert: Knowledge of Public Finance Management Act."
+  "not supported by the advert: Valid driver’s licence (with exception of people with disabilities)."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Land Use Planner in Mopani District. The job involves planning and managing agricultural land use in line with relevant laws.",
-  "read_first": "Applicants must have a Grade 12 and a NQF Level 6 qualification in Land Use Planning or related field. They must have at least 3-5 years of experience in land use management. A valid driver’s licence is required, except for people with disabilities.",
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Land Use Planner in Mopani District. The role involves planning and managing agricultural land use in line with relevant laws.",
+  "read_first": "Applicants must have a Grade 12 and a NQF Level 6 qualification in Land Use Planning, Agricultural Management, Urban and Regional Planning, Environmental Management or equivalent. They need at least 3-5 years of experience in a supervisory role. A valid driver’s licence is required unless the applicant has a disability.",
   "duties": [
    "Assess agricultural land suitability and capability.",
    "Conduct spatial planning analysis.",
-   "Manage agricultural land use and compliance.",
+   "Manage and plan agricultural land use.",
+   "Ensure compliance with relevant laws.",
    "Set project goals.",
    "Engage with stakeholders."
   ],
   "requirements": [
    "Grade 12.",
-   "NQF Level 6 qualification in Land Use Planning, Agricultural Management, Urban and Regional Planning, Environmental Management or equivalent.",
-   "At least 3-5 years relevant experience.",
-   "Valid driver’s licence.",
-   "Knowledge of Conservation of Agricultural Resources Act (CARA).",
-   "Knowledge of National Environmental Management Act (NEMA).",
-   "Knowledge of Spatial Planning and Land Use Management Act (SPLUMA).",
-   "Knowledge of Preservation and Development of Agricultural land Act (PDALA).",
-   "Knowledge of Public Service Act.",
-   "Knowledge of Public Service Regulations.",
-   "Knowledge of Labour Relations Act.",
-   "Knowledge of Public Finance Management Act."
+   "NQF Level 6 qualification in Land Use Planning, Agricultural Management (Soil Science, Pasture Science), Urban and Regional Planning, Environmental Management or equivalent.",
+   "At least 3-5 years relevant experience in Land Care and Land Use environment at a supervisory level.",
+   "Valid driver’s licence (with exception of people with disabilities).",
+   "Sound knowledge of relevant prescripts and understanding of the legislative framework governing the Public Service.",
+   "Experience of, and insight into legislation which impacts on Land Care and Land Use Management (Resources Act (CARA), Spatial Planning and Land Use Management Act (SPLUMA), National Environmental Management Act (NEMA)).",
+   "Disaster Management Act.",
+   "People Management.",
+   "Financial Management.",
+   "Problem Solving.",
+   "Planning & organizing.",
+   "Time Management."
   ],
   "documents": [
    "Z83 form",
@@ -44,5 +42,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

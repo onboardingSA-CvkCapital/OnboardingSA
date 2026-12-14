@@ -1,16 +1,48 @@
 {
  "id": "KZNH-PHC01-2026-b4ad7",
- "hash": "d4caaf37a4ce5e42",
+ "hash": "fd7a6d36e9734dc0",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
+ "written": "2026-12-14",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Assistant Manager Nursing (PHC) at Benedictine Hospital. The role involves managing nursing and health care services in a primary health care setting.",
+  "read_first": "Applicants must have a Grade 12 or Senior Certificate. They must have a Degree or Diploma in General Nursing and Midwifery plus 1 year post basic qualification in Primary Health Care. They must be registered with South Africa Nursing Council as a Professional Nurse and Midwife. They must have a minimum of 09 years appropriate experience after registration, with 5 years in Primary Health Care and 3 years at management level. They must also have a Diploma or Degree in Health Service Management.",
+  "duties": [
+   "Manage nursing and health care services in PHC.",
+   "Manage infection prevention and control.",
+   "Manage on-call nursing and night duty services.",
+   "Develop and implement clinical policies.",
+   "Develop and implement improvement plans.",
+   "Maintain client satisfaction through quality service.",
+   "Ensure staff development and performance.",
+   "Use resources effectively in the department.",
+   "Monitor and evaluate all programs.",
+   "Ensure PHC facilities meet ICRM and OHSC standards."
+  ],
+  "requirements": [
+   "Grade 12 or Senior Certificate.",
+   "Degree / Diploma in General Nursing and Midwifery plus 1 year post basic qualification in Primary Health Care.",
+   "Registration with South Africa Nursing Council as a Professional Nurse and midwife.",
+   "Current registration as a Professional Nurse with SANC.",
+   "Minimum of 09 years appropriate experience after registration as a Professional Nurse and Midwife, with the SANC.",
+   "Six (5) years of the period referred to above must be appropriate experience after obtaining a 1 year post basic qualification in Primary Health Care.",
+   "Atleast three (3) years of the period referred to above must be appropriate experience at management level.",
+   "Diploma/Degree in Health Service Management.",
+   "Valid code 8 or 10 drivers’ licence.",
+   "In depth knowledge of nursing legislation and related legal and ethical practices.",
+   "In depth knowledge of Primary Health care protocols and guidelines.",
+   "Basic understanding and knowledge of HR and financial policies."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": ""
+ },
  "draft": null,
- "rules": 3
+ "rules": 4
 }

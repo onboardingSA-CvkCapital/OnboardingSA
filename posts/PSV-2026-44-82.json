@@ -1,52 +1,50 @@
 {
  "id": "PSV-2026-44-82",
- "hash": "03454897ce867fbf",
+ "hash": "1ea654f78eb626f9",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Government Technical Advisory Centre is hiring Analyst - Capital Projects Appraisal posts in Pretoria. These are permanent roles focused on appraising large infrastructure projects and providing expert advice.",
-  "read_first": "Applicants must have a postgraduate degree in Economics, Finance or Engineering. They must have 4-6 years’ experience in investment analysis or economic research.",
+ "problems": [
+  "\"Registration with the South African Institute of Economic Analysts is compulsory\": the advert does not ask for this registration"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Government Technical Advisory Centre is hiring two Analyst - Capital Projects Appraisal posts in Pretoria. These are permanent roles focused on appraising large infrastructure projects and providing expert advice.",
+  "read_first": "Applicants must have a postgraduate degree (NQF Level 8) in Economics, Finance or Engineering. They must have 4-6 years’ experience in investment analysis and/or economic research. Registration with the South African Institute of Economic Analysts is compulsory.",
   "duties": [
-   "Appraise the feasibility of large infrastructure projects.",
-   "Advise on value for money and efficiency.",
-   "Generate reports on project impacts.",
-   "Develop models to assess economic and environmental effects.",
-   "Advise on project funding and implementation.",
-   "Propose efficient ways to deliver infrastructure.",
-   "Conduct research on infrastructure trends and technologies.",
-   "Develop appraisal tools and methods.",
-   "Participate in capacity building.",
-   "Input into policy discussions."
+   "Appraise the feasibility, viability and sustainability of large infrastructure projects.",
+   "Build public sector capability through research and development of best practice.",
+   "Generate appraisal reports analysing the impacts of specific infrastructure projects.",
+   "Develop quantitative models to assess the expected impacts of infrastructure projects.",
+   "Advise on project configuration, costing, funding and financing.",
+   "Propose alternative ways of delivering infrastructure.",
+   "Conduct research on sectors developments and technologies affecting infrastructure.",
+   "Develop appraisal tools and methodologies.",
+   "Participate in capacity building initiatives.",
+   "Input into policy discussions and future policy developments."
   ],
   "requirements": [
    "A postgraduate degree (NQF Level 8) in Economics, Finance or Engineering.",
    "Master’s degree will be an added advantage. 4-6 years’ experience in investment analysis and/or economic research.",
    "Sound understanding of appraisal techniques.",
    "Sound understanding of key infrastructure sectors.",
-   "Research, analysis and report writing skills.",
+   "Research, analysis and report writing skills, with the ability to interpret economic policy and its possible outcomes.",
    "Intermediate understanding of financial modelling techniques.",
    "Understanding of the Public Sector and knowledge of appropriate legislations and regulations.",
-   "Problem Solving Analysis.",
-   "Results Orientation.",
-   "Team Participation.",
-   "Effective Communication.",
-   "Concern for Quality and Order."
+   "Problem Solving Analysis: The ability to understand a situation, issues, problems, etc, by breaking it into smaller pieces or tracing the implications of a situation in a step-by-step way.",
+   "Create timely and well-developed solutions by examining alternatives, risk and consequences.",
+   "Results Orientation: Concern for holding self and others accountable for achieving results or for surpassing a standard of excellence.",
+   "Team Participation: The ability to work co-operatively with others.",
+   "Effective Communication: Ability to transmit and receive information clearly and communicate effectively to others."
   ],
   "documents": [
    "CV",
    "Z83 form"
   ],
-  "about_employer": "The Government Technical Advisory Centre is based in Pretoria and offers permanent positions paying R932,292 a year.",
-  "mistakes": [
-   "Not including the reference number G19/2026. Include it in your application.",
-   "Not using the new Z83 form. Use the new form as specified.",
-   "Not attaching a detailed CV. Provide a comprehensive CV with your application."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 4
 }

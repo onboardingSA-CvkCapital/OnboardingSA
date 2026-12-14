@@ -1,35 +1,38 @@
 {
  "id": "PSV-2026-44-15",
- "hash": "bbb3c69120b5afab",
+ "hash": "c60fff63d63dad61",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Civilian Secretariat for Police Service is hiring two Accounting Clerk posts in Pretoria. The job involves handling financial transactions, processing invoices, and supporting salary administration.",
-  "read_first": "Applicants must have a Grade 12 certificate or equivalent. No specific years of experience are mentioned.",
+ "problems": [
+  "not supported by the advert: Preference will be given to youth and persons with disability in accordance with our employment equity plan and males and females Coloureds, Indians and Whites."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Civilian Secretariat for Police Service is hiring two Accounting Clerk posts in Pretoria. The job involves handling financial transactions and supporting salary administration.",
+  "read_first": "Applicants must have a Grade 12 certificate or equivalent. No specific years of experience are mentioned. No compulsory registration is required. No licence is needed. No mention of where you must live. No age requirement is stated.",
   "duties": [
    "Record financial transactions.",
    "Check invoices for correctness.",
    "Process invoices and payments.",
    "Support salary administration.",
+   "Handle salary advices and deductions.",
    "File documents.",
    "Maintain bookkeeping records.",
    "Clear suspense accounts.",
    "Process electronic banking transactions.",
-   "Ensure internal control.",
-   "Improve payment control environment."
+   "Compile financial journals."
   ],
   "requirements": [
    "Grade 12 certificate or equivalent.",
    "Basic knowledge of financial functions.",
    "Ability to capture data and collate financial stats.",
-   "Basic knowledge of public financial legislations.",
-   "Knowledge of basic financial operating systems like PERSAL, BAS, LOGIS.",
-   "Knowledge of working procedures in the public service.",
+   "Basic knowledge of public financial legislations, procedures and treasury regulations.",
+   "Knowledge of basic financial operating system (PERSAL, BAS, LOGIS etc.).",
+   "Knowledge of working procedure in terms of the working environment and understanding of legislative framework governing the Public Service.",
    "Computer literacy.",
    "Planning and organizing skills.",
    "Interpersonal skills.",
@@ -41,11 +44,7 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Civilian Secretariat for Police Service is based in Pretoria and offers permanent employment.",
-  "mistakes": [
-   "Including preference for youth and persons with disability in the application. Do not mention this in your application. Sending a CV without the reference number. Add CSP/24/2026 to your CV."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

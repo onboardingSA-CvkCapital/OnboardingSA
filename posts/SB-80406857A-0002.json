@@ -2,48 +2,44 @@
  "id": "SB-80406857A-0002",
  "hash": "ee6ddb2fecc10676",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Completed Matric",
-  "not supported by the advert: NQF 5 (Long term insurance)",
-  "not supported by the advert: 1-2 years experience in funeral or life cover insurance"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Standard Bank is hiring an Insurance Sales Consultant in Roodepoort, Gauteng. The role involves selling funeral and life insurance products and ensuring quality service to customers.",
   "read_first": "Applicants must have a Matric and NQF 5 qualification in Long term insurance. They must have 1-2 years experience in funeral or life cover insurance.",
   "duties": [
-   "Sell funeral insurance products",
-   "Sell life insurance products",
-   "Provide quality service to customers",
-   "Develop customer relationships",
-   "Maintain a professional corporate image",
-   "Ensure customer loyalty",
-   "Manage customer interactions",
-   "Support sales targets",
-   "Handle customer complaints",
-   "Follow company procedures"
+   "Sell funeral insurance products.",
+   "Sell life insurance products.",
+   "Ensure quality service to customers.",
+   "Develop customer relationships.",
+   "Maintain a professional corporate image.",
+   "Provide customer support.",
+   "Handle customer complaints.",
+   "Track sales performance.",
+   "Meet sales targets.",
+   "Follow company procedures."
   ],
   "requirements": [
-   "Completed Matric",
-   "NQF 5 (Long term insurance)",
-   "1-2 years experience in funeral or life cover insurance",
-   "Business Administration Skills",
-   "Financial Acumen",
-   "Financial and Accounting Control",
-   "Financial Management",
-   "Written Communication",
-   "Application & Submission Verification",
-   "Checking Things",
-   "Developing Expertise",
-   "Documenting Facts"
+   "Completed Matric.",
+   "NQF 5 (Long term insurance) qualification. 1-2 years experience in funeral or life cover insurance.",
+   "Financial Acumen.",
+   "Financial Management.",
+   "Financial and Accounting Control.",
+   "Business Administration Skills.",
+   "Written Communication.",
+   "Application & Submission Verification.",
+   "Checking Things.",
+   "Developing Expertise.",
+   "Documenting Facts.",
+   "Embracing Change."
   ],
   "documents": [],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

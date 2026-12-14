@@ -1,29 +1,45 @@
 {
  "id": "PSV-2026-44-423",
- "hash": "72769a5892a36a71",
+ "hash": "0a351b3a09e94a10",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring Assistant Director: Extension and Advisory Services posts. These are permanent roles in various districts across Limpopo, focusing on coordinating agricultural services and supporting farmers.",
-  "read_first": "Applicants must have a Grade 12 and an NQF Level 8 qualification in agriculture with Crop production/Animal production/Extension or equivalent tertiary qualification. They must also have a valid compulsory registration with SACNASP. At least 3-5 years’ experience in an agricultural environment, with 2 years at Agricultural Advisor level. A valid driver's license is required, except for people with disabilities.",
+ "problems": [
+  "not supported by the advert: Knowledge of legislative framework, Acts and regulations governing the Public Service.",
+  "not supported by the advert: Knowledge of agricultural extension and advisory regulations, policies and plans.",
+  "not supported by the advert: Experience in agricultural environment.",
+  "not supported by the advert: Knowledge of Project Management.",
+  "not supported by the advert: Knowledge of Financial management, supply chain and asset management policies and prescripts.",
+  "not supported by the advert: Leadership & Management skills.",
+  "not supported by the advert: Interpersonal relations and communications skills."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development in Limpopo is hiring Assistant Directors for Extension and Advisory Services. These are permanent posts based in various districts across Limpopo.",
+  "read_first": "Applicants must have a Grade 12 and an NQF Level 8 qualification in agriculture or equivalent. They must also have at least 3-5 years’ experience in an agricultural environment, with 2 years at Agricultural Advisor level. A valid compulsory registration with SACNASP is required. A valid driver's license is needed, except for people with disabilities.",
   "duties": [
    "Coordinate crop and animal production services.",
-   "Coordinate extension services and linkages with stakeholders.",
-   "Coordinate farmer capacity development services.",
-   "Supervise subordinates.",
-   "Use resources according to directives and legislation."
+   "Coordinate extension services and link with stakeholders.",
+   "Coordinate farmer training.",
+   "Supervise staff and use resources properly.",
+   "Follow relevant laws and guidelines."
   ],
   "requirements": [
    "Grade 12.",
-   "NQF Level 8 qualification in agriculture with Crop production/Animal production/Extension or equivalent tertiary qualification as recognized by SAQA.",
+   "NQF Level 8 qualification in agriculture with Crop production/Animal production/Extension or equivalent tertiary qualification recognized by SAQA.",
    "Valid compulsory registration with SACNASP.",
-   "At least 3-5 years’ experience in agricultural environment. 2 years’ experience at Agricultural Advisor level.",
-   "Valid driver's license (with the exception of people with disabilities)."
+   "At least 3-5 years’ experience in agricultural environment. 2 years at Agricultural Advisor level.",
+   "Valid driver's license (with the exception of people with disabilities).",
+   "Knowledge of legislative framework, Acts and regulations governing the Public Service.",
+   "Knowledge of agricultural extension and advisory regulations, policies and plans.",
+   "Experience in agricultural environment.",
+   "Knowledge of Project Management.",
+   "Knowledge of Financial management, supply chain and asset management policies and prescripts.",
+   "Leadership & Management skills.",
+   "Interpersonal relations and communications skills."
   ],
   "documents": [
    "Z83 form",
@@ -31,6 +47,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

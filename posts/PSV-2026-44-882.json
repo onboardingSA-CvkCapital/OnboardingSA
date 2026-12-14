@@ -1,44 +1,45 @@
 {
  "id": "PSV-2026-44-882",
- "hash": "be93966935d0920a",
+ "hash": "e67e094243e680a9",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Driver's license Code EC is required."
+  "not supported by the advert: Valid driver's license Code EC and PDP",
+  "not supported by the advert: Public driver's permit"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a General Foreman in ElukwatinI EC. The job involves managing tasks related to environmental empowerment services.",
-  "read_first": "Applicants must have Grade 12 or equivalent. They need at least 3 years' experience in ground or nursery management. A valid driver's license Code EC is required. A PDP valid public driver's permit is an added advantage.",
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a General Foreman in ElukwatinI EC. The role involves managing tasks related to environmental empowerment services.",
+  "read_first": "Applicants must have Grade 12 or equivalent. They need at least 3 years' experience in ground or nursery management. A valid driver's license is required. Foreign qualifications must be evaluated by SAQA.",
   "duties": [
-   "Help with administrative tasks and manage stock.",
-   "Keep the centre and infrastructure clean.",
-   "Supervise general assistants and manage subordinates.",
-   "Encourage team spirit.",
-   "Provide training to subordinates.",
-   "Improve own and colleagues' knowledge.",
-   "Follow good ethical standards.",
-   "Plan and organise work schedules.",
-   "Work overtime when needed.",
-   "Manage the nursery and gardens."
+   "Manage basic stock control",
+   "Ensure the centre and infrastructure are neat",
+   "Manage and motivate general assistants and subordinates",
+   "Promote a positive team spirit",
+   "Provide training to subordinates on policy and technical aspects",
+   "Develop own and colleagues' intellectual capacity",
+   "Practice good public and internal ethical standards",
+   "Plan, organise and execute work schedules",
+   "Maintain nursery and gardens at the centre",
+   "Coordinate with communities"
   ],
   "requirements": [
-   "Grade 12 or equivalent qualification.",
-   "At least 3 years' appropriate experience in ground/and or nursery management.",
-   "Driver's license Code EC.",
-   "PDP valid public driver's permit will be an added advantage.",
-   "Knowledge and understanding of environmental work field and techniques.",
-   "Knowledge of related work fields and non-line functional matter as well as manual labour skills.",
-   "Good written communication skills.",
-   "Ability to communicate at all levels.",
-   "Problem solving skills.",
-   "Decision making skills.",
-   "Ability to work under pressure.",
-   "Knowledge on basic general construction."
+   "Grade 12 or equivalent qualification",
+   "At least 3 years' appropriate experience in ground/and or nursery management",
+   "Valid driver's license Code EC and PDP",
+   "Public driver's permit",
+   "Knowledge and understanding of environmental work field and techniques",
+   "Knowledge of related work fields and non-line functional matter as well as manual labour skills",
+   "Good written communication skills",
+   "Ability to communicate at all levels",
+   "Problem solving skills",
+   "Decision making skills",
+   "Ability to work under pressure",
+   "Knowledge on basic general construction"
   ],
   "documents": [
    "recent comprehensive CV",
@@ -51,5 +52,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

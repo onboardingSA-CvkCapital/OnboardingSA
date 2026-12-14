@@ -1,16 +1,19 @@
 {
  "id": "PSV-2026-44-719",
- "hash": "2a6641f49f763a10",
+ "hash": "6765bc8865b8592c",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring Civil/ Structural Engineer [grade A-C] posts. The job is based in Polokwane and involves designing and managing civil engineering projects.",
-  "read_first": "Applicants must have a qualification at NQF level 07 in Civil Engineering. They must have 03 years’ experience. A valid driver’s license is required unless the applicant has a disability.",
+ "problems": [
+  "not supported by the advert: Valid driver’s license, with the exception of applicants with disabilities."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring for two Civil/Structural Engineer (Grade A-C) posts. These are permanent roles based in Polokwane. The job involves planning, designing and managing civil engineering projects.",
+  "read_first": "Applicants must have a Grade 12/Matric certificate and a qualification at NQF level 07 in Civil Engineering. They must have 03 years’ experience. They must be registered with ECSA as a Professional Engineer. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
    "Design systems to solve civil engineering challenges.",
    "Plan, design, operate and maintain projects.",
@@ -20,15 +23,15 @@
    "Approve civil engineering works.",
    "Train technicians and engineers.",
    "Supervise civil engineering work.",
-   "Manage resources and budgets.",
-   "Monitor expenditure."
+   "Administer performance management.",
+   "Manage resources and prepare budgets."
   ],
   "requirements": [
    "Grade 12/Matric certificate.",
    "Qualification at NQF level 07 in Civil Engineering as recognised by SAQA. 03 years’ experience in Civil Engineering.",
-   "Valid registration with ECSA as Professional Engineer.",
-   "Valid driver’s license, with the exception of applicants with disabilities.",
-   "Programme and project management.",
+   "Compulsory registration with ECSA as Professional Engineer.",
+   "Valid driver’s license.",
+   "Technical competencies include programme and project management.",
    "Engineering design and analysis knowledge.",
    "Research and development.",
    "Computer-aided engineering applications.",
@@ -41,11 +44,7 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for infrastructure delivery in health and education.",
-  "mistakes": [
-   "Not using the Z83 form. Use the Z83 form as specified. Not attaching a detailed CV. Attach a detailed CV as requested."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

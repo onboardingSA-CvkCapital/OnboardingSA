@@ -2,29 +2,26 @@
  "id": "PSV-2026-44-343",
  "hash": "d6be60c29473cf7f",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: You must apply via the e-Recruitment System."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Internal Auditor in Glen Internal Audit. The role involves auditing processes and ensuring funds are managed properly.",
-  "read_first": "Applicants must have a NQF7 qualification in auditing. No experience is required. You must apply via the e-Recruitment System.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Internal Auditor in Glen Internal Audit. The job is a permanent position with a salary of R338,106 a year.",
+  "read_first": "Applicants must apply via the e-Recruitment System. They must use the new Z83 form and attach a detailed CV.",
   "duties": [
    "Conduct audit assignments.",
    "Undertake auditing according to the audit methodology and IIA standards.",
    "Collect, analyse, interpret and document information.",
-   "Determine whether funds are collected and spent correctly.",
+   "Determine whether funds are correctly accounted for.",
+   "Check if state money and goods are used efficiently.",
+   "Identify irregularities, deviations and shortcomings.",
    "Examine supporting vouchers and legal directives.",
-   "Compare book entries, accounts, statements, vouchers and other records.",
+   "Compare book entries with records.",
    "Visit offices to check physical stock against records.",
-   "Assist in preparing draft reports for management review.",
-   "Write audit queries, submissions and letters.",
-   "Evaluate internal control measures."
+   "Assist in preparing draft reports."
   ],
   "requirements": [
    "NQF7 qualification in auditing. No experience required."
@@ -35,5 +32,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

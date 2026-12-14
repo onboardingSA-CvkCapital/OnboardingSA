@@ -1,52 +1,51 @@
 {
  "id": "PSV-2026-44-867",
- "hash": "cb98f1b227f0067c",
+ "hash": "0f6a218eb90fe34c",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Certified copies of all qualifications, Senior Certificate, identity document and driver's license on or before the day of the interview",
-  "not supported by the advert: It is the applicant's responsibility to have foreign qualifications evaluated by the South African Qualifications Authority (SAQA)"
+  "\"registered with the South African Qualifications Authority (SAQA) if they have foreign qualifications\": the advert does not ask for this registration"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administration Officer: Asset and Facilities in Nkangala District. The role involves managing assets and facilities for the department.",
-  "read_first": "Applicants must have Grade 12 and a recognised National Diploma or Bachelor's Degree. They must have 1 to 3 years of experience in asset management or related fields. Foreign qualifications must be evaluated by SAQA.",
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administration Officer: Asset and Facilities in Nkangala District. The role involves managing assets and facilities for the department's offices and operations.",
+  "read_first": "Applicants must have a Grade 12 and a National Diploma or Bachelor's Degree at NQF Level 6. They must have 1 to 3 years of relevant experience. They must be registered with the South African Qualifications Authority (SAQA) if they have foreign qualifications.",
   "duties": [
-   "Record new assets into the register and apply labels or numbers",
-   "Check assets regularly and find missing items",
-   "Track where assets are moved and keep lists",
-   "Handle asset disposal and loss reports",
-   "Prepare reports on asset status and compliance",
-   "Manage building maintenance and repairs",
-   "Check service providers against agreements",
-   "Ensure office spaces are secure and safe",
-   "Support office moves and setup of equipment",
-   "Keep records of keys and access control"
+   "Capture new assets into the asset register.",
+   "Apply barcode labels or asset numbers.",
+   "Conduct asset verifications and investigate discrepancies.",
+   "Track asset movements and maintain inventory lists.",
+   "Coordinate asset disposals and audit documentation.",
+   "Compile asset status and compliance reports.",
+   "Coordinate building maintenance and repairs.",
+   "Monitor service providers against SLAs.",
+   "Support procurement and maintenance budgets.",
+   "Oversee office space and security checks."
   ],
   "requirements": [
-   "Grade 12",
-   "Recognised National Diploma or Bachelor's Degree NQF Level 6 in Accounting, Financial Management, Supply Chain Management, Public Administration, or Facilities/Property Management",
-   "1 to 3 years' experience in asset management, facilities/office administration, or supply chain/finance operations",
-   "Strong record-keeping skills",
-   "Proficiency in Excel/ERP or asset register",
-   "Ability to write reports",
-   "Skills in coordinating with vendors and stakeholders",
-   "Attention to detail"
+   "Grade 12.",
+   "National Diploma or Bachelor's Degree at NQF Level 6.",
+   "Accounting, Financial Management, Supply Chain Management, Public Administration, or Facilities/Property Management. 1 to 3 years of experience in asset management, facilities administration, or supply chain/finance operations.",
+   "Strong record-keeping.",
+   "Excel/ERP or asset register proficiency.",
+   "Report writing.",
+   "Vendor/stakeholder coordination.",
+   "Attention to detail."
   ],
   "documents": [
    "CV",
    "ID",
-   "Contactable references",
-   "Certified copies of all qualifications",
+   "contactable references",
+   "certified copies of all qualifications",
    "Senior Certificate",
-   "Identity document",
-   "Driver's license"
+   "identity document",
+   "driver's license"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

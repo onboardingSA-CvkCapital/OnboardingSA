@@ -1,38 +1,38 @@
 {
  "id": "PSV-2026-44-62",
- "hash": "da7a3173aec692ed",
+ "hash": "f111fef552c6ffc9",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Registration with COIDA is compulsory."
+  "\"Registration with SAQA is not required\": the advert does not ask for this registration"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Employment and Labour is hiring a Practitioner: Medical Payments in Pretoria. The job is based at the Compensation Fund and is a permanent position.",
-  "read_first": "Applicants must have an undergraduate qualification at NQF Level 6 in Accounting, Finance, Informatics, Business Management, or related fields. They must have at least 1 year of experience in financial services or claims processing. Registration with COIDA is compulsory.",
+  "intro": "The Department of Employment and Labour is hiring a Practitioner: Medical Payments in Pretoria. The role involves managing medical payments and financial activities.",
+  "read_first": "Applicants must have an undergraduate qualification at NQF Level 6 in relevant fields. They must have 1 year of experience in financial services or claims processing. Registration with SAQA is not required.",
   "duties": [
-   "Receive medical invoices in the workflow.",
-   "Review medical invoices and verify if they are correctly processed.",
-   "Conduct financial activities and authorise payments.",
-   "Manage resources."
+   "Receive medical invoices in the workflow",
+   "Review medical invoices and verify if correctly processed",
+   "Conduct financial activities and authorise payments",
+   "Manage resources"
   ],
   "requirements": [
-   "Undergraduate qualification (NQF Level 6) as recognised by SAQA in Accounting/Finance/Informatics/Business Management (or Administration)/Operations Management/Public Administration/Health related qualifications (Nursing, Occupational Therapy/Physiotherapy). 1-year functional experience in financial services /medical aid/claims processing environment.",
-   "Knowledge of Compensation Fund objectives and business functions.",
-   "Knowledge of Biology and medical anatomy.",
-   "Knowledge of Customer service (Batho Pele Principles), operations systems, risk awareness.",
-   "Knowledge of COIDA medical tariffs.",
-   "Knowledge of Basic Conditions of Employment Act (BCEA).",
-   "Legislative requirements include COIDA.",
-   "Legislative requirements include Public Service Act.",
-   "Legislative requirements include PFMA and National Treasury Regulations.",
-   "Skills in Clinical Excellence and advisory.",
-   "Skills in Information Analysis and Interpretation.",
-   "Skills in Financial Account Management."
+   "Undergraduate qualification (NQF Level 6) as recognised by SAQA in Accounting/Finance/Informatics/Business Management (or Administration)/Operations Management/Public Administration/Health related qualifications (Nursing, Occupational Therapy/Physiotherapy)",
+   "1-year functional experience in financial services /medical aid/claims processing environment",
+   "Knowledge of Compensation Fund objectives and business functions",
+   "Knowledge of Biology and medical anatomy",
+   "Knowledge of Customer service (Batho Pele Principles), operations systems, risk awareness",
+   "Knowledge of COIDA medical tariffs",
+   "Knowledge of Basic Conditions of Employment Act (BCEA)",
+   "Knowledge of Legislative requirements: COIDA",
+   "Knowledge of Public Service Act",
+   "Knowledge of PFMA and National Treasury Regulations",
+   "Skills in Clinical Excellence and advisory",
+   "Skills in Information Analysis and Interpretation"
   ],
   "documents": [
    "Z83 form",
@@ -40,5 +40,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

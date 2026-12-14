@@ -1,42 +1,42 @@
 {
  "id": "PSV-2026-44-490",
- "hash": "d603a8a0a31193d0",
+ "hash": "2883f1df3dccab59",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring an Assistant Director: Local Economic Development in Sekhukhune District. The role involves coordinating LED initiatives and strategies within the district.",
-  "read_first": "Applicants must have Matric plus an undergraduate qualification (NQF Level 6) in Economics/Developmental Studies/Town & Regional Planning or related. They must have at least 3 years of relevant supervisory experience and a valid driver’s license.",
+ "written": "2026-12-14",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring an Assistant Director: Local Economic Development in Sekhukhune District. The role involves coordinating LED initiatives and strategies at the municipal and provincial levels.",
+  "read_first": "Applicants must have Matric plus an undergraduate qualification (NQF Level 6) in Economics/Developmental Studies/Town & Regional Planning or related. Minimum 3 years relevant experience at supervisory level and a valid driver’s license.",
   "duties": [
-   "Coordinate the functionality of municipal and provincial LED Forum"
+   "Coordinate the functionality of municipal and provincial LED Forum.",
+   "Coordinate the implementation of LED initiatives and interventions in municipalities.",
+   "Coordinate the development and review of municipal LED strategies.",
+   "Facilitate work opportunities created through Community Work Programme within the District."
   ],
-  "Coordinate the implementation of LED initiatives and interventions in municipalities”, ": "Coordinate the development and review of municipal LED strategies”, ",
-  "Facilitate work opportunities created through Community Work Programme within the District”": "",
   "requirements": [
-   "Matric plus an undergraduate qualification (NQF Level 6) Economics/Developmental Studies/Town & Regional Planning or related as recognized by SAQA"
+   "Matric plus an undergraduate qualification (NQF Level 6) Economics/Developmental Studies/Town & Regional Planning or related as recognized by SAQA.",
+   "Minimum 3 years relevant experience at supervisory level.",
+   "Valid driver’s license.",
+   "Sound and in-depth knowledge of relevant prescripts.",
+   "Application of the legislative framework governing the public service e.g Public Service Act.",
+   "Labour Relation Act, National/LED framework, MSDP.",
+   "Municipal LED strategies.",
+   "Provincial Spatial Rationale, PFMA/MFMA, constitution.",
+   "White Paper on Local Govt.",
+   "National Development Plan & Limpopo Development Plan.",
+   "Negotiation skills.",
+   "Presentation skills."
   ],
-  "Minimum (3) years relevant experience at supervisory level”, ": "valid driver’s license”, ",
-  "Sound and in-depth knowledge of relevant prescripts”, ": "Application of the legislative framework governing the public service e.g Public Service Act”, ",
-  "Labour Relation Act, National/LED framework, MSDP”, ": "Municipal LED strategies”, ",
-  "Provincial Spatial Rationale, PFMA/MFMA, constitution”, ": "White Paper on Local Govt”, ",
-  "National Development Plan & Limpopo Development Plan”, ": "Negotiation skills”, ",
-  "Presentation skills”, ": "People management skills”, ",
-  "Time management”, ": "Communication, both formal, and informal”, ",
-  "Project mgt skill”, ": "Leadership skill”, ",
-  "Financial mgt skill”, ": "People management skill”, ",
-  "Analytic skills”, ": "Investment Analysis Research skills”",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

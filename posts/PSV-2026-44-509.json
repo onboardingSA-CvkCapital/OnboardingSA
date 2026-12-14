@@ -1,24 +1,35 @@
 {
  "id": "PSV-2026-44-509",
- "hash": "6315865b50e79fc7",
+ "hash": "784a31ed93870798",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 2,
+ "written": "2026-12-14",
+ "tries": 3,
  "failed": false,
  "verified": true,
  "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Property Inspector in Polokwane. The job involves inspecting rented residential buildings and handling rental disputes.",
-  "read_first": "Applicants must have Matric and an undergraduate qualification (NQF 6) in Built environment as recognized by SAQA. They must have at least 2 years relevant experience. A valid driver’s license is required, except for persons with disability.",
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Property Inspector in Polokwane. The job involves inspecting buildings and handling rental disputes.",
+  "read_first": "Applicants must have Matric and an undergraduate qualification in Built environment at NQF 6. They must have at least 2 years of relevant experience. A valid driver’s license is required, except for persons with disability.",
   "duties": [
-   "Inspect rented residential buildings. Investigate rental disputes between landlords and tenants. Evaluate property and comparable rentals."
+   "Inspect rented residential buildings.",
+   "Investigate rental disputes between landlords and tenants.",
+   "Evaluate properties for comparable rentals.",
+   "Check compliance with the Rental Housing Act and Regulations."
   ],
   "requirements": [
-   "Matric.",
-   "Undergraduate qualification (NQF 6) in Built environment as recognized by SAQA.",
+   "Matric plus an undergraduate qualification (NQF 6) in Built environment as recognized by SAQA.",
    "At least 2 years relevant experience.",
-   "Valid driver’s license (with exception of person with disability)."
+   "Valid driver’s license (with exception of person with disability).",
+   "Sound knowledge of relevant prescripts.",
+   "Understanding of the Public Service Act.",
+   "Knowledge of Labour Relations Act.",
+   "Knowledge of PFMA.",
+   "Negotiation skills.",
+   "Presentation skills.",
+   "People management skills.",
+   "Time management.",
+   "Communication skills (formal and informal)."
   ],
   "documents": [
    "Z83 form",
@@ -27,5 +38,5 @@
   "about_employer": ""
  },
  "draft": null,
- "rules": 3
+ "rules": 4
 }

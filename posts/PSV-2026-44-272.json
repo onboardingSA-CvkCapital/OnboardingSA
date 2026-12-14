@@ -1,42 +1,37 @@
 {
  "id": "PSV-2026-44-272",
- "hash": "db730e6dbd2310f7",
+ "hash": "ed390943dc4a755a",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A Senior/Grade 12 (Matric) at NQF level 4 is an added advantage.",
-  "not supported by the advert: A Grade C PSIRA Certificate is compulsory.",
-  "not supported by the advert: Preference will be given to candidates from the geographical area."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Water and Sanitation is hiring Security Officers in Tugela Vaal. The job involves ensuring safety and security in the building and premises.",
-  "read_first": "Applicants must have an NQF Level 3 Basic Education and Training. A Senior/Grade 12 (Matric) at NQF level 4 is an added advantage. A Grade C PSIRA Certificate is compulsory. Preference will be given to candidates from the geographical area.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Water and Sanitation is hiring Security Officers in Tugela Vaal. The posts are permanent and pay R170,226 a year.",
+  "read_first": "Applicants must have an NQF Level 3 Basic Education and Training. A Grade C PSIRA Certificate is required. Preference is given to candidates from the geographical area.",
   "duties": [
-   "Perform access control functions.",
+   "Control access to the building and premises.",
    "Ensure safety in the building and premises.",
-   "Ensure equipment, documents and stores do not leave or enter the building unauthorised.",
-   "Ensure all incidents are recorded in the occurrence book.",
-   "Operate control room security equipment.",
+   "Prevent unauthorised movement of equipment, documents and stores.",
+   "Record all incidents in occurrence books.",
+   "Operate security equipment from a control room.",
    "Work shifts including night shifts, weekends and public holidays."
   ],
   "requirements": [
    "An NQF Level 3 Basic Education and Training.",
-   "A Senior/Grade 12 (Matric) at NQF level 4 will serve as an added advantage.",
-   "Grade C PSIRA Certificate.",
-   "One (1) to (2) 2 years’ experience in the field of security will serve as an added advantage.",
+   "A Senior/Grade 12 (Matric) at NQF level 4 is an added advantage.",
+   "A Grade C PSIRA Certificate.",
+   "One (1) to (2) 2 years’ experience in the field of security is an added advantage.",
    "Knowledge of access control procedures.",
    "Knowledge of measures for the control and movement of equipment and stores.",
-   "Knowledge of prescribed security procedures (e.g.",
-   "MISS, MPSS, Protection of Information Act, etc).",
+   "Knowledge of prescribed security procedures (e.g. MISS, MPSS, Protection of Information Act, etc).",
    "Knowledge of relevant emergency procedures.",
    "Report writing skills.",
    "Able to work under pressure.",
-   "Able to work long hours and shifts."
+   "Able to work long hours and shifts.",
+   "Investigation and riot control skills."
   ],
   "documents": [
    "Z83 form",
@@ -44,5 +39,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

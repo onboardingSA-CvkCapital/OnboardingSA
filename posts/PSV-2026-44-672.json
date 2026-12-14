@@ -1,16 +1,26 @@
 {
  "id": "PSV-2026-44-672",
- "hash": "a8f95cabc3d1e95b",
+ "hash": "2a3cdf3518fc83d6",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Provincial Treasury (Limpopo) is looking for a Director: Internal Control & Compliance. The post is based in Polokwane and is permanent.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Commerce/Accounting/Internal Auditing. They must have 5 years’ experience in a middle or senior managerial role. A valid driver’s license is required unless the applicant has a disability.",
+ "problems": [
+  "not supported by the advert: Knowledge of Public Service Regulations, Investment Management, budgeting, Cash Flow Management.",
+  "not supported by the advert: Knowledge of Government Financial Systems (PERSAL & BAS).",
+  "not supported by the advert: Computer skills (Microsoft Word, Advanced Excel and PowerPoint).",
+  "not supported by the advert: Strategic Capability and Leadership.",
+  "not supported by the advert: People Management and Empowerment.",
+  "not supported by the advert: Programme and Project Management.",
+  "not supported by the advert: Financial Management.",
+  "not supported by the advert: Change Management."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Provincial Treasury (Limpopo) is hiring a Director: Internal Control & Compliance. The post is based in Polokwane and is permanent.",
+  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Commerce/Accounting/Internal Auditing. They must have 5 years’ experience in a middle/senior managerial role. A valid driver’s license is required, except for persons with disabilities.",
   "duties": [
    "Ensure compliance with PFMA and Norms and Standards.",
    "Manage assurance services.",
@@ -24,9 +34,9 @@
    "NQF level 7 qualification in Commerce/Accounting/Internal Auditing. 5 years’ working experience at a middle/senior managerial level in Commerce/Accounting/Financial Management/Internal Auditing.",
    "Valid vehicle driver’s license (with exception of persons with disabilities).",
    "Knowledge of PFMA, Treasury Regulations and Public Sector Financial Management Policies.",
-   "Knowledge of public Service Regulations, investment Management, budgeting, cash Flow Management.",
+   "Knowledge of Public Service Regulations, Investment Management, budgeting, Cash Flow Management.",
    "Knowledge of Government Financial Systems (PERSAL & BAS).",
-   "Computer skills in Microsoft Word, Advanced Excel and PowerPoint.",
+   "Computer skills (Microsoft Word, Advanced Excel and PowerPoint).",
    "Strategic Capability and Leadership.",
    "People Management and Empowerment.",
    "Programme and Project Management.",
@@ -39,6 +49,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

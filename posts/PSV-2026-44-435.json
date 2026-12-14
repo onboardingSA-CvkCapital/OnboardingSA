@@ -2,46 +2,34 @@
  "id": "PSV-2026-44-435",
  "hash": "5cd94f301b95d150",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Knowledge of IT duties, practices, and data capture.",
-  "not supported by the advert: Ability to operate a computer and collect statistics.",
-  "not supported by the advert: Knowledge of legislative framework for public service.",
-  "not supported by the advert: Knowledge of work procedures in the working environment.",
-  "not supported by the advert: Knowledge of policies governing students.",
-  "not supported by the advert: Knowledge of Act on Higher Education.",
-  "not supported by the advert: Computer skills.",
-  "not supported by the advert: Communication skills.",
-  "not supported by the advert: Planning and organization.",
-  "not supported by the advert: Interpersonal relations skills."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an IT Specialist: IT & Library Services. The post is based at Madzivhandila College in Limpopo and involves providing IT and library services.",
-  "read_first": "Applicants must have Grade 12 and an undergraduate qualification at NQF level 6 in Information Technology or related field recognized by SAQA. They must have 2-3 years’ experience in an IT environment.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an IT Specialist: IT & Library Services. The post is based in Madzivhandila College and is permanent.",
+  "read_first": "Applicants must have a Grade 12 certificate and an undergraduate qualification at NQF level 6 in Information Technology or a related field recognized by SAQA. They must have 2-3 years’ experience in an IT environment.",
   "duties": [
-   "Teach practical and theoretical classes to students and others in agriculture.",
+   "Teach practical and theoretical classes to students and other people in agriculture.",
    "Provide IT technical support.",
    "Provide library services.",
-   "Supervise subordinates and use resources as per directives and laws."
+   "Supervise workers and use resources as per rules and laws."
   ],
   "requirements": [
-   "Grade 12.",
+   "Grade 12 certificate.",
    "Undergraduate qualification at NQF level 6 in Information Technology or related field recognized by SAQA. 2-3 years’ experience in IT environment.",
-   "Knowledge of IT duties, practices, and data capture.",
+   "Basic knowledge of IT duties, practices, and data capture.",
    "Ability to operate a computer and collect statistics.",
-   "Knowledge of legislative framework for public service.",
-   "Knowledge of work procedures in the working environment.",
-   "Knowledge of policies governing students.",
-   "Knowledge of Act on Higher Education.",
-   "Computer skills.",
-   "Communication skills.",
-   "Planning and organization.",
-   "Interpersonal relations skills."
+   "Basic knowledge of public service legislation.",
+   "Basic knowledge of work procedures and job knowledge.",
+   "Knowledge of policies for students.",
+   "Knowledge of the Act on Higher Education, computer skills, communication skills.",
+   "Planning and organization skills.",
+   "Interpersonal relations skills.",
+   "Flexibility.",
+   "Good verbal and written communication."
   ],
   "documents": [
    "Z83 form",
@@ -49,5 +37,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

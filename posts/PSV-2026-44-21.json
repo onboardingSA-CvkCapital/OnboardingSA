@@ -1,55 +1,39 @@
 {
  "id": "PSV-2026-44-21",
- "hash": "7d8a09df61e582ac",
+ "hash": "c96767e1e44f0870",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: The Nyukela Senior Management Pre-Entry Programme is to be completed before appointment to the post.",
-  "not supported by the advert: A Driver’s License is required.",
-  "not supported by the advert: Knowledge of Public Service Management Framework.",
-  "not supported by the advert: Knowledge of Public Service Act.",
-  "not supported by the advert: Knowledge of Public Service Regulations.",
-  "not supported by the advert: Knowledge of collective agreements.",
-  "not supported by the advert: Knowledge of Labour Relations Act.",
-  "not supported by the advert: Knowledge of Gender and Disability Mainstreaming.",
-  "not supported by the advert: Knowledge of Employee Health and Wellness.",
-  "not supported by the advert: Knowledge of PERSAL."
+  "not supported by the advert: Nyukela Senior Management Pre-Entry Programme must be completed before appointment. is required",
+  "not supported by the advert: Driver’s License is required"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Cooperative Governance is hiring a Director: Specialised HR Services in Pretoria. The role involves managing human resource strategies and services for the department.",
-  "read_first": "Applicants must have an undergraduate qualification in Work Study/Human Resource Management/Management Services/Industrial Psychology/Labour Relations at NQF Level 7 as recognised by SAQA or equivalent. They must have 5 years of relevant experience in middle/senior managerial level in the relevant field. The Nyukela Senior Management Pre-Entry Programme is to be completed before appointment to the post. A Driver’s License is required.",
+  "intro": "The Department of Cooperative Governance is hiring a Director: Specialised HR Services in Pretoria. The role involves managing human resource services and supporting organisational development.",
+  "read_first": "Applicants must have an undergraduate qualification in Work Study/Human Resource Management/Management Services/Industrial Psychology/Labour Relations at NQF Level 7. They must have 5 years of relevant experience in middle/senior managerial roles. The Nyukela Senior Management Pre-Entry Programme must be completed before appointment. A Driver’s License is required.",
   "duties": [
-   "Direct the development and implementation of organisational design and job descriptions.",
-   "Oversee the development and implementation of human resource plan.",
-   "Oversee the promotion of employee health and wellness initiatives.",
-   "Manage the implementation of gender mainstreaming.",
-   "Provide sound labour relations services.",
-   "Ensure sound corporate governance."
+   "Direct organisational design and job evaluation services."
   ],
+  "Oversee human resource planning aligned with departmental strategy.": "Oversee employee health and wellness initiatives and gender mainstreaming.",
+  "Oversee labour relations services.": "Oversee corporate governance.",
+  "Develop and implement job descriptions.": "Manage promotion of employee wellness programs.",
+  "Implement gender mainstreaming strategies.": "Provide sound labour relations support.",
+  "Ensure compliance with corporate governance standards.": "",
   "requirements": [
-   "Undergraduate qualification in Work Study/Human Resource Management/Management Services/Industrial Psychology/Labour Relations at NQF Level 7 as recognised by SAQA or equivalent. 5 years of relevant experience in middle/senior managerial level in the relevant field.",
-   "Proficient in Microsoft Office packages (MS Word, MS PowerPoint, MS Teams, MS Excel and Outlook etc.).",
-   "Complete the Nyukela Senior Management Pre-Entry Programme before appointment.",
-   "Have a Driver’s License.",
-   "Knowledge of Public Service Management Framework.",
-   "Knowledge of Public Service Act.",
-   "Knowledge of Public Service Regulations.",
-   "Knowledge of collective agreements.",
-   "Knowledge of Labour Relations Act.",
-   "Knowledge of Gender and Disability Mainstreaming.",
-   "Knowledge of Employee Health and Wellness.",
-   "Knowledge of PERSAL."
+   "Undergraduate qualification in Work Study/Human Resource Management/Management Services/Industrial Psychology/Labour Relations at NQF Level 7 as recognised by SAQA or equivalent."
   ],
+  "5 years of relevant experience in middle/senior managerial level in the relevant field.": "Proficient in Microsoft Office packages (MS Word, MS PowerPoint, MS Teams, MS Excel and Outlook etc.).",
+  "Nyukela Senior Management Pre-Entry Programme must be completed before appointment.": "Driver’s License.",
+  "Knowledge of PERSAL.": "Knowledge of Evaluate System.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

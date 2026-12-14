@@ -1,31 +1,46 @@
 {
  "id": "PSV-2026-44-406",
- "hash": "7371c0f4ffb3a029",
+ "hash": "539de6699789c2fc",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring two Lecturer Nursing posts at Benedictine Campus KwaZulu Natal. The role involves providing education and training to nurse learners.",
-  "read_first": "Applicants must have a Grade 12 (Senior Certificate) and a degree or diploma in General Nursing, Midwifery, Psychiatric Nursing, Community Health and Nursing Education. They must also have current registration with the South African Nursing Council for 2026. At least 4 years of experience is needed for PN-D1, and 14 years for PN-D2, with 10 years in a Nursing Education Institution after obtaining a 1-year post qualification in Nursing Education. An unendorsed valid RSA Drivers Licence (Code EB) is required.",
+ "problems": [
+  "not supported by the advert: Possess knowledge of relevant Legislation, Acts, Prescripts and Policy frameworks. informing the area of operation.",
+  "not supported by the advert: Have in-depth knowledge of procedures and processes related to nursing and nursing education.",
+  "not supported by the advert: Possess sound knowledge and understanding of nursing code of ethics and professional practice.",
+  "not supported by the advert: Possess in-depth knowledge of teaching and clinical approaches in General Nursing/Midwifery.",
+  "not supported by the advert: Have good research and analytical skills.",
+  "not supported by the advert: Competence in conflict management and problem-solving skills."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring two Lecturer Nursing posts at Benedictine Campus KwaZulu Natal. These are permanent roles involving teaching and training nursing students.",
+  "read_first": "Applicants must have a Grade 12 (Senior Certificate). They must have at least 4 years (PN-D1) experience as a Professional Nurse and at least fourteen (14) years (PN-D2) experience, with 10 years in Nursing Education Institution. They must be registered with the South African Nursing Council for 2026. They must have an unendorsed valid RSA Drivers Licence (Code EB).",
   "duties": [
-   "Provide education and training of nurse learner.",
-   "Coordinate Clinical Learning exposure of students between College and Clinical areas.",
-   "Support the mission and promote the image of the College.",
-   "Implement assessment strategies to determine nurse learner’s competencies.",
-   "Exercise control over nurse learners.",
-   "Implement the quality management system for the Nursing Education Institution."
+   "Teach nursing students.",
+   "Train nurse learners.",
+   "Coordinate clinical placements.",
+   "Support the College's mission.",
+   "Assess student competencies.",
+   "Manage nurse learners.",
+   "Implement quality management systems."
   ],
   "requirements": [
-   "Grade 12 (Senior Certificate) PLUS.",
-   "Degree/diploma in General Nursing, Midwifery, Psychiatric Nursing, Community Health and Nursing Education PLUS.",
-   "Current Registration with South African Nursing Council for the year 2026 PLUS.",
+   "Grade 12 (Senior Certificate).",
+   "Degree/diploma in General Nursing, Midwifery, Psychiatric Nursing, Community Health and Nursing Education.",
+   "Current Registration with South African Nursing Council for the year 2026.",
    "At least 4 years (PN-D1) appropriate/recognizable experience after registration as a Professional Nurse with the South African Nursing Council in General Nursing.",
-   "At least fourteen (14) years (PN-D2) appropriate/recognizable experience after registration as a Professional Nurse with the South African Nursing Council of which 10 years of the period must be appropriate recognizable experience in Nursing Education Institution after obtaining the 1year post qualification in Nursing Education.",
-   "An unendorsed valid RSA Drivers Licence (Code EB)."
+   "At least fourteen (14) years (PN-D2) appropriate/recognizable experience after registration as a Professional Nurse with the South African Nursing Council of which 10 years of the period must be appropriate recognizable experience in Nursing Education Institution after obtaining the 1 year post qualification in Nursing Education.",
+   "An unendorsed valid RSA Drivers Licence (Code EB).",
+   "Possess knowledge of relevant Legislation, Acts, Prescripts and Policy frameworks. informing the area of operation.",
+   "Have in-depth knowledge of procedures and processes related to nursing and nursing education.",
+   "Possess sound knowledge and understanding of nursing code of ethics and professional practice.",
+   "Possess in-depth knowledge of teaching and clinical approaches in General Nursing/Midwifery.",
+   "Have good research and analytical skills.",
+   "Competence in conflict management and problem-solving skills."
   ],
   "documents": [
    "Z83 form",
@@ -33,6 +48,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

@@ -1,51 +1,50 @@
 {
  "id": "PSV-2026-44-188",
- "hash": "afe9ecee1bb1ad25",
+ "hash": "0a836d165736c45e",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Trade, Industry and Competition is looking for a Chief Director: Human Resources Management and Development in Pretoria. The role involves developing and implementing HR strategies to support the department’s goals.",
-  "read_first": "Applicants must have a qualification at NQF level 7 in Human Resources/Public Management/Operations Management/Management Services. They must have 5 years’ experience at senior managerial level in HR Management.",
+ "problems": [
+  "HRIB is not in the advert",
+  "\"Registration with the HRIB is compulsory\": the advert does not ask for this registration"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Trade, Industry and Competition is looking for a Chief Director: Human Resources Management and Development in Pretoria. The role involves developing and implementing HR strategies to support the department’s goals and managing HR operations.",
+  "read_first": "Applicants must have a qualification at NQF level 7 in Human Resources/Public Management/Operations Management/Management Services. They must have 5 years’ experience at senior managerial level in HR Management. Registration with the HRIB is compulsory. Preference will be given to African males, African females and persons with disabilities.",
   "duties": [
    "Develop and implement HR strategy aligned with departmental goals.",
-   "Partner with branch management on workforce planning.",
-   "Lead HR transformation initiatives.",
-   "Monitor and evaluate HR strategy implementation.",
-   "Manage talent acquisition and succession planning.",
+   "Partner with branch management on workforce planning and change management.",
+   "Lead HR transformation initiatives to improve equity and employee experience.",
+   "Monitor HR strategy implementation and report quarterly and annually.",
+   "Oversee talent acquisition and succession planning.",
    "Strengthen employer brand to attract talent.",
    "Implement performance management frameworks.",
-   "Champion diversity and inclusion.",
-   "Oversee organisational development and change management.",
-   "Manage employee engagement and retention."
+   "Champion diversity and inclusion in the workplace.",
+   "Oversee organisational development and cultural change.",
+   "Manage employment relations and collective bargaining."
   ],
   "requirements": [
-   "Qualification at NQF level 7 in Human Resources/Public Management/Operations Management/Management Services. 5 years’ experience at senior managerial level in HR Management.",
-   "Experience in developing, implementing and monitoring integrated HR strategies.",
-   "Experience in leading HR and workforce planning, talent acquisition, succession planning, leadership development and performance management.",
-   "Experience in directing organisational development and transformation, employment equity, culture, engagement, retention and change management.",
-   "Experience in overseeing employment relations and collective bargaining.",
-   "Experience in developing and implementing HR development strategies and programmes.",
-   "Experience in overseeing HR operations, including conditions of service, payroll and benefits.",
-   "Experience in leading HR information management, automation and data analytics.",
-   "Experience in managing multidisciplinary HR teams and projects.",
-   "Knowledge of public service legislation, HR policies and practices.",
-   "Computer literacy in MS Office and project management training."
+   "Qualification at NQF level 7 as recognised by the SAQA in Human Resources/Public Management/Operations Management/Management Services. 5 years’ experience at senior managerial level in Human Resource Management.",
+   "Senior management experience in developing, implementing and monitoring integrated human resource strategies and providing strategic HR advice to executive management.",
+   "Experience in leading human resource and workforce planning, talent acquisition, succession planning, leadership development and organisational performance management initiatives.",
+   "Experience in directing organisational development and transformation, employment equity, organisational culture, employee engagement, retention and change management interventions.",
+   "Experience in overseeing employment relations and collective bargaining processes, including engagement with organised labour and other stakeholders.",
+   "Experience in developing and implementing human resource development strategies and programmes, including leadership development, coaching, mentorship, training and professionalisation.",
+   "Experience in overseeing HR operations, including conditions of service, payroll and employee benefit administration, and implementing governance, compliance, quality assurance and internal control measures.",
+   "Experience in leading HR information management, automation and data analytics to support strategic workforce decisions, performance monitoring and reporting.",
+   "Experience in managing multidisciplinary HR teams, strategic and operational planning, finances, risks, projects, service providers and contracts, and establishing strategic stakeholder partnerships.",
+   "Knowledge of the public service legislative and regulatory framework, HR policies and practices, including the Public Service Act and Regulations, PSCBC resolutions, Employment Equity Act, Skills Development Act, Labour Relations Act, PFMA and Treasury Regulations.",
+   "Computer literacy (MS Office) and training in project management."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Trade, Industry and Competition is based in Pretoria and offers a permanent position with a salary of R1,554,696 a year.",
-  "mistakes": [
-   "Applying without the reference number. Include CMSB-065 in the subject line of your email.",
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-   "Not quoting the reference number in the subject line. Include CMSB-065 in the subject line of your email."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 4
 }

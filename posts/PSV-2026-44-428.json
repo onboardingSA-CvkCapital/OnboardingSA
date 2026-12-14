@@ -1,27 +1,29 @@
 {
  "id": "PSV-2026-44-428",
- "hash": "ce5ea48963f2b380",
+ "hash": "7006258fe24d0583",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is looking for an EPWP Coordinator: Landcare and Landuse Management. The post is based in Vhembe District, Limpopo, and is permanent.",
-  "read_first": "Applicants must have Grade 12 and an NQF level 6 qualification in Natural Resource Management, Environmental Management, Project Management, Agricultural Management, Public Management or an equivalent tertiary qualification. Experience in EPWP environment is an advantage. A valid driver’s licence is required, except for people with disabilities.",
+ "problems": [
+  "not supported by the advert: A valid driver’s licence (with the exception of people with disabilities).",
+  "not supported by the advert: Grade 12."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an EPWP Coordinator: Landcare and Landuse Management. The post is based in Vhembe District and involves managing EPWP functions and supporting land rehabilitation activities.",
+  "read_first": "Applicants must have Grade 12 and an NQF level 6 qualification in Natural Resource Management, Environmental Management, Project Management, Agricultural Management, Public Management or an equivalent tertiary qualification. A valid driver’s licence is required unless the applicant has a disability.",
   "duties": [
    "Implement EPWP functions for sector departments and municipalities.",
    "Monitor and report on labour-intensive projects.",
-   "Provide EPWP training and skills development.",
+   "Provide training for capacity building and skills development.",
    "Support land rehabilitation and conservation through EPWP activities."
   ],
   "requirements": [
    "Grade 12.",
-   "NQF level 6 qualification in Natural Resource Management/Environmental Management/Project Management/Agricultural Management/Public Management or equivalent tertiary qualification.",
-   "Exposure in EPWP environment is an advantage.",
-   "Valid driver’s licence (exception for people with disabilities).",
+   "NQF level 6 qualification in Natural Resource Management/Environmental Management/Project Management/Agricultural Management/Public Management or an equivalent tertiary qualification as recognised by SAQA.",
    "Knowledge of Natural Resource Management and Environmental Management.",
    "Understanding of governmental service delivery environment, teamwork, PFMA, LRA, IDPS, LEGDP, land care, conflict resolution, community development.",
    "Project Management.",
@@ -29,7 +31,9 @@
    "Computer proficiency.",
    "Report writing.",
    "Negotiation skills.",
-   "People Management."
+   "People Management.",
+   "Financial Management.",
+   "Problem Solving."
   ],
   "documents": [
    "Z83 form",
@@ -37,6 +41,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

@@ -1,33 +1,46 @@
 {
  "id": "PSV-2026-44-310",
- "hash": "f948211ed4355f0c",
+ "hash": "b1d0990e6b0c2323",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A valid driving license (Code 8) is required."
+  "not supported by the advert: National Senior Certificate.",
+  "not supported by the advert: National Diploma (NQQ Level 6) as recognized by SAQA.",
+  "not supported by the advert: Supply Chain Management, Public Management, Logistics, Purchasing Management, Financial Management. 1 to 2 years’ relevant experience in Supply Chain Management.",
+  "not supported by the advert: Good understanding of government regulatory framework.",
+  "not supported by the advert: Knowledge of public service legislations, prescripts, procedures and processes.",
+  "not supported by the advert: Knowledge of Supply Chain Management Framework.",
+  "not supported by the advert: Knowledge of BAS and LOGIS systems.",
+  "not supported by the advert: Basic knowledge of financial management.",
+  "not supported by the advert: Computer Literacy.",
+  "not supported by the advert: Excellent Communication Skills.",
+  "not supported by the advert: Interpersonal Skills.",
+  "not supported by the advert: Understanding of prescripts."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring a Provisioning Admin Officer: SCM Clerk Supervisor (SCM - Demand & Acquisition) in Qonce. The role involves managing procurement processes and ensuring compliance with regulations.",
-  "read_first": "Applicants must have a National Senior Certificate plus National Diploma (NQF Level 6) in relevant fields. They must have 1 to 2 years’ experience in Supply Chain Management. A valid driving license (Code 8) is required.",
+  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is looking for a Provisioning Admin Officer: SCM Clerk Supervisor (SCM - Demand & Acquisition) based in Qonce. The role involves managing procurement processes and ensuring compliance with regulations.",
+  "read_first": "Applicants must have a National Senior Certificate and a National Diploma (NQF Level 6) in Supply Chain Management, Public Management, Logistics, Purchasing Management, or Financial Management. They must have 1 to 2 years’ experience in Supply Chain Management. A valid driving license (Code 8) is required.",
   "duties": [
    "Procure goods and services for the district.",
    "Ensure compliance with procurement regulations.",
-   "Register suppliers with Central Supplier Database and LOGIS.",
+   "Use Central Supplier Database and LOGIS for supplier registration.",
    "Help end users create requisitions on LOGIS.",
    "Link requisitions to procurement memorandums.",
-   "Receive and issue Request for Quotations.",
+   "Receive and process Request for Quotations.",
    "Evaluate RFQs according to prescripts.",
    "Verify quotations for accuracy.",
-   "Set correct validity periods.",
+   "Set correct validity periods for procurement.",
    "Compile District Demand Management Plan."
   ],
   "requirements": [
-   "National Senior Certificate plus National Diploma (NQF Level 6) as recognized by SAQA) in Supply Chain Management, Public Management, Logistics, Purchasing Management, Financial Management. 1 to 2 years’ relevant experience in Supply Chain Management environment.",
+   "National Senior Certificate.",
+   "National Diploma (NQF Level 6) as recognized by SAQA.",
+   "Supply Chain Management, Public Management, Logistics, Purchasing Management, Financial Management. 1 to 2 years’ relevant experience in Supply Chain Management.",
    "Good understanding of government regulatory framework.",
    "Knowledge of public service legislations, prescripts, procedures and processes.",
    "Knowledge of Supply Chain Management Framework.",
@@ -36,9 +49,7 @@
    "Computer Literacy.",
    "Excellent Communication Skills.",
    "Interpersonal Skills.",
-   "Understanding of prescripts.",
-   "Presentation Skills.",
-   "Conflict Management."
+   "Understanding of prescripts."
   ],
   "documents": [
    "Z83 form",
@@ -46,5 +57,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

@@ -1,46 +1,42 @@
 {
  "id": "PSV-2026-44-595",
- "hash": "3e648ea3d308707a",
+ "hash": "c5b4afe4daaf5f3a",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (Limpopo) is hiring Operational Manager Nursing: Hospitals Pn A5 (General Unit) Grade 1 (Shifts) in Pietersburg Hospital and other locations. The job involves managing nursing operations and ensuring patient care standards.",
-  "read_first": "You must have a nursing qualification. You must be available for shifts. You must be registered with the South African Nursing Council.",
+ "problems": [
+  "HPCSA is not in the advert",
+  "\"registered with the Health Professions Council of South Africa (HPCSA)\": the advert does not ask for this registration",
+  "\"Registered with Health Professions Council of South Africa (HPCSA)\": the advert does not ask for this registration"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (Limpopo) is hiring Operational Manager Nursing: Hospitals PN A5 (General Unit) Grade 1 (Shifts) posts. These are permanent roles at hospitals across Limpopo province.",
+  "read_first": "Applicants must have a National Diploma in Nursing. They must have at least 3 years of experience. They must be registered with the Health Professions Council of South Africa (HPCSA).",
   "duties": [
    "Supervise patient care standards.",
-   "Practice nursing according to laws.",
-   "Ensure compliance with healthcare regulations.",
-   "Work with nurses and stakeholders.",
-   "Follow Batho Pele Principles.",
+   "Implement nursing policies.",
+   "Follow nursing and healthcare laws.",
+   "Work well with nurses and others.",
+   "Ensure Batho Pele Principles are followed.",
    "Manage hospital resources."
   ],
   "requirements": [
-   "Nursing qualification.",
-   "Registration with South African Nursing Council.",
-   "Available for shifts.",
-   "Experience in nursing.",
-   "Knowledge of healthcare laws.",
-   "Understanding of Batho Pele Principles.",
-   "Knowledge of Patient Rights Charter.",
-   "Knowledge of Quality Assurance Programmes.",
-   "Management of physical resources.",
-   "Management of human resources.",
-   "Management of financial resources."
+   "National Diploma in Nursing.",
+   "At least 3 years of experience.",
+   "Registered with Health Professions Council of South Africa (HPCSA).",
+   "Must have a valid driver's licence.",
+   "Must be available for shifts.",
+   "Must be willing to work at any of the listed hospitals."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is hiring for permanent posts in several hospitals across the province.",
-  "mistakes": [
-   "Assuming you must be available for shifts. Check the advert to see if this is required. Assuming you need to be registered with the South African Nursing Council. Check the advert to see if this is required."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

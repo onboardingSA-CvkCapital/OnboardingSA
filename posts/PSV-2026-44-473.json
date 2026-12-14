@@ -1,49 +1,39 @@
 {
  "id": "PSV-2026-44-473",
- "hash": "6e006a282c0f264f",
+ "hash": "12d3c30db4903ff4",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Core and Process.",
-  "not supported by the advert: Sound knowledge of relevant prescripts.",
-  "not supported by the advert: Application of the legislative framework governing the public service e.g. Public Service Act.",
-  "not supported by the advert: Labour Relation Act, PFMA.",
-  "not supported by the advert: Knowledge on relevant policies/prescripts and procedures.",
-  "not supported by the advert: Batho Pele principles application.",
-  "not supported by the advert: Project management.",
-  "not supported by the advert: Customer care."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Director: Stakeholder Engagement and Capacity Development in Polokwane. The role involves managing capacity development programs and stakeholder engagements in human settlements.",
-  "read_first": "Applicants must have Matric plus an undergraduate qualification (NQF Level 7) in Human Settlements/Social Sciences/Public Management/Administration or related. They must have at least 5 years’ experience at middle/senior managerial level. A valid driver’s license is required, except for persons with disability. SMS Pre-Entry (Nyukela) Certificate is compulsory.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Director: Stakeholder Engagement and Capacity Development in Polokwane. The role involves managing human settlements programs and coordinating stakeholder engagements.",
+  "read_first": "Applicants must have a Matric plus an undergraduate qualification (NQF Level 7) in Human Settlements/Social Sciences/Public Management/Administration or related. They must have at least 5 years’ experience at middle/senior managerial level. A valid driver’s license is required, except for persons with disability. SMS Pre-Entry (Nyukela) Certificate is compulsory.",
   "duties": [
-   "Manage capacity development programs.",
-   "Coordinate human settlements accreditation.",
-   "Develop research papers and policies.",
-   "Conduct needs analysis.",
-   "Monitor human settlements programs.",
-   "Engage with stakeholders.",
-   "Oversee consumer education.",
-   "Manage resources."
+   "Oversee contractor capacity development programs.",
+   "Manage human settlements accreditation.",
+   "Develop human settlements research papers and policies.",
+   "Undertake needs analysis.",
+   "Monitor and evaluate human settlements programs.",
+   "Coordinate stakeholder engagements.",
+   "Facilitate consumer education in municipalities.",
+   "Manage financial, human and physical resources."
   ],
   "requirements": [
    "Matric plus an undergraduate qualification (NQF Level 7) in Human Settlements/Social Sciences/Public Management/Administration or related as recognized by SAQA.",
-   "At least 5 years’ experience at middle/senior managerial level.",
-   "Valid driver’s license (exception for persons with disability).",
-   "SMS Pre-Entry (Nyukela) Certificate.",
-   "Core and Process.",
-   "Sound knowledge of relevant prescripts.",
+   "At least 5 years’ experience at middle/senior managerial level within the environment.",
+   "Valid driver’s license (with exception of person with disability).",
+   "SMS Pre-Entry (Nyukela) Certificate prior to appointment.",
+   "Sound and in-depth knowledge of relevant prescripts.",
    "Application of the legislative framework governing the public service e.g. Public Service Act.",
    "Labour Relation Act, PFMA.",
-   "Knowledge on relevant policies/prescripts and procedures.",
-   "Batho Pele principles application.",
-   "Project management.",
-   "Customer care."
+   "Knowledge on the relevant policies/prescripts and procedures etc. Batho Pele principles application.",
+   "Public Service Regulation.",
+   "Public Service Act, Housing Act, Housing Code.",
+   "Breaking New Ground Policies.",
+   "Housing Research and Policy Development."
   ],
   "documents": [
    "Z83 form",
@@ -51,5 +41,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

@@ -1,19 +1,20 @@
 {
  "id": "PSV-2026-44-103",
- "hash": "96345d17f2a28dbc",
+ "hash": "c9de775fab1cda90",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "SARS is not in the advert"
+  "SARS is not in the advert",
+  "\"registered with the South African Revenue Service (SARS)\": the advert does not ask for this registration"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Higher Education and Training is looking for a Finance Clerk. The post is based in East London, Eastern Cape. The role involves handling financial documents and supporting financial operations.",
-  "read_first": "Applicants must have a senior certificate or National Senior Certificate. They must have at least three years of relevant experience. They must be registered with the South African Revenue Service (SARS). They must be based in the Eastern Cape.",
+  "intro": "The Department of Higher Education and Training is hiring a Finance Clerk in East London. The role involves handling financial documents and supporting financial operations.",
+  "read_first": "Applicants must have a senior certificate or National Senior Certificate. They must have at least three years of relevant experience. They must be registered with the South African Revenue Service (SARS). They must live in the Eastern Cape.",
   "duties": [
    "Receive and process financial documents",
    "Capture financial transactions",
@@ -24,7 +25,7 @@
    "Check invoices against documentation",
    "Assist with supplier payments",
    "Maintain expenditure records",
-   "Provide revenue support"
+   "Provide revenue administration support"
   ],
   "requirements": [
    "Senior certificate (Grade 12) or National Senior Certificate",
@@ -32,7 +33,7 @@
    "Knowledge of Public sector financial administration",
    "Basic accounting principles",
    "Understanding of PFMA",
-   "Basic financial functions and practices",
+   "Basic knowledge of financial functions and practices",
    "Ability to capture data",
    "Ability to operate computer",
    "Ability to collate financial statistics",
@@ -48,5 +49,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

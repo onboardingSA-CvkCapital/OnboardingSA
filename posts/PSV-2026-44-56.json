@@ -1,40 +1,40 @@
 {
  "id": "PSV-2026-44-56",
- "hash": "81d76d9cfcff0d25",
+ "hash": "a84954498c3ff747",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Registration with SAQA is required."
+  "\"Registration with SAQA is not required\": the advert does not ask for this registration"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Employment and Labour is hiring a Senior Practitioner: Medical Payments. The post is based in Pretoria, Gauteng. The role involves processing and evaluating medical invoices.",
-  "read_first": "Applicants must have an undergraduate qualification at NQF Level 6 in Accounting, Finance, Informatics, Business Management, or Health-related fields. They must have 2 years’ experience, including 1 year at Practitioner level. Registration with SAQA is required.",
+  "intro": "The Department of Employment and Labour is hiring a Senior Practitioner: Medical Payments. The post is based in Pretoria, Gauteng. The role involves managing medical payments and related financial activities.",
+  "read_first": "Applicants must have an undergraduate qualification at NQF Level 6 in relevant fields. They must have 2 years’ experience, including 1 year at Practitioner level. Registration with SAQA is not required.",
   "duties": [
    "Coordinate the processing of medical invoices.",
-   "Monitor the evaluation of medical invoices.",
-   "Review invoices for alignment with Gazetted codes.",
+   "Monitor and evaluate invoice processing.",
+   "Review invoices for alignment with Gazetted codes and Billing Rules.",
    "Authorise payment for financial activities.",
    "Attend to urgent queries.",
    "Manage resources."
   ],
   "requirements": [
-   "Undergraduate qualification (NQF Level 6) as recognized by SAQA in Accounting/Finance/Informatics/Business Management (or Administration)/Operations Management/Public Administration/Health related qualifications (Nursing, Occupational Therapy/Physiotherapy). 2 years’ functional experience of which 1 year must be at Practitioner level within financial services /medical aid/claims processing environment.",
+   "Undergraduate qualification (NQF Level 6) in Accounting/Finance/Informatics/Business Management (or Administration)/Operations Management/Public Administration/Health related qualifications. 2 years’ functional experience, 1 year at Practitioner level.",
    "Knowledge of Compensation Fund objectives and business functions.",
    "Knowledge of Biology and medical anatomy.",
    "Knowledge of Customer service (Batho Pele Principles), operations systems, risk awareness.",
    "Knowledge of COIDA medical tariffs.",
    "Knowledge of Basic Conditions of Employment Act (BCEA).",
-   "Legislative requirements include COIDA.",
-   "Legislative requirements include Public Service Act.",
-   "Legislative requirements include PFMA and National Treasury Regulations.",
+   "Legislative requirements include COIDA, Public Service Act, PFMA and National Treasury Regulations.",
    "Skills in Clinical Excellence and advisory.",
    "Skills in Information Analysis and Interpretation.",
-   "Skills in Financial Account Management."
+   "Skills in Financial Account Management.",
+   "Skills in Digital Acumen/Medical Systems (IT Systems control designs).",
+   "Skills in Clinical Risk Mitigation, Clinical Coding."
   ],
   "documents": [
    "Z83 form",
@@ -42,5 +42,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

@@ -1,45 +1,44 @@
 {
  "id": "PSV-2026-44-511",
- "hash": "f7ae183c533bf697",
+ "hash": "17e23bc60cbcf5ab",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: Valid driver’s license is needed unless the applicant is a person with disability"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring an Admin Officer: Subsidy Administration in Polokwane. The role involves managing the Housing Subsidy application process and related administrative tasks.",
-  "read_first": "Applicants must have Matric and an undergraduate qualification at NQF Level 6 in Public Management, Social Sciences or related fields. At least 1 year experience is needed. A valid driver’s license is required unless the applicant is a person with disability.",
+  "read_first": "Applicants must have Matric and an undergraduate qualification at NQF Level 6 in Public Management, Social Sciences or related fields. At least 1 year experience is required. A valid driver’s license is needed unless the applicant is a person with disability.",
   "duties": [
-   "Administer Housing Subsidy applications.",
-   "Manage the Housing Demand Database.",
-   "Conduct physical verification of beneficiaries.",
-   "Implement the National Housing Needs Register.",
-   "Carry out Normalisation checks."
+   "Administer Housing Subsidy application process",
+   "Implement Housing Demand Database",
+   "Conduct physical verification of Housing beneficiaries",
+   "Manage National Housing Needs Register"
   ],
   "requirements": [
-   "Matric plus an undergraduate qualification (NQF Level 6) in Public Management, Social Sciences or related as recognized by SAQA.",
-   "At least 1 year experience.",
-   "Valid driver’s license.",
-   "Core and Process.",
-   "Sound knowledge of relevant prescripts.",
-   "Application of the legislative framework governing the public service.",
-   "Public Service Act.",
-   "Housing Act.",
-   "Housing Code.",
-   "Military Veterans Act.",
-   "First Home Finance policy framework.",
-   "Housing Subsidy Systems."
+   "Matric",
+   "Undergraduate qualification (NQF Level 6) in Public Management, Social Sciences or related as recognized by SAQA",
+   "At least 1 year experience",
+   "Valid driver’s license",
+   "Sound knowledge of relevant prescripts",
+   "Application of legislative framework governing public service",
+   "Public Service Act",
+   "Housing Act",
+   "Housing Code",
+   "Military Veterans Act",
+   "First Home Finance policy framework",
+   "Housing Subsidy Systems"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is based in Polokwane and is responsible for housing subsidy administration.",
-  "mistakes": [
-   "Not quoting the reference number COGHSTA 85/26. Always include the reference number in your application. Submitting an incomplete Z83 form. Ensure the Z83 form is fully completed."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 4
 }

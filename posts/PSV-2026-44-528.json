@@ -1,30 +1,49 @@
 {
  "id": "PSV-2026-44-528",
- "hash": "e4bda611ad943b22",
+ "hash": "d753561236549926",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Education (Limpopo) is hiring a Senior State Accountant. The role is based in Polokwane and involves managing payroll and salary-related tasks.",
-  "read_first": "You must have a Matric/Grade 12 and a NQF level 6 qualification in Financial Accounting or related field. You need at least 3 to 5 years of experience in salaries administration.",
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: A valid driver’s license is required, except for people with disabilities."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Education (Limpopo) is hiring a Senior State Accountant. The post is based in Polokwane and involves managing payroll and salary-related tasks.",
+  "read_first": "Applicants must have a Matric/Grade 12 and a NQF level 6 qualification in Financial Accounting or related field. They must have 03 - 05 years’ experience in salaries administration. A BAS Certificate is compulsory. A valid driver’s license is required, except for people with disabilities.",
   "duties": [
-   "Administer payroll. Collect and reconcile payroll reports. Distribute payroll to directorates and regional offices. Coordinate salary advice. Ensure payroll reports are returned on time. Compile certified payroll reports. Request tax directives. Administer salary transactions. Implement deductions and process allowances. Prepare recall and reversal for employees. Compile last pay certificates for transfers. Manage debt route forms. Provide reports for financial statements."
+   "Administer payroll.",
+   "Collect and reconcile payroll reports.",
+   "Distribute payroll to directorates and regional offices.",
+   "Coordinate salary advice.",
+   "Ensure payroll reports are returned on time.",
+   "Compile certified payroll reports.",
+   "Clear payroll suspense accounts.",
+   "Attend to comments on payroll reports.",
+   "Request tax directives.",
+   "Administer salary transactions."
   ],
   "requirements": [
-   "Matric/Grade 12 plus NQF level 6 Qualification as recognized by SAQA in Financial Accounting or Commerce/Accounting/Auditing or any relevant related qualification. At least 03 - 05 years’ relevant administrative experience in the Salaries Administration environment. BAS Certificate. A valid driver’s license with exception for people with disabilities. Knowledge of the Public Finance Management Act, Treasury regulations, Expenditure Management, BAS and other prevailing policies and resolutions, procedures and prescripts. Knowledge of PERSAL. Computer Literacy (MS Office Packages) with excel at an advanced level. Interpersonal skills. Presentation skills. Service delivery innovation. Policy implementation."
+   "Matric/Grade 12 plus NQF level 6 Qualification as recognized by SAQA in Financial Accounting or Commerce/Accounting/Auditing or any relevant related qualification.",
+   "At least 03 - 05 years’ relevant administrative experience in the Salaries Administration environment.",
+   "BAS Certificate.",
+   "A valid driver’s license with exception for people with disabilities.",
+   "Understanding of the Public Finance Management Act, Treasury regulations, Expenditure Management, BAS and other prevailing policies and resolutions, procedures and prescripts.",
+   "Knowledge of PERSAL.",
+   "Computer Literacy (MS Office Packages) with excel at an advanced level.",
+   "Interpersonal skills.",
+   "Presentation skills.",
+   "Service delivery innovation.",
+   "Policy implementation."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Education (Limpopo) is based in Polokwane and is looking for a Senior State Accountant for a permanent position.",
-  "mistakes": [
-   "Not quoting the reference number. Quote LDOE 25/10/2026.",
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-   "Sending applications after the closing date. Applications received after 22 January 2027 will not be considered."
-  ]
+  "about_employer": ""
  },
- "verified": true
+ "rules": 4
 }

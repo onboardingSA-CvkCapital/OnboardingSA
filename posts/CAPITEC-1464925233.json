@@ -2,18 +2,18 @@
  "id": "CAPITEC-1464925233",
  "hash": "24e75c24b9b5d386",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "IDSA is not in the advert"
+  "not supported by the advert: Applicants must have a Bachelor's Degree in User Experience / User Design or Psychology. They must have 8+ years UX experience with 3+ years in management/leadership roles."
  ],
  "post": null,
  "draft": {
   "intro": "Capitec is hiring a Manager: Product Design in Stellenbosch, Western Cape. The role involves leading a UX design team to shape the digital banking experience for millions of South Africans.",
-  "read_first": "Applicants must have a Bachelor's Degree in User Experience / User Design or Psychology. They must have 8+ years UX experience with 3+ years in management/leadership roles. They must be registered with the Institute of Designers of South Africa (IDSA).",
+  "read_first": "Applicants must have a Bachelor's Degree in User Experience / User Design or Psychology. They must have 8+ years UX experience with 3+ years in management/leadership roles.",
   "duties": [
    "Lead a UX design team",
    "Support personal banking products on the Capitec app and Online Banking",
@@ -21,9 +21,9 @@
    "Focus on security and fraud prevention",
    "Manage stakeholders",
    "Provide strategic input",
-   "Build and lead UX teams",
    "Manage budgets and resources",
    "Manage people and leadership practices",
+   "Build and lead UX teams",
    "Implement UX programs at enterprise level"
   ],
   "requirements": [
@@ -38,10 +38,10 @@
    "Deep knowledge and understanding of people management and leadership principles and practices",
    "10+ years UX experience (Preferred)",
    "5+ years in senior management (Preferred)",
-   "Experience in organisational transformation and change management"
+   "Experience in organisational transformation and change management (Preferred)"
   ],
   "documents": [],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

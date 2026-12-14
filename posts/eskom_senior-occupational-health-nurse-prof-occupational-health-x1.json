@@ -1,27 +1,27 @@
 {
  "id": "eskom_senior-occupational-health-nurse-prof-occupational-health-x1",
- "hash": "9820fd763648d786",
+ "hash": "5bb8a14bb9bcbf92",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
+ "written": "2026-12-14",
+ "tries": 1,
  "failed": false,
  "verified": true,
  "model_error": false,
  "problems": [],
  "post": {
   "intro": "Eskom is looking for a Senior Occupational Health Nurse in Witbank, Mpumalanga. The role involves providing occupational health and primary health services according to Eskom's policies and legal requirements.",
-  "read_first": "Applicants must have a Bachelor of Nursing at NQF8 with 480 credits, a Postgraduate qualification in Occupational Health at NQF8 with 120 credits, and a Dispensing Licensing Certificate. They must also be registered with the South African Nursing Council (SANC).",
+  "read_first": "Applicants must have a Bachelor of Nursing at NQF8 with 480 credits, a Postgraduate qualification in Occupational Health at NQF8 with 120 credits, and a Dispensing Licensing Certificate. They must be registered with the South African Nursing Council (SANC).",
   "duties": [
    "Implement an occupational health surveillance programme.",
-   "Prepare and coordinate cases for medical boarding and incapacity management.",
+   "Prepare and coordinate cases for medical boarding and incapacity.",
    "Monitor and refer acute and chronic cases.",
    "Provide advisory and consultative service to stakeholders.",
-   "Capture and record data on SAP EHS.",
+   "Capture data on SAP EHS.",
    "Understand relevant health legislation.",
-   "Understand Eskom policies and procedures.",
+   "Know Eskom policies and procedures.",
    "Manage sickness and absenteeism.",
    "Manage wellness service provider contracts.",
-   "Understand medical aid scheme chronic disease management."
+   "Understand medical aid schemes."
   ],
   "requirements": [
    "Bachelor of Nursing at NQF8 with 480 credits.",
@@ -30,11 +30,8 @@
    "Registered with South African Nursing Council (SANC)."
   ],
   "documents": [],
-  "about_employer": "Eskom provides occupational health and primary health services according to its health policies and legal requirements.",
-  "mistakes": [
-   "Not having a Dispensing Licensing Certificate. Ensure you include this in your application. Not being registered with SANC. Make sure your registration number is included in your application."
-  ]
+  "about_employer": ""
  },
  "draft": null,
- "rules": 2
+ "rules": 4
 }

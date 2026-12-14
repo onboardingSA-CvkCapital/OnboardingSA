@@ -1,23 +1,23 @@
 {
  "id": "PSV-2026-44-253",
- "hash": "58775ead04870ad3",
+ "hash": "c73c46b1e2a4a2ba",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
+ "written": "2026-12-14",
+ "tries": 2,
  "failed": false,
  "verified": true,
  "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Water and Sanitation is hiring an Artisan Foreman Grade A (Mechanical) in Tugela Vaal. The role involves supervising technical design, maintenance, and repair of mechanical and electrical equipment.",
-  "read_first": "Applicants must have a Trade Test Certificate in Fitter and Turner. They must have 5 years post qualification experience. A valid unexpired driver’s license is required. Use the new Z83 form and quote reference number 211226/18 when applying.",
+  "intro": "The Department of Water and Sanitation is hiring an Artisan Foreman Grade A (Mechanical) in Tugela Vaal. The job involves supervising technical design, production, and maintenance of mechanical and electrical equipment.",
+  "read_first": "Applicants must have a Trade Test Certificate in Fitter and Turner. They must have 5 years of post qualification experience. A valid unexpired driver’s license is required. They must be able to work independently and in a team.",
   "duties": [
    "Supervise technical design and production of technical services",
    "Supervise and produce design according to specifications",
    "Produce objects with material and equipment according to job specification",
    "Supervise the maintenance of technical services",
    "Repair mechanical/electrical equipment structures according to standards",
-   "Service and maintain equipment according to schedule",
+   "Service/maintain equipment according to schedule",
    "Perform administrative and related functions",
    "Update register on maintained and repaired faults",
    "Compile and submit reports as required",
@@ -26,7 +26,7 @@
   "requirements": [
    "An appropriate Trade Test Certificate in Fitter and Turner",
    "5 years post qualification experience required as an Artisan",
-   "Disclosure of a valid unexpired driver’s license",
+   "The disclosure of a valid unexpired driver’s license",
    "Knowledge of legal compliance",
    "Computer literacy",
    "Team leadership",
@@ -38,15 +38,11 @@
    "Problem solving and analysis, decision making, creativity, self-management, customer focus and responsiveness"
   ],
   "documents": [
-   "new Z83 form",
+   "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is looking for someone to work in Infrastructure Management: Central Operation Cd: Water Resource Infrastructure Operations and Maintenance Dir: Operations Central Div: Maintenance.",
-  "mistakes": [
-   "Including computer literacy in requirements. The advert says 'computercomputer literacy' which is likely a typo. Correct it to 'computer literacy'.",
-   "Mentioning the Z83 form in the requirements section. The advert says to use the new Z83 form, but it is not a requirement. Remove it from the requirements list.",
-   "Including 'sound interpersonal and leadership skills' in requirements. The advert says 'sound interpersonal and leadership skills', but it is not a requirement. Remove it from the requirements list."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "draft": null,
+ "rules": 4
 }

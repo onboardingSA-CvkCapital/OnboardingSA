@@ -1,25 +1,27 @@
 {
  "id": "PSV-2026-44-768",
- "hash": "4f506cc92921935e",
+ "hash": "4c36f5eca73f8b51",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
+ "written": "2026-12-14",
+ "tries": 2,
  "failed": false,
+ "verified": true,
+ "model_error": false,
  "problems": [],
  "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring 8 Road Workers. The job involves routine maintenance and construction work on roads and related infrastructure.",
-  "read_first": "Applicants must have a qualification at NQF Level 04 as recognized by SAQA. They must also have knowledge of relevant Acts and Regulations.",
+  "read_first": "Applicants must have a qualification at NQF Level 04 as recognized by SAQA. No experience, compulsory registration, specific licence, place of residence or age requirement is stated.",
   "duties": [
-   "Maintain roads, sidewalks and resting areas",
    "Construct culverts and side drains",
    "Erect and maintain steel guardrails and gabions",
    "Build road earth and layer works",
-   "Surfacing and pothole patching",
-   "Install road signs, distance markers and barricade work areas",
+   "Clean and maintain roads, sidewalks and resting areas",
+   "Surface and patch potholes",
+   "Install road fencing and lay pipes",
    "Set road markings and road studs",
+   "Install road signs, distance markers and barricade work areas",
    "Crush road material",
-   "Clear bushes and cut grass",
-   "Lay road fencing and pipes"
+   "Clear bushes and cut grass"
   ],
   "requirements": [
    "Qualification at NQF Level 04 as recognized by SAQA",
@@ -27,9 +29,7 @@
    "Operating roads machinery",
    "Health and safety measures",
    "Working procedures in respect of roads environment",
-   "Decision making",
-   "Creativity",
-   "Communication",
+   "Acts and regulations, decision making, creativity, communication",
    "Planning and organizing",
    "Team player"
   ],
@@ -37,14 +37,8 @@
    "Z83 form",
    "Detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for road maintenance and construction in the province.",
-  "mistakes": [
-   "Not quoting the correct reference numbers. Include all reference numbers when applying.",
-   "Not using the new Z83 form. Always use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
-  ]
+  "about_employer": ""
  },
  "draft": null,
- "verified": true,
- "rules": 2
+ "rules": 4
 }

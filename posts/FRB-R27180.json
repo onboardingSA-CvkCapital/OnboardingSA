@@ -1,15 +1,45 @@
 {
  "id": "FRB-R27180",
- "hash": "ea4eface11127f05",
+ "hash": "b0f515fc7b6afbe7",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": null
+ "written": "2026-12-14",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "FirstRand is hiring a Community Advisor Pipeline for FNB. The role is full-time and based in various locations. The Community Advisor helps customers by providing excellent service and supporting business growth.",
+  "read_first": "Applicants must have a minimum Grade 12/NQF Level 4 qualification. 1 to 3 years of experience in customer-facing environments is required. No specific location is mentioned.",
+  "duties": [
+   "Serve customers promptly and professionally",
+   "Deliver excellent customer experience",
+   "Achieve net profit growth through sales and service support",
+   "Manage customer migration to digital channels",
+   "Grow customer account base",
+   "Identify cross-sell opportunities",
+   "Track and control sales activities",
+   "Track and control service activities",
+   "Provide efficient administration through planning and reporting",
+   "Check transactions daily to process new business applications"
+  ],
+  "requirements": [
+   "Minimum Qualification: Grade 12/NQF Level 4",
+   "Preferred Qualification: NQF Level 5 Certificate in Banking, Business Administration, Customer Service, or related fields recognized by FAIS",
+   "1 to 3 years of experience in customer-facing environments, service delivery, or client support within financial services",
+   "Excellent communication and relationship-building skills",
+   "Confidence in guiding customers toward digital and Self-Service solutions",
+   "Ability to identify sales opportunities and support portfolio growth",
+   "High levels of accuracy, discipline, and adherence to process",
+   "Strong organising, planning, and time-management capability",
+   "Commitment to delivering consistent, exceptional service",
+   "A customer-facing role within the FNB Points of Presence network",
+   "Exposure to digital enablement, customer engagement, and frontline service practices",
+   "Ongoing learning and development aligned to service, sales, and operational excellence"
+  ],
+  "documents": [],
+  "about_employer": ""
+ },
+ "draft": null,
+ "rules": 4
 }

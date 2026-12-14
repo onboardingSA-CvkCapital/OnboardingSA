@@ -2,49 +2,51 @@
  "id": "PSV-2026-44-89",
  "hash": "7a64adc65db255cb",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A valid driver’s license is required.",
-  "not supported by the advert: A Pre-entry certificate into SMS as endorsed by NSG is compulsory.",
-  "not supported by the advert: certified documents/copies of qualifications",
-  "not supported by the advert: other relevant documents"
+  "not supported by the advert: A Pre-entry certificate into SMS as endorsed by NSG is required."
  ],
  "post": null,
  "draft": {
   "intro": "The Department of Higher Education and Training is looking for a Director: Information Technology Infrastructure Support and Operations in Pretoria. The role involves leading ICT infrastructure, networks, systems and user support across the Department.",
-  "read_first": "Applicants must have a Bachelor’s Degree or Advanced Diploma (NQF Level 7) in Information Technology or related field. They must have at least 5 years’ experience in a managerial role. A valid driver’s license is required. A Pre-entry certificate into SMS as endorsed by NSG is compulsory.",
+  "read_first": "Applicants must have a Bachelor’s Degree or Advanced Diploma (NQF Level 7) in Information Technology or related field. They must have at least 5 years’ experience in a managerial role. A valid driver’s license is required. A Pre-entry certificate into SMS as endorsed by NSG is required.",
   "duties": [
-   "Lead ICT infrastructure strategy and operations"
+   "Lead ICT infrastructure, networks, systems and user support.",
+   "Keep ICT services reliable, secure and efficient.",
+   "Develop and implement ICT infrastructure strategy.",
+   "Ensure availability, reliability and performance of ICT systems.",
+   "Oversee network, server and data centre management.",
+   "Ensure effective IT support services.",
+   "Monitor system uptime and service delivery standards.",
+   "Implement incident and problem management processes.",
+   "Implement ICT security controls.",
+   "Manage business continuity and disaster recovery plans."
   ],
-  "Ensure ICT services are reliable, secure and efficient across the Department”, ": "Manage ICT operations and support services",
-  "Implement incident and problem management processes”, ": "Ensure ICT security, continuity and compliance",
-  "Manage risks related to infrastructure and operations”, ": "Manage vendors and contracts",
-  "Ensure adherence to SLAs”, ": "Manage all resources of the Directorate",
-  "Manage the Directorate’s budget and team”, ": "Monitor performance and build capacity",
   "requirements": [
-   "An appropriate Bachelor’s Degree/Advanced Diploma (NQF Level 7) in Information Technology/Computer Science or related qualification"
+   "An appropriate Bachelor’s Degree/Advanced Diploma (NQF Level 7) in Information Technology/Computer Science or related qualification.",
+   "At least 5 years’ of experience at a middle/Senior Managerial level in ICT environment.",
+   "Knowledge of ICT Infrastructure and Operations Management.",
+   "Knowledge of ICT Governance and Policy Frameworks.",
+   "Knowledge of Information Security and Cybersecurity.",
+   "Knowledge of IT Service Management (ITSM).",
+   "Knowledge of Infrastructure Architecture and Integration.",
+   "Knowledge of Project and Programme Management.",
+   "Knowledge of Financial and Resource Management.",
+   "Knowledge of Contract and Vendor Management, and Public Service Regulatory Environment.",
+   "Skills in Strategic Leadership.",
+   "Skills in Decision-Making and Problem-Solving."
   ],
-  "At least 5 years’ of experience at a middle/Senior Managerial level in ICT environment”, ": "Knowledge of ICT Infrastructure and Operations Management",
-  "Knowledge of ICT Governance and Policy Frameworks”, ": "Knowledge of Information Security and Cybersecurity",
-  "Knowledge of IT Service Management (ITSM）”, ": "Knowledge of Infrastructure Architecture and Integration",
-  "Knowledge of Project and Programme Management”, ": "Knowledge of Financial and Resource Management",
-  "Knowledge of Contract and Vendor Management, and Public Service Regulatory Environment”, ": "Skills in Strategic Leadership",
-  "Skills in Decision-Making and Problem-Solving”, ": "Skills in Programme and Project Management",
-  "Skills in Stakeholder and Relationship Management”, ": "Skills in Financial Management",
-  "Skills in Risk Management, Communication Skills”, ": "Skills in Negotiation and Contract Management",
-  "Skills in Change Management, and People Management and Leadership Skills”, ": "Values of Professional, Client Oriented, Dedicated, Loyal, Integrity, Respect and Goal Driven",
-  "A valid driver’s license”, ": "Pre-entry certificate into SMS as endorsed by NSG",
   "documents": [
    "a detailed Curriculum Vitae",
    "a fully completed and signed Z83 form",
    "certified documents/copies of qualifications",
-   "other relevant documents"
+   "any other document where required"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

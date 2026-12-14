@@ -1,16 +1,19 @@
 {
  "id": "PSV-2026-44-725",
- "hash": "03fcdf735b2a0017",
+ "hash": "a98ecb7e89b7dff3",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
- "failed": false,
- "verified": true,
- "model_error": false,
- "problems": [],
- "post": {
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is looking for an Assistant Director: Lease & Municipal Services. The post is based in Waterberg district, Limpopo. The role involves managing accommodation, leases, rentals, and property inspections.",
-  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF Level 6 in Real Estate/BSc Property Studies/Property Valuation. They must have 03 years of experience in a supervisory role in property management. A valid driver’s license is required unless the applicant has a disability. They must be based in Limpopo.",
+  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF Level 6 in Real Estate/BSc Property Studies/Property Valuation. They must have 03 years of supervisory experience in property management. A valid driver’s license is required unless the applicant has a disability. They must be registered with SAQA.",
   "duties": [
    "Develop accommodation plans",
    "Manage and provide accommodation in the district",
@@ -43,6 +46,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

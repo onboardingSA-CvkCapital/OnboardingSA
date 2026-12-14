@@ -2,47 +2,44 @@
  "id": "TFG-16228",
  "hash": "1169b305f8c3ef2b",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Applicants must have experience in the Fashion retailing sector.",
-  "not supported by the advert: They must also have experience in scenario and promotional planning."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "TFG is hiring a Planning Manager based in Gauteng. The role involves working with internal and external stakeholders to ensure the effective delivery of the business plan.",
-  "read_first": "Applicants must have experience in the Fashion retailing sector. They must also have experience in scenario and promotional planning.",
+  "read_first": "Applicants must have experience in the Fashion retailing sector and experience in scenario and promotional planning. Preference will be given to candidates from designated groups in terms of the Employment Equity Act.",
   "duties": [
-   "Work with stakeholders to deliver the business plan.",
-   "Focus on long-term goals of the organisation.",
-   "Rebound from setbacks and adversity.",
-   "Develop and lead a team toward common objectives.",
-   "Establish and nurture relationships for beneficial partnerships.",
-   "Create an environment that encourages creativity.",
-   "Inspire and motivate individuals to go above and beyond.",
-   "Take accountability and ensure others meet performance targets.",
-   "Simplify complex situations.",
-   "Understand and navigate organisational dynamics."
+   "Work with internal and external stakeholders",
+   "Ensure effective delivery of the business plan",
+   "Focus on long-term goals and objectives",
+   "Rebound from setbacks and adversity",
+   "Develop and lead a group of individuals",
+   "Establish and nurture internal and external relationships",
+   "Create an environment that fosters creativity",
+   "Inspire, motivate and empower individuals",
+   "Take accountability and ensure others are held to account",
+   "Interpret and simplify complexities"
   ],
   "requirements": [
-   "Experience within an omni retail environment.",
-   "A history of achievement and delivering results within a fast-paced retail environment.",
-   "Experience in scenario and promotional planning.",
-   "Strong understanding of customer demographics.",
-   "Financial planning skills.",
-   "People management skills.",
-   "Coaching and mentoring skills.",
-   "Business Acumen.",
-   "Problem solving skills.",
-   "Lean and agile retailing principles.",
-   "Quick Responds.",
-   "Online Knowledge."
+   "Experience within an omni retail environment",
+   "A history of achievement and delivering results within a fast-paced retail environment",
+   "Experience in scenario and promotional planning",
+   "Strong understanding of customer demographics",
+   "Financial planning skills",
+   "People management skills",
+   "Coaching and mentoring skills",
+   "Business Acumen",
+   "Problem solving skills",
+   "Lean and agile retailing principles",
+   "Quick responses",
+   "Online Knowledge"
   ],
   "documents": [],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

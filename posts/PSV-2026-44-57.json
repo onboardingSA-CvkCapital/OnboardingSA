@@ -1,24 +1,25 @@
 {
  "id": "PSV-2026-44-57",
- "hash": "dfa23943afbb85c9",
+ "hash": "d8410c819bcfe924",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Registration with COIDA is compulsory."
+  "\"Registration with SAQA is not required\": the advert does not ask for this registration"
  ],
  "post": null,
  "draft": {
   "intro": "The Department of Employment and Labour is hiring a Senior Administration Officer: Employer Assessment Large Accounts. The post is based in Pretoria, Gauteng, and is permanent.",
-  "read_first": "Applicants must have an undergraduate qualification at NQF level 6 in specific fields. They must have 2 years’ experience in relevant areas. Registration with COIDA is compulsory.",
+  "read_first": "Applicants must have an undergraduate qualification at NQF level 6 in specific fields. They must have 2 years’ experience in relevant areas. Registration with SAQA is not required.",
   "duties": [
-   "Implement assessments of employer functions.",
-   "Review assessments and recommend revisions.",
+   "Implement assessments of employer’s functions.",
+   "Monitor assessments according to policies.",
+   "Review assessments and recommend changes.",
    "Verify correctness of assessments.",
-   "Implement corrective measures for audit findings.",
+   "Implement corrective measures.",
    "Supervise staff."
   ],
   "requirements": [
@@ -41,5 +42,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

@@ -2,16 +2,13 @@
  "id": "PSV-2026-44-121",
  "hash": "ea3ae44f3184a80f",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Land Reform and Rural Development is looking for a Principal Cadastral Officer in East London, Eastern Cape. The role involves managing and updating cadastral data and records.",
   "read_first": "Applicants must have a Grade 12 Certificate and a National Certificate in Geomatics or Survey Officer Certificate (NQF Level 5). They must have at least 6 years of geomatics experience. A valid driver’s licence is required.",
   "duties": [
@@ -19,12 +16,12 @@
    "Maintain and update cadastral records.",
    "Verify data for new land parcels.",
    "Update survey databases.",
-   "Capture historical documents.",
+   "Check mathematical consistency.",
+   "Attend to maintenance of cadastral documents.",
    "Cancel or withdraw documents as instructed.",
-   "Amend approved cadastral documents.",
-   "Archive new documents.",
-   "Issue cadastral records.",
-   "Refile returned records."
+   "Deduct and endorse documents.",
+   "Handle complex amendments.",
+   "Archive approved documents."
   ],
   "requirements": [
    "A Grade 12 Certificate.",
@@ -46,5 +43,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

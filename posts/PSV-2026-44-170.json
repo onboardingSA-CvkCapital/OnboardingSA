@@ -1,35 +1,32 @@
 {
  "id": "PSV-2026-44-170",
- "hash": "0ce96060c91dfbb5",
+ "hash": "221538ccc1d3fade",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "NQQ is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "The Office of the Chief Justice is hiring a Supply Chain Management Clerk in Labour And Labour Appeals Court Cape Town. The role involves managing supply chain processes and supporting procurement activities.",
-  "read_first": "Applicants must have a Grade twelve (12) certificate or equivalent qualification at NQQ level four (4) as recognised by SAQA. A National Diploma in Supply Chain Management or equivalent qualification with 360 credits as recognised by SAQA is an added advantage.",
+ "problems": [],
+ "post": {
+  "intro": "The Office of the Chief Justice wants a Supply Chain Management Clerk. The post is based in Labour and Labour Appeals Court Cape Town. The role involves managing supply chain processes and supporting financial operations.",
+  "read_first": "Applicants must have a Grade twelve certificate or equivalent qualification at NQF level four as recognised by SAQA. A National Diploma in Supply Chain Management or equivalent qualification with 360 credits as recognised by SAQA is an added advantage. At least 1 year experience in Supply Chain Management environment and a valid driver’s licence is an added advantage.",
   "duties": [
-   "Verify invoices for quantity, price, VAT, item description and supplier details.",
-   "Capture correct information on Logis.",
-   "Attach relevant documents to the Creditor Payment Advice.",
+   "Verify invoices on quantity, price, VAT, item description and supplier details.",
+   "Capture correct information on Logis for creditor payment advice.",
    "Maintain a register of all payments processed.",
-   "Provide information on the state of Department’s creditors to the Director: Court Operations.",
+   "Provide information on the state of Department’s creditors to relevant officials.",
    "Maintain and update the Procurement Status Report.",
-   "Compile and maintain records (asset records/database).",
    "Check and issue furniture, equipment and accessories.",
    "Identify redundant, nonserviceable and obsolete equipment for disposal.",
-   "Verify asset register."
+   "Verify asset register and implement preference points system.",
+   "Provide secretariat or logistical support during bid consideration and contracts conclusion.",
+   "Check for VAT number and distribute store items."
   ],
   "requirements": [
    "A Grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA.",
-   "A National Diploma in Supply Chain Management or equivalent qualification with 360 credits as recognised by SAQA is an added advantage.",
-   "At least 1 year experience in Supply Chain Management environment and a valid driver’s will serve as an added advantage.",
+   "A National Diploma in Supply Chain Management or equivalent qualification with 360 credits as recognised by SAQA will serve as an added advantage.",
+   "At least 1 year experience in Supply Chain Management environment and a valid driver’s licence will serve as an added advantage.",
    "Basic knowledge of financial functions.",
    "Practices as well as the ability to capture data.",
    "Operate computer and collate financial statistics.",
@@ -45,5 +42,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

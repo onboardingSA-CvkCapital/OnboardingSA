@@ -1,30 +1,39 @@
 {
  "id": "PSV-2026-44-330",
- "hash": "ef621b768bc95cd1",
+ "hash": "ebdebf9f5d26293f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-14",
  "tries": 1,
  "failed": false,
+ "verified": true,
+ "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a Gisc Technologist Grade A - C. The post is based in Glen Research and Development and is permanent.",
-  "read_first": "Applicants must have a Bachelor’s degree (NQF 7) in GISc or relevant qualification. They must have at least 3 years’ experience post qualification. They must be registered with SAGC as a GISc Technologist.",
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring a GISc Technologist Grade A-C. The post is based in Glen Research and Development, Free State. The role involves working with geographic information systems.",
+  "read_first": "Applicants must have a Bachelor’s degree (NQF 7) in GISc or related field. They must have at least 3 years’ experience after qualification. They must be registered compulsorily with SAGC. A valid driver’s license is required.",
   "duties": [
-   "Collect and capture data from various formats and sources. Provide technical support relating to software and data usage. Apply geo-referencing, datum and projection transformations. Promote and participate in stakeholder relations. Design, develop and create geo-databases, maps and other related project. Verify spatial data and compile report as required. Maintain GISc Unit effectiveness by providing access to Spatial Information and Geographic Information Services. Train end users on skills regarding to GISc. Conduct research on GISc including research, investigate and advice on new GIS technologies."
+   "Collect and capture data from various formats and sources.",
+   "Provide technical support for GISc software and data.",
+   "Apply geo-referencing and projection transformations.",
+   "Promote stakeholder relations.",
+   "Design and create geo-databases, maps and projects.",
+   "Verify spatial data and compile reports.",
+   "Maintain GISc Unit effectiveness by providing access to spatial information.",
+   "Train end users on GISc skills.",
+   "Conduct research on GISc technologies."
   ],
   "requirements": [
-   "Bachelor’s degree (NQF 7) in GISc or relevant qualification as recognized by SAQA. At least 3 years’ experience post qualification (experience in geographical information support services). Compulsory Registration with SAGC (previously known as PLATO) as a GISc Technologist. A valid driver’s license."
+   "Bachelor’s degree (NQF 7) in GISc or relevant qualification as recognized by SAQA.",
+   "At least 3 years’ experience post qualification (experience in geographical information support services).",
+   "Compulsory Registration with SAGC (previously known as PLATO) as a GISc Technologist.",
+   "A valid driver’s license."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is based in Glen Research and Development.",
-  "mistakes": [
-   "Not quoting the reference number GIS/2026. Quote the reference number when applying.",
-   "Not using the new Z83 form. Use the new Z83 form when submitting your application.",
-   "Not attaching a detailed CV. Attach a detailed CV with your application."
-  ]
+  "about_employer": ""
  },
- "verified": true
+ "draft": null,
+ "rules": 4
 }

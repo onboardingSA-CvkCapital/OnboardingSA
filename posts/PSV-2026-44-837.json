@@ -1,30 +1,25 @@
 {
  "id": "PSV-2026-44-837",
- "hash": "4166a47c88a001d6",
+ "hash": "2f78095b4089c497",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Psychologist in Transversal Services. The post is based in Head Office, Mpumalanga, and is permanent.",
-  "read_first": "Applicants must have a Master’s qualification NQF 9 in Psychology, as recognised by SAQA. They must also have completed an approved internship and be registered with the Health Professions Council of South Africa (HPCSA). Minimum 3 years’ experience in an Employee Health and Wellness environment is required.",
+ "written": "2026-12-14",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Psychologist for a permanent post at the Head Office. The role involves providing psychological support and developing employee wellness programs.",
+  "read_first": "Applicants must have a Master’s qualification NQF 9 in Psychology, registered with the Health Professions Council of South Africa (HPCSA). They must also have 3 years’ experience in an Employee Health and Wellness environment.",
   "duties": [
    "Provide psychological support to employees.",
    "Develop and implement employee health and wellness strategies.",
    "Facilitate and coordinate special programmes.",
    "Compile content for healthy lifestyle awareness information.",
-   "Administer the unit.",
-   "Render EHW technical support to districts."
+   "Administer the unit and render EHW technical support to districts."
   ],
   "requirements": [
-   "Grade 12.",
-   "Recognised Master’s qualification NQF 9 in Psychology as recognised by SAQA.",
+   "Grade 12 plus a recognised Master’s qualification NQF 9 as recognised by SAQA in Psychology.",
    "Complete an approved internship.",
    "Register with the Health Professions Council of South Africa (HPCSA). 3 years’ experience in an Employee Health and Wellness environment.",
    "Strong supervisory skills.",
@@ -43,10 +38,10 @@
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
-   "driver's license",
-   "Z83 form"
+   "driver's license"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

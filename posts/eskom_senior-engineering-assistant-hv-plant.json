@@ -1,15 +1,15 @@
 {
  "id": "eskom_senior-engineering-assistant-hv-plant",
- "hash": "ab40507dde528f78",
+ "hash": "fd3acf1d391be2a3",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 2,
+ "written": "2026-12-14",
+ "tries": 1,
  "failed": false,
  "verified": true,
  "model_error": false,
  "problems": [],
  "post": {
-  "intro": "Eskom is hiring a Senior Engineering Assistant HV PLANT. The role is based in South Africa, Mpumalanga. The job involves maintaining and operating high voltage plant and associated equipment.",
+  "intro": "Eskom is looking for a Senior Engineering Assistant HV PLANT. The role is based in South CLN, Mpumalanga. The job involves maintaining and operating high voltage plant and associated equipment.",
   "read_first": "Applicants must have a Trade Certificate Electrical (Light Current/ Heavy Current) at NQF4 with 120 credits. They must have 3 years of electrical experience.",
   "duties": [
    "Execute maintenance on high voltage plant.",
@@ -21,25 +21,22 @@
    "Provide documentation and configuration management."
   ],
   "requirements": [
-   "Qualification(s): Trade Certificate Electrical (Light Current/ Heavy Current) at NQF4 with 120 credits.",
-   "Experience: 3 Years -Electrical experience.",
-   "Skills and Competencies Required: Behavioural: Integrity, Honesty, Trustworthiness, Professionalism, Leadership, Coaching, Mentoring, Team Player, Developing.",
-   "Knowledge: Plant, equipment, Local operating procedures requirements.",
+   "Trade Certificate Electrical (Light Current/ Heavy Current) at NQF4 with 120 credits. 3 Years -Electrical experience.",
    "Certificate to execute maintenance according to HV plant verification requirements.",
    "Planning procedures.",
    "Operating procedures.",
+   "Switchgear maintenance according to HV plant certification requirements.",
    "Work site requirements.",
    "Operating Regulations for High Voltage Systems (ORHVS) and Occupational Health and Safety (OHS) Act.",
-   "Skills: Organising and planning.",
+   "Skills in organising and planning.",
    "Computer literate.",
-   "Analytical."
+   "Analytical.",
+   "Communication.",
+   "Coordinating."
   ],
   "documents": [],
-  "about_employer": "Eskom is the state-owned electricity distribution company in South Africa.",
-  "mistakes": [
-   "Including skills and competencies not listed in the advert. Remove skills like 'Computer literate', 'Analytical', 'Communication', and 'Coordinating'. Mentioning knowledge areas not in the advert. Remove 'Work site requirements', 'Operating Regulations for High Voltage Systems (ORHVS) and Occupational Health and Safety (OHS) Act'. Including certificate requirements not in the advert. Remove 'Certificate to execute maintenance according to HV plant verification requirements' and 'Switchgear maintenance according to HV plant certification requirements'."
-  ]
+  "about_employer": ""
  },
  "draft": null,
- "rules": 2
+ "rules": 4
 }

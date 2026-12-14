@@ -1,44 +1,45 @@
 {
  "id": "PSV-2026-44-706",
- "hash": "43f786e30d5af73b",
+ "hash": "c57e172ba6d6eeb1",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Valid driver’s license with the exception of applicants with disabilities."
+  "not supported by the advert: Valid driver’s license with the exception of applicants with disabilities.",
+  "not supported by the advert: Knowledge and Skills: Sound and indepth knowledge of relevant prescripts, application of the legislative framework governing the Public Service such as: Public Finance Management Act, Treasury Notes Labour Relations Act Public Service Act Promotion of Access to Information Act Public Service Regulations, negotiation skill, presentation skill, motivation skill, people management, financial solving Planning & organizing, time management, strategic planning Policy analysis and development, research Good communication skills, group dynamics, diversity management, co-ordination skills, leadership skills Change and knowledge management, innovation"
  ],
  "post": null,
  "draft": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Director: Procurement Management. The post is based in Polokwane and involves managing procurement planning and infrastructure projects.",
-  "read_first": "Applicants must have a Grade 12/Matric and a qualification at NQF level 7 in Bachelor of commerce/Financial Management/Supply Chain Management/Purchasing/Logistics and Inventory Management. They must have 05 years of experience at middle/senior managerial level.",
+  "read_first": "Applicants must have a Grade 12/Matric and a NQF level 7 qualification in Bachelor of commerce/Financial Management/Supply Chain Management/Purchasing/Logistics and Inventory Management. They must have 05 years of experience in middle or senior management.",
   "duties": [
    "Manage infrastructure projects demand and procurement planning.",
-   "Monitor and manage the development of the procurement plan.",
-   "Develop budget projection as per the departmental needs analysis.",
-   "Develop and manage market analysis strategies and processes.",
-   "Develop a purchasing strategy for the department.",
-   "Manage and provide supplier database.",
-   "Manage infrastructure projects acquisition services.",
+   "Develop budget projections.",
+   "Develop market analysis strategies.",
+   "Develop a purchasing strategy.",
+   "Manage supplier database.",
    "Manage bids administration.",
-   "Manage and monitor the consolidation of requests for invitation of bids and quotation.",
-   "Monitor bids documents adherence to National Treasury format for Standard Bidding Documents (SBD’s) and other regulatory bodies."
+   "Monitor bids documents for National Treasury format.",
+   "Provide secretariat services for tender briefings.",
+   "Manage procurement plan development.",
+   "Monitor contract performance."
   ],
   "requirements": [
    "Grade 12/Matric.",
-   "Qualification at NQF level 7 in Bachelor of commerce/Financial Management/Supply Chain Management/Purchasing/Logistics and Inventory Management recognised by SAQA. 05 years of experience at middle/senior managerial level.",
-   "Valid driver’s license with the exception of applicants with disabilities.",
-   "Knowledge and Skills: Sound and indepth knowledge of relevant prescripts.",
-   "Application of the legislative framework governing the Public Service such as: Public Finance Management Act.",
-   "Treasury Notes.",
-   "Labour Relations Act.",
-   "Public Service Act.",
-   "Promotion of Access to Information Act.",
-   "Public Service Regulations.",
-   "Negotiation skill.",
-   "Presentation skill."
+   "Qualification at NQF level 7 in Bachelor of commerce/Financial Management/Supply Chain Management/Purchasing/Logistics and Inventory Management. 05 years of experience at middle/senior managerial level.",
+   "Valid driver’s license.",
+   "Knowledge of Public Finance Management Act.",
+   "Knowledge of Labour Relations Act.",
+   "Knowledge of Public Service Act.",
+   "Knowledge of Promotion of Access to Information Act.",
+   "Knowledge of Public Service Regulations.",
+   "Negotiation skills.",
+   "Presentation skills.",
+   "Motivation skills.",
+   "People management."
   ],
   "documents": [
    "Z83 form",
@@ -46,5 +47,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

@@ -1,27 +1,34 @@
 {
  "id": "PSV-2026-44-97",
- "hash": "2c40f1e1c0a836a6",
+ "hash": "2e53d6fcc5dbeb1f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Higher Education and Training is hiring three Principal posts in Community Education and Training Colleges. These are permanent roles based in KZN CET College, Mpumalanga CET College, and Western Cape CET College.",
-  "read_first": "Applicants must have a Bachelor’s Degree or Advanced Diploma at NQF Level 7 in Education, Public, Business Administration, or related field. They must have at least 5 years’ experience in Post School Education and Training and 5 years at middle or senior managerial level.",
+ "problems": [
+  "not supported by the advert: A relevant postgraduate qualification in the Post Schooling Education and Training sector will be an added advantage.",
+  "not supported by the advert: A valid driver’s license is required.",
+  "not supported by the advert: certified documents/copies of qualifications",
+  "not supported by the advert: other relevant documents",
+  "not supported by the advert: supporting documents such as a comprehensive CV"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Higher Education and Training is hiring 3 Principal posts in CET Colleges. These are permanent posts based in KZN, Mpumalanga and Western Cape. The job involves managing college operations and ensuring effective governance.",
+  "read_first": "Applicants must have a Bachelor’s Degree or Advanced Diploma (NQF Level 7) in Education, Public or Business Administration. They must have at least 5 years’ experience in Post School Education and Training and 5 years’ experience in middle or senior management. A valid driver’s license is required.",
   "duties": [
-   "Drive college governance frameworks and systems.",
+   "Manage college governance systems.",
    "Build an effective management team.",
-   "Fulfil the role of accounting officer.",
-   "Establish human resource and stakeholder engagement systems.",
-   "Create a management decision-making platform.",
-   "Lead vocational and occupational curriculum development.",
-   "Operate business partnerships for student placements.",
-   "Manage a student support framework.",
-   "Manage college infrastructure and estate.",
-   "Facilitate programme articulation and upward progression."
+   "Handle college finances and supply chain.",
+   "Manage human resources and stakeholder engagement.",
+   "Create a decision-making platform.",
+   "Develop vocational curricula and monitor quality.",
+   "Build business partnerships for student placements.",
+   "Manage student support systems.",
+   "Manage college infrastructure.",
+   "Facilitate programme articulation."
   ],
   "requirements": [
    "An appropriate Bachelor’s Degree/Advanced Diploma (NQF Level 7) in Education/Public/Business Administration or related qualification.",
@@ -29,25 +36,22 @@
    "At least 5 years’ experience within the Post School Education and Training sector and 5 years’ experience at middle/senior managerial level.",
    "Successful completion of the Nyukela Public Service SMS Pre-entry Programmed as endorsed by NSG.",
    "Extensive experience in college/education institution management, strategy management, education management, human resource management, and development.",
-   "Proven management skills in strategic, operational, and financial management plans.",
+   "Proven management skills in strategic, operational, and financial management.",
    "Relevant work experience in training and development or a related environment.",
-   "Ability to design internal systems and controls for governance, financial management, and control.",
-   "Proven computer literacy in advanced MS Word, MS Excel, and MS PowerPoint.",
+   "Ability to design internal systems for governance, financial management, and control.",
+   "Proven computer literacy in MS Word, MS Excel, and MS PowerPoint.",
    "Proven report writing and presentation skills.",
-   "Sound knowledge of the public CET college sector and its regulatory and legislative framework.",
-   "Knowledge of education and institutional management principles, methodologies, and procedures."
+   "Sound knowledge of the public CET college sector and its regulatory framework.",
+   "Knowledge of education and institutional management principles."
   ],
   "documents": [
-   "a detailed Curriculum Vitae",
+   "a detailed CV",
    "a fully completed and signed Z83 form",
-   "certified documents/copies of qualifications and other relevant documents"
+   "certified documents/copies of qualifications",
+   "other relevant documents",
+   "supporting documents such as a comprehensive CV"
   ],
-  "about_employer": "The Department of Higher Education and Training is committed to providing equal opportunities and practising affirmative action employment. It aims to promote equity in terms of race, gender, and disability through the filling of this post with a candidate whose appointment will promote representativity.",
-  "mistakes": [
-   "Not completing the Z83 form correctly. Use the new Z83 form and follow the instructions on the DHET website.",
-   "Failing to include the Pre-entry Certificate. Complete the Nyukela Public Service SMS Pre-entry Programmed as endorsed by NSG.",
-   "Not attaching a detailed CV. Include a comprehensive CV with your application."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 4
 }

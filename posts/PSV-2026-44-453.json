@@ -1,8 +1,8 @@
 {
  "id": "PSV-2026-44-453",
- "hash": "a83825a26da793f9",
+ "hash": "09ba8e1dfa3eb7e5",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
@@ -10,19 +10,19 @@
  "problems": [
   "not supported by the advert: No experience is required.",
   "not supported by the advert: No registration is needed.",
-  "not supported by the advert: No licence is required.",
-  "not supported by the advert: No specific place of residence is mentioned.",
-  "not supported by the advert: No age is mentioned."
+  "not supported by the advert: No specific licence is required.",
+  "not supported by the advert: No mention of where you must live.",
+  "not supported by the advert: No age limit."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring Registry Clerks. The posts are based in Vhembe District, Sekhukhune District, and Mopani District. The job involves providing registry services and managing records.",
-  "read_first": "Applicants must have a Grade 12 qualification. No experience is required. No registration is needed. No licence is required. No specific place of residence is mentioned. No age is mentioned.",
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring Registry Clerks. These are permanent posts based in Vhembe, Sekhukhune and Mopani districts. The job involves providing registry services and managing records.",
+  "read_first": "Applicants must have a Grade 12 qualification. No experience is required. No registration is needed. No specific licence is required. No mention of where you must live. No age limit.",
   "duties": [
    "Provide registry services.",
    "Provide registry counter services.",
    "Handle incoming and outgoing correspondence.",
-   "Manage filing and record systems.",
+   "Manage filing and record keeping.",
    "Use office machines for registry tasks.",
    "Process documents for archiving or disposal."
   ],
@@ -43,5 +43,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

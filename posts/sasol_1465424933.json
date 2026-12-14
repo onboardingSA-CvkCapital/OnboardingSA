@@ -2,43 +2,41 @@
  "id": "sasol_1465424933",
  "hash": "05ef604a2672614a",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Diploma in quality management (wish)"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Sasol is looking for a QA/QC Inspector in Secunda, Mpumalanga. The role involves ensuring quality control and inspection of technical work according to specifications.",
-  "read_first": "Applicants must have Matric/N3 with Maths and Science. They must also have NQF4 (Mechanical). At least +4 years relevant experience is required.",
+  "read_first": "Applicants must have Matric/N3 with Maths and Science. They also need NQF4 (Mechanical). At least 4 years of relevant experience is required.",
   "duties": [
-   "Inspect all refurbishment PSV’s for quality",
-   "Control quality of jobs and clarify scope",
-   "Report all non-conformances",
-   "Maintain final store with proper sequencing and storage",
-   "Work with Inspection Department Inspectors",
-   "Package and deliver PSV’s",
-   "Talk with clients about required jobs",
-   "Do office administration",
-   "Communicate effectively",
-   "Train subordinates and junior staff"
+   "Inspect all refurbishment PSV’s for quality.",
+   "Check jobs for scope clarification.",
+   "Report non-conformances.",
+   "Maintain final store with sequencing and stacking.",
+   "Work with Inspection Department Inspectors.",
+   "Package and deliver PSV’s.",
+   "Liaise with clients about required work.",
+   "Do office administration.",
+   "Communicate effectively.",
+   "Train subordinates and junior staff."
   ],
   "requirements": [
-   "Matric/N3 with Maths and Science (must)",
-   "NQF4 (Mechanical) must",
-   "Diploma in quality management (wish)",
-   "Computer Literate (minimum SAP, Excel and Word Experience)",
-   "+4 years relevant experience",
-   "Knowledge of Sasol specification",
-   "SAP system experience",
-   "Material and spares identification experience",
-   "Sound knowledge of Valves shop and customer needs"
+   "Matric/N3 with Maths and Science (must).",
+   "NQF4 (Mechanical) must.",
+   "Diploma in quality management (wish).",
+   "Computer Literate (minimum SAP, Excel and Word Experience).",
+   "At least have an experience (PSV’s and Level glasses).",
+   "Knowledge of Sasol specification.",
+   "SAP system experience.",
+   "Material and spares identification experience.",
+   "Sound knowledge and understanding of Valves shop and needs of customer."
   ],
   "documents": [],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

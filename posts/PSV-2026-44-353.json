@@ -1,30 +1,34 @@
 {
  "id": "PSV-2026-44-353",
- "hash": "20b9d487d100cda1",
+ "hash": "e8e0a38c5b2948f9",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
+ "written": "2026-12-14",
+ "tries": 1,
  "failed": false,
  "verified": true,
  "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an HR Officer. The post is based in Glen Human Resource Administration. The role involves managing human resource administration practices.",
-  "read_first": "Applicants must apply via the e-Recruitment System. They must quote the reference number HRO/2026. They must use the new Z83 form. They must attach a detailed CV.",
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring HR Officers in Glen Human Resource Administration. These are permanent posts with a salary of R237,453 a year.",
+  "read_first": "Applicants must have a grade 12 certificate or equivalent. No experience is required.",
   "duties": [
-   "Manage recruitment and selection processes. Implement conditions of service. Handle termination of service. Address human resource administration enquiries."
+   "Implement human resource administration practices.",
+   "Handle recruitment and selection.",
+   "Verify qualifications.",
+   "Support interviews.",
+   "Manage probationary periods.",
+   "Implement conditions of service.",
+   "Address human resource enquiries."
   ],
   "requirements": [
    "A grade 12 certificate or equivalent. No experience required."
   ],
   "documents": [
-   "new Z83 form",
+   "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs (Free State).",
-  "mistakes": [
-   "Not quoting the reference number HRO/2026. Include the reference number HRO/2026 in your application. Not using the new Z83 form. Use the new Z83 form as specified."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "draft": null,
+ "rules": 4
 }

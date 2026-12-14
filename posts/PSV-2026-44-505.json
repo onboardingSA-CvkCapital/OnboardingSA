@@ -1,53 +1,39 @@
 {
  "id": "PSV-2026-44-505",
- "hash": "db5f229cfcc9cfc7",
+ "hash": "01e382925502e6fd",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Facilitate compilation of ward profile",
-  "not supported by the advert: Facilitate identification of service delivery cases",
-  "not supported by the advert: Facilitate identification of community concerns",
-  "not supported by the advert: Monitor household visits",
-  "not supported by the advert: Facilitate community engagement",
-  "not supported by the advert: Support service delivery processes",
-  "not supported by the advert: Track community feedback",
-  "not supported by the advert: Report on service delivery issues",
-  "not supported by the advert: Coordinate with local stakeholders",
-  "not supported by the advert: Maintain records of activities"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Local Coordinator in Makhado. The role involves supporting community development and service delivery.",
-  "read_first": "Applicants must have Matric and an undergraduate qualification (NQF Level 6) in Community Development, Public Administration or related. Minimum 2 years in Community Development Programme. Valid driver’s license is required, except for persons with disability.",
+  "read_first": "Applicants must have Matric and an undergraduate qualification (NQF Level 6) in Community Development, Public Administration or related field. Minimum 2 years in Community Development Programme. Valid driver’s license is required unless the applicant has a disability.",
   "duties": [
-   "Compile ward profiles"
+   "Compile ward profiles. Identify service delivery cases. Identify community concerns. Monitor household visits."
   ],
-  "Identify service delivery cases”, ": "Identify community concerns",
-  "Monitor household visits”, ": "Facilitate community engagement”, ",
-  "Support service delivery processes”, ": "Track community feedback”, ",
-  "Report on service delivery issues”, ": "Coordinate with local stakeholders”, ",
-  "Maintain records of activities”": "",
   "requirements": [
-   "Matric plus an undergraduate qualification (NQF Level 6) in Community Development, Public Administration or related as recognized by SAQA"
+   "Matric plus an undergraduate qualification (NQF Level 6) in Community Development, Public Administration or related as recognized by SAQA.",
+   "Minimum 2 years in Community Development Programme.",
+   "Valid driver’s license (with exception of person with disability).",
+   "Sound and in-depth knowledge of relevant prescripts.",
+   "Application of human resources.",
+   "Understanding of the legislative framework governing the Public Service such as: Employment Equity Act.",
+   "Skills Development Act.",
+   "Basic Conditions of Employment Act.",
+   "Labour Relations Act.",
+   "Public Service Act.",
+   "Administrative Justice Act.",
+   "Promotion of Access of Information Act."
   ],
-  "Minimum 2 years in Community Development Programme”, ": "Valid driver’s license (with exception of person with disability)”, ",
-  "Core And Process”, ": "Sound and in-depth knowledge of relevant prescripts”, ",
-  "Application of human resources as well as understanding of the legislative framework governing the Public Service such as: Employment Equity Act”, ": "Skills Development Act”, ",
-  "Basic Conditions of Employment Act”, ": "Labour Relations Act”, ",
-  "Public Service Act”, ": "Administrative Justice Act”, ",
-  "Promotion of Access of Information Act”, ": "Public Service Regulations and various Bargaining Council Resolutions”, ",
-  "Good communication skills (verbal & written)”, ": "Planning and organizing skills”, ",
-  "Interpersonal skills”, ": "Ability to work under pressure and be self-motivated”, ",
-  "Attention to details”": "",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

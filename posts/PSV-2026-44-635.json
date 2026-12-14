@@ -1,14 +1,16 @@
 {
  "id": "PSV-2026-44-635",
- "hash": "ae52e272e8b199d2",
+ "hash": "190dad0a7d6c961f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-14",
  "tries": 1,
  "failed": false,
+ "verified": true,
+ "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Health (Limpopo) is hiring Staff Nurse: Grade 1 to 3 (Shifts) posts. These are permanent roles in Tertiary, Regional and Specialised Hospitals across Limpopo.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus qualification for registration with the SANC as Staff Nurse. They must also be registered with the SANC as Enrolled Nurses.",
+  "intro": "The Department of Health (Limpopo) is hiring Staff Nurse: Grade 1 to 3 (Shifts) posts. These are permanent posts in Tertiary, Regional and Specialised Hospitals across Limpopo.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus qualification for registration with the SANC as Staff Nurse. They must be registered with the SANC as Enrolled Nurse. Experience must be at least 10 years for Grade 2 and at least 20 years for Grade 3.",
   "duties": [
    "Implement nursing care within the scope of practice for Enrolled Nurses"
   ],
@@ -25,14 +27,8 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is hiring for nursing posts in Tertiary, Regional and Specialised Hospitals.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as instructed.",
-   "Not attaching a detailed CV. Include a detailed CV with your application.",
-   "Not stating SANC registration number. Add your SANC registration number at the top of your CV."
-  ]
+  "about_employer": ""
  },
  "draft": null,
- "verified": true,
- "rules": 2
+ "rules": 4
 }

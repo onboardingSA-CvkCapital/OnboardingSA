@@ -1,42 +1,48 @@
 {
  "id": "PSV-2026-44-301",
- "hash": "cfe67fef0a8deed6",
+ "hash": "6e1901afee082d7f",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid Code 08 (B) Driving Licence is required."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Cooperative Governance & Traditional Affairs (Eastern Cape) is hiring 30 Community Development Workers. These posts are based in specific wards across the Eastern Cape. The role involves helping communities understand government programmes and supporting local development projects.",
-  "read_first": "Applicants must have a National Senior Certificate plus National Higher Certificate/Diploma (NQF Level 5). They must have 1 to 2 years of experience in related fields. A valid Code 08 (B) Driving Licence is required. No specific age, residence, or other conditions are mentioned.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Cooperative Governance & Traditional Affairs (Eastern Cape) is hiring 30 Community Development Workers. These are permanent posts in Amahlathi, Great Kei and Ngqushwa local municipalities. The role involves helping communities understand government programmes and managing stakeholder relationships.",
+  "read_first": "Applicants must have a National Senior Certificate plus National Higher Certificate/Diploma (NQF Level 5). They need 1 to 2 years of experience in community development. A valid Code 08 (B) Driving Licence is required.",
   "duties": [
-   "Share government and other information with community members",
-   "Receive feedback and pass it to the right people",
-   "Supervise volunteers or community members working on projects",
-   "Help communities understand government programmes",
-   "Coordinate between different departments and encourage better teamwork",
-   "Work with community-based organizations and other workers",
-   "Promote community participation and the Batho Pele principles",
-   "Alert communities about problems with basic services",
-   "Help implement government programmes and projects",
-   "Speak on behalf of communities with government and private sector groups"
+   "Give information to community members.",
+   "Listen to feedback and pass it on.",
+   "Supervise volunteers in community projects.",
+   "Help communities with development plans.",
+   "Work with different departments.",
+   "Talk to community groups.",
+   "Promote community involvement.",
+   "Report problems to service providers.",
+   "Help with government projects.",
+   "Speak for communities to government and donors."
   ],
   "requirements": [
-   "National Senior Certificate plus National Higher Certificate/Diploma (NQF Level 5)",
-   "1 to 2 years working experience in Community Development, Social Facilitation, Stakeholder Management and Community Concerns Resolution",
-   "Computer Literacy programmes",
-   "A valid Code 08 (B) Driving Licence"
+   "National Senior Certificate plus National Higher Certificate/Diploma (NQF Level 5). 1 to 2 years working experience in Community Development, Social Facilitation, Stakeholder Management and Community Concerns Resolution.",
+   "Computer Literacy programmes.",
+   "A valid Code 08 (B) Driving Licence.",
+   "Knowledge of Community Development Facilitation and Community participation process at Municipal level.",
+   "Understanding of government programmes and projects.",
+   "Must be able to interpret government policy to communities.",
+   "Good working relations with the community.",
+   "Positive attitude towards the public.",
+   "Team building skills, conflict management and interpersonal skills.",
+   "Creative thinking and innovative skills, communication and interpersonal skills.",
+   "Cultural sensitivity, being able to respect the culture, values and customs of the community, recognising the important role, cultural, historical and social factors play as an integral part of balance development.",
+   "Adult educational skills, being able to teach experientially using participatory techniques."
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

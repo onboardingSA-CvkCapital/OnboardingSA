@@ -1,33 +1,32 @@
 {
  "id": "PSV-2026-44-665",
- "hash": "0f9ab4678c64b983",
+ "hash": "aa6be7d42aa40d9c",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
- "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Office of the Premier (Limpopo) is hiring an Administrative Officer: Transaction Management in Polokwane. The job involves managing compliance, requisitions and official records.",
-  "read_first": "You must have a National Senior Certificate and an undergraduate degree in Supply Chain, Logistics or Financial Management. You need at least 2 years’ experience in the field.",
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Office of the Premier (Limpopo) is looking for an Administrative Officer: Transaction Management in Polokwane. The role involves managing compliance and administrative tasks related to transactions.",
+  "read_first": "Applicants must have a National Senior Certificate and an undergraduate qualification at NQF level 6 in Supply Chain, Logistics, Financial Management or related field. At least 2 years’ experience in Supply Chain or Logistics Management is needed.",
   "duties": [
-   "Administer compliance with regulations. Capture requisitions on LOGIS. Administer official registers and documentation."
+   "Administer compliance with Mandatory Regulations"
   ],
+  "Capture requisitions on LOGIS system”, ": "Administer official registers and documentation",
   "requirements": [
-   "A National Senior Certificate.",
-   "An undergraduate qualification (NQF level 6) in Supply Chain/Logistics/Financial Management or equivalent.",
-   "Qualification must be recognized by the South African Qualification Authority (SAQA).",
-   "At least 2 years’ experience in Supply Chain/Logistics Management."
+   "National Senior Certificate"
   ],
+  "Undergraduate qualification at NQF level 6 in Supply Chain/Logistics/Financial Management or equivalent qualification in related field as recognized by SAQA”, ": "At least 2 years’ experience in Supply Chain/Logistics Management",
   "documents": [
    "Curriculum Vitae (CV) in PDF",
    "Z83 application form"
   ],
-  "about_employer": "The Office of the Premier (Limpopo) is based in Polokwane and offers a permanent position.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the correct form available from government websites. Sending documents in formats other than PDF. Only send CVs in PDF."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 4
 }

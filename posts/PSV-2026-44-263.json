@@ -1,36 +1,47 @@
 {
  "id": "PSV-2026-44-263",
- "hash": "6b573cb07c20dc2e",
+ "hash": "f7577437a31e0446",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation is hiring a Finance Clerk Production in Port Elizabeth, Eastern Cape. The role involves managing financial records and supporting payroll and cashier functions.",
+ "problems": [
+  "not supported by the advert: No experience years are mentioned.",
+  "not supported by the advert: No compulsory registration is required.",
+  "not supported by the advert: No specific licence is needed.",
+  "not supported by the advert: No mention of where you must live or age."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is hiring a Finance Clerk Production in Port Elizabeth. The role involves handling payroll, invoices, and financial records for the Southern Operations area.",
   "read_first": "Applicants must have a Senior/Grade 12 certificate with accounting as a passed subject. No experience years are mentioned. No compulsory registration is required. No specific licence is needed. No mention of where you must live or age.",
   "duties": [
-   "Compile, check and capture payroll allowances on PERSAL",
-   "Liaise with third party regarding court maintenance orders",
-   "Distribute pay slips and supplementary pay slips to officials",
-   "Attend to payroll enquiries",
-   "Receive vendor invoices and keep accurate register",
-   "Liaise with different sections regarding source documents",
-   "Compile source documents and capture invoices to pay vendors on SAP",
-   "Ensure creditors are paid within 30 days",
-   "Perform Creditors Reconciliation",
-   "Compile Payables and Accruals reports"
+   "Compile payroll allowances on PERSAL",
+   "Check payroll allowances on PERSAL",
+   "Capture payroll allowances on PERSAL",
+   "Liaise with third parties about court maintenance orders",
+   "Submit court maintenance orders",
+   "Implement court maintenance orders",
+   "Distribute pay slips to officials",
+   "Distribute supplementary pay slips to officials",
+   "Submit signed pay point certificates to head office",
+   "Attend to payroll enquiries"
   ],
   "requirements": [
-   "A Senior/Grade 12 certificate with accounting as a passed subject",
-   "Basic knowledge of financial functions, practices as well as the ability to capture data, operate a computer and collate financial statistics by use of spreadsheets",
-   "Basic knowledge and insight of the Public Service Financial legislation, procedures and treasury regulations (PFMA, DORA, PSA, PISR, PPPFA, Financial Manual)",
-   "Knowledge of financial operating systems such as PERSAL and SAP",
-   "Good communication skills",
-   "Accountability, integrity, honesty and ethical conduct",
-   "Must be able to work under pressure"
+   "Senior/Grade 12 certificate with accounting as a passed subject",
+   "Basic knowledge of financial functions, practices",
+   "Ability to capture data",
+   "Ability to operate a computer",
+   "Ability to collate financial statistics using spreadsheets",
+   "Basic knowledge of Public Service Financial legislation",
+   "Basic knowledge of procedures and treasury regulations",
+   "Knowledge of PFMA",
+   "Knowledge of DORA",
+   "Knowledge of PSA",
+   "Knowledge of PISR",
+   "Knowledge of PPPFA"
   ],
   "documents": [
    "Z83 form",
@@ -38,6 +49,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

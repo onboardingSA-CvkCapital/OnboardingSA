@@ -1,16 +1,21 @@
 {
  "id": "PSV-2026-44-273",
- "hash": "06ff06a6d5abb46a",
+ "hash": "2806d99798967567",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: A Senior/Grade 12 certificate will serve as an added advantage.",
+  "not supported by the advert: A valid driver’s license will be added advantage.",
+  "not supported by the advert: Note: Candidates may be subjected to a skills and knowledge test. Please be advised that the office will transition to an SANWRI agency, preference will be given to candidates from the geographical area."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Water and Sanitation is hiring a General Stores Assistant in Potchefstroom. The job involves managing stock, ensuring safe storage, and supporting operations.",
-  "read_first": "You must have a NQF Level 1 qualification. You need 1 year experience in a store or warehouse. A valid driver’s license is an added advantage.",
+  "read_first": "Applicants must have a relevant NQF Level 1. One year experience in a store’s or warehouse environment is needed. Preference is given to candidates from the geographical area.",
   "duties": [
    "Receive and distribute stock and materials",
    "Manage stock issuing and control",
@@ -20,27 +25,19 @@
   ],
   "requirements": [
    "A relevant NQF Level 1",
-   "A Senior/Grade 12 certificate will serve as an added advantage",
    "1 year experience in a store’s/warehouse environment",
    "Knowledge of health and safety procedures",
    "Knowledge of stores maintenance, receiving and issuing practices",
    "Basic understanding of Government legislation",
    "Good written and verbal communication skills",
    "Ability to work under supervision",
-   "Independently, in a team and under pressure",
-   "A valid driver’s license will be added advantage"
+   "Ability to work independently, in a team and under pressure"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is looking for someone to work in Infrastructure Management: Central Operation Cd: Water Resource Infrastructure Operations and Maintenance Dir: Operations Central Div: Maintenance.",
-  "mistakes": [
-   "Using the wrong reference number. Use 211226/38.",
-   "Not attaching a detailed CV. Include your CV with the application.",
-   "Not using the new Z83 form. Use the new Z83 form when applying."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

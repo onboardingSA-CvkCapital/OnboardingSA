@@ -1,20 +1,21 @@
 {
  "id": "PSV-2026-44-633",
- "hash": "0752279bed8d4135",
+ "hash": "74d9a7be2190cd41",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A National Senior Certificate/Grade 12/Matric plus at NQF level 4.",
-  "not supported by the advert: An undergraduate qualification in Supply Chain Management or equivalent qualification in Financial Management/Accounting/Auditing/Public Management at NQF level 6 as recognized by the South African Qualifications Authority."
+  "SARS is not in the advert",
+  "\"registered with the South African Revenue Service (SARS)\": the advert does not ask for this registration",
+  "\"Registration with SARS\": the advert does not ask for this registration"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health (Limpopo) is hiring 11 Accounting Clerk: Asset and Inventory Management posts. These are permanent roles at hospitals across Limpopo province.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus at NQF level 4. They also need an undergraduate qualification in Supply Chain Management or equivalent qualification in Financial Management/Accounting/Auditing/Public Management at NQF level 6 as recognized by the South African Qualifications Authority.",
+  "intro": "The Department of Health (Limpopo) is hiring 11 Accounting Clerk: Asset and Inventory Management posts. These are permanent roles at Level 5, based at various hospitals across Limpopo.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus at NQF level 4. They must have at least 2 years of relevant experience. They must be registered with the South African Revenue Service (SARS).",
   "duties": [
    "Manage asset registers.",
    "Record asset acquisitions.",
@@ -22,30 +23,27 @@
    "Safeguard asset movements.",
    "Manage asset disposals.",
    "Prepare financial and asset reports.",
-   "Ensure compliance and record keeping.",
-   "Provide administrative support as directed.",
+   "Ensure compliance with records.",
+   "Provide administrative support as needed.",
    "Support supply chain management.",
-   "Register suppliers on LOGIS system."
+   "Register suppliers on LOGIS."
   ],
   "requirements": [
    "A National Senior Certificate/Grade 12/Matric plus at NQF level 4.",
-   "An undergraduate qualification in Supply Chain Management or equivalent qualification in Financial Management/Accounting/Auditing/Public Management at NQF level 6 as recognized by the South African Qualifications Authority.",
-   "Computer literacy including MS Outlook, Word, Excel and PowerPoint.",
-   "Literacy in virtual meeting platforms.",
-   "Valid driver's license except for people with disabilities.",
-   "Basic knowledge of supply chain duties and practices as well as the ability to capture data.",
-   "Operate computer and collecting statistics.",
-   "Basic knowledge and understanding of the legislative frameworks governing public service.",
-   "Basic knowledge of working procedures in terms of the working environment."
+   "An undergraduate qualification in Supply Chain Management or equivalent in Financial Management/Accounting/Auditing/Public Management at NQF level 6 as recognized by SAQA is an added advantage.",
+   "Basic knowledge of supply chain duties and practices.",
+   "Ability to capture data.",
+   "Operate a computer and collect statistics.",
+   "Basic knowledge of legislative frameworks for public service.",
+   "Basic understanding of working procedures in the environment.",
+   "Registration with SARS.",
+   "Valid driver's license except for people with disabilities."
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is responsible for health services in Limpopo province.",
-  "mistakes": [
-   "Not including the NQF level 4 and level 6 qualifications. Add both qualifications. Not including the required computer literacy. Add MS Outlook, Word, Excel and PowerPoint. Not including virtual meeting platform literacy. Add this. Not including a valid driver's license. Add this except for people with disabilities."
-  ]
+  "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

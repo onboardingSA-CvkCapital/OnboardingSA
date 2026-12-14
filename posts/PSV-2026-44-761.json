@@ -1,16 +1,19 @@
 {
  "id": "PSV-2026-44-761",
- "hash": "429f73070a028f87",
+ "hash": "1b3113f70dab9d6e",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administration Clerk in Capricorn district. The role involves managing rental services and providing clerical support to the department.",
-  "read_first": "Applicants must have a qualification at NQF level 04 as recognised by SAQA. A valid driver’s license is required, except for applicants with disabilities. The job is based in Capricorn district.",
+ "problems": [
+  "not supported by the advert: Valid driver’s license, with the exception of applicants with disabilities"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administration Clerk in Capricorn district. The job involves managing rental services and providing clerical support to the department.",
+  "read_first": "Applicants must have a qualification at NQF level 04 as recognised by SAQA. They must also have a valid driver’s license, except for those with disabilities.",
   "duties": [
    "Administer rental services",
    "Update and issue monthly rental statements",
@@ -36,10 +39,9 @@
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

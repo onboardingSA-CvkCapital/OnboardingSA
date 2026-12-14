@@ -1,24 +1,43 @@
 {
  "id": "PSV-2026-44-186",
- "hash": "ddc113c1cfe324d0",
+ "hash": "2988c9c2171b4a44",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "Statistics South Africa is hiring a Survey Statistician: Documented International Human Movements. The post is based in Pretoria, Gauteng. The role involves collecting and analysing data on international human movements.",
-  "read_first": "Applicants must have a Bachelor’s degree or equivalent. They must have 1-2 years’ experience in data collection or analysis. Registration with the South African Statistical Association is compulsory.",
+ "written": "2026-12-14",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "Statistics South Africa is hiring a Survey Statistician: Documented International Human Movements. The post is based in Pretoria, Gauteng, and is permanent.",
+  "read_first": "Applicants must have a Bachelor’s degree/NQF 7 in Demography/Statistics/Accounting/Economics/Econometrics or related field. They must have 1-2 years’ experience in data collection, processing or analysis. No specific age or residence requirements are mentioned.",
   "duties": [
-   "Develop data acquisition tools"
+   "Develop and test data acquisition tools.",
+   "Facilitate the acquisition of quality data on DIHM statistics.",
+   "Facilitate data analysis for DIHM Statistics.",
+   "Compile DIHM Statistics.",
+   "Compile DIHM statistics and datasets for dissemination."
   ],
-  "Test data acquisition tools”, ": "Collect quality data on DIHM statistics",
-  "Analyse DIHM data”, ": "Compile DIHM statistics”, "
+  "requirements": [
+   "Bachelor’s degree/NQF 7 in Demography/Statistics/Accounting/Economics/Econometrics or related field with relevant experience.",
+   "Training in Survey Methodology, Sampling Methodology.",
+   "Project Management.",
+   "Advanced Training in MS Office, Labour Relations, Finance for Non-Financial Managers, Risk Management and appropriate content related training. 1-2 years’ experience in planning and execution of data collection, processing or analysis of administrative data (Census/Survey).",
+   "Technical skills in analysis using various statistical software such as SAS/R.",
+   "Knowledge of fundamental principles of official statistics.",
+   "Knowledge of mortality coding systems, framework of economic statistics, Price statistics concepts, methods and techniques, Survey methodology (Statistical Value Chain), Industry and product classifications, Sampling theory.",
+   "Project management.",
+   "Excellent communication skills including report writing and presentation skills, Numeracy.",
+   "Computer Literacy, professionalism.",
+   "Communication innovation, Change Management, Confidentiality.",
+   "Analytical thinking, Organisational alertness, Management skills."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

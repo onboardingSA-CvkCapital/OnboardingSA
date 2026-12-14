@@ -1,38 +1,39 @@
 {
  "id": "PSV-2026-44-625",
- "hash": "d903330d03b7eb80",
+ "hash": "c035653ed632bce6",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Valid driver’s license except for people with disabilities",
+  "not supported by the advert: Ability to travel to all facilities within the cluster",
+  "not supported by the advert: Willingness to do after-hours work and be on call including shift work",
   "not supported by the advert: Knowledge of Pharmacy Act and Regulations",
   "not supported by the advert: Knowledge of Medicines and Related Substances Control Act"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health (Limpopo) is hiring Pharmacist Assistant (Post Basic): Grade 1 -3 (Shifts) in Limpopo. The role involves managing stock, issuing medication, and supporting pharmacy operations.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus a qualification for registration with the South African Pharmacy Council as Pharmacist Assistant (Post Basic). They must be currently registered with the South African Pharmacy Council (SAPC) as a Pharmacist Assistant Post Basic.",
+  "intro": "The Department of Health (Limpopo) is hiring Pharmacist Assistant (Post Basic): Grade 1-3 (Shifts) posts. These are permanent roles at various hospitals across Limpopo.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus a qualification that allows registration with South African Pharmacy Council as Pharmacist Assistant (Post Basic). They must be currently registered with SAPC as Pharmacist Assistant Post Basic.",
   "duties": [
    "Order items as authorized by the Nursing Manager",
    "Confirm and follow up on all orders with DEPOT",
    "Provide weekly reports on stock availability",
    "Receive stock from depot/hospitals",
-   "Capture stock on the stock cards",
+   "Check physical stock against invoices when receiving stock",
+   "Capture stock on stock cards",
+   "Address queries with the depot, e.g. price queries",
    "Issue stock to cubicles and patients",
-   "Record and report excessive stock and deviations to the Depot",
-   "Assist in maintaining a pharmaceutical stock control system",
-   "Manage stock to avoid expired stock",
-   "Coordinate pay-point helpdesk services"
+   "Receive and issue stock using picking lists",
+   "Complete and maintain documentation"
   ],
   "requirements": [
    "A National Senior Certificate/Grade 12/Matric plus an appropriate qualification that allows registration with South African Pharmacy Council as Pharmacist Assistant (Post Basic)",
-   "Current registration with the South African Pharmacy Council (SAPC) as a Pharmactic Assistant Post Basic",
+   "Current registration with the South African Pharmacy Council (SAPC) as a Pharmacist Assistant Post Basic",
    "Ability to travel to all facilities within the cluster",
-   "Valid driver’s license except for people with disabilities",
+   "Willingness to do after-hours work and be on call including shift work",
    "Computer literacy including MS Outlook, Word, Excel and PowerPoint",
    "Literacy in virtual meeting platforms",
    "Knowledge of Pharmacy Act and Regulations",
@@ -48,5 +49,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

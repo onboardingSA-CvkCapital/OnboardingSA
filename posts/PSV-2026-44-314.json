@@ -1,43 +1,40 @@
 {
  "id": "PSV-2026-44-314",
- "hash": "596c7f1034c0c2ec",
+ "hash": "2409ac850273bfe8",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A Diploma/Degree (NQF level 6) in Records Management, Public Administration or Public Management will be an added advantage.",
-  "not supported by the advert: Exposure in the field will be an added advantage.",
-  "not supported by the advert: A valid driving license will be an added advantage.",
-  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is looking for a Registry Clerk Asset Management (Production). The post is based in Chris Hani District (Komani), Eastern Cape. The role involves managing registry services and handling mail and correspondence.",
-  "read_first": "Applicants must have a National Senior Certificate. No minimum years of experience are stated. No compulsory registration is mentioned. No specific licence is required. No mention of where you must live. No age requirement is stated.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is looking for a Registry Clerk Asset Management (Production) in Chris Hani District (Komani). The role involves managing records and providing registry services.",
+  "read_first": "Applicants must have a National Senior Certificate. A Diploma/Degree (NQF level 6) in Records Management, Public Administration or Public Management is an added advantage. A valid driving license is an added advantage.",
   "duties": [
-   "Provide registry counter services",
-   "Attend to clients",
-   "Handle telephonic and other enquiries received",
-   "Receive and register hand delivered mail/files",
-   "Handle incoming and outgoing correspondence",
-   "Receive all mail",
-   "Sort, register and dispatch mail",
-   "Distribute notices on registry issues",
-   "Render effective filing and record management services",
-   "Opening and close files according to record classification system"
+   "Provide registry counter services.",
+   "Attend to clients.",
+   "Handle telephonic and other enquiries received.",
+   "Receive and register hand delivered mail/files.",
+   "Handle incoming and outgoing correspondence.",
+   "Receive all mail.",
+   "Sort, register and dispatch mail.",
+   "Distribute notices on registry issues.",
+   "Render effective filing and record management services.",
+   "Opening and close files according to record classification system."
   ],
   "requirements": [
-   "National Senior Certificate",
-   "Knowledge of SCM procedures and processes, registry duties, practices as well as the ability to capture data, and operate computer",
-   "Working knowledge and understanding of the legislative framework governing the Public Service",
-   "Knowledge of storage and retrieval procedures in terms of the working environment",
-   "Good written and verbal communication",
-   "Acceptable report writing skills",
-   "Computer literacy",
-   "Ability to ensure maximum level of confidentiality"
+   "National Senior Certificate.",
+   "A Diploma/Degree (NQF level 6) in Records Management, Public Administration or Public Management will be an added advantage.",
+   "Exposure in the field will be an added advantage.",
+   "Knowledge of SCM procedures and processes, registry duties, practices as well as the ability to capture data, and operate computer.",
+   "Working knowledge and understanding of the legislative framework governing the Public Service.",
+   "Knowledge of storage and retrieval procedures in terms of the working environment.",
+   "Understanding of the work in Good written and verbal communication.",
+   "Acceptable report writing skills.",
+   "Computer literacy.",
+   "Ability to ensure maximum level of confidentiality.",
+   "A valid driving license will be an added advantage."
   ],
   "documents": [
    "Z83 form",
@@ -45,5 +42,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

@@ -1,8 +1,8 @@
 {
  "id": "PSV-2026-44-327",
- "hash": "e80b440648e2dc0b",
+ "hash": "d9db76b54ee39cba",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 1,
  "failed": false,
  "verified": true,
@@ -13,14 +13,14 @@
   "read_first": "Applicants must have a tertiary qualification in financial management at NQF level 7. They must have 3 years of relevant and supervisory experience. A valid driver’s license is required.",
   "duties": [
    "Collect and record revenue from cash, banking and electronic payments.",
-   "Monitor and review procedures for collecting and keeping money safely.",
-   "Ensure money is collected according to tariffs and recorded properly.",
-   "Oversee banking of money according to prescribed processes.",
-   "Ensure bank reconciliations are correct.",
+   "Monitor procedures for collecting and keeping money safely.",
+   "Check that money is collected according to tariffs and recorded properly.",
+   "Ensure banking of money follows prescribed processes.",
+   "Check that bank reconciliations are correct.",
    "Verify and allocate payments from electronic transfers.",
    "Safeguard source documents and face value forms.",
    "Identify and record debts owed to the department.",
-   "Liaise with debtors on complex cases to determine payback conditions.",
+   "Liaise with debtors on complex cases to set payback terms.",
    "Obtain approval for debt collection conditions."
   ],
   "requirements": [
@@ -33,5 +33,5 @@
   "about_employer": ""
  },
  "draft": null,
- "rules": 3
+ "rules": 4
 }

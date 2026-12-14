@@ -1,50 +1,50 @@
 {
  "id": "PSV-2026-44-671",
- "hash": "4ac15e14091cbbbf",
+ "hash": "6652f6f1f1659f41",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: Ensure high quality financial reporting.",
+  "not supported by the advert: Build sustainable financial management capacity across Provincial Departments and Public Entities.",
+  "not supported by the advert: Oversee the implementation of systems and processes to improve sound financial management and audit outcomes.",
+  "not supported by the advert: Report on the quality of interim and annual financial statements.",
+  "not supported by the advert: Ensure effective and efficient management of Resources including HRM within the Chief Directorate.",
+  "not supported by the advert: Core and Process Competencies: Strategic Capability and Leadership, Project Management, change/diversity management, Financial Management, Knowledge Management.",
+  "not supported by the advert: Human Resource Management and Development.",
+  "not supported by the advert: Ability to interpret and apply policy.",
+  "not supported by the advert: Workshop presentation & facilitation.",
+  "not supported by the advert: In depth understanding of National Treasury Instructions, Frameworks, and Reporting requirements.",
+  "not supported by the advert: Understanding of Auditor General processes, Audit outcomes and Compliance requirements."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Provincial Treasury (Limpopo) is hiring a Chief Director: Accounting Services. The post is based in Polokwane and involves managing financial governance and accounting practices.",
-  "read_first": "Applicants must have a National Senior Certificate plus an NQF Level 7 qualification in Financial Management/Accounting/Economics or related field. They must have 5 years’ working experience at senior managerial level in Financial Management.",
+  "read_first": "Applicants must have a National Senior Certificate plus an NQF Level 7 qualification in Financial Management/Accounting/Economics or related field. They must have 5 years’ working experience at senior managerial level in Financial Management. A valid vehicle driver’s license is required, except for persons with disabilities.",
   "duties": [
-   "Oversee and strengthen the implementation of appropriate accounting practices.",
-   "Ensure high quality financial reporting.",
-   "Build sustainable financial management capacity across departments.",
-   "Oversee financial management capacity building programmes.",
-   "Implement systems and processes to improve financial management and audit outcomes.",
-   "Report on the quality of interim and annual financial statements.",
-   "Manage resources including HRM within the Chief Directorate."
+   "Oversee and strengthen the implementation of appropriate accounting practices."
   ],
+  "Ensure high quality financial reporting.": "Build sustainable financial management capacity across Provincial Departments and Public Entities.",
+  "Oversee the provision of financial management capacity building programmes.": "Oversee the implementation of systems and processes to improve sound financial management and audit outcomes.",
+  "Report on the quality of interim and annual financial statements.": "Ensure effective and efficient management of Resources including HRM within the Chief Directorate.",
   "requirements": [
-   "National Senior Certificate.",
-   "NQF Level 7 qualification in Financial Management/Accounting/Economics or related field as recognized by SAQA. 5 years’ working experience at senior managerial level in Financial Management.",
-   "Valid vehicle driver’s license (with exception of persons with disabilities).",
-   "Core & Processes.",
-   "Competencies: Strategic Capability and Leadership.",
-   "Project Management.",
-   "Change/diversity management.",
-   "Financial Management.",
-   "Knowledge Management.",
-   "Service Delivery Innovation.",
-   "Human Resource Management and Development.",
-   "Client orientation & customer focus."
+   "A National Senior Certificate plus an NQF Level 7 qualification in Financial Management/Accounting/Economics or related field as recognized by SAQA."
   ],
+  "5 years’ working experience at senior managerial level in Financial Management.": "Valid vehicle driver’s license (with exception of persons with disabilities).",
+  "Core and Process Competencies: Strategic Capability and Leadership, Project Management, change/diversity management, Financial Management, Knowledge Management.": "Service Delivery Innovation",
+  "Human Resource Management and Development.": "Client orientation & customer focus, policy formulation",
+  "Ability to interpret and apply policy.": "Computer (Microsoft Word, Advanced Excel and PowerPoint), research, report writing",
+  "Workshop presentation & facilitation.": "Advanced knowledge of Public Finance Management Act (PFMA) and Treasury Regulations.",
+  "In depth understanding of National Treasury Instructions, Frameworks, and Reporting requirements.": "Knowledge of Public Sector Accounting Standards.",
+  "Understanding of Auditor General processes, Audit outcomes and Compliance requirements.": "",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and is looking for a Chief Director: Accounting Services.",
-  "mistakes": [
-   "Listing competencies not mentioned in the advert. Remove Strategic Capability and Leadership, Project Management, Change/diversity management, Knowledge Management, Service Delivery Innovation, Human Resource Management and Development, Client orientation & customer focus, and Policy formulation.",
-   "Including 'Core & Processes' as a requirement. Remove it as it is not a specific qualification or requirement.",
-   "Mentioning 'Competencies' as a category. Remove the word 'Competencies' and list the items directly under requirements."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

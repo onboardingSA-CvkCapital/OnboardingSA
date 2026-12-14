@@ -1,40 +1,40 @@
 {
  "id": "PSV-2026-44-531",
- "hash": "ed66a7fde9f02e45",
+ "hash": "df21a4596c390c00",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Registered with Public Service Regulations.",
-  "not supported by the advert: Registered with Public Service Act.",
-  "not supported by the advert: Knowledge of PFMA and Treasury regulations.",
-  "not supported by the advert: Knowledge of Skills Development levy."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Education (Limpopo) is looking for a Senior Personnel Practitioner: Human Resource Development. The post is based in Mogalakwena, Limpopo. The role involves managing human resource development initiatives and training programs across the province.",
-  "read_first": "Applicants must have a NQF level 6 qualification in Human Resource Management, Public Management, Public Administration or a related field. They must have 3 years’ functional experience in a Human Resource Development environment or related field. A valid driver’s license is required, except for people with disabilities. They must be registered with the Public Service Regulations and the Public Service Act.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Education (Limpopo) is looking for a Senior Personnel Practitioner: Human Resource Development. The post is based in Mogalakwena, Limpopo. The role involves managing human resource development initiatives and related programs.",
+  "read_first": "Applicants must have a NQF level 6 qualification in Human Resource Management or related field. They must have 3 years’ experience in a Human Resource Development environment. A valid driver’s license is required except for people with disabilities. They must know Public Service Regulations, Public Service Act, Stakeholders and customers, Customer Service (Batho Pele Principles), Technical Knowledge, Training and Development Policy, and Competency Framework for different areas.",
   "duties": [
-   "Coordinate human resource development initiatives.",
-   "Coordinate performance management systems.",
-   "Implement internships and learnership programs.",
-   "Manage human, financial and equipment resources.",
-   "Implement bursary programs.",
-   "Coordinate compulsory induction programs.",
-   "Facilitate training based on personal development plans.",
-   "Implement workplace skills plan programs.",
-   "Supervise staff and resources."
+   "Coordinate the implementation of Human Resource Development initiatives in the province",
+   "Coordinate the implementation of Performance Management System in the province",
+   "Implement Internships/Learnership Programmes and Induction Programmes",
+   "Manage resources in the Division including Human, Finance, Equipment/Assets",
+   "Implement bursary programs for the province and Fund",
+   "Coordinate Compulsory Induction Programmes (CIP) and departmental orientation program in the Compensation Fund",
+   "Facilitate and implement training interventions as per personal development plans",
+   "Implement the workplace skills plan programs (WSP)",
+   "Supervise staff and resources in the sub-directorate"
   ],
   "requirements": [
-   "NQF level 6 qualification as recognized by SAQA in Human Resource Management/Public Management/Public Administration or any related qualification. 3 years’ functional experience in a Human Resource Development environment or related field.",
-   "Valid driver’s license except for people with disabilities.",
-   "Registered with Public Service Regulations.",
-   "Registered with Public Service Act.",
-   "Knowledge of PFMA and Treasury regulations.",
-   "Knowledge of Skills Development levy."
+   "NQF level 6 qualification as recognized by SAQA in Human Resource Management/Public Management/Public Administration or any related qualification",
+   "3 years’ functional experience in a Human Resource Development environment or related field",
+   "A valid driver’s license except for people with disabilities",
+   "Knowledge of Public Service Regulations",
+   "Public Service Act",
+   "Stakeholders and customers",
+   "Customer Service (Batho Pele Principles)",
+   "Technical Knowledge",
+   "Training and Development Policy",
+   "Competency Framework for different areas",
+   "Communication (verbal, written)",
+   "Analytical thinking"
   ],
   "documents": [
    "Z83 form",
@@ -42,5 +42,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

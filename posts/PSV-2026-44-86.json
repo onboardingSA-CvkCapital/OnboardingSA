@@ -2,52 +2,52 @@
  "id": "PSV-2026-44-86",
  "hash": "1ad8ba3c255dac4f",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
   "not supported by the advert: A valid drivers license is required.",
-  "not supported by the advert: The Pre-entry Certificate into SMS as endorsed by NSG is compulsory."
+  "not supported by the advert: The Pre-entry Certificate into SMS as endorsed by NSG is required."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Higher Education and Training is looking for a Chief Director: Information Technology and Business System Management. This is a permanent position in Corporate Services. The role involves managing IT systems and supporting the department's technology needs.",
-  "read_first": "Applicants must have a bachelor’s degree or advanced diploma in Information Technology or related field. They must have at least 5 years of work experience, including 5 years at senior management level. A valid drivers license is required. The Pre-entry Certificate into SMS as endorsed by NSG is compulsory.",
+  "intro": "The Department of Higher Education and Training is hiring a Chief Director for Information Technology and Business System Management. This is a permanent position in Corporate Services.",
+  "read_first": "Applicants must have a bachelor’s degree or advanced diploma in Information Technology or related field. They must have at least 5 years of work experience, including 5 years at senior management level. A valid drivers license is required. The Pre-entry Certificate into SMS as endorsed by NSG is required.",
   "duties": [
-   "Manage IT systems and services.",
+   "Manage and provide ICT management services.",
    "Develop and implement IT systems architecture.",
    "Manage information security and records.",
    "Manage application development.",
-   "Oversee IT service agreements.",
-   "Provide ICT research and advisory services.",
-   "Represent the department on the Government Information Technology Council.",
+   "Manage IT service agreements.",
+   "Oversee ICT research and advisory.",
+   "Represent the Department on the Government IT Council.",
    "Ensure compliance with IT policies.",
-   "Provide information security advice and training."
+   "Provide advice on information security."
   ],
   "requirements": [
    "An appropriate bachelor’s degree/Advanced diploma (NQF Level 7) in Information Technology/Computer Science/Information Systems as recognised by SAQA or related qualification.",
-   "At least 5 years’ work experience.",
-   "At least 5 years of relevant experience at the Senior Management level (salary level 13).",
-   "Knowledge of ICT legislation.",
+   "At least 5 years’ work experience, with at least 5 years of relevant experience at the Senior Management level (salary level 13) in an Information Technology and business systems management environment.",
+   "In-depth knowledge of ICT legislation.",
    "Knowledge of policies and governance frameworks.",
    "Strong understanding of ICT infrastructure management.",
    "Knowledge of cloud computing and enterprise networking.",
    "Knowledge of systems development life cycle (SDLC).",
    "Knowledge of enterprise architecture and application management.",
    "Knowledge of information security management frameworks (ISO27001,COBIT,ITIL,NIST).",
-   "Knowledge of knowledge and records management legislation.",
-   "Knowledge of policies and best practices."
+   "Knowledge of records management legislation.",
+   "Knowledge of policies and best practices.",
+   "Knowledge of digital transformation trends."
   ],
   "documents": [
-   "a comprehensive CV",
    "a detailed Curriculum Vitae",
    "a fully completed and signed Z83 form",
    "certified documents/copies of qualifications",
-   "other relevant documents"
+   "other relevant documents",
+   "supporting documents"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

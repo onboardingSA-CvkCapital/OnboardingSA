@@ -1,48 +1,42 @@
 {
  "id": "PSV-2026-44-792",
- "hash": "6e5576ac54406039",
+ "hash": "fc9a5d7979e8742b",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Librarian for the Vhembe District Library and Drankensig Library. The job involves managing library operations and providing information services to the community.",
-  "read_first": "Applicants must have a NQF level 4/Grade 12 certificate or equivalent. They must have at least 2 years’ experience in a library environment. A valid driver's license is required, except for persons with disabilities.",
+ "problems": [
+  "not supported by the advert: A valid driver's license is compulsory except for persons with disabilities"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Arts and Culture in Limpopo is hiring librarians. The posts are based at Vhembe District Library and Drankensig Library. The role involves managing library operations and providing information services to the community.",
+  "read_first": "Applicants must have a Grade 12 certificate or equivalent. They must have an undergraduate qualification in Library & Information Studies or related field. At least 2 years’ experience in a library environment is required. A valid driver's license is compulsory except for persons with disabilities.",
   "duties": [
-   "Promote library services to the public.",
-   "Classify and organize library materials.",
-   "Provide reference and information services.",
-   "Develop and manage a library.",
-   "Maintain library facilities and assets.",
-   "Handle daily library operations.",
-   "Market library services to the community.",
-   "Support book clubs.",
-   "Perform administrative tasks.",
-   "Teach users how to use the library."
+   "Promote library services"
   ],
+  "Classify library material and catalogue it properly”, ": "Provide reference and information services",
+  "Develop new library services”, ": "Offer professional library and information services to the community",
+  "Identify maintenance needs for the building and equipment”, ": "Manage daily library operations",
+  "Market and advocate for library services”, ": "Facilitate book club activities",
+  "Perform library administrative tasks”, ": "Conduct library orientation for users",
+  "Provide information to library users”, ": "Monitor user statistics and compile reports",
+  "Assist with asset verification”, ": "Liaise with stakeholders and district libraries”, ",
+  "Compile monthly, quarterly and annual reports”, ": "Supervise library staff",
   "requirements": [
-   "NQF level 4/Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education.",
-   "Undergraduate Qualification (NQF level 06/07) in Library & Information Studies/Information Science or equivalent qualification related to the field as recognized by SAQA.",
-   "At least 2 years’ experience in the library environment.",
-   "A valid driver's license (except for persons with disabilities).",
-   "Knowledge of Batho Pele principles, Public Service Regulations, policies, and procedures.",
-   "Administration procedures including norms and standards.",
-   "Basic numeracy.",
-   "Organizing and planning.",
-   "Computer literacy.",
-   "Basic interpersonal relations.",
-   "Problem solving.",
-   "Maintaining discipline."
+   "Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education"
   ],
+  "Undergraduate Qualification (NQF level 06/07) in Library & Information Studies/Information Science or equivalent qualification related to the field as recognized by SAQA”, ": "At least 2 years’ experience in the library environment”, ",
+  "A valid driver's license (except for persons with disabilities)”, ": "Knowledge of Batho Pele principles, Public Service Regulations, policies, and procedures”, ",
+  "Administration procedures including norms and standards, basic numeracy”, ": "Organizing and planning, computer literacy”, ",
+  "Basic interpersonal relations, problem solving, maintaining discipline”": "",
   "documents": [
-   "detailed CV",
-   "Z83 form"
+   "Z83 form",
+   "detailed CV"
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

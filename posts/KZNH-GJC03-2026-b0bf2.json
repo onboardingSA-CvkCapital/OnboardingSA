@@ -2,35 +2,32 @@
  "id": "KZNH-GJC03-2026-b0bf2",
  "hash": "c7c637700f01e4e1",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Previous and current work experience /certificate of Service endorsed by your Human resource department."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Human Resource Officer Supervisor. The post is based in GJ CROOKES HOSPITAL and is permanent.",
-  "read_first": "Applicants must have Standard 10 or Grade 12. They must have 3-5 years’ experience in Human Resource Practices. They must have PERSAL Certificates. They must know Public Service prescripts and Human Resource Management policies.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Human Resource Officer Supervisor. The post is based at GJ CROOKES HOSPITAL in KwaZulu-Natal. The role involves managing human resource practices and ensuring they follow policies.",
+  "read_first": "Applicants must have Standard 10 or Grade 12. They need 3-5 years’ experience in Human Resource Practices. They must also have PERSAL Certificates. They must know Public Service prescripts and Human Resource Management policies.",
   "duties": [
-   "Manage day-to-day HR practices.",
+   "Manage day-to-day human resource practices.",
    "Ensure employment practices follow policies.",
-   "Supervise payment of exit benefits.",
-   "Ensure fridge benefits are paid accurately.",
-   "Formulate internal policies.",
+   "Process payment of exit benefits for staff.",
+   "Ensure accurate payment of fridge benefits and allowances.",
+   "Formulate internal policies and procedures.",
    "Check and approve persal transactions.",
-   "Manage staff records on leave, housing, and injury.",
+   "Maintain staff records on leave, housing, and injury on duty.",
    "Manage overtime and commuted overtime.",
-   "Prepare HR reports.",
-   "Allocate and ensure quality of work."
+   "Prepare reports on human resource issues.",
+   "Assess staff performance and apply discipline."
   ],
   "requirements": [
    "Standard 10 or Grade 12. 3-5 years’ experience in Human Resource Practices.",
    "Previous and current work experience /certificate of Service endorsed by your Human resource department.",
    "PERSAL Certificates.",
-   "Know of Public Service prescripts and Human Resource Management policies.",
+   "Knowledge of Public Service prescripts and Human Resource Management policies.",
    "Broad knowledge of persal system.",
    "Knowledge of computer software i.e. MS word, Excel, power point, outlook etc. Ability to maintain high level of confidentiality.",
    "Sound management, negotiation, interpersonal, communication (written and verbal) problem-solving and supervisory skills.",
@@ -38,7 +35,7 @@
    "Ability to draw and analyse PERSAL reports.",
    "Strong leadership ability.",
    "Interpersonal skills.",
-   "Decision making and problem solving"
+   "Decision making and problem solving."
   ],
   "documents": [
    "Z83 form",
@@ -46,5 +43,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

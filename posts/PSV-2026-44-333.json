@@ -1,43 +1,39 @@
 {
  "id": "PSV-2026-44-333",
- "hash": "6911c1066d4f264e",
+ "hash": "54bc03679a90d9a2",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Engineering Technician Production Grade A - C. The post is based in Glen and involves providing technical support in engineering activities.",
-  "read_first": "Applicants must have a National Diploma in Civil Engineering. They must also be registered with the Engineering Council of South Africa as a Professional Engineering Technician. Three years of technical experience is needed. A valid driver’s license (code B) is required.",
+ "written": "2026-12-14",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Engineering Technician Production Grade A-C. The post is based in Glen, Free State, and is permanent.",
+  "read_first": "Applicants must have a National Diploma in Civil Engineering. They must be compulsorily registered with the Engineering Council of South Africa as a Professional Engineering Technician. They must have 3 years of technical experience after qualification. A valid driver’s license (code B) is required.",
   "duties": [
-   "Provide technical support under supervision"
+   "Provide technical support under supervision.",
+   "Assist Engineers in field, workshop and office tasks.",
+   "Ensure safety compliance with regulations.",
+   "Review existing drawings and procedures.",
+   "Create plans with specifications and submit for approval.",
+   "Handle administrative tasks like budgeting and reporting.",
+   "Manage technical staff and resources.",
+   "Stay updated on new technologies.",
+   "Conduct research and studies to improve expertise.",
+   "Communicate with relevant bodies and councils."
   ],
-  "Assist engineers and associates in field, workshop and technical office activities”, ": "Promote safety according to statutory and regulatory requirements",
-  "Evaluate existing drawings and procedures to include new technology”, ": "Create plans with specifications and submit for approval by the relevant authority",
-  "Perform administrative tasks like budgeting and reporting”, ": "Provide inputs to the technical/engineering operational plan and maintain databases”, ",
-  "Supervise technical and related personnel and assets”, ": "Research new technologies and procedures”, ",
-  "Keep up with technical engineering developments to improve expertise”, ": "Communicate with relevant bodies and councils on engineering matters and follow development programmes for registration purposes.",
   "requirements": [
-   "National Diploma in Civil Engineering"
+   "National Diploma in Civil Engineering.",
+   "Compulsory registration with the Engineering Council of South Africa as a Professional Engineering Technician. 3 years post qualification technical experience.",
+   "Valid driver’s license (code B)."
   ],
-  "Compulsory registration with the Engineering Council of South Africa as a Professional Engineering Technician”, ": "3 years post qualification technical experience”, ",
-  "Valid driver’s license (code B)”, ": "Use the new Z83 form”, ",
-  "Attach a detailed CV”": "",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The employer is the Department of Agriculture, Rural Development and Environmental Affairs in the Free State province.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
-  ],
-  "Not attaching a detailed CV. Include a detailed CV with your application.": ""
+  "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

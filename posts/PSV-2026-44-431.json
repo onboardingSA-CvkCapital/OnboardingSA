@@ -1,30 +1,41 @@
 {
  "id": "PSV-2026-44-431",
- "hash": "a7089ccbd5d48aa4",
+ "hash": "80acd8122c2faae7",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "HR is not in the advert"
+  "not supported by the advert: Grade 12.",
+  "not supported by the advert: Undergraduate (NQF level 6) qualification in Human Resource Management, Public Management/Administration or equivalent as recognized by SAQA.",
+  "not supported by the advert: Certificate in PERSAL Training.",
+  "not supported by the advert: At least 2-3 years’ experience in Human Resource Management environment.",
+  "not supported by the advert: Knowledge of Human Resource policies, legislation, and practices.",
+  "not supported by the advert: Ability to capture data and operate a computer.",
+  "not supported by the advert: Working knowledge of the legislative framework governing the Public Service.",
+  "not supported by the advert: Understanding of human resource administration practices.",
+  "not supported by the advert: Report writing skills.",
+  "not supported by the advert: Good communication skills (verbal and written).",
+  "not supported by the advert: Computer literacy.",
+  "not supported by the advert: Good organizing skills."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring two Senior Personnel Practitioner: Conditions of Service posts. The posts are based in Polokwane and involve administrative support for service terminations, leave management, and pension processes.",
-  "read_first": "Applicants must have a Grade 12 and an undergraduate qualification in Human Resource Management, Public Management/Administration or equivalent. They must have at least 2-3 years’ experience in HR. A Certificate in PERSAL Training is required. They must use the new Z83 form and attach a detailed CV.",
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring two Senior Personnel Practitioner: Conditions of Service posts. The posts are based in Polokwane and are permanent.",
+  "read_first": "Applicants must have a Grade 12 qualification. They must have an undergraduate (NQF level 6) qualification in Human Resource Management, Public Management/Administration or equivalent as recognized by SAQA. They must have a Certificate in PERSAL Training. They must have at least 2-3 years’ experience in a Human Resource Management environment.",
   "duties": [
    "Process service terminations.",
    "Administer leave management.",
-   "Handle leave gratuities and discounting.",
-   "Manage service benefits.",
-   "Process pension withdrawals.",
-   "Use resources effectively."
+   "Process leave gratuities and discounting.",
+   "Administer service benefits.",
+   "Administer pension withdrawal processes.",
+   "Ensure resources are used effectively."
   ],
   "requirements": [
    "Grade 12.",
-   "Undergraduate qualification in Human Resource Management, Public Management/Administration or equivalent.",
+   "Undergraduate (NQF level 6) qualification in Human Resource Management, Public Management/Administration or equivalent as recognized by SAQA.",
    "Certificate in PERSAL Training.",
    "At least 2-3 years’ experience in Human Resource Management environment.",
    "Knowledge of Human Resource policies, legislation, and practices.",
@@ -34,7 +45,7 @@
    "Report writing skills.",
    "Good communication skills (verbal and written).",
    "Computer literacy.",
-   "Good organizing skills, problem-solving abilities, client orientation, accuracy, and attention to detail."
+   "Good organizing skills."
   ],
   "documents": [
    "Z83 form",
@@ -42,5 +53,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

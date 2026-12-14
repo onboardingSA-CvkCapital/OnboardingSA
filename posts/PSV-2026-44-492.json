@@ -1,16 +1,39 @@
 {
  "id": "PSV-2026-44-492",
- "hash": "6150fc1c0e4ff449",
+ "hash": "6928b39bebb1a741",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring two Control Survey Technician Grade A posts in Mopani & Sekhukhune District. These are permanent posts.",
+  "read_first": "Applicants must have a Matric and an undergraduate qualification (NQF 6) in Survey/Cartography or related as recognized by SAQA. They must have 6 years of post technical (Survey) experience. Compulsory registration with PLATO as a Survey Technician/Surveyor and a valid driver’s license are required.",
+  "duties": [
+   "Manage QS technological advisory services"
+  ],
+  "Monitor and evaluate QS technologies”, ": "Manage administrative and related functions",
+  "requirements": [
+   "Matric plus an undergraduate qualification (NQF 6) in Survey/Cartography or related as recognized by SAQA"
+  ],
+  "6-year post technical (Survey) experience”, ": "Compulsory registration with PLATO as a Survey Technician/Surveyor",
+  "Valid driver’s license”, ": "Sound and in-depth knowledge of application of the legislative framework governing the public service eg, Land Survey Act",
+  "Spatial Data Infrastructure Act”, ": "National Geomatics Information (NGI) standards and procedures",
+  "Etc”, ": "Negotiation skills",
+  "Presentation skills”, ": "People management skills",
+  "Time management”, ": "Communication, both formal, and informal",
+  "Programme and project management”, ": "Facilitation skills",
+  "Dispute/conflict resolution skills”, ": "Team building",
+  "Problem solving and analysis”, ": "Managerial skills",
+  "Financial managerial skills”": "",
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": ""
+ },
  "draft": null,
- "rules": 3
+ "rules": 4
 }

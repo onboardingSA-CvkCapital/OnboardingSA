@@ -1,16 +1,28 @@
 {
  "id": "PSV-2026-44-316",
- "hash": "58f104b8712ce126",
+ "hash": "f053ea90c058a3e1",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring two Mpp Sport Administrator posts. The roles are based in Chris Hani District (Komani) and Joe Gqabi District (Maletswai). The job involves supporting sport and recreation events, data collection, and administrative tasks.",
-  "read_first": "Applicants must have a National Senior Certificate. A Diploma/Degree (NQF Level 6) in Sport Management or Human Movement Science or Sport Administration or Recreation and Leisure Studies is an added advantage. Experience in a sport and recreation environment with a focus on school sport is an added advantage. A valid driver’s licence is required.",
+ "problems": [
+  "not supported by the advert: A Diploma/Degree (NQF Level 6) in Sport Management or Human Movement Science or Sport Administration or Recreation and Leisure Studies will be an added advantage.",
+  "not supported by the advert: Exposure within a sport and recreation environment with a focus on school sport will be an added advantage.",
+  "not supported by the advert: A fair understanding of the MPP Conditional Grant framework.",
+  "not supported by the advert: They must live in the Eastern Cape.",
+  "not supported by the advert: No specific years of experience are mentioned.",
+  "not supported by the advert: Applications must be submitted via one of the following options: directing to a specific relevant Centre: Head Office: Qonce Hand deliver to: No. 5 Eales Street, Wilton Zimasile Mkwayi Building, Qonce, 5605 OR Tambo District:Hand deliver to Human Resource Management, 49 Victoria Street, Mthatha Reference Library, Mthatha 5099. Amathole District: Hand deliver to: No 16 Commissioner Street, Old Elco Building, Ku-Gompo City, 5201 Amathole Museum: Qonce Hand deliver to Corner of Alexandra & Albert Roads, Qonce. Nelson Mandela District: Hand deliver to: 66 Corporate Place, Ring Road, Greenacres, Newton Park, Gqeberha Alfred Nzo District: Hand deliver to: No 67 Church Street Mt Ayliff. Chris Hani District: Hand deliver to: Bathandwa Ndondo Building, Komani Hospital. Joe Gqabi District: Hand deliver to: No. 02 Cole Street, Maletswai. via the provincial e-recruitment system accessible at: https://ecprov.gov.za and/or at https://erecruitment.ecotp.gov.za The Provincial e-Recruitment System is available 24/7 and Closes at 23: 59 on the Closing Date. To report any e-Recruitment challenges send an email with your ID Number, your profile email address, details of the issue to: recruitment@ecscrac.gov.za.,Do not send any applications to this email address should you do so, your applications/CV will be regarded as lost and will not be considered. Technical support is limited to working hours: (08:00-16:30 Mon-Thursday and 08:00- 16:00 on Friday). Applicants are encouraged to apply via e-Recruitment system.",
+  "not supported by the advert: Reference numbers to quote: each centre has its own number. Copy it from the official advert.",
+  "not supported by the advert: Closing date: 21 December 2026. Applications received after the closing date will not be considered. Faxed/ eMailed/ Posted/ applications will not be accepted",
+  "not supported by the advert: Use the new Z83 form and attach a detailed CV.",
+  "not supported by the advert: Note: Persons with disabilities are encouraged to apply."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring two MPP Sport Administrator posts. These are permanent roles based in Komani and Maletswai. The job involves supporting sport and recreation events, data collection, and administrative tasks.",
+  "read_first": "Applicants must have a National Senior Certificate. A valid driver’s licence is required. They must live in the Eastern Cape. No specific years of experience are mentioned.",
   "duties": [
    "Organize sport and recreation events",
    "Receive information targeting disadvantaged communities",
@@ -25,17 +37,17 @@
   ],
   "requirements": [
    "National Senior Certificate",
-   "Diploma/Degree (NQF Level 6) in Sport Management or Human Movement Science or Sport Administration or Recreation and Leisure Studies will be an added advantage",
-   "Exposure within a sport and recreation environment with a focus on school sport will be an added advantage",
-   "A fair understanding of the MPP Conditional Grant framework",
-   "Good presentation, verbal and writing skills",
-   "Willingness to work under pressure",
-   "Computer skills",
-   "A valid driver’s licence is required",
-   "Basic understanding of government financial administration, procurement processes, records management, report compilation and compliance with departmental policies, procedures and applicable prescripts",
+   "A valid driver’s licence",
+   "Basic understanding of government financial administration, procurement processes, records management, report compilation and compliance with departmental policies",
    "Ability to collect, capture, verify, organise and maintain programme information and statistics with attention to accuracy, completeness and proper record-keeping",
    "Good interpersonal and organisational skills",
-   "Ability to communicate effectively and liaise with schools, sport federations, municipalities, community structures, service providers and other relevant stakeholders"
+   "Ability to communicate effectively and liaise with schools, sport federations, municipalities, community structures, service providers and other relevant stakeholders",
+   "Ability to perform routine administrative and financial support functions",
+   "Ability to maintain confidentiality",
+   "Ability to prioritise tasks",
+   "Ability to meet reporting deadlines",
+   "Good presentation, verbal and writing skills",
+   "Willingness to work under pressure"
   ],
   "documents": [
    "Z83 form",
@@ -43,6 +55,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

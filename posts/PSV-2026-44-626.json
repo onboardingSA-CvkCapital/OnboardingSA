@@ -1,29 +1,22 @@
 {
  "id": "PSV-2026-44-626",
- "hash": "675901c06dfa8c55",
+ "hash": "39e750663b550da1",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Willingness to perform standby duties after hours, over weekends, public holidays and Overtime or when the need arises",
-  "not supported by the advert: Knowledge and Skills Technical analysis knowledge, technical report writing skills",
-  "not supported by the advert: Computer-aided technical applications, good communication, and computer literacy skills. (Word, Excel, Outlook).",
-  "not supported by the advert: Knowledge of legal compliance, Production, process knowledge and skill, Able to read and interpret manufacturing and architectural drawings.",
-  "not supported by the advert: Knowledge and experience regarding compliance with Occupational Health and Safety Act workplace is essential."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (Limpopo) is hiring Artisan Grade A - C (Shifts) posts. These are permanent roles in Vhembe District Office, Plumber, Carpenter, Pietersburg Hospital, Elim Hospital, and Mopani District.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is hiring Artisan Grade A-C (Shifts) in Vhembe District Office, Pietersburg Hospital, Elim Hospital and other locations. These are permanent posts involving maintenance and repair of technical equipment and facilities.",
   "read_first": "Applicants must have a Trade Test Certificate. Grade A requires 0 - 16 years of experience. Grade B requires 18 to 32 years of experience. Grade C requires 33 years and above of experience. A valid driver’s license is required, except for people with disabilities.",
   "duties": [
    "Maintain and repair technical faults.",
-   "Test repair equipment and facilities.",
-   "Service equipment and facilities.",
-   "Keep a record of maintained and repaired faults.",
-   "Manage Human Resources."
+   "Test repair equipment against specifications.",
+   "Service equipment.",
+   "Keep job records of maintained and repaired faults.",
+   "Manage and supervise Human Resources."
   ],
   "requirements": [
    "Appropriate Trade Test Certificate.",
@@ -32,10 +25,12 @@
    "Grade C: 33 years and above appropriate experience in the area after obtaining the relevant Trade experience.",
    "Willingness to perform standby duties after hours, over weekends, public holidays and Overtime or when the need arises.",
    "Computer literacy, including MS Outlook, Word, Excel and PowerPoint, as well as Proficiency in Virtual Meeting Platforms.",
-   "Knowledge and Skills Technical analysis knowledge, technical report writing skills.",
-   "Computer-aided technical applications, good communication, and computer literacy skills. (Word, Excel, Outlook).",
+   "Valid driver’s license, except for people with disabilities.",
+   "Technical analysis knowledge, technical report writing skills.",
+   "Computer-aided technical applications, good communication, and computer literacy skills.",
    "Knowledge of legal compliance, Production, process knowledge and skill, Able to read and interpret manufacturing and architectural drawings.",
-   "Knowledge and experience regarding compliance with Occupational Health and Safety Act workplace is essential."
+   "Knowledge and experience regarding compliance with Occupational Health and Safety Act workplace is essential.",
+   "Budgeting and Financial Management."
   ],
   "documents": [
    "Z83 form",
@@ -43,5 +38,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

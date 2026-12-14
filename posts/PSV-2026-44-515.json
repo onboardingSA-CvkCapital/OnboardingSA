@@ -1,16 +1,59 @@
 {
  "id": "PSV-2026-44-515",
- "hash": "152153d36d47dff0",
+ "hash": "270e2474bdd353ce",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "not supported by the advert: Process employee leaves.",
+  "not supported by the advert: Handle pension benefits.",
+  "not supported by the advert: Manage compensation and employee benefits.",
+  "not supported by the advert: Administer leave of absence.",
+  "not supported by the advert: Apply HR legislation.",
+  "not supported by the advert: Use HR systems.",
+  "not supported by the advert: Communicate with staff.",
+  "not supported by the advert: Organize work tasks.",
+  "not supported by the advert: Solve problems.",
+  "not supported by the advert: Keep records accurate."
  ],
  "post": null,
- "draft": null,
- "rules": 3
+ "draft": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Personnel Officer in Polokwane. The role involves managing employee benefits and leave processes.",
+  "read_first": "Applicants must have Matric and an undergraduate qualification in Public Administration or Human Resource Management. A valid driver’s license is required unless the applicant is a person with disability.",
+  "duties": [
+   "Process employee leaves.",
+   "Handle pension benefits.",
+   "Manage compensation and employee benefits.",
+   "Administer leave of absence.",
+   "Apply HR legislation.",
+   "Use HR systems.",
+   "Communicate with staff.",
+   "Organize work tasks.",
+   "Solve problems.",
+   "Keep records accurate."
+  ],
+  "requirements": [
+   "Matric.",
+   "Undergraduate qualification in Public Administration/Human Resource Management or related field recognized by SAQA.",
+   "Valid driver’s license (exception for persons with disability).",
+   "Sound knowledge of Public Service Act.",
+   "Knowledge of Public Service Regulations.",
+   "Knowledge of PFMA.",
+   "Knowledge of BCEA.",
+   "Knowledge of Labour Relations Act.",
+   "Knowledge of GEP Law.",
+   "Knowledge of PILIR.",
+   "Knowledge of PSCBC Resolutions.",
+   "Knowledge of PERSAL."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": ""
+ },
+ "rules": 4
 }

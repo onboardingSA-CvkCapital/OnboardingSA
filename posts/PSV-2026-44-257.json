@@ -1,48 +1,42 @@
 {
  "id": "PSV-2026-44-257",
- "hash": "d521364cd8664125",
+ "hash": "3e1819ec4c3f9187",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form. Not quoting the reference number 211226/22. Quote the reference number 211226/22. Not attaching a detailed CV. Attach a detailed CV."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Water and Sanitation is hiring an Ethics Officer in Pretoria Head Office. The job involves conducting ethics training, supporting the ethics strategy, and managing financial disclosures.",
-  "read_first": "Applicants must have a NQF level 6 qualification or above in human resources, law or public administration. They must have 2 years’ experience in ethics and integrity management.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Water and Sanitation is hiring an Ethics Officer in Pretoria Head Office. The post is permanent and pays R338,106 a year.",
+  "read_first": "Applicants must have a NQF level 6 qualification or above in human resources, law or public administration. They must have 2 years’ experience in ethics and integrity management. They must know the Public Sector Code of Conduct, PSA Regulations 2016 and related legislations.",
   "duties": [
-   "Conduct ethics training sessions.",
-   "Support the ethics strategy.",
-   "Manage financial disclosures.",
-   "Maintain the register of financial disclosures.",
-   "Administer the online financial disclosure system.",
-   "Provide helpdesk services to employees."
+   "Conduct advocacy sessions and implement ethics training plan.",
+   "Support the implementation of the ethics strategy and the relevant reporting framework.",
+   "Conduct quality control of submitted financial disclosures and maintain the register.",
+   "Administer the other remunerative application process and maintain the register.",
+   "Provide first level helpdesk services to designated employees."
   ],
   "requirements": [
-   "A relevant NQF level 6 qualification or above in human resources, law or public administration. 2 years’ experience in ethics and integrity management environment.",
-   "Knowledge of administering the online financial disclosure system.",
-   "Knowledge of administering the register of other remunerative work.",
-   "Knowledge of administering the PERSAL system.",
+   "A relevant NQF level 6 qualification or above in human resources, law or public administration. 2 years’ experience in the field of ethics and integrity management environment.",
+   "Knowledge and experience of administering the online financial disclosure system.",
+   "Knowledge and experience of administering the register of other remunerative work.",
+   "Knowledge and experience of administering the PERSAL system.",
    "Knowledge of the Public Sector Code of Conduct, PSA Regulations 2016 and related legislations.",
    "Knowledge of the Constitutional Values and Principles as they relate to the public services.",
    "Problem solving and analysis.",
    "People and diversity management.",
    "Client orientation and customer focus.",
-   "Good communication skills both verbal and written.",
+   "Good communication skills both (verbal and written).",
    "Impeccable personal and professional ethical conduct."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is based in Pretoria Head Office. It is a permanent post.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not quoting the reference number 211226/22. Quote the reference number 211226/22. Not attaching a detailed CV. Attach a detailed CV."
-  ]
+  "about_employer": ""
  },
- "verified": true
+ "draft": null,
+ "rules": 4
 }

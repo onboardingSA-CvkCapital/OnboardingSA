@@ -1,20 +1,30 @@
 {
  "id": "PSV-2026-44-114",
- "hash": "0db58d08075824d9",
+ "hash": "d1181d3fe142a62b",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
   "not supported by the advert: A Grade 12 Certificate",
-  "not supported by the advert: A valid driver’s licence"
+  "not supported by the advert: A National Diploma in Built Environment Profession (Engineering/Town and Regional Planning/Architecture/Quantity Surveying/Construction Management)",
+  "not supported by the advert: At least 2 years relevant experience in built environment",
+  "not supported by the advert: A valid driver’s licence",
+  "not supported by the advert: Financial management knowledge",
+  "not supported by the advert: Monitoring and evaluation knowledge",
+  "not supported by the advert: Infrastructure planning and implementation knowledge",
+  "not supported by the advert: Project management knowledge",
+  "not supported by the advert: Knowledge of The Constitution",
+  "not supported by the advert: Knowledge of government decision making processes",
+  "not supported by the advert: Performance evaluation and reporting knowledge",
+  "not supported by the advert: Good governance and Batho Pele Principles knowledge"
  ],
  "post": null,
  "draft": {
   "intro": "The Department of Land Reform and Rural Development is hiring three Project Coordinator: Rural Development posts in Cape Town. These are permanent roles focused on rural infrastructure development.",
-  "read_first": "Applicants must have a National Diploma in Built Environment Profession and at least 2 years relevant experience. A valid driver’s licence is compulsory.",
+  "read_first": "Applicants must have a Grade 12 Certificate and a National Diploma in Built Environment Profession. They must have at least 2 years relevant experience. A valid driver’s licence is required. The advert says nothing about where you must live or your age.",
   "duties": [
    "Draft project specifications and bid documents",
    "Identify rural infrastructure projects",
@@ -23,7 +33,7 @@
    "Advertise and evaluate tenders",
    "Sign contracts with service providers",
    "Monitor infrastructure projects",
-   "Assess engineering designs and project plans",
+   "Assess designs and project plans",
    "Develop project plans and deliverables",
    "Implement projects on site"
   ],
@@ -32,14 +42,14 @@
    "A National Diploma in Built Environment Profession (Engineering/Town and Regional Planning/Architecture/Quantity Surveying/Construction Management)",
    "At least 2 years relevant experience in built environment",
    "A valid driver’s licence",
-   "Knowledge of financial management",
-   "Knowledge of monitoring and evaluation",
-   "Knowledge of infrastructure planning and implementation, project management, The Constitution",
+   "Financial management knowledge",
+   "Monitoring and evaluation knowledge",
+   "Infrastructure planning and implementation knowledge",
+   "Project management knowledge",
+   "Knowledge of The Constitution",
    "Knowledge of government decision making processes",
-   "Knowledge of performance evaluation and reporting",
-   "Knowledge of good governance and Batho Pele Principles, diversity management",
-   "Knowledge of labour and employment legislation",
-   "Knowledge of public service regulations"
+   "Performance evaluation and reporting knowledge",
+   "Good governance and Batho Pele Principles knowledge"
   ],
   "documents": [
    "Z83 form",
@@ -47,5 +57,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

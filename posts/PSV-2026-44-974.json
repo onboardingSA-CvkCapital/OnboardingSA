@@ -1,37 +1,40 @@
 {
  "id": "PSV-2026-44-974",
- "hash": "a09ea91f0f1d7c77",
+ "hash": "eeed168f917f324c",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of the Environmental Affairs and Development Planning (Western Cape) is hiring a Deputy Director: Management Accounting. The role involves managing financial planning, budgeting and reporting.",
-  "read_first": "Applicants must have a tertiary qualification in financial management at NQF level 7. They must have at least 3 years of relevant experience in management accounting at the supervisory/management level (ASD).",
+ "problems": [
+  "SAICA is not in the advert",
+  "\"Registration with the South African Institute of Chartered Accountants (SAICA) is compulsory\": the advert does not ask for this registration"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of the Environmental Affairs and Development Planning (Western Cape) is hiring a Deputy Director: Management Accounting. This is a permanent post based in the Western Cape.",
+  "read_first": "Applicants must have a relevant tertiary qualification in financial management at NQF level 7. They must have at least 3 years of relevant experience in management accounting at the supervisory/management level (ASD). Registration with the South African Institute of Chartered Accountants (SAICA) is compulsory.",
   "duties": [
-   "Manage financial planning, budgeting and reporting.",
-   "Provide advice on forecasting methods and tools.",
-   "Undertake financial planning and reporting work.",
-   "Manage roll-over and adjustment estimates.",
-   "Manage virement process.",
-   "Manage the Management Accounting Sub-directorate."
+   "Manage the financial planning, budgeting and reporting sub-directorate.",
+   "Provide advice and guidance on forecasting methods and tools.",
+   "Undertake financial planning, budgeting and reporting work.",
+   "Manage the roll-over, adjustment estimates, and virement process.",
+   "Manage the Sub-directorate, Management Accounting."
   ],
   "requirements": [
    "A relevant tertiary qualification in financial management at NQF level 7.",
    "At least 3 years of relevant experience in management accounting at the supervisory/management level (ASD).",
-   "Knowledge of financial norms and standards including PFMA.",
+   "Knowledge of financial norms and standards, including the PFMA.",
    "Knowledge of National Treasury Regulations and Provincial Treasury Directives.",
-   "Knowledge of MTEF budget processes and procedures.",
-   "Knowledge of Strategic planning.",
-   "Knowledge of Adjustments Estimates.",
+   "Knowledge of MTEF budget processes and procedures, strategic planning, Adjustments Estimates.",
    "Knowledge of BAS and its structures.",
    "Knowledge of Appropriation Accounts and Annual Reports.",
-   "Knowledge of Departmental budget management.",
-   "Knowledge of Submissions to Accounting Officers.",
-   "Knowledge of Submissions to Ministers."
+   "Knowledge of departmental budget management.",
+   "Knowledge of submissions to Accounting Officers, ministers.",
+   "Knowledge of Cabinet and Provincial and National Treasuries, and PERSAL.",
+   "Skills in performing numeracy and literacy functions.",
+   "Skills in using computer systems effectively, including advanced MS Office applications."
   ],
   "documents": [
    "Z83 form",
@@ -39,6 +42,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

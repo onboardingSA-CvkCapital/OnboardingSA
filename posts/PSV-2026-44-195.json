@@ -1,27 +1,30 @@
 {
  "id": "PSV-2026-44-195",
- "hash": "74c0875d2385faf2",
+ "hash": "7a8159c095128770",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-14",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Trade, Industry and Competition is looking for a Director: B-Bbee Procurement Transformation and Verification in Pretoria. The role involves overseeing strategies for Equity Equivalent Investment Programmes and Black Economic Empowerment initiatives.",
-  "read_first": "Applicants must have a qualification at NQF level 7 in Economics, Commercial Law, Business Management and Financial Management/Accounting or relevant field. They must have 5 years’ middle/senior management experience. They must be prepared to travel locally and occasionally abroad.",
+ "problems": [
+  "\"registered with the South African Revenue Service\": the advert does not ask for this registration"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Trade, Industry and Competition is looking for a Director: B-BBEE Procurement Transformation and Verification in Pretoria. The role involves overseeing strategies for B-BBEE programs and related initiatives.",
+  "read_first": "Applicants must have a qualification at NQF level 7 in Economics, Commercial Law, Business Management and Financial Management/Accounting or relevant field. They must have 5 years’ middle/senior management experience. They must be registered with the South African Revenue Service. They must be willing to travel locally and occasionally abroad.",
   "duties": [
-   "Oversee development and implementation of Equity Equivalent Investment Programme.",
-   "Manage EEIP Committee through efficient chairing and secretariat support.",
-   "Monitor technical support for Impact Assessments on approved EEIPs.",
-   "Provide leadership on B-BBEE Ownership and transactions.",
-   "Manage B-BBEE Facilitator Status applications.",
-   "Monitor impact assessments of approved B-BBEE Facilitator Status.",
-   "Develop B-BBEE ownership and enterprise development strategies.",
-   "Facilitate capacity building for Black Investors.",
-   "Coordinate technical analysis on complex B-BBEE transactions.",
-   "Manage stakeholders including industries, Embassies, and Business Chambers."
+   "Oversee development of Equity Equivalent Investment Programme strategies.",
+   "Manage EEIP applications and implementation.",
+   "Facilitate EEIP Committee meetings.",
+   "Monitor technical support for Impact Assessments.",
+   "Oversee B-BBEE Facilitator Status applications.",
+   "Report on B-BBEE Facilitator Status impact.",
+   "Develop B-BBEE ownership and transaction strategies.",
+   "Coordinate capacity building for Black Investors.",
+   "Analyse complex B-BBEE transactions.",
+   "Manage stakeholders on B-BBEE and EEIP."
   ],
   "requirements": [
    "Qualification at NQF level 7 in Economics, Commercial Law, Business Management and Financial Management/Accounting or relevant qualification. 5 years’ middle/senior management experience in financial analysis, Transformation and Socio-Economic Development environment in the public/private sector.",
@@ -38,13 +41,10 @@
    "Must understand various statutory legislation relating to the public sector and the post."
   ],
   "documents": [
-   "Use the new Z83 form and attach a detailed CV."
+   "Z83 form",
+   "detailed CV"
   ],
-  "about_employer": "The Department of Trade, Industry and Competition is responsible for implementing policies related to economic development, trade, and industrial growth in South Africa.",
-  "mistakes": [
-   "Including preference for African males and persons with disabilities in the application. Do not mention this in your application. Sending an application without the reference number. Include the reference number in the subject line of your email."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

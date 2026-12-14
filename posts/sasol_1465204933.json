@@ -2,13 +2,15 @@
  "id": "sasol_1465204933",
  "hash": "6743de33b3f73310",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "the number 5 is not in the advert"
+  "the number 5 is not in the advert",
+  "\"Registration with the Engineering Council of South Africa is compulsory\": the advert does not ask for this registration",
+  "\"Registration with Engineering Council of South Africa\": the advert does not ask for this registration"
  ],
  "post": null,
  "draft": {
@@ -19,29 +21,29 @@
    "Ensure no failures of excavations.",
    "Create systems that embed safe practices.",
    "Train specialists and operating personnel.",
-   "Simplify complex concepts into practical training material.",
+   "Simplify complex concepts into practical training.",
    "Ensure long term stability of critical structures.",
    "Identify and introduce best practices.",
    "Remain competitive compared to competitors.",
    "Establish long term solutions.",
-   "Manage the annual Rock Engineering budget."
+   "Manage annual Rock Engineering budget."
   ],
   "requirements": [
    "Degree in engineering.",
    "At least 5 years of relevant experience.",
    "Registration with Engineering Council of South Africa.",
-   "Knowledge of mine health and safety act.",
-   "Experience in excavation design.",
-   "Experience in mine stability.",
-   "Experience in rock engineering.",
-   "Experience in pillar design.",
-   "Experience in mining methods.",
-   "Experience in support design.",
-   "Experience in monitoring methods.",
-   "Experience in tools and equipment."
+   "Experience in mine design and excavation.",
+   "Knowledge of geotechnical and geological environments.",
+   "Experience in pillar design and mining methods.",
+   "Experience in support design and monitoring.",
+   "Experience in cost and production management.",
+   "Experience in safety performance and continuous improvement.",
+   "Experience in budget management.",
+   "Experience in reporting against targets.",
+   "Experience in cash flow forecasting."
   ],
   "documents": [],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

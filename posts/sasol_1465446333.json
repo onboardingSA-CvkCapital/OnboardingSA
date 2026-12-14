@@ -2,52 +2,49 @@
  "id": "sasol_1465446333",
  "hash": "132f732badcd0028",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
   "the number 5 is not in the advert",
-  "MISA is not in the advert"
+  "MISA is not in the advert",
+  "\"registered with the Marketing Institute of South Africa (MISA)\": the advert does not ask for this registration",
+  "\"Registered with the Marketing Institute of South Africa (MISA)\": the advert does not ask for this registration"
  ],
  "post": null,
  "draft": {
   "intro": "Sasol is looking for a Logistics and Marketing Support Manager in Secunda, Mpumalanga. The role involves managing marketing activities to strengthen the brand and increase sales.",
-  "read_first": "Applicants must have a degree in Marketing or a related field. They must have at least 5 years of experience in marketing. They must be registered with the Marketing Institute of South Africa (MISA).",
+  "read_first": "Applicants must have a degree in marketing or a related field. They must have at least 5 years of experience in marketing. They must be registered with the Marketing Institute of South Africa (MISA).",
   "duties": [
-   "Develop a Mobility Solutions Sponsorship strategy aligned with Brand Marketing objectives",
-   "Research exposure and awareness levels to assess ROI and business goals",
-   "Design, plan, and manage sponsorship properties according to set principles and objectives",
-   "Research and develop new sponsorship ideas and revise existing ones",
-   "Review objectives to ensure synergy with recommended sponsorship properties",
-   "Manage relationships with key sponsorship stakeholders and contracts",
-   "Perform performance management for the Sponsorship Practitioner team",
-   "Research Sponsorship Platforms to determine their ability to meet business objectives",
-   "Manage the full scope of sponsorship services within budget and coordinate with business units",
-   "Share knowledge and collaborate with Group Brand & Sponsorship colleagues"
+   "Formulate a Mobility Solutions Sponsorship strategy.",
+   "Conduct research to determine exposure and awareness levels.",
+   "Ensure sponsorship properties are designed and managed according to set principles.",
+   "Develop and revise sponsorship responses.",
+   "Revisit objectives to check synergy with sponsorship properties.",
+   "Manage key sponsorship stakeholder relationships.",
+   "Monitor team performance for Sponsorship Practitioner.",
+   "Conduct research to determine fit of Sponsorship Platforms.",
+   "Manage the full scope of service within budget.",
+   "Share knowledge with Group Brand & Sponsorship colleagues."
   ],
   "requirements": [
-   "Degree in Marketing or a related field",
-   "At least 5 years of experience in marketing",
-   "Registered with the Marketing Institute of South Africa (MISA)",
-   "Excellent communication skills",
-   "Ability to work independently and as part of a team",
-   "Strong analytical and problem-solving skills",
-   "Proficient in Microsoft Office",
-   "Ability to manage multiple tasks and priorities",
-   "Good understanding of brand management principles",
-   "Knowledge of sponsorship and marketing strategies",
-   "Ability to build and maintain relationships with stakeholders",
-   "Fluent in English"
+   "Degree in marketing or related field.",
+   "At least 5 years experience in marketing.",
+   "Registered with the Marketing Institute of South Africa (MISA).",
+   "Knowledge of brand marketing objectives.",
+   "Experience in creating and implementing profitable plans.",
+   "Ability to manage promotions and advertising channels.",
+   "Experience in sponsorship research and development.",
+   "Experience in managing sponsorship contracts.",
+   "Experience in performance management.",
+   "Experience in coordinating with business units.",
+   "Experience in knowledge sharing and collaboration.",
+   "Experience in participating in Sasol wide communications forums."
   ],
-  "documents": [
-   "CV",
-   "Certified copies of ID",
-   "Certified copies of qualifications",
-   "Z83 form"
-  ],
+  "documents": [],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

@@ -1,39 +1,42 @@
 {
  "id": "SAPS-GP-3-11-26",
- "hash": "4073a0085c7aa058",
+ "hash": "177978c853e36617",
  "model": "qwen3:8b",
- "written": "2026-12-10",
+ "written": "2026-12-14",
  "tries": 1,
  "failed": false,
+ "verified": true,
+ "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The South African Police Service is hiring Musician (Sergeant) posts in PHO HRD (Jeppe), Gauteng. The job involves playing instruments, performing with the band, and promoting the SAPS image through music.",
-  "read_first": "Applicants must be South African citizens. They must have a Senior Certificate or National Certificate at NQF level 4. They must also have a Grade VIII practical certificate in music.",
+  "intro": "The South African Police Service is hiring Musician (Sergeant) posts in PHO HRD (Jeppe), Gauteng. These are permanent roles involving playing instruments and representing the SAPS through music.",
+  "read_first": "Applicants must be South African citizens. They must have a Senior Certificate (Grade 12) or National Certificate (Vocational) at NQF level 4. They must also have a Grade VIII (8) practical certificate or higher in music from an accredited institution.",
   "duties": [
-   "Play primary or secondary instrument as needed",
-   "Practice and rehearse individually or with groups",
-   "Perform with the band or other groups",
-   "Build relationships with government and private sector",
-   "Promote SAPS image through music",
-   "Manage resources according to legislation"
+   "Play a primary and/or secondary instrument as needed.",
+   "Practice and rehearse individually or in groups.",
+   "Perform with the Band or any group within the Band.",
+   "Build relationships with Government Departments and the private sector.",
+   "Promote the SAPS image through music.",
+   "Manage resources allocated to the post."
   ],
   "requirements": [
-   "Competent in post-specific core functions",
-   "No criminal convictions or pending cases",
-   "Proficient in English and one other official language",
-   "Valid driver's license for light motor vehicle",
-   "South African citizen with proof on interview day",
-   "No visible tattoos in uniform",
-   "Senior Certificate or National Certificate at NQF level 4",
-   "Grade VIII practical certificate or higher in music"
+   "Must show competency in the core functions of the post.",
+   "Must have no criminal convictions or pending cases.",
+   "Must speak English and one other official language.",
+   "Must have a valid driver's license for a light motor vehicle.",
+   "Must be a South African citizen with proof on interview day.",
+   "Must not have visible tattoos in uniform.",
+   "Must have a Senior Certificate (Grade 12) or National Certificate (Vocational) at NQF level 4.",
+   "Must have a Grade VIII (8) practical certificate or higher in music from an accredited institution.",
+   "Must be willing to undergo a practical evaluation."
   ],
-  "mistakes": [
-   "Using the wrong application form like Z83 instead of the official SAPS form",
-   "Not attaching a CV and required documents",
-   "Failing to provide proof of citizenship on interview day"
+  "documents": [
+   "official SAPS application form",
+   "CV",
+   "documents listed in the advert"
   ],
-  "documents": [],
   "about_employer": ""
  },
- "verified": true
+ "draft": null,
+ "rules": 4
 }

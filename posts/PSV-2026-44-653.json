@@ -1,37 +1,38 @@
 {
  "id": "PSV-2026-44-653",
- "hash": "a12906594513c4a4",
+ "hash": "2d60c5d323d80833",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Persons with disabilities may not need a driver’s license."
+  "not supported by the advert: CV in PDF format",
+  "not supported by the advert: Z83 application form",
+  "not supported by the advert: certified copies"
  ],
  "post": null,
  "draft": {
-  "intro": "The Office of the Premier (Limpopo) is looking for a Deputy Director: M&e Social Sector in Polokwane. This is a permanent position.",
-  "read_first": "Applicants must have a National Senior Certificate and an undergraduate qualification in Public Management or Public Administration at NQF level 6. They must have 5 years’ experience in Monitoring & Evaluation, including 3 years at Assistant Director level or equivalent. A valid driver’s license is required unless the person has a disability.",
+  "intro": "The Office of the Premier (Limpopo) is looking for a Deputy Director: M&E Social Sector in Polokwane. The role involves monitoring service delivery and projects.",
+  "read_first": "Applicants must have a National Senior Certificate and an undergraduate qualification in Public Management or Public Administration at NQF level 6. They must have 5 years’ experience in Monitoring & Evaluation, with 3 years at Assistant Director level or equivalent.",
   "duties": [
-   "Monitor Service Delivery points and projects.",
-   "Monitor the implementation of Medium-Term Development Plan priority 2.",
-   "Coordinate and Monitor Frontline Service Delivery.",
+   "Monitor service delivery points and projects.",
+   "Monitor implementation of Medium-Term Development Plan priority 2.",
+   "Coordinate frontline service delivery.",
    "Prepare reports."
   ],
   "requirements": [
    "National Senior Certificate.",
-   "Undergraduate qualification in Public Management/Public Administration at NQF level 6 as recognized by SAQA or equivalent. 5 years’ experience in Monitoring & Evaluation. 3 years’ experience at Assistant Director level or equivalent.",
-   "Valid driver’s license.",
-   "Persons with disabilities may not need a driver’s license."
+   "Undergraduate qualification in Public Management/Public Administration at NQF level 6. 5 years’ experience in Monitoring & Evaluation. 3 years’ experience at Assistant Director level or equivalent.",
+   "Valid driver’s license."
   ],
   "documents": [
-   "Curriculum Vitae (CV) in PDF",
+   "CV in PDF format",
    "Z83 application form",
    "certified copies"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

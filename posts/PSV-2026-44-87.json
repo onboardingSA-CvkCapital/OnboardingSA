@@ -1,45 +1,45 @@
 {
  "id": "PSV-2026-44-87",
- "hash": "4dc651da7f39b57e",
+ "hash": "36fa70f27ee1f3e1",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A valid drivers license is needed.",
-  "not supported by the advert: The Pre-entry Certificate into SMS is required."
+  "not supported by the advert: A valid drivers license is required.",
+  "not supported by the advert: A Pre-entry Certificate into SMS is needed."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Higher Education and Training is hiring a Regional Manager. The post is based in regional offices across South Africa. The job involves leading and managing post-school education and training institutions in the region.",
-  "read_first": "Applicants must have a Bachelor’s Degree or Advanced diploma at NQF Level 7 in specific fields. They must have at least 5 years of work experience, including 5 years at Senior Management level. A valid drivers license is needed. The Pre-entry Certificate into SMS is required.",
+  "intro": "The Department of Higher Education and Training is hiring Regional Managers. These are permanent posts based at regional offices. The job involves leading and managing post-school education and training institutions in the region.",
+  "read_first": "Applicants must have a Bachelor’s Degree or Advanced diploma at NQF Level 7 in relevant fields. They need at least 5 years of work experience, including 5 years at Senior Management level. A valid drivers license is required. A Pre-entry Certificate into SMS is needed.",
   "duties": [
    "Lead and manage PSET institutions in the region.",
    "Provide strategic direction and support to TVET and CET.",
-   "Implement national policies and programmes at regional level.",
+   "Coordinate the implementation of DHET programmes.",
+   "Ensure national policies are followed at regional level.",
+   "Develop and implement regional operational plans.",
    "Monitor and report on regional performance.",
    "Manage relationships with provincial governments and stakeholders.",
+   "Implement national TVET and CET strategies.",
    "Represent DHET in regional forums.",
-   "Oversee TVET and CET Colleges.",
-   "Ensure compliance with PFMA and Treasury Regulations.",
-   "Manage regional budget and expenditure.",
-   "Coordinate monitoring and evaluation functions."
+   "Oversee TVET and CET colleges."
   ],
   "requirements": [
    "An appropriate Bachelor’s Degree/Advanced diploma (NQF Level 7) in Public Administration/Public Management/Management/Education/Economics/Development Studies as recognised by SAQA or any related qualification.",
    "At least 5 years’ work experience with at least 5 years of relevant experience at the Senior Management level (salary level 13) in Post School environment.",
    "Knowledge of Post-School Education and Training legislative and policy framework.",
    "TVET and CET governance and funding systems.",
-   "Financial management change management.",
+   "Financial management.",
+   "Change management.",
    "Analytical and innovation.",
-   "Education and institutional management principles.",
+   "Education and institutional management principles, methodologies and procedures.",
    "Monitoring and Evaluation Frameworks.",
    "Research and Evaluations Methodologies.",
    "Legislation applicable within the Education sector.",
-   "Financial Acumen.",
-   "Governance and public sector management reporting requirements."
+   "Financial Acumen."
   ],
   "documents": [
    "a detailed Curriculum Vitae",
@@ -49,5 +49,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

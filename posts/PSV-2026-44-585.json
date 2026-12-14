@@ -1,45 +1,35 @@
 {
  "id": "PSV-2026-44-585",
- "hash": "5c2a80b810205e42",
+ "hash": "8581971fb96d4dd8",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the number 5 is not in the advert",
-  "SAIAM is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (Limpopo) is hiring a Deputy Director: Asset Management. The post is based in Capricorn District and involves managing assets for the department.",
-  "read_first": "Applicants must have a National Senior Certificate / Grade 12 / Matric. They must also have NQF level 6 qualification.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is looking for a Deputy Director: Asset Management. The post is based in Capricorn District, Limpopo, and is permanent.",
+  "read_first": "Applicants must have a National Senior Certificate / Grade 12 / Matric plus NQF level 6.",
   "duties": [
    "Implement the Operational Plan in line with the strategic objectives of the Department.",
-   "Ensure that fixed and mobile assets are properly managed.",
+   "Ensure fixed and mobile assets are properly managed.",
    "Manage disposal and replacement of movable assets and equipment.",
    "Coordinate the maintenance of equipment.",
    "Develop partnerships and network with relevant stakeholders.",
-   "Monitor the identification of all assets that needs to be disposed.",
+   "Monitor the identification of all assets that need to be disposed.",
    "Ensure compliance on the movement of assets from one office to another.",
    "Manage resources (Financial, Physical and Human)."
   ],
   "requirements": [
-   "National Senior Certificate / Grade 12 / Matric.",
-   "NQF level 6 qualification.",
-   "Minimum 5 years of relevant experience.",
-   "Valid driver’s licence.",
-   "Registration with the South African Institute of Asset Management (SAIAM)."
+   "A National Senior Certificate / Grade 12 / Matric plus NQF level 6. The full requirements are in the official advert."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is responsible for health services in the province.",
-  "mistakes": [
-   "Mentioning NQF level 5 instead of NQF level 6. Use NQF level 6 as stated. Including a driver’s licence number in the application. The advert does not require a driver’s licence number, so leave it out."
-  ]
+  "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

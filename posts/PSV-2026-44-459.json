@@ -1,44 +1,43 @@
 {
  "id": "PSV-2026-44-459",
- "hash": "b939fa5ebfcee3b8",
+ "hash": "0942f8b0a69696f5",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-14",
  "tries": 3,
- "failed": false,
- "verified": true,
- "model_error": true,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Laboratory Assistant. The post is based in Makhado Laboratory and is permanent.",
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Maintain laboratory equipment and clean glassware"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Laboratory Assistant. The post is based in Makhado Laboratory, Limpopo. The role involves preparing samples and performing routine analysis in a laboratory setting.",
   "read_first": "Applicants must have Grade 12 with science and maths as recommendation or an equivalent appropriate qualification NQF Level 4 as recognized by SAQA. No experience is required.",
   "duties": [
-   "Prepare samples for chemical residues, pH, EC, mycology etc.",
-   "Perform routine analysis under supervision.",
-   "Perform basic equipment maintenance.",
-   "Report faulty equipment.",
-   "Keep laboratories tidy and clean glassware.",
-   "Maintain animal production stock.",
-   "Do administrative tasks."
+   "Prepare samples for chemical residues, pH, EC, mycology tests",
+   "Perform routine analysis under supervision",
+   "Maintain laboratory equipment and clean glassware",
+   "Report faulty equipment to senior staff",
+   "Keep laboratories tidy and organized",
+   "Maintain animal production stock",
+   "Handle administrative tasks"
   ],
   "requirements": [
-   "Grade 12 with science and maths as recommendation or an equivalent appropriate qualification NQF Level 4 as recognized by SAQA.",
-   "No experience required.",
-   "Ability to read and write.",
-   "Interpersonal skills.",
-   "Communication skills.",
-   "Time management.",
-   "Conflict management.",
-   "Ability to analyze data."
+   "Grade 12 with science and maths as recommendation",
+   "Equivalent appropriate qualification NQF Level 4 as recognized by SAQA",
+   "Ability to read and write",
+   "Interpersonal skills",
+   "Communication skills",
+   "Time management",
+   "Conflict management",
+   "Ability to analyze data"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The employer is the Department of Agriculture and Rural Development (Limpopo).",
-  "mistakes": [
-   "Not quoting the reference number LDARD 103/12/2026. Add the reference number on your application. Not using the Z83 form. Use the new Z83 form as specified."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

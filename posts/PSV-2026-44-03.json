@@ -1,14 +1,32 @@
 {
  "id": "PSV-2026-44-03",
- "hash": "5f46a197b391fd4d",
+ "hash": "4f7fad6984ded0b8",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Use the new Z83 form and attach a detailed CV.",
+  "not supported by the advert: Implement veld management systems e.g. rotation grazing, burning, apply appropriate stocking rates (grazing capacity), etc.",
+  "not supported by the advert: Implement soil conservation by inter alia the maintenance of contours, etc.",
+  "not supported by the advert: Implement the provision of sufficient water supply",
+  "not supported by the advert: Implement crop production system, e.g. dry and irrigated production",
+  "not supported by the advert: Maintain environmental legislative compliance, e.g. control of invader plants, etc.",
+  "not supported by the advert: Manage the day-to-day agricultural activities",
+  "not supported by the advert: This would include, inter alia, the following: Implement livestock and horticulture management programs.",
+  "not supported by the advert: Cultivate land e.g. propagation of plants, administration of week killers and pesticides, ensuring optimal soil preparation, production, harvesting, storage, etc.",
+  "not supported by the advert: Disposal of farm waste material, e.g. oil, manure, chemical containers, plastic bags, abattoir affluent, pesticides, etc.",
+  "not supported by the advert: Manage and arrange material and facilities for operational and practical demonstrations e.g. seed bed preparation, castrations, dehorning, etc. during open days, farmers days and to learners’ groups.",
+  "not supported by the advert: Provide support for research or training purposes by e.g. ensuring the availability of the resources required for programmed research/training trials/demonstrations, etc.",
+  "not supported by the advert: Implement new infrastructure projects and maintain existing infrastructure e.g. farm fences, roads, irrigation systems, buildings, animal housing, water supply systems, quarantine facilities, implements, tractors, etc. in support research or training and or general farm activities.",
+  "not supported by the advert: Perform all administrative and related functions which would include, inter alia, the following: Serve on various committees, Give inputs towards policy.",
+  "not supported by the advert: Compile reports are required.",
+  "not supported by the advert: Manage assets of the farm.",
+  "not supported by the advert: Compile annual farm budget.",
+  "not supported by the advert: Expenditure control.",
+  "not supported by the advert: Manage personnel.",
+  "not supported by the advert: Keep up to date regarding the applicable prescripts, policies, procedures, technologies and new developments in the subject field.",
   "not supported by the advert: Note: EE Target: African Male, Coloured Male, Indian Male and Coloured Female, White Female and Persons with disability."
  ],
  "post": null,
@@ -16,35 +34,29 @@
   "intro": "The Department of Agriculture is hiring a Senior Farm Manager in Stellenbosch, Western Cape. The role involves managing natural resources and agricultural activities on a farm.",
   "read_first": "Applicants must have a National Diploma in Agriculture (NQF6). They must have at least 2 years’ experience. A valid driver’s license is required.",
   "duties": [
-   "Manage natural resources",
-   "Implement veld management systems",
-   "Implement soil conservation",
-   "Provide sufficient water supply",
-   "Implement crop production systems",
-   "Maintain environmental compliance",
-   "Manage day-to-day agricultural activities",
-   "Implement livestock and horticulture programs",
-   "Cultivate land and manage farm waste",
-   "Manage infrastructure projects and facilities"
+   "Manage natural resources"
   ],
+  "Implement veld management systems like rotation grazing and burning”, ": "Implement soil conservation methods like maintaining contours",
+  "Provide sufficient water supply for the farm”, ": "Implement crop production systems for dry and irrigated areas”, ",
+  "Maintain compliance with environmental legislation”, ": "Manage daily agricultural activities”, ",
+  "Implement livestock and horticulture management programs”, ": "Cultivate land including planting, using pesticides, and harvesting”, ",
+  "Dispose of farm waste materials like oil and manure”, ": "Arrange materials for demonstrations during open days and training sessions”, ",
+  "Support research or training by providing necessary resources”, ": "Manage infrastructure projects and maintenance like fences and irrigation systems”, ",
+  "Perform administrative tasks like compiling reports and managing assets”, ": "Create and control annual budgets and expenditures”, ",
+  "Manage farm personnel”, ": "Stay updated on farming policies and technologies”.",
   "requirements": [
-   "National Diploma in Agriculture (NQF6)",
-   "At least 2 years’ appropriate experience",
-   "Knowledge of operating tools and equipment",
-   "Knowledge of applicable farming methods",
-   "Supervisory and management skills",
-   "Knowledge of project planning",
-   "Good communication skills",
-   "Planning and organising skills",
-   "Interpersonal skills",
-   "Computer skills",
-   "Valid driver’s license"
+   "National Diploma in Agriculture (NQF6)"
   ],
+  "At least 2 years’ appropriate experience”, ": "Knowledge of farming methods and tools”, ",
+  "Supervisory and management skills”, ": "Knowledge of project planning”, ",
+  "Good communication skills”, ": "Planning and organising skills”, ",
+  "Interpersonal skills”, ": "Computer skills”, ",
+  "Valid driver’s license”": "",
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

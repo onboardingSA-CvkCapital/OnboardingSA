@@ -1,47 +1,46 @@
 {
  "id": "PSV-2026-44-513",
- "hash": "9bf35ef972a682f9",
+ "hash": "bcc516b7feba34f5",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-14",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Personal Assistant in Polokwane. The role involves providing secretarial support and managing office tasks.",
-  "read_first": "Applicants must have Matric and an undergraduate qualification in Office Management or related field. At least 1 year experience in Office Management is required. Use the new Z83 form and quote reference number COGHSTA 87/26 when applying.",
+ "problems": [
+  "\"Registration with SAQA is not mentioned in the advert\": the advert does not ask for this registration"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Personal Assistant in Polokwane. The role involves providing secretarial support and managing office operations.",
+  "read_first": "Applicants must have Matric plus an undergraduate qualification (NQF Level 6) in Office Management/Management Assistant/Public Management or related. At least 1 year experience in Office Management is required. Registration with SAQA is not mentioned in the advert.",
   "duties": [
    "Provide secretarial support",
    "Manage the office",
    "Manage the filing system",
    "Maintain the Chief Director’s diary",
-   "Manage and monitor the budget of the Chief Directorate",
-   "Handle telephone enquiries"
+   "Manage telephone enquiries",
+   "Manage and monitor the budget of the Chief Directorate"
   ],
   "requirements": [
    "Matric plus an undergraduate qualification (NQF Level 6) in Office Management/Management Assistant/Public Management or related as recognized by SAQA",
    "At least 1 year experience in Office Management",
-   "Core and Process",
    "Sound and in-depth knowledge of relevant prescripts",
    "Application of the legislative framework governing the public service e.g Public Service Act",
-   "Labour Relation Act",
-   "PFMA, etc",
+   "Labour Relation Act, PFMA, etc",
    "Negotiation skills",
    "Computer literacy",
    "Presentation skills",
    "People management skills",
-   "Time management"
+   "Time management",
+   "Communication skills (written & verbal)",
+   "Planning and organizing skills"
   ],
   "documents": [
-   "new Z83 form",
-   "detailed CV"
+   "Z83 form",
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is based in Polokwane and offers a permanent post.",
-  "mistakes": [
-   "Not quoting the reference number COGHSTA 87/26. Always include the reference number when applying.",
-   "Not using the new Z83 form. Use the new Z83 form as specified."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 4
 }

@@ -1,33 +1,33 @@
 {
  "id": "PSV-2026-44-190",
- "hash": "db263af00b0c816c",
+ "hash": "7edd697791b0a2d6",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Registration with SAQA is required."
+  "\"registered with the SAQA\": the advert does not ask for this registration"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Trade, Industry and Competition is hiring a Director: Strategic Partnership and Customer Care in Cape Town Office. The role involves building strategic partnerships and managing customer care to support the DTIC’s incentive schemes.",
-  "read_first": "Applicants must have a qualification at NQF level 7 in Economics/Commerce or relevant field. They must have 5 years’ experience in middle/senior managerial roles. Registration with SAQA is required. Preference will be given to African males, African females, White males and persons with disabilities.",
+  "intro": "The Department of Trade, Industry and Competition is looking for a Director: Strategic Partnership and Customer Care in Cape Town. The role involves building partnerships and creating a customer care system to help businesses access incentives that support economic growth.",
+  "read_first": "Applicants must have a qualification at NQF level 7 in Economics/Commerce or a relevant field. They must have 5 years of managerial experience. They must be registered with the SAQA. Preference is given to African males, African females, White males and persons with disabilities.",
   "duties": [
    "Establish and manage strategic partnerships with key stakeholders.",
-   "Create and maintain structured platforms for engagement between the DTIC and other bodies.",
-   "Develop and execute a stakeholder engagement plan.",
-   "Coordinate joint programmes to improve industrial competitiveness.",
-   "Design, implement, and oversee a customer care framework.",
-   "Establish clear service standards and turnaround times.",
-   "Design, implement and oversee a customer care framework.",
-   "Establish clear service standards and turnaround times.",
+   "Create and maintain structured platforms for engagement between the DTIC, other government tiers, and the private sector.",
+   "Develop and execute a comprehensive stakeholder engagement plan.",
+   "Coordinate joint programmes with relevant bodies.",
+   "Design, implement, and oversee a customer care and relationship management framework.",
+   "Establish clear service standards and turnaround times for customer queries.",
    "Direct customer feedback mechanisms to measure satisfaction.",
-   "Ensure digital channels are updated with accurate information."
+   "Ensure digital and online channels are updated with accurate information.",
+   "Establish proactive account management and query resolution protocols.",
+   "Provide technical and advisory support to companies."
   ],
   "requirements": [
-   "A qualification at NQF level 7 as recognised by the SAQA in Economics/Commerce or relevant qualification. 5 years’ experience at middle/senior managerial level in an economic, industrial or trade environment in the public/private sector.",
+   "Qualification at NQF level 7 as recognised by the SAQA in Economics/Commerce or relevant qualification. 5 years’ experience at middle/senior managerial level in an economic, industrial or trade environment in the public/private sector.",
    "Computer Literacy (Microsoft Office Package), Project Management.",
    "Experience in strategic capability and leadership skills, project management, financial management, change management, people management and empowerment.",
    "Communication skills (verbal and written) and competent communicator, presentation skills, planning and organising, analytical and thinking skills, client orientation and customer focus.",
@@ -41,5 +41,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

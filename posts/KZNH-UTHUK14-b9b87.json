@@ -1,24 +1,57 @@
 {
  "id": "KZNH-UTHUK14-b9b87",
- "hash": "069308bf5342bc8e",
+ "hash": "e18f29e4f275993e",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "\"requirements\" is missing or empty"
+  "not supported by the advert: Knowledge of Nursing Act",
+  "not supported by the advert: Knowledge of Health Act",
+  "not supported by the advert: Knowledge of Occupational Health and Safety Act",
+  "not supported by the advert: Knowledge of Patients Right Charter",
+  "not supported by the advert: Knowledge of Batho Pele Principals",
+  "not supported by the advert: Knowledge of Public Services Regulations",
+  "not supported by the advert: Knowledge of Labour Relations Act",
+  "not supported by the advert: Knowledge of Disciplinary Code and Procedure"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring Staff Nurses. The post is based in Various Institutions within uThukela Health District. The job involves providing basic patient care and supporting clinical procedures.",
-  "read_first": "Applicants must have Grade 12 or equivalent. They must have 2 years staff Nurse certificate that allows registration with South African Nursing Council. They must be currently registered with South African Nursing Council (SANC) as a staff Nurse. They must have a Drivers license.",
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring Staff Nurses. The post is based in Various Institutions within uThukela Health District. The job involves providing basic patient care and clinical nursing support.",
+  "read_first": "Applicants must have a Grade 12 or equivalent qualification. They must have a 2-year staff Nurse certificate that allows registration with South African Nursing Council. Current registration with South African Nursing Council (SANC) as a staff Nurse is compulsory. A Drivers license is required.",
   "duties": [
-   "Develop and implement basic patient care plan"
+   "Develop and implement basic patient care plans",
+   "Ensure patient hygiene is maintained",
+   "Help improve patients' nutrition",
+   "Help patients move around",
+   "Help patients with elimination processes",
+   "Provide basic clinical nursing care",
+   "Measure and record vital signs",
+   "Use medical equipment properly",
+   "Help professional nurses with injections",
+   "Prepare patients for tests and surgeries"
   ],
-  "Ensure maintenance of patient hygiene”, ": "Facilitate nutritional status of patients",
-  "Facilitate the mobility of patients”, ": "Facilitate the elimination processes”, "
+  "requirements": [
+   "Grade 12 or equivalent qualification",
+   "2 years staff Nurse certificate that allows registration with South African Nursing Council",
+   "Current registration with South African Nursing Council (SANC) as a staff Nurse",
+   "Drivers license",
+   "Knowledge of Nursing Act",
+   "Knowledge of Health Act",
+   "Knowledge of Occupational Health and Safety Act",
+   "Knowledge of Patients Right Charter",
+   "Knowledge of Batho Pele Principals",
+   "Knowledge of Public Services Regulations",
+   "Knowledge of Labour Relations Act",
+   "Knowledge of Disciplinary Code and Procedure"
+  ],
+  "documents": [
+   "Z83 form",
+   "Detailed CV"
+  ],
+  "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

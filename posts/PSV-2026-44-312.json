@@ -1,8 +1,8 @@
 {
  "id": "PSV-2026-44-312",
- "hash": "951402c07860b0e0",
+ "hash": "10c38e1a5e781a4e",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
@@ -10,13 +10,12 @@
  "problems": [
   "not supported by the advert: National Senior Certificate",
   "not supported by the advert: National Diploma (NQF Level 6) or B Tech (NQF Level 7) in Library and Information Science/Studies",
-  "not supported by the advert: Bachelor of Information Sciences with at least 1 to 2 years working experience in a library and information service field",
   "not supported by the advert: Valid driving licence (Code 8)"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is looking for a Librarian (District Office) in Amathole District (KuGompo City). The role involves managing library resources and providing information services.",
-  "read_first": "Applicants must have a National Senior Certificate plus a National Diploma (NQF Level 6) or B Tech (NQF Level 7) in Library and Information Science/Studies or Bachelor of Information Sciences. They must have at least 1 to 2 years of experience in a library and information service field. A valid driving licence (Code 8) is required.",
+  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is hiring a Librarian (District Office) in Amathole District (KuGompo City). The role involves managing library resources and providing information services.",
+  "read_first": "Applicants must have a National Senior Certificate and a National Diploma (NQF Level 6) or B Tech (NQF Level 7) in Library and Information Science/Studies. They must also have a valid driving licence (Code 8).",
   "duties": [
    "Select library material",
    "Identify library resource needs",
@@ -24,7 +23,7 @@
    "Pre-select and display library material",
    "Participate in book selection meetings",
    "Allocate books to clients",
-   "Assess the current collection",
+   "Assess collection needs",
    "Identify materials for discarding",
    "Classify and catalogue material",
    "Capture new material on the system"
@@ -32,7 +31,6 @@
   "requirements": [
    "National Senior Certificate",
    "National Diploma (NQF Level 6) or B Tech (NQF Level 7) in Library and Information Science/Studies",
-   "Bachelor of Information Sciences with at least 1 to 2 years working experience in a library and information service field",
    "Knowledge of public service legislation, policies, and prescripts",
    "Basic knowledge of library and information science procedures and processes",
    "Good computer, organising, communication, and report writing skills",
@@ -46,5 +44,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

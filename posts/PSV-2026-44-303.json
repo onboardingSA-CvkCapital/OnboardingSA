@@ -1,50 +1,52 @@
 {
  "id": "PSV-2026-44-303",
- "hash": "d0df8a0990dc1dad",
+ "hash": "f1c4dcbbbd535652",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Note: EE Target: African Male / Coloured / Male / Coloured Female"
+  "the number 65 is not in the advert",
+  "the number 18 is not in the advert",
+  "\"Registration with the Public Service Commission is compulsory\": the advert does not ask for this registration"
  ],
  "post": null,
  "draft": {
-  "intro": "The Provincial Treasury (Eastern Cape) is hiring two Deputy Directors for Municipal Supply Chain Management. The posts are based in Joe Gqabi and OR Tambo. The role involves enhancing, monitoring and enforcing transparent and effective supply chain management in municipalities.",
-  "read_first": "Applicants must have a degree in Supply Chain Management, Law or Commerce at NQF level 7. They must have at least 5 years’ experience in supply chain management, with 3 years at an Assistant Director level. Registration with the Public Service Commission is compulsory.",
+  "intro": "The Provincial Treasury (Eastern Cape) is hiring two Deputy Directors for Municipal Supply Chain Management. These are permanent posts based in Joe Gqabi and OR Tambo. The role involves monitoring and improving supply chain management in municipalities.",
+  "read_first": "Applicants must have a degree at NQF level 7 in Supply Chain Management, Law or Commerce. They must have at least 5 years’ experience in supply chain management, with 3 years at an Assistant Director level. Registration with the Public Service Commission is compulsory. Applicants must live in the Eastern Cape. They must be between 18 and 65 years old.",
   "duties": [
-   "Monitor compliance with supply chain management regulations",
-   "Review and report on municipal supply chain management policies",
-   "Ensure compliance with the MFMA and related frameworks",
-   "Support municipalities in identifying irregular expenditure",
-   "Monitor and evaluate procurement processes",
-   "Provide guidance on supply chain management issues",
-   "Conduct assessments of AGSA reports",
-   "Investigate complaints about noncompliance",
-   "Attend disciplinary boards for financial misconduct",
-   "Assess e-procurement systems for integrity"
+   "Monitor compliance with supply chain management regulations.",
+   "Evaluate and report on municipal supply chain processes.",
+   "Support municipalities in identifying irregular expenditure.",
+   "Review and report on contract management.",
+   "Provide guidance on supply chain policies.",
+   "Monitor SCM systems and processes.",
+   "Assist with implementing infrastructure delivery management systems.",
+   "Assess budget and procurement plans.",
+   "Provide advice on SCM issues.",
+   "Monitor and report on remedial actions."
   ],
   "requirements": [
-   "Degree (NQF level 7 as recognised by SAQA) in Supply Chain Management/Law/Commerce",
-   "At least 5 years’ work experience in Supply Chain Management",
-   "3 years’ experience at an Assistant Director /Junior Management level",
-   "Previous experience in monitoring or working in municipal environment",
-   "In-depth understanding of legislative framework that governs the Public Service",
-   "Risk Management policies and practices",
-   "Supply chain management policies and practices",
-   "Asset Management policies and practices",
-   "Departmental policies and procedures",
-   "Understanding local government budgeting, monitoring and reporting system",
-   "Understanding of local government financial regulatory framework",
-   "Proven knowledge on local government legislation"
+   "Degree (NQF level 7 as recognised by SAQA) in Supply Chain Management/Law/Commerce.",
+   "At least 5 years’ work experience in Supply Chain Management and proven experience related to main objectives/outputs of the post of which 3 years should be at an Assistant Director /Junior Management level.",
+   "Previous experience in monitoring or working in municipal environment is essential.",
+   "In-depth understanding of legislative framework that governs the Public Service.",
+   "Risk Management policies and practices.",
+   "Supply chain management policies and practices.",
+   "Asset Management policies and practices.",
+   "Departmental policies and procedures.",
+   "Understanding local government budgeting, monitoring and reporting system.",
+   "Understanding of local government financial regulatory framework.",
+   "Proven knowledge on local government legislation.",
+   "Knowledge of Policy analysis and developments."
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

@@ -2,13 +2,13 @@
  "id": "PSV-2026-44-02",
  "hash": "160fa55e3598b777",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "\"requirements\" is missing or empty"
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
@@ -19,5 +19,5 @@
   ],
   "Develop a menu for the hostel”, ": "requirements”: "
  },
- "rules": 3
+ "rules": 4
 }

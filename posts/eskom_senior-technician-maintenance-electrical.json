@@ -1,9 +1,9 @@
 {
  "id": "eskom_senior-technician-maintenance-electrical",
- "hash": "eb2a0835087153eb",
+ "hash": "a069d83f3c7072fb",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 2,
+ "written": "2026-12-14",
+ "tries": 1,
  "failed": false,
  "verified": true,
  "model_error": false,
@@ -13,32 +13,31 @@
   "read_first": "Applicants must have a National Diploma Technical at NQF6 with 240 credits. They must have at least 3 years of technical services experience.",
   "duties": [
    "Recommend maintenance improvements.",
-   "Provide guidance to the maintenance team.",
+   "Advise and guide the maintenance team.",
    "Solve daily technical problems.",
-   "Offer technical support.",
+   "Provide technical support.",
    "Carry out and assess modifications.",
    "Improve fault finding methods.",
    "Manage projects and ensure contracts are handled properly.",
    "Ensure equipment and employee safety."
   ],
   "requirements": [
-   "National Diploma Technical at NQF6 with 240 credits. 3 Years Technical services.",
-   "Operating Regulations for High Voltage Systems (ORHVS) and Plant Safety Regulations (PSR) regulations.",
-   "Project management.",
+   "National Diploma Technical at NQF6 with 240 credits. 3 Years Technical services experience.",
+   "Knowledge of Operating Regulations for High Voltage Systems (ORHVS) and Plant Safety Regulations (PSR) regulations.",
+   "Project management skills.",
    "Systems Applications and Products (SAP) materials management (MM).",
    "SAP plant maintenance (PM).",
-   "Contracts management.",
-   "Quality control.",
+   "Contracts management skills.",
+   "Quality control knowledge.",
    "Maintenance process control manuals (PCMs).",
    "Development of scope of work.",
-   "Development of work packages."
+   "Development of work packages.",
+   "Analytical skills.",
+   "Negotiation skills."
   ],
   "documents": [],
-  "about_employer": "Eskom is the national electricity utility of South Africa.",
-  "mistakes": [
-   "Mentioning PCMs instead of PCMs. Use the exact term from the advert. Not including the location in the application. Include both Lephalale and Ellisras in your application."
-  ]
+  "about_employer": ""
  },
  "draft": null,
- "rules": 2
+ "rules": 4
 }

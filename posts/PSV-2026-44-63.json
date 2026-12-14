@@ -1,39 +1,38 @@
 {
  "id": "PSV-2026-44-63",
- "hash": "6ace2c16681001fc",
+ "hash": "5b922d1280036e14",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Skills in Legislative and Contract development.",
-  "not supported by the advert: Skills in Negotiation, consensus and Coalition Building.",
-  "not supported by the advert: Skills in Investigation and Critical Evaluation.",
-  "not supported by the advert: Skills in Programme/Project Management."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Employment and Labour is hiring a Legal Administration Officer (Mr3 to Mr5) in Pretoria. The role involves legal work for the Compensation Fund.",
-  "read_first": "Applicants must have an undergraduate qualification (NQF Level 6) in LLB/BPROC/BCOM LAW/BA LAW. They must have 2-8 years of legal experience. They must be admitted as an Advocate or Attorney of the High Court of South Africa.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Employment and Labour is hiring a Legal Administration Officer (MR3 to MR5) in Pretoria. The post is permanent and involves legal work for the Compensation Fund.",
+  "read_first": "Applicants must have an undergraduate qualification at NQF Level 6 in LLB/BPROC/BCOM LAW/BA LAW. They must have 2-8 years of legal experience. They must be admitted as an Advocate or Attorney of the High Court of South Africa.",
   "duties": [
    "Draft contracts for the Fund.",
    "Vet contracts for the Fund.",
    "Handle litigation for the Fund.",
    "Process section 56 applications.",
    "Handle 91 objections.",
-   "Provide legal opinions.",
+   "Provide legal opinions to the Fund.",
    "Supervise staff."
   ],
   "requirements": [
    "Undergraduate qualification (NQF Level 6) as recognized by SAQA in LLB/BPROC/BCOM LAW/BA LAW. 2-8 years appropriate post qualification legal experience.",
    "Admission as an Advocate or Attorney of the High Court of South Africa.",
-   "Knowledge of Legislative and Law Enforcement.",
-   "Skills in Legislative and Contract development.",
-   "Skills in Negotiation, consensus and Coalition Building.",
-   "Skills in Investigation and Critical Evaluation.",
-   "Skills in Programme/Project Management."
+   "Knowledge of Data Gathering and Analysis.",
+   "Knowledge of Stakeholder Development and Management, Litigation Management.",
+   "Knowledge of Compliance and Governance.",
+   "Knowledge of DEL and Compensation Fund business strategies and goals, COID Act.",
+   "Knowledge of Public Service Regulations, Labour Law.",
+   "Knowledge of Constitution Act 108 of 1996 (amended).",
+   "Knowledge of Promotion of Access to Information Act.",
+   "Knowledge of Promotion of Administrative Justice Act (PAJA).",
+   "Knowledge of Minimum Information Security Standards (MISS).",
+   "Knowledge of Protection of Personal Information Act (POPI)."
   ],
   "documents": [
    "Z83 form",
@@ -41,5 +40,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

@@ -1,34 +1,41 @@
 {
  "id": "KZNH-SMMH-09-NURS-2026-0e5ec",
- "hash": "15e8b35a11e5829d",
+ "hash": "690c14c14573b82b",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 2,
- "failed": false,
- "verified": true,
- "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Professional Nurse General with Midwifery. The post is based at ST MARY’S DISTRICT HOSPITAL MARIANNHILL. The role involves providing patient care and managing midwifery services.",
-  "read_first": "Applicants must have a degree in nursing. They must have at least 3 years of experience. They must be registered with the Health Professions Council of South Africa. They must be based in KwaZulu-Natal.",
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Professional Nurse General with Midwifery. The post is based at ST MARY’S DISTRICT HOSPITAL MARIANNHILL. The role involves providing care to patients and managing nursing services.",
+  "read_first": "Applicants must have a degree in nursing. They must have at least 3 years of experience. They must be registered with the South African Nursing Council. They must have a valid driver’s licence.",
   "duties": [
-   "Provide quality patient care through setting standards, policies and procedures.",
-   "Conduct antenatal and post-natal assessment and care.",
-   "Implement maternal and obstetric policies and guidelines.",
-   "Promote baby friendly status.",
-   "Implement obstetric programs.",
-   "Provide nursing care that improves service delivery.",
+   "Provide patient care using standards and policies.",
+   "Conduct antenatal and post-natal care.",
+   "Implement maternal and obstetric guidelines.",
+   "Promote baby friendly practices.",
+   "Run obstetric programs like PIPP and CHIPP.",
+   "Improve service delivery using Batho Pele Principles.",
    "Manage resources within the unit.",
-   "Create and maintain patient records.",
-   "Implement Norms and Standards.",
-   "Participate in Nursing and Clinical Care Plan."
+   "Keep patient records accurate.",
+   "Follow Norms and Standards.",
+   "Help create nursing care plans."
   ],
   "requirements": [
    "Knowledge of nursing care processes and procedures.",
-   "Knowledge of nursing statues and other legal framework such as: Nursing Act, Health Act, Patient’s Rights Charter, Batho Pele Principles, Public Service Regulations, Labour Relation Act, Disciplinary Code and Procedure.",
-   "Communication, report writing, facilitation, co-ordination, planning & organizing, decision making, computer usage.",
-   "Ability to formulate patient related policies.",
-   "Basic understanding of HR and Financial policies and procedures.",
+   "Knowledge of nursing statues and legal frameworks such as Nursing Act, Health Act, Patient’s Rights Charter, Batho Pele Principles, Public Service Regulations, Labour Relation Act, Disciplinary Code and Procedure.",
+   "Communication and report writing skills.",
+   "Facilitation and co-ordination skills.",
+   "Planning and organizing skills.",
+   "Decision making skills.",
+   "Computer usage skills.",
+   "Ability to create patient policies.",
+   "Basic understanding of HR and Financial policies.",
    "Team building and cross cultural awareness."
   ],
   "documents": [
@@ -37,6 +44,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

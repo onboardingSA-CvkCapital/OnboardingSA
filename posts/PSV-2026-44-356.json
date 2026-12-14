@@ -1,27 +1,34 @@
 {
  "id": "PSV-2026-44-356",
- "hash": "fb9c8a572b26bd43",
+ "hash": "d4fec48f727cb6d5",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Administrative Clerk posts. The role involves providing clerical and administrative support across several nature reserves in the Free State.",
-  "read_first": "Applicants must have a Grade 12 Certificate. No specific years of experience are mentioned.",
+ "problems": [
+  "not supported by the advert: No years of experience are mentioned.",
+  "not supported by the advert: No compulsory registration is required.",
+  "not supported by the advert: No licence is needed.",
+  "not supported by the advert: No specific place of residence is mentioned.",
+  "not supported by the advert: No age is specified."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Administrative Clerk posts. These are permanent roles based in Tussen Die Reviere Reserve and other nature reserves in the Free State.",
+  "read_first": "Applicants must have a Grade 12 Certificate. No years of experience are mentioned. No compulsory registration is required. No licence is needed. No specific place of residence is mentioned. No age is specified.",
   "duties": [
-   "Record, organize, store, capture and retrieve correspondence and data.",
+   "Record and organize correspondence and data.",
    "Update registers and statistics.",
    "Handle routine enquiries.",
-   "Maintain the filling system for the Reserve.",
+   "Maintain the filling system.",
    "Liaise with stakeholders for procurement.",
    "Request quotations.",
    "Complete procurement forms.",
-   "Keep asset register of the Reserve.",
+   "Keep asset register.",
    "Maintain personnel records.",
-   "Keep attendance register of the Reserve."
+   "Keep attendance register."
   ],
   "requirements": [
    "A Grade 12 Certificate.",
@@ -33,11 +40,7 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is responsible for managing nature reserves in the Free State.",
-  "mistakes": [
-   "Not specifying which centre applied for. Make sure to clearly state the centre on the application. Not using the Z83 form. Use the new Z83 form as instructed."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

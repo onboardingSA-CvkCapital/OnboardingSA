@@ -1,33 +1,33 @@
 {
  "id": "PSV-2026-44-376",
- "hash": "764189e8b2210484",
+ "hash": "48a7b34d4e7430e9",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Applicants must have ABET level 2 literacy and numeracy. No other qualifications or experience are mentioned."
+  "not supported by the advert: Applicants must have basic literacy and numeracy at ABET level 2. No other qualifications are mentioned."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring for 39 Farm Aid posts. The job involves routine activities related to crop and livestock care, infrastructure maintenance, and general farm tasks.",
-  "read_first": "Applicants must have ABET level 2 literacy and numeracy. No other qualifications or experience are mentioned.",
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring for 39 Farm Aid posts. These are permanent roles based in Glen, Karee Nursery, and other locations in the Free State province.",
+  "read_first": "Applicants must have basic literacy and numeracy at ABET level 2. No other qualifications are mentioned.",
   "duties": [
    "Irrigate crops",
-   "Prepare soil for planting",
-   "Apply crop protection chemicals",
-   "Grade and pack farm produce",
-   "Weed and prune crops",
+   "Prepare soil through cleaning and houghing",
+   "Apply chemical crop protection",
+   "Grade and weigh farm produce",
+   "Pack and store farm produce",
+   "Tend to crops, orchards, and vineyards",
+   "Prune, weed, and care for crops",
    "Care for sick livestock",
-   "Vaccinate and dose animals",
-   "Help with calving and lambing",
-   "Count and move livestock",
-   "Maintain farm facilities"
+   "Dip, vaccinate, and dose livestock",
+   "Assist with calving and lambing"
   ],
   "requirements": [
-   "ABET level 2 literacy and numeracy"
+   "Basic literacy and numeracy (ABET level 2)"
   ],
   "documents": [
    "Z83 form",
@@ -35,5 +35,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

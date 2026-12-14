@@ -2,23 +2,20 @@
  "id": "KZNH-SMMH-10-NURS-2026-2db80",
  "hash": "dce60b3841c14e2e",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "HPCSA is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Professional Nurse General. The post is based at ST MARY’S DISTRICT HOSPITAL MARIANNHILL. The role involves providing quality nursing care and following hospital protocols.",
-  "read_first": "Applicants must have a Midwifery Diploma. They must have knowledge of nursing care processes and legal frameworks such as the Nursing Act and Health Act. They must be registered with the Health Professions Council of South Africa (HPCSA).",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Professional Nurse General. The post is based at ST MARY’S DISTRICT HOSPITAL MARIANNHILL. The role involves providing quality nursing care and following hospital and legal standards.",
+  "read_first": "Applicants must have a Midwifery Diploma. They must also have knowledge of nursing care processes and procedures. They must know the Nursing Act, Health Act, Patient’s Rights Charter, Batho Pele Principles, Public Service Regulations, Labour Relation Act, Disciplinary Code and Procedure. They must be able to communicate and use a computer.",
   "duties": [
-   "Perform quality nursing practice based on evidence.",
+   "Provide quality nursing care based on evidence.",
    "Assess patient needs and plan care.",
-   "Administer treatment and medication correctly.",
-   "Follow infection control and safety protocols.",
+   "Administer treatment and medication.",
+   "Follow infection control and safety rules.",
    "Keep accurate nursing records.",
    "Ensure patient safety through good governance.",
    "Maintain high standards of ethics and professionalism.",
@@ -39,5 +36,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

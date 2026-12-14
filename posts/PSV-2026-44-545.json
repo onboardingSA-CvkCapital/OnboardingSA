@@ -1,50 +1,48 @@
 {
  "id": "PSV-2026-44-545",
- "hash": "068b12a3c330d459",
+ "hash": "4e43c630ec5a2cd3",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": false,
  "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid driver’s license with the exception of people with disabilities"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Education (Limpopo) is hiring three State Accountant: Financial Management and Reporting posts. The job involves financial planning, budgeting and reporting for the department's operations.",
-  "read_first": "Applicants must have a Matric/Grade 12 plus NQF Level 6 qualification in Accounting, Cost and Management Accounting, Financial Management, or Internal Auditing. They must have at least 2 years of relevant experience in public sector or corporate finance. A valid driver’s license is required unless the applicant has a disability.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Education (Limpopo) is hiring State Accountant: Financial Management and Reporting posts. These are permanent roles in Finance. The job involves budget planning, financial reporting and supporting financial processes.",
+  "read_first": "Applicants must have Matric/Grade 12 and NQF Level 6 qualification in Accounting, Cost and Management Accounting, Financial Management, or Internal Auditing. They must have at least 2 years of relevant experience in public sector or corporate finance. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
-   "Consolidate budget planning and monitoring reports",
-   "Check strategic budget documents for performance planning",
-   "Verify financial information for business and project plans",
-   "Prepare supporting information for financial planning",
-   "Supervise the budget preparation process",
-   "Consolidate budget data for the MTEF",
-   "Prepare AENE and ENE in line with National Treasury guidelines",
-   "Compare monthly cash flow with expenditure estimates",
-   "Prepare and implement adjustment estimates",
-   "Monitor adjustment recording on the accounting system"
+   "Consolidate budget planning and reporting.",
+   "Check strategic budget documents.",
+   "Verify financial information for business plans.",
+   "Support financial planning processes.",
+   "Supervise budget preparation.",
+   "Consolidate budget info for MTEF.",
+   "Prepare AENE and ENE reports.",
+   "Check monthly cash flow against estimates.",
+   "Prepare adjustment estimates.",
+   "Monitor adjustment recording."
   ],
   "requirements": [
-   "Matric/Grade 12 plus NQF Level 6 qualification recognized by SAQA in Accounting, Cost and Management Accounting, Financial Management, or Internal Auditing",
-   "At least 2 years of relevant functional experience in public sector or corporate finance/accounting environment",
-   "Public sector accounting systems (BAS/LOGIS)",
-   "A valid driver’s license with the exception of people with disabilities",
-   "Knowledge of PFMA, Treasury Regulations",
-   "Knowledge of BAS, PERSAL",
-   "Knowledge of Financial Administration",
-   "Computer literacy: Ms word, PowerPoint, Excel and Outlook",
-   "Ability to compile report",
-   "Strong communication skills (written and verbal)",
-   "Good interpersonal skills",
-   "Problem solving skills, planning and organizational skills"
+   "Matric/Grade 12 plus NQF Level 6 qualification recognized by SAQA in Accounting, Cost and Management Accounting, Financial Management, or Internal Auditing.",
+   "At least 2 years of relevant functional experience in a public sector or corporate finance/accounting environment.",
+   "Public sector accounting systems (BAS/LOGIS.",
+   "A valid driver’s license with the exception of people with disabilities.",
+   "Knowledge of PFMA, Treasury Regulations.",
+   "Knowledge of BAS, PERSAL.",
+   "Knowledge of Financial Administration.",
+   "Computer literacy: Ms word, PowerPoint, Excel and Outlook.",
+   "Ability to compile report.",
+   "Strong communication skills (written and verbal).",
+   "Good interpersonal skills.",
+   "Problem solving skills."
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

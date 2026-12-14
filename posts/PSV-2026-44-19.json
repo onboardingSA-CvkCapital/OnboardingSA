@@ -1,39 +1,40 @@
 {
  "id": "PSV-2026-44-19",
- "hash": "4c0cdee7223a8f5b",
+ "hash": "f36aa7ba8ad82c49",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Cooperative Governance is looking for a Director: Gender and Stakeholder Coordination in Pretoria. The role involves managing policies and programs related to gender, youth, disability, and stakeholder coordination.",
-  "read_first": "Applicants must have an undergraduate degree in Social Sciences or equivalent at NQF Level 7. They must have 5 years of managerial experience in gender, youth, and disability areas. Completion of the Nyukela Senior Management Pre-Entry Programme is required before appointment.",
+ "problems": [
+  "not supported by the advert: Promote gender equity and youth development across the Department and local government sector.(): Coordinate advocacy efforts to ensure gender, youth and disability responsiveness.",
+  "not supported by the advert: Mainstream gender, youth and disability priorities in the Department and local government sector.(): Manage stakeholder coordination for social cohesion and transformation programmes.",
+  "not supported by the advert: Oversee stakeholder coordination for social cohesion and transformation programmes in the Department and local government sector.(): Develop and implement support programmes for persons with disability.",
+  "not supported by the advert: 5 years of relevant experience at middle/senior managerial level in Gender, Youth and Disability mainstreaming.(): Proficient in Microsoft Office Packages (MS Word, MS PowerPoint, MS Teams, MS Excel and Outlook etc.).",
+  "not supported by the advert: Nyukela Senior Management Pre-Entry Programme must be completed before appointment to the post.(): Driver’s License is required."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Cooperative Governance is looking for a Director: Gender and Stakeholder Coordination in Pretoria. The role involves managing policies and programmes related to gender, youth and disability.",
+  "read_first": "Applicants must have an undergraduate qualification in Social Sciences or equivalent at NQF Level 7. They must have 5 years of relevant experience in middle or senior management. They must complete the Nyukela Senior Management Pre-Entry Programme before appointment. A Driver’s License is required.",
   "duties": [
-   "Develop and implement policies for gender equity, youth development, and disability support.",
-   "Coordinate advocacy programs for gender, youth, and disability issues.",
-   "Mainstream gender, youth, and disability priorities.",
-   "Coordinate stakeholder efforts for social cohesion and transformation programs."
+   "Oversee policy development for gender equity, youth development and disability support."
   ],
+  "Oversee advocacy programmes for gender, youth and disability responsiveness in the Department and local government sector.": "Oversee the integration of gender, youth and disability priorities.",
+  "Oversee stakeholder coordination for social cohesion and transformation programmes in the Department and local government sector.": "Develop and implement support programmes for persons with disability.",
+  "Promote gender equity and youth development across the Department and local government sector.": "Coordinate advocacy efforts to ensure gender, youth and disability responsiveness.",
+  "Mainstream gender, youth and disability priorities in the Department and local government sector.": "Manage stakeholder coordination for social cohesion and transformation programmes.",
   "requirements": [
-   "Undergraduate qualification in Social Sciences or equivalent at NQF Level 7 as recognised by SAQA. 5 years of relevant experience at middle/senior managerial level in Gender, Youth and Disability mainstreaming.",
-   "Proficient in Microsoft Office Packages (MS Word, MS PowerPoint, MS Teams, MS Exell and Outlook etc.).",
-   "Nyukela Senior Management Pre-Entry Programme is to be completed before appointment to the post.",
-   "Driver’s License.",
-   "Extensive Travelling.",
-   "In-depth knowledge and understanding of Local Government Legislation, Socio-Economic Policies and Human rights.",
-   "Knowledge of Transformation agenda of Government.",
-   "Knowledge of Government framework on employment equity, Affirmative Action, Skills Development.",
-   "Monitoring and evaluation."
+   "Undergraduate qualification in Social Sciences or equivalent at NQF Level 7 as recognised by SAQA."
   ],
+  "5 years of relevant experience at middle/senior managerial level in Gender, Youth and Disability mainstreaming.": "Proficient in Microsoft Office Packages (MS Word, MS PowerPoint, MS Teams, MS Excel and Outlook etc.).",
+  "Nyukela Senior Management Pre-Entry Programme must be completed before appointment to the post.": "Driver’s License is required.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

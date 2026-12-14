@@ -1,49 +1,46 @@
 {
  "id": "PSV-2026-44-578",
- "hash": "ee21c7b4c33f5bc7",
+ "hash": "f24d7cb20dfb4984",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-14",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: A valid driver’s license is required unless the applicant has a disability."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Health (Limpopo) is hiring a Head of Clinical Department: Grade 1 - Neurosurgery. The post is based in Pietersburg Hospital and involves leading clinical services and governance in neurosurgery.",
-  "read_first": "Applicants must have a qualification allowing registration with the Health Professions Council of South Africa (HPCSA) as a Medical Practitioner. They must have at least 3 years as a Medical Specialist or Medical Sub-specialist.",
+  "read_first": "Applicants must have a qualification allowing registration with the Health Professions Council of South Africa (HPCSA) as a Medical Practitioner. They must have at least 3 years as a Medical Specialist or Medical Sub-specialist. Registration with the HPCSA is compulsory.",
   "duties": [
    "Plan and deliver health services for patients in the province.",
    "Lead clinical governance and quality improvement.",
-   "Coordinate clinical responsibilities with specialists and other health workers.",
+   "Coordinate clinical responsibilities with specialists and other healthcare workers.",
    "Lead academic activities at undergraduate and postgraduate levels.",
-   "Provide continuing medical education.",
+   "Provide continuing medical education for doctors.",
    "Assist with strategic and operational planning for the hospital's catchment area."
   ],
   "requirements": [
-   "This post is a joint appointment with the University of Limpopo, either as a senior lecturer or as an associate professor/professor if the requirements of the University of Limpopo are met.",
-   "Qualifications And Experience: An appropriate qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a Medical Practitioner Independent Practice or Public Service in the relevant medical specialty/subspeciality.",
-   "Current registration with the Health Professions Council of South Africa (HPCSA) as a Medical Practitioner Independent practice/public service in a relevant specialty.",
-   "Grade1: at least 3 years as a Medical Specialist or Medical Sub-specialist.",
-   "Knowledge And Skills: Sound knowledge, skill and experience in the relevant discipline.",
-   "Evidence of leadership, innovation and managerial ability.",
-   "Evidence of ability to effectively train and teach at undergraduate and postgraduate level and experience in research and supervision.",
-   "Vision for the development of services in your discipline and appropriate knowledge of the health system.",
-   "Personal Attributes: Integrity and professionalism.",
-   "Attention to detail and accuracy.",
-   "Accountability and reliability.",
-   "Proactive and results orientated."
+   "This post is a joint appointment with the University of Limpopo as a senior lecturer or associate professor/professor.",
+   "Qualifications must allow registration with the Health Professions Council of South Africa (HPCSA) as a Medical Practitioner.",
+   "Current registration with the HPCSA is required.",
+   "Grade 1: at least 3 years as a Medical Specialist or Medical Sub-specialist.",
+   "Supervision of Registrar/s for MMed dissertation is an advantage.",
+   "Peer-reviewed publication/s is an advantage.",
+   "PhD qualification or candidacy is an advantage.",
+   "A valid driver’s license is required unless the applicant has a disability.",
+   "Willingness to work in a flexi and or shift system is an advantage.",
+   "Sound knowledge, skill and experience in the relevant discipline is required.",
+   "Evidence of leadership, innovation and managerial ability is required.",
+   "Evidence of ability to train and teach at undergraduate and postgraduate levels and experience in research and supervision is required."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is looking for a Head of Clinical Department: Grade 1 - Neurosurgery to work in Pietersburg Hospital.",
-  "mistakes": [
-   "Mentioning willingness to work in a flexi and or shift system. This is not required by the advert.",
-   "Mentioning a valid driver’s license except people with disabilities. This is not required by the advert.",
-   "Mentioning peer-reviewed publication/s. This is not required by the advert."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

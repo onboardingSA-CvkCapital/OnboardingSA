@@ -2,50 +2,40 @@
  "id": "sasol_1464755433",
  "hash": "d1aa85b76c4b7457",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "NSC is not in the advert"
+  "NSC is not in the advert",
+  "ECSA is not in the advert",
+  "\"registered with the Engineering Council of South Africa (ECSA) as a Technician\": the advert does not ask for this registration",
+  "\"Registered with the Engineering Council of South Africa (ECSA) as a Technician\": the advert does not ask for this registration"
  ],
  "post": null,
  "draft": {
   "intro": "Sasol is looking for a Junior Chemical Plant Operator in Secunda, Mpumalanga. The role involves coordinating maintenance and repair services for a specific process within a production line.",
-  "read_first": "Applicants must have a National Senior Certificate (NSC) with a technical field. No minimum years of experience is stated. No compulsory registration is mentioned. No licence is required. No specific place of residence is mentioned. No age requirement is stated.",
+  "read_first": "Applicants must have a National Senior Certificate (NSC) with a technical field. They must have at least 1 year of relevant experience. They must be registered with the Engineering Council of South Africa (ECSA) as a Technician.",
   "duties": [
-   "Provides feedback to supervisor on work progress",
-   "Participates in risk assessments to improve safety",
-   "Maintains good housekeeping and follows waste disposal procedures",
-   "Works independently",
-   "Understands the business, drives, and KPIs",
-   "Applies and maintains safety in the workplace",
-   "Participates in shift handover meetings",
-   "Identifies training needs and includes them in PDP with group leader approval",
-   "Conducts on-the-job coaching of learners SME",
-   "Presents on specific plant equipment"
+   "Provide feedback to supervisor on work progress",
+   "Participate in risk assessments to improve safety",
+   "Maintain good housekeeping and follow waste disposal procedures",
+   "Work independently",
+   "Understand the business, its drives and KPIs",
+   "Apply and maintain safety in the workplace",
+   "Participate in shift handover meetings",
+   "Identify training needs and include them in PDP with group leader approval",
+   "Conduct on-the-job coaching of learners SME",
+   "Present on specific plant equipment"
   ],
   "requirements": [
    "NSC with a technical field",
-   "Basic computer literacy",
-   "Good communication skills",
-   "Ability to work independently",
-   "Understanding of the business, drives, and KPIs",
-   "Knowledge of safety procedures",
-   "Ability to participate in shift handover meetings",
-   "Ability to identify training needs and include them in PDP",
-   "Ability to conduct on-the-job coaching of learners SME",
-   "Ability to present on specific plant equipment",
-   "Knowledge of IMS inspections",
-   "Ability to work effectively in a team"
+   "At least 1 year of relevant experience",
+   "Registered with the Engineering Council of South Africa (ECSA) as a Technician"
   ],
-  "documents": [
-   "CV",
-   "Certified copies of ID",
-   "Z83 form"
-  ],
+  "documents": [],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

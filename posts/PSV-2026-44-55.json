@@ -1,19 +1,19 @@
 {
  "id": "PSV-2026-44-55",
- "hash": "897efe6593dc87ee",
+ "hash": "3d7c27f08fd899ca",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Registration with SAQA is required."
+  "\"Registration with SAQA is not required\": the advert does not ask for this registration"
  ],
  "post": null,
  "draft": {
   "intro": "The Department of Employment and Labour is hiring a Senior Practitioner: Performance Management. The post is based in Pretoria, Gauteng. The role involves managing performance agreements and reviews.",
-  "read_first": "Applicants must have an undergraduate qualification in Human Resources Management or related field. They must have 2 years’ experience in Performance Management. Registration with SAQA is required.",
+  "read_first": "Applicants must have an undergraduate qualification in Human Resources Management or related field. They must have 2 years’ experience in Performance Management. Registration with SAQA is not required.",
   "duties": [
    "Coordinate online performance agreements and assessments. Organize meetings for the Local Performance Review Board. Handle probation reports. Supervise staff."
   ],
@@ -28,8 +28,8 @@
    "Knowledge of Public policy and frameworks.",
    "Knowledge of PFMA and National Treasury Regulation.",
    "Knowledge of LRA, EE Act, SDA & BCEA, COIDA, DPSA Directives.",
-   "Knowledge of Legislative, requirements: Public Service Act.",
-   "Knowledge of Legislative, requirements: Public Service Regulations."
+   "Knowledge of Legislative requirements: Public Service Act.",
+   "Knowledge of Public Service Regulations."
   ],
   "documents": [
    "Z83 form",
@@ -37,5 +37,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

@@ -1,31 +1,32 @@
 {
  "id": "PSV-2026-44-240",
- "hash": "358b6b6f4a62edc3",
+ "hash": "8f73e3f9c4a8cef4",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation is hiring a Director: Facilities Management in Pretoria Head Office. The role involves managing facilities, travel, fleet and other support services.",
-  "read_first": "Applicants must have a NQF level 7 qualification in relevant fields. They must have 5 years of managerial experience. They must have completed the Pre-entry Certificate for the Senior Management Service. A valid unexpired driver’s license is required.",
+ "problems": [
+  "not supported by the advert: The role involves managing facilities, travel, fleet and other services for the department.",
+  "not supported by the advert: Applicants must have a NQF level 7 qualification in Public Administration or related field. They must have 5 years of managerial experience in facilities management. They must also have completed the Pre-entry Certificate for the Senior Management Service."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is hiring a Director: Facilities Management in Pretoria Head Office. The role involves managing facilities, travel, fleet and other services for the department.",
+  "read_first": "Applicants must have a NQF level 7 qualification in Public Administration or related field. They must have 5 years of managerial experience in facilities management. They must also have completed the Pre-entry Certificate for the Senior Management Service.",
   "duties": [
-   "Oversee development and implementation of policies and strategies.",
-   "Provide strategic leadership and business planning.",
-   "Manage procurement and maintenance of fleet.",
-   "Manage travel services and payments.",
-   "Manage contracts and procurement processes.",
-   "Manage building maintenance and payments.",
-   "Interact with stakeholders and manage customers.",
+   "Oversee development and implementation of facilities policies.",
+   "Provide strategic leadership for the directorate.",
+   "Manage procurement and maintenance of fleet and travel services.",
+   "Manage contracts and building maintenance.",
+   "Handle cell phones and switchboard.",
    "Report on directorate performance and risk.",
    "Manage the directorate budget and human resources."
   ],
   "requirements": [
    "A relevant NQF level 7 qualification in Public Administration/Public Management /Logistics/Operations Management Business Administration/Business Management. 5 years of experience at a middle/Senior managerial level in a facilities management environment.",
    "Successful completion of the Pre-entry Certificate for the Senior Management Service (SMS) as endorsed by the National School of Government.",
-   "The disclosure of a valid unexpired driver’s license.",
    "Understanding of programme and project management.",
    "Knowledge of financial management.",
    "Good communication, presentations, report writing and networking skills.",
@@ -34,7 +35,8 @@
    "Strategic capability and leadership.",
    "Knowledge of financial management, GIAMA, OHSA, POPIA, and National Road Traffic Act.",
    "Contract Management, Public Private Partnership (PPP) projects and procedures.",
-   "Public Service Regulations, Batho Pele Principles."
+   "Public Service Regulations, Batho Pele Principles.",
+   "National Travel guideline, Fleet Management Policies and Procedures."
   ],
   "documents": [
    "Z83 form",
@@ -42,6 +44,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

@@ -1,16 +1,19 @@
 {
  "id": "PSV-2026-44-436",
- "hash": "6816278a7dd530ff",
+ "hash": "0d2fbb671661dc5a",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: A valid driver’s licence (with exception of people with disabilities)."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is looking for an Organisational Development Practitioner. The post is based in Polokwane and is permanent.",
-  "read_first": "Applicants must have Grade 12 and a NQF level 6 qualification in Organisation and Work study, Management Services, Production Management, Operations Management, or Industrial and Organisation Psychology. They must have at least 1-2 years’ experience in organisational development. A valid driver’s licence is required, except for people with disabilities.",
+  "read_first": "Applicants must have Grade 12 and a NQF level 6 qualification in Organisation and Work study, Management Services, Production Management, Operations Management, or Industrial and Organisation Psychology. They must have at least 1-2 years’ experience in organisational development. A valid driver’s licence is required unless the applicant has a disability.",
   "duties": [
    "Conduct work study investigations to advise on organisational structure, post provision and overall organisational efficiencies.",
    "Conduct Job analysis and evaluation for grading of mandatory and non-mandatory jobs.",
@@ -22,7 +25,7 @@
    "NQF level 6 qualification in Organisation and Work study, Management Services, Production Management, Operations Management, Industrial and Organisation Psychology as recognized by SAQA.",
    "At least 1-2 years’ experience in organisational development environment.",
    "A valid driver’s licence (with exception of people with disabilities).",
-   "Knowledge of the legislative framework governing the Public Service, including Public Service Act, Public Service Regulations, Labour Relations Act, Public Finance Management Act, etc. Experience in organisational development practices, organisational design.",
+   "Knowledge of the legislative framework governing the Public Service, i.e. Public Service Act, Public Service Regulations, Labour Relations Act, Public Finance Management Act, etc. Experience in organisational development practices, organisational design.",
    "Job evaluation system.",
    "Job descriptions & job profile development.",
    "Business process re-engineering.",
@@ -37,6 +40,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

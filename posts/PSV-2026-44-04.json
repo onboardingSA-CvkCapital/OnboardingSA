@@ -1,44 +1,41 @@
 {
  "id": "PSV-2026-44-04",
- "hash": "69fede984ec0329b",
+ "hash": "01f5c8fc5f1bcc88",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "SASA is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture is looking for a Personal Assistant in International Relations and Trade. The post is based in Pretoria, Gauteng, and is permanent.",
-  "read_first": "Applicants must have a National Diploma in Secretarial/Office Administration/Management (NQF6). They must have at least 3 years’ experience in supporting senior management. They must be registered with the South African Secretaries Association (SASA).",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture is hiring a Personal Assistant Intern for International Relations and Trade in Pretoria. The role involves providing secretarial and administrative support to a senior manager.",
+  "read_first": "Applicants must have a National Diploma in Secretarial/Office Administration/Management (NQF6). They must have at least 3 years’ experience in supporting senior management. The advert says the EE Target is African Male and Persons with disability.",
   "duties": [
-   "Provide secretarial and receptionist support to the Manager",
+   "Provide secretarial and receptionist support to the manager",
    "Receive and forward telephone calls appropriately",
    "Perform advanced typing work",
-   "Ensure office equipment is in good working order",
-   "Record the Manager's engagements",
-   "Decide whether to accept, decline or refer meeting requests",
-   "Coordinate with the Manager on engagements",
+   "Ensure office equipment like fax machines and photocopiers work properly",
+   "Record the manager's engagements",
+   "Decide whether to accept, decline, or refer meeting requests",
+   "Coordinate with the manager on engagements",
    "Compile realistic appointment schedules",
    "Render administrative support services",
-   "Ensure information and documents flow effectively"
+   "Ensure information and documents flow effectively between the manager's office and others"
   ],
   "requirements": [
    "National Diploma in Secretarial/Office Administration/Management (NQF6)",
    "At least 3 years’ experience in supporting senior management",
-   "Registered with the South African Secretaries Association (SASA)",
-   "Knowledge of relevant legislation/policies/prescripts and procedures",
-   "Knowledge of telephone etiquette",
-   "Basic knowledge of financial administration",
+   "Knowledge on relevant legislation/policies/prescripts and procedures, telephone etiquette",
+   "Basic knowledge on financial administration",
    "Sound organisational skills",
    "Computer literacy (MS Office)",
    "Good interpersonal relations",
    "High level of reliability",
    "Written communication, Language skills",
-   "Ability to communicate well with people at different levels and backgrounds"
+   "Ability to communicate well with people at different levels and from different backgrounds",
+   "Ability to act with tact and discretion",
+   "Good grooming and presentation"
   ],
   "documents": [
    "Z83 form",
@@ -46,5 +43,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

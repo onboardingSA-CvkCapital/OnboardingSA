@@ -1,53 +1,47 @@
 {
  "id": "PSV-2026-44-124",
- "hash": "a12d8c4f14781e97",
+ "hash": "74edc3d4b8d4d30d",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: timed out"
+  "not supported by the advert: A driver’s license is required."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Mineral and Petroleum Resources is looking for a Chief Director: Legal Services in Gauteng. The role involves providing legal advice and managing legal matters for the department.",
-  "read_first": "Applicants must have a Bachelor of Laws (LLB) degree (NQF 7). They must have at least 5 years’ experience at Senior Managerial level in a Legal service environment. A driver’s license is compulsory. Coloured or white female including persons with disability are encouraged to apply.",
+  "intro": "The Department of Mineral and Petroleum Resources is hiring a Chief Director: Legal Services in Gauteng. The job involves providing legal advice and managing legal matters for the department.",
+  "read_first": "Applicants must have a Bachelor of Laws (LLB) Degree (NQF 7). They must have at least 5 years’ experience at Senior Managerial level (Director or equivalent) in Legal service environment. A driver’s license is required. Coloured or white female including persons with disability are encouraged to apply.",
   "duties": [
-   "Provide strategic direction to help achieve the DMPR’s mission."
+   "Provide strategic direction to advance the DMPR’s mission.",
+   "Ensure the provision of strategic legal advisory services.",
+   "Provide strategic direction on litigation and dispute management.",
+   "Oversee legal drafting and finalisation of contracts and agreements.",
+   "Oversee legal compliance and risk management.",
+   "Maintain stakeholder relations.",
+   "Manage the Chief Directorate."
   ],
-  "Ensure legal advice is given to the Ministry and the Department.": "Provide direction on legal disputes and litigation.",
-  "Oversee legal drafting and contracts for mineral and petroleum resources.": "Manage legal compliance and risk.",
-  "Maintain relationships with stakeholders.": "Lead the Chief Directorate.",
   "requirements": [
-   "An appropriate Bachelor of Laws (LLB) Degree (NQF 7)."
+   "An appropriate Bachelor of Laws (LLB) Degree (NQF 7).",
+   "Postgraduate qualification (LMM/MBA) will be an added advantage.",
+   "A driver’s license.",
+   "Minimum 5 years’ at Senior Managerial level (Director or equivalent) in Legal service environment.",
+   "Knowledge of Constitutional and administrative law issues.",
+   "Knowledge of DMPR policies and legislation (including the Mineral and Petroleum Resources Development Act and the Mine Health and Safety Act).",
+   "Knowledge of Public Service Policies and legislation.",
+   "Knowledge of Public Finance Management (PFMA and Treasury Regulations).",
+   "Knowledge of Labour and employment law.",
+   "Knowledge of Contract law and public procurement legislation.",
+   "Knowledge of PAJA, PAIA and POPIA.",
+   "Knowledge of Legal drafting."
   ],
-  "Postgraduate qualification (LMM/MBA) will be an added advantage.": "Driver’s license.",
-  "Minimum 5 years’ at Senior Managerial level (Director or equivalent) in Legal service environment.": "Experience with drafting, processing of legislation, litigation, and legal advice.",
-  "Knowledge of Constitutional and administrative law issues.": "Knowledge of DMPR policies and legislation (including the Mineral and Petroleum Resources Development Act and the Mine Health and Mine Health and Safety Act).",
-  "Knowledge of Public Service Policies and legislation.": "Knowledge of Public Finance Management (PFMA and Treasury Regulations).",
-  "Knowledge of Labour and employment law.": "Knowledge of Contract law and public procurement legislation.",
-  "Knowledge of PAJA, PAIA and POPIA.": "Knowledge of Legal drafting.",
-  "Knowledge of Civil and Criminal procedure.": "Knowledge of State litigation processes and court rules.",
-  "Knowledge of Research.": "Communication skills (Verbal and written).",
-  "Management skills.": "Report writing skills.",
-  "Language skills.": "Legal opinion writing and drafting.",
-  "Computer literacy.": "Project literacy.",
-  "Project management.": "Financial management.",
-  "Diplomacy.": "Negotiation.",
-  "Motivational skills.": "Influencing skills.",
-  "Litigation and dispute management.": "People management and leadership.",
-  "Strategic planning and contract management.": "Strategic thinking.",
-  "Working individually and in a group.": "Sound decision making.",
-  "Innovation and creativity.": "Problem solving and decision making.",
-  "Legal reasoning.": "Sound judgement and the ability to give practical advice under pressure.",
-  "Legal risk assessment /no_think": "",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

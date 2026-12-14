@@ -1,30 +1,50 @@
 {
  "id": "PSV-2026-44-394",
- "hash": "623641d0da8260e8",
+ "hash": "193dfbcb375b4117",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-14",
  "tries": 1,
  "failed": false,
+ "verified": true,
+ "model_error": false,
  "problems": [],
  "post": {
-  "intro": "Public Service (KwaZulu-Natal) is hiring Social Worker Supervisor: Early Childhood Development posts. The job involves supporting ECD registration, subsidy processes and administrative tasks.",
-  "read_first": "Applicants must have a Bachelor’s degree or Certificate in Social Work or Social Auxiliary Work. They must have 7 years’ experience. A valid driver’s licence (Code8) is required.",
+  "intro": "The Department of Education (KwaZulu-Natal) is looking for 4 Social Worker Supervisor: Early Childhood Development workers. These are contract posts in different districts of KwaZulu-Natal. The job involves supporting ECD programmes and managing registration and subsidy processes.",
+  "read_first": "Applicants must have a Certificate or Bachelor’s degree in Social Auxiliary Work or Social Work. They must also be registered with the South African Council for Social Service Profession. At least 7 years’ experience in Social Work or Social Auxiliary Work is needed. A valid South African driver’s licence (Code8) is required.",
   "duties": [
-   "Provide administrative and compliance support. Process and track centre-level documentation. Upload and manage digital records. Monitor application progress. Prepare district reports. Liaise with officials and ECD centres. Map and update ECD centre information. Accompany officials on site visits."
+   "Provide administrative and compliance support for ECD registration and subsidy processes.",
+   "Process and track centre-level documentation for registration and funding.",
+   "Upload and manage digital records of ECD programmes.",
+   "Monitor application progress and flag incomplete or incorrect submissions.",
+   "Prepare district reports and data updates.",
+   "Liaise with district officials, ECD centres, and field staff.",
+   "Map and update ECD centre information at the district level.",
+   "Accompany officials on ECD site visits to support document collection and registration queries."
   ],
   "requirements": [
-   "An appropriate Certificate or Bachelor’s degree in Social Auxiliary Work/Social Work. Registration with the South African Council for Social Service Profession as a Social Worker/Social Auxiliary Worker. At least 7 years’ experience in Social Work/Social Auxiliary Work. A valid South African driver’s licence (Code8). Knowledge of early child development. Knowledge of ECD policies and legislation. Knowledge of age-appropriate stimulation and play-based learning. Knowledge of ECD registration and subsidy process. Strong administrative and compliance skills. Ability to monitor attendance and progress in ECD programmes. Ability to mobilise community resources and collaborate with NGOs, clinics, schools and other government departments. Knowledge of data confidentiality and ethical handling of information."
+   "An appropriate Certificate or Bachelor’s degree in Social Auxiliary Work/Social Work.",
+   "Registration with the South African Council for Social Service Profession as a Social Worker/Social Auxiliary Worker.",
+   "At least 7 years’ experience in Social Work/Social Auxiliary Work.",
+   "A valid South African driver’s licence (Code8).",
+   "Knowledge of early child development.",
+   "Knowledge of policies and legislation regulating ECD.",
+   "Knowledge of age-appropriate stimulation and play-based learning.",
+   "Knowledge of ECD registration requirements and the ECD subsidy process.",
+   "Strong administrative and compliance skills in record keeping and documentation.",
+   "Ability to monitor attendance, incidents and progress in ECD programmes.",
+   "Ability to mobilise community resources and collaborate with NGOs, clinics, schools and other government departments.",
+   "Knowledge of data confidentiality and the ethical handling of information."
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "detailed CV",
+   "certified copy of ID document",
+   "valid driver’s licence (if specified as a job requirements)",
+   "relevant educational qualifications",
+   "evaluated results of foreign qualifications from SAQA"
   ],
-  "about_employer": "Public Service (KwaZulu-Natal) is hiring for posts in Early Childhood Development.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not including the post reference number. State the full post description and relevant Post Reference number.",
-   "Not attaching a detailed CV. Include a detailed CV with full training, qualifications, skills, competencies, knowledge, and experience."
-  ]
+  "about_employer": ""
  },
- "verified": true
+ "draft": null,
+ "rules": 4
 }

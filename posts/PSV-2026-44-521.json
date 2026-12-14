@@ -1,23 +1,27 @@
 {
  "id": "PSV-2026-44-521",
- "hash": "f81224f9bdef7458",
+ "hash": "608d7efedc9f49d3",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 2,
+ "written": "2026-12-14",
+ "tries": 1,
  "failed": false,
  "verified": true,
  "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Driver/Messenger in Polokwane. The role involves supporting the HOD with driving and messenger duties.",
-  "read_first": "Applicants must have a NQF Level 3/Grade 10 certificate or equivalent. They must also have a valid driver’s license. Experience in driving and messenger functions is required.",
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Driver/Messenger in Polokwane. The role involves driving and messenger duties in support of the HOD.",
+  "read_first": "Applicants must have a NQF Level 3/Grade 10 certificate or equivalent. They must also have a valid driver’s license. The job requires knowledge of procedures to operate a motor vehicle and maintain it. Experience in performing messenger and office support functions is needed.",
   "duties": [
-   "Deliver messages and documents.",
-   "Sort and arrange correspondence.",
-   "Collect and distribute letters.",
-   "Circulate official documents.",
-   "Provide driving services.",
-   "Support registry functions."
+   "Perform messenger functions.",
+   "Sort and arrange correspondence in the registry.",
+   "Collect, distribute and circulate correspondences.",
+   "Render driving services.",
+   "Complete vehicle logbooks.",
+   "Obtain consumables like petrol.",
+   "Obtain vehicle services like fixing a flat tyre.",
+   "Ensure vehicle is maintained properly.",
+   "Follow procedures for vehicle utilization.",
+   "Perform routine office support tasks."
   ],
   "requirements": [
    "NQF Level 3/Grade 10 certificate or Equivalent Qualifications.",
@@ -40,5 +44,5 @@
   "about_employer": ""
  },
  "draft": null,
- "rules": 3
+ "rules": 4
 }

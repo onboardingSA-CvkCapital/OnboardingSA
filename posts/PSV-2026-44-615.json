@@ -1,20 +1,27 @@
 {
  "id": "PSV-2026-44-615",
- "hash": "e12133d624c26f44",
+ "hash": "db79898c94fd33da",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-14",
  "tries": 1,
  "failed": false,
+ "verified": true,
+ "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Health (Limpopo) is hiring Ward Attendants. The posts are at several hospitals and clinics in Limpopo. The job involves cleaning and maintaining ward areas.",
-  "read_first": "Applicants must have a National Senior Certificate or equivalent. They must be willing to work with human excreta and corpses. They must be able to work shifts, including nights and weekends.",
+  "intro": "The Department of Health (Limpopo) is hiring Ward Attendants. The posts are permanent and based at several hospitals and clinics in Limpopo. The role involves cleaning and maintaining hygiene in healthcare settings.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric or ABET/AET NQF level 4 recognized by SAQA. They must be willing to work with human excreta, fluids including blood, and corpses of varying weights. They must be able to work shifts, including night duty, weekends, and public holidays.",
   "duties": [
-   "Clean ward areas. Keep cleaning equipment safe. Supervise others. Do household tasks in the ward. Handle human excreta and fluids. Prevent infections."
+   "Clean ward areas.",
+   "Keep cleaning equipment safe.",
+   "Supervise other workers.",
+   "Do household tasks in the ward.",
+   "Handle human excreta and fluids.",
+   "Prevent infections and control them."
   ],
   "requirements": [
-   "Qualification and Competencies: National Senior Certificate/Grade 12/Matric or ABET/AET NQF level 4 recognized by SAQA.",
-   "Exposure in hospital environment and patient care will be an added advantage.",
+   "Have a National Senior Certificate/Grade 12/Matric or ABET/AET NQF level 4 recognized by SAQA.",
+   "Exposure in hospital environment and patient care is an added advantage.",
    "Ability to lift persons of varying weights.",
    "Ability to move and lift heavy equipment and supplies.",
    "Ability to work with heavy duty laundry/cleaning equipment.",
@@ -28,16 +35,10 @@
   ],
   "documents": [
    "Z83 form",
-   "CV"
+   "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is hiring for permanent posts. The posts are in several hospitals and clinics across Limpopo.",
-  "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form as instructed.",
-   "Not attaching a detailed CV. Include a detailed CV with your application.",
-   "Missing the National Senior Certificate or equivalent. Ensure your qualification is listed correctly."
-  ]
+  "about_employer": ""
  },
  "draft": null,
- "verified": true,
- "rules": 2
+ "rules": 4
 }

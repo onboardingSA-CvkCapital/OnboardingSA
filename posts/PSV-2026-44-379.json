@@ -1,27 +1,31 @@
 {
  "id": "PSV-2026-44-379",
- "hash": "823bb63c5e600d93",
+ "hash": "d48a5ac64f584d08",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Community Safety, Roads and Transport (Free State) is looking for an Office Manager: Office of the HOD. The post is based in Bloemfontein, Free State. The role involves providing strategic leadership and support to the Head of Department.",
-  "read_first": "Applicants must have a NQF 7 Bachelor’s Degree in Public/Business Administration/Office Management or equivalent. They must have at least 5 years' relevant experience in Middle/Senior management in Office Management. A valid driver’s license is required. The Nyukela Pre-Entry SMS Certificate is compulsory.",
+ "problems": [
+  "not supported by the advert: Nyukela Pre-Entry SMS Certificate is also required.",
+  "not supported by the advert: Nyukela Pre-Entry SMS Certificate."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Community Safety, Roads and Transport (Free State) is hiring an Office Manager: Office of the HOD in Bloemfontein. The role involves providing strategic leadership and support to the Head of Department.",
+  "read_first": "Applicants must have a NQF 7 Bachelor’s Degree in Public/Business Administration/Office Management or equivalent. They must have at least 5 years' relevant experience in Middle/Senior management in Office Management. A valid driver’s license is required. The Nyukela Pre-Entry SMS Certificate is also required.",
   "duties": [
-   "Provide strategic leadership over the HOD Office operations.",
-   "Give strategic advice to the Head of Department on governance and performance.",
-   "Support executive administration and institutional coordination.",
+   "Provide strategic leadership over the administration and operations of the Office of the HOD.",
+   "Give strategic advice to the Head of Department on governance and organisational performance.",
+   "Provide strategic executive support and institutional coordination.",
    "Develop and monitor governance systems and policies.",
-   "Coordinate and manage executive correspondence and reports.",
-   "Manage secretariat services for meetings and committees.",
-   "Manage officials in the HOD Office.",
-   "Handle general operations including record management.",
-   "Provide strategic leadership in human, financial and physical resource management.",
-   "Ensure compliance with Public Finance Management Act and Departmental policies."
+   "Ensure coordination and quality assurance of executive correspondence and reports.",
+   "Provide strategic oversight of secretariat services and meetings.",
+   "Manage performance of officials in the Office.",
+   "Manage general operations including record management and documentation.",
+   "Provide strategic leadership in managing human, financial and physical resources.",
+   "Manage assets, budget and expenditure in the Office."
   ],
   "requirements": [
    "Appropriate NQF 7 (as recognised by SAQA) Bachelor’s Degree in Public/Business Administration/Office Management or equivalent qualification.",
@@ -43,6 +47,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

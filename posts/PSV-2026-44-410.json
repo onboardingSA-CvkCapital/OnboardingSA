@@ -1,40 +1,39 @@
 {
  "id": "PSV-2026-44-410",
- "hash": "eb943a07902d8f7a",
+ "hash": "7e156c212c8a2562",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Proof of completion of SMS pre-entry certificate must be submitted before appointed."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is looking for a Director: Veterinary Services. The post is based in Polokwane and is permanent.",
-  "read_first": "Applicants must have a Grade 12 and an undergraduate degree in BVMCH/BVSC or equivalent. They must also be registered with SAVC. They need at least 5 years of managerial experience. A valid driver's license is required unless the applicant has a disability.",
+  "read_first": "Applicants must have a Grade 12 and a BVMCH/BVSC Degree or equivalent at NQF level 7. They must also be registered with SAVC. At least 5 years of managerial experience is needed. A valid driver's license is required unless the applicant has a disability. Proof of SMS pre-entry certificate is needed.",
   "duties": [
    "Prevent and control animal disease.",
    "Provide veterinary public health services.",
    "Coordinate veterinary laboratory services.",
    "Regulate trade in animals and animal products.",
-   "Ensure primary animal health care is provided.",
-   "Manage resources according to directives and legislation."
+   "Ensure primary animal health care.",
+   "Manage resources according to legislation.",
+   "Provide animal welfare and traceability services.",
+   "Offer advisory services."
   ],
   "requirements": [
    "Grade 12.",
-   "Undergraduate degree in BVMCH/BVSC or equivalent (NQF level 7).",
-   "Registration with SAVC.",
-   "At least 5 years of managerial experience.",
+   "BVMCH/BVSC Degree or equivalent at NQF level 7.",
+   "Valid registration with SAVC.",
+   "At least 5 years of experience at middle/senior managerial level.",
    "Valid driver's license (exception for people with disabilities).",
    "Proof of completion of SMS pre-entry certificate.",
-   "Knowledge of legislative framework for public service.",
-   "Ability to develop department’s vision, mission, and strategy.",
-   "Knowledge of veterinary services.",
-   "Understanding of corporate governance.",
-   "Background in turnaround and change management.",
-   "Experience in agriculture and rural development."
+   "Extensive knowledge of legislative framework governing the Public Service.",
+   "Ability to develop perspective of the department’s vision, mission & strategy.",
+   "Extensive knowledge of veterinary services.",
+   "Understanding of corporate governance in all spheres of Government.",
+   "Good background in turn around and change management strategy.",
+   "Proven experience and understanding of agriculture and rural development sector."
   ],
   "documents": [
    "Z83 form",
@@ -42,5 +41,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

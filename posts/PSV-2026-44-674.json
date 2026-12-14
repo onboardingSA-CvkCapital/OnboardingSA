@@ -1,16 +1,19 @@
 {
  "id": "PSV-2026-44-674",
- "hash": "5801b4cb37f23c62",
+ "hash": "2bb15b301f2059c4",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: Manage the component."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Provincial Treasury (Limpopo) is hiring a Director: Communication Services. The post is based in Polokwane and is permanent.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Communications/Media Studies or a related field. They must have 5 years’ experience in middle/senior managerial roles in communication services.",
+  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Communications/Media Studies or a related field. They must have 5 years’ experience in middle/senior managerial roles. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
    "Manage communication services. Manage corporate communication services. Manage marketing and events coordination. Manage media relations. Manage the component."
   ],
@@ -32,11 +35,7 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and offers a permanent position.",
-  "mistakes": [
-   "Mentioning 'Core & Processes' which is not in the advert. Remove this from your application."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

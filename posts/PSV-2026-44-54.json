@@ -1,31 +1,28 @@
 {
  "id": "PSV-2026-44-54",
- "hash": "4b1bfea8afcd6e6f",
+ "hash": "64bfecbc3db881a3",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Registration with SAQA is compulsory."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Employment and Labour is hiring a Senior Practitioner: Human Resource Development. The post is based in Pretoria, Gauteng. The role involves implementing bursary programs and training initiatives.",
-  "read_first": "Applicants must have an undergraduate qualification in Human Resources Management or related field. They must have 2 years’ experience in HRD. Registration with SAQA is compulsory. They must be based in Pretoria.",
+  "read_first": "Applicants must have an undergraduate qualification at NQF level 6 in Human Resources Management or related fields. They must have 2 years’ experience in Human Resource Development. Knowledge of specific legislation and policies is required.",
   "duties": [
    "Implement bursary programs for the province and Fund.",
    "Coordinate Compulsory Induction Programmes and departmental orientation.",
-   "Facilitate training interventions as per personal development plans.",
+   "Facilitate training interventions based on personal development plans.",
    "Implement workplace Skills programs."
   ],
   "requirements": [
    "Undergraduate qualification (NQF level 6) as recognised by SAQA in Human Resources Management/Training & Development/Management of Training. 2 years’ functional experience in Human Resource Development Environment.",
    "Knowledge of Performance Management Methodology, Principles and Strategies.",
-   "Knowledge of Digital Acumen/Relevant HRM systems/Learning Systems/Performance Systems etc. DEL and Compensation Fund business strategies and goals.",
+   "Knowledge of Digital Acumen/Relevant HRM systems/Learning Systems/Performance Systems etc. Knowledge of DEL and Compensation Fund business strategies and goals.",
    "Knowledge of Customer Service (Batho Pele Principles).",
-   "Knowledge of COIDA Act, Regulations and Policies, DPSA guidelines, labour Relations Act.",
+   "Knowledge of COIDA Act, Regulations and Policies, DPSA guidelines, Labour Relations Act.",
    "Knowledge of PFMA and National Treasury Regulations.",
    "Knowledge of Public Service Act.",
    "Knowledge of Public Service Regulations.",
@@ -40,5 +37,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

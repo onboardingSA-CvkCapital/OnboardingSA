@@ -1,44 +1,47 @@
 {
  "id": "TRANSNET-req6367",
- "hash": "692add9a1794a82b",
+ "hash": "8326e4b4a650d895",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: ISO 27001 is an added advantage"
+  "not supported by the advert: Requirement of trust and honesty in handling finances as per the National Credit Act Amendment 19",
+  "not supported by the advert: Must undergo Lifestyle Audit",
+  "not supported by the advert: Driver’s license",
+  "not supported by the advert: Licence"
  ],
  "post": null,
  "draft": {
-  "intro": "Transnet is hiring a Snr Specialist: Cyber Security Engineer in Parktown. The role involves protecting Transnet's digital systems and infrastructure from cyber threats.",
-  "read_first": "Applicants must have a Bachelor’s degree in computer science, information technology, or related field. Minimum 5 years of experience in information security. Must have at least one of the following certifications: CISSP, CISM, CISA, SSCP, ISSAP, ISSEP, ISSMP, CCSA.",
+  "intro": "Transnet is hiring a Snr Specialist: Cyber Security Engineer in Parktown, Gauteng. The role involves protecting Transnet's digital systems and infrastructure from cyber threats.",
+  "read_first": "Applicants must have a Bachelor’s degree in computer science, information technology, or a related field. They must have at least 5 years of experience in information security. A professional certification from one of the listed bodies is required.",
   "duties": [
-   "Implement security standards for Transnet's cyber security framework",
-   "Develop and maintain information security strategies and policies",
+   "Implement security standards and best practices for Transnet",
+   "Develop and maintain information security strategies",
    "Benchmark industry best practices and technology trends",
-   "Ensure cyber security research and development is included in business plans",
-   "Provide input to key performance indicators for cyber security",
-   "Implement cyber defence infrastructure and conduct security reviews",
-   "Administer testing and configuration of managed platforms",
-   "Manage network access control lists on intrusion prevention systems",
-   "Identify conflicts with cyber defence tool implementations",
-   "Perform system administration on antivirus and audit tools"
+   "Ensure cyber security research is included in business plans",
+   "Provide input to KPIs for information security",
+   "Implement cyber defence infrastructure",
+   "Conduct security reviews and provide improvement reports",
+   "Administer antivirus and audit systems",
+   "Ensure systems meet confidentiality, integrity, and availability standards",
+   "Align with business architecture to avoid duplication"
   ],
   "requirements": [
-   "IT National Higher Diploma, Bachelor’s degree in computer science, information technology, software, computer engineering, information systems, cyber security, or related field",
-   "At least one of the following certifications: CISSP, CISM, CISA, SSCP, ISSAP, ISSEP, ISSMP, CCSA",
-   "ISO 27001 is an added advantage",
+   "IT National Higher Diploma, Bachelor’s degree in computer science, information technology, software, computer engineering, information systems or cyber security or related field",
+   "At least one of the following certifications from a professional body: CISSP, CISM, CISA, SSCP, ISSAP, ISSEP, ISSMP, CCSA",
    "Minimum 5 years of experience in information security",
-   "Experience in authentication",
-   "Experience in security testing",
-   "Experience in intrusion",
-   "Experience in detection/prevention",
-   "Experience in incident response",
-   "Experience in attacks and counter measures",
-   "Experience in cryptography",
-   "Experience in malicious code counter measures"
+   "Experience in authentication, security testing, intrusion, detection/prevention, incident response, attacks and counter measures, cryptography, malicious code counter measures, system security, network infrastructure, access control, assessments and audits",
+   "Requirement of trust and honesty in handling finances as per the National Credit Act Amendment 19",
+   "Must undergo Lifestyle Audit",
+   "Travel as required by business",
+   "Driver’s license",
+   "Knowledge of TCP, internet protocol, DNS, dynamic host configuration, traffic analysis, open system interconnection model, information technology infrastructure library, packet level analysis, VPN security, OS hardening techniques, VOIP, jamming techniques",
+   "Computer coding, identifying anomalies or malicious malware",
+   "Tuning sensors",
+   "Analytical, logical, structured and precise"
   ],
   "documents": [
    "CV",
@@ -48,5 +51,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

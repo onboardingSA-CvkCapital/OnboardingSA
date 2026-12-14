@@ -1,23 +1,29 @@
 {
  "id": "PSV-2026-44-261",
- "hash": "a751c2ea13b4a8b8",
+ "hash": "5045dd0deb5bbf02",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation is hiring a Human Resource Clerk Production in Pretoria Head Office. The role involves providing administrative support for human resource tasks and managing HR-related queries.",
-  "read_first": "Applicants must have a Senior/Grade 12 certificate or relevant qualification. They must use the new Z83 form and attach a detailed CV. They must quote reference number 211226/26 when applying.",
+ "problems": [
+  "not supported by the advert: No experience is mentioned.",
+  "not supported by the advert: No compulsory registration is required.",
+  "not supported by the advert: No licence is needed.",
+  "not supported by the advert: No specific place of residence is mentioned.",
+  "not supported by the advert: No age is specified."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is hiring a Human Resource Clerk Production in Pretoria Head Office. The role involves providing administrative and clerical support in human resources.",
+  "read_first": "Applicants must have a Senior/Grade 12 certificate or relevant qualification. No experience is mentioned. No compulsory registration is required. No licence is needed. No specific place of residence is mentioned. No age is specified.",
   "duties": [
-   "Provide administrative support for HR tasks.",
-   "Handle appointment and probation processes.",
-   "Manage translations and transfers.",
-   "Assist with salary-related enquiries.",
-   "Support HR administration queries.",
-   "Maintain PERSAL system records.",
+   "Provide clerical support in human resources.",
+   "Assist with appointments, probation, translations, transfers, and salary progressions.",
+   "Handle salary-related enquiries.",
+   "Support HR administration from internal and external stakeholders.",
+   "Update personal information on PERSAL.",
    "Draft routine correspondences.",
    "Implement HR policies and guidelines."
   ],
@@ -32,14 +38,10 @@
    "Knowledge of the Public Services Act, Public Services Regulation, HR prescripts and PERSAL system."
   ],
   "documents": [
-   "new Z83 form",
+   "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is based in Pretoria Head Office. It is looking for a permanent Human Resource Clerk Production.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form."
-  ],
-  "Not attaching a detailed CV. Include a detailed CV.": "Not quoting the reference number. Quote 211226/26 when applying."
+  "about_employer": ""
  },
- "draft": null
+ "rules": 4
 }

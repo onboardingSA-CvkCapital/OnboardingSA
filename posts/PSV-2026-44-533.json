@@ -1,51 +1,45 @@
 {
  "id": "PSV-2026-44-533",
- "hash": "36bbc6975bd5b1ba",
+ "hash": "3dff7f0127623064",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Education (Limpopo) is hiring for two Senior Personnel Practitioner: Performance Management posts. These are permanent roles in Corporate Management.",
-  "read_first": "Applicants must have Matric/Grade 12 and NQF level 6 qualification in Human Resource Management/Public Administration/Public Management or related field. They must have at least 03-05 years of relevant experience. Certificate for introductory PERSAL is compulsory.",
+ "problems": [
+  "not supported by the advert: A valid driver’s license with the exception of people with disabilities."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Education (Limpopo) is hiring two Senior Personnel Practitioner: Performance Management posts. These are permanent roles in Corporate Management.",
+  "read_first": "Applicants must have Matric/Grade 12 and NQF level 6 qualification in Human Resource Management/Public Administration/Public Management or related field. They must have at least 03-05 years relevant experience. A Certificate for introductory PERSAL is compulsory.",
   "duties": [
    "Provide administrative support for PMDS implementation.",
    "Support performance management structures.",
    "Administer PMDS database.",
    "Give advice on PMDS.",
-   "Supervise human, financial and equipment resources."
+   "Supervise resources."
   ],
-  "Ensure correct use of PMDS within the Fund’s structures.', ": "Administer the PMDS database.",
-  "Provide advice on performance management systems.', ": "Supervise human, financial and equipment resources.",
   "requirements": [
-   "Matric/Grade 12 plus NQF level 6 Qualifications as recognized by SAQA in Human Resource Management/Public Administration/Public Management or related qualification.",
-   "At least 03-05 years relevant experience in PMDS environment or related field.",
+   "Matric/Grade 12.",
+   "NQF level 6 qualification in Human Resource Management/Public Administration/Public Management or related field.",
+   "At least 03-05 years relevant experience.",
    "Certificate for introductory PERSAL.",
    "Knowledge of Public Service Act, Public Service Regulation and Performance Management Development System.",
    "Understanding of BCEA.",
    "Knowledge of PFMA.",
-   "Computer literacy: Ms word, PowerPoint, Excel and Outlook.",
+   "Computer literacy in Ms word, PowerPoint, Excel and Outlook.",
    "Ability to compile report.",
-   "Strong communication skills, written and verbal.",
+   "Strong communication skills.",
    "Good interpersonal skills.",
-   "Problem solving skills.",
-   "Planning and organizational skills."
+   "Problem solving skills."
   ],
-  "NQF level 6 Qualifications as recognized by SAQA in Human Resource Management/Public Administration/Public Management or related qualification.', ": "At least 03-05 years relevant experience in PMDS environment or related field.",
-  "Certificate for introductory PERSAL is compulsory.', ": "A valid driver’s license with the exception of people with disabilities.",
-  "Knowledge of Public Service Act, Public Service Regulation and Performance Management Development System.', ": "Understanding of BCEA, (PFMA).",
-  "Computer literacy in Ms word, PowerPoint, Excel and Outlook.', ": "Ability to compile reports.",
-  "Strong communication skills, written and verbal.', ": "Good interpersonal skills.",
-  "Problem solving skills, planning and organizational skills.', ": "Good record keeping.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

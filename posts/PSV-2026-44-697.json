@@ -1,30 +1,55 @@
 {
  "id": "PSV-2026-44-697",
- "hash": "4b9dff7626cb7a26",
+ "hash": "df0295d69c4859e6",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring a Senior State Accountant: Credit Management. The role is based in Polokwane and is a permanent position.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 6 qualification. They must have 3 years’ experience in Financial Accounting or related field.",
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: Knowledge of variety of work ranges and procedures such as Managerial functions",
+  "not supported by the advert: Knowledge of variety of work ranges and procedures such as finance",
+  "not supported by the advert: Knowledge of variety of work ranges and procedures such as Human Resource matters",
+  "not supported by the advert: Knowledge of variety of work ranges and procedures such as Planning & organising",
+  "not supported by the advert: Knowledge of variety of work ranges and procedures such as Compilation of reports",
+  "not supported by the advert: Knowledge of variety of work ranges and procedures such as Technical/Standards",
+  "not supported by the advert: Knowledge of variety of work ranges and procedures such as computer skills",
+  "not supported by the advert: Ability to interpret policies",
+  "not supported by the advert: Ability to interpret Financial Management"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Provincial Treasury (Limpopo) is hiring a Senior State Accountant: Credit Management. The post is based in Polokwane and involves financial accounting tasks.",
+  "read_first": "Applicants must have a National Senior Certificate and an NQF level 6 qualification in Financial Accounting or related field. They must have 3 years’ experience in Financial Accounting. They must use the new Z83 form and attach a detailed CV.",
   "duties": [
-   "Prepare payments for suppliers and staff. Prepare and capture journals into financial systems. Compile monthly reports of received and unpaid invoices. Trace and retrieve vouchers needed by Auditors or management."
+   "Prepare payments for suppliers",
+   "Prepare payments for staff members",
+   "Prepare and capture journals into financial systems",
+   "Compile monthly reports of received invoices",
+   "Compile monthly reports of unpaid invoices",
+   "Trace vouchers needed by Auditors",
+   "Retrieve vouchers needed by management"
   ],
   "requirements": [
-   "National Senior Certificate. NQF level 6 qualification in Financial Accounting/Management Accounting/Cost & Management Accounting/Financial Information Systems/Financial Management as recognized by SAQA. 3 years’ functional experience in Financial Accounting or related field. Knowledge of Managerial functions. Knowledge of Finance. Knowledge of Human Resource matters. Knowledge of Planning & organising. Knowledge of Compilation of reports. Knowledge of Technical/Standards. Computer skills. Ability to interpret policies. Financial Management. Innovative thinking. Report writing. Ability to operate computer. Leadership. Conflict management"
+   "National Senior Certificate",
+   "NQF level 6 qualification in Financial Accounting/Management Accounting/Cost & Management Accounting/Financial Information Systems/Financial Management as recognized by SAQA",
+   "3 years’ functional experience in Financial Accounting or related field",
+   "Knowledge of variety of work ranges and procedures such as Managerial functions",
+   "Knowledge of variety of work ranges and procedures such as finance",
+   "Knowledge of variety of work ranges and procedures such as Human Resource matters",
+   "Knowledge of variety of work ranges and procedures such as Planning & organising",
+   "Knowledge of variety of work ranges and procedures such as Compilation of reports",
+   "Knowledge of variety of work ranges and procedures such as Technical/Standards",
+   "Knowledge of variety of work ranges and procedures such as computer skills",
+   "Ability to interpret policies",
+   "Ability to interpret Financial Management"
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane. It is looking for a Senior State Accountant: Credit Management.",
-  "mistakes": [
-   "Not quoting the reference number LPT/170. Quote the reference number in your application.",
-   "Not using the new Z83 form. Use the new Z83 form when submitting your application.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
-  ]
+  "about_employer": ""
  },
- "verified": true
+ "rules": 4
 }

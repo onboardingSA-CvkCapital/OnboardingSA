@@ -1,47 +1,50 @@
 {
  "id": "PSV-2026-44-252",
- "hash": "4129a20b5ae9069c",
+ "hash": "a8fc8ac6f092d44d",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-14",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation is hiring a Control Engineering Technician Grade A in Worcester - Western Cape. The role involves managing civil maintenance, dam safety inspections, and financial and human resource responsibilities.",
-  "read_first": "Applicants must have a National Diploma in Civil Engineering and 6 years of post-qualification technical Engineering experience. They must be compulsorily registered with Engineering Council of South Africa (ECSA) as a professional engineering technician. A valid unexpired driver’s license is required.",
+ "problems": [
+  "not supported by the advert: Must be able to work on high structures.",
+  "not supported by the advert: Work outdoors in remote areas.",
+  "not supported by the advert: Work under severe weather conditions."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is hiring a Control Engineering Technician Grade A in Worcester, Western Cape. The role involves managing civil maintenance, dam safety inspections, and financial and human resource tasks.",
+  "read_first": "Applicants must have a National Diploma in Civil Engineering and 6 years of post-qualification experience. They must be registered with ECSA as a professional engineering technician. A valid driver’s license is required. They must be able to work in confined spaces and outdoors in remote areas.",
   "duties": [
-   "Perform duties in the Western Cape Office under Sub-Directorate: Operations: Breede/Gouritz WMA.",
+   "Perform duties in the Western Cape Office under the Breede/Gouritz WMA.",
    "Execute and oversee civil maintenance on Government Water Schemes.",
    "Conduct comprehensive dam safety inspections.",
-   "Update and implement Operation and Maintenance (O&M) Manuals.",
+   "Update and implement O&M Manuals and Emergency Preparedness Plans.",
    "Manage contracts for civil work, land use, and buildings.",
    "Manage the financial aspects of the section.",
    "Overseer human resource management for the section.",
-   "Ensure effective liaison and communication with Water Users Institutions.",
-   "Manage the general administration of the section.",
+   "Ensure effective liaison with Water Users Institutions.",
+   "Manage general administration of the section.",
    "Manage Occupational Health and Safety in the workplace."
   ],
   "requirements": [
-   "A National Diploma in Civil Engineering. 6 years of post-qualification technical Engineering experience required.",
+   "A National Diploma in Civil Engineering. 6 years of post-qualification technical Engineering experience.",
    "Compulsory registration with Engineering Council of South Africa (ECSA) as a professional engineering technician.",
-   "The disclosure of a valid unexpired driver’s license.",
+   "Disclosure of a valid unexpired driver’s license.",
    "Proven computer literacy skills.",
    "Financial management and verbal and written communication skills.",
-   "Must be able to work in confined spaces, and on high structures.",
-   "Work outdoors in remote areas, under severe weather conditions.",
+   "Must be able to work in confined spaces.",
+   "Must be able to work on high structures.",
+   "Work outdoors in remote areas.",
+   "Work under severe weather conditions.",
    "Strong customer orientation and problem-solving abilities."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Water and Sanitation is responsible for managing water resource infrastructure operations and maintenance in the Southern Operations region.",
-  "mistakes": [
-   "Mentioning experience in dam safety or bulk water management. Do not include these as they are recommendations. Mentioning willingness to travel. Do not include this as it is a recommendation. Mentioning administrative or organizational skills. Do not include these as they are recommendations."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

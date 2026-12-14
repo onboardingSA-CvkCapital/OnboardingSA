@@ -1,53 +1,47 @@
 {
  "id": "PSV-2026-44-863",
- "hash": "d0fa836a10d47a7f",
+ "hash": "a578f076ff2a6c4a",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer: Supply Chain Management Services in Ehlanzeni North District. The role involves managing purchase orders, supplier communication, and recordkeeping for supply chain activities.",
-  "read_first": "Applicants must have a Grade 12 and a National Diploma/Undergraduate NQF Level 6 in Supply Chain Management, Finance. At least 1-2 years experience in Financial Accounting or related field. Must be based in Ehlanzeni North District.",
+ "problems": [
+  "not supported by the advert: A driver's licence is required.",
+  "not supported by the advert: Certified copies of qualifications, ID, and a driver's licence must be submitted on the day of the interview."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer: Supply Chain Management Services in Ehlanzeni North District. The job involves managing supply chain activities, including order processing, supplier communication, and recordkeeping.",
+  "read_first": "Applicants must have a Grade 12 and a National Diploma/Undergraduate NQF Level 6 in Supply Chain Management, Finance. They must have at least 1-2 years of experience in a related field. A driver's licence is required. Certified copies of qualifications, ID, and a driver's licence must be submitted on the day of the interview.",
   "duties": [
-   "Receive and process purchase requisitions",
-   "Create and track purchase orders",
-   "Communicate with suppliers to place orders",
-   "Expedite deliveries and resolve supplier issues",
-   "Maintain records of supply chain activities",
-   "Prepare tender documents",
-   "Manage bid opening and evaluation",
-   "Ensure compliance with procurement policies"
+   "Receive and process purchase requisitions.",
+   "Create and track purchase orders.",
+   "Communicate with suppliers to place orders and resolve issues.",
+   "Maintain records of supply chain activities.",
+   "Assist with tender documents and bid evaluations."
   ],
   "requirements": [
-   "Grade 12",
-   "Recognised National Diploma/Undergraduate NQF Level 6 in Supply Chain Management, Finance",
-   "At least 1-2 years related experience in Financial Accounting or related field",
-   "Knowledge of Financial Management",
-   "Strong communication skills",
-   "Numerical and computer literacy",
-   "Planning, problem-solving, and organisational abilities",
-   "High level of attention to detail",
-   "Adaptability",
-   "Ability to manage administrative tasks related to procurement, logistics, and recordkeeping"
+   "Grade 12.",
+   "National Diploma/Undergraduate NQF Level 6 in Supply Chain Management, Finance.",
+   "At least 1-2 years experience in Financial Accounting or related field.",
+   "Strong communication skills.",
+   "Numerical and computer literacy.",
+   "Planning and problem-solving abilities.",
+   "Organisational skills.",
+   "High attention to detail.",
+   "Adaptability.",
+   "Ability to manage administrative tasks related to procurement and logistics."
   ],
   "documents": [
-   "recent comprehensive CV",
+   "CV",
    "ID",
-   "certified copies of all qualifications",
-   "Senior Certificate",
-   "identity document",
-   "driver's license"
+   "driver's licence",
+   "certified copies of qualifications",
+   "certified copies of Senior Certificate"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is based in Ehlanzeni North District and offers a permanent post.",
-  "mistakes": [
-   "Not including the reference number DARDLEA/EHN/2026/12/69. Include it in your application.",
-   "Not attaching a detailed CV. Make sure your CV is comprehensive and detailed.",
-   "Not quoting the closing date. Apply before 21 December 2026."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

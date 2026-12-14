@@ -1,33 +1,25 @@
 {
  "id": "PSV-2026-44-350",
- "hash": "089dbe77333880de",
+ "hash": "29977b7c60e468c0",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Supply Chain Clerk posts. The job is based in Glen Supply Chain Management, Free State, and is a permanent position.",
-  "read_first": "Applicants must have Grade 12 or NQF equivalent. No experience is mentioned. No registration is required. No licence is needed. No specific place of residence is mentioned. No age is specified.",
+ "written": "2026-12-14",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Supply Chain Clerk posts. The posts are based in Glen Supply Chain Management and are permanent.",
+  "read_first": "Applicants must have Grade 12 or NQF equivalent. No experience, registration, licence, place of residence or age is mentioned.",
   "duties": [
-   "Implement supply chain management practices.",
-   "Administer logistics and stores.",
-   "Maintain supply chain management processes.",
-   "Handle ordering and payments.",
-   "Track transit in and out.",
-   "Manage warehouse operations.",
-   "Deal with quotations.",
-   "Handle asset disposals.",
-   "Control loss demands.",
-   "Manage acquisitions."
+   "Implement supply chain management practices"
   ],
+  "administer logistics and stores processes”, ": "maintain supply chain management processes",
+  "address supply chain management enquiries”, ": "ensure correct implementation of supply chain management practices",
+  "manage logistics and stores”, ": "handle ordering, payments, transit in, transit out, warehouse, quotations",
+  "manage assets”, ": "handle disposals, loss control, demands, acquisitions",
   "requirements": [
-   "Grade 12 or NQF equivalent."
+   "Grade 12 or NQF equivalent"
   ],
   "documents": [
    "Z83 form",
@@ -35,5 +27,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

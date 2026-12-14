@@ -1,47 +1,45 @@
 {
  "id": "PSV-2026-44-99",
- "hash": "d95e166a88624a07",
+ "hash": "363bd6626c841a10",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "PPRA is not in the advert"
+  "not supported by the advert: A signed and fully completed NEW Z8.3 form is required."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Higher Education and Training is looking for a Senior Provisioning Officer (Asset Management) in East London. The role involves managing procurement, contracts, and asset management for the College.",
-  "read_first": "Applicants must have a National Senior Certificate or equivalent plus a National Diploma in Supply Chain Management, Logistics, Public Management, Purchasing Management, or related field. They must have at least 3 years’ experience in Supply Chain Management and Assets Management. Registration with the Public Procurement Regulatory Authority (PPRA) is compulsory.",
+  "intro": "The Department of Higher Education and Training is hiring a Senior Provisioning Officer (Asset Management) in East London. The role involves managing procurement, contracts, and asset management for the College.",
+  "read_first": "Applicants must have a National Senior Certificate or equivalent (NQF level 4) and a National Diploma (NQF level 6) in Supply Chain Management, Logistics, Public Management, Purchasing Management or related field. At least 3 years’ experience in Supply Chain Management and Assets Management is required. A signed and fully completed NEW Z8.3 form is required.",
   "duties": [
    "Evaluate suppliers and implement procurement policies.",
-   "Generate and submit purchase orders for approval.",
-   "Provide contract management services to the College.",
-   "Develop contracts and Service Level Agreements (SLA’s).",
-   "Process renewals, amendments, and terminations of contracts.",
-   "Review and monitor contract compliance.",
+   "Generate purchase orders and submit for approval.",
+   "Provide contract management service.",
+   "Develop contracts and Service Level Agreements.",
+   "Process contract renewals, amendments and terminations.",
+   "Monitor contract compliance.",
    "Administer logistical and disposal services.",
    "Ensure safekeeping and distribution of goods.",
-   "Receive and check goods on the relevant register.",
-   "Maintain the College assets register."
+   "Receive and check goods on the register.",
+   "Administer the College assets register."
   ],
   "requirements": [
-   "National Senior Certificate or equivalent (NQF level 4) plus National Diploma (NQF level 6) in Supply Chain Management, Logistics, Public Management, Purchasing Management, or related qualification.",
-   "Knowledge of Assets disposal procedure, Supply Chain Management legislation and policies, Public Finance Management Act (PFMA), Treasury Regulations, Preferential Procurement Policy Framework Act (PPPFA), and BBBEE requirements.",
+   "A National Senior Certificate or equivalent (NQF level 4) and a National Diploma (NQF level 6) in Supply Chain Management, Logistics, Public Management, Purchasing Management or related field.",
+   "Knowledge of Assets disposal procedure, Supply Chain Management legislation and policies, Public Finance Management Act (PFMA), Treasury Regulations, Preferential Procurement Policy Framework Act (PPPFA) and BBBEE requirements.",
    "Report writing and administrative skills.",
    "Communication and interpersonal skills.",
-   "Planning, organising, and problem-solving skills.",
+   "Planning, Organising and problem-solving skills.",
    "Customer care services.",
    "Computer Literacy (MS Office and SCM Systems)."
   ],
   "documents": [
-   "Z83 form",
-   "CV",
-   "Certified copies of qualifications",
-   "Other relevant documents"
+   "signed and fully completed NEW Z83 form",
+   "detailed CV including at least three contactable references"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

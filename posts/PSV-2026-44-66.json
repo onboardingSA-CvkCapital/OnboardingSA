@@ -1,37 +1,43 @@
 {
  "id": "PSV-2026-44-66",
- "hash": "c9bc4e76809fe1ed",
+ "hash": "4266b0d73db0c6b0",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Employment and Labour is hiring a Supply Chain Management Clerk in Pretoria. The job is permanent and pays R237,453 a year.",
-  "read_first": "You must have a Grade 12 certificate or equivalent. No experience is required. You must know about Compensation Fund services and value chain processes. You must know about public service regulations, OHS Act and COIDA Act.",
+ "problems": [
+  "not supported by the advert: Priority will be given to Persons with disability, Indians and Whites"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Employment and Labour is hiring a Supply Chain Management Clerk in Pretoria. The role involves providing clerical support for assets, demand and acquisition, and logistical services.",
+  "read_first": "Applicants must have a Grade 12 certificate or equivalent. No experience is required. Priority will be given to Persons with disability, Indians and Whites.",
   "duties": [
-   "Manage assets clerically. Support demand and acquisition clerically. Provide logistical support."
+   "Provide clerical support for assets management",
+   "Provide clerical support for demand and acquisition",
+   "Provide logistical support services"
   ],
   "requirements": [
-   "Grade 12 certificate or equivalent.",
-   "Knowledge of data capturing, collection statistics.",
-   "Knowledge of Compensation Fund services.",
-   "Knowledge of Compensation Fund value chain and business processes.",
-   "Knowledge of relevant Fund policies, procedures and processes, stakeholders and customers.",
-   "Knowledge of customer service (Batho Pele principles), fund values.",
-   "Knowledge of General knowledge of the public service Regulations.",
-   "Knowledge of Occupational Health and Safety Act (OHS), COIDA Act.",
-   "Regulations and Policies, legislative, requirements: Public Service Act.",
-   "Regulations and Policies, legislative, requirements: Public Finance Management Act."
+   "Grade 12 certificate or equivalent",
+   "Knowledge of data capturing and collection statistics",
+   "Knowledge of Compensation Fund services",
+   "Knowledge of Compensation Fund value chain and business processes",
+   "Knowledge of relevant Fund policies, procedures and processes, stakeholders and customers",
+   "Knowledge of customer service (Batho Pele principles), fund values",
+   "Knowledge of General knowledge of the public service Regulations",
+   "Knowledge of Occupational Health and Safety Act (OHS), COIDA Act",
+   "Knowledge of Regulations and Policies",
+   "Knowledge of Legislative requirements: Public Service Act",
+   "Knowledge of Legislative requirements: Public Finance Management Act",
+   "Skills in supply and demand management, contract management"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

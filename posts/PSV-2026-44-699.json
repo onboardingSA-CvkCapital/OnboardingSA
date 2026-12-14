@@ -1,42 +1,37 @@
 {
  "id": "PSV-2026-44-699",
- "hash": "be3a46d61ef77c88",
+ "hash": "a13162c9b238947b",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A National Senior Certificate.",
-  "not supported by the advert: An NQF level 6 qualification in Internal Auditing or related field as recognized by SAQA. 2 years functional experience in Internal/External Auditing or related field.",
-  "not supported by the advert: Valid vehicle driver’s license (with exception of persons with disabilities)."
- ],
- "post": null,
- "draft": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring for 10 internships as Internal Auditors: Risk Based Auditing. The role is based in Polokwane, Limpopo. The intern will provide internal audit services to Limpopo Provincial Departments.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 6 qualification in Internal Auditing or related field. They must have 2 years of functional experience in Internal/External Auditing or related field. A valid vehicle driver’s license is required, except for persons with disabilities.",
+ "problems": [],
+ "post": {
+  "intro": "The Provincial Treasury (Limpopo) is hiring internal auditors for permanent posts in Polokwane. These roles involve providing audit services to Limpopo Provincial Departments.",
+  "read_first": "Applicants must have a National Senior Certificate and an NQF level 6 qualification in internal auditing or a related field. They must have at least 2 years of experience in internal or external auditing. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
    "Provide internal audit services to Limpopo Provincial Departments.",
    "Provide inputs to the draft annual plans.",
-   "Prepare the planning and implementation of individual projects.",
+   "Support and prepare planning for audit projects.",
    "Execute approved audit projects.",
-   "Prepare Exception Reports for individual projects.",
+   "Prepare exception reports for audit outcomes.",
    "Manage leave, performance appraisals and project hours."
   ],
   "requirements": [
-   "A National Senior Certificate.",
-   "An NQF level 6 qualification in Internal Auditing or related field as recognized by SAQA. 2 years functional experience in Internal/External Auditing or related field.",
+   "National Senior Certificate.",
+   "NQF level 6 qualification in internal auditing or related field as recognized by SAQA. 2 years functional experience in internal or external auditing or related field.",
    "Valid vehicle driver’s license (with exception of persons with disabilities).",
-   "Sound and in-depth knowledge of relevant prescripts.",
-   "Understanding of the legislative framework governing the Public Service such as: PFMA, Treasury Regulations, King Report, Public Service Act, Audit Management System, Professional Standards.",
-   "Communication skills.",
-   "Report Writing skills.",
+   "Sound knowledge of relevant prescripts.",
+   "Understanding of legislative framework governing the Public Service such as PFMA, Treasury Regulations, King Report, Public Service Act, Audit Management System, Professional Standards.",
+   "Report writing skills.",
    "Presentation skills.",
    "Problem solving skills.",
-   "Time Management.",
+   "Time management skills.",
    "Analytical skills.",
-   "Interviewing skills."
+   "Interviewing skills.",
+   "Leadership skills."
   ],
   "documents": [
    "Z83 form",
@@ -44,5 +39,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

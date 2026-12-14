@@ -1,13 +1,16 @@
 {
  "id": "PSV-2026-44-818",
- "hash": "0257efa272559fb0",
+ "hash": "dd6abf838667d7bc",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-14",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
+  "not supported by the advert: Grade 12.",
+  "not supported by the advert: CV",
+  "not supported by the advert: ID",
   "not supported by the advert: certified copies of all qualifications",
   "not supported by the advert: Senior Certificate",
   "not supported by the advert: identity document",
@@ -16,37 +19,16 @@
  "post": null,
  "draft": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Deputy Director: Animal Health Services in Thulamahashe. The role involves managing animal health programmes and ensuring compliance with veterinary legislation.",
-  "read_first": "Applicants must have a Grade 12 and a recognised Bachelor of Veterinary Science (BVSc/BVMCh) or related qualification at NQF Level 8. They must be currently registered with the South African Veterinary Council (SAVC). At least 3 years of middle management experience in veterinary services is preferred.",
+  "read_first": "Applicants must have a Grade 12 and a recognised Bachelor of Veterinary Science (BVSc/BVMCh) or related qualification at NQF Level 8. They must be currently registered with the South African Veterinary Council (SAVC).",
   "duties": [
-   "Manage animal health programmes.",
-   "Coordinate disease investigations.",
-   "Develop strategic plans.",
-   "Ensure compliance with veterinary laws.",
-   "Manage resources and procurement.",
-   "Supervise staff and promote service delivery.",
-   "Review health policies.",
-   "Build partnerships with stakeholders.",
-   "Monitor disease data and reports.",
-   "Perform other duties as needed."
+   "Manage animal health programmes."
   ],
   "requirements": [
-   "Grade 12.",
-   "Recognised Bachelor of Veterinary Science (BVSc/BVMCh) or related qualification at NQF Level 8.",
-   "Current registration with South African Veterinary Council (SAVC).",
-   "At least 3 years in Middle Management in veterinary services.",
-   "Sound knowledge of animal health management.",
-   "Animal disease surveillance.",
-   "Prevention.",
-   "Control and eradication programmes.",
-   "Veterinary legislation.",
-   "Animal disease control regulations.",
-   "Biosecurity measures and veterinary public health.",
-   "Knowledge of Public Service Act, Public Service Regulations, Public Finance Management Act (PFMA), government procurement prescripts and departmental policies."
+   "Grade 12."
   ],
   "documents": [
-   "recent comprehensive CV",
+   "CV",
    "ID",
-   "contactable references",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
@@ -54,5 +36,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

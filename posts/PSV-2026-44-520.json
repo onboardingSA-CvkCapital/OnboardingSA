@@ -1,33 +1,30 @@
 {
  "id": "PSV-2026-44-520",
- "hash": "9dc5dc32af17c189",
+ "hash": "6918439b5bd363b8",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Applications must be submitted online or by hand delivered to 28 Market Street."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring two Registry Clerk: General Records posts in Polokwane. The job involves providing registry counter services and managing records.",
-  "read_first": "Applicants must have Grade 12/Matric/NQF level 4 as recognized by SAQA. They must also have a valid driver’s license, except for persons with disability. Applications must be submitted online or by hand delivered to 28 Market Street.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring two Registry Clerk: General Records posts in Polokwane. The job involves managing records and providing registry counter services.",
+  "read_first": "Applicants must have Grade 12/Matric/NQF level 4 as recognized by SAQA. A valid driver’s license is required unless the applicant is a person with disability. Applications must be submitted online or by post by 30 December 2026.",
   "duties": [
    "Provide registry counter services",
    "Handle incoming and outgoing correspondence",
-   "Manage filing and record management services",
-   "Operate office machines for registry functions",
+   "File and manage records effectively",
+   "Operate office machines for registry tasks",
    "Process documents for archiving or disposal"
   ],
   "requirements": [
    "Grade 12 / Matric / NQF level 4 as recognized by SAQA",
-   "Valid driver’s license (with exception of person with disability)",
-   "Knowledge of registry duties",
-   "Practices as well as ability to capture data and operate computer",
-   "Working knowledge of legislative framework governing public service",
-   "Knowledge of storage and retrieval procedures in working environment",
+   "Valid driver’s license (with exception for persons with disability)",
+   "Knowledge of registry duties and practices",
+   "Ability to capture data and operate computer",
+   "Working knowledge of legislative framework for public service",
+   "Knowledge of storage and retrieval procedures",
    "Understanding of work in registry",
    "Computer skills",
    "Planning and organization skills",
@@ -40,5 +37,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

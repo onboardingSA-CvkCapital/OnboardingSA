@@ -1,40 +1,38 @@
 {
  "id": "PSV-2026-44-669",
- "hash": "4ed8b42765d4808b",
+ "hash": "dbed701f5aad2a2a",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
+ "written": "2026-12-14",
+ "tries": 2,
  "failed": false,
  "verified": true,
  "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Office of the Premier (Limpopo) is hiring a Messenger: General Records in Polokwane. The job involves sorting, collecting and delivering mail and documents.",
-  "read_first": "You must have Grade 10 (NQF 3) or equivalent. No experience is mentioned.",
+  "intro": "The Office of the Premier (Limpopo) is hiring a Messenger: General Records in Polokwane. The job is permanent and involves handling correspondence and delivering documents.",
+  "read_first": "Applicants must have Grade 10 (NQF 3) /AET/ABET. No experience is mentioned. No compulsory registration is required.",
   "duties": [
-   "Provide messenger services to the Sub-Directorate.",
-   "Sort and arrange correspondences in the registry.",
-   "Collect, distribute and circulate correspondences.",
-   "Record and control correspondence register.",
-   "Sort mail, files, documents and parcels.",
-   "Ensure items to be collected are sealed and addressed.",
-   "Collect mail, files, documents and parcels from addressor.",
-   "Deliver mail, files, documents and parcels to addressees.",
-   "Ensure recipients sign on the delivery book.",
-   "Record contents and physical addresses in the delivery book."
+   "Provide messenger services to the Sub-Directorate",
+   "Sort and arrange correspondences in the registry",
+   "Collect, distribute and circulate correspondences (mail, parcels, documents and files)",
+   "Record and control correspondence register",
+   "Sort mail, files, documents and parcels",
+   "Ensure that items to be collected are sealed and addressed",
+   "Collect mail, files, documents and parcel from addressor",
+   "Deliver mail, files, documents and parcels to addressees",
+   "Ensure that the recipients sign on the delivery book/register",
+   "Record contents and physical addresses in the delivery book"
   ],
   "requirements": [
-   "Have Grade 10 (NQF 3) or equivalent. No other qualifications are mentioned."
+   "Grade 10 (NQF 3) /AET/ABET"
   ],
   "documents": [
-   "CV in PDF",
-   "Z83 application form"
+   "Curriculum Vitae (CV) in PDF",
+   "Z83 application form",
+   "Z83 form must be fully completed and signed"
   ],
-  "about_employer": "The Office of the Premier (Limpopo) is based in Polokwane and offers a permanent position.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form instead. Sending documents in formats other than PDF. Only send CVs in PDF format."
-  ]
+  "about_employer": ""
  },
  "draft": null,
- "rules": 2
+ "rules": 4
 }

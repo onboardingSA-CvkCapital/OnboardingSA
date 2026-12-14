@@ -1,23 +1,25 @@
 {
  "id": "PSV-2026-44-161",
- "hash": "be9a7ebb06792cfe",
+ "hash": "ed8f6c0eb7930126",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
+ "written": "2026-12-14",
+ "tries": 2,
  "failed": false,
+ "verified": true,
+ "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The National Prosecuting Authority is hiring an Assistant Director Administration in DPP Cape Town. The role involves supporting court administration and managing various office operations.",
-  "read_first": "Applicants must have a B Degree (NQF level 7) or 3 year Diploma (NQF level 6) in Administration or equivalent. Minimum 3 years relevant experience is required.",
+  "intro": "The National Prosecuting Authority is hiring an Assistant Director: Administration in DPP Cape Town. The role involves supporting court administration and managing office operations.",
+  "read_first": "Applicants must have a B Degree (NQF level 7) or 3 year Diploma (NQF level 6) in Administration or equivalent. Minimum 3 years relevant experience is required. Registration with the Public Service Commission is compulsory.",
   "duties": [
    "Support court administration",
    "Manage court rolls",
    "Compile court statistical data",
-   "Ensure policy and procedure compliance",
+   "Ensure compliance with policies and procedures",
    "Liaise with stakeholders",
    "Conduct monthly inspections",
-   "Manage registry services",
-   "Maintain file and document registers",
+   "Manage registry service",
+   "Maintain file and document tracking system",
    "Sort and care for mail and parcels",
    "Manage case files"
   ],
@@ -29,21 +31,18 @@
    "Excellent written and verbal communication skills",
    "Decisive under pressure and solution orientated",
    "Problem solving skills and ability to meet strict deadlines",
-   "Knowledge of legislation and regulations including Public Service Act, Basic Conditions of Employment Act, Skills Development Act, Labour Relations Act, NPA Act, Public Finance Management Act (PFMA) and applicable public service prescripts",
+   "Knowledge of legislation and regulations pertaining to public service administration specifically the Public Service Act, Basic Conditions of Employment Act, Skills Development Act, Labour Relations Act, NPA Act, Public Finance Management Act (PFMA) and applicable public service prescripts",
    "Strong organisational and general office management skills",
    "Good planning skills",
-   "Computer literacy in MS Word, Excel, PowerPoint and Outlook",
-   "Proven experience to supervise/manage staff"
+   "Computer literacy in programmes such as MS Word, Excel, PowerPoint and Outlook",
+   "Proven experience to Supervise/manage staff"
   ],
   "documents": [
    "Z83 form",
    "Detailed CV"
   ],
-  "about_employer": "The National Prosecuting Authority is a public body responsible for prosecuting serious crimes in South Africa.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Attach a detailed CV with your application."
-  ]
+  "about_employer": ""
  },
- "verified": true
+ "draft": null,
+ "rules": 4
 }

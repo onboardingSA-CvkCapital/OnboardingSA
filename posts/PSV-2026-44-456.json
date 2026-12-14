@@ -1,31 +1,22 @@
 {
  "id": "PSV-2026-44-456",
- "hash": "10c32e27ad82600f",
+ "hash": "77d6131268322c5c",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-14",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Relevant appropriate tertiary qualification recognised by SAQA will be an added advantage.",
-  "not supported by the advert: Exposure in the field will be an added advantage.",
-  "not supported by the advert: No specific years of experience are mentioned.",
-  "not supported by the advert: No compulsory registration is required.",
-  "not supported by the advert: No licence is needed.",
-  "not supported by the advert: No specific place of residence is required.",
-  "not supported by the advert: No age is mentioned."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring two Supply Chain Clerk: Supply Chain and Asset Management posts. The roles are based in Vhembe District and Sekhukhune District. The job involves providing clerical support for supply chain and asset management tasks.",
-  "read_first": "Applicants must have a Grade 12 or equivalent qualification. No specific years of experience are mentioned. No compulsory registration is required. No licence is needed. No specific place of residence is required. No age is mentioned.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring two Supply Chain Clerk: Supply Chain and Asset Management posts. The roles are based in Vhembe District and Sekhukhune District, Limpopo.",
+  "read_first": "Applicants must have a Grade 12 or equivalent qualification. No minimum years of experience is stated. No compulsory registration is mentioned. No licence is required. No specific place of residence is required. No age limit is stated.",
   "duties": [
    "Provide supply chain management clerical services.",
-   "Give demand and acquisition clerical support.",
-   "Offer logistical support services.",
+   "Provide demand and acquisition clerical support.",
+   "Provide logistical support services.",
    "Provide purchasing clerical support services.",
-   "Give supply chain administration support."
+   "Provide supply chain administration support."
   ],
   "requirements": [
    "Grade 12 or equivalent qualification.",
@@ -37,7 +28,8 @@
    "Communication Planning and organisation.",
    "Interpersonal relations Language.",
    "Flexibility.",
-   "Good verbal and written, communication skills, teamwork"
+   "Good verbal and written, communication skills.",
+   "Teamwork."
   ],
   "documents": [
    "Z83 form",
@@ -45,5 +37,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

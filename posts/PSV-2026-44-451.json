@@ -1,38 +1,41 @@
 {
  "id": "PSV-2026-44-451",
- "hash": "de64bdc02bd084c2",
+ "hash": "a6e9c6cda709cc50",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-14",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an Administration Clerk: Asset and Inventory Management. The post is based in Polokwane and is permanent.",
-  "read_first": "Applicants must have a Grade 12 or equivalent qualification. Experience in the field is an added advantage. A tertiary qualification recognised by SAQA is also an added advantage.",
+ "problems": [
+  "not supported by the advert: No specific years of experience are mentioned"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an Administration Clerk: Asset and Inventory Management. The post is based in Polokwane, Limpopo, and involves managing inventory and assets.",
+  "read_first": "Applicants must have a Grade 12 or equivalent qualification. A tertiary qualification recognised by SAQA is an added advantage. No specific years of experience are mentioned.",
   "duties": [
-   "Administer inventory database.",
-   "Administer capturing of order on Logis System.",
-   "Receive and issue inventory.",
-   "Maintain inventory register.",
-   "Render inventory management clerical services.",
-   "Control stores and warehouse.",
-   "Render stocktaking."
+   "Administer inventory database",
+   "Administer capturing of order on Logis System",
+   "Receive and issue inventory",
+   "Maintain inventory register",
+   "Render inventory management clerical services",
+   "Control stores and warehouse",
+   "Render stocktaking"
   ],
   "requirements": [
-   "Grade 12 or equivalent qualification.",
-   "Relevant appropriate tertiary qualification recognised by SAQA will be an added advantage.",
-   "Exposure in the field will be an added advantage.",
-   "Basic knowledge of Asset and Inventory Management Duties, Practices as well as the ability to capture data.",
-   "Operate Computer and collect statistics.",
-   "Basic Knowledge and understanding of the legislative framework governing the Public Service.",
-   "Basic knowledge of work procedures in terms of the working environment, Job Knowledge, computer skills, communication skills.",
-   "Planning and Organization.",
-   "Interpersonal Relations skills.",
-   "Flexibility.",
-   "Good verbal and written, teamwork, problem-solving skills.",
-   "Customer service skills."
+   "Grade 12 or equivalent qualification",
+   "Relevant appropriate tertiary qualification recognised by SAQA will be an added advantage",
+   "Exposure in the field will be an added advantage",
+   "Basic knowledge of Asset and Inventory Management Duties, Practices as well as the ability to capture data",
+   "Operate Computer and collect statistics",
+   "Basic Knowledge and understanding of the legislative framework governing the Public Service",
+   "Basic knowledge of work procedures in terms of the working environment, Job Knowledge, computer skills, communication skills",
+   "Planning and Organization",
+   "Interpersonal Relations skills",
+   "Flexibility Good verbal and written, teamwork, problem-solving skills",
+   "Customer service skills",
+   "Knowledge of the PFMA"
   ],
   "documents": [
    "Z83 form",
@@ -40,6 +43,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }
