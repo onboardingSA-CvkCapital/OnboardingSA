@@ -1,27 +1,30 @@
 {
  "id": "PSV-2026-44-772",
- "hash": "6cf286869888c9f8",
+ "hash": "b465fc1f2d2671d6",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-15",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Arts and Culture (Limpopo) is looking for a Chief Director: District Coordination. The post is based in Polokwane and involves managing and coordinating departmental programmes across districts.",
-  "read_first": "Applicants must have a Bachelor’s Degree or Advanced Diploma (NQF level 07) or equivalent. They must have at least 5 years’ experience at Senior Management level. A valid driver’s license is required unless the applicant has a disability.",
+ "problems": [
+  "not supported by the advert: A valid driver’s license is required unless the applicant has a disability."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is looking for a Chief Director: District Coordination. The post is based in Polokwane. The role involves managing and coordinating departmental programmes and services across districts.",
+  "read_first": "Applicants must have a Bachelor’s Degree or Advanced Diploma (NQF level 07) or equivalent. They must have at least 5 years’ experience at Senior Management level. A valid driver’s license is required unless the applicant has a disability. SMS pre-entry (Nyukela) certificate is needed upon appointment.",
   "duties": [
    "Provide leadership and strategic direction to the branch.",
    "Monitor and evaluate the implementation of strategic plans.",
    "Align individual performance with business objectives.",
    "Ensure performance standards meet departmental goals.",
-   "Manage and coordinate department programmes in districts.",
-   "Ensure integrated implementation of services across districts.",
+   "Manage and coordinate department programmes.",
+   "Ensure integrated implementation of services.",
    "Coordinate programmes to align with Head Office directives.",
-   "Develop policies and plans for departmental programmes.",
-   "Forge partnerships with formal and informal sectors.",
-   "Provide oversight of financial management and infrastructure."
+   "Respond to socio-economic and cultural needs of communities.",
+   "Develop and maintain policies for departmental programmes.",
+   "Provide policy advice on district matters."
   ],
   "requirements": [
    "NQF level 4/Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education.",
@@ -29,23 +32,19 @@
    "At least 5 years’ experience at Senior Management level.",
    "SMS pre-entry (Nyukela) certificate upon appointment.",
    "A valid driver’s license except for people with disabilities.",
-   "Strategic capability and leadership.",
-   "Financial management.",
-   "Change management.",
-   "Client orientation and customer focus.",
-   "Good communication.",
-   "Report writing.",
-   "Facilitation."
+   "Knowledge and understanding of the legislative framework governing the Public Service.",
+   "Deep knowledge of the relevant arts and culture legislation.",
+   "Sound understanding of the arts and culture industry.",
+   "Thorough understanding of policy formulation and coordination.",
+   "Good background in service delivery.",
+   "Turn around and change management strategy.",
+   "Interpersonal, leadership."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is based in Polokwane and is responsible for managing programmes related to sport, arts, culture, heritage, museums, language, libraries, and archives.",
-  "mistakes": [
-   "Including 'Core And Process' in requirements. Remove this section. Sending a CV without the SMS pre-entry (Nyukela) certificate. Add your certificate details in the application."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

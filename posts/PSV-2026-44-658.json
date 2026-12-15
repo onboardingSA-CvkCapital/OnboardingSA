@@ -1,39 +1,42 @@
 {
  "id": "PSV-2026-44-658",
- "hash": "c4bfe6ad306509f4",
+ "hash": "9177a51db2a41baf",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 2,
+ "written": "2026-12-15",
+ "tries": 1,
  "failed": false,
  "verified": true,
  "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Office of the Premier (Limpopo) is hiring an Assistant Director: Public Sector HRD Programmes in Polokwane. The role involves coordinating workplace skills plans and HRD implementation plans for the provincial government.",
-  "read_first": "Applicants must have a National Senior certificate plus an undergraduate qualification in Human Resource Management or related field. They must have 3 years’ experience in HRD at a supervisory level.",
+  "intro": "The Office of the Premier (Limpopo) is looking for an Assistant Director: Public Sector HRD Programmes in Polokwane. The role involves managing HRD programs and workplace skills plans for the provincial government.",
+  "read_first": "Applicants must have a National Senior certificate and an undergraduate qualification in Human Resource Management or related field. They must have 3 years’ experience in HRD at a supervisory level. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
    "Coordinate workplace skills plans.",
-   "Monitor implementation of workplace skills plans.",
-   "Coordinate annual HRD implementation plan.",
-   "Monitor annual HRD implementation plan.",
-   "Coordinate policy guidelines for HRD programmes.",
-   "Monitor policy guidelines for HRD programmes."
+   "Monitor implementation of HRD plans.",
+   "Develop policy guidelines for HRD programs.",
+   "Manage HRD programs across the province.",
+   "Report on HRD progress.",
+   "Support HRD initiatives in government departments.",
+   "Ensure compliance with HRD policies.",
+   "Provide guidance on HRD matters.",
+   "Review HRD strategies.",
+   "Liaise with relevant stakeholders."
   ],
   "requirements": [
    "National Senior certificate.",
-   "Undergraduate qualification in Human Resource Management/Human Resource Development/Public Management/Public Administration.",
-   "Equivalent qualification recognized by SAQA. 3 years’ experience in HRD environment at Supervisory level.",
+   "Undergraduate qualification (NQF level 6) in Human Resource Management/Human Resource Development/Public Management/Public Administration or equivalent. 3 years’ experience in HRD environment at Supervisory level.",
    "Valid driver’s license.",
-   "Except for people with disability."
+   "People with disability may not need a driver’s license.",
+   "South African Qualification Authority (SAQA) recognition of qualification."
   ],
   "documents": [
    "CV in PDF format",
-   "Z83 application form"
+   "Z83 application form",
+   "Certified copies of documents"
   ],
-  "about_employer": "The Office of the Premier (Limpopo) is based in Polokwane and is part of the provincial government.",
-  "mistakes": [
-   "Mentioning a disability without stating it. Say nothing about disability unless asked. Submitting documents in formats other than PDF. Only submit CV in PDF format."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "draft": null,
+ "rules": 4
 }

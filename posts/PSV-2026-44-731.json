@@ -1,30 +1,39 @@
 {
  "id": "PSV-2026-44-731",
- "hash": "ad30621248147273",
+ "hash": "06fa493e2823f0b6",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-15",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A valid driver’s license is required, except for people with disabilities."
+  "not supported by the advert: Team leadership.",
+  "not supported by the advert: Technical analysis.",
+  "not supported by the advert: Computer aided technical applications.",
+  "not supported by the advert: Legal compliance.",
+  "not supported by the advert: Technical report writing.",
+  "not supported by the advert: Production, process knowledge and skills.",
+  "not supported by the advert: Problem solving and analysis.",
+  "not supported by the advert: Decision making.",
+  "not supported by the advert: Teamwork.",
+  "not supported by the advert: Creativity."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring Artisan Foreman Grade A posts in Building Maintenance. The posts are permanent and based in various districts across Limpopo.",
-  "read_first": "Applicants must have a Trade Test Certificate recognised by SAQA. They must have 5 years of postqualification experience as an Artisan. A valid driver’s license is required, except for people with disabilities. Applications must be submitted through the specified website or by hand delivery to the listed addresses.",
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring Artisan Foreman Grade A posts. These are permanent roles in building maintenance across different districts in Limpopo.",
+  "read_first": "Applicants must have a Trade Test Certificate recognised by SAQA. They must have 5 years of postqualification experience. A valid driver’s license is required, except for people with disabilities.",
   "duties": [
    "Supervise and produce designs according to client specifications.",
    "Produce objects with materials and equipment according to job specifications.",
+   "Quality assure produced objects.",
    "Inspect equipment and facilities for technical faults.",
    "Repair equipment and facilities according to standards.",
-   "Test repair equipment and facilities against specifications.",
-   "Service equipment and facilities according to schedule.",
-   "Compile and submit reports as required.",
-   "Supervise and mentor staff.",
-   "Plan resources and schedule work.",
-   "Keep up with new technologies and procedures through research and studies."
+   "Test repair equipment against specifications.",
+   "Service equipment according to schedule.",
+   "Quality assure serviced equipment.",
+   "Update register of maintained and repaired faults.",
+   "Obtain quotations and purchase required equipment and materials."
   ],
   "requirements": [
    "Appropriate Trade Test Certificate as recognised by SAQA. 5 years of postqualification experience as an Artisan.",
@@ -46,5 +55,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

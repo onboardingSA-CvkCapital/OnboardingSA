@@ -1,21 +1,21 @@
 {
  "id": "PSV-2026-44-613",
- "hash": "b429db03c131cd38",
+ "hash": "353f5be5686db93a",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 2,
+ "written": "2026-12-15",
+ "tries": 1,
  "failed": false,
  "verified": true,
  "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Health (Limpopo) is hiring EMS Station Manager Grade 3 (Shifts) posts. The job involves managing EMS vehicles, equipment and staff at station level.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric. They must have completed the intermediate Life Support (ILS) and be registered with the HPCSA as an Ambulance Emergency Assistant (AEA). They must have 3 years’ experience after registration with the HPCSA as an ILS.",
+  "intro": "The Department of Health (Limpopo) is hiring EMS Station Manager Grade 3 (Shifts) posts. These are permanent posts in Limpopo.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric. They must have completed the intermediate Life Support (ILS) and be registered with the HPCSA as an Ambulance Emergency Assistant (AEA). They must have 3 years’ experience after registration. They must have a valid driver’s license (C1/Code 10) with a Professional Driving Permit for Passengers.",
   "duties": [
    "Manage EMS vehicles, equipment and staff at station level.",
-   "Treat patients in accordance with relevant protocols.",
-   "Maintain best clinical practices in accordance with quality standards.",
-   "Abide by standing operational procedures."
+   "Treat patients according to relevant protocols.",
+   "Keep best clinical practices according to quality standards.",
+   "Follow standing operational procedures."
   ],
   "requirements": [
    "Qualification and Experience: A National Senior Certificate/Grade 12/Matric.",
@@ -33,12 +33,8 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is hiring for permanent posts.",
-  "mistakes": [
-   "Using the wrong form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not including the HPCSA registration number. Add your HPCSA registration number to your CV."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "draft": null,
+ "rules": 4
 }

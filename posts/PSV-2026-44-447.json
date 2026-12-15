@@ -1,20 +1,16 @@
 {
  "id": "PSV-2026-44-447",
- "hash": "b60e4876f4e8f8cb",
+ "hash": "e8050525f3df65ff",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Exposure in the field will be an added advantage.",
-  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring 7 Administrative Clerk: Administrative Support Services posts. The role involves providing clerical support across various departments and stations.",
-  "read_first": "Applicants must have a Grade 12 or an equivalent NQF Level 4 qualification. No specific years of experience are mentioned. No compulsory registration is required.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring Administrative Clerk: Administrative Support Services posts. These are permanent roles in various areas across Limpopo.",
+  "read_first": "Applicants must have Grade 12 or an equivalent NQF Level 4 qualification. No specific years of experience are mentioned. No compulsory registration is required.",
   "duties": [
    "Provide general clerical support services.",
    "Provide supply chain clerical support services.",
@@ -24,6 +20,7 @@
   ],
   "requirements": [
    "Grade 12 or an equivalent appropriate NQF Level 4 qualification as recognised by SAQA.",
+   "Exposure in the field will be an added advantage.",
    "Knowledge of clerical duties, practices as well as the ability to capture data, operate computer and collecting statistics.",
    "Knowledge and understanding of the legislative framework governing the Public Service.",
    "Knowledge of working procedures in terms of the working environment.",
@@ -36,5 +33,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

@@ -2,31 +2,33 @@
  "id": "PSV-2026-44-665",
  "hash": "aa6be7d42aa40d9c",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The Office of the Premier (Limpopo) is looking for an Administrative Officer: Transaction Management in Polokwane. The role involves managing compliance and administrative tasks related to transactions.",
-  "read_first": "Applicants must have a National Senior Certificate and an undergraduate qualification at NQF level 6 in Supply Chain, Logistics, Financial Management or related field. At least 2 years’ experience in Supply Chain or Logistics Management is needed.",
+ "written": "2026-12-15",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Office of the Premier (Limpopo) is hiring an Administrative Officer: Transaction Management in Polokwane. The role involves managing compliance and administrative tasks related to transactions.",
+  "read_first": "Applicants must have a National Senior Certificate and an undergraduate qualification at NQF level 6 in Supply Chain/Logistics/Financial Management or equivalent qualification in the related field as recognized by SAQA. They must have at least 2 years’ experience in Supply Chain/Logistics Management.",
   "duties": [
-   "Administer compliance with Mandatory Regulations"
+   "Administer compliance in line with Mandatory Regulations",
+   "Capture requisitions on LOGIS",
+   "Administer official registers and documentation"
   ],
-  "Capture requisitions on LOGIS system”, ": "Administer official registers and documentation",
   "requirements": [
-   "National Senior Certificate"
+   "National Senior Certificate",
+   "Undergraduate qualification at NQF level 6 in Supply Chain/Logistics/Financial Management",
+   "Equivalent qualification in the related field as recognized by SAQA",
+   "At least 2 years’ experience in Supply Chain/Logistics Management"
   ],
-  "Undergraduate qualification at NQF level 6 in Supply Chain/Logistics/Financial Management or equivalent qualification in related field as recognized by SAQA”, ": "At least 2 years’ experience in Supply Chain/Logistics Management",
   "documents": [
    "Curriculum Vitae (CV) in PDF",
-   "Z83 application form"
+   "Z83 application form",
+   "Z83 form fully completed and signed"
   ],
   "about_employer": ""
  },
+ "draft": null,
  "rules": 4
 }

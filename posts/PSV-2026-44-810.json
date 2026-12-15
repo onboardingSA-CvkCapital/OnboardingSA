@@ -1,15 +1,26 @@
 {
  "id": "PSV-2026-44-810",
- "hash": "bf3e7c3c20f12412",
+ "hash": "0efce64822ebab2c",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-15",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Director: Financial Accounting. The role is based in Head Office, Mpumalanga. The job involves managing financial accounting functions and ensuring compliance with financial policies.",
+ "problems": [
+  "not supported by the advert: At least 5 years' experience at middle/senior management Level",
+  "not supported by the advert: Proven managerial and financial management competencies",
+  "not supported by the advert: Sound knowledge of Accounting Standards",
+  "not supported by the advert: In-depth understanding of the PFMA",
+  "not supported by the advert: Knowledge of Treasury Regulations and other applicable legislation",
+  "not supported by the advert: Knowledge of revenue, debtors control, internal controls, audit processes, and risk management",
+  "not supported by the advert: Knowledge of project management, change management, HR policies, and stakeholder engagement",
+  "not supported by the advert: Interpretation of accounts",
+  "not supported by the advert: Analytical and Innovative thinking"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Director: Financial Accounting. The post is based in Head Office, Mpumalanga. The role involves managing financial accounting functions and ensuring compliance with financial regulations.",
   "read_first": "Applicants must have a NQF Level 7 in Accounting/Financial Management. They must have 5 years’ relevant experience in Financial Accounting at management level qualification as recognised by SAQA. They must have completed the Senior Management Pre-Entry Programme (Nyukela).",
   "duties": [
    "Manage financial accounting functions",
@@ -17,11 +28,11 @@
    "Develop and review financial management policies",
    "Ensure compliance with financial prescripts",
    "Provide guidance on financial matters",
-   "Manage expenditure",
-   "Ensure efficient payment processes",
+   "Manage expenditure processes",
    "Review transactions for compliance",
-   "Oversee invoice processing",
-   "Provide strategic oversight of revenue billing"
+   "Oversee invoice processing and payments",
+   "Monitor revenue billing processes",
+   "Follow up on outstanding debtors"
   ],
   "requirements": [
    "NQF Level 7 in Accounting/Financial Management",
@@ -31,28 +42,22 @@
    "Proven managerial and financial management competencies",
    "Sound knowledge of Accounting Standards",
    "In-depth understanding of the PFMA",
-   "Knowledge of Treasury Regulations, and other applicable legislation",
+   "Knowledge of Treasury Regulations and other applicable legislation",
    "Knowledge of revenue, debtors control, internal controls, audit processes, and risk management",
    "Knowledge of project management, change management, HR policies, and stakeholder engagement",
-   "Skills in interpretation of accounts",
+   "Interpretation of accounts",
    "Analytical and Innovative thinking"
   ],
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references (telephone numbers and email addresses must be indicated)",
+   "contactable references (telephone numbers and email addresses)",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
    "driver's license"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is responsible for managing agricultural, rural development, land, and environmental affairs in Mpumalanga.",
-  "mistakes": [
-   "Not including the reference number DARDLEA/HO/2026/12/02 in the application. Include the reference number when submitting the application.",
-   "Not attaching a detailed CV. Attach a detailed CV as specified.",
-   "Not quoting the closing date 21 December 2026. Ensure the closing date is noted when applying."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

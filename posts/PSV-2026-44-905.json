@@ -1,19 +1,19 @@
 {
  "id": "PSV-2026-44-905",
- "hash": "c5b7e05c73fb831d",
+ "hash": "1aa3cf7203f0449f",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-15",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A driver's licence is not required"
+  "not supported by the advert: A driver's licence is required"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a General Worker in Bushbuckridge South. The role involves providing general support services and assisting with cleaning, maintenance, and other administrative tasks.",
-  "read_first": "Applicants must have Grade 10 or ABET Level 4 or equivalent. Relevant work experience is an added advantage. A driver's licence is not required. Certified copies of qualifications, identity document, and driver's licence must be submitted during the interview.",
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a General Worker in Bushbuckridge South. The role involves providing general support services and performing maintenance tasks.",
+  "read_first": "Applicants must have Grade 10 or ABET Level 4. Relevant work experience is an added advantage. A driver's licence is required. Certified copies of qualifications, identity document and driver's licence must be submitted on the day of the interview.",
   "duties": [
    "Clean and maintain buildings and surrounding areas",
    "Assist with gardening and basic maintenance",
@@ -27,10 +27,9 @@
    "Follow occupational health and safety requirements"
   ],
   "requirements": [
-   "Grade 10 or ABET Level 4 or equivalent",
+   "Grade 10 or ABET Level 4",
    "Relevant work experience in general support, cleaning, maintenance, gardening or manual labour is an added advantage",
-   "Basic knowledge of general support services",
-   "Cleaning",
+   "Basic knowledge of general support services, cleaning",
    "Maintenance and safe use of tools and equipment",
    "Good communication, interpersonal, teamwork, planning, organising and time management skills",
    "Ability to follow instructions, work independently and under pressure",
@@ -50,5 +49,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

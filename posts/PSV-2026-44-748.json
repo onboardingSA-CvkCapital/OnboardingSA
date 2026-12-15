@@ -1,53 +1,50 @@
 {
  "id": "PSV-2026-44-748",
- "hash": "57b8e4e5b705439f",
+ "hash": "d5cc29554a2ce2a3",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-15",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: Valid driver’s license, with the exception of applicants with disabilities."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administrative Officer: Integrity Management. The post is based in Polokwane and involves investigating fraud and corruption within the department.",
-  "read_first": "Applicants must have a Grade 12/Matric and a qualification at NQF level 6. They must also have 03 years’ experience in fraud risk assessments, fraud risk monitoring, ethics management, fraud and corruption investigation.",
+  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 as recognized by SAQA. They must also have 03 years’ experience in fraud risk assessments, fraud risk monitoring, ethics management, fraud and corruption investigation. A valid driver’s license is required, except for applicants with disabilities.",
   "duties": [
-   "Investigate fraud and corruption in the department",
-   "Develop investigation plans",
-   "Analyze complaints about fraud or corruption",
-   "Interview complainants or end users",
-   "Gather and analyze evidence",
-   "Conduct background and statutory checks",
-   "Interview witnesses and implicated people",
-   "Obtain explanations for transactions or actions",
-   "Compile detailed investigation reports",
-   "Follow up on recommendations from reports"
+   "Investigate fraud and corruption in the department.",
+   "Develop an investigation plan.",
+   "Analyze complaints about fraud or corruption.",
+   "Identify the legislation that has been broken.",
+   "Interview complainants or end users.",
+   "Gather and analyze evidence.",
+   "Conduct background and statutory checks.",
+   "Interview witnesses and implicated people.",
+   "Get explanations for transactions or actions.",
+   "Compile an investigation report with findings and recommendations."
   ],
   "requirements": [
-   "Grade 12/Matric",
-   "Qualification at NQF level 6 as recognized by SAQA",
-   "National Diploma in Risk management/Law/Internal Audit/Forensic investigation/Juris Criminalis/Fraud and Ethics Management",
-   "03 years’ experience in fraud risk assessments, fraud risk monitoring, ethics management, fraud and corruption investigation",
-   "Skills in Enterprise Risk Management frameworks",
-   "Skills in Risk assessment methodologies",
-   "Knowledge of the Constitution of the Republic of South Africa",
-   "Knowledge of the Public Finance Management Act",
-   "Knowledge of the Public Sector Integrity Management framework",
-   "Knowledge of the Protected disclosure Act",
-   "Knowledge of the Prevention and Combating of Corrupt Activities Act",
-   "Knowledge of the National Anti-Corruption Strategy"
+   "Grade 12/Matric.",
+   "Qualification at NQF level 6 as recognized by SAQA.",
+   "National Diploma in Risk management/Law/Internal Audit/Forensic investigation/Juris Criminalis/Fraud and Ethics Management. 03 years’ experience in fraud risk assessments, fraud risk monitoring, ethics management, fraud and corruption investigation.",
+   "Valid driver’s license, with the exception of applicants with disabilities.",
+   "Enterprise Risk Management frameworks.",
+   "Risk assessment methodologies.",
+   "Constitution of the Republic of South Africa.",
+   "Public Finance Management Act.",
+   "Public Sector Integrity Management framework.",
+   "Protected disclosure Act.",
+   "Prevention and Combating of Corrupt Activities Act.",
+   "National Anti-Corruption Strategy."
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is based in Polokwane and is responsible for managing public works, roads and infrastructure in the province.",
-  "mistakes": [
-   "Not quoting the reference number S.4/3/6/15. Quote the reference number when applying.",
-   "Not using the new Z83 form. Use the new Z83 form when applying.",
-   "Not attaching a detailed CV. Attach a detailed CV when applying."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

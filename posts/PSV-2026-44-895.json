@@ -1,51 +1,50 @@
 {
  "id": "PSV-2026-44-895",
- "hash": "99e7d96aa8df0f63",
+ "hash": "fe83dc6e1c02a960",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-15",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A driver's licence is compulsory.",
-  "not supported by the advert: Certified copies of qualifications, ID and driver's licence must be submitted with the application."
+  "not supported by the advert: A driver's licence is not required",
+  "not supported by the advert: No compulsory registration is mentioned",
+  "not supported by the advert: No specific place of residence or age requirement is stated"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Groundsman for a permanent position at Marapyane Vet Clinic. The job involves maintaining gardens, lawns, trees and outdoor areas to ensure they are clean and well-kept.",
-  "read_first": "Applicants must have Grade 10/ABET Level 4 or equivalent. Experience is an added advantage. A driver's licence is compulsory. Certified copies of qualifications, ID and driver's licence must be submitted with the application.",
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Groundsman for a permanent post at Marapyane Vet Clinic. The role involves maintaining gardens, lawns, and outdoor areas to ensure they are clean and well-kept.",
+  "read_first": "Applicants must have Grade 10/ABET Level 4 or equivalent. Experience is an added advantage. A driver's licence is not required. No compulsory registration is mentioned. No specific place of residence or age requirement is stated.",
   "duties": [
-   "Maintain gardens, lawns, trees and outdoor areas.",
-   "Mow lawns and trim grass and hedges.",
-   "Prune trees and shrubs.",
-   "Plant and water vegetation.",
-   "Remove weeds.",
-   "Collect and dispose of garden waste.",
-   "Sweep pathways.",
-   "Operate and maintain gardening tools and equipment.",
-   "Assist with irrigation and pest control.",
-   "Ensure proper use and storage of materials.",
-   "Follow occupational health and safety requirements."
+   "Maintain gardens, lawns, trees, flower beds, and outdoor facilities",
+   "Mow lawns, trim grass and hedges, prune trees and shrubs",
+   "Plant and water vegetation, remove weeds, collect and dispose of garden waste",
+   "Sweep pathways and keep outdoor areas clean",
+   "Operate and maintain gardening tools and equipment",
+   "Assist with irrigation and pest control activities",
+   "Ensure proper use and storage of gardening materials and equipment",
+   "Follow occupational health and safety requirements",
+   "Identify and report hazards and maintenance problems",
+   "Assist with general maintenance activities"
   ],
   "requirements": [
-   "Grade 10/ABET Level 4 or equivalent.",
-   "Experience is an added advantage.",
-   "Knowledge of Batho Pele Principles.",
-   "Knowledge of gardening.",
-   "Knowledge of landscaping.",
-   "Knowledge of grounds maintenance.",
-   "Knowledge of lawn care and general outdoor maintenance.",
-   "Ability to operate and maintain gardening tools and equipment, including lawnmowers and brush cutters.",
-   "Basic knowledge of occupational health and safety, waste management, pest and weed control, and safe handling of gardening equipment and chemicals.",
-   "Good communication, interpersonal, teamwork, planning, organising and problem-solving skills.",
-   "Ability to follow instructions, work independently and under pressure.",
-   "Ability to perform physically demanding tasks."
+   "Grade 10/ABET Level 4 or equivalent",
+   "Knowledge of Batho Pele Principles",
+   "Knowledge of gardening, landscaping, and grounds maintenance",
+   "Lawn care and general outdoor maintenance skills",
+   "Ability to operate and maintain gardening tools and equipment, including lawnmowers and brush cutters",
+   "Basic knowledge of occupational health and safety, waste management, pest and weed control, and safe handling of gardening equipment and chemicals",
+   "Good communication, interpersonal, teamwork, planning, organising, and problem-solving skills",
+   "Ability to follow instructions, work independently and under pressure",
+   "Ability to perform physically demanding tasks",
+   "Ability to maintain a clean, neat, and safe working environment",
+   "Must demonstrate reliability, punctuality, accountability, and a strong work ethic"
   ],
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references",
+   "contactable references (telephone numbers and email addresses)",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
@@ -53,5 +52,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

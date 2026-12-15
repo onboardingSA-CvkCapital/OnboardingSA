@@ -2,30 +2,36 @@
  "id": "PSV-2026-44-27",
  "hash": "cc36dcf83f2eceb6",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
   "intro": "The Department of Cooperative Governance is hiring an Assistant Director: Spatial and Urban Development Planning in Pretoria. The role involves planning and coordinating development strategies for municipalities.",
   "read_first": "Applicants must have a National Diploma/Bachelor’s Degree in Urban/Town and Regional Planning or Development Planning at NQF Level 6/7. They must have 3-5 years’ experience in a related field. Registration with SACPLAN as a Technical or Professional Town Planner is an added advantage.",
   "duties": [
-   "Analysing municipal spatial planning tools to guide strategic integrated development"
+   "Analysing municipal spatial planning tools to guide strategic integrated development",
+   "Coordinating the implementation of the Small-Town Regeneration strategy",
+   "Facilitating the development of Town Planning and GIS capacity strategy",
+   "Coordinating the implementation of the Smart Cities framework (SCF) in municipalities",
+   "Facilitating Land use management responses in the department and formulating reports"
   ],
-  "Coordinating the implementation of the Small-Town Regeneration strategy”, ": "Facilitating the development of Town Planning and GIS capacity strategy for the enhancement of planning skills in the municipalities",
-  "Coordinating the implementation of the Smart Cities framework (SCF) in municipalities”, ": "Facilitating Land use management responses in the department and formulating reports",
   "requirements": [
-   "A National Diploma/Bachelor’s Degree in Urban/Town and Regional Planning or Development Planning at NQF Level 6/7 as recognised by SAQA"
+   "A National Diploma/Bachelor’s Degree in Urban/Town and Regional Planning or Development Planning at NQF Level 6/7 as recognised by SAQA",
+   "3-5 years’ experience in a related field",
+   "Proficient in Microsoft Office packages (MS Word, MS PowerPoint, MS Teams, MS Excel and Outlook etc.)",
+   "Driver’s License",
+   "Extensive Travelling",
+   "Registration with SACPLAN as a Technical or Professional Town Planner will be an added advantage"
   ],
-  "3-5 years’ experience in a related field”, ": "Proficient in Microsoft Office packages (MS Word, MS PowerPoint, MS Teams, MS Excel and Outlook etc.)",
-  "Driver’s License”, ": "Extensive Travelling”, ",
-  "documents": [],
+  "documents": [
+   "new Z83 form",
+   "detailed CV"
+  ],
   "about_employer": ""
  },
+ "draft": null,
  "rules": 4
 }

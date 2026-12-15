@@ -1,52 +1,45 @@
 {
  "id": "PSV-2026-44-805",
- "hash": "0c348b06b05cc919",
+ "hash": "36a36bc34b952ba0",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
+ "written": "2026-12-15",
+ "tries": 2,
  "failed": false,
  "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Knowledge.",
-  "not supported by the advert: Core And Process.",
-  "not supported by the advert: Competencies: Knowledge of the city (lies) in which the function will be performed, Organising skills.",
-  "not supported by the advert: Well organised.",
-  "not supported by the advert: Good communication and interpersonal skills.",
-  "not supported by the advert: Basic literacy.",
-  "not supported by the advert: A reliable and creative individual who is prepared to work under pressure and as part of a team"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Driver/Messenger based in Polokwane. The job involves driving and delivering items, as well as managing documents.",
-  "read_first": "Applicants must have a Grade 12 certificate or equivalent. They need at least 1-2 years’ driving experience. A valid driver’s licence is compulsory. They must apply through the E-Recruitment system.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Driver/Messenger in Polokwane. The job involves driving and delivering items, as well as managing documents.",
+  "read_first": "Applicants must have a Grade 12 certificate or equivalent. They need at least 1-2 years’ driving experience. A valid driver’s licence is compulsory. They must apply using the new Z83 form and attach a detailed CV.",
   "duties": [
    "Drive light and medium vehicles to transport passengers and deliver items",
-   "Collect and distribute documents",
-   "Perform routine vehicle maintenance",
-   "Inspect vehicles before and after trips",
-   "Keep records of vehicle and goods",
-   "Maintain accurate trip logs",
-   "Collect and deliver documents to internal and external parties",
-   "Ensure secure handling of documents"
+   "Collect, distribute, and control movement of documents",
+   "Do routine maintenance on the allocated vehicle and report defects",
+   "Perform daily trip and post trip vehicle inspection",
+   "Complete all required records and logbooks for the vehicle and goods",
+   "Maintain accurate trip sheets with daily mileage",
+   "Collect and deliver documentation to internal and external parties",
+   "Ensure proper control over movement of documents"
   ],
   "requirements": [
-   "NQF level 4/Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education.",
-   "At least 1-2 years’ driving experience.",
-   "A valid driver’s licence.",
-   "Knowledge.",
-   "Core And Process.",
-   "Competencies: Knowledge of the city (lies) in which the function will be performed, Organising skills.",
-   "Well organised.",
-   "Good communication and interpersonal skills.",
-   "Basic literacy.",
-   "A reliable and creative individual who is prepared to work under pressure and as part of a team"
+   "NQF level 4/Grade 12 certificate or equivalent qualification",
+   "At least 1-2 years’ driving experience",
+   "A valid driver’s licence",
+   "Knowledge of the city in which the function will be performed",
+   "Organising skills",
+   "Well organised",
+   "Good communication and interpersonal skills",
+   "Basic literacy",
+   "Reliable and creative",
+   "Prepared to work under pressure",
+   "Prepared to work as part of a team"
   ],
   "documents": [
-   "Z83 form",
-   "Detailed CV"
+   "new Z83 form",
+   "detailed CV"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

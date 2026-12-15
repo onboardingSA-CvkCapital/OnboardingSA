@@ -1,27 +1,27 @@
 {
  "id": "PSV-2026-44-758",
- "hash": "26e7eb1035dfdb76",
+ "hash": "307d701ff2610ee9",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
+ "written": "2026-12-15",
+ "tries": 1,
  "failed": false,
  "verified": true,
- "model_error": true,
+ "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring two Registry Clerk posts. The job involves managing records and providing registry services in Mopani and Capricorn district.",
-  "read_first": "Applicants must have a qualification at NQF level 04 as recognised by SAQA.",
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring two Registry Clerk posts. These are permanent roles based in Mopani and Capricorn district, Limpopo.",
+  "read_first": "Applicants must have a qualification at NQF level 04 as recognised by SAQA. They must have basic knowledge of registry duties and practices. They must be able to operate a computer and collect statistics.",
   "duties": [
    "Provide registry counter services",
    "Attend to clients",
-   "Handle telephonic and other enquiries received",
+   "Handle telephonic and other enquiries",
    "Receive and register hand delivered mail/files",
-   "Handle incoming and outgoing correspondence",
    "Receive all mail",
    "Sort, register and dispatch mail",
    "Distribute notices on registry issues",
-   "Render an effective filing and record management service",
-   "Opening and close files according to record classification system"
+   "Open and close files according to record classification system",
+   "Filing/storage, tracing and retrieval of documents and files",
+   "Complete index cards for all files"
   ],
   "requirements": [
    "A qualification at NQF level 04 as recognised by SAQA",
@@ -33,14 +33,10 @@
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for managing public works, roads and infrastructure in the province.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV."
-  ]
+  "about_employer": ""
  },
  "draft": null,
- "rules": 3
+ "rules": 4
 }

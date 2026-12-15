@@ -1,51 +1,46 @@
 {
  "id": "PSV-2026-44-727",
- "hash": "01a536596dc0519a",
+ "hash": "49bb1ac2f53e4ee6",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-15",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Assistant Director: Financial Management in Sekhukhune district. The role involves managing payments, salaries, revenue and budgets.",
-  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 7 in Financial Management/Management Accounting. They must have 03 years’ experience in a Financial Management environment.",
+ "problems": [
+  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is looking for an Assistant Director: Financial Management. The post is based in Sekhukhune district, Limpopo. The role involves managing financial operations and ensuring proper financial management.",
+  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 7 in Financial Management/Management Accounting as recognised by SAQA. They must have 03 years’ experience at supervisory level/Senior State Accountant/State Accountant/Senior Admin Officer/Admin Officer in Financial Management environment.",
   "duties": [
-   "Manage payments and accounts.",
-   "Implement payments and accounts strategy, policy and procedures.",
-   "Implement and monitor internal controls relating to payments and accounts.",
-   "Monitor payments due to the supplier is paid on time within 30 days.",
-   "Advice on fruitless, wasteful and unauthorized expenditure.",
-   "Verify reconciled supplier statements against payments.",
-   "Authorise payment of vouchers.",
-   "Attend to audit queries in relation to accounts and expenditure.",
-   "Manage salaries.",
-   "Implement salary strategy, policy and procedures."
+   "Manage payments and accounts",
+   "Implement payments and accounts strategy, policy and procedures",
+   "Implement and monitor internal controls relating to payments and accounts",
+   "Monitor the payments due to the supplier is paid on time within 30 days",
+   "Advice on fruitless, wasteful and unauthorized expenditure",
+   "Verify the reconciled supplier statements against payments",
+   "Authorise payment of vouchers",
+   "Attend to audit queries in relation to accounts and expenditure",
+   "Manage salaries",
+   "Implement salary strategy, policy and procedures"
   ],
   "requirements": [
-   "Grade 12/Matric and a qualification at NQF level 7 in Financial Management/Management Accounting as recognised by SAQA. 03 years’ experience at supervisory level/Senior State Accountant/State Accountant/Senior Admin Officer/Admin Officer in Financial Management environment.",
-   "Valid driver’s license, with the exception of applicants with disabilities.",
-   "Knowledge of relevant Public Service Acts, regulations and frameworks.",
-   "Knowledge and understanding of policy analysis, development and interpretation.",
-   "Treasury Regulations.",
-   "Knowledge and understanding of the following: Supply Chain Management procedures.",
-   "Procurement Procedures.",
-   "PFMA.",
-   "DORA.",
-   "PPPFA.",
-   "Problem solving and analysis.",
-   "Decision making."
+   "Grade 12/Matric",
+   "Qualification at NQF level 7 in Financial Management/Management Accounting as recognised by SAQA",
+   "03 years’ experience at supervisory level/Senior State Accountant/State Accountant/Senior Admin Officer/Admin Officer in Financial Management environment",
+   "Knowledge of relevant Public Service Acts, regulations and frameworks",
+   "Knowledge and understanding of policy analysis, development and interpretation, Treasury Regulations",
+   "Knowledge and understanding of the following: Supply Chain Management procedures, Procurement Procedures, PFMA, DORA, PPPFA",
+   "Problem solving and analysis, decision making, team leadership",
+   "Creativity, Financial management, Customer focus and responsiveness, Communication, Computer skills, People management, Planning and organising"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is based in Sekhukhune district.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

@@ -1,45 +1,46 @@
 {
  "id": "PSV-2026-44-637",
- "hash": "ca7fe67cb7e291ad",
+ "hash": "d73841d8bb7abc1f",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-15",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (Limpopo) is hiring Emergency Care Officer: Grade 3 (Shifts) in various locations across Limpopo. The job involves treating and transporting patients in emergency situations.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric and completed an Intermediate Life Support Course (ILS). They must also be registered with the Health Professions Council of South Africa (HPCSA) as an Ambulance Emergency Assistant (AEA).",
+ "problems": [
+  "not supported by the advert: Attach copy of ILS."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (Limpopo) is hiring Emergency Care Officer: Grade 3 (Shifts) posts. These are permanent posts in various locations across Limpopo.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric. They must also have completed an Intermediate Life Support Course (ILS) and be registered with the Health Professions Council of South Africa (HPCSA) as an Ambulance Emergency Assistant (AEA). They must have a valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers.",
   "duties": [
-   "Treat and transport patients to health facilities.",
-   "Conduct planned patient transfers.",
-   "Change and replenish medical supplies.",
-   "Keep the base and vehicles clean.",
-   "Follow clinical best practices.",
-   "Work shifts as required.",
-   "Attend training and refresher courses."
+   "Treat and transport primary patients to Health Facility from scene and inbetween Health Facilities.",
+   "Conduct Planned Patient Transfers (PPT).",
+   "Change and replenish surgical sundries and medical gases.",
+   "Ensure items are disposed of timeously and are exchanged for fresh stock.",
+   "Assist in maintaining a clean and tidy base and vehicles.",
+   "Maintain best clinical practices in accordance with quality standards.",
+   "Perform shift work as per Emergency medical services policy.",
+   "Participate in in-service training and refresher courses."
   ],
   "requirements": [
    "A National Senior Certificate/Grade 12/Matric.",
-   "Completed an appropriate Intermediate Life Support Course (ILS).",
+   "Successfully completed an appropriate Intermediate Life Support Course (ILS).",
+   "Attach copy of ILS.",
    "Registration with the Health Professions Council of South Africa (HPCSA) as an Ambulance Emergency Assistant (AEA).",
-   "Willingness to do after-hours work and shift work.",
    "Valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers.",
-   "Understanding of Emergency Medical Services.",
+   "Understanding of Emergency Medical Services and its line of business.",
    "Good communication and presentation skills.",
-   "Knowledge of Planned Patient Transport service."
+   "Understanding of Planned Patient Transport service.",
+   "Knowledge of clinical practice at ILS level."
   ],
   "documents": [
    "Z83 form",
    "detailed CV",
    "copy of Intermediate Life Support Course (ILS)"
   ],
-  "about_employer": "The Department of Health (Limpopo) is responsible for health services in the province.",
-  "mistakes": [
-   "Mentioning knowledge of clinical practice at ILS level. The advert does not mention this, so do not include it."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

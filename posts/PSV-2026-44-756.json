@@ -1,53 +1,48 @@
 {
  "id": "PSV-2026-44-756",
- "hash": "d35be050632ab58e",
+ "hash": "b47b9093043ad184",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-15",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Valid drivers license, with the exception of applicants with disabilities."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring 7 Road Works Foreman posts. The job involves supporting and supervising road construction and maintenance work across several districts in Limpopo.",
-  "read_first": "Applicants must have a qualification at NQF level 04 as recognised by SAQA. They must have 03 years of road works maintenance experience.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring 7 Road Works Foreman posts. These are permanent roles in road construction and maintenance across different districts in Limpopo.",
+  "read_first": "Applicants must have a qualification at NQF level 04 as recognised by SAQA. They must have 03 years road works maintenance experience. A valid drivers license is required, except for applicants with disabilities.",
   "duties": [
-   "Construct culverts and side drains.",
-   "Erect and maintain steel guardrail and gabions.",
-   "Build road earth and layer works.",
-   "Clean and maintain roads, sidewalks and resting areas.",
-   "Surface and patch potholes.",
-   "Install road fencing and lay pipes.",
-   "Set road markings and signs.",
-   "Install road signs and barricade work areas.",
-   "Supervise road construction and maintenance activities.",
-   "Apply safety and precautionary measures."
+   "Construct culverts and side drains",
+   "Erect and maintain steel guardrail and gabions",
+   "Construct road earth and layer works",
+   "Clean and maintain roads, sidewalks and resting areas",
+   "Surfacing and pothole patching",
+   "Install road fencing and lay pipes",
+   "Set road markings and signs",
+   "Install road signs and barricade work areas",
+   "Supervise road construction or maintenance activities",
+   "Conduct inspections and control tools and equipment"
   ],
   "requirements": [
-   "A qualification at NQF level 04 as recognised by SAQA. 03 years road works maintenance experience.",
-   "Valid drivers license, with the exception of applicants with disabilities.",
-   "Knowledge of relevant Acts and regulations.",
-   "Knowledge of Road maintenance Manual.",
-   "Knowledge of Roads operating machinery.",
-   "Knowledge of Health and safety measures.",
-   "Knowledge of Roads production procedures and processes.",
-   "Problem solving and analysis.",
-   "Decision making.",
-   "Team leadership.",
-   "Creativity.",
-   "Financial management."
+   "Qualification at NQF level 04 as recognised by SAQA",
+   "03 years road works maintenance experience",
+   "Valid drivers license, with the exception of applicants with disabilities",
+   "Knowledge of relevant Acts and regulations",
+   "Knowledge of Road maintenance Manual, roads operating machinery, health and safety measures",
+   "Knowledge of roads production procedures and processes",
+   "Problem solving and analysis",
+   "Decision making, team leadership, creativity, financial management",
+   "Customer focus and responsiveness",
+   "Communication, people management",
+   "Planning and organising",
+   "Conflict management"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for roads maintenance and infrastructure in Limpopo.",
-  "mistakes": [
-   "Not quoting the correct reference numbers. Quote all reference numbers listed in the advert. Not using the new Z83 form. Use the new Z83 form as specified."
-  ]
+  "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

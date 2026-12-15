@@ -1,15 +1,29 @@
 {
  "id": "PSV-2026-44-675",
- "hash": "9d37b1f4049e2966",
+ "hash": "5305bdcf44e292c7",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-15",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Provincial Treasury (Limpopo) is looking for a Director: Transversal Contract Management. The role is based in Polokwane and is a permanent position.",
+ "problems": [
+  "not supported by the advert: National Senior Certificate.",
+  "not supported by the advert: NQF level 7 qualification in Supply Chain Management or Financial Management. 5 years’ working experience at middle/senior managerial level in Supply Chain Management environment.",
+  "not supported by the advert: Valid vehicle driver’s license (with exception of persons with disabilities).",
+  "not supported by the advert: Strategic Capability and Leadership.",
+  "not supported by the advert: People Management and Empowerment.",
+  "not supported by the advert: Programme and Project Management.",
+  "not supported by the advert: Financial Management.",
+  "not supported by the advert: Change Management.",
+  "not supported by the advert: Knowledge Management.",
+  "not supported by the advert: Service Delivery Innovation (SDI).",
+  "not supported by the advert: Problem-solving and Analysis.",
+  "not supported by the advert: Client orientation and Customer focus."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Provincial Treasury (Limpopo) is hiring a Director: Transversal Contract Management in Polokwane. The role involves managing contracts for provincial departments and public entities.",
   "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Supply Chain Management or Financial Management. They must have 5 years of managerial experience. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
    "Manage new Transversal Contract arrangements.",
@@ -27,15 +41,15 @@
    "National Senior Certificate.",
    "NQF level 7 qualification in Supply Chain Management or Financial Management. 5 years’ working experience at middle/senior managerial level in Supply Chain Management environment.",
    "Valid vehicle driver’s license (with exception of persons with disabilities).",
-   "Core & Processes.",
    "Strategic Capability and Leadership.",
    "People Management and Empowerment.",
-   "Programme and Project Management, Financial Management, Change Management, Knowledge Management.",
+   "Programme and Project Management.",
+   "Financial Management.",
+   "Change Management.",
+   "Knowledge Management.",
    "Service Delivery Innovation (SDI).",
    "Problem-solving and Analysis.",
-   "Client orientation and Customer focus, communication.",
-   "Honesty and Integrity.",
-   "Ability to Manage and oversee project implementation processes and activities."
+   "Client orientation and Customer focus."
   ],
   "documents": [
    "Z83 form",
@@ -43,6 +57,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

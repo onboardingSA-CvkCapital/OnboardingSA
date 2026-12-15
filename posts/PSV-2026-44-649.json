@@ -1,35 +1,35 @@
 {
  "id": "PSV-2026-44-649",
- "hash": "9bb84c643f82a423",
+ "hash": "ef9be376982c0f20",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
- "draft": {
-  "intro": "The Office of the Premier (Limpopo) is looking for a Deputy Director: Research and Development in Polokwane. The role involves managing research and development activities in the province.",
+ "written": "2026-12-15",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Office of the Premier (Limpopo) is looking for a Deputy Director: Research and Development in Polokwane. This is a permanent position with a salary between R1,101,468 and R1,297,476 a year.",
   "read_first": "Applicants must have a National Senior Certificate and an undergraduate qualification at NQF level 6 in specific fields. They must have 5 years’ experience, including 3 years at Assistant Director level or equivalent. A driver’s license is required unless the applicant has a disability.",
   "duties": [
-   "Coordinate the review and implementation of the Provincial Research & Development Framework."
+   "Coordinate the review and implementation of the Provincial Research & Development Framework.",
+   "Coordinate the development and implementation of Provincial Research & Innovation Agenda.",
+   "Manage and coordinate the Limpopo Research Ethics Committee.",
+   "Facilitate and coordinate the Limpopo Research Forum.",
+   "Manage the Limpopo Policy Research Repository."
   ],
-  "Coordinate the development and implementation of Provincial Research & Innovation Agenda.": "Manage and coordinate the Limpopo Research Ethics Committee.",
-  "Facilitate and coordinate the Limpopo Research Forum.": "Manage the Limp,opo Policy Research Repository.",
   "requirements": [
-   "National Senior Certificate."
+   "National Senior Certificate.",
+   "Undergraduate qualification at NQF level 6 in Public Administration/Public Management/Public Affairs/Development Studies/Development Planning and Management/Social Science as recognized by SAQA or equivalent. 5 years’ experience in Research and Development. 3 years’ experience at Assistant Director or equivalent level.",
+   "Driver’s license except for persons with disabilities."
   ],
-  "Undergraduate qualification at NQF level 6 in Public Administration/Public Management/Public Affairs/Development Studies/Development Planning and Management/Social Science as recognized by SAQA or equivalent qualification related to the field/area.": "5 years’ experience in Research and Development.",
-  "3 years’ experience at Assistant Director or equivalent level of responsibility.": "Driver’s license except for persons with disabilities.",
   "documents": [
-   "Curriculum Vitae (CV) in PDF",
+   "Curriculum Vitae (CV) in PDF format",
    "Z83 application form",
-   "Reference number OTP: 11"
+   "Z83 form must be fully completed and signed"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

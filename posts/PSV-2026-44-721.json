@@ -1,32 +1,48 @@
 {
  "id": "PSV-2026-44-721",
- "hash": "acb1414cb762d1eb",
+ "hash": "079069b7642a33d3",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-15",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": true,
  "problems": [
-  "model error: timed out"
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring 4 Chief Artisan Grade A posts in Building Maintenance. These are permanent roles based in various districts across Limpopo.",
-  "read_first": "Applicants must have a Trade Test Certificate. They must have 10 years of experience as an Artisan or Artisan Foreman. A valid driver’s license is required, except for applicants with disabilities.",
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring 4 Chief Artisan Grade A posts in Building Maintenance. These are permanent posts based in Waterberg district Lephalale Building Maintenance and other locations.",
+  "read_first": "Applicants must have a Trade Test Certificate. They must have 10 years of experience after qualification. A valid driver’s license is required, except for applicants with disabilities. They must be registered with the South African Council for the Artisan Profession (SACAP).",
   "duties": [
-   "Manage technical services and support"
+   "Manage technical services and support.",
+   "Ensure safety compliance.",
+   "Update technical manuals and procedures.",
+   "Ensure quality assurance.",
+   "Provide inputs for budgeting.",
+   "Compile and submit reports.",
+   "Update the database.",
+   "Manage artisans and assets.",
+   "Control expenditure within budget.",
+   "Manage human resources for the discipline."
   ],
-  "Ensure safety compliance with regulations and standards of practice and safety requirements for the workplace and equipment used in the field and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical office activities and field activities and workshop activities and technical, ": "requirements",
   "requirements": [
-   "Appropriate Trade Test Certificate"
+   "Appropriate Trade Test Certificate. 10 years post qualification experience as an Artisan/Artisan Foreman.",
+   "Valid driver’s license, with the exception of applicants with disabilities.",
+   "Technical Competencies: Project Management.",
+   "Technical Design and analysis.",
+   "Computer aided technical applications, legal compliance.",
+   "Technical report writing, Technical Consulting, production.",
+   "Process knowledge and skills.",
+   "Generic Competencies: Problem solving and analysis, decision making, teamwork, creativity, Change Management, Financial Management.",
+   "Customer focus and responsiveness, communication, computer skills.",
+   "Planning and organising."
   ],
-  "10 years post qualification experience as an Artisan/Artisan Foreman": "",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

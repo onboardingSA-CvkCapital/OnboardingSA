@@ -1,50 +1,51 @@
 {
  "id": "PSV-2026-44-730",
- "hash": "79fbc4f76dab46a5",
+ "hash": "26ed9ec8006f3954",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-15",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Valid driver’s license is required, except for applicants with disabilities."
+  "not supported by the advert: Grade 12/Matric and a qualification at NQF level 6 (T/N/S streams) as recognized by SAQA or N3 and a Trade Test Certificate in Building environment, or registration as an Engineering Technician.",
+  "not supported by the advert: A valid driver’s license with the exception of applicants with disabilities."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring three Chief Works Inspector posts. The role involves inspecting and managing construction and maintenance projects across different districts in Limpopo.",
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring 3 Chief Works Inspector posts. These are permanent posts in Sekhukhune and Capricorn districts. The job involves inspecting and managing construction and maintenance work.",
   "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 (T/N/S streams) as recognized by SAQA or N3 and a Trade Test Certificate in Building environment, or registration as an Engineering Technician. They must have at least 03 years of experience in built environment. A valid driver’s license is required, except for applicants with disabilities.",
   "duties": [
-   "Identify needs and requirements of new work and repairs",
-   "Prepare specifications for unplanned maintenance and minor new work",
-   "Develop bill of quantities",
-   "Develop proposals on the associated costs",
-   "Inspect new and/or maintenance work to ensure compliance with regulations",
-   "Compile estimates of repairs and costs for minor new work",
-   "Develop and maintain an electronic record system for work",
-   "Develop progress reports on outstanding and finalized work",
-   "Analyse and compile project documentation for new and existing structures",
-   "Draw up quotation documents and compile specifications and bid documents"
+   "Investigate customer complaints to identify needs for new work and repairs.",
+   "Prepare specifications for unplanned maintenance and minor new work.",
+   "Develop bill of quantities.",
+   "Develop proposals on associated costs.",
+   "Inspect new and maintenance work to ensure compliance with regulations.",
+   "Compile estimates for repairs and costs.",
+   "Develop and maintain an electronic record system for work.",
+   "Develop progress reports on work.",
+   "Analyse and compile project documentation.",
+   "Draw up quotation documents and compile specifications."
   ],
   "requirements": [
-   "Grade 12/Matric",
-   "Qualification at NQF level 6 (T/N/S streams) as recognized by SAQA",
-   "N3 and a Trade Test Certificate in Building environment",
-   "Registration as an Engineering Technician",
-   "At least 03 years of experience in built environment",
-   "Valid driver’s license",
-   "Technical Competencies: Project Management",
-   "Technical Competencies: Technical analysis",
-   "Technical Competencies: Computer Literacy",
-   "Technical Competencies: Technical report writing",
-   "Technical Competencies: Production, process knowledge and skills",
-   "Technical Competencies: Problem solving and analysis"
+   "Grade 12/Matric.",
+   "Qualification at NQF level 6 (T/N/S streams) as recognized by SAQA.",
+   "N3 and a Trade Test Certificate in Building environment.",
+   "Registration as an Engineering Technician.",
+   "At least 03 years of experience in built environment.",
+   "Valid driver’s license.",
+   "Technical Competencies: Project Management, technical analysis, Computer Literacy.",
+   "Technical report writing.",
+   "Production, process knowledge and skills.",
+   "Problem solving and analysis, decision making, team work.",
+   "Customer focus and responsiveness.",
+   "Planning and organising."
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

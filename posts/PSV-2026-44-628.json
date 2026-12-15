@@ -1,34 +1,38 @@
 {
  "id": "PSV-2026-44-628",
- "hash": "1d4283bb9994cd0f",
+ "hash": "7469399ebf4eaae0",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-15",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A National Senior Certificate/Grade 12/Matric at NQF level 4.NQF level 6 qualification in Financial Management Accounting Auditing Public Management or an equivalent qualification at NQF level 6 as recognized by SAQA will be an added advantage"
+  "not supported by the advert: Public Management or an equivalent qualification at NQF level 6 as recognized by SAQA will be an added advantage.",
+  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health (Limpopo) is hiring Administration Clerk: Patient Administration (Hospitals) posts. These are permanent roles at hospitals across Limpopo.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric. They must be willing to work shifts including night duty, weekends, and public holidays. A valid driver's license is required unless the applicant has a disability.",
+  "intro": "The Department of Health (Limpopo) is hiring 26 Administration Clerk: Patient Administration (Hospitals) posts. These are permanent posts working at hospitals across Limpopo.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric at NQF level 4. They must also have a NQF level 6 qualification in Financial Management, accounting, auditing. A valid driver's license is required except for people with disabilities.",
   "duties": [
-   "Capture patients’ information on PHIS/DHIS and maintain health information in the system.",
-   "Ensure ICD10 codes are captured for each diagnosis.",
+   "Capture patients’ information on PHIS/DHIS.",
+   "Maintain health information in the relevant system.",
+   "Capture ICD10 codes for each diagnosis.",
    "Admit and discharge patients.",
-   "Maintain patient appointments and schedule them.",
-   "Ensure patients are correctly discharged in the system.",
-   "Perform patient transfers between wards and hospitals.",
-   "Manage patient file movement.",
+   "Maintain patient appointments.",
+   "Ensure patients are correctly discharged.",
+   "Manage patient transfers between wards and hospitals.",
+   "Move patient files.",
    "Bill services rendered to patients.",
-   "Prepare patient invoices.",
-   "Reconcile patient admission and discharge numbers."
+   "Prepare patient invoices."
   ],
   "requirements": [
-   "A National Senior Certificate/Grade 12/Matric.",
-   "Computer literacy in MS Outlook, Word, Excel and PowerPoint.",
+   "A National Senior Certificate/Grade 12/Matric at NQF level 4.",
+   "NQF level 6 qualification in Financial Management, accounting, auditing.",
+   "Public Management or an equivalent qualification at NQF level 6 as recognized by SAQA will be an added advantage.",
+   "Must be prepared for work shifts including night duty, weekends, and public holidays.",
+   "Computer literacy including MS Outlook, Word, Excel and PowerPoint.",
    "Literacy in virtual meeting platforms.",
    "Willingness to work extra hours on short notice.",
    "Valid driver's license except for people with disabilities.",
@@ -42,5 +46,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

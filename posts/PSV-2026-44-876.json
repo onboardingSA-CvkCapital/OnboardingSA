@@ -1,30 +1,27 @@
 {
  "id": "PSV-2026-44-876",
- "hash": "fa43bdc92b6e7071",
+ "hash": "0ddf71c93c95499f",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
+ "written": "2026-12-15",
+ "tries": 2,
  "failed": false,
  "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A driver's license is an added advantage."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Secretary: Chief Financial Officer (CFO) in Head Office. The role involves supporting the CFO with administrative tasks and office management.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Secretary: Chief Financial Officer (CFO) in Head Office. The job involves supporting the CFO with administrative tasks and office management.",
   "read_first": "Applicants must have Grade 12 and a recognised Secretarial Diploma/Certificate NQF Level 5 or related qualification. Experience in secretarial/administrative support is required. A driver's license is an added advantage.",
   "duties": [
    "Manage office administration functions in the Directorate",
    "Provide secretarial/receptionist support to the CFO",
-   "Compile schedules of appointments",
+   "Compile appointment schedules",
    "Offer administrative support in the Office of the CFO",
    "Support the CFO with meetings",
-   "Record minutes and communicate to relevant people",
-   "Coordinate logistical arrangements for meetings when needed",
-   "Administer the Office Budget for the CFO",
+   "Record minutes and inform relevant people",
+   "Arrange logistics for meetings when needed",
+   "Help the CFO with office budget administration",
    "Collect and organise documents related to the CFO’s budget",
-   "Stay updated on policies and procedures for Senior Manager work"
+   "Stay updated on policies for Senior Manager work"
   ],
   "requirements": [
    "Grade 12",
@@ -37,12 +34,13 @@
    "Advanced computer literacy packages such as Microsoft Excel, PowerPoint, MS Word, GroupWise Internet etc.",
    "Good research and analytical skills",
    "Ability to work in a team and independently",
-   "Willingness to occasionally work after hours when needed"
+   "Willingness to occasionally work after hours when needed",
+   "Driver's license will be an added advantage"
   ],
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references (telephone numbers and email addresses must be indicated)",
+   "contactable references (telephone numbers and email addresses)",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
@@ -50,5 +48,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

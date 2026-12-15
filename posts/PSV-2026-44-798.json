@@ -1,23 +1,44 @@
 {
  "id": "PSV-2026-44-798",
- "hash": "6e0c57dc1e850576",
+ "hash": "44a5f805764e2c52",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-15",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring an Asset Management Clerk. The post is based in Polokwane and involves managing assets for the department.",
-  "read_first": "Applicants must have a NQF level 4/Grade 12 certificate or equivalent. A valid driver’s license is required, except for persons with disabilities.",
+ "problems": [
+  "not supported by the advert: Knowledge of data capturing, collecting statistics.",
+  "not supported by the advert: Knowledge of SCM regulations, policies and legislations, report writing.",
+  "not supported by the advert: Computer skill & communication skills.",
+  "not supported by the advert: Planning and organizing.",
+  "not supported by the advert: Basic Numeracy.",
+  "not supported by the advert: Good interpersonal.",
+  "not supported by the advert: Creative.",
+  "not supported by the advert: Hard working."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring an Asset Management Clerk. The post is based in Polokwane and is permanent.",
+  "read_first": "Applicants must have a NQF level 4/Grade 12 certificate or equivalent qualification. A valid driver’s license is required, except for persons with disabilities.",
   "duties": [
-   "Allocate assets according to purchasing requests. Keep the fixed asset register up to date. Check assets against management policies. Handle asset disposal."
+   "Allocate assets as per purchasing request.",
+   "Maintain and update the fixed asset register.",
+   "Conduct asset verification in line with asset management policy and procedures.",
+   "Render disposal service of assets."
   ],
   "requirements": [
    "NQF level 4/Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education.",
-   "Undergraduate Qualification (NQF level 06/07) in Finance/SCM or equivalent qualification related to the field as recognised by SAQA will be an added advantage.",
-   "A valid driver’s license (except for persons with disabilities)."
+   "An undergraduate Qualification (NQF level 06/07) in Finance/SCM or equivalent qualification related to the field as recognised by SAQA will be an added advantage.",
+   "A valid driver’s license (except for persons with disabilities).",
+   "Knowledge of data capturing, collecting statistics.",
+   "Knowledge of SCM regulations, policies and legislations, report writing.",
+   "Computer skill & communication skills.",
+   "Planning and organizing.",
+   "Basic Numeracy.",
+   "Good interpersonal.",
+   "Creative.",
+   "Hard working."
   ],
   "documents": [
    "Z83 form",
@@ -25,6 +46,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

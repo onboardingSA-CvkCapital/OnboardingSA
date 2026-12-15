@@ -1,47 +1,48 @@
 {
  "id": "PSV-2026-44-430",
- "hash": "6b2ec16660c9f16b",
+ "hash": "8b693425d9a2dca6",
  "model": "qwen3:8b",
- "written": "2026-12-10",
- "tries": 1,
+ "written": "2026-12-15",
+ "tries": 2,
  "failed": false,
+ "verified": true,
+ "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Senior State Accountant: Expenditure Management. The post is based in Polokwane and involves managing financial transactions and payments.",
-  "read_first": "Applicants must have Grade 12 and an undergraduate qualification in Financial Management or Accounting. They must have 2-3 years’ experience in expenditure and training certificates for PERSAL, BAS and LOGIS.",
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Senior State Accountant: Expenditure Management. The post is based in Polokwane and involves managing financial expenditure transactions and related processes.",
+  "read_first": "Applicants must have a Grade 12 qualification and an undergraduate qualification in Financial Management/Accounting/Public Management at NQF level 6. They must have 2-3 years’ experience in expenditure. PERSAL, BAS and LOGIS Training Certificates are required.",
   "duties": [
-   "Process financial expenditure transactions",
-   "Handle salary administration claims on PERSAL and BAS",
-   "Process supplier claims on LOGIS",
-   "Manage sundry payments in BAS",
-   "Administer payments age analysis",
-   "Monitor disbursement",
-   "Prepare accruals and coordinate payments",
-   "Retrieve documents for audit",
-   "Handle payments and audit queries",
-   "Supervise staff"
+   "Record financial expenditure transactions.",
+   "Process salary claims on PERSAL and BAS.",
+   "Process supplier claims on LOGIS.",
+   "Process sundry payments in BAS.",
+   "Manage payments age analysis.",
+   "Monitor disbursement.",
+   "Prepare accruals and coordinate payments.",
+   "Retrieve documents for audit.",
+   "Handle payments and audit queries.",
+   "Supervise staff."
   ],
   "requirements": [
-   "Grade 12 plus an appropriate undergraduate (NQF level 6) qualification in Financial Management/Accounting/Public Management as recognized by SAQA",
-   "2-3 years’ experience in expenditure",
-   "PERSAL, BAS, LOGIS Training Certificates",
-   "Basic knowledge of financial functions, practices and ability to capture data, operate computer and collate financial statistics",
-   "Basic knowledge of Public Service financial legislations, procedures and Treasury regulations (PFMA, DORA, PSA, PSR, PPPFA, Financial Manual)",
-   "Knowledge of basic financial operating systems (PERSAL, BAS, LOGIS etc.)",
-   "Job Knowledge",
-   "Communication",
-   "Interpersonal relations",
-   "Flexibility",
-   "Teamwork",
-   "Accuracy"
+   "Grade 12.",
+   "Undergraduate qualification in Financial Management/Accounting/Public Management at NQF level 6. 2-3 years’ experience in expenditure.",
+   "PERSAL Training Certificate.",
+   "BAS Training Certificate.",
+   "LOGIS Training Certificate.",
+   "Basic knowledge of financial functions, practices, data capture, computer operation and financial statistics.",
+   "Basic knowledge of public service financial legislations, procedures and Treasury regulations (PFMA, DORA, PSA, PSR, PPPFA, Financial Manual).",
+   "Knowledge of financial operating systems (PERSAL, BAS, LOGIS etc.).",
+   "Job Knowledge.",
+   "Communication.",
+   "Interpersonal relations.",
+   "Flexibility."
   ],
-  "mistakes": [
-   "Applicants may not use the correct reference number LDARD 54/12/2026",
-   "Applicants may not use the new Z83 form",
-   "Applicants may not attach a detailed CV"
+  "documents": [
+   "Z83 form",
+   "detailed CV"
   ],
-  "documents": [],
   "about_employer": ""
  },
- "verified": true
+ "draft": null,
+ "rules": 4
 }

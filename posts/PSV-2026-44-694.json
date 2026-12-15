@@ -1,16 +1,26 @@
 {
  "id": "PSV-2026-44-694",
- "hash": "5f87594b3d9ded50",
+ "hash": "62e96dfea6e87ea1",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-15",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring an Assistant Director: Provincial Asset Management. The post is based in Polokwane and involves managing asset-related tasks.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Financial Management/Supply Chain Management or related field. They must have 3 years of experience in the public sector.",
+ "problems": [
+  "not supported by the advert: Knowledge of LOGIS and BAS",
+  "not supported by the advert: Knowledge of government policies, procurement, expenditure and budget practices and related Acts and regulations such as PFMA",
+  "not supported by the advert: Good communication skill",
+  "not supported by the advert: Liaison skill",
+  "not supported by the advert: Networking skill",
+  "not supported by the advert: Interpersonal skill",
+  "not supported by the advert: Analytical skills",
+  "not supported by the advert: Planning and organizing skill"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Provincial Treasury (Limpopo) is looking for an Assistant Director: Provincial Asset Management. The role is based in Polokwane and is a permanent position.",
+  "read_first": "Applicants must have a National Senior Certificate plus an NQF level 7 qualification in Financial Management/Supply Chain Management or related field. They must have 3 years’ functional experience at Supervisory level/Senior/Admin Officer within fixed assets and inventory in Public Sector. A valid vehicle driver’s license is required, except for persons with disabilities.",
   "duties": [
    "Assess maintenance of assets register",
    "Draw monitoring schedule of visits",
@@ -28,25 +38,20 @@
    "NQF level 7 qualification in Financial Management/Supply Chain Management or related field as recognized by SAQA",
    "3 years’ functional experience at Supervisory level/Senior/Admin Officer within fixed assets and inventory in Public Sector",
    "Valid vehicle driver’s license (with exception of persons with disabilities)",
-   "Knowledge of variety of work ranges, procedures and legislative frameworks such as, Knowledge and experience of LOGIS and BAS",
+   "Knowledge of LOGIS and BAS",
    "Knowledge of government policies, procurement, expenditure and budget practices and related Acts and regulations such as PFMA",
    "Good communication skill",
    "Liaison skill",
-   "Networking",
+   "Networking skill",
    "Interpersonal skill",
    "Analytical skills",
    "Planning and organizing skill"
   ],
   "documents": [
    "Z83 form",
-   "detailed CV"
+   "Detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and offers a permanent position.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

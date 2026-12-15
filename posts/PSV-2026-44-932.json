@@ -1,30 +1,46 @@
 {
  "id": "PSV-2026-44-932",
- "hash": "ed47cb83a827cc2a",
+ "hash": "ec2fd27049a93715",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-15",
  "tries": 1,
  "failed": false,
+ "verified": true,
+ "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is hiring cleaners. The job involves cleaning offices, floors, windows and other areas. The post is permanent.",
-  "read_first": "Applicants must have an Abet qualification and two years of cleaning experience. They must be able to use cleaning equipment. Basic literacy and numeracy are required.",
+  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is hiring cleaners. The job involves cleaning offices, floors, windows and other areas in different locations across the North West.",
+  "read_first": "Applicants must have an ABET qualification and two years of cleaning experience. They must also be able to operate cleaning equipment. Basic literacy and numeracy are required.",
   "duties": [
-   "Clean offices and floors. Vacuum carpets and upholstery. Clean windows. Empty dirt baskets. Dust surfaces. Wash towels. Prepare boardrooms. Monitor cleaning supplies. Use cleaning equipment safely. Keep areas tidy. Clean toilets. Make tea for guests. Follow health and safety rules."
+   "Clean offices and floors.",
+   "Vacuum carpets and upholstery.",
+   "Clean windows.",
+   "Empty dirt baskets.",
+   "Dust offices.",
+   "Replenish accessories.",
+   "Wash towels.",
+   "Prepare boardrooms for meetings.",
+   "Monitor cleaning materials.",
+   "Report stock levels."
   ],
   "requirements": [
-   "Abet qualification. Two years cleaning experience. Ability to operate cleaning equipment. Good organisational skills. Basic literacy. Basic numeracy. Reliable. Hardworking. Trustworthy. Team player."
+   "ABET qualification.",
+   "Two years experience in cleaning services.",
+   "Ability to operate cleaning equipment’s as well as cleaning methods and procedures.",
+   "Good organising skills.",
+   "Basic literacy.",
+   "Basic numeracy.",
+   "Reliable.",
+   "Hardworking.",
+   "Trustworthy.",
+   "Ability to work as a team."
   ],
   "documents": [
-   "Z83 form",
+   "application form Z83",
    "CV"
   ],
-  "about_employer": "The Department of Arts, Culture, Sports and Recreation (North West) is looking for cleaners to work in different locations across the province.",
-  "mistakes": [
-   "Not quoting the reference number. Include the reference number in the subject line.",
-   "Sending multiple attachments. Combine the Z83 form and CV into one PDF file.",
-   "Using images or zip files. Only send PDF documents."
-  ]
+  "about_employer": ""
  },
- "verified": true
+ "draft": null,
+ "rules": 4
 }

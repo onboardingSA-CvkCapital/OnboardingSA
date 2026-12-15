@@ -1,43 +1,37 @@
 {
  "id": "PSV-2026-44-918",
- "hash": "cb1ebdefd0aa6239",
+ "hash": "28fff1637816691d",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A candidate must be trustworthy, proactive, reliable and committed to service delivery",
-  "not supported by the advert: Demonstrated experience and detailed technical knowledge of the Public Sector Risk Management Framework, PFMA, Treasury Regulations and all other legal prescripts that govern Risk Management, and the ability to apply this knowledge.",
-  "not supported by the advert: If an applicant wishes to apply for more than one (1) post, then separate applications must be made for each post applied for.",
-  "not supported by the advert: all attachments must include an application form Z83 and CV only combined in one PDF document and as one attachment (Zipped, IMG and JPEG documents will not be accepted)."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is hiring an Integrity and Risk Management Practitioner. The post is based in Mmabatho, North West. The role involves managing risk and integrity within the department.",
-  "read_first": "Applicants must have a Grade 12 Certificate. They need a 3 year National Diploma (NQF level 6)/Bachelor’s Degree (NQF level 7) in Risk Management/Internal Auditing/Finance or equivalent. At least 3 years’ relevant experience is required. A valid driver’s licence is compulsory.",
+  "read_first": "Applicants must have a Grade 12 Certificate. They must have a 3 year National Diploma (NQF level 6)/Bachelor’s Degree (NQF level 7) in Risk Management/Internal Auditing/Finance or equivalent. They must have at least 3 years’ relevant experience. They must have at least 1 year supervisory experience. They must have a valid driver’s licence.",
   "duties": [
-   "Support the planning and implementation of the Risk Management Framework.",
-   "Participate in risk analysis and assessment processes.",
-   "Conduct fraud and risk awareness campaigns.",
-   "Support the planning of quarterly risk committee meetings.",
+   "Support planning, facilitation, monitoring and reporting of the Risk Management Framework.",
+   "Participate in risk analysis, assessment, monitoring and reporting.",
+   "Conduct risk and fraud awareness campaigns.",
+   "Support planning of quarterly risk committee meetings.",
    "Provide technical support to the directorate.",
-   "Perform other duties as assigned."
+   "Perform other duties assigned."
   ],
   "requirements": [
    "Grade 12 Certificate.",
-   "Appropriate 3 year National Diploma (NQF level 6)/Bachelor’s Degree (NQF level 7) in Risk Management/Internal Auditing/Finance, or equivalent.",
-   "At least 3 years’ relevant experience in Risk Management, Fraud Prevention and Ethics Management.",
+   "Appropriate 3 year National Diploma (NQF level 6)/Bachelor’s Degree (NQF level 7) in Risk Management/Internal Auditing/Finance, or an equivalent qualification.",
+   "At least 3 years’ relevant experience in Risk Management, Fraud Prevention and Ethics Management field.",
    "At least 1 year experience at a supervisory level.",
    "A valid driver’s licence.",
-   "Knowledge of Public Sector Risk Management Framework, PFMA, Treasury Regulations and other legal prescripts.",
-   "Computer literacy.",
-   "Good presentation and facilitation skills.",
-   "Analytical thinking.",
+   "Knowledge and Skills: Analytical thinking.",
    "Written and spoken communication.",
-   "Interpersonal skills.",
-   "Planning and organising."
+   "Interpersonal, planning and organising.",
+   "Time management and coordination skills.",
+   "Honesty and integrity.",
+   "Demonstrated experience and detailed technical knowledge of the Public Sector Risk Management Framework, PFMA, Treasury Regulations and all other legal prescripts that govern Risk Management.",
+   "Computer literacy and good presentation and facilitation skills."
   ],
   "documents": [
    "application form Z83",
@@ -45,5 +39,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

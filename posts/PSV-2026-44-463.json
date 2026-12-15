@@ -1,45 +1,45 @@
 {
  "id": "PSV-2026-44-463",
- "hash": "7f6674bcc7d7b298",
+ "hash": "3aa423ab21cf841f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-15",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Library Assistant. The post is based in Polokwane and involves library administration and information support.",
-  "read_first": "Applicants must have a Grade 12 or an equivalent NQF Level 4 qualification. Exposure in library is an added advantage.",
+ "problems": [
+  "not supported by the advert: No years of experience are mentioned.",
+  "not supported by the advert: No compulsory registration is required.",
+  "not supported by the advert: No licence is needed.",
+  "not supported by the advert: Applicants must live in Limpopo.",
+  "not supported by the advert: No age is specified."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Library Assistant. The post is based in Polokwane, Limpopo. The role involves library administration and information support.",
+  "read_first": "Applicants must have a Grade 12 or an equivalent NQF Level 4 qualification. No years of experience are mentioned. No compulsory registration is required. No licence is needed. Applicants must live in Limpopo. No age is specified.",
   "duties": [
-   "Handle library administration",
-   "Provide information support services",
-   "Maintain the library collection",
-   "Offer administrative support services"
+   "Manage library administration. Provide information support. Maintain the library collection. Support administrative services."
   ],
   "requirements": [
-   "Grade 12 or an equivalent appropriate NQF Level 4 qualification as recognised by SAQA",
-   "Exposure in library will be an added advantage",
-   "Knowledge of Library and information science matters",
-   "Knowledge of Prescripts and legislation",
-   "Knowledge of Procedures and processes",
-   "Knowledge of Departmental financial manuals",
-   "Knowledge of Public Finance Management Act",
-   "Knowledge of Departmental policy and strategy",
-   "Skills in organising",
-   "Skills in problem solving",
-   "Skills in customer care",
-   "Skills in good interpersonal relations"
+   "Grade 12 or an equivalent NQF Level 4 qualification as recognised by SAQA.",
+   "Knowledge of Library and information science matters.",
+   "Knowledge of Prescripts and legislation.",
+   "Knowledge of Procedures and processes.",
+   "Knowledge of Departmental financial manuals.",
+   "Knowledge of Public Finance Management Act.",
+   "Knowledge of Departmental policy and strategy.",
+   "Organising skills.",
+   "Problem solving skills.",
+   "Customer care skills.",
+   "Good interpersonal relations.",
+   "Creative thinking."
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
-  "about_employer": "The Department of Agriculture and Rural Development (Limpopo) is based in Polokwane and operates across several districts in Limpopo.",
-  "mistakes": [
-   "Not quoting the reference number LDARD 110/12/2026. Quote the reference number on the application.",
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 4
 }

@@ -1,19 +1,49 @@
 {
  "id": "PSV-2026-44-838",
- "hash": "3c0848c855957117",
+ "hash": "552fca4df8815b4e",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Assistant Director: Media Liaison. The role is based in Head Office and involves media engagement and communication for the department.",
-  "read_first": "Applicants must have a Grade 12 Certificate and a 3-year National Diploma/Degree NQF Level 6 in Communication/Journalism/Marketing and Media Studies. They must have at least 3 years' experience in communications. A valid driver's license is required.",
+ "written": "2026-12-15",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: A recent comprehensive CV",
+  "not supported by the advert: ID",
+  "not supported by the advert: contactable references",
+  "not supported by the advert: certified copies of all qualifications",
+  "not supported by the advert: Senior Certificate",
+  "not supported by the advert: identity document",
+  "not supported by the advert: driver's license",
+  "not supported by the advert: Z83 form"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Assistant Director: Media Liaison. The post is based in Head Office, Mpumalanga, and is permanent.",
+  "read_first": "Applicants must have a Grade 12 Certificate and a 3-year National Diploma/Degree NQF Level 6 in Communication/Journalism/Marketing and Media Studies. They must also have a valid driver's license.",
   "duties": [
-   "Implement media engagement plans. Identify relevant media platforms. Conceptualise media content for approval. Establish relations with the media. Monitor media and analyse communication issues. Conduct research for articles. Compile weekly diary for activities. Facilitate media accreditation and coordinate interviews."
+   "Implement media engagement plans.",
+   "Identify relevant media platforms.",
+   "Conceptualise media content for approval.",
+   "Establish relations with the media.",
+   "Monitor media and analyse communication issues.",
+   "Conduct research for articles and statements.",
+   "Compile weekly diary for activities.",
+   "Facilitate media accreditation and coordinate venues."
   ],
   "requirements": [
-   "Grade 12 Certificate. 3-year National Diploma/Degree NQF Level 6 in Communication/Journalism/Marketing and Media Studies. At least 3 years' experience in communications. Knowledge of prescripts applicable in the Public Service. Strong written and verbal communication. Media relations expertise. Exceptional oral and writing skills. Good interpersonal relations skills. Computer literacy. Policy analysis and development. Research skills. Ability to work under pressure. Willingness to work long hours. Valid driver's license."
+   "Grade 12 Certificate. 3-year National Diploma/Degree NQF Level 6 in Communication/Journalism/Marketing and Media Studies.",
+   "At least 3 years' experience in communications.",
+   "Knowledge of prescripts applicable in the Public Service.",
+   "Strong written and verbal communication.",
+   "Media relations expertise.",
+   "Exceptional oral and writing skills.",
+   "Good interpersonal relations skills.",
+   "Computer literacy.",
+   "Policy analysis and development skills.",
+   "Research skills.",
+   "Ability to work under pressure.",
+   "Willingness to work long hours."
   ],
   "documents": [
    "recent comprehensive CV",
@@ -22,14 +52,10 @@
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
-   "driver's license"
+   "driver's license",
+   "Z83 form"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is based in Head Office and is looking for a permanent media liaison officer.",
-  "mistakes": [
-   "Not including the reference number DARDLEA/HO/2026/12/31. Include it in the application.",
-   "Not attaching a detailed CV. Make sure to include a detailed CV with the application.",
-   "Not having foreign qualifications evaluated by SAQA. Ensure foreign qualifications are evaluated before applying."
-  ]
+  "about_employer": ""
  },
- "verified": true
+ "rules": 4
 }

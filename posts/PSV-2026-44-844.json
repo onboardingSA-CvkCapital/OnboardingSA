@@ -1,34 +1,27 @@
 {
  "id": "PSV-2026-44-844",
- "hash": "b27b0b272d4dd6c4",
+ "hash": "16fe0775cccc0780",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-15",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": false,
+ "model_error": true,
  "problems": [
-  "not supported by the advert: Registration with Health Profession Council of South Africa.",
-  "not supported by the advert: Extensive knowledge of Human Resource Management in the Public Service.",
-  "not supported by the advert: Knowledge of employment legislation.",
-  "not supported by the advert: Knowledge of Public Service Regulatory Frameworks.",
-  "not supported by the advert: Knowledge of Public Service Act.",
-  "not supported by the advert: Knowledge of Public Service Regulations.",
-  "not supported by the advert: Knowledge of Public Finance Management Act.",
-  "not supported by the advert: Knowledge of Labour Relations Act."
+  "model error: HTTP Error 500: Internal Server Error"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Assistant Director: Transversal Services in Ehlanzeni North District. The job is based in Ehlanzeni North District and is a permanent position.",
-  "read_first": "Applicants must have a Grade 12 and a recognised Undergraduate NQF Level 7 in Psychology or Social Work. They must be registered with the South African Council for Social Service Professions or Health Profession Council of South Africa. At least 3 years’ experience in an Employee Health and Wellness environment is required.",
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is looking for an Assistant Director: Transversal Services in Ehlanzeni North District. The role involves providing psychological support and coordinating various programmes within the department.",
+  "read_first": "Applicants must have a Grade 12 and a recognised Undergraduate NQF Level 7 in Psychology or Social Work. They must also be registered with the South African Council for Social Service Professions or Health Profession Council of South Africa. At least 3 years’ experience in an Employee Health and Wellness environment is required.",
   "duties": [
    "Provide psychological support to employees.",
    "Facilitate special programmes.",
-   "Coordinate gender and transformation.",
+   "Coordinate gender and transformation initiatives.",
    "Facilitate EHWP programmes.",
    "Compile content for healthy lifestyle awareness.",
    "Coordinate safety, health, environment, risk and quality.",
-   "Facilitate diversity and change management.",
+   "Manage diversity and change.",
    "Handle daily administration."
   ],
   "requirements": [
@@ -40,10 +33,10 @@
    "Extensive knowledge of Human Resource Management in the Public Service.",
    "Knowledge of employment legislation.",
    "Knowledge of Public Service Regulatory Frameworks.",
-   "Knowledge of Public Service Act.",
-   "Knowledge of Public Service Regulations.",
-   "Knowledge of Public Finance Management Act.",
-   "Knowledge of Labour Relations Act."
+   "Good interpersonal and organizational skills.",
+   "Good communication skills (written and verbal).",
+   "Ability to work in a team and independently.",
+   "Report writing and presentation skills."
   ],
   "documents": [
    "recent comprehensive CV",
@@ -56,5 +49,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

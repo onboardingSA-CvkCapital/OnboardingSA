@@ -1,19 +1,20 @@
 {
  "id": "PSV-2026-44-698",
- "hash": "00e7395ebb6574aa",
+ "hash": "0f3257437ea24fe0",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-15",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "SACMS is not in the advert"
+  "SAISCMS is not in the advert",
+  "\"registered with the South African Institute of Supply Chain Management (SAISCMS)\": the advert does not ask for this registration"
  ],
  "post": null,
  "draft": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring a Senior Admin Officer: SCM Client Support (Mopani) based in Mopani SCM Client Support. The role involves providing support to suppliers and managing tendering processes.",
-  "read_first": "Applicants must have a National Senior Certificate. They must have 2 years’ functional experience in Supply Chain Management or related field. They must be registered with the South African Council of Management Scientists (SACMS).",
+  "intro": "The Provincial Treasury (Limpopo) is hiring a Senior Admin Officer: SCM Client Support (Mopani) based in Mopani SCM Client Support. This is a permanent position.",
+  "read_first": "Applicants must have a National Senior Certificate. They must have 2 years’ functional experience in Supply Chain Management or related field. They must be registered with the South African Institute of Supply Chain Management (SAISCMS).",
   "duties": [
    "Provide tendering advisory support to SMME’s",
    "Give information, advice, training and help to suppliers during Provincial Events",
@@ -22,7 +23,7 @@
    "Bring together stakeholders for tendering workshops and roadshows",
    "Help with logistics during tendering workshops",
    "Keep records",
-   "Support online registration of suppliers on NCSD",
+   "Support suppliers with online registration on NCSD",
    "Help walk-in suppliers register on NCSD",
    "Help walk-in suppliers update their NCSD profile"
   ],
@@ -30,15 +31,15 @@
    "National Senior Certificate",
    "NQF level 6 qualification in Financial Management/Supply Chain Management or related field as recognized by SAQA",
    "2 years’ functional experience in Supply Chain Management or related field",
-   "Knowledge of Public Sector SCM Policies and procedures",
-   "Knowledge of technical/standards/procedures",
-   "Knowledge of finance",
+   "Knowledge of Public Sector SCM Policies and procedures, technical/standards/procedures, finance",
    "Planning & organising",
    "Computer skills",
    "Knowledge of needs and priorities of department",
-   "Knowledge of legal background",
+   "Legal background",
    "Ability to interpret and apply policy",
-   "Communication skill"
+   "Communication skill",
+   "Adaptability during changes to meet the goals",
+   "Financial management"
   ],
   "documents": [
    "Z83 form",
@@ -46,5 +47,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

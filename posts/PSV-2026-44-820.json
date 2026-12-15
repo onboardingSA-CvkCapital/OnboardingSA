@@ -1,41 +1,44 @@
 {
  "id": "PSV-2026-44-820",
- "hash": "5be1d4eff6a1f6d0",
+ "hash": "002c150ab5c47b62",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-15",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a State Veterinarian in Mbombela Municipality. The role involves managing animal health programmes and enforcing veterinary legislation.",
-  "read_first": "Applicants must have a Bachelor of Veterinary Science or related qualification. They must be registered with the South African Veterinary Council. A valid driver's license is required.",
+ "problems": [
+  "not supported by the advert: A valid driver's license is required."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a State Veterinarian. The post is based in Mbombela Municipality, Mpumalanga. The role involves managing animal health and disease control.",
+  "read_first": "Applicants must have a Grade 12 and a recognised Bachelor of Veterinary Science (BVSc/BVMCh) or related qualification. They must be currently registered with the South African Veterinary Council (SAVC). Compulsory Community Service must be completed where applicable. A valid driver's license is required.",
   "duties": [
    "Develop animal health programmes.",
-   "Investigate disease outbreaks.",
-   "Conduct disease risk assessments.",
-   "Manage biosecurity measures.",
+   "Implement disease prevention measures.",
+   "Monitor disease outbreaks.",
+   "Conduct epidemiological investigations.",
    "Enforce veterinary legislation.",
-   "Monitor farm inspections.",
+   "Inspect farms and animal facilities.",
    "Issue veterinary health certificates.",
    "Promote animal welfare.",
-   "Provide veterinary advice.",
+   "Provide veterinary advice to stakeholders.",
    "Plan vaccination campaigns."
   ],
   "requirements": [
-   "Grade 12 plus a recognised Bachelor of Veterinary Science (BVSc/BVMCh) or related qualification.",
-   "Current registration with the South African Veterinary Council (SAVC).",
-   "Completion of Compulsory Community Service (where applicable).",
-   "Knowledge of the Animal Diseases Act, 1984.",
-   "Knowledge of the Veterinary and Para-veterinary Professions Act, 1982.",
-   "Knowledge of the Animal Identification Act, 2002.",
-   "Knowledge of the Performing Animals Protection Amendment Act, 2016.",
-   "Knowledge of the Medicines and Related Substances Act, 1965.",
+   "Grade 12.",
+   "Recognised Bachelor of Veterinary Science (BVSc/BVMCh) or related qualification recognised by SAQA, NQF Level 8.",
+   "Current registration with South African Veterinary Council (SAVC).",
+   "Completion of Compulsory Community Service where applicable.",
+   "Knowledge of Animal Diseases Act, 1984.",
+   "Knowledge of Veterinary and Para-veterinary Professions Act, 1982.",
+   "Knowledge of Animal Identification Act, 2002.",
+   "Knowledge of Performing Animals Protection Amendment Act, 2016.",
+   "Knowledge of Medicines and Related Substances Act, 1965.",
    "Sound knowledge of veterinary legislation, animal health, disease control and animal welfare.",
-   "Fair knowledge of the Meat Safety Act, 2000, Public Finance Management Act, 1999 and other Public Service-related Acts.",
-   "Understanding of animal health, disease control, epidemiology, biosecurity, and animal welfare.",
-   "Computer literacy."
+   "Fair knowledge of Meat Safety Act, 2000, Public Finance Management Act, 1999 and other Public Service-related Acts.",
+   "Understanding of animal health, disease control, epidemiology, biosecurity, and animal welfare."
   ],
   "documents": [
    "recent comprehensive CV",
@@ -44,13 +47,10 @@
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
-   "driver's license"
+   "driver's license",
+   "Z83 form"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is responsible for animal health services in the Ehlanzeni South District.",
-  "mistakes": [
-   "Including certified copies of all qualifications. Add certified copies of all qualifications. Including Senior Certificate. Remove Senior Certificate. Including identity document. Remove identity document. Including driver's license. Remove driver's license."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

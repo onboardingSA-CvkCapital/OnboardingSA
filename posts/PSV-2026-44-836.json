@@ -1,35 +1,32 @@
 {
  "id": "PSV-2026-44-836",
- "hash": "957018e6ed3077ba",
+ "hash": "571a10b70cc93f11",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-15",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A recent comprehensive CV, ID and contactable references (telephone numbers and email addresses must be indicated). The e-recruitment system will automatically generate the initialled Z83. Shortlisted candidates will be required to submit certified copies of all qualifications, Senior Certificate, identity document and driver's license on or before the day of the interview. It is the applicant's responsibility to have foreign qualifications evaluated by the South African Qualifications Authority (SAQA)."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Assistant Director: Communication Services in Nkangala District. The role involves managing communication and media activities in the district.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Assistant Director: Communication Services in Nkangala District. The job is based in Nkangala District and is a permanent position.",
   "read_first": "Applicants must have a National Diploma qualification NQF Level 6 in Communications/Marketing/Public Relations/Journalism and Media Studies. They must have at least 3 years' experience in a communications environment. A valid driver's license is required.",
   "duties": [
-   "Conduct media liaison and monitoring.",
-   "Plan and coordinate district events.",
-   "Facilitate communication support.",
-   "Render administrative support.",
-   "Conduct daily media monitoring and analysis.",
+   "Conduct media liaison and monitoring in the district municipalities.",
+   "Plan and coordinate District events and activities.",
+   "Facilitate communication support in the district events.",
+   "Render administrative support services.",
+   "Conduct daily media monitoring and analysis and produce reports.",
    "Draft and disseminate press releases.",
-   "Write articles for publications and social media.",
-   "Compile media coverage reports.",
+   "Write articles for publications and social media platforms.",
+   "Compile media coverage report after campaigns and events.",
    "Organise media interviews.",
-   "Invite media houses and journalists."
+   "Invite various media houses and journalists to events."
   ],
   "requirements": [
    "Grade 12 plus a recognised National Diploma qualification NQF Level 6 in Communications/Marketing/Public Relations/Journalism and Media Studies.",
    "At least 3 years' experience in a communications environment.",
-   "Strong managerial skills: Planning, Organising, Leading, and control.",
+   "Strong managerial skills: Planning, organising, Leading, and control.",
    "Excellent communication (verbal and written), presentation, and facilitation skills.",
    "Project and programme management skills.",
    "Problem-solving and analytical skills.",
@@ -40,7 +37,7 @@
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references (telephone numbers and email addresses)",
+   "contactable references (telephone numbers and email addresses must be indicated)",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
@@ -48,5 +45,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

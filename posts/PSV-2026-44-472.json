@@ -1,16 +1,30 @@
 {
  "id": "PSV-2026-44-472",
- "hash": "661b412ec3902d48",
+ "hash": "37c0af9b7be683a0",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-15",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "not supported by the advert: Applicants must have Matric and an undergraduate qualification in Economics/Development Studies/Town & Regional Planning or related field. At least 5 years’ experience at middle or senior managerial level is needed. A valid driver’s license is required unless the applicant is a person with disability. SMS Pre-Entry (Nyukela) Certificate is compulsory."
  ],
  "post": null,
- "draft": null,
- "rules": 3
+ "draft": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Director: Local Economic Development in Polokwane. The role involves supporting and monitoring municipalities to implement local economic development programmes.",
+  "read_first": "Applicants must have Matric and an undergraduate qualification in Economics/Development Studies/Town & Regional Planning or related field. At least 5 years’ experience at middle or senior managerial level is needed. A valid driver’s license is required unless the applicant is a person with disability. SMS Pre-Entry (Nyukela) Certificate is compulsory.",
+  "duties": [
+   "Support and monitor 27 Municipalities to implement LED Programmes."
+  ],
+  "requirements": [
+   "Matric plus an undergraduate qualification (NQF Level 7) in Economics/Development Studies/Town & Regional Planning or related as recognized by SAQA."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": ""
+ },
+ "rules": 4
 }

@@ -1,23 +1,29 @@
 {
  "id": "PSV-2026-44-765",
- "hash": "0ec22a2bbd71ae8f",
+ "hash": "6d7f9978f6599dcc",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-15",
  "tries": 3,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring Tradesman Aid posts. These are permanent roles in building maintenance across several districts in Limpopo.",
-  "read_first": "Applicants must have a qualification at NQF Level 04 recognized by SAQA. They must also have knowledge of electrical and hand tools.",
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: No experience is stated as required"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring Tradesman Aid posts in Mopani district. These are permanent roles involving maintenance of buildings and equipment.",
+  "read_first": "Applicants must have a qualification at NQF Level 04 as recognized by SAQA. No experience is stated as required.",
   "duties": [
-   "Assist with facility and equipment maintenance",
+   "Assist with maintenance of facilities and equipment",
    "Inspect buildings regularly",
-   "Fix minor electrical, plumbing, plastering, and carpentry issues",
+   "Attend to minor electrical problems",
+   "Attend to minor plumbing problems",
+   "Attend to minor plastering problems",
+   "Attend to minor carpentry problems",
    "Report defects",
-   "Repair and clean equipment and tools",
-   "Keep equipment and tools safe",
-   "Repair broken furniture and equipment",
-   "Clean machinery after use",
+   "Repair equipment and tools",
+   "Clean equipment and machinery after use",
    "Report faults"
   ],
   "requirements": [
@@ -31,13 +37,7 @@
    "Z83 form",
    "Detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for public works, roads, and infrastructure in Limpopo.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "verified": true,
- "rules": 2
+ "rules": 4
 }

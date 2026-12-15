@@ -1,25 +1,19 @@
 {
  "id": "PSV-2026-44-574",
- "hash": "7c65644ba514f4f5",
+ "hash": "e254d552f9ece95a",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-15",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Post graduate degree in management or administrative management (added advantage).",
-  "not supported by the advert: Computer literacy with MS Outlook, Word, Excel and PowerPoint.",
-  "not supported by the advert: Virtual meeting platforms literacy.",
-  "not supported by the advert: Valid driver's license (unless applicant has a disability).",
-  "not supported by the advert: Strategic capability and leadership.",
-  "not supported by the advert: Programme and Project Management.",
-  "not supported by the advert: Financial Management."
+  "not supported by the advert: At least 5 years of management experience in the health sector at middle or senior managerial level is required."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health (Limpopo) is hiring a Chief Executive Officer for Donald Frazer Hospital. The post is based in Limpopo and involves managing clinical and administrative services at the hospital.",
-  "read_first": "Applicants must have an undergraduate qualification at NQF Level 7 recognized by SAQA. They must also have a degree in a health field with current registration with HPCSA/SANC/Pharmacy Council. At least 5 years of management experience in the health sector is required. A valid driver's license is needed unless the applicant has a disability.",
+  "intro": "The Department of Health (Limpopo) is hiring a Chief Executive Officer for Donald Frazer Hospital. The post is permanent and involves managing clinical and administrative services at the hospital.",
+  "read_first": "Applicants must have an undergraduate qualification at NQF Level 7 recognized by SAQA. They must also have a degree in a health field with current registration with HPCSA/SANC/Pharmacy Council. At least 5 years of management experience in the health sector at middle or senior managerial level is required.",
   "duties": [
    "Plan and manage clinical and administrative services at the hospital.",
    "Coordinate with the Executive Management team.",
@@ -29,22 +23,15 @@
    "Prepare a strategic plan for the hospital.",
    "Maximize hospital revenue.",
    "Manage financial resources within budget.",
-   "Ensure proper maintenance of facilities and equipment.",
+   "Ensure facilities and equipment are maintained.",
    "Develop human resource policies."
   ],
   "requirements": [
    "Undergraduate qualification at NQF Level 7 recognized by SAQA.",
-   "Degree in a health field.",
-   "Current registration with HPCSA/SANC/Pharmacy Council.",
-   "At least 5 years of management experience in the health sector.",
-   "Post graduate degree in management or administrative management (added advantage).",
-   "Computer literacy including MS Outlook, Word, Excel and PowerPoint.",
-   "Virtual meeting platforms literacy.",
-   "Valid driver's license (unless applicant has a disability).",
-   "Knowledge of National Health Act, Public Finance Management Act (PFMA), and related regulations and policies.",
-   "Strategic capability and leadership.",
-   "Programme and Project Management.",
-   "Financial Management."
+   "Degree in a health field with current registration with HPCSA/SANC/Pharmacy Council.",
+   "At least 5 years of management experience in the health sector at middle/senior managerial level.",
+   "Computer literacy including MS Outlook, Word, Excel and PowerPoint, Virtual meeting platforms literacy.",
+   "Knowledge of the National Health Act, Public Finance Management Act (PFMA), and related regulations and policies."
   ],
   "documents": [
    "Z83 form",
@@ -52,5 +39,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

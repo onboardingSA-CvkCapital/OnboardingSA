@@ -2,18 +2,15 @@
  "id": "PSV-2026-44-135",
  "hash": "0837feeed466a0f7",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The National Prosecuting Authority is hiring two Director: Administration posts. The roles are based in DPP Mmabatho, North West, and DPP Bloemfontein, Free State. The job involves managing finance, human resources, information, and security for the unit.",
-  "read_first": "Applicants must have a qualification at NQF level 7 in Finance/Public Administration/Management or equivalent. They must also have the Nyukela Certificate. At least 5 years of relevant managerial experience is required. A valid driver’s license is compulsory.",
+ "written": "2026-12-15",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The National Prosecuting Authority is hiring two Directors: Administration. The posts are based in DPP Mmabatho, North West, and DPP Bloemfontein, Free State. The role involves managing finance, human resources, information, security and general administration.",
+  "read_first": "Applicants must have a qualification at NQF level 7 as recognised by SAQA in Finance/Public Administration/Management or relevant equivalent qualification. They must have at least 5 years relevant experience at middle/senior managerial level. They must have Nyukela Certificate. They must have a valid driver’s license.",
   "duties": [
    "Manage Finance and Supply Chain"
   ],
@@ -44,5 +41,6 @@
   ],
   "about_employer": ""
  },
+ "draft": null,
  "rules": 4
 }

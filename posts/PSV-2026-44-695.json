@@ -1,51 +1,50 @@
 {
  "id": "PSV-2026-44-695",
- "hash": "a6b9b240a6166465",
+ "hash": "218b8e1592eabe55",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-15",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring an Assistant Director for Municipal Infrastructure Performance & Public Private & Partnership. The post is based in Polokwane and involves supporting infrastructure funding, planning, and public-private partnership projects.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Financial Management or Accounting. They must have 3 years of supervisory or senior administrative experience in financial management. A valid driver’s license is required unless the applicant has a disability.",
+ "problems": [
+  "not supported by the advert: Applicants must have a National Senior Certificate and an NQF level 7 qualification in Financial Management or Accounting. They must have 3 years of experience at a supervisory level in financial management."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Provincial Treasury (Limpopo) is hiring an Assistant Director for Municipal Infrastructure Performance & Public Private & Partnership. The post is based in Polokwane and is permanent.",
+  "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Financial Management or Accounting. They must have 3 years of experience at a supervisory level in financial management. A valid driver’s license is required, except for persons with disabilities. They must apply through the specified website or address.",
   "duties": [
-   "Assist with infrastructure funding frameworks and long-term planning.",
-   "Develop infrastructure budgets and prefeasibility studies.",
-   "Create business plans for municipal infrastructure.",
-   "Develop financial rolls and review infrastructure projects.",
-   "Assess provincial infrastructure plans and budgets.",
-   "Develop integrated development and sector plans.",
-   "Support procurement strategies for municipalities.",
-   "Consolidate infrastructure projects and programs.",
-   "Promote alternative service delivery options.",
-   "Conduct research and benchmark service delivery."
+   "Help with infrastructure funding and long-term planning.",
+   "Make infrastructure budgets based on work done and costs.",
+   "Do prefeasibility studies.",
+   "Make business plans for municipal infrastructure with National Treasury.",
+   "Make financial rolls according to sector rules.",
+   "Check at least 50% of projects where spending was over 20% of the contract value.",
+   "Assess provincial infrastructure plans and give input to departments.",
+   "Make integrated development and sector plans.",
+   "Help with procurement strategies for municipalities.",
+   "Make delivery management plans for infrastructure projects."
   ],
   "requirements": [
-   "National Senior Certificate.",
-   "NQF level 7 qualification in Financial Management/Accounting or related field as recognized by SAQA. 3 years’ functional experience at Supervisory level/Senior/Admin Officer within Financial Management/Accounting.",
+   "A National Senior Certificate.",
+   "An NQF level 7 qualification in Financial Management/Accounting or related field as recognized by SAQA. 3 years’ functional experience at Supervisory level/Senior/Admin Officer within Financial Management/Accounting.",
+   "Valid vehicle driver’s license (with exception of persons with disabilities).",
    "Knowledge of MFMA and PFMA.",
    "Knowledge of Municipal Infrastructure Grant (MIG) PPP Regulations and Treasury Guidelines.",
    "Knowledge of infrastructure delivery management systems.",
-   "Knowledge of government planning and reporting processes.",
+   "Knowledge of government planning & reporting processes.",
    "Project Management skills.",
-   "Financial analysis and reporting skills.",
-   "Stakeholder management skills.",
+   "Financial analysis and reporting, stakeholder management.",
    "Communication and presentation skills.",
-   "Policy analysis and interpretation skills.",
+   "Policy analysis and interpretation.",
    "Research and analytical skills."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Provincial Treasury (Limpopo) is based in Polokwane and is responsible for managing financial and infrastructure-related matters in the province.",
-  "mistakes": [
-   "Not including the reference number LPT/268 on the application. Include the reference number when submitting your application. Not using the new Z83 form. Use the new Z83 form as specified."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

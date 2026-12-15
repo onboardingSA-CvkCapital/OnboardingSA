@@ -1,42 +1,45 @@
 {
  "id": "PSV-2026-44-815",
- "hash": "fc53c9fc38151350",
+ "hash": "f116b890ab41ea5a",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-15",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: A recent comprehensive CV, ID and contactable references (telephone numbers and email addresses must be indicated). The e-recruitment system will automatically generate the initialled Z83. Shortlisted candidates will be required to submit certified copies of all qualifications, Senior Certificate, identity document and driver's license on or before the day of the interview. It is the applicant's responsibility to have foreign qualifications evaluated by the South African Qualifications Authority (SAQA)."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Deputy Director: Agricultural Municipal Manager in Thaba Chweu Municipality. The role involves managing agricultural activities and supporting development in the area.",
-  "read_first": "Applicants must have a Grade 12 and a recognised BSc/Post Graduate Diploma in Agriculture/Agri- Economics/Natural Science at NQF Level 8. SACNASP registration is compulsory. A valid driver's license is required.",
+  "read_first": "Applicants must have a Grade 12 and a BSc/Post Graduate Diploma in Agriculture/Agri- Economics/Natural Science at NQF Level 8. They must also have SACNASP registration. A valid driver's license is compulsory.",
   "duties": [
    "Manage the Agricultural Office and its activities.",
    "Support IDP/LED planning.",
    "Implement farmer support programmes.",
    "Plan and implement Natural Resource Management projects.",
-   "Monitor poverty alleviation and food security programmes.",
+   "Monitor poverty alleviation programmes.",
    "Provide advisory support to farmers.",
    "Manage and monitor projects.",
-   "Implement extension and advisory recovery plans.",
+   "Implement the extension and advisory recovery plan.",
    "Ensure farmer participation in disaster management.",
-   "Monitor farmer organisations for service delivery."
+   "Monitor farmer organisations."
   ],
   "requirements": [
    "Grade 12.",
-   "Recognised BSc/Post Graduate Diploma in Agriculture/Agri- Economics/Natural Science at NQF Level 8.",
+   "BSc/Post Graduate Diploma in Agriculture/Agri- Economics/Natural Science at NQF Level 8.",
    "SACNASP registration.",
    "Knowledge of extension methodologies and land reform.",
    "Sound knowledge of PFMA, PSR, PSA and LRA.",
    "Sound knowledge of Project Management, change management, strategic planning, knowledge management, report writing, facilitation, coordination, planning and organising, diversity management and computer literacy.",
-   "Good communication skills (written and verbal).",
+   "Good communication skills.",
    "Computer Literacy (MS Word, Excel, PowerPoint, etc).",
    "Ability to work under pressure.",
    "Valid driver's license."
   ],
   "documents": [
-   "recent comprehensive CV",
+   "CV",
    "ID",
    "contactable references",
    "certified copies of all qualifications",
@@ -46,6 +49,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

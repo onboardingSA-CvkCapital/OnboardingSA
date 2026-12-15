@@ -1,51 +1,45 @@
 {
  "id": "PSV-2026-44-629",
- "hash": "ea9a40a5036ef607",
+ "hash": "44b4303907d10317",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
+ "written": "2026-12-15",
+ "tries": 2,
  "failed": false,
  "verified": true,
  "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Health (Limpopo) is hiring 4 Administration Clerk: Patient Administration (PHC) posts. These are permanent roles in Limpopo, involving administrative tasks related to patient information and records.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric at NQF level 4 and a NQF level 6 qualification in Administration/Financial Management/Accounting/Cost Management Accounting or equivalent. A valid driver's license is required unless the applicant has a disability.",
+  "intro": "The Department of Health (Limpopo) is hiring 4 Administration Clerk: Patient Administration (PHC) posts. These are permanent posts based in Limpopo.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric at NQF level 4. They must also have NQF level 6 qualification in Administration/Financial Management/Accounting/Cost Management Accounting or equivalent qualification at NQF level 6 as recognized SAQA. They must be prepared to work shifts including night duty, weekends and public holidays.",
   "duties": [
-   "Capture patients’ information on PHIS/DHIS and maintain health information in relevant systems",
-   "Ensure ICD10 codes are captured for each diagnosis",
-   "Admit and discharge patients",
-   "Maintain patient appointments and schedule them",
-   "Ensure all admitted patients are correctly discharged in the system",
-   "Perform patient transfers between wards and hospitals",
-   "Manage movement of patient files",
-   "Bill services rendered to patients",
-   "Prepare patient invoices",
-   "Reconcile patients’ statistics with admission and discharge registers"
+   "Capture patients’ information on PHIS/DHIS and maintain health information in the relevant system.",
+   "Ensure ICD10 codes are captured for each diagnosis.",
+   "Admit and discharge patients.",
+   "Maintain patient appointments and schedule them.",
+   "Ensure all admitted patients are correctly discharged in the system.",
+   "Perform inter-wards and inter-hospitals patient transfers.",
+   "Manage patient file movement.",
+   "Bill services rendered to patients.",
+   "Process patient invoices.",
+   "Reconcile patients’ admission and discharge numbers."
   ],
   "requirements": [
-   "National Senior Certificate/Grade 12/Matric at NQF level 4",
-   "NQF level 6 qualification in Administration/Financial Management/Accounting/Cost Management Accounting or equivalent",
-   "Must be prepared to work shifts including night duty, weekends and public holidays",
-   "Computer literacy including MS Outlook, Word, Excel and PowerPoint",
-   "Literacy in virtual meeting platforms",
-   "Willingness to work extra hours on short notice",
-   "Valid driver's license except for people with disabilities",
-   "Knowledge of record keeping/archive procedures/patient billing",
-   "Ability to accept accountability and responsibility",
-   "Ability to work independently and unsupervised"
+   "Must have a National Senior Certificate/Grade 12/Matric at NQF level 4.",
+   "Must have NQF level 6 qualification in Administration/Financial Management/Accounting/Cost Management Accounting or equivalent qualification at NQF level 6 as recognized SAQA.",
+   "Must be prepared to work shifts including night duty, weekends and public holidays.",
+   "Must be computer literate with MS Outlook, Word, Excel and PowerPoint.",
+   "Must be literate in virtual meeting platforms.",
+   "Must be willing to work extra hours on short notice.",
+   "Must have a valid driver's license except for people with disabilities.",
+   "Must have knowledge of record keeping/archive procedures/patient billing.",
+   "Must have ability to accept accountability and responsibility and work independently."
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is hiring for permanent posts in Limpopo.",
-  "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not applying through the e-Recruitment website. Apply through https://erecruitment.limpopo.gov.za"
-  ]
+  "about_employer": ""
  },
  "draft": null,
- "rules": 2
+ "rules": 4
 }

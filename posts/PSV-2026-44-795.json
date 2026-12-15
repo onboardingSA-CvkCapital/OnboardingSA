@@ -1,33 +1,36 @@
 {
  "id": "PSV-2026-44-795",
- "hash": "3a905f92e3604c8f",
+ "hash": "8bf160bb327d2df7",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-15",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Cultural Officer: Performing Arts in Vhembe District. The role involves promoting arts and culture through projects and programmes.",
-  "read_first": "Applicants must have a NQF level 4/Grade 12 certificate or equivalent. They must have at least 2 years’ experience in a cultural environment. A valid driver's license is required, except for persons with disabilities.",
+ "problems": [
+  "not supported by the advert: A valid driver's license is required, except for persons with disabilities."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Cultural Officer: Performing Arts. The post is based in Vhembe District, Limpopo. The role involves promoting arts and culture programmes and supporting community-based projects.",
+  "read_first": "Applicants must have a Grade 12 certificate or equivalent. They must have at least 2 years’ experience in a cultural environment. A valid driver's license is required, except for persons with disabilities.",
   "duties": [
-   "Identify and develop artists and crafters.",
-   "Promote performing and visual arts.",
-   "Facilitate transformation of arts to impact socio-economic development.",
-   "Promote community-based arts programmes.",
-   "Establish partnerships with stakeholders.",
+   "Identify and develop emerging artists and crafters.",
+   "Implement projects related to performing and visual arts.",
+   "Promote community-based arts and culture programmes.",
    "Manage youth development projects.",
-   "Support vulnerable groups.",
-   "Identify job creation areas in arts and culture.",
-   "Promote reading, writing, and SA craft.",
-   "Create awareness campaigns for arts and culture."
+   "Support vulnerable groups through cultural development.",
+   "Create awareness campaigns for arts and culture.",
+   "Conduct research on arts and culture programmes.",
+   "Coordinate arts and culture structures.",
+   "Provide advice on arts and culture matters.",
+   "Monitor funded projects and programmes."
   ],
   "requirements": [
-   "NQF level 4/Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education.",
-   "Undergraduate Qualification (NQF level 06/07) in Arts and Cultural Studies or equivalent related to the field as recognized by SAQA.",
-   "At least 2 years’ experience in a cultural environment.",
-   "A valid driver's license (except for persons with disabilities).",
+   "Grade 12 certificate or equivalent qualification.",
+   "Undergraduate Qualification (NQF level 06/07) in Arts and Cultural Studies or equivalent.",
+   "At least 2 years’ experience in cultural environment.",
+   "Valid driver's license (except for persons with disabilities).",
    "Knowledge of Arts and Cultural prescripts, Public Service Act, Batho Pele Principles and EPMDS.",
    "Communication skills.",
    "Computer skills.",
@@ -41,11 +44,7 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is an equal opportunity, affirmative action employer with clear employment equity targets.",
-  "mistakes": [
-   "Mentioning skills that are not in the advert. Only include skills listed in the advert. Sending a CV without the reference number. Include DSAC 2026/25 in your application."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

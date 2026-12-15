@@ -1,35 +1,38 @@
 {
  "id": "PSV-2026-44-825",
- "hash": "4a8b8c500dc9bbff",
+ "hash": "def3eb0e1f94ac26",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-15",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Deputy Director: Events Management. The role is based in Head Office, Mpumalanga, and involves managing events for the department.",
-  "read_first": "Applicants must have a Grade 12 and a Bachelor's Degree or Advanced National Diploma NQF Level 7. They must have at least 3 years of junior management experience at an Assistant Director Level. A valid driver's license is required.",
+ "problems": [
+  "not supported by the advert: A valid driver's license is required."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Deputy Director: Events Management. The post is based in Head Office, Mpumalanga, and involves managing and evaluating strategic events for the department.",
+  "read_first": "Applicants must have a Grade 12 and a Bachelor's Degree or Advanced National Diploma at NQF Level 7. They must have at least 3 years of junior management experience at Assistant Director Level. A valid driver's license is required.",
   "duties": [
-   "Plan events according to internal policies and government rules.",
-   "Organise stakeholders for department activities.",
+   "Plan and manage departmental events according to policies and protocols.",
+   "Organise stakeholders for departmental activities.",
    "Develop an annual events calendar and procurement plans.",
-   "Manage event budgets and spending.",
-   "Evaluate event results and track stakeholder engagement.",
-   "Write reports for events and outreach programs.",
+   "Monitor and control event budgets.",
+   "Evaluate event outcomes and track stakeholder engagement.",
+   "Write reports for departmental meetings.",
    "Ensure compliance with laws and regulations.",
-   "Manage staff within the Directorate."
+   "Manage staff performance and development."
   ],
   "requirements": [
    "Grade 12.",
-   "Bachelor's Degree or Advanced National Diploma NQF Level 7 in Communications Marketing/Public Relations/Events Management.",
-   "At least 3 years of junior management experience at an Assistant Director Level.",
-   "Strong planning, organising, leading, and control skills.",
-   "Excellent verbal and written communication skills.",
+   "Bachelor's Degree or Advanced National Diploma NQF Level 7 or related qualification.",
+   "At least 3 years of junior management experience at Assistant Director Level.",
+   "Strong managerial skills: planning, organising, leading, and control.",
+   "Excellent communication (verbal and written), presentation, and facilitation skills.",
    "Project and programme management skills.",
    "Problem-solving and analytical skills.",
-   "Advanced computer skills with MS Office.",
+   "Advanced computer literacy with MS Office.",
    "Ability to work under pressure, travel, and work irregular hours.",
    "Valid driver's license."
   ],
@@ -42,11 +45,7 @@
    "identity document",
    "driver's license"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is based in Head Office, Mpumalanga. It is a permanent post with a salary of R932,292 a year.",
-  "mistakes": [
-   "Mentioning staff performance management. Do not include staff performance management. Sending a CV without the reference number. Add DARDLEA/HO/2026/12/17 to your CV. Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

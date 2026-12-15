@@ -1,27 +1,27 @@
 {
  "id": "PSV-2026-44-617",
- "hash": "908976e493b1094b",
+ "hash": "7a32a62fabfbfe59",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
+ "written": "2026-12-15",
+ "tries": 1,
  "failed": false,
  "verified": true,
  "model_error": false,
  "problems": [],
  "post": {
-  "intro": "The Department of Health (Limpopo) is hiring Admin Officer: Patient Administration posts. These are permanent roles at several hospitals in Limpopo. The job involves managing patient information and ensuring accurate billing.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus NQF level 6 qualification. They must have at least 3 years’ experience in Patient Administration or related fields. A valid driver's license is required unless the applicant has a disability.",
+  "intro": "The Department of Health (Limpopo) is hiring 8 Admin Officer: Patient Administration posts. These are permanent roles at various hospitals in Limpopo.",
+  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus NQF level 6 qualification. They must have at least 3 years’ experience in Patient Administration or related fields. A valid driver's license is required except for people with disabilities.",
   "duties": [
-   "Capture and verify patient information daily.",
+   "Check patient information for errors.",
    "Monitor ICD-10 coding and UPFS classifications.",
-   "Troubleshoot data issues in patient systems.",
-   "Prepare and finalize patient invoices.",
-   "Manage outstanding accounts.",
-   "Review patient statistics daily and monthly.",
-   "Enforce filing systems and legal standards.",
-   "Conduct file audits and investigate missing records.",
-   "Compile operational and revenue dashboards.",
-   "Ensure compliance with audit requirements."
+   "Fix data issues in patient systems.",
+   "Prepare patient invoices.",
+   "Track outstanding accounts.",
+   "Check patient statistics for accuracy.",
+   "Manage patient file records.",
+   "Audit medical records.",
+   "Analyze ward and revenue data.",
+   "Prepare for audits."
   ],
   "requirements": [
    "A National Senior Certificate/Grade 12/Matric plus NQF level 6 qualification in Financial Management, Accounting, Auditing, Public Management or equivalent as recognized by SAQA.",
@@ -40,11 +40,8 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health (Limpopo) is responsible for healthcare services in the Limpopo province.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as instructed. Not attaching a detailed CV. Attach a detailed CV as requested."
-  ]
+  "about_employer": ""
  },
  "draft": null,
- "rules": 3
+ "rules": 4
 }

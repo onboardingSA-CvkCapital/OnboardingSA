@@ -1,14 +1,15 @@
 {
  "id": "PSV-2026-44-814",
- "hash": "6ce0fb2f5e86818c",
+ "hash": "e41d8a605c704195",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-15",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A valid driver's license is required."
+  "not supported by the advert: A recent comprehensive CV, ID and contactable references (telephone numbers and email addresses must be indicated). The e-recruitment system will automatically generate the initialled Z83. Shortlisted candidates will be required to submit certified copies of all qualifications, Senior Certificate, identity document and driver's license on or before the day of the interview. It is the applicant's responsibility to have foreign qualifications evaluated by the South African Qualifications Authority (SAQA).",
+  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
  ],
  "post": null,
  "draft": {
@@ -19,10 +20,10 @@
    "Support IDP/LED planning.",
    "Implement farmer support programmes.",
    "Plan and implement Natural Resource Management projects.",
-   "Monitor poverty alleviation and food security programmes.",
+   "Monitor poverty alleviation programmes.",
    "Provide advisory support to farmers.",
    "Manage and monitor projects.",
-   "Implement extension and advisory recovery plans.",
+   "Implement the extension and advisory recovery plan.",
    "Ensure farmer participation in disaster management.",
    "Monitor farmers' organisations."
   ],
@@ -34,14 +35,15 @@
    "Knowledge of extension methodologies and land reform.",
    "Sound knowledge of PFMA, PSR, PSA and LRA.",
    "Sound knowledge of Project Management, change management, strategic planning, knowledge management, report writing, facilitation, coordination, planning and organising, diversity management and computer literacy.",
-   "Good communication skills.",
+   "Good communication skills (written and verbal).",
    "Computer Literacy (MS Word, Excel, PowerPoint, etc).",
    "Ability to work under pressure.",
    "Valid driver's license."
   ],
   "documents": [
-   "CV",
+   "recent comprehensive CV",
    "ID",
+   "contactable references",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
@@ -49,5 +51,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

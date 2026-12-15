@@ -1,19 +1,22 @@
 {
  "id": "PSV-2026-44-806",
- "hash": "cdcf301e5924df47",
+ "hash": "195917f3d6466964",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-15",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Applicants must have a NQF level 1 or 2 qualification. No experience is required. No registration is needed."
+  "not supported by the advert: No compulsory registration is required",
+  "not supported by the advert: No specific licence is needed",
+  "not supported by the advert: No mention of where you must live",
+  "not supported by the advert: No age requirement is given"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Food Aide. The post is based in Polokwane and is permanent.",
-  "read_first": "Applicants must have a NQF level 1 or 2 qualification. No experience is required. No registration is needed.",
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Food Aide. The post is based in Polokwane. The role involves preparing food and maintaining kitchen equipment.",
+  "read_first": "Applicants must have a NQF level 1 or 2 qualification. No experience is mentioned. No compulsory registration is required. No specific licence is needed. No mention of where you must live. No age requirement is given.",
   "duties": [
    "Clean kitchen utensils and equipment",
    "Keep stock of kitchen utensils and equipment",
@@ -23,19 +26,18 @@
    "Prepare food, snack, and beverages",
    "Setup and convey crockery, cutlery, and equipment to dining areas",
    "Serve food and beverages",
+   "Be responsible for food supplies",
    "Report waste and losses"
   ],
   "requirements": [
-   "NQF level 1 or 2 (Abet level 2 certificate or equivalent)",
-   "Knowledge",
-   "Core And Process",
-   "Competencies: Knowledge: Knowledge and understanding of household cleaning chemicals",
-   "Skills: Good communication skills",
-   "Skills: Time management",
-   "Skills: Numerical skills",
-   "Skills: Organising skills",
-   "Skills: Ability to operate general household equipment",
-   "Personal Attributes: Ability to work under pressure"
+   "NQF level 1 or 2 (ABET level 2 certificate or equivalent)",
+   "Knowledge and understanding of household cleaning chemicals",
+   "Good communication skills",
+   "Time management skills",
+   "Numerical skills",
+   "Organising skills",
+   "Ability to operate general household equipment",
+   "Ability to work under pressure"
   ],
   "documents": [
    "Z83 form",
@@ -43,5 +45,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

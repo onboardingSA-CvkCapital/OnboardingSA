@@ -1,14 +1,19 @@
 {
  "id": "PSV-2026-44-770",
- "hash": "9704e838318c6177",
+ "hash": "d097c6407917fb08",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-15",
  "tries": 3,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring 4 General Worker: Stores Assistant posts. The job involves assisting with the storage and delivery of equipment and goods.",
-  "read_first": "Applicants must have a qualification at NQF Level 02 as recognized by SAQA. They must be available to work in Capricorn, Vhembe, Mopani or Sekhukhune districts.",
+ "failed": true,
+ "verified": false,
+ "model_error": true,
+ "problems": [
+  "model error: HTTP Error 500: Internal Server Error"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring 4 General Worker: Stores Assistant posts. These are permanent roles in Logistics and Asset Management across different districts in Limpopo.",
+  "read_first": "Applicants must have a qualification at NQF Level 02 as recognized by SAQA. No experience is mentioned. No compulsory registration is required. No specific licence is needed. No mention of where you must live or age.",
   "duties": [
    "Off-load equipment and goods to the stores during delivery",
    "Load equipment or goods upon request",
@@ -17,30 +22,13 @@
    "Clean relevant workstation"
   ],
   "requirements": [
-   "A qualification at NQF Level 02 as recognized by SAQA",
-   "Knowledge of cleaning equipment",
-   "Knowledge of health and safety measures",
-   "Knowledge of working procedures in respect of working environment",
-   "Basic numeracy",
-   "Basic interpersonal relationship",
-   "Basic literacy",
-   "Organising skills",
-   "Reference numbers to quote: S.4/3/9/174, S.4/3/9/222, S.4/3/9/214",
-   "Use the new Z83 form",
-   "Attach a detailed CV"
+   "A qualification at NQF Level 02 as recognized by SAQA"
   ],
   "documents": [
    "Z83 form",
-   "CV"
+   "detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for managing public works, roads and infrastructure in the province.",
-  "mistakes": [
-   "Not quoting the correct reference numbers. Include S.4/3/9/174, S.4/3/9/222, S.4/3/9/214 in your application.",
-   "Not using the new Z83 form. Use the latest version of the Z83 form as specified.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "verified": true,
- "rules": 2
+ "rules": 4
 }

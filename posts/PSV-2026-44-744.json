@@ -1,16 +1,19 @@
 {
  "id": "PSV-2026-44-744",
- "hash": "30f3ce4831e39aa5",
+ "hash": "43aea744125657b7",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-15",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring two Administrative Officer: Lease and Municipal Services posts. The posts are based in Vhembe district and Sekhukhune district. The role involves managing accommodation, leases, rentals, rates, and municipal services.",
-  "read_first": "Applicants must have a Grade 12/Matric certificate and a qualification at NQF Level 6 in Real Estate/BSc Property Studies/Property Valuation as recognized by SAQA. They must also have a valid Driver’s license, with the exception of applicants with disabilities.",
+ "problems": [
+  "not supported by the advert: Valid Driver’s license, with the exception of applicants with disabilities."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring two Administrative Officer: Lease and Municipal Services posts. These are permanent roles based in Vhembe and Sekhukhune districts.",
+  "read_first": "Applicants must have a Grade 12/Matric certificate and a qualification at NQF Level 6 in Real Estate/BSc Property Studies/Property Valuation. They must have at least 03 years’ experience in Property Management. A valid Driver’s license is required, except for applicants with disabilities.",
   "duties": [
    "Implement accommodation policy",
    "Implement accommodation plan",
@@ -19,14 +22,23 @@
    "Receive accommodation applications",
    "Compile accommodation status register",
    "Update allocation register",
+   "Implement lease policy",
    "Administer leases",
-   "Provide lease escalation report",
-   "Liaise with tenants on lease conditions"
+   "Provide lease escalation report"
   ],
   "requirements": [
    "Grade 12/Matric certificate",
-   "Qualification at NQF Level 6 in Real Estate/BSc Property Studies/Property Valuation as recognized by SAQA",
-   "Valid Driver’s license, with the exception of applicants with disabilities"
+   "Qualification at NQF Level 6 in Real Estate/BSc Property Studies/Property Valuation",
+   "At least 03 years’ experience in Property Management environment",
+   "Valid Driver’s license (except for applicants with disabilities)",
+   "Knowledge of relevant Public Service Acts, regulations and frameworks",
+   "Knowledge and understanding of policy analysis, development and interpretation",
+   "Government Immovable Asset Management Act of 2007",
+   "Provincial Infrastructure Delivery Management System",
+   "Provincial Land Administration Act, 1998",
+   "Spatial Planning and Land Use Management Act, 2013",
+   "Strategic capability and leadership",
+   "Problem solving and analysis, decision making, team leadership, creativity, financial management"
   ],
   "documents": [
    "Z83 form",
@@ -34,6 +46,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }
