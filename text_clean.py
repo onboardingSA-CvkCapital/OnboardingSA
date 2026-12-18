@@ -622,6 +622,20 @@ except ImportError:                                        # pragma: no cover
     province_of = lambda loc: ""
 
 
+def fix_ref_items(j):
+    """'Reference numbers to quote: DARDLEA/NKA/2026/12/110, vation and Construction Team': an item with no number is
+    a cut-off unit name, not a reference."""
+    about = j.get("about_role") or ""
+    m = re.search(r"^Reference numbers to quote:\s*(.+)$", about, re.M)
+    if not m:
+        return
+    items = [x.strip() for x in m.group(1).split(",")]
+    keep = [x.rstrip(" &") for x in items if re.search(r"\d", x)]
+    if keep and (len(keep) < len(items) or any(x.endswith("&") for x in items)) and all(len(x) < 60 for x in items):
+        line = ("Reference numbers to quote: " if len(keep) > 1 else "Reference number to quote: ") + ", ".join(keep)
+        j["about_role"] = about.replace(m.group(0), line, 1)
+
+
 def fix_ref_closing_glued(j):
     """'Reference number to quote: MOPANI - S.4/3/9/213, VHEMBE - Closing date: 30 December 2026': the advert's list
     of centre numbers was cut and ran into the closing date."""
@@ -782,6 +796,14 @@ def fix_employer(j):
         j["employer"] = "Department of Education (KwaZulu-Natal)"
         j["about_role"] = (j.get("about_role") or "").replace("Public Service (KwaZulu-Natal) is hiring",
                                                               "The Department of Education (KwaZulu-Natal) is hiring", 1)
+        return
+    m = re.match(r"Public Service \((.+)\)$", j.get("employer") or "")
+    if m:                                               # "Public Service (Northern Cape)" with "Post To: Department of Economic ..."
+        d = re.search(r"\b(Department of (?:the )?[A-Z][A-Za-z,&' ]+?)(?=\s*(?:P/?\s*Bag|Private Bag|,|\.|\(|$))", j.get("about_role") or "")
+        if d and len(d.group(1).split()) <= 9:
+            new = f"{d.group(1).strip()} ({m.group(1)})"
+            j["about_role"] = (j.get("about_role") or "").replace(f"Public Service ({m.group(1)}) is hiring", f"The {new} is hiring", 1)
+            j["employer"] = new
 
 
 def fix_province(j):
@@ -1499,6 +1521,7 @@ def _clean_once(j):
             j["location"] = "; ".join(segs)
     fix_ref_in_location(j)
     fix_ref_closing_glued(j)
+    fix_ref_items(j)
     fix_readvert_in_location(j)
     if re.search(r"\s*[,;]\s*$", j.get("location") or ""):     # "Sekhukhune District; Waterberg District ,"
         new = re.sub(r"[\s,;]+$", "", j["location"])
