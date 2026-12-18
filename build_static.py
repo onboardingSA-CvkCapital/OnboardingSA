@@ -307,7 +307,8 @@ def our_post(j):
         # degree or diploma and "Read this first" names no qualification, copy that line in.
         STRONG = (r"\bNQF\s*(?:level\s*)?0?[5-9]|\bdegree\b(?! of)|\bdiploma\b|bachelor|B\.?\s?Com\b|B\.?\s?Tech\b|\bLLB\b|"
                   r"honours|\bN[3-6]\b|post-?graduate|masters?\b|undergraduate|tertiary qualification")
-        q = next((l.strip() for l in (j.get("requirements") or "").split("\n") if re.search(STRONG, l, re.I)), "")
+        top = re.split(r"(?mi)^(?:Knowledge|Skills|Competencies|Generic|Technical|Personal Attributes|Core)\b[^\n]*$", j.get("requirements") or "", 1)[0]
+        q = next((l.strip() for l in top.split("\n") if re.search(STRONG, l, re.I)), "")   # the qualification block, not the skills list
         if q and post.get("read_first") and not OPTIONAL_WORDS.search(q) and len(q) < 300 and \
                 not re.search(STRONG + r"|\bR425\b|\bR683\b|\bM\.?Sc\b|\bB\.?Sc\b|\bMBCh?B\b|\bPhD\b|\bB\.?A\b|qualification (?:in|that allows)\b", post["read_first"], re.I):
             q = re.sub(r"^(?:An?|The)\s+", "", q.rstrip(". "))
