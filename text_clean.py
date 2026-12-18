@@ -920,8 +920,13 @@ def fix_category(j):
     if re.match(r"(?:HR|Human Resources?)\b", title) and cat != "HR":
         j["category"] = "HR"                              # "HR Registry Clerk: Security & Work Environment"
         return
-    if cat == "Security" and re.search(r"\binspector\b.*\bmin(?:e|ing)\b|\bmine\b.*\binspector\b|mine survey", title, re.I):
+    if cat == "Security" and re.search(r"\binspector\b.*\bmin(?:e|ing)\b|\bmine\b.*\binspector\b|mine survey|\bworks? inspector|building inspector", title, re.I):
         j["category"] = "Engineering"                     # "Inspector: Mine Surveying" works in mining, not security
+        return
+    if cat == "Engineering" and re.search(r"acquisition|procurement|supply chain|\bdemand\b|\bbids?\b|asset management|"
+                                          r"immovable asset|financial|budget", title, re.I) and \
+            not re.search(r"engineer|technician|technologist|artisan|surveyor|architect|project manager", title, re.I):
+        j["category"] = "Finance"                         # "Administrative Officer: Acquisition Management: Infrastructure"
         return
     if cat in ("Government", "Other", ""):                 # a fixed title can now be placed ("Quantity Surveyor")
         from scrape_dpsa import guess_category
@@ -1066,6 +1071,7 @@ def fix_place(j):
     new = re.sub(r"\s+-\s+\(", " (", new)                                 # "EL Museum - (KU-Gompo City)"
     new = re.sub(r"(?<=[a-z]) -(?=[A-Z])", " - ", new)                       # "Sekhukhune district -Lebowakgomo"
     new = re.sub(r"(?<=[a-z]) : (?=[A-Z])", ": ", new)                      # "Waterberg district : Roedtan"
+    new = re.sub(r":\s*\(([^()]+)\)(?=;|$)", r": \1", new)                  # "Capricorn district: (Electrical)"
     new = re.sub(r"-\s*(?=,|;|$)", "", new)                                  # "Pinetown District-"
     new = "; ".join(re.sub(r"\s*\)$", "", x.strip()) if x.count(")") > x.count("(") else x.strip()
                     for x in new.split(";")) if ";" in new else new          # "Waterberg East );"
@@ -1186,6 +1192,7 @@ def unglue(text):
     'Driver’s license.3 years’ experience' (two items glued at the full stop)."""
     text = re.sub(r"\bAbet\b", "ABET", text or "")
     text = re.sub(r"(?:(?<=SAQA)|(?<=[A-Za-z]\)))\.([A-Za-z])(?=[a-z]*[ :])", lambda m: ".\n" + m.group(1).upper(), text)   # "SAQA.at least"
+    text = re.sub(r"(?<=[A-Z])\.(?=(?:At least|A minimum|Minimum of|Experience)\b)", ".\n", text)        # "Grade A/B.At least 03 years"
     text = re.sub(r"\bSAQA (?=A qualification|Qualification as|An? (?:[Dd]iploma|[Dd]egree|relevant)|Valid driver)", "SAQA.\n", text)
     text = re.sub(r"(?<=\w) ,(?=[A-Za-z])", ", ", text)
     text = re.sub(r"\bGrade(\d)\b", r"Grade \1", text)
@@ -1349,8 +1356,11 @@ def _clean_once(j):
             else:
                 out.append(L[i]); i += 1
         j["responsibilities"] = "\n".join(out)
+    if j.get("requirements"):                               # "Knowledge of relevant Public Service Acts" / "Regulations and frameworks"
+        j["requirements"] = re.sub(r"\bActs\s*\n\s*Regulations and frameworks\b", "Acts, regulations and frameworks", j["requirements"])
+        j["requirements"] = re.sub(r"(?m)^-\s*(?=[A-Z])", "", j["requirements"])          # "-Assets Management procedures"
     if j.get("requirements"):                               # "LLB/B." / "Iuris/B.Proc": a degree name cut at its full stop
-        j["requirements"] = re.sub(r"(?<=/)([A-Z])\.\n(?=[A-Z][a-z]+)", r"\1.", j["requirements"])
+        j["requirements"] = re.sub(r"(?<=/)([A-Z])\.\n(?=[A-Z][a-z]+)(?!At least|Minimum|Experience)", r"\1.", j["requirements"])
     if j.get("requirements"):                               # "MS Outlook, word" / "Excel and PowerPoint" / "Literacy in virtual ..."
         j["requirements"] = re.sub(r"(MS Outlook, [Ww]ord)\s*\n\s*(Excel and PowerPoint)\s*\n\s*(Literacy in virtual meeting platforms)?",
                                    lambda m: m.group(1) + ", " + m.group(2) + (", " + m.group(3)[0].lower() + m.group(3)[1:] if m.group(3) else ""),

@@ -303,6 +303,21 @@ def our_post(j):
             code = re.search(r"\bcodes?\s*\(?\s*(EB|B|EC1|C1|EC|C|A1|A|08|10)\b", " ".join(req_lines), re.I)
             post["read_first"] = post["read_first"].rstrip() + " A valid driver's licence" + \
                 (f" (code {code.group(1).upper()})" if code else "") + " is required."
+        # The qualification asked for rules people out too: when the advert's first requirement names an NQF level,
+        # degree or diploma and "Read this first" names no qualification, copy that line in.
+        q = next((l.strip() for l in (j.get("requirements") or "").split("\n")
+                  if re.search(r"\bNQF\b|\bdegree\b(?! of)|\bdiploma\b|bachelor|B\.?\s?Com\b|B\.?\s?Tech\b|\bLLB\b|honours|\bN[3-6]\b", l, re.I)), "")
+        if q and re.search(r"grade 12|matric", post.get("read_first") or "", re.I) and \
+                not re.search(r"\bNQF\s*(?:level\s*)?[5-9]|\bdegree\b(?! of)|\bdiploma\b|bachelor|B\.?\s?Com\b|B\.?\s?Tech\b|\bLLB\b|honours|\bN[3-6]\b", q, re.I):
+            q = ""                                         # "NQF level 4/Grade 12": already said
+        if q and post.get("read_first") and not OPTIONAL_WORDS.search(q) and len(q) < 300 and \
+                not re.search(r"\bNQF\b|\bdegree|\bdiploma\b|bachelor|B\.?\s?Com\b|B\.?\s?Tech\b|\bLLB\b|honours|qualification|\bN[3-6]\b",
+                              post["read_first"], re.I):
+            q = re.sub(r"^(?:An?|The)\s+", "", q.rstrip(". "))
+            first = q.split(" ", 1)[0]
+            if re.fullmatch(r"(?:Degree|Diploma|Bachelor\w*|Relevant|Appropriate|Recognised|Recognized|Undergraduate|Minimum|Senior|National)\b.*", first):
+                q = q[0].lower() + q[1:]
+            post["read_first"] = post["read_first"].rstrip() + " The advert asks for: " + q + "."
         # An SMS post needs the Nyukela certificate: say so when the advert asks for it.
         if re.search(r"nyukela|pre-?entry (?:certificate|programme)|senior management (?:service )?pre-?entry",
                      j.get("requirements") or "", re.I) and post.get("read_first") \
