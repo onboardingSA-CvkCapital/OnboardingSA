@@ -1413,6 +1413,8 @@ def _clean_once(j):
         if isinstance(v, str) and v:
             new = strip_people(v)
             new = GLYPHS.sub("\n", new)
+            if k != "about_role":
+                new = re.sub(r"(?<=[a-z.])\s+[·•]\s+(?=[A-Z])", "\n", new)          # "the received quotation. · Issue purchase order"
             if scanned:
                 new = strip_ocr(new)
             if k == "about_role":
