@@ -1166,7 +1166,7 @@ def fix_place(j):
     new = re.sub(r"^These posts are based (?:on|at|in)\s+", "", new)          # "These posts are based on Technical and ..."
     new = re.sub(r"^(?:regional|district|head) offices?\s*:\s*", "", new)          # "regional offices: Limpopo Regional Office; ..."
     if ";" in new:                                                     # "...Museum (Vhembe District); (Mopani District Office)"
-        segs = [x.strip() for x in new.split(";")]
+        segs = [x.strip() for x in new.split(";") if not re.fullmatch(r"[A-Z0-9]*\d[A-Z0-9]*(?:/[A-Z0-9]+){2,}", x.strip())]   # "2026/ACSR71/NW"
         keep = []
         for i, x in enumerate(segs):
             m = re.fullmatch(r"\(([^()]+)\)(.*)", x)
@@ -1448,7 +1448,7 @@ def _clean_once(j):
             else:
                 new = re.sub(r"^\s*\(key result areas?/outputs?\)\s*:\s*", "", new, flags=re.I | re.M)
                 new = re.sub(r"\A\s*(?:Key\s+)?(?:Responsibilities|Duties|Requirements)\s*:?\s+(?=[A-Z])(?!Analysis|Gathering|Engineering|Management|Elicitation)", "", new)   # own heading
-                new = re.sub(r"^(?:Required|Essential|Ability|Advantageous|PLUS|Plus)\.?\s*$\n?", "", new, flags=re.M)   # stray word
+                new = re.sub(r"^(?:Required|Essential|Ability|Advantageous|PLUS|Plus|Job)\.?\s*$\n?", "", new, flags=re.M)   # stray word
                 new = re.sub(r"\s+PLUS\.?\s*$", ".", new, flags=re.M)                       # "Grade 12 (Senior Certificate) PLUS."
                 new = re.sub(r"^PLUS\s+(?=[A-Za-z])", "", new, flags=re.M)                      # "PLUS A Pre-entry SMS certificate"
                 new = re.sub(r"^(?:Knowledge|Core [Aa]nd Process)\.\s*$\n?", "", new, flags=re.M)     # a heading cut off its list
