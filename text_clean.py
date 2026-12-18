@@ -1686,12 +1686,14 @@ def _clean_once(j):
     if str(j.get("id", "")).startswith("eskom_") and ((j.get("location") or "") in ("International", "South Africa", "") or
                                                      (j.get("location") or "") in PROVINCES):
         m = re.search(r"Location: ([^\n]+)", j.get("about_role") or "")
-        place = next((x.strip() for x in re.split(r"[,/]|\s-\s", m.group(1)) if province_of(x.strip()) and
+        place = next((x.strip() for x in re.split(r"[,/]|\s-\s", m.group(1)) if province_of(x.strip()) in PROVINCES and
                       not re.search("|".join(PROVINCES) + r"|Province", x, re.I)), "") if m else ""
         if "Megawatt Park" in place:
             place = "Sunninghill"
         if place:                                           # "International" for a post at Megawatt Park, Sunninghill
             j["location"], j["province"] = place, province_of(place)
+        elif j.get("location") in ("International", "South Africa") and j.get("province") in PROVINCES:
+            j["location"] = j["province"]
     if str(j.get("id", "")).startswith("eskom_") and re.search(r"(?:Task Grade|Area of specialization|Business Unit):", j.get("about_role") or ""):
         a = re.sub(r"\s+(?=(?:Position/Task Grade|Task Grade|Area of specialization|Department|Business Unit|Location|"
                    r"Reference [Nn]umber|Closing Date|Division):\s?)", "\n", j["about_role"])    # one Eskom label per line
