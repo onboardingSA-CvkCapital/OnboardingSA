@@ -147,7 +147,7 @@ DOCS = [
     (r"\bfais\b", "Proof of FAIS accreditation or a FAIS-recognised qualification."),
     (r"nyukela|sms pre-?entry|senior management (?:service )?pre-?entry|pre-?entry (?:certificate|programme)|sms pre-?employment", "Your Nyukela certificate (SMS pre-entry programme of the National School of Government). It must be in hand before appointment."),
     (r"persal (?:certificate|course|training)", "Your PERSAL training certificate."),
-    (r"\bprdp\b|professional driv\w* permit", "Your professional driving permit (PrDP)."),
+    (r"\bprdp\b|\bpdp\b|professional driv\w* permit", "Your professional driving permit (PrDP)."),
     (r"first aid", "Your first aid certificate."),
     (r"operating certificate|operator\W?s? certificate|machine operator certificate", "Your operator's certificate for the machinery named in the advert."),
     (r"security clearance|subject to (?:a |security )?(?:vetting|screening)|security vetting", None),
