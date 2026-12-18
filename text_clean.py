@@ -834,6 +834,10 @@ def fix_province(j):
     if "other places listed in the official advert" in loc and not re.search(r"\((?:" + "|".join(PROVINCES) + r")\)$", j.get("employer") or ""):
         j["province"] = ""                                 # a national department's list of colleges: not one province
         return
+    m = re.fullmatch(r"([A-Z][\w' ]+?) (" + "|".join(PROVINCES) + r")(?:,\s*(?:" + "|".join(PROVINCES) + r"))?", loc.strip())
+    if m:                                                   # "Kuruman Northern Cape, Western Cape": the town's own province
+        j["about_role"] = (j.get("about_role") or "").replace(loc, m.group(1), 1)
+        j["location"], loc, j["province"] = m.group(1), m.group(1), m.group(2)
     prov = j.get("province") or ""
     if prov and loc.strip() != prov:                        # "Northern Suburbs (Western Cape), Western Cape": the page adds the province
         new = re.sub(r"\bC ape\b", "Cape", loc.strip())
@@ -844,7 +848,7 @@ def fix_province(j):
     if loc.strip() in PROVINCES:                            # "Store Manager (45hr) - Exact - Piketberg" filed as "Western Cape"
         segs = [x.strip() for x in (j.get("job_title") or "").split(" - ")]
         segs = [x for x in segs[1:] if x not in PROVINCES]
-        if len(segs) >= 2 and (province_of(segs[-1]) == loc.strip() or
+        if segs and (province_of(segs[-1]) == loc.strip() or len(segs) >= 2 and
                                (j.get("employer") == "TFG" and re.fullmatch(r"[A-Z][A-Za-z' ]{2,30}", segs[-1]))):
             new = segs[-1]
             j["about_role"] = (j.get("about_role") or "").replace(f"based in {loc.strip()}", f"based in {new}", 1)
@@ -1594,6 +1598,18 @@ def _clean_once(j):
             else:
                 out.append(L[i]); i += 1
         j["responsibilities"] = "\n".join(out)
+    for k in ("requirements", "responsibilities", "about_role"):
+        if j.get(k):                                        # "Qualifications & Exprience" (TFG heading typo)
+            j[k] = re.sub(r"\bExprience\b", "Experience", j[k])
+    role = re.split(r" - ", j.get("job_title") or "")[0].strip()
+    about = j.get("about_role") or ""
+    m = re.search(r"\bis hiring an? (.+?)(?=, based| in |\.|$)", about.split("\n")[0])
+    if role and m and m.group(1) != role and m.group(1).lower() == role.lower():   # "a Head Of Mechanic" for "Head of Mechanic"
+        j["about_role"] = about.replace(m.group(0), m.group(0).replace(m.group(1), role), 1)
+    m = re.match(r"(?:TFG|.+?) \((.+?)\) is hiring", about)
+    if m and re.search(r"\s-\s*[A-Z]", m.group(1)):            # "TFG (Sneaker Factory -Philippi)": the brand, not the store
+        brand = re.split(r"\s-\s*", m.group(1))[0].strip()
+        j["about_role"] = (j.get("about_role") or "").replace("(" + m.group(1) + ")", "(" + brand + ")", 1)
     for k in ("requirements", "responsibilities"):          # "...and will" / "require weekends": a line broken mid-sentence
         if j.get(k):
             j[k] = re.sub(r"(?<=[a-z,])\n(?=[a-z])", " ", j[k])
