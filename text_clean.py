@@ -834,7 +834,7 @@ def fix_province(j):
     if "other places listed in the official advert" in loc and not re.search(r"\((?:" + "|".join(PROVINCES) + r")\)$", j.get("employer") or ""):
         j["province"] = ""                                 # a national department's list of colleges: not one province
         return
-    m = re.fullmatch(r"([A-Z][\w' ]+?) (" + "|".join(PROVINCES) + r")(?:,\s*(?:" + "|".join(PROVINCES) + r"))?", loc.strip())
+    m = re.fullmatch(r"([A-Z][\w' ]+?)(?: -)? (" + "|".join(PROVINCES) + r")(?:,\s*(?:" + "|".join(PROVINCES) + r"))?", loc.strip())
     if m:                                                   # "Kuruman Northern Cape, Western Cape": the town's own province
         j["about_role"] = (j.get("about_role") or "").replace(loc, m.group(1), 1)
         j["location"], loc, j["province"] = m.group(1), m.group(1), m.group(2)
@@ -1598,6 +1598,10 @@ def _clean_once(j):
             else:
                 out.append(L[i]); i += 1
         j["responsibilities"] = "\n".join(out)
+    resp = j.get("responsibilities") or ""
+    if re.match(r"(?:Competencies and )?Behaviou?rs?\b[^\n]*:\n", resp, re.I):    # TFG: behaviours are not duties
+        j["requirements"] = ((j.get("requirements") or "").rstrip() + "\n" + resp).strip()
+        j["responsibilities"] = ""
     for k in ("requirements", "responsibilities", "about_role"):
         if j.get(k):                                        # "Qualifications & Exprience" (TFG heading typo)
             j[k] = re.sub(r"\bExprience\b", "Experience", j[k])

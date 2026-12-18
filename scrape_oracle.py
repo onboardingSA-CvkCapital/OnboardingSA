@@ -77,8 +77,14 @@ def build_row(cfg, x, columns):
             "nw": "North West", "nc": "Northern Cape", "lp": "Limpopo", "mp": "Mpumalanga"}
     tail = []
     for p in (parts[2:] if len(parts) >= 3 else []):
+        m = re.fullmatch(r"(.+?)\s+(" + "|".join(PROV.values()) + r")", p)
+        if m:                                          # "Kuruman Northern Cape"
+            p, region = m.group(1), m.group(2)
+            if p not in tail:
+                tail.append(p)
+            continue
         if p.lower() in PROV or p.lower() in abbr or p in PROV.values():
-            region = region or PROV.get(p.lower()) or abbr.get(p.lower()) or p
+            region = PROV.get(p.lower()) or abbr.get(p.lower()) or p     # the title names the store's province
             continue
         if p not in tail:
             tail.append(p)

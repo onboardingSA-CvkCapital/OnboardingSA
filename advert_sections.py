@@ -46,7 +46,7 @@ def lines_of(desc):
 
 def sections(desc, skip=None):
     """Return (about, duties, requirements) as lists of lines. `skip` is an optional regex of company boilerplate lines."""
-    about, resp, req, pre, body, sec = [], [], [], [], [], None
+    about, resp, req, pre, body, lead, sec = [], [], [], [], [], [], None
     for t, bold in lines_of(desc):
         if re.fullmatch(r"(#\S+\s*)+", t):
             continue                                   # hashtags such as #LI-AA1
@@ -82,6 +82,8 @@ def sections(desc, skip=None):
             continue
         if sec != "stop":
             body.append(t)
+        if sec is None:
+            lead.append(t)
         if sec is None and len(t) > 60:
             pre.append(t)                              # text before the first heading: usually the role summary
         elif sec == "about":
@@ -95,6 +97,10 @@ def sections(desc, skip=None):
             lst.pop()
     if not resp and not req:
         return body, resp, req                         # no headings we know: keep the whole advert text as written
+    if not about and resp and re.match(r"(competencies and )?behaviou?rs?\b", resp[0], re.I):
+        # TFG: the duties are written before any heading we know and the first known heading is "Behaviours":
+        # keep the opening text as written, and file the behaviours with the requirements
+        return lead[:40], [], req + resp
     return (about or pre[-2:]), resp, req
 
 
