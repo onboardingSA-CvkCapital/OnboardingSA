@@ -386,10 +386,11 @@ def fix_salary(j):
         j["salary"] = sal = new
         about = j["about_role"]
         nums = nums[:1]
-    if nums and min(nums) >= 60_000 and re.fullmatch(r"R[\d,]+(?:\s+to\s+R[\d,]+)?", sal.strip()):
-        new = sal.strip() + " a year"                          # a public-service package is yearly
+    ml = re.fullmatch(r"(R[\d,]+(?:\s+to\s+R[\d,]+)?)(\s*\(Level \d+\))?", sal.strip())
+    if nums and min(nums) >= 60_000 and ml:
+        new = ml.group(1) + " a year" + (ml.group(2) or "")    # a public-service package is yearly
         j["salary"] = new
-        j["about_role"] = re.sub(re.escape(sal.strip()) + r"(?!\s*a\s*(?:year|month))", new, about, count=1)
+        j["about_role"] = re.sub(re.escape(ml.group(1)) + r"(?!\s*a\s*(?:year|month))", ml.group(1) + " a year", about, count=1)
 
 
 def fix_salary_line(j):
@@ -478,6 +479,7 @@ def fix_summary(j):
     new = re.sub(r"\b(hiring \d+) \d+\s*:\s*", r"\1 ", new)          # "hiring 8 5 : Professional Nurse ... posts"
     new = re.sub(r"\b(internships? in) \d+\s*:\s*", r"\1 ", new)
     new = re.sub(r"is offering an internship in ((?:\w+ ){0,4}Internship)\b", r"is offering a \1", new)   # "an internship in Pharmacist Internship"
+    new = re.sub(r"(\bhiring \d+ .*?\b\w{3,}(?:or|er|ist|ant|ent|ian|se|cer|rk))s posts\b", r"\1 posts", new)   # "4 Sport Coordinators posts"
     new = re.sub(r"\bhiring an? ([aeiouAEIOU])", r"hiring an \1", new)
     new = re.sub(r"\bhiring a ([FHLMNRSX][A-Z]{1,5}\b)", r"hiring an \1", new)        # "an HR Registry Clerk"
     new = re.sub(r"\bhiring an (?![FHLMNRSX][A-Z]{1,5}\b)([^aeiouAEIOU\d])", r"hiring a \1", new)
@@ -1092,6 +1094,27 @@ def fix_place(j):
         j["location"] = loc = loc2
     new = re.sub(r"\s*[,\-]\s*;\s*|\s*;\s*(?=[,)])", ", ", loc).replace(", )", ")")
     new = re.sub(r"[\s.,;]+$", "", new).strip()
+    def _nested(m):                                                    # "(Mopani; District; (Vhembe Library); (X Library))"
+        outside = set(re.findall(r"[a-z]{3,}", (m.string[:m.start()] + m.string[m.end():]).lower()))
+        parts = []
+        for p in (x.strip() for x in m.group(1).split(";")):
+            if "(" in p or ")" in p:                                   # a centre in brackets: keep it unless named already
+                p = p.strip("() ")
+                w = set(re.findall(r"[a-z]{3,}", p.lower()))
+                if not w or len(w & outside) / len(w) >= 0.6:
+                    continue
+            if p:
+                parts.append(p)
+        out = []
+        for p in parts:
+            if out and re.fullmatch(r"District|Municipality|Region|Office", p):
+                out[-1] += " " + p
+            else:
+                out.append(p)
+        return " (" + "; ".join(out) + ")" if out else ""
+    new = re.sub(r"\s*\(((?:[^()]*\([^()]*\))+[^()]*)\)", _nested, new)
+    if new.startswith("(") and re.fullmatch(r"[();A-Za-z \-]+", new):          # "(Mopani District); (Waterberg District; ...)"
+        new = re.sub(r"\s*;\s*", "; ", new.replace("(", "").replace(")", "")).strip("; ")
     new = re.sub(r"\s*\(\s*[Xx]\s*\d+\s*;?\s*Posts?\s*\)", "", new)            # "Kimberley (X1; Post); Seshego": before the ';' split
     new = re.sub(r"\s*\(\s*[Xx]\s*\d+\s*;?\s*Posts?\s*;\s*([^()]*)\)?\s*$", r"; \1", new)   # "Kimberley (X1; Post; Seshego)"
     new = re.sub(r"\s*\(\s*[Xx]\s*\d+\s*;?\s*Posts?\s+(and other places[^()]*)\)?\s*$", r" \1", new)
