@@ -232,7 +232,8 @@ def documents(j, src, extra=()):
                 tail = next((v for k, v in OPTIONAL_NOTE.items() if line.startswith(k)), ", if you have one")
                 line = line.rstrip(".") + tail + " (the advert lists it as an advantage)."
             else:
-                tail = next((v for k, v in OPTIONAL_NOTE.items() if line.startswith(k) and k in ("Your RE5",)), "")
+                later = any(re.search(r"within|obtain|willing|complete|write", lines[i], re.I) for i in hits)
+                tail = next((v for k, v in OPTIONAL_NOTE.items() if line.startswith(k) and k in ("Your RE5",) and later), "")
                 line = line.rstrip(".") + tail + "."
         if line not in items:
             items.append(line)
