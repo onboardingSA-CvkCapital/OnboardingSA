@@ -1624,7 +1624,7 @@ def _clean_once(j):
                 out.append(L[i]); i += 1
         j["responsibilities"] = "\n".join(out)
     resp = j.get("responsibilities") or ""
-    if re.match(r"(?:Competencies and )?Behaviou?rs?\b[^\n]*:\n", resp, re.I):    # TFG: behaviours are not duties
+    if re.match(r"(?:(?:Competencies and )?Behaviou?rs?\b[^\n]*|Speciali[sz]ed Requirements):\n", resp, re.I):    # TFG: behaviours are not duties
         j["requirements"] = ((j.get("requirements") or "").rstrip() + "\n" + resp).strip()
         j["responsibilities"] = ""
     for k in ("requirements", "responsibilities", "about_role"):
@@ -1634,6 +1634,7 @@ def _clean_once(j):
         j["about_role"] = re.sub(r"\s+\|\s+((?:Fixed[- ]term |Temporary )?Contract|Temporary|Part[- ]time)(?=, based|\.)", r" (\1)", j["about_role"], count=1, flags=re.I)
     if j.get("requirements"):
         j["requirements"] = re.sub(r"\bSap erp\b", "SAP ERP", j["requirements"])
+        j["requirements"] = re.sub(r"(?<=[a-z]) (?=Able to [a-z])", "\n", j["requirements"])   # "...Clothing Industry Able to operate"
     for k in TEXT:
         if isinstance(j.get(k), str):
             j[k] = re.sub(r"\bPrefrence\b", "Preference", j[k])
