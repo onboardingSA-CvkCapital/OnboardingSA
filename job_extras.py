@@ -180,7 +180,7 @@ def _optional(line, pat):
     ms = list(re.finditer(pat, line, re.I))
     if not ms:
         return bool(OPTIONAL.search(line))
-    bounds = [x.end() for x in re.finditer(r"[.;]\s|\.(?=\d)|,\s*(?:plus|and)\b|\bplus\b|,\s+(?=[A-Z])|,\s+(?=at least|minimum|with\b|coupled|and\b)", line)]
+    bounds = [x.end() for x in re.finditer(r"[.;]\s|\.(?=\d)|,\s*(?:plus|and)\b|\bplus\b|,\s+(?=[A-Z])|,\s+(?=at least|minimum|with\b|coupled|and\b|(?:relevant |work |appropriate )?experience\b)", line)]
     for k, m in enumerate(ms):
         start = max([0] + [b for b in bounds if b <= m.start()])
         # the next mention that is a separate item ("Diploma/Undergraduate NQF Level 6" is one item; "..., a Bachelor's

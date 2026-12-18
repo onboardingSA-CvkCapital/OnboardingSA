@@ -946,7 +946,7 @@ def fix_category(j):
         j["category"] = new if new not in ("Internship", "Government", "Other", "") else (
             "Education" if re.search(r"learner|college|school", title, re.I) else "Government")
         return
-    if cat != "General Worker" and (re.match(r"(?:General Worker|Cleaner|Groundsman|Gardener|Handyman)\b", title)
+    if cat != "General Worker" and (re.match(r"(?:General Worker|General Assistant|Cleaner|Groundsman|Gardener|Handyman)\b", title)
                                     or re.search(r"\b(?:foreman|supervisor)\b.*\bcleaning\b|\bcleaning and grounds\b|^road worker\b|^food (?:aide?|service)", title, re.I)):
         j["category"] = "General Worker"                  # "General Worker: Assets, Disposal and Financial Systems"
         return
