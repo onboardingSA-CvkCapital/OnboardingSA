@@ -157,7 +157,8 @@ REGISTER = ("SANC", "HPCSA", "SACE", "SACSSP", "ECSA", "SAPC", "PSIRA", "SACPCMP
 OPTIONAL = re.compile(r"advantage|preferab|preferred|preference will be given|desir|beneficial|\bideal|recommended|would be nice|not essential|"
                       r"if (?:you are |applicable|available)|where applicable|\bmay\b", re.I)
 # a unit or a service, not a requirement: "Driving License Card Account", "driving licence testing"
-NOT_LICENCE = re.compile(r"driving licen[cs]e card account|\bdlca\b|licen[cs]e (?:testing|centre|card)|driving licen[cs]e test", re.I)
+NOT_LICENCE = re.compile(r"driving licen[cs]e card account|\bdlca\b|licen[cs]e (?:testing|centre|card)|driving licen[cs]e test|"
+                         r"(?:certified )?copies of (?:all )?qualifications[^.]{0,80}driver", re.I)   # the shortlist note, not a requirement
 OPTIONAL_NOTE = {"Your RE5": ", if you have passed it", "Proof of FAIS": ", if you have one", "Your first aid": ", if you have one"}
 
 
@@ -198,6 +199,12 @@ def documents(j, src, extra=()):
         hits = [i for i, l in enumerate(lines) if re.search(pat, l, re.I)]
         if pat.startswith("driver"):
             hits = [i for i in hits if not NOT_LICENCE.search(lines[i])]
+        if pat.startswith("nyukela"):                             # the shared SMS note in every DFFE/DPSA advert
+            sms = re.search(r"\b(?:Deputy Director[- ]General|Chief Director|Director)\b", j.get("job_title") or "") and \
+                not re.search(r"\bDeputy Director\b(?![- ]General)", j.get("job_title") or "") or \
+                re.search(r"Level 1[3-6]\b", j.get("salary") or "")
+            if not sms and not re.search(pat, j.get("requirements") or "", re.I):
+                continue
         if not hits or (line or "").startswith("Your NQF level 4") and any(x.startswith("Your Grade 12") for x in items):
             continue
         optional = all(_optional(lines[i], pat) for i in hits)

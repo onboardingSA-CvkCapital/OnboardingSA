@@ -933,8 +933,12 @@ def fix_category(j):
             "Education" if re.search(r"learner|college|school", title, re.I) else "Government")
         return
     if cat != "General Worker" and (re.match(r"(?:General Worker|Cleaner|Groundsman|Gardener|Handyman)\b", title)
-                                    or re.search(r"\b(?:foreman|supervisor)\b.*\bcleaning\b|\bcleaning and grounds\b|^road worker\b", title, re.I)):
+                                    or re.search(r"\b(?:foreman|supervisor)\b.*\bcleaning\b|\bcleaning and grounds\b|^road worker\b|^food (?:aide?|service)", title, re.I)):
         j["category"] = "General Worker"                  # "General Worker: Assets, Disposal and Financial Systems"
+        return
+    if cat == "Education" and re.match(r"(?:Deputy |Chief )?Director\b", title) and \
+            not re.search(r"education|school|college|university|higher", (j.get("employer") or "") + " " + title, re.I):
+        j["category"] = "Management"                      # "Chief Director: Research, Training and Capacity Building"
         return
     if cat == "Admin" and re.match(r"(?:Deputy |Chief )?Director(?:[ -]General)?\b|Head of\b", title):
         j["category"] = "Management"                      # "Director General: Limpopo Provincial Administration"
@@ -1113,6 +1117,22 @@ def fix_place(j):
                 out.append(p)
         return " (" + "; ".join(out) + ")" if out else ""
     new = re.sub(r"\s*\(((?:[^()]*\([^()]*\))+[^()]*)\)", _nested, new)
+    new = re.sub(r"^These posts are based (?:on|at|in)\s+", "", new)          # "These posts are based on Technical and ..."
+    if ";" in new:                                                     # "...Museum (Vhembe District); (Mopani District Office)"
+        segs = [x.strip() for x in new.split(";")]
+        keep = []
+        for i, x in enumerate(segs):
+            m = re.fullmatch(r"\(([^()]+)\)(.*)", x)
+            if m and i:
+                w = set(re.findall(r"[a-z]{3,}", m.group(1).lower()))
+                rest = set(re.findall(r"[a-z]{3,}", " ".join(segs[:i]).lower()))
+                if w and len(w & rest) / len(w) >= 0.6:
+                    if m.group(2).strip():
+                        keep[-1] += " " + m.group(2).strip()
+                    continue
+                x = (m.group(1) + " " + m.group(2)).strip()
+            keep.append(x)
+        new = "; ".join(keep)
     if new.startswith("(") and re.fullmatch(r"[();A-Za-z \-]+", new):          # "(Mopani District); (Waterberg District; ...)"
         new = re.sub(r"\s*;\s*", "; ", new.replace("(", "").replace(")", "")).strip("; ")
     new = re.sub(r"\s*\(\s*[Xx]\s*\d+\s*;?\s*Posts?\s*\)", "", new)            # "Kimberley (X1; Post); Seshego": before the ';' split
