@@ -1464,6 +1464,8 @@ def _clean_once(j):
     if j.get("requirements"):                               # "Knowledge of relevant Public Service Acts" / "Regulations and frameworks"
         j["requirements"] = re.sub(r"\bActs\s*\n\s*Regulations and frameworks\b", "Acts, regulations and frameworks", j["requirements"])
         j["requirements"] = re.sub(r"(?m)^-\s*(?=[A-Z])", "", j["requirements"])          # "-Assets Management procedures"
+        j["requirements"] = re.sub(r"\bGrade(\d{1,2})\b", r"Grade \1", j["requirements"])      # "Grade10/ABET"
+        j["requirements"] = re.sub(r"(?<=[a-z]) (?=(?:Basic|Sound|Good|Excellent|Strong) (?:knowledge|understanding|communication)\b)", ".\n", j["requirements"])   # "...require it Basic knowledge of"
         j["requirements"] = re.sub(r"\b(Post[- ]?Graduate|Advanced|National|Higher)\s*\n\s*(Diploma|Degree|Certificate)\b", r"\1 \2", j["requirements"])
         j["requirements"] = re.sub(r"(?<=[a-z]{3})\.\s+(must|should|candidates|applicants)\b", lambda m: ".\n" + m.group(1).capitalize(), j["requirements"])   # "Animal Health. must be registered"
         j["requirements"] = re.sub(r"(?m)^(Knowledge|Skills|Competencies)\s*:\s*(?=\1\b)", "", j["requirements"])   # "Knowledge: Knowledge and ..."
