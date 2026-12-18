@@ -576,6 +576,7 @@ def fix_title(j):
                       ("Administrative Office(?=:)", "Administrative Officer"), (r"\bComplianc\b", "Compliance")):
         t = re.sub(rf"\b{bad}\b", good, t)                   # misspelt titles ("Quantity Surveyour")
     t = re.sub(r"\((\d)ohrs?\)", r"(\g<1>0hr)", t)                   # "Floor Supervisor (4ohr)"
+    t = re.sub(r"\s+\|\s+((?:Fixed[- ]term |Temporary )?Contract|Temporary|Part[- ]time)$", r" (\1)", t, flags=re.I)  # "Clerk | Fixed-term Contract"
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)   # "IGR, MPP, Rr"
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)
     body = " ".join(str(j.get(k) or "") for k in ("about_role", "responsibilities", "requirements"))
@@ -849,6 +850,7 @@ def fix_province(j):
     if loc.strip() in PROVINCES:                            # "Store Manager (45hr) - Exact - Piketberg" filed as "Western Cape"
         segs = [x.strip() for x in (j.get("job_title") or "").split(" - ")]
         segs = [x for x in segs[1:] if x not in PROVINCES]
+        segs = ["Cape Town" if x in ("CPT", "Cpt") else "Johannesburg" if x in ("JHB", "Jhb") else x for x in segs]
         if segs and (province_of(segs[-1]) == loc.strip() or len(segs) >= 2 and
                                (j.get("employer") == "TFG" and re.fullmatch(r"[A-Z][A-Za-z' ]{2,30}", segs[-1]))):
             new = segs[-1]
@@ -1606,6 +1608,10 @@ def _clean_once(j):
     for k in ("requirements", "responsibilities", "about_role"):
         if j.get(k):                                        # "Qualifications & Exprience" (TFG heading typo)
             j[k] = re.sub(r"\bExprience\b", "Experience", j[k])
+    if j.get("about_role"):
+        j["about_role"] = re.sub(r"\s+\|\s+((?:Fixed[- ]term |Temporary )?Contract|Temporary|Part[- ]time)(?=, based|\.)", r" (\1)", j["about_role"], count=1, flags=re.I)
+    if j.get("requirements"):
+        j["requirements"] = re.sub(r"\bSap erp\b", "SAP ERP", j["requirements"])
     if j.get("about_role"):
         j["about_role"] = re.sub(r"\((\d)ohrs?\)", r"(\g<1>0hr)", re.sub(r"\bC ape\b", "Cape", j["about_role"]))
     role = re.split(r" - ", j.get("job_title") or "")[0].strip()
