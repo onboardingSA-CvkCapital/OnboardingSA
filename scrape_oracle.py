@@ -67,7 +67,18 @@ def build_row(cfg, x, columns):
     from sa_places import province_of
     from scrape_dpsa import guess_category
     from advert_sections import sections
-    desc = "\n".join(x.get(k) or "" for k in ("ExternalDescriptionStr", "ExternalResponsibilitiesStr", "ExternalQualificationsStr"))
+    from advert_sections import lines_of, H_ABOUT, H_RESP, H_REQ, H_STOP
+
+    def labelled(field, label):
+        # Oracle keeps duties and qualifications in their own fields, often with no heading in the text:
+        # give such a field its own heading, or its lines are taken for the introduction and all but two are lost
+        v = x.get(field) or ""
+        first = next(iter(lines_of(v)), ("", False))[0].rstrip(":.").strip()
+        if not v.strip() or any(h.match(first) for h in (H_ABOUT, H_RESP, H_REQ, H_STOP)):
+            return v
+        return f"<p><strong>{label}</strong></p>" + v
+    desc = "\n".join([x.get("ExternalDescriptionStr") or "", labelled("ExternalResponsibilitiesStr", "Responsibilities"),
+                      labelled("ExternalQualificationsStr", "Requirements")])
     about, resp, req = sections(desc, re.compile(cfg["skip"], re.I))
     title = re.sub(r"\s+", " ", x.get("Title") or "").strip()
     parts = [p.strip() for p in re.split(r"\s+-\s+", title) if p.strip()]

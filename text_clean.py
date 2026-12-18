@@ -572,9 +572,10 @@ def fix_title(j):
     t = re.sub(r":\s([a-z]{2,4})$", lambda m: ": " + m.group(1).upper(), t)   # a short lowercase unit is an acronym (MID)
     for bad, good in (("Surveyour", "Surveyor"), ("Investement", "Investment"), ("Accomodation", "Accommodation"),
                       ("Technican", "Technician"), ("Clek", "Clerk"), ("Intergovermental", "Intergovernmental"),
-                      ("Remuniration", "Remuneration"), ("Offcer", "Officer"), ("Patroler", "Patroller"), ("Ennvironmental", "Environmental"), ("^Unior", "Junior"), ("^Ecretary", "Secretary"), ("Assest", "Assets"), ("Adolencent", "Adolescent"),
+                      ("Remuniration", "Remuneration"), ("Offcer", "Officer"), ("Patroler", "Patroller"), ("Ennvironmental", "Environmental"), ("^Unior", "Junior"), ("^Ecretary", "Secretary"), ("Assest", "Assets"), ("Adolencent", "Adolescent"), (r"\bC ape\b", "Cape"),
                       ("Administrative Office(?=:)", "Administrative Officer"), (r"\bComplianc\b", "Compliance")):
         t = re.sub(rf"\b{bad}\b", good, t)                   # misspelt titles ("Quantity Surveyour")
+    t = re.sub(r"\((\d)ohrs?\)", r"(\g<1>0hr)", t)                   # "Floor Supervisor (4ohr)"
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)   # "IGR, MPP, Rr"
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)
     body = " ".join(str(j.get(k) or "") for k in ("about_role", "responsibilities", "requirements"))
@@ -1605,6 +1606,8 @@ def _clean_once(j):
     for k in ("requirements", "responsibilities", "about_role"):
         if j.get(k):                                        # "Qualifications & Exprience" (TFG heading typo)
             j[k] = re.sub(r"\bExprience\b", "Experience", j[k])
+    if j.get("about_role"):
+        j["about_role"] = re.sub(r"\((\d)ohrs?\)", r"(\g<1>0hr)", re.sub(r"\bC ape\b", "Cape", j["about_role"]))
     role = re.split(r" - ", j.get("job_title") or "")[0].strip()
     about = j.get("about_role") or ""
     m = re.search(r"\bis hiring an? (.+?)(?=, based| in |\.|$)", about.split("\n")[0])
