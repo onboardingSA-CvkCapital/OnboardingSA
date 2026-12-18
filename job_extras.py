@@ -182,7 +182,9 @@ def _optional(line, pat):
     bounds = [x.end() for x in re.finditer(r"[.;]\s|\.(?=\d)|,\s*(?:plus|and)\b|\bplus\b|,\s+(?=[A-Z])|,\s+(?=at least|minimum|with\b|coupled|and\b)", line)]
     for k, m in enumerate(ms):
         start = max([0] + [b for b in bounds if b <= m.start()])
-        nxt = ms[k + 1].start() if k + 1 < len(ms) else len(line)
+        # the next mention that is a separate item ("Diploma/Undergraduate NQF Level 6" is one item; "..., a Bachelor's
+        # Degree will be an added advantage" is another)
+        nxt = next((ms[i].start() for i in range(k + 1, len(ms)) if ms[i].start() - ms[i - 1].end() > 25), len(line))
         end = min([nxt] + [b for b in bounds if b > m.end()])
         if not OPTIONAL.search(line[start:end]):
             return False
