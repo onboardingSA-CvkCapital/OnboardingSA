@@ -149,6 +149,7 @@ DOCS = [
     (r"persal (?:certificate|course|training)", "Your PERSAL training certificate."),
     (r"\bprdp\b|professional driv\w* permit", "Your professional driving permit (PrDP)."),
     (r"first aid", "Your first aid certificate."),
+    (r"operating certificate|operator\W?s? certificate|machine operator certificate", "Your operator's certificate for the machinery named in the advert."),
     (r"security clearance|subject to (?:a |security )?(?:vetting|screening)|security vetting", None),
 ]
 REGISTER = ("SANC", "HPCSA", "SACE", "SACSSP", "ECSA", "SAPC", "PSIRA", "SACPCMP", "SACNASP", "EAPASA", "EAPA-SA", "SACPVP", "SACAP", "SAVC",

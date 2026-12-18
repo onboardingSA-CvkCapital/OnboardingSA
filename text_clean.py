@@ -930,7 +930,8 @@ def fix_category(j):
         j["category"] = new if new not in ("Internship", "Government", "Other", "") else (
             "Education" if re.search(r"learner|college|school", title, re.I) else "Government")
         return
-    if cat != "General Worker" and re.match(r"(?:General Worker|Cleaner|Groundsman|Gardener|Handyman)\b", title):
+    if cat != "General Worker" and (re.match(r"(?:General Worker|Cleaner|Groundsman|Gardener|Handyman)\b", title)
+                                    or re.search(r"\b(?:foreman|supervisor)\b.*\bcleaning\b|\bcleaning and grounds\b|^road worker\b", title, re.I)):
         j["category"] = "General Worker"                  # "General Worker: Assets, Disposal and Financial Systems"
         return
     if cat == "Admin" and re.match(r"(?:Deputy |Chief )?Director(?:[ -]General)?\b|Head of\b", title):
@@ -1389,6 +1390,7 @@ def _clean_once(j):
     if j.get("requirements"):                               # "Knowledge of relevant Public Service Acts" / "Regulations and frameworks"
         j["requirements"] = re.sub(r"\bActs\s*\n\s*Regulations and frameworks\b", "Acts, regulations and frameworks", j["requirements"])
         j["requirements"] = re.sub(r"(?m)^-\s*(?=[A-Z])", "", j["requirements"])          # "-Assets Management procedures"
+        j["requirements"] = re.sub(r"(?m)^(Knowledge|Skills|Competencies)\s*:\s*(?=\1\b)", "", j["requirements"])   # "Knowledge: Knowledge and ..."
     if j.get("requirements"):                               # "LLB/B." / "Iuris/B.Proc": a degree name cut at its full stop
         j["requirements"] = re.sub(r"(?<=/)([A-Z])\.\n(?=[A-Z][a-z]+)(?!At least|Minimum|Experience)", r"\1.", j["requirements"])
     if j.get("requirements"):                               # "MS Outlook, word" / "Excel and PowerPoint" / "Literacy in virtual ..."
