@@ -119,9 +119,9 @@ def what_it_pays(j, src):
 
 
 DOCS = [
-    (r"driver.?s?\s*licen[cs]e|driving licen[cs]e", None),
+    (r"driver\W{0,2}s?\W{0,2}\s*licen[cs]e|driving licen[cs]e", None),
     (r"\b(grade\s*12|matric|national senior certificate|nsc)\b", "Your Grade 12 (matric) certificate."),
-    (r"\b(degree|diploma|bachelor|b\.?tech|nqf\s*(level\s*)?0?[5-9]|national diploma|honours|masters?)\b", "Your post-school qualification certificate and academic record."),
+    (r"\b(degree|diploma|bachelor|b\.?tech|nqf\s*(level\s*)?0?[5-9]|national diploma|honours|masters?|n[4-6])\b", "Your post-school qualification certificate and academic record."),
     (r"\bnqf\s*(?:level\s*)?0?4\b", "Your NQF level 4 certificate (Grade 12 or an equivalent qualification)."),
     (r"\bgrade\s*(?:8|9|10|11)\b|\babet\b|\baet\b", "Your highest school report or ABET/AET certificate (the advert asks for a level below Grade 12)."),
     (r"\b(sanc|nursing council)\b", "Proof of registration with the South African Nursing Council (SANC)."),

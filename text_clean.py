@@ -833,6 +833,12 @@ def fix_province(j):
     if "other places listed in the official advert" in loc and not re.search(r"\((?:" + "|".join(PROVINCES) + r")\)$", j.get("employer") or ""):
         j["province"] = ""                                 # a national department's list of colleges: not one province
         return
+    if not loc.strip():                                     # "BDR Pipeline (Hartswater)" with no location
+        m = re.search(r"\(([A-Z][A-Za-z' -]{2,30})\)\s*$", j.get("job_title") or "")
+        if m and province_of(m.group(1)):
+            j["location"], loc = m.group(1), m.group(1)
+            if not j.get("province"):
+                j["province"] = province_of(m.group(1))
     named = [p for p in PROVINCES if p.lower() in loc.lower()]
     if len(named) >= 2:                                    # "Limpopo, Mpumalanga and North West region"
         j["province"] = ""
@@ -974,13 +980,48 @@ FALSE_CATEGORY = {                     # category given by a keyword that means 
 }
 
 
+PUBLIC_EMPLOYER = r"department|office of|public service|municipal|province|government|\bsaps\b|police|national prosecuting|court"
+CATEGORY_ALIASES = {
+    "Administration": "Admin", "Secretarial": "Admin", "Business Support Services": "Admin", "Human Resources": "HR",
+    "Electrical Engineering": "Engineering", "Engineering, Technical, Production and Manufacturing": "Engineering",
+    "Energy and Power Engineering": "Engineering", "Electronic Engineer": "Engineering", "Maintenance": "Engineering",
+    "Construction Engineering/Civil Engineering": "Engineering", "Chemical , Petrochemical, Oil and Gas": "Engineering",
+    "Quality Assurance": "Engineering", "Construction, Design, Architecture and Property": "Engineering", "Mining": "Engineering",
+    "Construction Project Management": "Management", "Management/Projects": "Management", "General Management": "Management",
+    "IT-Management": "IT", "Telecommunication and Mobile Systems": "IT", "Financial Management": "Finance",
+    "Compliance, Security and Auditing": "Finance", "Contracts Management": "Finance",
+    "Health, Fitness, Medical and Optometry": "Medical", "Nursing Staff": "Medical",
+    "Customer Service": "Sales", "Retail Operations": "Sales", "Marketing": "Sales",
+}
+COMPANY_RULES = [                                           # company job titles the public-service rules do not know
+    ("Internship", r"\bintern(?:s|ship)?\b|graduate|learnership|bursar|trainee|apprentice|\bYES\b|youth"),
+    ("Sales", r"\bsales\b|\bBDR\b|business development|account (?:manager|executive)|merchandis|\bretail\b|store manager|"
+              r"floor supervisor|stockroom|furniture consultant|"
+              r"cashier|teller|banker|consultant: sales|advisor|adviser|broker|customer service|client service|call centre"),
+    ("IT", r"developer|software|\bdata\b|\bIT\b|network|cyber|\bsystems?\b|devops|cloud|\bSAP\b|analytics|digital|"
+           r"business analyst|technical specialist"),
+    ("Engineering", r"engineer|artisan|technician|technologist|millwright|electrician|fitter|maintenance|mechanic|machine|"
+                    r"instrument|boilermaker|welder|operator|process|production|plant|metallurg|geolog|surveyor|miner\b|mining|"
+                    r"shift (?:boss|supervisor)|chemist|laboratory|quality|\bQA\b|packaging|brew|SHEQ|safety|machinist|"
+                    r"upholster|pattern|assembly|foreman|material handler"),
+    ("Finance", r"account|financ|audit|credit|actuar|tax|treasury|payroll|procure|buyer|risk|invest|underwrit|claims|"
+                r"lending|banking|commercial portfolio|acquisitions"),
+    ("HR", r"\bHR\b|human|talent|recruit|people|learning and development|payroll|\bER consultant|reward"),
+    ("Logistics", r"driver|chauffeur|warehouse|logistic|supply chain|distribution|dispatch|fleet|transport|planner|allocator"),
+    ("Legal", r"legal|compliance|attorney|counsel|company secretar"),
+    ("Management", r"manager|head of|director|\blead\b|executive|chief|superintendent|team leader|channel head|\bEVP\b|project management"),
+    ("Admin", r"admin|clerk|assistant|coordinator|secretar|receptionist|office"),
+]
+
+
 def fix_category(j):
     cat, title = j.get("category") or "", j.get("job_title") or ""
     if re.search(r"\banimal health\b|\bveterinar|^environmental (?:control )?officer|\bbiodiversity officer|\bnature conservation",
                  title, re.I) and cat != "Agriculture":
         j["category"] = "Agriculture"                     # "Animal Health Technician" is not a medical post
         return
-    if cat == "Internship" and (j.get("employment_type") or "") not in ("Internship", "Learnership"):
+    if cat == "Internship" and (j.get("employment_type") or "") not in ("Internship", "Learnership") and \
+            re.search(PUBLIC_EMPLOYER, j.get("employer") or "", re.I):
         from scrape_dpsa import guess_category              # "Deputy Director: Learner Support" is not an internship
         bare = re.sub(r"\blearner\w*|\bintern\w*|\bgraduate\w*|\btrainee\w*", "", title, flags=re.I)
         new = guess_category(bare, j.get("employer", ""))
@@ -1040,6 +1081,23 @@ def fix_category(j):
         if re.search(r"\bQA\b|\bQC\b|quality|welding|electrical|mechanical|plumbing|building", title, re.I):
             new = "Engineering"
         j["category"] = new if new not in ("Security", "Other", "") else "Government"
+        return
+    if cat in CATEGORY_ALIASES:                             # company sites' own names: one filter list for the whole site
+        j["category"] = cat = CATEGORY_ALIASES[cat]
+    if cat and not re.search(PUBLIC_EMPLOYER, j.get("employer") or "", re.I):
+        for c, pat in (("Internship", dict(COMPANY_RULES)["Internship"]), ("Security", r"protection services|security officer|\bguard\b"),
+                       ("IT", r"\bcyber\b")):
+            if c != cat and re.search(pat, title, re.I):
+                j["category"] = c                           # "Graduate in Training (GIT)" filed as "Administration" by the site
+                return
+    if not cat or (cat == "Other" and not re.search(PUBLIC_EMPLOYER, j.get("employer") or "", re.I)):
+        new = next((c for c, pat in COMPANY_RULES if re.search(pat, title, re.I)), "")
+        if not new:                                         # company adverts with no category: place them by title
+            from scrape_dpsa import guess_category
+            new = guess_category(title, j.get("employer", ""))
+            if new == "Government" and not re.search(PUBLIC_EMPLOYER, j.get("employer") or "", re.I):
+                new = "Other"
+        j["category"] = new
         return
     if cat in ("Government", "Other", ""):                 # a fixed title can now be placed ("Quantity Surveyor")
         from scrape_dpsa import guess_category
@@ -1531,7 +1589,7 @@ def _clean_once(j):
         j["requirements"] = re.sub(r"\bKnowledge,\s+(?=Knowledge of)", "", j["requirements"])
         j["requirements"] = re.sub(r"(?<=[a-z])\s+\|\s+(?=[A-Z])", "\n", j["requirements"])         # "community structures | Good communication"
         j["requirements"] = re.sub(r"(?<!\d)\s*\.(?=\d{1,2}\s*(?:-\s*\d+\s*)?years)", ".\n", j["requirements"])   # "(NQF level and credits) .3 years' experience"
-        j["requirements"] = re.sub(r"(?<=[a-z])(?<!\band)(?<!\bor)(?<!\bwith)(?<!\bplus)(?<!\bas) (?=A valid driver)", ".\n", j["requirements"])   # "...should be supervisory A valid driver's licence"
+        j["requirements"] = re.sub(r"(?<=[a-z])(?<!\band)(?<!\bor)(?<!\bwith)(?<!\bplus)(?<!\bas) (?=A valid driver|Valid (?:unendorsed )?(?:[Cc]ode|driver))", ".\n", j["requirements"])   # "...should be supervisory A valid driver's licence"
         j["requirements"] = re.sub(r"(?<=[a-z]{3})\.\s+(?=\d{1,2}\s*(?:-\s*\d+\s*)?years)", ".\n", j["requirements"])   # "majoring in Finance. 5 years' experience"
         j["requirements"] = re.sub(r"(?<=[a-z]) (?=(?:Basic|Sound|Good|Excellent|Strong) (?:knowledge|understanding|communication)\b)", ".\n", j["requirements"])   # "...require it Basic knowledge of"
         j["requirements"] = re.sub(r"\b(Post[- ]?Graduate|Advanced|National|Higher)\s*\n\s*(Diploma|Degree|Certificate)\b", r"\1 \2", j["requirements"])
