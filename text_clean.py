@@ -453,6 +453,11 @@ def fix_summary(j):
             return "\x00"
         return rest
     about = re.sub(r"(?mi)^\(\s*(?:X\s*)?\d+\s*(?:X\s*)?POSTS?\s*\)[ \t]*(.*)$", _count, about).replace("\x00\n", "").replace("\x00", "")
+    def _unit(m):                                      # "Sub Directorate: Veterinary Clinical Services" already in the summary
+        u = m.group(1).strip().rstrip(".").lower()
+        return "\x00" if u in (first0 + " " + (j.get("job_title") or "")).lower() else m.group(0)
+    about = re.sub(r"(?m)^(?:Sub[- ]?)?(?:Chief )?(?:Directorate|Division|Component|Unit|Branch)\s*:\s*([^\n]+)$", _unit, about)
+    about = about.replace("\x00\n", "").replace("\x00", "")
     if about != (j.get("about_role") or ""):
         j["about_role"] = about
     first = about.split("\n", 1)[0]
@@ -551,6 +556,7 @@ def fix_title(j):
     t = re.sub(r"\bB-?Bbee\b", "B-BBEE", t)
     t = re.sub(r"\bKwazulu[- ]Natal\b", "KwaZulu-Natal", t)
     t = re.sub(r"\bGisc\b", "GISc", t)
+    t = re.sub(r"\bGrade ([A-D1-4])[’'](?=\s)", r"Grade \1", t)             # "Grade A’ Ruminants"
     t = re.sub(r"\s*:(?=[A-Za-z])", ": ", t)                    # "Construction Project Manager:mid", "Director :Pharmaceutical"
     t = re.sub(r"\s+:\s", ": ", t)
     t = re.sub(r":\s([a-z]{2,4})$", lambda m: ": " + m.group(1).upper(), t)   # a short lowercase unit is an acronym (MID)
