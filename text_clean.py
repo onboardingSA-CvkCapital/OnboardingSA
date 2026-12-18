@@ -559,6 +559,9 @@ def fix_title(j):
     t = re.sub(r"\bKwazulu[- ]Natal\b", "KwaZulu-Natal", t)
     t = re.sub(r"\bGisc\b", "GISc", t)
     t = re.sub(r"\s*\(These posts are based [^)]*\)?", "", t)                    # "Principal (These posts are based in Community)"
+    t = re.sub(r":?\s*\((?:\d+ Years? )?Contract Position Available[^)]*\)", "", t)   # ": (2 Years Contract Position Available- 2 Positions Available)"
+    t = re.sub(r"\s*-\s*\d+ Positions? Available(?=\))", "", t)                   # "(Specialised Production- 4 Positions Available)"
+    t = re.sub(r"^Principal \(TVET\) Colleges:.*$", "Principal: TVET Colleges", t)     # "Principal (TVET) Colleges: Tshwane North TVET"
     ini = "".join(w[0] for w in re.findall(r"\b[A-Z][a-z]+", j.get("employer") or "") if w not in ("And", "Of", "The"))
     if len(ini) >= 3:
         t = re.sub(r"\((" + ini[0] + ini[1:].lower() + r")\)", "(" + ini + ")", t)   # "(Gtac)" for Government Technical Advisory Centre
@@ -800,6 +803,11 @@ def fix_employer(j):
         j["about_role"] = (j.get("about_role") or "").replace("Public Service (KwaZulu-Natal) is hiring",
                                                               "The Department of Education (KwaZulu-Natal) is hiring", 1)
         return
+    e = j.get("employer") or ""
+    if re.match(r"Department of the (?!Premier\b)[A-Z]", e):        # "Department of the Local Government (Western Cape)"
+        new = e.replace("Department of the ", "Department of ", 1)
+        j["about_role"] = (j.get("about_role") or "").replace(e, new)
+        j["employer"] = new
     m = re.match(r"Public Service \((.+)\)$", j.get("employer") or "")
     if m:                                               # "Public Service (Northern Cape)" with "Post To: Department of Economic ..."
         d = re.search(r"\b(Department of (?:the )?[A-Z][A-Za-z,&' ]+?)(?=\s*(?:P/?\s*Bag|Private Bag|,|\.|\(|$))", j.get("about_role") or "")
@@ -822,6 +830,9 @@ def fix_province(j):
         loc = "Kimberley"
     # Several centres in different provinces ("Bellville; Durban"): name each province and set none,
     # so the job is not filed under one province it only partly belongs to.
+    if "other places listed in the official advert" in loc and not re.search(r"\((?:" + "|".join(PROVINCES) + r")\)$", j.get("employer") or ""):
+        j["province"] = ""                                 # a national department's list of colleges: not one province
+        return
     named = [p for p in PROVINCES if p.lower() in loc.lower()]
     if len(named) >= 2:                                    # "Limpopo, Mpumalanga and North West region"
         j["province"] = ""
@@ -965,7 +976,7 @@ FALSE_CATEGORY = {                     # category given by a keyword that means 
 
 def fix_category(j):
     cat, title = j.get("category") or "", j.get("job_title") or ""
-    if re.search(r"\banimal health\b|\bveterinar|^environmental officer|\bbiodiversity officer|\bnature conservation",
+    if re.search(r"\banimal health\b|\bveterinar|^environmental (?:control )?officer|\bbiodiversity officer|\bnature conservation",
                  title, re.I) and cat != "Agriculture":
         j["category"] = "Agriculture"                     # "Animal Health Technician" is not a medical post
         return
@@ -1183,6 +1194,8 @@ def fix_place(j):
     for ac in re.findall(r"\(([A-Z]{2,5})\)", new):                     # "(CET) Colleges: KZN Cet College"
         new = re.sub(rf"\b{ac[0]}{ac[1:].lower()}\b", ac, new)
     new = re.sub(r"^These posts are based (?:on|at|in)\s+", "", new)          # "These posts are based on Technical and ..."
+    new = re.sub(r"^Technical and Vocational Education and Training;\s*", "", new)
+    new = re.sub(r"^\(([A-Z]{2,5})\)\s+", r"\1 ", new)
     new = re.sub(r"^(?:regional|district|head) offices?\s*:\s*", "", new)          # "regional offices: Limpopo Regional Office; ..."
     if ";" in new:                                                     # "...Museum (Vhembe District); (Mopani District Office)"
         segs = [x.strip() for x in new.split(";") if not re.fullmatch(r"[A-Z0-9]*\d[A-Z0-9]*(?:/[A-Z0-9]+){2,}", x.strip())]   # "2026/ACSR71/NW"
