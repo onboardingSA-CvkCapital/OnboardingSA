@@ -124,7 +124,7 @@ DOCS = [
     (r"\b(degree|diploma|bachelor|b\.?tech|nqf\s*(level\s*)?0?[5-9]|national diploma|honours|masters?)\b", "Your post-school qualification certificate and academic record."),
     (r"\bnqf\s*(?:level\s*)?0?4\b", "Your NQF level 4 certificate (Grade 12 or an equivalent qualification)."),
     (r"\b(sanc|nursing council)\b", "Proof of registration with the South African Nursing Council (SANC)."),
-    (r"\bhpcsa\b|health professions council", "Proof of registration with the Health Professions Council of South Africa (HPCSA)."),
+    (r"\bhpcsa\b|health professions? council", "Proof of registration with the Health Professions Council of South Africa (HPCSA)."),
     (r"\bsace\b|council for educators", "Proof of registration with the South African Council for Educators (SACE)."),
     (r"\bsacssp\b|social service professions", "Proof of registration with the South African Council for Social Service Professions (SACSSP)."),
     (r"\becsa\b|engineering council", "Proof of registration with the Engineering Council of South Africa (ECSA)."),
