@@ -115,6 +115,35 @@ def same_post_split(jobs):
     return [j for j in jobs if id(j) not in drop]
 
 
+def same_listing_twice(jobs):
+    """A company advert listed twice under one reference ('Junior Chemical Plant Operator' and
+    'Junior Chemical Plant Operator/ Chemical Plant Operator/Senior ...'): same employer, reference, place,
+    closing date and requirements. Keep the copy whose title names the most posts."""
+    groups = {}
+    for j in jobs:
+        ref = str(j.get("reference_no") or "").strip()
+        if not ref or str(j.get("id", "")).startswith(("PSV-", "KZN")):
+            continue
+        key = (norm(j.get("employer")), ref, norm(j.get("location")), j.get("closing_date"), norm(j.get("requirements")))
+        groups.setdefault(key, []).append(j)
+    # the same advert posted twice under two references ('intern-supply-chain-quality-control' and '...-2'):
+    # same employer, title, place and the very same text. Keep the newest.
+    for j in jobs:
+        if str(j.get("id", "")).startswith(("PSV-", "KZN")):
+            continue
+        body = norm(" ".join(str(j.get(k) or "") for k in ("about_role", "responsibilities", "requirements")))
+        if len(body) < 200:
+            continue
+        key = ("same-text", norm(j.get("employer")), norm(j.get("job_title")), norm(j.get("location")), body)
+        groups.setdefault(key, []).append(j)
+    drop = set()
+    for g in groups.values():
+        if len(g) > 1:
+            best = max(g, key=lambda j: (len(j.get("job_title") or ""), len(j.get("responsibilities") or ""), j.get("posted_date") or ""))
+            drop.update(id(x) for x in g if x is not best)
+    return [j for j in jobs if id(j) not in drop]
+
+
 def readvertised(jobs):
     """A post advertised again in a later circular (same employer, same reference, same title) replaces the
     earlier copy: the new advert often adds requirements, so the old page would show outdated ones.
@@ -201,6 +230,11 @@ def distinguish_titles(jobs):
             if not multi or (all(units) and len(set(units)) == len(units)):
                 labels = units
         if len(set(labels)) < 2:
+            # nothing else tells two company posts apart: their own reference numbers do
+            refs = [re.sub(r"^[a-z]+_", "", str(j.get("reference_no") or "")) for j in group]
+            if all(re.fullmatch(r"[A-Z][A-Z0-9]*[-_]?[A-Z0-9-]*\d[A-Z0-9-]*", r) for r in refs) and len(set(refs)) == len(refs) and not any(str(j.get("id", "")).startswith(("PSV-", "KZN")) for j in group):
+                labels = ["Ref " + r for r in refs]
+        if len(set(labels)) < 2:
             continue
         for j, d in zip(group, labels):
             if d and d.isupper() and len(d) > 12:                # "VRYHEID DISTRICT HOSPITAL"
@@ -232,6 +266,7 @@ def main():
         kept.append(j)
 
     kept = same_post_split(kept)
+    kept = same_listing_twice(kept)
     kept = same_post_elsewhere(kept)
     kept = readvertised(kept)
     kept = distinguish_titles(kept)
