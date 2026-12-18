@@ -571,14 +571,14 @@ def fix_title(j):
     t = re.sub(r":\s([a-z]{2,4})$", lambda m: ": " + m.group(1).upper(), t)   # a short lowercase unit is an acronym (MID)
     for bad, good in (("Surveyour", "Surveyor"), ("Investement", "Investment"), ("Accomodation", "Accommodation"),
                       ("Technican", "Technician"), ("Clek", "Clerk"), ("Intergovermental", "Intergovernmental"),
-                      ("Remuniration", "Remuneration"), ("Offcer", "Officer"), ("Patroler", "Patroller"), ("Ennvironmental", "Environmental"), ("^Unior", "Junior"), ("^Ecretary", "Secretary"), ("Assest", "Assets"),
+                      ("Remuniration", "Remuneration"), ("Offcer", "Officer"), ("Patroler", "Patroller"), ("Ennvironmental", "Environmental"), ("^Unior", "Junior"), ("^Ecretary", "Secretary"), ("Assest", "Assets"), ("Adolencent", "Adolescent"),
                       ("Administrative Office(?=:)", "Administrative Officer"), (r"\bComplianc\b", "Compliance")):
         t = re.sub(rf"\b{bad}\b", good, t)                   # misspelt titles ("Quantity Surveyour")
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)   # "IGR, MPP, Rr"
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)
     body = " ".join(str(j.get(k) or "") for k in ("about_role", "responsibilities", "requirements"))
     COMMON = {"Head", "Unit", "Area", "Data", "Main", "Desk", "Fleet", "Pay", "Bid", "Art", "Arts", "Law", "Land", "Port", "Care"}
-    t = re.sub(r"\b([A-Z][a-z]{2,3})\b(?= System| Controller| Officer| Clerk| Administrator)",   # "Bas System Controller" when the advert says BAS
+    t = re.sub(r"\b([A-Z][a-z]{2,4})\b(?= System| Controller| Officer| Clerk| Administrator)",   # "Bas System Controller" when the advert says BAS
                lambda m: m.group(1).upper() if m.group(1) not in COMMON and
                len(re.findall(rf"\b{m.group(1).upper()}\b", " ".join(str(j.get(k) or "") for k in ("responsibilities", "requirements")))) >= 2
                else m.group(1), t)
@@ -1016,6 +1016,13 @@ def fix_category(j):
             not re.search(r"engineer|technician|technologist|artisan|surveyor|architect|project manager", title, re.I):
         j["category"] = "Finance"                         # "Administrative Officer: Acquisition Management: Infrastructure"
         return
+    if cat == "Security" and re.match(r"Administrati(?:ve|on) (?:Officer|Clerk)\b", title) and \
+            not re.search(r"\bpsira\b|firearm", j.get("requirements") or "", re.I):
+        j["category"] = "Admin"                           # "Administrative Officer: Security Support Services and Accommodation"
+        return
+    if cat in ("Government", "Other", "") and re.search(r"\bregistrar\b", title, re.I) and re.search(r"\bhealth\b", j.get("employer") or "", re.I):
+        j["category"] = "Medical"                         # "Senior Registrar (Sub-Specialty)" in a health department
+        return
     if cat == "Medical" and re.search(r"\bmuseum\b", title, re.I):
         j["category"] = "Government"                      # "Museum Assistant: Cape Medical Museum"
         return
@@ -1037,7 +1044,9 @@ def fix_category(j):
     if cat in ("Government", "Other", ""):                 # a fixed title can now be placed ("Quantity Surveyor")
         from scrape_dpsa import guess_category
         new = guess_category(title, j.get("employer", ""))
-        if new == "Medical" and re.search(r"\bmuseum\b", title, re.I):
+        if new == "Medical" and re.search(r"\bmuseum\b", title, re.I) or \
+                new == "Security" and re.match(r"Administrati(?:ve|on) (?:Officer|Clerk)\b", title) and \
+                not re.search(r"\bpsira\b|firearm", j.get("requirements") or "", re.I):
             return                                          # see "Museum Assistant" above
         if new == "Security" and re.search(r"\binspector\b", title, re.I) and \
                 not re.search(r"security|police|traffic|firearm|correctional|investigat|vetting|protection|law enforcement|provincial inspector", title, re.I):
