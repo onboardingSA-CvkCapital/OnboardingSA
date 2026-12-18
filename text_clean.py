@@ -562,11 +562,14 @@ def fix_title(j):
     body = " ".join(str(j.get(k) or "") for k in ("about_role", "responsibilities", "requirements"))
     t = re.sub(r"\b([A-Z][a-z]{2,5})\b",                    # "Assistant Director: Mcep" when the advert says "(MCEP)"
                lambda m: m.group(1).upper() if re.search(rf"\({m.group(1).upper()}\)", body) else m.group(1), t)
-    mx = re.search(r"\s*\(\s*[Xx]\s*(\d+)\s*Posts?\s*\)", t)                  # "... Monitoring (X2 Posts)"
+    mx = re.search(r"\s*\(\s*[Xx]\s*(\d+)\s*Posts?\s*\)|\s+[Xx]\s?(\d{1,2})$", t)   # "... Monitoring (X2 Posts)", "Administration Clerk X5"
+    if mx and not mx.group(1) and not re.search(r"\bhiring an? " + re.escape(o) + r"(?=[,.]| in )", j.get("about_role") or ""):
+        mx = None                                              # no summary to carry the count: keep "X6" in the title
     if mx:
-        t = (t[:mx.start()] + t[mx.end():]).strip()
-        j["about_role"] = re.sub(r"\bhiring an? " + re.escape(o) + r"(?=[,.])",
-                                 f"hiring {mx.group(1)} {t} posts", j.get("about_role") or "", count=1)
+        nposts = mx.group(1) or mx.group(2)
+        t = (t[:mx.start()] + t[mx.end():]).strip(" -")
+        j["about_role"] = re.sub(r"\bhiring an? " + re.escape(o) + r"(?=[,.]| in )",
+                                 f"hiring {nposts} {t} posts", j.get("about_role") or "", count=1)
         o2 = o
     m = re.search(r"\s*\(Ref(?:erence)?\.?\s*(?:No\.?)?\s*:\s*([^)]+)\)", t)      # "Wage Administrator (Ref: Wage-Admin)"
     if not m:                                                  # "Asset Services No: Coghsta 71/26"
@@ -601,6 +604,22 @@ try:
     from sa_places import province_of
 except ImportError:                                        # pragma: no cover
     province_of = lambda loc: ""
+
+
+def fix_ref_closing_glued(j):
+    """'Reference number to quote: MOPANI - S.4/3/9/213, VHEMBE - Closing date: 30 December 2026': the advert's list
+    of centre numbers was cut and ran into the closing date."""
+    about = j.get("about_role") or ""
+    m = re.search(r"^(Reference numbers? to quote:.*?)[,;]?\s*(Closing date:.*)$", about, re.M)
+    if not m:
+        return
+    ref, close = m.group(1).rstrip(" ,;"), m.group(2)
+    cut = re.search(r"[,;]\s*[A-Z][A-Za-z ]{2,30}\s*-\s*$", ref)
+    if cut:
+        ref = ref[:cut.start()].rstrip(" ,;") + ". The other centres' numbers are in the official advert."
+        ref = re.sub(r"^Reference number to quote:", "Reference numbers to quote:", ref)
+    about = about.replace(m.group(0), ref + "\n" + close, 1)
+    j["about_role"] = about
 
 
 def fix_ref_in_location(j):
@@ -1399,6 +1418,7 @@ def _clean_once(j):
             j["about_role"] = (j.get("about_role") or "").replace(j["location"], "; ".join(segs))
             j["location"] = "; ".join(segs)
     fix_ref_in_location(j)
+    fix_ref_closing_glued(j)
     fix_readvert_in_location(j)
     if re.search(r"\s*[,;]\s*$", j.get("location") or ""):     # "Sekhukhune District; Waterberg District ,"
         new = re.sub(r"[\s,;]+$", "", j["location"])

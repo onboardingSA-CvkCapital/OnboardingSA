@@ -184,6 +184,8 @@ def distinguish_titles(jobs):
         if len(set(labels)) < 2:
             continue
         for j, d in zip(group, labels):
+            if d and d.isupper() and len(d) > 12:                # "VRYHEID DISTRICT HOSPITAL"
+                d = " ".join(w if len(w) <= 3 else w.title() for w in d.split())
             if d and d.lower() not in j["job_title"].lower():
                 j["job_title"] = f"{j['job_title']} ({d})"
     return jobs
