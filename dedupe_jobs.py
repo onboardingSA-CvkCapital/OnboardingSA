@@ -126,6 +126,25 @@ def drop_talent_pools(jobs):
     return kept
 
 
+ASKS_MONEY = re.compile(r"[^.\n]*\b(?:pay|payment|deposit|transfer)\b[^.\n]{0,60}\b(?:fee|R\s?\d[\d ,]*)\b[^.\n]{0,60}"
+                        r"\b(?:appl\w+|register\w*|registration|training|uniform|interview|secure|placement)\b[^.\n]*", re.I)
+
+
+def drop_money_requests(jobs):
+    """Our editorial policy: real employers never charge you to apply, so an advert that asks applicants to pay
+    (a fee to apply, register, train or secure a place) is not listed. 'No fee is charged' does not count."""
+    kept = []
+    for j in jobs:
+        hits = [m.group(0) for k in ("about_role", "requirements", "responsibilities")
+                for m in ASKS_MONEY.finditer(str(j.get(k) or ""))
+                if not re.search(r"\b(?:no|not|never|free|without)\b", m.group(0), re.I)]
+        if hits:
+            print(f"  asks applicants for money, not listed: {j.get('id')} {hits[0][:80]}", file=sys.stderr)
+        else:
+            kept.append(j)
+    return kept
+
+
 def same_listing_twice(jobs):
     """A company advert listed twice under one reference ('Junior Chemical Plant Operator' and
     'Junior Chemical Plant Operator/ Chemical Plant Operator/Senior ...'): same employer, reference, place,
@@ -277,6 +296,7 @@ def main():
         kept.append(j)
 
     kept = drop_talent_pools(kept)
+    kept = drop_money_requests(kept)
     kept = same_post_split(kept)
     kept = same_listing_twice(kept)
     kept = same_post_elsewhere(kept)

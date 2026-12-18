@@ -614,6 +614,9 @@ def render(j):
 
     sections=""
     if post:
+        sections+=('<p class="post-src" style="font-size:13px;color:var(--muted);margin:0 0 6px">Summary written by OnboardingSA '
+                   'from the official advert, drafted with an AI language model and checked against the advert. '
+                   'The requirements are the advert\'s own.</p>')
         sections+=(f'<div class="section"><p>{esc(post["intro"])}</p>'
                    f'<p><strong>Read this first:</strong> {esc(post["read_first"])}</p></div>')
         sections+='<div class="section"><h2>What the role involves</h2><ul>'+li_items(post["duties"])+'</ul></div>'
