@@ -343,6 +343,8 @@ def fix_ref_without_number(j):
         return                                             # "Wage-Admin" is a whole reference, not one cut short
     mm = re.fullmatch(r"([A-Z]{4,})\s+\d{1,2}|([A-Z]{3}:)\s*\d{1,2}|(OTP:? ?\d{1,2}/\d{2}|[A-Z]{2,}:? ?[\d/]*\d(?=/$))/?",
                       m.group(1).strip()) if m else None   # "OTP: 11", "OTP: 11/26", "OTP: 11/" were cut short
+    if not mm and m:                                       # "NWP/OOP/2026/": the number after the last slash is missing
+        mm = re.fullmatch(r"((?:[A-Z]{2,}/)+20\d\d)/", m.group(1).strip())
     if mm:                                                 # "DARDEA 18": cut before "/12/26"
         j["about_role"] = about.replace(m.group(0), "Reference number to quote: copy it from the official advert "
                                         f"(it starts with {(mm.group(1) or mm.group(2) or mm.group(3)).rstrip(':')}).")
@@ -976,7 +978,7 @@ def fix_category(j):
             not re.search(r"education|school|college|university|higher", (j.get("employer") or "") + " " + title, re.I):
         j["category"] = "Management"                      # "Chief Director: Research, Training and Capacity Building"
         return
-    if cat != "Admin" and re.match(r"(?:Secretary|Personal Assistant|Receptionist|Typist)\b", title):
+    if cat != "Admin" and re.match(r"(?:Secretary|Personal Assistant|Receptionist|Typist|Call Centre (?:Operator|Agent))\b", title):
         j["category"] = "Admin"                           # "Secretary: Chief Financial Officer (CFO)"
         return
     if cat == "Admin" and re.match(r"(?:Deputy |Chief )?Director(?:[ -]General)?\b|Head of\b", title):
@@ -1487,6 +1489,8 @@ def _clean_once(j):
         j["requirements"] = re.sub(r"\bActs\s*\n\s*Regulations and frameworks\b", "Acts, regulations and frameworks", j["requirements"])
         j["requirements"] = re.sub(r"(?m)^-\s*(?=[A-Z])", "", j["requirements"])          # "-Assets Management procedures"
         j["requirements"] = re.sub(r"\bGrade(\d{1,2})\b", r"Grade \1", j["requirements"])      # "Grade10/ABET"
+        j["requirements"] = re.sub(r"\bKnowledge,\s+(?=Knowledge of)", "", j["requirements"])
+        j["requirements"] = re.sub(r"(?<=[a-z])\s+\|\s+(?=[A-Z])", "\n", j["requirements"])         # "community structures | Good communication"
         j["requirements"] = re.sub(r"(?<!\d)\s*\.(?=\d{1,2}\s*(?:-\s*\d+\s*)?years)", ".\n", j["requirements"])   # "(NQF level and credits) .3 years' experience"
         j["requirements"] = re.sub(r"(?<=[a-z])(?<!\band)(?<!\bor)(?<!\bwith)(?<!\bplus)(?<!\bas) (?=A valid driver)", ".\n", j["requirements"])   # "...should be supervisory A valid driver's licence"
         j["requirements"] = re.sub(r"(?<=[a-z]{3})\.\s+(?=\d{1,2}\s*(?:-\s*\d+\s*)?years)", ".\n", j["requirements"])   # "majoring in Finance. 5 years' experience"
