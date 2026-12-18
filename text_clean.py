@@ -928,9 +928,20 @@ def fix_category(j):
             not re.search(r"engineer|technician|technologist|artisan|surveyor|architect|project manager", title, re.I):
         j["category"] = "Finance"                         # "Administrative Officer: Acquisition Management: Infrastructure"
         return
+    if cat == "Security" and re.search(r"\binspector\b", title, re.I) and \
+            not re.search(r"security|police|traffic|firearm|correctional|investigat|vetting|protection|law enforcement|provincial inspector", title, re.I):
+        from scrape_dpsa import guess_category              # "Property Inspector" inspects houses, not people
+        new = guess_category(re.sub(r"\binspector\b", "", title, flags=re.I), j.get("employer", ""))
+        if re.search(r"\bQA\b|\bQC\b|quality|welding|electrical|mechanical|plumbing|building", title, re.I):
+            new = "Engineering"
+        j["category"] = new if new not in ("Security", "Other", "") else "Government"
+        return
     if cat in ("Government", "Other", ""):                 # a fixed title can now be placed ("Quantity Surveyor")
         from scrape_dpsa import guess_category
         new = guess_category(title, j.get("employer", ""))
+        if new == "Security" and re.search(r"\binspector\b", title, re.I) and \
+                not re.search(r"security|police|traffic|firearm|correctional|investigat|vetting|protection|law enforcement|provincial inspector", title, re.I):
+            return                                          # see "Property Inspector" above
         if new not in ("Government", "Other", ""):
             j["category"] = new
         return

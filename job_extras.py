@@ -121,7 +121,8 @@ def what_it_pays(j, src):
 DOCS = [
     (r"driver.?s?\s*licen[cs]e|driving licen[cs]e", None),
     (r"\b(grade\s*12|matric|national senior certificate|nsc)\b", "Your Grade 12 (matric) certificate."),
-    (r"\b(degree|diploma|bachelor|b\.?tech|nqf\s*(level\s*)?[5-9]|national diploma|honours|masters?)\b", "Your post-school qualification certificate and academic record."),
+    (r"\b(degree|diploma|bachelor|b\.?tech|nqf\s*(level\s*)?0?[5-9]|national diploma|honours|masters?)\b", "Your post-school qualification certificate and academic record."),
+    (r"\bnqf\s*(?:level\s*)?0?4\b", "Your NQF level 4 certificate (Grade 12 or an equivalent qualification)."),
     (r"\b(sanc|nursing council)\b", "Proof of registration with the South African Nursing Council (SANC)."),
     (r"\bhpcsa\b|health professions council", "Proof of registration with the Health Professions Council of South Africa (HPCSA)."),
     (r"\bsace\b|council for educators", "Proof of registration with the South African Council for Educators (SACE)."),
@@ -196,7 +197,7 @@ def documents(j, src, extra=()):
         hits = [i for i, l in enumerate(lines) if re.search(pat, l, re.I)]
         if pat.startswith("driver"):
             hits = [i for i in hits if not NOT_LICENCE.search(lines[i])]
-        if not hits:
+        if not hits or (line or "").startswith("Your NQF level 4") and any(x.startswith("Your Grade 12") for x in items):
             continue
         optional = all(_optional(lines[i], pat) for i in hits)
         if pat.startswith("driver"):
