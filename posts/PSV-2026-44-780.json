@@ -1,31 +1,34 @@
 {
  "id": "PSV-2026-44-780",
- "hash": "31452f0988e1069b",
+ "hash": "837424d3e1831a1f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-18",
  "tries": 3,
- "failed": false,
- "verified": true,
- "model_error": true,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Arts and Culture (Limpopo) is looking for a Deputy Director: Debt and Revenue Management. The role is based in Polokwane and is a permanent position.",
-  "read_first": "Applicants must have a NQF level 4/grade 12 certificate or equivalent. They must have at least three (3) - 5 years of experience in Debt and Revenue Management, with 3 years at Assistant Director level. A valid driver’s License is required (except for persons with disabilities).",
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "not supported by the advert: A valid driver’s License (except for persons with disabilities)."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is looking for a Deputy Director: Debt and Revenue Management. The post is based in Polokwane. The role involves managing revenue collection and debt recovery for the department.",
+  "read_first": "Applicants must have a NQF level 4/grade 12 certificate or equivalent. They must have at least three (3) - 5 years of experience in Debt and Revenue Management, with 3 years at an Assistant Director level. A valid driver’s License is required, except for persons with disabilities.",
   "duties": [
    "Monitor revenue collection against targets.",
-   "Analyse revenue performance and identify variances.",
+   "Analyse monthly revenue performance.",
    "Ensure revenue is correctly recorded and accounted for.",
    "Issue invoices and other revenue-related documents on time.",
    "Develop strategies to improve revenue collection.",
    "Prepare reports for management.",
-   "Manage the debtors’ book and follow up on outstanding debts.",
+   "Manage the department's debtors’ book.",
    "Develop debt recovery strategies.",
-   "Monitor ageing of debts and take recovery actions.",
-   "Coordinate with debtors on payment arrangements."
+   "Monitor ageing of debts.",
+   "Coordinate with debtors to settle outstanding accounts."
   ],
   "requirements": [
    "NQF level 4/grade 12 certificate or equivalent qualification from a recognized institution of basic Education.",
-   "Undergraduate Qualification (NQF level 06/07) in Financial Accounting, Financial Management, Economics, Cost and Management Accounting, Public Finance or an equivalent qualification related to the field.",
+   "An undergraduate Qualification (NQF level 06/07) in Financial Accounting, Financial Management, Economics, Cost and Management Accounting, Public Finance or an equivalent qualification related to the field.",
    "At least three (3) - 5 years of experience in Debt and Revenue Management environment, of which 3 years must be at an Assistant Director level (Junior Management).",
    "A valid driver’s License (except for persons with disabilities).",
    "Knowledge of the PFMA and Treasury Regulations.",
@@ -38,14 +41,10 @@
    "Knowledge of records, information and financial management systems."
   ],
   "documents": [
-   "new Z83 form",
+   "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Sport, Arts and Culture (Limpopo) is an equal opportunity, affirmative action employer with clear employment equity targets.",
-  "mistakes": [
-   "Not quoting the reference number DSAC 2026/09. Include the reference number in the application. Not using the new Z83 form. Use the new Z83 form as specified. Not attaching a detailed CV. Include a detailed CV with the application."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

@@ -1,61 +1,55 @@
 {
  "id": "PSV-2026-44-840",
- "hash": "01db89c96e641640",
+ "hash": "a10707e94939f1cd",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-18",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Must be registered with a Professional Council",
-  "not supported by the advert: Must have a valid driver's license",
-  "not supported by the advert: Must have a Grade 12 and a 4-year BSc Degree NQF Level 8 in Agriculture or Post Graduate Diploma in Agriculture, majoring in Crop/Plant production"
+  "not supported by the advert: Certified copies of all qualifications, Senior Certificate, identity document and driver's license on or before the day of the interview.",
+  "not supported by the advert: It is the applicant's responsibility to have foreign qualifications evaluated by the South African Qualifications Authority (SAQA).",
+  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
  ],
  "post": null,
  "draft": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Senior Agricultural Advisor: Crop Production in Ehlanzeni South District. The job involves advising farmers on crop production and irrigation to ensure optimal output.",
-  "read_first": "Applicants must have a Grade 12 and a 4-year BSc Degree NQF Level 8 in Agriculture or Post Graduate Diploma in Agriculture, majoring in Crop/Plant production. They must have at least 4 years working experience in extension and advisory services. They must be registered with a Professional Council. They must have a valid driver's license.",
+  "read_first": "Applicants must have a Grade 12 and a 4-year BSc Degree NQF Level 8 in Agriculture or Post Graduate Diploma in Agriculture, majoring in Crop/Plant production. They must have at least 4 years working experience in extension and advisory services. They must be registered with SACNASP.",
   "duties": [
-   "Give advice on crop production and irrigation to farmers",
-   "Advise on efficient use of soil and water resources",
-   "Supervise officials in the municipality",
-   "Coordinate other departmental activities in the municipality",
-   "Support farmers through CASP, Land Care, ILLIMA/LETSEMA",
-   "Promote best farming practices and new technologies",
-   "Give practical advice to farmers",
-   "Coordinate agricultural activities",
-   "Transfer farming skills to farms, feedlots and abattoirs",
-   "Undertake new tasks under senior staff guidance"
+   "Give advice to farmers on crop production and irrigation.",
+   "Advise on efficient use of soil and water resources.",
+   "Supervise officials in the municipality.",
+   "Coordinate other departmental activities.",
+   "Support farmers through CASP, Land Care, ILLIMA/LETSEMA.",
+   "Promote best farming practices and technologies.",
+   "Give practical advice to farmers.",
+   "Coordinate agricultural activities.",
+   "Transfer farming skills to farms, feedlots and abattoirs.",
+   "Undertake new tasks under senior staff guidance."
   ],
   "requirements": [
-   "Grade 12",
-   "Recognised 4-year BSc Degree NQF Level 8 in Agriculture",
-   "Post Graduate Diploma in Agriculture, majoring in Crop/Plant production",
-   "At least 4 years working experience in extension and advisory services",
-   "Registered with a Professional Council",
-   "Knowledge of extension methodology",
-   "Knowledge of project planning and implementation process",
-   "Communication skills and report writing",
-   "Computer literate",
-   "Good Communication and organizational skills",
+   "Grade 12. 4-year BSc Degree NQF Level 8 in Agriculture or Post Graduate Diploma in Agriculture, majoring in Crop/Plant production.",
+   "At least 4 years working experience in extension and advisory services.",
+   "Registered with SACNASP.",
+   "Knowledge of extension methodology.",
+   "Compulsory registration with SACNASP.",
+   "Knowledge of project planning and implementation process.",
+   "Communication skills and report writing.",
+   "Computer literate.",
+   "Good Communication and organizational skills.",
    "Valid driver's license"
   ],
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references (telephone numbers and email addresses)",
+   "contactable references",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
    "driver's license"
   ],
-  "about_employer": "The employer is the Department of Agriculture, Rural Development, Land & Environmental Affairs in Mpumalanga.",
-  "mistakes": [
-   "Mentioning SACNASP instead of Professional Council. Use 'Professional Council' as stated.",
-   "Not including the reference number DARDLEA/EHS/2026/08/33 in the application. Include it when submitting the application.",
-   "Not using the new Z83 form. Use the new Z83 form as instructed."
-  ]
+  "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

@@ -1,56 +1,55 @@
 {
  "id": "PSV-2026-44-873",
- "hash": "3381d7d3400071b4",
+ "hash": "f2886055a4211f93",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-18",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer in Thaba Chweu Municipality. The role involves handling administrative tasks and supporting the directorate's operations.",
+ "problems": [
+  "not supported by the advert: A valid driver's license is required."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer in Thaba Chweu Municipality. The role involves handling administrative duties for the municipality and its stakeholders.",
   "read_first": "Applicants must have a Grade 12 and a National Diploma or Undergraduate NQF Level 6 qualification in Office Administration. They must have 2 years' experience after qualification. A valid driver's license is required.",
   "duties": [
-   "Handle administrative duties in the municipality.",
-   "Manage correspondence between the municipality and its stakeholders.",
-   "Maintain filing system.",
-   "Update authorisations database.",
-   "Keep record of expenditure.",
-   "Assist with budget compilation.",
-   "Administer procurement process.",
-   "Manage payment processes.",
-   "Support recruitment and selection.",
-   "Administer performance management."
+   "Handle administrative duties in the municipality",
+   "Correspond with the municipality's stakeholders",
+   "Maintain filing system",
+   "Update authorisations database",
+   "Keep record of expenditure within the directorate",
+   "Help compile and manage the budget",
+   "Manage procurement process",
+   "Administer payment processes for the directorate",
+   "Provide support during recruitment and selection",
+   "Manage performance processes for the directorate"
   ],
   "requirements": [
-   "Grade 12.",
-   "National Diploma or Undergraduate NQF Level 6 qualification in Office Administration. 2 years' experience post qualification in a related field.",
-   "Good interpersonal skills.",
-   "Organising and planning skills.",
-   "Communication skills (written and verbal).",
-   "Strategic, analytical and creative thinking skills.",
-   "Understanding of financial management and procurement policies of the department.",
-   "Ability to work individually and in a team.",
-   "Ability to collect and interpret information and reports.",
-   "Ability to work efficiently under extreme pressure.",
-   "Computer literate (MS Word, MS Excel and MS PowerPoint).",
-   "Valid driver's license."
+   "Grade 12",
+   "Recognised National Diploma or Undergraduate NQF Level 6 qualification in Office Administration",
+   "2 years' experience post qualification in a related field",
+   "Good interpersonal skills",
+   "Organising and planning skills",
+   "Communication skills (written and verbal)",
+   "Strategic, analytical and creative thinking skills",
+   "Understanding of financial management and procurement policies of the department",
+   "Ability to work individually and in a team",
+   "Ability to collect and interpret information and reports",
+   "Ability to work efficiently under extreme pressure",
+   "Computer literate (MS Word, MS Excel and MS PowerPoint)"
   ],
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references",
+   "contactable references (telephone numbers and email addresses)",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
    "driver's license"
   ],
-  "about_employer": "The employer is the Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga).",
-  "mistakes": [
-   "Not quoting the reference number. Always include DARDLEA/EHN/2026/12/79 in your application. Not attaching a detailed CV. Make sure your CV is comprehensive and includes all relevant details."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

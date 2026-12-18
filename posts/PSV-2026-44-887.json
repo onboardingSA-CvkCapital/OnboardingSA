@@ -1,54 +1,53 @@
 {
  "id": "PSV-2026-44-887",
- "hash": "098901de4a950e7c",
+ "hash": "004320e3521c7ed0",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-18",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: Experience in cleaning is an added advantage",
+  "not supported by the advert: Shortlisted candidates must bring certified copies of all qualifications, Senior Certificate, identity document and driver's license on the day of the interview"
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Cleaner in Marapyane FET. The job involves cleaning different areas within the working environment and maintaining cleaning materials and equipment.",
   "read_first": "Applicants must have Grade 10/ABET Level 4 or related. Experience in cleaning is an added advantage. Shortlisted candidates must bring certified copies of all qualifications, Senior Certificate, identity document and driver's license on the day of the interview.",
   "duties": [
-   "Clean different areas within the working environment.",
-   "Maintain cleaning materials and equipment.",
-   "Report defects in the workplace to immediate supervisor.",
-   "Sweep, scrub and clean offices, hallways, toilets and other buildings.",
-   "Empty dustbins.",
-   "Request cleaning materials from stores when needed.",
-   "Advise supervisor of areas needing special attention.",
-   "Perform other duties assigned by the supervisor."
+   "Clean different areas within the working environment",
+   "Maintain cleaning materials and equipment",
+   "Inform supervisor of areas needing special attention",
+   "Clean offices, hallways, toilets and other buildings",
+   "Empty dustbins",
+   "Request cleaning materials from stores when needed",
+   "Report defects in the workplace to supervisor",
+   "Perform other duties assigned by the supervisor"
   ],
   "requirements": [
-   "Grade 10/ABET Level 4 or related.",
-   "Ability for physical execution of manual tasks.",
-   "Experience in cleaning is an added advantage.",
-   "Must be physically fit to lift heavy objects.",
-   "Ability to operate cleaning machinery and equipment such as vacuum cleaners, polishers and pressure cleaners.",
-   "Willingness to work outside normal hours, weekends or public holidays where veterinary operations require it.",
-   "Basic knowledge of cleaning chemicals, cleaning equipment’s and ablution hygienic principles.",
-   "Good personal and organisational skills.",
-   "Communication and problem-solving skills.",
-   "Ability to work in a team and independently.",
-   "Knowledge of Batho Pele Principles."
+   "Grade 10/ABET Level 4 or related",
+   "Ability to perform manual tasks",
+   "Experience in cleaning is an added advantage",
+   "Physically fit to lift heavy objects",
+   "Ability to operate cleaning machinery and equipment such as vacuum cleaners, polishers and pressure cleaners",
+   "Willingness to work outside normal hours, weekends or public holidays where veterinary operations require it",
+   "Basic knowledge of cleaning chemicals, cleaning equipment’s and ablution hygienic principles",
+   "Good personal and organisational skills",
+   "Communication and problem-solving skills",
+   "Ability to work in a team and independently",
+   "Knowledge of Batho Pele Principles"
   ],
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references",
+   "contactable references (telephone numbers and email addresses)",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
-   "driver's license",
-   "Z83 form"
+   "driver's license"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Cleaner in Nkangala District Training and Capacity Building Services, based in Marapyane FET.",
-  "mistakes": [
-   "Not quoting the reference number DARDLEA/NKA/2026/12/93. Quote the reference number when applying. Submitting an incomplete CV without contactable references. Include telephone numbers and email addresses in your CV."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

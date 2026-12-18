@@ -1,16 +1,43 @@
 {
  "id": "PSV-2026-44-970",
- "hash": "3ed6dccb031363a4",
+ "hash": "4673b3f4206a3057",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
+ "written": "2026-12-18",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Cultural Affairs and Sport (Western Cape) is hiring an Administrative Officer: Information Analysis in the Western Cape. This is a contract position paying R338,106 a year.",
+  "read_first": "Applicants must have at least a 3-year tertiary qualification at NQF level 6 or higher. At least 1 year administration experience is needed.",
+  "duties": [
+   "Capture data statistical information.",
+   "Analyse data statistical information.",
+   "Provide administrative support.",
+   "Provide office support services.",
+   "Provide logistical support.",
+   "Coordinate policy and governance compliance reporting."
+  ],
+  "requirements": [
+   "At least 3-year tertiary qualification at NQF level 6 or equivalent or higher.",
+   "At least 1 year administration experience.",
+   "Knowledge of working with people.",
+   "Knowledge of following instructions and procedures.",
+   "Knowledge of writing and reporting.",
+   "Knowledge of planning and organising.",
+   "Knowledge of learning and researching.",
+   "Knowledge of relating and networking.",
+   "Knowledge of presenting and communicating information.",
+   "Skills in report writing and presentation.",
+   "Skills in ability to work under pressure and meet deadlines."
+  ],
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ],
+  "about_employer": ""
+ },
  "draft": null,
- "rules": 3
+ "rules": 4
 }

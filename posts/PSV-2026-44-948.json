@@ -1,22 +1,23 @@
 {
  "id": "PSV-2026-44-948",
- "hash": "b7326497292b7a99",
+ "hash": "31d0830f542534a7",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-18",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: You must live in the North West province.",
-  "not supported by the advert: No specific years of experience are mentioned.",
-  "not supported by the advert: No licence or registration is required.",
-  "not supported by the advert: Not using the new Z83 form. Use the new Z83 form as instructed. Not attaching a detailed CV. Attach a detailed CV as requested."
+  "not supported by the advert: No experience is mentioned.",
+  "not supported by the advert: No registration is required.",
+  "not supported by the advert: No licence is needed.",
+  "not supported by the advert: No specific place of residence is mentioned.",
+  "not supported by the advert: No age is mentioned."
  ],
  "post": null,
  "draft": {
-  "intro": "The Office of the Premier (North West) is hiring Frontline Support Officers in Mmabatho. The role involves providing frontline customer support and helping people access government services at the district level.",
-  "read_first": "Applicants must have a Grade 12 qualification or equivalent. No specific years of experience are mentioned. No licence or registration is required. You must live in the North West province. No age limit is stated.",
+  "intro": "The Office of the Premier (North West) is hiring two Frontline Support Officers in Mmabatho. The job involves providing frontline customer support and helping people access government services at the district level.",
+  "read_first": "Applicants must have a Grade 12 qualification or equivalent as recognized by SAQA. No experience is mentioned. No registration is required. No licence is needed. No specific place of residence is mentioned. No age is mentioned.",
   "duties": [
    "Provide frontline customer support to walk-in clients.",
    "Receive and attend to service delivery complaints, enquiries and requests.",
@@ -27,23 +28,20 @@
   ],
   "requirements": [
    "Grade 12 and/or equivalent qualification as recognized by SAQA.",
-   "Be computer literate.",
+   "Computer literate.",
    "Knowledge of customer care.",
-   "Knowledge of Batho Pele Principles.",
-   "Knowledge of government services and community structures.",
-   "Good communication skills.",
+   "Batho Pele Principles.",
+   "Government services and community structures.",
+   "Good communication.",
    "Interpersonal skills.",
    "Report-writing skills.",
-   "Computer skills.",
    "Ability to deal with members of the public professionally and courteously."
   ],
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Office of the Premier (North West) is based in Mmabatho and offers permanent employment.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form as instructed. Not attaching a detailed CV. Attach a detailed CV as requested."
-  ]
- }
+  "about_employer": ""
+ },
+ "rules": 4
 }

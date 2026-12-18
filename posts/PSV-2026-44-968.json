@@ -2,31 +2,22 @@
  "id": "PSV-2026-44-968",
  "hash": "4c31e9f70e5fbc7b",
  "model": "qwen3:8b",
- "written": "2026-12-15",
+ "written": "2026-12-18",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "\"requirements\" is missing or empty"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Cultural Affairs and Sport (Western Cape) is hiring a Communication Officer: Communication Services in the Western Cape. This is a permanent post.",
-  "read_first": "Applicants must have a qualification at NQF level 6 or equivalent. At least 1 year relevant experience is required.",
+  "intro": "The Department of Cultural Affairs and Sport (Western Cape) is hiring a Communication Officer: Communication Services in the Western Cape. The post is permanent and pays between R413,001 and R486,501 a year.",
+  "read_first": "Applicants must have a qualification at NQF level 6 or equivalent. They must have at least 1 year relevant experience. No other conditions are mentioned.",
   "duties": [
-   "Develop communications campaigns and products"
+   "Develop and implement communications campaigns and products"
   ],
-  "Implement communications campaigns and products”, ": "Provide media liaison and public relations support",
-  "Develop and enhance the department’s corporate identity and brand”, ": "Manage the website and digital content",
-  "Create and monitor communication strategies”, ": "Engage with stakeholders",
-  "requirements": [
-   "A qualification at NQF level 6 or equivalent"
-  ],
-  "Communication Management, Strategic Communication, Public Relations Management, Corporate Communication, Journalism, Media Studies, Marketing and Communications, Public Management with Communication as a major subject, Digital Communication or Digital Media”, ": "At least 1 year relevant experience",
-  "Knowledge of communication policies and strategies”, ": "Media liaison practices and events management”, ",
-  "documents": [],
-  "about_employer": ""
+  "Provide media liaison and public relations support”, ": "requirements”: "
  },
  "rules": 4
 }

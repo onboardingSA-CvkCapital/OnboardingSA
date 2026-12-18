@@ -1,8 +1,8 @@
 {
  "id": "PSV-2026-44-1021",
- "hash": "0f2f0f6c7fbf089e",
+ "hash": "436c532053222ed1",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-18",
  "tries": 1,
  "failed": false,
  "verified": true,
@@ -10,13 +10,13 @@
  "problems": [],
  "post": {
   "intro": "The Department of Health and Wellness (Western Cape) is looking for a Professional Nurse Grade 1 to 2 (Specialty: Mental Health) to work at Mossel Bay Hospital. The role involves providing mental health care to clients of all ages.",
-  "read_first": "Applicants must have a basic R425 qualification or equivalent that allows registration with the South African Nursing Council (SANC). They must have at least 4 years of experience for Grade 1 and 14 years for Grade 2. Registration with SANC is compulsory.",
+  "read_first": "Applicants must have a basic R425 qualification or equivalent that allows registration with the South African Nursing Council (SANC). Grade 1 requires at least 4 years of experience, Grade 2 requires at least 14 years of experience. Registration with SANC is compulsory.",
   "duties": [
    "Provide mental health care to clients of all ages.",
-   "Make culturally sensitive bio-psychosocial health assessments.",
+   "Conduct bio-psychosocial health assessments.",
    "Design and implement treatment plans.",
-   "Evaluate treatment outcomes.",
-   "Manage mental health through education and counselling.",
+   "Manage case activities and integrate services.",
+   "Promote mental health through education and counselling.",
    "Train and supervise other health care providers."
   ],
   "requirements": [
@@ -40,5 +40,5 @@
   "about_employer": ""
  },
  "draft": null,
- "rules": 3
+ "rules": 4
 }

@@ -1,36 +1,31 @@
 {
  "id": "PSV-2026-44-891",
- "hash": "b9faded182be642c",
+ "hash": "3eb66197d957787b",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Experience in cleaning will be an added advantage.",
-  "not supported by the advert: Shortlisted candidates will be required to submit certified copies of all qualifications, Senior Certificate, identity document and driver's license on or before the day of the interview.",
-  "not supported by the advert: It is the applicant's responsibility to have foreign qualifications evaluated by the South African Qualifications Authority (SAQA).",
-  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring two Cleaners in Emalahleni Municipality. The job involves cleaning different areas within the working environment and maintaining cleaning materials and equipment.",
-  "read_first": "Applicants must have Grade10/ABET Level 4 or equivalent. Experience in cleaning is an added advantage. Shortlisted candidates must bring certified copies of all qualifications, Senior Certificate, identity document and driver's license on the day of the interview.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring two cleaners in Emalahleni Municipality. The job involves cleaning different areas within the working environment and maintaining cleaning materials and equipment.",
+  "read_first": "Applicants must have Grade10/ABET Level 4 or equivalent. Experience in cleaning is an added advantage. Shortlisted candidates must bring certified copies of all qualifications on the day of the interview.",
   "duties": [
    "Clean different areas within the working environment",
    "Maintain cleaning materials and equipment",
-   "Inform supervisor of areas needing special attention",
+   "Inform supervisor about areas needing special attention",
    "Clean offices, hallways, toilets and other buildings",
    "Empty dustbins",
    "Request cleaning materials from stores when needed",
    "Report workplace defects to supervisor",
-   "Perform other duties assigned by supervisor"
+   "Perform other duties assigned by the supervisor"
   ],
   "requirements": [
    "Grade10/ABET Level 4 or equivalent",
-   "Ability for physical execution of manual tasks",
-   "Skills and Competencies: Must be physically fit to lift heavy objects",
+   "Ability to perform manual tasks",
+   "Experience in cleaning is an added advantage",
+   "Physically fit to lift heavy objects",
    "Ability to operate cleaning machinery and equipment such as vacuum cleaners, polishers and pressure cleaners",
    "Basic knowledge of cleaning chemicals, cleaning equipment’s and ablution hygienic principles",
    "Good personal and organisational skills",
@@ -41,7 +36,7 @@
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references (telephone numbers and email addresses must be indicated)",
+   "contactable references",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
@@ -49,5 +44,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

@@ -1,46 +1,43 @@
 {
  "id": "PSV-2026-44-969",
- "hash": "d258d56287f03120",
+ "hash": "d6e50c308f03e478",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Cultural Affairs and Sport (Western Cape) is hiring a Personal Assistant: Cultural Affairs. The post is based in the Department of Cultural Affairs and Sport, Western Cape Government. The role involves providing secretarial and administrative support to senior management.",
-  "read_first": "Applicants must have Grade 12 and at least 3 years’ experience in secretarial or administrative support. You must apply online only via the provided links. Reference number CAS 36/2026 must be quoted.",
+ "written": "2026-12-18",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Cultural Affairs and Sport (Western Cape) is hiring a Personal Assistant: Cultural Affairs in the Western Cape. The role involves providing secretarial and administrative support to senior management.",
+  "read_first": "Applicants must have Grade 12 and an accredited secretarial diploma or administrative qualification at NQF level 5. They must have at least 3 years’ experience in secretarial or administrative support roles.",
   "duties": [
-   "Provide secretarial and receptionist support to the manager"
+   "Provide secretarial and receptionist support to the manager.",
+   "Offer administrative support services.",
+   "Assist the senior manager with meetings.",
+   "Help manage the manager’s budget.",
+   "Study relevant policies and procedures to support the manager effectively."
   ],
-  "Render administrative support services to the manager and senior manager”, ": "Support the manager with the administration of the manager’s budget",
-  "Study relevant public service and departmental policies to ensure effective support to the manager”, ": "Provide support to the senior manager regarding meetings",
   "requirements": [
-   "Grade 12 (Senior Certificate or equivalent qualification)"
+   "Grade 12 (Senior Certificate or equivalent).",
+   "Accredited secretarial diploma and/or administrative qualification at NQF level 5 or relevant higher tertiary qualification.",
+   "Certificate of completion must be provided.",
+   "At least 3 years’ experience in secretarial/administrative support services to management/senior management.",
+   "Knowledge of Planning and Organising.",
+   "Knowledge of Working with People.",
+   "Knowledge of Following instructions and Procedures.",
+   "Knowledge of Persuading and influencing.",
+   "Knowledge of Delivering Results and Meeting Customer Expectations.",
+   "Knowledge of Adhering to Principles and Values.",
+   "Knowledge of Relating and Networking.",
+   "Knowledge of Presenting and Communicating Information, analysing."
   ],
-  "Accredited secretarial diploma and/or administrative qualification on the level of NQF level 5 or relevant higher tertiary qualification (a certificate of completion should be provided))”, ": "At least 3 years’ experience in rendering secretarial/administrative support services to management/senior management",
-  "Knowledge and understanding of Planning and Organising”, ": "Working with People",
-  "Following instructions and Procedures”, ": "Persuading and influencing",
-  "Delivering Results and Meeting Customer Expectations”, ": "Adhering to Principles and Values",
-  "Relating and Networking”, ": "Presenting and Communicating Information",
-  "Analysing”, ": "Adapting and Responding to Change",
-  "Writing and Reporting”, ": "Coping with Pressures and Setbacks",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Cultural Affairs and Sport (Western Cape) is part of the Western Cape Government.",
-  "mistakes": [
-   "Not quoting the reference number CAS 36/2026. Always include the reference number in your application."
-  ],
-  "Not using the new Z83 form. Use the new Z83 form as specified in the advert.": [
-   "Not quoting the reference number CAS 36/2026. Always include the reference number in your application.",
-   "Not using the new Z83 form. Use the new Z83 form as specified in the advert."
-  ]
+  "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

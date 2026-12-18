@@ -1,12 +1,40 @@
 {
  "id": "eskom_youth-employment-service-yes",
- "hash": "81de270f60da95a9",
+ "hash": "05ae214c53a77ff1",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "problems": [
-  "\"mistakes\" needs 2 or 3 lines"
- ],
- "post": null
+ "written": "2026-12-18",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "Eskom is hiring for a Youth Employment Service (YES) position in Welkom Thabong, Free State. The job is part of a public-private initiative to help reduce youth unemployment in South Africa.",
+  "read_first": "Applicants must be South African citizens aged 18 to 34. They must have Grade 12 or equivalent and/or post matric certificate/qualification/programme. No work experience is required. They must not have been employed permanently with a single employer continuously for more than 1 year.",
+  "duties": [
+   "Work in Eskom's energy industry.",
+   "Get a first work experience.",
+   "Help reduce youth unemployment.",
+   "Follow company values.",
+   "Work with a team.",
+   "Serve customers.",
+   "Complete tasks as assigned.",
+   "Follow instructions.",
+   "Be professional.",
+   "Be honest."
+  ],
+  "requirements": [
+   "Must be a South African Citizen.",
+   "Aged between 18 to 34.",
+   "Grade 12 or equivalent and/or post matric certificate/qualification/programme.",
+   "No work experience.",
+   "Should not have been employed permanently with a single employer continuously for more than 1 year.",
+   "Should not be studying full time in the year of employment.",
+   "Should not have participated / registered on the YES initiative before."
+  ],
+  "documents": [],
+  "about_employer": ""
+ },
+ "draft": null,
+ "rules": 4
 }

@@ -1,20 +1,19 @@
 {
  "id": "PSV-2026-44-864",
- "hash": "a5b7966543f6398e",
+ "hash": "ab6b435eb0659585",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-18",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A driver's licence is required.",
-  "not supported by the advert: They must live in Ehlanzeni South District."
+  "not supported by the advert: A valid driver's licence is required."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer: Supply Chain Management Services in Ehlanzeni South District. The role involves managing supply chain activities and supporting procurement processes.",
-  "read_first": "Applicants must have a Grade 12 and a National Diploma/Undergraduate NQF Level 6 in Supply Chain Management, Finance. They must have at least 1-2 years related experience. A driver's licence is required. They must live in Ehlanzeni South District.",
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer: Supply Chain Management Services in Ehlanzeni South District. The post is permanent and based in Ehlanzeni South District.",
+  "read_first": "Applicants must have a Grade 12 and a National Diploma or Undergraduate NQF Level 6 in Supply Chain Management or Finance. They must have at least 1-2 years of related experience. A valid driver's licence is required.",
   "duties": [
    "Receive and process purchase requisitions.",
    "Create and track purchase orders.",
@@ -24,7 +23,7 @@
   ],
   "requirements": [
    "Grade 12.",
-   "National Diploma/Undergraduate NQF Level 6 in Supply Chain Management, Finance.",
+   "National Diploma or Undergraduate NQF Level 6 in Supply Chain Management or Finance.",
    "At least 1-2 years related experience.",
    "Financial Accounting knowledge.",
    "Financial Management knowledge.",
@@ -39,13 +38,12 @@
   "documents": [
    "CV",
    "ID",
-   "contactable references",
+   "driver's license",
    "certified copies of all qualifications",
    "Senior Certificate",
-   "identity document",
-   "driver's licence"
+   "certified copies of identity document"
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

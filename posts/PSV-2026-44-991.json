@@ -1,40 +1,27 @@
 {
  "id": "PSV-2026-44-991",
- "hash": "b4dd97eb50c310c8",
+ "hash": "8985170e2d126855",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-18",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Must be available for full-time work.",
-  "not supported by the advert: Must be based in the Western Cape.",
-  "not supported by the advert: Must be able to work within the Division of Forensic Medicine."
+  "not supported by the advert: Provide expert opinion on inquest dockets or relevant cases."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health and Wellness (Western Cape) is hiring a Medical Specialist Grade 1 to 3 (Forensic Pathology). The post is based at the Observatory Forensic Pathology Institute. The role involves providing medico-legal death investigative services and supporting clinical operations.",
-  "read_first": "Applicants must have an appropriate qualification that allows them to work in forensic pathology. They must have at least 1 year of relevant experience. Registration with the Health Professions Council of South Africa is compulsory. Candidates who do not have registration may apply but must provide proof of application for registration and payment of fees by the interview date.",
+  "intro": "The Department of Health and Wellness (Western Cape) is hiring a Medical Specialist Grade 1 to 3 (Forensic Pathology) at the Observatory Forensic Pathology Institute. The role involves providing medico-legal death investigative services and supporting clinical and administrative functions.",
+  "read_first": "Candidates must have an appropriate qualification. Minimum experience is not stated. Registration with the Health Professions Council of South Africa is compulsory. Candidates without registration may apply but must provide proof of application for registration and payment of fees by the interview date.",
   "duties": [
-   "Perform post-mortems of natural and unnatural deaths.",
-   "Compile and complete reports with all ancillary investigations.",
-   "Give expert testimony in court.",
-   "Provide expert opinion on inquest dockets.",
-   "Conduct academic teaching and training.",
-   "Carry out research.",
-   "Ensure clinical governance.",
-   "Maintain quality assurance.",
-   "Support the Head of the Clinical Unit with administrative tasks."
+   "Perform post-mortems of natural and unnatural deaths."
   ],
+  "Compile and complete reports, including all ancillary investigations.": "Give expert testimony in court.",
+  "Provide expert opinion on inquest dockets or relevant cases.": "Do academic teaching and training, research, clinical governance, and quality assurance.",
+  "Support the Head: Clinical Unit with administrative functions of the Division.": "",
   "requirements": [
-   "Appropriate qualification that allows.",
-   "At least 1 year of relevant experience.",
-   "Registration with the Health Professions Council of South Africa.",
-   "Proof of application for registration and payment of fees if not yet registered.",
-   "Must be available for full-time work.",
-   "Must be based in the Western Cape.",
-   "Must be able to work within the Division of Forensic Medicine."
+   "Minimum educational qualification Appropriate qualification that allows"
   ],
   "documents": [
    "Z83 form",
@@ -42,5 +29,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

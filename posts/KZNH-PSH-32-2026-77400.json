@@ -2,15 +2,30 @@
  "id": "KZNH-PSH-32-2026-77400",
  "hash": "a8f7bc9346fd56da",
  "model": "qwen3:8b",
- "written": "2026-12-15",
+ "written": "2026-12-18",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "not supported by the advert: Maintain accurate patient records and statistics",
+  "not supported by the advert: Elementary facilitation skills"
  ],
  "post": null,
- "draft": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Enrolled Nurse- (Grade 1) at PORT SHEPSTONE REGIONAL HOSPITAL. The post is permanent and based in various wards at the hospital.",
+  "read_first": "Applicants must have Grade 12 / Matric or Equivalent. They must hold a Certificate as an Enrolled Nurse and be currently registered with the SANC as Enrolled Nurse. They must also have a current SANC receipt for 2026.",
+  "duties": [
+   "Maintain accurate patient records and statistics"
+  ],
+  "requirements": [
+   "Elementary facilitation skills"
+  ],
+  "documents": [
+   "Detailed application for employment (Z83)",
+   "Curriculum Vitae"
+  ],
+  "about_employer": ""
+ },
  "rules": 4
 }

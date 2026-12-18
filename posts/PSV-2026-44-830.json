@@ -1,19 +1,20 @@
 {
  "id": "PSV-2026-44-830",
- "hash": "5a598c698a2c0290",
+ "hash": "edc6e0581d55164c",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-18",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: At least 3 years relevant experience and supervisory experience will be an added advantage."
+  "not supported by the advert: Grade 12.",
+  "not supported by the advert: At least 3 years relevant experience."
  ],
  "post": null,
  "draft": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Control Animal Health Technician. The post is based in Bushbuckridge North Municipality and involves supervising animal health and disease control activities.",
-  "read_first": "Applicants must have a Bachelor's Degree or National Diploma NQF Level 6 in Animal Health. They must also be currently registered with the South African Veterinary Council (SAVC) as an Animal Health Technician. At least 3 years of relevant experience is an added advantage.",
+  "read_first": "Applicants must have a Bachelor's Degree or National Diploma NQF Level 6 in Animal Health. They must be currently registered with the South African Veterinary Council (SAVC) as an Animal Health Technician. At least 3 years relevant experience is an added advantage.",
   "duties": [
    "Supervise vaccination programmes on Controlled Animal Diseases.",
    "Supervise disease surveillance on Controlled Diseases.",
@@ -27,23 +28,23 @@
    "Implement Performance Management Development System and report to line manager."
   ],
   "requirements": [
-   "Grade 12 plus a recognised Bachelor's Degree/National Diploma NQF Level 6 in Animal Health.",
-   "Current registration with the South African Veterinary Council (SAVC) as an Animal Health Technician.",
-   "At least 3 years relevant experience and supervisory experience will be an added advantage.",
-   "Knowledge of the Animal Diseases Act, 1984.",
-   "Knowledge of the Veterinary and Para-veterinary Professions Act, 1982.",
-   "Knowledge of the Animal Identification Act, 2002.",
-   "Knowledge of the Fertilizers, Farm Feeds, Agricultural Remedies and Stock Remedies Act, 1947.",
+   "Grade 12.",
+   "Recognised Bachelor's Degree or National Diploma NQF Level 6 in Animal Health.",
+   "Current registration with South African Veterinary Council (SAVC) as an Animal Health Technician.",
+   "At least 3 years relevant experience.",
+   "Knowledge of Animal Diseases Act, 1984.",
+   "Knowledge of Veterinary and Para-veterinary Professions Act, 1982.",
+   "Knowledge of Animal Identification Act, 2002.",
+   "Knowledge of Fertilizers, Farm Feeds, Agricultural Remedies and Stock Remedies Act, 1947.",
    "Knowledge of animal health, disease control and animal welfare.",
    "Computer literacy.",
    "Good communication (written and verbal) and interpersonal skills.",
-   "Report writing and administrative skills.",
-   "Ability to work independently and in multidisciplinary teams."
+   "Report writing and administrative skills."
   ],
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references",
+   "contactable references (telephone numbers and email addresses)",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
@@ -51,5 +52,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

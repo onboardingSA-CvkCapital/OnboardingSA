@@ -1,19 +1,24 @@
 {
  "id": "PSV-2026-44-865",
- "hash": "5b91c7eb4eaf25c6",
+ "hash": "ec12b1e76ff02d12",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-18",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A valid driver’s license is required."
+  "not supported by the advert: A valid driver’s license is required.",
+  "not supported by the advert: They must submit applications online through the provided link.",
+  "not supported by the advert: certified copies of all qualifications",
+  "not supported by the advert: Senior Certificate",
+  "not supported by the advert: identity document",
+  "not supported by the advert: driver's license"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer: Movable Assets Services in Ehlanzeni South District. The role involves managing movable assets and ensuring accurate records are maintained.",
-  "read_first": "Applicants must have a Grade 12 and a National Diploma or Undergraduate NQF Level 6 in relevant fields. They must have at least 1-3 years of experience in asset management. A valid driver’s license is required. Foreign qualifications must be evaluated by SAQA.",
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer: Movable Assets Services in Ehlanzeni South District. The job involves managing movable assets and ensuring accurate records are kept.",
+  "read_first": "Applicants must have Grade 12 and a National Diploma or Undergraduate NQF Level 6 in specific fields. They need 1-3 years of experience in asset management. A valid driver’s license is required. They must submit applications online through the provided link.",
   "duties": [
    "Check movable assets exist and the fixed asset register is complete.",
    "Get documents for monthly reconciliations.",
@@ -22,23 +27,23 @@
    "Analyse entries on the FAR.",
    "Barcode all assets.",
    "Enforce asset policies.",
-   "Work with security to list lost assets.",
+   "Talk to security about lost assets.",
    "Find assets ready for disposal.",
    "Get inventory sheets signed."
   ],
   "requirements": [
    "Grade 12.",
-   "National Diploma or Undergraduate NQF Level 6 in Asset Management, Accounting, Supply Chain Management, Logistics, Purchasing Management, Public Management, Finance.",
-   "At least 1-3 years experience in asset management.",
-   "Knowledge of Public Finance Management Act (PFMA).",
-   "Knowledge of Treasury Regulations.",
-   "Knowledge of Modified Cash Standard.",
-   "Knowledge of Accounting Manual for Departments & other relevant prescripts.",
-   "Able to work under pressure.",
+   "National Diploma or Undergraduate NQF Level 6 in Asset Management, Accounting, Supply Chain Management, Logistics, Purchasing Management, Public Management, Finance. 1-3 years experience in asset management.",
+   "Knowledge of Public Finance Management Act (PFMA), Treasury Regulations.",
+   "Modified Cash Standard.",
+   "Accounting Manual for Departments & other relevant prescripts.",
+   "Can work under pressure.",
    "Willing to travel across the province.",
    "Good communication skills.",
    "Knowledge of Microsoft word, PowerPoint and excel.",
-   "A valid driver’s license."
+   "Knowledge of LOGIS and BAS systems.",
+   "Problem solving analyses.",
+   "People and diversity management."
   ],
   "documents": [
    "recent comprehensive CV",
@@ -51,5 +56,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

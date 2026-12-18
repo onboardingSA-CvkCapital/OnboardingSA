@@ -1,16 +1,19 @@
 {
  "id": "PSV-2026-44-966",
- "hash": "7914765e1d1a5e61",
+ "hash": "7375366131f23019",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-18",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Cultural Affairs and Sport (Western Cape) is hiring an Assistant Director: Budget Administration. The job is based in the Department of Cultural Affairs and Sport, Western Cape Government. It is a permanent position.",
-  "read_first": "Applicants must have a tertiary qualification in Financial Management at NQF level 7. They must have at least 3 years of relevant supervisory experience.",
+ "problems": [
+  "not supported by the advert: Applicants must have a tertiary qualification in Financial Management at NQF level 7. They must have at least 3 years of relevant supervisory experience. They must use the new Z83 form and attach a detailed CV."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Cultural Affairs and Sport (Western Cape) is hiring an Assistant Director: Budget Administration in the Western Cape. The job is permanent and pays between R487,197 and R573,897 a year.",
+  "read_first": "Applicants must have a tertiary qualification in Financial Management at NQF level 7. They must have at least 3 years of relevant supervisory experience. They must use the new Z83 form and attach a detailed CV.",
   "duties": [
    "Coordinate budget preparation processes.",
    "Review budget preparation processes.",
@@ -32,20 +35,16 @@
    "Knowledge of Operational management of resources and procedures relating to management accounting functions.",
    "Knowledge of The Public Finance Management Act.",
    "Knowledge of National and Provincial Treasury Regulations.",
-   "Knowledge of Financial policies.",
-   "Knowledge of Prescripts.",
-   "Knowledge of Directives and collective agreements.",
-   "Knowledge of Public service procedures."
+   "Knowledge of Financial policies, prescripts, directives and collective agreements, public service procedures.",
+   "Knowledge of Processes and the Basic Accounting System (BAS).",
+   "Skills in Communication.",
+   "Skills in Writing."
   ],
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Cultural Affairs and Sport (Western Cape) is part of the Western Cape Government.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

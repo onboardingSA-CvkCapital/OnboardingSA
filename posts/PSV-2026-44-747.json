@@ -1,16 +1,19 @@
 {
  "id": "PSV-2026-44-747",
- "hash": "9d732b0ddf5646d1",
+ "hash": "a0135b787bd5cfa8",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-18",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: A valid driver’s license is required, with the exception of applicants with disabilities."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administrative Officer: Records Management. The post is based in Sekhukhune district, Limpopo, and is permanent.",
-  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 06 in Records Management/Information Management/Science /Studies/Archival Studies as recognised by SAQA. They must have at least 03 years’ experience in Records and Information Management. A valid driver’s license is required, except for applicants with disabilities.",
+  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 06 in Records Management/Information Management/Science /Studies/Archival Studies as recognised by SAQA. They must have at least 03 years’ experience in Records and Information Management. A valid driver’s license is required, with the exception of applicants with disabilities.",
   "duties": [
    "Administer Human Resource records.",
    "Develop file plans.",
@@ -43,6 +46,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

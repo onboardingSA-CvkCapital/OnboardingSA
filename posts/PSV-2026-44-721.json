@@ -2,13 +2,13 @@
  "id": "PSV-2026-44-721",
  "hash": "079069b7642a33d3",
  "model": "qwen3:8b",
- "written": "2026-12-15",
+ "written": "2026-12-18",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": true,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "model error: timed out"
  ],
  "post": null,
  "draft": {

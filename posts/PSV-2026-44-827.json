@@ -2,26 +2,39 @@
  "id": "PSV-2026-44-827",
  "hash": "c4310fe153ff81e6",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Control Veterinary Technologist. The post is based in Ermelo, Mpumalanga. The role involves managing quality systems in a veterinary laboratory.",
-  "read_first": "Applicants must have a National Diploma, BTech NQF Level 6 or equivalent in Veterinary Technology. They must be registered with the South African Veterinary Council as a Veterinary Technologist. A valid driver’s license is required.",
+ "written": "2026-12-18",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Control Veterinary Technologist. The post is based in Ermelo, Mpumalanga, and involves managing quality control in a veterinary laboratory.",
+  "read_first": "Applicants must have a National Diploma, BTech NQF Level 6 or equivalent in Veterinary Technology. They must also be registered with the South African Veterinary Council as a Veterinary Technologist. At least 5 years' experience in a veterinary laboratory is needed.",
   "duties": [
-   "Provide a fully functional Quality Management System"
+   "Provide a fully functional Quality Management System.",
+   "Coordinate Quality Assurance activities.",
+   "Document and compile standard working manuals.",
+   "Review and adapt quality control manuals quarterly.",
+   "Apply quality control measures.",
+   "Maintain laboratory equipment.",
+   "Keep quality documentation.",
+   "Liaise with audit bodies."
   ],
-  "coordinate Quality Assurance activities at the lab”, ": 2026,
   "requirements": [
-   "Grade 12 plus a National Diploma, BTech NQF Level 6 or equivalent in Veterinary Technology"
+   "Grade 12 plus a National Diploma, BTech NQF Level 6 or equivalent in Veterinary Technology.",
+   "Must be registered with the South African Veterinary Council as a Veterinary Technologist.",
+   "At least 5 years' laboratory bench work experience in Veterinary Laboratory Diagnostics.",
+   "At least 3 years' experience in Quality Assurance in Veterinary Laboratory Diagnostic Services.",
+   "Analytical skills.",
+   "Problem solving skills.",
+   "Organising skills.",
+   "People skills.",
+   "Good communication skills.",
+   "Computer literacy.",
+   "Conflict management.",
+   "Ability to work under pressure."
   ],
-  "Must be registered with the South African Veterinary Council as a Veterinary Technologist (copy of SAVC registration certificate, as well as proof that registration is up to date, must be attached to the application)”, ": 2026,
   "documents": [
    "recent comprehensive CV",
    "ID",
@@ -29,9 +42,11 @@
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
-   "driver's license"
+   "driver's license",
+   "Z83 form"
   ],
   "about_employer": ""
  },
+ "draft": null,
  "rules": 4
 }

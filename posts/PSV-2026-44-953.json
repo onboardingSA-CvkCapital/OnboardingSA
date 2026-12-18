@@ -1,48 +1,57 @@
 {
  "id": "PSV-2026-44-953",
- "hash": "296af1529fcfc383",
+ "hash": "eaedf025337fb01e",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-18",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture (Western Cape) wants a Senior Agricultural Advisor (Livestock) in Central Karoo (Beaufort West). The job is based at the Department of Agriculture, Infrastructure Western Cape Government.",
-  "read_first": "You need a 4 year qualification at NQF level 8 in Agriculture or equivalent. You must have at least 3 years experience. You must be registered with SACNASP or another recognized professional body. You need a valid code B driving licence.",
+ "problems": [
+  "not supported by the advert: Knowledge of small-stock production systems, particularly wool sheep, meat sheep, goats and mohair production.",
+  "not supported by the advert: Knowledge of livestock production and management.",
+  "not supported by the advert: Knowledge of animal production principles and sustainable production systems.",
+  "not supported by the advert: Knowledge of agricultural extension principles.",
+  "not supported by the advert: Knowledge of project management practices.",
+  "not supported by the advert: Knowledge of land reform programmes and agricultural project implementation.",
+  "not supported by the advert: Knowledge of farmer development and capacity-building approaches.",
+  "not supported by the advert: Knowledge of agricultural production economics and market principles."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture (Western Cape) is hiring a Senior Agricultural Advisor (Livestock) in Beaufort West. The role involves providing technical advice and support to farmers in livestock production and management.",
+  "read_first": "Applicants must have a 4 year qualification at NQF level 8 in Agriculture or equivalent. They must have at least 3 years of relevant experience. Registration with SACNASP or another recognized professional body is compulsory. A valid code B driving licence is required.",
   "duties": [
-   "Provide technical advice on wool sheep, meat sheep, goat and mohair production",
-   "Provide technical support on veld and grazing management",
-   "Provide information and technical guidance on agricultural markets",
-   "Facilitate workshops, study groups, farmer training and planning sessions",
-   "Compile technical reports based on field observations and project performance",
-   "Promote sustainable, climate-resilient and economically viable agricultural production systems",
-   "Provide technical support to agricultural development projects",
-   "Conduct farm assessments and create farm plans",
-   "Ensure the implementation of Agricultural Information Management system (AIMS)",
-   "Practise Batho Pele principles"
+   "Provide technical advice on livestock production and management.",
+   "Deliver continuous support to farmers, especially developing farmers.",
+   "Conduct project evaluation within the monitoring and evaluation framework.",
+   "Provide technical support on veld and grazing management.",
+   "Assist with research and on-farm trials.",
+   "Provide information on agricultural markets.",
+   "Facilitate workshops and farmer training.",
+   "Compile technical reports based on field observations.",
+   "Promote sustainable and climate-resilient agricultural systems.",
+   "Conduct farm assessments and create farm plans."
   ],
   "requirements": [
-   "An appropriate 4 year qualification at NQF level 8 in Agriculture or equivalent qualification within Agriculture field as recognised by SAQA",
-   "At least 3 years appropriate experience",
-   "Registered with SACNASP or any other recognized professional body",
-   "A valid code B driving licence",
-   "Knowledge of small-stock production systems",
-   "Knowledge of wool sheep",
-   "Knowledge of meat sheep",
-   "Knowledge of goats and mohair production",
-   "Knowledge of livestock production and management",
-   "Knowledge of animal production principles and sustainable production systems",
-   "Knowledge of agricultural extension principles",
-   "Knowledge of methodologies and approaches"
+   "An appropriate 4 year qualification at NQF level 8 in Agriculture or equivalent qualification within Agriculture field as recognised by SAQA.",
+   "At least 3 years appropriate experience.",
+   "Registered with SACNASP or any other recognized professional body.",
+   "A valid code B driving licence.",
+   "Knowledge of small-stock production systems, particularly wool sheep, meat sheep, goats and mohair production.",
+   "Knowledge of livestock production and management.",
+   "Knowledge of animal production principles and sustainable production systems.",
+   "Knowledge of agricultural extension principles.",
+   "Knowledge of project management practices.",
+   "Knowledge of land reform programmes and agricultural project implementation.",
+   "Knowledge of farmer development and capacity-building approaches.",
+   "Knowledge of agricultural production economics and market principles."
   ],
   "documents": [
    "Z83 form",
-   "Detailed CV"
+   "detailed CV"
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

@@ -1,28 +1,25 @@
 {
  "id": "PSV-2026-44-811",
- "hash": "1666fd55f69b2ba1",
+ "hash": "ff64dfd6a5453107",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-18",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid driver's license is required."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Director: Nkangala District Services in Nkangala District. The role involves managing agricultural services and supporting development projects in the area.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Director: Nkangala District Services. The post is based in Nkangala District, Mpumalanga, and is permanent.",
   "read_first": "Applicants must have an undergraduate qualification or Bachelor's Degree NQF Level 7 in Agriculture/Agricultural Economics/Agricultural Extension. They must have at least 5 years' experience at Middle/Senior managerial Level. Successful completion of the Senior Management Pre-Entry Programme (Nyukela) is compulsory. A valid driver's license is required.",
   "duties": [
-   "Oversee management of district agricultural services.",
+   "Oversee the overall management of the district agricultural services.",
    "Manage human resources.",
    "Handle operational and financial management.",
    "Support IDP/LED planning.",
    "Implement land and agrarian reform.",
-   "Provide guidance on business plans.",
+   "Provide support for compiling business plans.",
    "Compile district reports.",
-   "Participate in strategic planning.",
+   "Take part in strategic planning.",
    "Advise stakeholders on agriculture.",
    "Advise farmers on land use."
   ],
@@ -42,7 +39,7 @@
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references (telephone numbers and email addresses)",
+   "contactable references",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
@@ -50,5 +47,6 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 4
 }

@@ -1,20 +1,23 @@
 {
  "id": "PSV-2026-44-771",
- "hash": "4df66d23b2a606c9",
+ "hash": "8a9189688697ab94",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-18",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring cleaners. The job involves cleaning offices, kitchens and restrooms across different districts in Limpopo.",
-  "read_first": "Applicants must have a qualification at NQF level 02 as recognised by SAQA. They must apply using the new Z83 form and attach a detailed CV. They must quote the reference numbers S.4/3/3/15, S.4/3/3/127, S.4/3/3/100, S.4/4/146.",
+ "problems": [
+  "not supported by the advert: No experience is stated as required"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring cleaners. These are permanent posts based in Polokwane, Ba-Phalaborwa, and other locations. The job involves cleaning offices, restrooms, and kitchens.",
+  "read_first": "Applicants must have a qualification at NQF level 02 as recognised by SAQA. No experience is stated as required.",
   "duties": [
-   "Clean office corridors, elevators and boardrooms",
+   "Clean office corridors, elevators, and boardrooms",
    "Dust and wax office furniture",
-   "Sweep, scrub and wax floors",
+   "Sweep, scrub, and wax floors",
    "Vacuum and shampoo floors",
    "Clean walls",
    "Clean windows and doors",
@@ -31,17 +34,13 @@
    "Basic numeracy",
    "Basic interpersonal relationship",
    "Basic literacy",
-   "Organising"
+   "Organising skills"
   ],
   "documents": [
    "Z83 form",
    "Detailed CV"
   ],
-  "about_employer": "The Department of Public Works, Roads and Infrastructure (Limpopo) is responsible for public works, roads and infrastructure in Limpopo.",
-  "mistakes": [
-   "Not quoting the correct reference numbers. Quote S.4/3/3/15, S.4/3/3/127, S.4/3/3/100, S.4/4/146.",
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV."
-  ]
+  "about_employer": ""
  },
- "draft": null
+ "rules": 4
 }

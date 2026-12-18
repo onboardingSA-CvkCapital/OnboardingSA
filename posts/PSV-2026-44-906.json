@@ -1,42 +1,44 @@
 {
  "id": "PSV-2026-44-906",
- "hash": "0b8368d913ec69d7",
+ "hash": "f71013663fd83caa",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-18",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "SAIIT is not in the advert"
+  "SAIIT is not in the advert",
+  "SAIICT is not in the advert",
+  "\"Registration with the South African Institute of Information Technology (SAIIT) or the South African Institute of Information and Communication Technology (SAIICT) is required\": the advert does not ask for this registration",
+  "\"Registration with the South African Institute of Information Technology (SAIIT) or the South African Institute of Information and Communication Technology (SAIICT)\": the advert does not ask for this registration"
  ],
  "post": null,
  "draft": {
-  "intro": "The Public Service (Northern Cape) is looking for a Deputy Director: Knowledge Economy Support (Kes) based in Kimberley. The role involves supporting economic growth through knowledge management and digital innovation.",
-  "read_first": "Applicants must have a NQF 7 degree in Data Science, Information Systems, Computer Science, or a related field. They must have 3-4 years’ experience at Assistant Director (ASD) level or equivalent. Registration with the South African Institute of Information Technology (SAIIT) is compulsory.",
+  "intro": "Public Service (Northern Cape) is looking for a Deputy Director: Knowledge Economy Support (KES) based in Kimberley Office. The role involves supporting economic growth through knowledge management and innovation initiatives.",
+  "read_first": "Applicants must have a NQF 7 Degree in Data Science, Information Systems, Computer Science, or a closely related field. They must have 3-4 years’ experience at Assistant Director (ASD) level or equivalent. Registration with the South African Institute of Information Technology (SAIIT) or the South African Institute of Information and Communication Technology (SAIICT) is required.",
   "duties": [
-   "Support economic growth through knowledge management and digital innovation.",
+   "Support economic growth through knowledge management and innovation.",
    "Develop and manage software applications.",
    "Create a centralized digital repository for institutional knowledge.",
    "Use data analysis tools to inform decision-making.",
-   "Manage organisational data and knowledge on technology systems.",
+   "Manage organisational assets on technology systems.",
    "Implement change management interventions.",
-   "Engage with stakeholders and maintain partnerships.",
+   "Engage stakeholders and maintain partnerships.",
    "Promote data science and innovation projects.",
    "Use cutting-edge technologies to enhance digital ecosystems.",
    "Support infrastructure projects for MSMEs."
   ],
   "requirements": [
    "NQF 7 Degree in Data Science, Information Systems, Computer Science, or a closely related field. 3-4 years’ experience at Assistant Director (ASD) level or equivalent.",
-   "Registration with the South African Institute of Information Technology (SAIIT).",
-   "Demonstrated experience in technology implementation, digital transformation, innovation programme management, knowledge management or technology-driven enterprise development.",
-   "Hands-on experience in design, development and implementation of digital or data-driven solutions.",
+   "Registration with the South African Institute of Information Technology (SAIIT) or the South African Institute of Information and Communication Technology (SAIICT).",
+   "Demonstrated hands-on experience in design, development and implementation of digital or data-driven solutions.",
    "Familiarity with programming languages, database technologies, data analytics or business intelligence tools.",
    "Understanding of database management, API integrations, and centralized knowledge repository frameworks.",
-   "Practical understanding of artificial intelligence and machine learning applications, database management, API integrations and low-code/no-code development platforms.",
+   "Practical understanding of artificial intelligence and machine learning applications.",
    "Ability to conceptualise, prototype, deploy and maintain technology solutions.",
    "Familiarity with Astronomy Geographic Advantage (AGA) Act, National System of Innovation framework, and public sector governance (PFMA).",
-   "Strategic planning, Leadership, People/stakeholder management and engagement, change management, Innovation orientation, Problem solving, Policy development, Research, Technical expertise, Report writing and financial management."
+   "Required skills and competencies: Strategic planning, Leadership, People/stakeholder management and engagement, change management, Innovation orientation, Problem solving, Policy development, Research, Technical expertise, Report writing and financial management."
   ],
   "documents": [
    "Z83 form",
@@ -44,5 +46,5 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "rules": 4
 }

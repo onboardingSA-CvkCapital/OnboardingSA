@@ -2,26 +2,21 @@
  "id": "PSV-2026-44-999",
  "hash": "9165177203853b7f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Applicants must have the minimum educational qualification to register with the Health Professional Council of South Africa (HPCSA) as a Medical Practitioner. South African qualified employees need at least 5 years experience for Grade 2 and 10 years for Grade 3. Foreign qualified employees need at least 6 years for Grade 2 and 11 years for Grade 3."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health and Wellness (Western Cape) is hiring a Medical Officer Grade 1 to 3. The post is based in Knysna Hospital and involves providing clinical and non-clinical patient care.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health and Wellness (Western Cape) is hiring a Medical Officer Grade 1 to 3. The post is based in Knysna Hospital, Western Cape. The role involves providing quality clinical and non-clinical patient care.",
   "read_first": "Applicants must have the minimum educational qualification to register with the Health Professional Council of South Africa (HPCSA) as a Medical Practitioner. South African qualified employees need at least 5 years experience for Grade 2 and 10 years for Grade 3. Foreign qualified employees need at least 6 years for Grade 2 and 11 years for Grade 3.",
   "duties": [
    "Provide quality clinical, non-clinical and medico-legal patient care.",
-   "Supervise and support clinical staff.",
-   "Transfer knowledge to staff.",
-   "Train and mentor staff.",
-   "Provide efficient administration services.",
-   "Give guidance and leadership.",
-   "Ensure cost-efficient clinical services."
+   "Supervise, support, transfer of knowledge to, train and mentor clinical staff and auxiliary staff.",
+   "Provide efficient administration service regarding all clinical and non-clinical matters and medico-legal work.",
+   "Provide guidance and leadership towards the realisation of strategic goals and objectives of the division.",
+   "Ensure a cost-efficient service at clinical level with regards to laboratory services, blood, medicine, consumables and equipment."
   ],
   "requirements": [
    "Minimum educational qualification: Appropriate qualification that allows registration with the Health Professional Council of South Africa (HPCSA) as Medical Practitioner.",
@@ -41,9 +36,8 @@
    "Z83 form",
    "detailed CV"
   ],
-  "about_employer": "The Department of Health and Wellness (Western Cape) is part of the Ecosystem Service platform. Upon appointment, incumbents will be expected to render clinical services across institutions in the Ecosystem, as needed to sustain health service delivery.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV."
-  ]
- }
+  "about_employer": ""
+ },
+ "draft": null,
+ "rules": 4
 }

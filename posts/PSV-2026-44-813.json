@@ -1,27 +1,30 @@
 {
  "id": "PSV-2026-44-813",
- "hash": "2bf2a2bbf14e8796",
+ "hash": "6625aeb4a5904d4f",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-18",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
+ "problems": [
+  "not supported by the advert: A valid driver's license is required."
+ ],
+ "post": null,
+ "draft": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Deputy Director: Agricultural Municipal Manager in Steve Tshwete Municipality. The role involves managing agricultural activities and supporting development in the area.",
-  "read_first": "Applicants must have a Grade 12 and a BSc/Post Graduate Diploma in Agriculture/Agri- Economics/Natural Science at NQF Level 8. They must also have at least 3 years' management experience and be SACNASP registered.",
+  "read_first": "Applicants must have a Grade 12 and a BSc/Post Graduate Diploma in Agriculture/Agri- Economics/Natural Science at NQF Level 8. They must also have at least 3 years' management experience. SACNASP registration is compulsory. A valid driver's license is required.",
   "duties": [
    "Manage the Agricultural Office and its activities.",
    "Support IDP/LED planning.",
    "Implement farmer support programmes.",
    "Plan and implement Natural Resource Management projects.",
-   "Monitor poverty alleviation and food security programmes.",
+   "Monitor poverty alleviation and food security.",
    "Provide advisory support to farmers.",
    "Manage and monitor projects.",
-   "Implement extension and advisory recovery plans.",
+   "Implement the extension and advisory recovery plan.",
    "Ensure farmer participation in disaster management.",
-   "Monitor farmer organisations for service delivery."
+   "Monitor farmer organisations."
   ],
   "requirements": [
    "Grade 12.",
@@ -39,17 +42,12 @@
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
    "driver's license"
   ],
-  "about_employer": "The employer is the Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga).",
-  "mistakes": [
-   "Not quoting the reference number DARDLEA/NKA/2026/12/05. Always include the reference number in your application. Submitting an incomplete CV. Ensure your CV includes all required details like contactable references."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

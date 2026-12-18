@@ -1,40 +1,33 @@
 {
  "id": "PSV-2026-44-860",
- "hash": "fe288ef37d5f22ad",
+ "hash": "c61918d6e84e4a57",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-18",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring two State Accountant: Revenue Management posts. The job is based in the Head Office in Mpumalanga and is a permanent position.",
-  "read_first": "Applicants must have a Grade 12 and a National Diploma or Bachelor’s Degree in Finance at NQF Level 6. They must have at least 3 years of relevant experience. A valid driver's license is required.",
+ "problems": [
+  "not supported by the advert: A valid driver's license is required"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring two State Accountant: Revenue Management posts. These are permanent roles based at the Head Office in Mpumalanga.",
+  "read_first": "Applicants must have a Grade 12 and a recognised National Diploma/Bachelor’s Degree NQF Level 6 in Finance in accounting as recognised by SAQA. They must have at least 3 years relevant and practical experience in budget & revenue. A valid driver's license is required.",
   "duties": [
-   "Manage and monitor budget and revenue.",
-   "Ensure compliance with regulations.",
-   "Analyse financial performance.",
-   "Coordinate the budget process.",
-   "Analyse budget utilisation.",
-   "Monitor revenue collection.",
-   "Prepare financial reports.",
-   "Manage personnel."
+   "Manage and monitor budget and revenue"
   ],
+  "ensure compliance with regulations and analyse financial performance”, ": "coordinating the budget process and analysing budget utilisation",
+  "monitor revenue collection and prepare financial reports”, ": "manage personnel",
   "requirements": [
-   "Grade 12.",
-   "Recognised National Diploma or Bachelor’s Degree NQF Level 6 in Finance.",
-   "SAQA recognised.",
-   "At least 3 years relevant and practical experience in budget & revenue.",
-   "Knowledge of accounting and economics.",
-   "Experience in financial analysis.",
-   "Evaluation and interpretation of reports.",
-   "Knowledge of Public Finance Management Act (PFMA).",
-   "Knowledge of Treasury Regulations.",
-   "Knowledge of other relevant prescripts.",
-   "Knowledge of government transversal systems.",
-   "Knowledge of Microsoft Word, PowerPoint and Excel."
+   "Grade 12 plus a recognised National Diploma/Bachelor’s Degree NQF Level 6 in Finance in accounting as recognised by SAQA"
   ],
+  "at least 3 years relevant and practical experience in budget & revenue”, ": "knowledge of accounting and economics",
+  "experience in financial analysis”, ": "evaluation and interpretation of reports",
+  "knowledge and understanding of Public Finance Management Act (PFMA), Treasury Regulations and other relevant prescripts”, ": "knowledge of government transversal systems",
+  "knowledge of Microsoft Word, PowerPoint and Excel”, ": "good communication skills both verbal and written",
+  "good presentation skills and ability to communicate at all Levels”, ": "ability to work under pressure and problem-solving analysis",
+  "a valid driver's license”": "",
   "documents": [
    "recent comprehensive CV",
    "ID",
@@ -45,11 +38,7 @@
    "driver's license",
    "Z83 form"
   ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is responsible for managing agricultural development, rural affairs, land use and environmental matters in Mpumalanga.",
-  "mistakes": [
-   "Not quoting the reference number DARDLEA/HO/2026/12/66. Always include the reference number in your application. Not attaching a detailed CV. Make sure your CV is comprehensive and detailed."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 4
 }

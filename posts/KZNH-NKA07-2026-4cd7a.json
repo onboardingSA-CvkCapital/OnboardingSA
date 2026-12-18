@@ -2,15 +2,47 @@
  "id": "KZNH-NKA07-2026-4cd7a",
  "hash": "331d66bb46063a3d",
  "model": "qwen3:8b",
- "written": "2026-12-15",
+ "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Operational Manager Nursing (Primary Health Care) to work at Nkandla Hospital (Ndabaningi Clinic). The post is permanent and pays R720,819 a year.",
+  "read_first": "Applicants must have a Senior Certificate / Grade 12. They must have a Diploma / Degree in General nursing that allows registration with SANC as a Professional Nurse. They must be registered with SANC as a Professional Nurse. They must have a post basic qualification in Clinical Nursing Science, Health Assessment, Treatment and Care (Primary Health Care) with a duration of at least one year. They must have a minimum of 9 years appropriate experience in nursing after registration as a Professional Nurse with the SANC. At least 5 years of that must be in the relevant field after obtaining the one-year post-basic qualification. They must have current SANC receipt.",
+  "duties": [
+   "Ensure effective clinical governance through quality improvement processes",
+   "Monitor and evaluate primary health care services performance",
+   "Analyse health policies to develop implementation strategies",
+   "Manage staff performance according to department policy",
+   "Manage complaints and norms and standards initiatives",
+   "Implement disciplinary code and procedures fairly",
+   "Manage records and submit monthly reports",
+   "Ensure facility acquires clean audits",
+   "Implement disciplinary measures according to labour relations act",
+   "Reduce the burden of diseases"
+  ],
+  "requirements": [
+   "Senior Certificate / Grade 12",
+   "Diploma / Degree in General nursing that allows registration with SANC as a Professional Nurse",
+   "Registration with the S. African Nursing Council as a Professional Nurse",
+   "A post basic qualification in Clinical Nursing Science, Health Assessment, Treatment and Care (Primary Health Care) with a duration of at least one year",
+   "Current SANC receipt",
+   "A minimum of 9 years appropriate/recognizable experience in nursing after registration as a Professional Nurse with the SANC in General Nursing",
+   "At least 5 years of the period referred to above must be appropriate / recognizable experience after obtaining the one-year post-basic qualification in the relevant field",
+   "Proof of current and previous working experience endorsed by Human Resource department (certificate of service)",
+   "Applicants must submit confirmation letter of relevant experience from their supervisors in an official letterhead of the employer when they apply",
+   "Basic Computer Skills",
+   "In depth understanding of nursing legislation and related legal and ethical nursing practices and how it impacts on service delivery",
+   "Nursing Act, Health Act"
+  ],
+  "documents": [
+   "Z83 form",
+   "CV"
+  ],
+  "about_employer": ""
+ },
  "draft": null,
  "rules": 4
 }

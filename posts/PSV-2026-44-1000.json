@@ -1,8 +1,8 @@
 {
  "id": "PSV-2026-44-1000",
- "hash": "831eda51703d72ec",
+ "hash": "a67aeee9e0882af6",
  "model": "qwen3:8b",
- "written": "2026-12-12",
+ "written": "2026-12-18",
  "tries": 1,
  "failed": false,
  "verified": true,
@@ -10,13 +10,14 @@
  "problems": [],
  "post": {
   "intro": "The Department of Health and Wellness (Western Cape) is looking for a Medical Officer Grade 1 to 3 in Emergency Medicine. The post is based at New Somerset Hospital in the Western Cape and is permanent.",
-  "read_first": "Applicants must have a qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a Medical Practitioner. South African qualified employees need at least 5 years experience for Grade 2 and 10 years for Grade 3. Foreign qualified employees need at least 6 years experience for Grade 2 and 10 years for Grade 3. Registration with the HPCSA is compulsory.",
+  "read_first": "Applicants must have a qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a Medical Practitioner. South African qualified candidates need at least 5 years experience for Grade 2 and 10 years for Grade 3. Foreign qualified candidates need at least 6 years experience for Grade 2 and 10 years for Grade 3. Registration with the HPCSA is compulsory.",
   "duties": [
    "Assess patients in the Emergency Centre.",
    "Stabilise and resuscitate patients.",
    "Investigate patients' conditions.",
    "Manage adult and paediatric cases.",
-   "Admit patients to inpatient teams or discharge them.",
+   "Handle trauma, medical, surgical, orthopaedic, psychiatric and gynaecological cases.",
+   "Decide whether to admit or discharge patients.",
    "Oversee junior staff.",
    "Manage patient load against available resources."
   ],
@@ -41,5 +42,5 @@
   "about_employer": ""
  },
  "draft": null,
- "rules": 3
+ "rules": 4
 }

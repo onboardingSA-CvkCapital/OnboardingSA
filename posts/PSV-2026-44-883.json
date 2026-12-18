@@ -1,32 +1,37 @@
 {
  "id": "PSV-2026-44-883",
- "hash": "c5461c1449f84fe5",
+ "hash": "3b1956341c8d3151",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-18",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Diptank Assistant in Kwaggafontein. The role involves providing animal dipping services and supporting animal health activities.",
-  "read_first": "Applicants must have Grade 12 or equivalent. A valid Code B/EB or higher driver's license is required. Experience in animal handling is an advantage.",
+ "problems": [
+  "not supported by the advert: Experience in animal handling an added advantage.",
+  "not supported by the advert: It is the applicant's responsibility to have foreign qualifications evaluated by the South African Qualifications Authority (SAQA).",
+  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Diptank Assistant in Kwaggafontein. The job involves providing animal dipping services and supporting animal health activities.",
+  "read_first": "Applicants must have a Grade 12 or equivalent qualification. A valid Code B/EB or higher driver's license is required. Foreign qualifications must be evaluated by the South African Qualifications Authority (SAQA).",
   "duties": [
    "Render animal dipping services.",
-   "Perform minor maintenance on animal handling and dipping infrastructure.",
-   "Assist with animal disease control including vaccinations, treatments, castration, dehorning and animal restraint.",
-   "Assist with community coordination and reporting.",
+   "Maintain animal handling and dipping infrastructure.",
+   "Assist with animal disease control.",
+   "Assist with community co-ordination and reporting.",
    "Count and record animals.",
-   "Maintain correct dip-tank water level, mix dipping material, monitor dipping, and clean the dip tank area.",
+   "Keep dip-tank water level correct.",
+   "Mix dipping material and monitor dipping.",
+   "Clean dip tank area.",
    "Safeguard dipping chemicals.",
-   "Assist with vaccinations, treatments, castration, dehorning and animal restraint."
+   "Assist with vaccinations, treatments, castration and dehorning."
   ],
   "requirements": [
    "Grade 12 or Equivalent Qualification.",
-   "Experience in animal handling an added advantage.",
    "A valid Code B/EB or higher driver's license.",
    "Good verbal and written communication skills.",
-   "Ability to communicate with farmers/clients and other levels of communities.",
    "Problem solving skills.",
    "Competent with livestock handling.",
    "Ability to work under pressure.",
@@ -39,11 +44,9 @@
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
-   "driver's license",
-   "Z83 form"
+   "driver's license"
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 3
+ "rules": 4
 }

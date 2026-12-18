@@ -2,43 +2,38 @@
  "id": "PSV-2026-44-743",
  "hash": "4eeac66546330eb8",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is looking for an Administration Officer: Logistics and Asset Management. The post is based in Mopani district, Limpopo. The role involves managing inventory, stationary, and movable assets.",
-  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF Level 6 in Supply Chain Management/Logistics/Assets Management. They must have at least 03 years’ experience in Logistics/Assets Management. A valid Driver’s license is required, except for applicants with disabilities.",
+ "written": "2026-12-18",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administration Officer: Logistics and Asset Management. The post is based in Mopani district and is permanent.",
+  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF Level 6 in Supply Chain Management/Logistics/Assets Management as recognised by SAQA. They must have at least 03 years’ experience in Logistics/Assets Management environment. A valid Driver’s license is required, with the exception of applicants with disabilities.",
   "duties": [
-   "Manage inventory",
-   "Implement inventory policies",
-   "Conduct inventory inspections",
-   "Analyse inspection reports",
+   "Provide inventory",
+   "Implement inventory policies and procedure",
    "Provide inventory life span",
-   "Manage stationary needs",
-   "Monitor district inventory operations",
-   "Manage district stores",
-   "Conduct stock-taking",
-   "Compile reports on asset state"
+   "Conduct inventory inspection services",
+   "Analyse inspection report",
+   "Provide inspection report and make projections in terms of repairing inventory",
+   "Provide stationary/stores",
+   "Conduct stationary needs analyses",
+   "Provide the departmental needs analyse in relation to stationary budget",
+   "Provide stationary projections"
   ],
   "requirements": [
    "Grade 12/Matric",
-   "Qualification at NQF Level 6 in Supply Chain Management/Logistics/Assets Management",
+   "Qualification at NQF Level 6 in Supply Chain Management/Logistics/Assets Management as recognised by SAQA",
    "At least 03 years’ experience in Logistics/Assets Management environment",
-   "Valid Driver’s license (except for applicants with disabilities)",
+   "Valid Driver’s license, with the exception of applicants with disabilities",
    "Knowledge of relevant Public Service Acts, regulations and frameworks",
-   "Knowledge and understanding of policy analysis, development and interpretation",
-   "Knowledge and understanding of Treasury Regulations",
-   "Knowledge and understanding of Assets Management procedures, Procurement Procedures",
-   "Knowledge and understanding of PFMA, DORA, PPPFA",
-   "Problem solving and analysis",
-   "Decision making",
-   "Team leadership"
+   "Knowledge and understanding of policy analysis, development and interpretation, Treasury Regulations",
+   "Knowledge and understanding of the following: Assets Management procedures, Procurement Procedures, PFMA, DORA, PPPFA",
+   "Problem solving and analysis, decision making, team leadership, creativity, financial management",
+   "Customer focus and responsiveness, communication, computer skills, people management",
+   "Planning and organising"
   ],
   "documents": [
    "Z83 form",
@@ -46,5 +41,6 @@
   ],
   "about_employer": ""
  },
+ "draft": null,
  "rules": 4
 }
