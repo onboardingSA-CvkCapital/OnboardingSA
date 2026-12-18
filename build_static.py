@@ -309,7 +309,7 @@ def our_post(j):
                   r"honours|\bN[3-6]\b|post-?graduate|masters?\b|undergraduate|tertiary qualification")
         q = next((l.strip() for l in (j.get("requirements") or "").split("\n") if re.search(STRONG, l, re.I)), "")
         if q and post.get("read_first") and not OPTIONAL_WORDS.search(q) and len(q) < 300 and \
-                not re.search(STRONG + r"|\bqualification\b(?! at NQF level 0?4)", post["read_first"], re.I):
+                not re.search(STRONG + r"|\bR425\b|\bR683\b|\bM\.?Sc\b|\bB\.?Sc\b|\bMBCh?B\b|\bPhD\b|\bB\.?A\b|qualification (?:in|that allows)\b", post["read_first"], re.I):
             q = re.sub(r"^(?:An?|The)\s+", "", q.rstrip(". "))
             first = q.split(" ", 1)[0]
             if re.fullmatch(r"(?:Degree|Diploma|Bachelor\w*|Relevant|Appropriate|Recognised|Recognized|Undergraduate|Minimum|Senior|National)\b.*", first):

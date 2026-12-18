@@ -444,7 +444,7 @@ def fix_summary(j):
         if rest and not (unit and unit.group(1).strip().lower() in first0.lower()):
             out += "\n" + re.sub(r"\s+(?=Purpose:\s)", "\n", rest)
         return out
-    about = re.sub(r"(?mi)^\(Re-?advert(?:isement)?\b[ :,-]*([^)\n]*)\)?[ \t]*(.*)$", _readv, about)
+    about = re.sub(r"(?mi)^\(Re-?\s?advert(?:isement)?\b[ :,-]*([^)\n]*)\)?[ \t]*(.*)$", _readv, about)
     def _count(m):                                     # "(1x POST) Directorate: Office Of the Director General"
         rest = m.group(1).strip()
         unit = re.match(r"(?:Branch|Division|(?:Chief |Sub[- ]?)?Directorate|Unit|Component|Programme)\s*:\s*(.+)$", rest, re.I)
