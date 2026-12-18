@@ -853,6 +853,11 @@ def fix_location(j):
     """'Department of Agriculture, Western Cape Government' is the employer, not a place;
     'Gauteng Pretoria' is 'Pretoria' (the province is shown next to it)."""
     loc = j.get("location") or ""
+    REG = r"Overberg|Cape Winelands|Garden Route|Central Karoo|West Coast|North West Coast|Swartland|Cape Metropole|Eden"
+    m = re.search(rf":\s*((?:{REG})(?:\s+and\s+(?:{REG}))?)\s*$", j.get("job_title") or "")
+    if m and loc.strip() in ("", j.get("province") or "-", "Western Cape"):   # "Senior Agricultural Advisor: Overberg" filed as "Western Cape"
+        j["about_role"] = (j.get("about_role") or "").replace(f"based in {loc}", f"based in {m.group(1)}", 1)
+        j["location"] = loc = m.group(1)
     for bad, good in ((r"\bCap (South|North)\b", r"Capricorn \1"), (r"\bMopan (East|West)\b", r"Mopani \1"),
                       (r"\bSekhukune\b", "Sekhukhune")):             # cut-off Limpopo district names
         if re.search(bad, loc):
