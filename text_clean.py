@@ -577,7 +577,13 @@ def fix_title(j):
         t = re.sub(rf"\b{bad}\b", good, t)                   # misspelt titles ("Quantity Surveyour")
     t = re.sub(r"\((\d)ohrs?\)", r"(\g<1>0hr)", t)                   # "Floor Supervisor (4ohr)"
     t = re.sub(r"\s*\((?:(?:" + "|".join(PROVINCES) + r")\s*){2,}\)", "", t)          # "Somerset West, Western Cape (Western Cape Western Cape)"
-    t = re.sub(r"^Talent Pool(?:ing)?:\s*(.+)$", r"\1 (Talent Pool)", t)               # "Talent Pooling: Senior Buyer"
+    if re.match(r"Talent Pool(?:ing)?:\s*\S", t):          # "Talent Pooling: Senior Buyer": say so in the text, not the title
+        t = re.sub(r"^Talent Pool(?:ing)?:\s*", "", t)
+        note = "This is a talent pool for future roles, not an open vacancy."
+        about = j.get("about_role") or ""
+        if note not in about:
+            first, _, rest = about.partition("\n")
+            j["about_role"] = first + "\n" + note + ("\n" + rest if rest else "")
     t = re.sub(r"\s+\|\s+((?:Fixed[- ]term |Temporary )?Contract|Temporary|Part[- ]time)$", r" (\1)", t, flags=re.I)  # "Clerk | Fixed-term Contract"
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)   # "IGR, MPP, Rr"
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)

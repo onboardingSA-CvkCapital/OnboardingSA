@@ -115,6 +115,17 @@ def same_post_split(jobs):
     return [j for j in jobs if id(j) not in drop]
 
 
+def drop_talent_pools(jobs):
+    """Our editorial policy: an advert that only collects CVs for future openings is not a vacancy, so it is not
+    listed. text_clean marks such adverts (TFG 'not an active vacancy', 'Talent Pooling:', Capitec 'Talent Pipeline')."""
+    pool = re.compile(r"This is a talent pool for future roles, not an open vacancy\.|\bis building a talent pool\b")
+    kept = [j for j in jobs if not pool.search(str(j.get("about_role") or ""))]
+    for j in jobs:
+        if j not in kept:
+            print(f"  talent pool, not listed: {j.get('id')} {j.get('job_title')}", file=sys.stderr)
+    return kept
+
+
 def same_listing_twice(jobs):
     """A company advert listed twice under one reference ('Junior Chemical Plant Operator' and
     'Junior Chemical Plant Operator/ Chemical Plant Operator/Senior ...'): same employer, reference, place,
@@ -265,6 +276,7 @@ def main():
         seen.add(sig)
         kept.append(j)
 
+    kept = drop_talent_pools(kept)
     kept = same_post_split(kept)
     kept = same_listing_twice(kept)
     kept = same_post_elsewhere(kept)
