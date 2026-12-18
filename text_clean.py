@@ -843,6 +843,10 @@ def fix_province(j):
         j["about_role"] = (j.get("about_role") or "").replace(loc, m.group(1), 1)
         j["location"], loc, j["province"] = m.group(1), m.group(1), m.group(2)
     prov = j.get("province") or ""
+    if prov and re.fullmatch(re.escape(prov).replace("\\-", "[- ]"), re.sub(r",\s*" + re.escape(prov) + "$", "", loc.strip()), re.I):
+        j["about_role"] = (j.get("about_role") or "").replace(loc, prov, 1)     # "Kwazulu Natal, KwaZulu-Natal"
+        j["location"], loc = prov, prov
+    prov = j.get("province") or ""
     if prov and loc.strip() != prov:                        # "Northern Suburbs (Western Cape), Western Cape": the page adds the province
         new = re.sub(r"\bC ape\b", "Cape", loc.strip())
         new = re.sub(rf"\s*\({re.escape(prov)}\)|\s*[,-]\s*{re.escape(prov)}(?=\s*\(|$)", "", new).strip(" ,-")
@@ -952,6 +956,8 @@ CONTRACT_WORDS = re.compile(r"\d+[- ]?(?:month|year)s?\W{0,3}contract|fixed[- ]t
 
 def fix_contract(j):
     """'Director: Contract Management' is a permanent post: the word was in the title, not the terms."""
+    if j.get("employment_type") == "Student Job":        # Eskom's label for the YES year-long work posts
+        j["employment_type"] = "Contract"
     if j.get("employment_type") != "Contract":
         return
     t = j.get("job_title") or ""
@@ -1651,16 +1657,20 @@ def _clean_once(j):
     if str(j.get("id", "")).startswith("eskom_") and j.get("responsibilities"):
         # Eskom files its "Skills and Competencies Required" lists under the duties, before or after "Key Responsibilities"
         sep = "; " if "; " in (j.get("requirements") or "") else "\n"
-        parts = re.split(r"(?:;\s*|\n|^)(?=(?:Key Responsibilities|Key Performance Areas|Key Requirements|"
+        j["responsibilities"] = re.sub(r"(?<=\w) o (?=[A-Z])", "\n", j["responsibilities"])     # "Behavioural o Integrity o Honesty"
+        if j.get("requirements"):
+            j["requirements"] = re.sub(r"(?<=\w) o (?=[A-Z])", "\n", j["requirements"])
+        j["responsibilities"] = re.sub(r"(?<=\))\n(?=[a-z])", " ", j["responsibilities"])        # "...(SHEQS)\nrequirements"
+        parts = re.split(r"(?:;\s*|\n|^)(?=(?:Key Responsibilities|Key Perf?ormance Areas|Key Requirements|"
                          r"(?:Skills and )?Competencies(?: Required)?):?(?:;|\n|$))", j["responsibilities"])
         duties, skills = [], []
         for i, part in enumerate(parts):
             part = part.strip("; \n")
             if not part:
                 continue
-            if re.match(r"Key (?:Responsibilities|Requirements):?(?:;|\n|$)", part):
-                duties.append(re.sub(r"^Key (?:Responsibilities|Requirements):?[;\n]\s*", "", part))
-            elif re.match(r"(?:Skills and )?Competencies|(?:Behaviou?ral|Leadership):?(?:;|\n)", part) and len(parts) > 1:
+            if re.match(r"Key (?:Responsibilities|Requirements|Perf?ormance Areas):?(?:;|\n|$)", part):
+                duties.append(re.sub(r"^Key (?:Responsibilities|Requirements|Perf?ormance Areas):?[;\n]\s*", "", part))
+            elif re.match(r"(?:Skills and )?Competencies|(?:\d\.\s*)?(?:Behaviou?ral|Leadership):?(?:;|\n)", part) and len(parts) > 1:
                 skills.append(part)
             else:
                 duties.append(part)
@@ -1673,15 +1683,21 @@ def _clean_once(j):
             if j.get(k):
                 j[k] = re.sub(r"(?<=[a-z,]);\s*(?=[a-z])", " ", j[k])
                 j[k] = re.sub(r"\b(NQF\s?\d)with\b", r"\1 with", j[k])
-    if str(j.get("id", "")).startswith("eskom_") and (j.get("location") or "") in ("International", "South Africa", ""):
+    if str(j.get("id", "")).startswith("eskom_") and ((j.get("location") or "") in ("International", "South Africa", "") or
+                                                     (j.get("location") or "") in PROVINCES):
         m = re.search(r"Location: ([^\n]+)", j.get("about_role") or "")
-        place = next((x.strip() for x in re.split(r"[,/]|\s-\s", m.group(1)) if province_of(x.strip())), "") if m else ""
+        place = next((x.strip() for x in re.split(r"[,/]|\s-\s", m.group(1)) if province_of(x.strip()) and
+                      not re.search("|".join(PROVINCES) + r"|Province", x, re.I)), "") if m else ""
+        if "Megawatt Park" in place:
+            place = "Sunninghill"
         if place:                                           # "International" for a post at Megawatt Park, Sunninghill
-            j["location"], j["province"] = ("Sunninghill" if place == "Megawatt Park" else place), province_of(place)
+            j["location"], j["province"] = place, province_of(place)
     if str(j.get("id", "")).startswith("eskom_") and re.search(r"(?:Task Grade|Area of specialization|Business Unit):", j.get("about_role") or ""):
         a = re.sub(r"\s+(?=(?:Position/Task Grade|Task Grade|Area of specialization|Department|Business Unit|Location|"
-                   r"Reference [Nn]umber|Closing Date):\s?)", "\n", j["about_role"])    # one Eskom label per line
+                   r"Reference [Nn]umber|Closing Date|Division):\s?)", "\n", j["about_role"])    # one Eskom label per line
         a = re.sub(r"(?m)^(Task Grade|Position/Task Grade):(?=\S)", r"\1: ", a)
+        a = re.sub(r",?\s+(?=Division:\s)", "\n", a)
+        a = re.sub(r"(?m)^((?:Position/Task Grade|Task Grade|Area of specialization|Department|Division|Business Unit|Location|Reference [Nn]umber):[^\n]*?)\s*[,;.]\s*$", r"\1", a)
         a = re.sub(r"(?m)^Closing Date: [^\n]*\n?", "", a)       # the closing date is shown above, from the portal
         j["about_role"] = re.sub(r"(?m)^Position: [^\n]*\n", "", a)       # the title again
     for k in ("requirements", "responsibilities"):
