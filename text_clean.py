@@ -565,7 +565,7 @@ def fix_title(j):
     t = re.sub(r":\s([a-z]{2,4})$", lambda m: ": " + m.group(1).upper(), t)   # a short lowercase unit is an acronym (MID)
     for bad, good in (("Surveyour", "Surveyor"), ("Investement", "Investment"), ("Accomodation", "Accommodation"),
                       ("Technican", "Technician"), ("Clek", "Clerk"), ("Intergovermental", "Intergovernmental"),
-                      ("Remuniration", "Remuneration"), ("Offcer", "Officer"), ("Patroler", "Patroller"), ("Ennvironmental", "Environmental"), ("^Unior", "Junior"),
+                      ("Remuniration", "Remuneration"), ("Offcer", "Officer"), ("Patroler", "Patroller"), ("Ennvironmental", "Environmental"), ("^Unior", "Junior"), ("^Ecretary", "Secretary"),
                       ("Administrative Office(?=:)", "Administrative Officer"), (r"\bComplianc\b", "Compliance")):
         t = re.sub(rf"\b{bad}\b", good, t)                   # misspelt titles ("Quantity Surveyour")
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)   # "IGR, MPP, Rr"
@@ -927,7 +927,7 @@ FALSE_CATEGORY = {                     # category given by a keyword that means 
     "Security": re.compile(r"\btraffic\b(?! (?:officer|warden|police|law|control))", re.I),
     "Social Services": re.compile(r"\b(?:credit|debt)\s+rehabilitation", re.I),
     "Legal": re.compile(r"\btraffic law\b", re.I),
-    "Finance": re.compile(r"\bforensic(?:s)? pathology\b", re.I),
+    "Finance": re.compile(r"\bforensic(?:s)? pathology\b|\bresourcing\b(?!.*\b(?:financ|account|budget|procure))", re.I),
     "Agriculture": re.compile(r"\bwork environment\b", re.I),
     "Education": re.compile(r"^(?!.*\b(?:school|deputy)\s+principal)(?=.*\bprincipal\s+(?!educator|teacher)[a-z])", re.I),
 }
