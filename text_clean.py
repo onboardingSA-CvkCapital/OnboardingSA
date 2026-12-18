@@ -834,6 +834,13 @@ def fix_province(j):
     if "other places listed in the official advert" in loc and not re.search(r"\((?:" + "|".join(PROVINCES) + r")\)$", j.get("employer") or ""):
         j["province"] = ""                                 # a national department's list of colleges: not one province
         return
+    prov = j.get("province") or ""
+    if prov and loc.strip() != prov:                        # "Northern Suburbs (Western Cape), Western Cape": the page adds the province
+        new = re.sub(r"\bC ape\b", "Cape", loc.strip())
+        new = re.sub(rf"\s*\({re.escape(prov)}\)|\s*[,-]\s*{re.escape(prov)}(?=\s*\(|$)", "", new).strip(" ,-")
+        if new and new != loc.strip():
+            j["about_role"] = (j.get("about_role") or "").replace(loc, new, 1)
+            j["location"], loc = new, new
     if loc.strip() in PROVINCES:                            # "Store Manager (45hr) - Exact - Piketberg" filed as "Western Cape"
         segs = [x.strip() for x in (j.get("job_title") or "").split(" - ")]
         segs = [x for x in segs[1:] if x not in PROVINCES]
@@ -1587,6 +1594,16 @@ def _clean_once(j):
             else:
                 out.append(L[i]); i += 1
         j["responsibilities"] = "\n".join(out)
+    for k in ("requirements", "responsibilities"):          # "...and will" / "require weekends": a line broken mid-sentence
+        if j.get(k):
+            j[k] = re.sub(r"(?<=[a-z,])\n(?=[a-z])", " ", j[k])
+    body = " ".join(str(j.get(k) or "") for k in TEXT)
+    if re.search(r"not an active vacancy|join our talent pool|talent pool for future", body, re.I):
+        note = "This is a talent pool for future roles, not an open vacancy."
+        about = j.get("about_role") or ""
+        if note not in about:                               # TFG "Please note: This is not an active vacancy ..."
+            first, _, rest = about.partition("\n")
+            j["about_role"] = first + "\n" + note + ("\n" + rest if rest else "")
     for k in ("requirements", "responsibilities"):          # "Planning and Implementation of." / "Skills Development Interventions"
         if j.get(k):
             j[k] = re.sub(rf"\b(of|the|with)\.\n(?!(?:{CAP_VERB})\b)(?=[A-Z][a-z])", r"\1 ", j[k])
