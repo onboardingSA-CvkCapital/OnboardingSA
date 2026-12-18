@@ -172,13 +172,15 @@ def distinguish_titles(jobs):
             continue
         locs = [str(j.get("location") or "").strip() for j in group]
         labels = _labels(locs) if len(set(locs)) > 1 and all(locs) else [""] * len(group)
-        if len(set(labels)) < 2:
+        multi = any(";" in l or "other places" in l for l in locs)     # one centre of several is no label for the post
+        if len(set(labels)) < 2 or multi:
             # same place: use the unit named in the summary ("... is hiring a X in Operating Theatre, based in ...")
             units = []
             for j in group:
                 m = re.search(r"is (?:hiring|offering) .+? in (.+?)(?:, based in|\. )", str(j.get("about_role", "")).split("\n")[0])
                 units.append(_short(m.group(1).strip()) if m else "")
-            labels = units
+            if not multi or (all(units) and len(set(units)) == len(units)):
+                labels = units
         if len(set(labels)) < 2:
             continue
         for j, d in zip(group, labels):

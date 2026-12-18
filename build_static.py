@@ -269,7 +269,7 @@ FOOT = """    </div>
 
 ALL_JOBS = []
 
-APPLY_LINE = re.compile(r"^(How to apply|Reference number to quote|Closing date)\b", re.I)
+APPLY_LINE = re.compile(r"^(How to apply|Reference numbers? to quote|Centres?:|Centre and reference number|Closing date)\b", re.I)
 
 
 try:

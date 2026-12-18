@@ -126,7 +126,7 @@ CATEGORY_RULES = [
            r"networking|systems? admin|programmer|developer|"
            r"\bit\b|cyber|data(base)? |business intelligence"),
     ("Engineering", r"engineer|technician|technologist|artisan|electrician|plumber|mechanic|"
-                    r"draughts|surveyor|built environment|infrastructure|architect"),
+                    r"draughts|surveyor|built environment|infrastructure|architect|road ?works? (?:superintendent|foreman|inspector)|roads? (?:superintendent|foreman|inspector)"),
     ("Finance", r"financ|account|audit|budget|treasury|revenue|supply chain|procurement|sourcing|forensic (?:audit|account|investigat)|"
                 r"remuneration|payroll|asset|bookkeep|economist|salar"),
     ("Education", r"educator|teacher|lecturer|(?:school|deputy) principal|^principal$|education|curriculum|training"),

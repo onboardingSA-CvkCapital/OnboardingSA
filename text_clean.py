@@ -444,7 +444,7 @@ def fix_summary(j):
         if rest and not (unit and unit.group(1).strip().lower() in first0.lower()):
             out += "\n" + re.sub(r"\s+(?=Purpose:\s)", "\n", rest)
         return out
-    about = re.sub(r"(?mi)^\(Re-?advertisement\b[ :,-]*([^)\n]*)\)?[ \t]*(.*)$", _readv, about)
+    about = re.sub(r"(?mi)^\(Re-?advert(?:isement)?\b[ :,-]*([^)\n]*)\)?[ \t]*(.*)$", _readv, about)
     def _count(m):                                     # "(1x POST) Directorate: Office Of the Director General"
         rest = m.group(1).strip()
         unit = re.match(r"(?:Branch|Division|(?:Chief |Sub[- ]?)?Directorate|Unit|Component|Programme)\s*:\s*(.+)$", rest, re.I)
@@ -554,7 +554,7 @@ def fix_title(j):
     t = re.sub(r":\s([a-z]{2,4})$", lambda m: ": " + m.group(1).upper(), t)   # a short lowercase unit is an acronym (MID)
     for bad, good in (("Surveyour", "Surveyor"), ("Investement", "Investment"), ("Accomodation", "Accommodation"),
                       ("Technican", "Technician"), ("Clek", "Clerk"), ("Intergovermental", "Intergovernmental"),
-                      ("Remuniration", "Remuneration"), ("Offcer", "Officer"), ("Patroler", "Patroller"),
+                      ("Remuniration", "Remuneration"), ("Offcer", "Officer"), ("Patroler", "Patroller"), ("Ennvironmental", "Environmental"),
                       ("Administrative Office(?=:)", "Administrative Officer"), (r"\bComplianc\b", "Compliance")):
         t = re.sub(rf"\b{bad}\b", good, t)                   # misspelt titles ("Quantity Surveyour")
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)   # "IGR, MPP, Rr"
@@ -604,19 +604,28 @@ except ImportError:                                        # pragma: no cover
 
 
 def fix_ref_in_location(j):
-    """'CPP Cape Town - Recruit 2026/453; CPP Wynberg - Recruit 2026/454': the refs belong in the reference line."""
+    """'CPP Cape Town - Recruit 2026/453; CPP Wynberg - Recruit 2026/454' or 'Malamulele Roads Maintenance- S.4/3/10/38':
+    the refs belong in the reference line."""
     loc = j.get("location") or ""
-    refs = re.findall(r"\s*-\s*((?:RECRUIT|Recruit|REF|Ref)\s*\d{4}/\d+)", loc)
+    REF = r"(?:(?:RECRUIT|Recruit|REF|Ref)\s*\d{4}/\d+|S\.\d+(?:/\d+){2,})"
+    refs = re.findall(r"\s*-\s*(" + REF + r")", loc)
     if not refs:
         return
-    new = re.sub(r"\s*-\s*(?:RECRUIT|Recruit|REF|Ref)\s*\d{4}/\d+", "", loc)
+    new = re.sub(r"\s*-\s*" + REF, "", loc).strip(" ,;")
     about = (j.get("about_role") or "").replace(loc, new)
     j["location"] = new
-    if not re.search(r"^Reference numbers? to quote:", about, re.M):
+    m = re.search(r"^Reference numbers? to quote:\s*(.*)$", about, re.M)
+    if not m:
         line = ("Reference numbers to quote: " if len(refs) > 1 else "Reference number to quote: ") + ", ".join(refs)
         about = re.sub(r"^(How to apply:.*)$", lambda m: m.group(1) + "\n" + line, about, count=1, flags=re.M)
         if line not in about:
             about = about.rstrip() + "\n" + line
+    else:
+        have = [x.strip() for x in m.group(1).split(",") if x.strip()]
+        add = [r for r in refs if re.sub(r"\W", "", r).lower() not in {re.sub(r"\W", "", h).lower() for h in have}]
+        if add:
+            allr = sorted(have + add, key=lambda r: [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", r)])
+            about = about.replace(m.group(0), "Reference numbers to quote: " + ", ".join(allr), 1)
     j["about_role"] = about
 
 
@@ -1055,6 +1064,8 @@ def fix_place(j):
         new = re.sub(r"\s*\(\s*;", ";", new)
         new = re.sub(r"\)\s*$", "", new) if new.count(")") > new.count("(") else new
     new = re.sub(r"\s+-\s+\(", " (", new)                                 # "EL Museum - (KU-Gompo City)"
+    new = re.sub(r"(?<=[a-z]) -(?=[A-Z])", " - ", new)                       # "Sekhukhune district -Lebowakgomo"
+    new = re.sub(r"(?<=[a-z]) : (?=[A-Z])", ": ", new)                      # "Waterberg district : Roedtan"
     new = re.sub(r"-\s*(?=,|;|$)", "", new)                                  # "Pinetown District-"
     new = "; ".join(re.sub(r"\s*\)$", "", x.strip()) if x.count(")") > x.count("(") else x.strip()
                     for x in new.split(";")) if ";" in new else new          # "Waterberg East );"

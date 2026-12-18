@@ -131,7 +131,9 @@ DOCS = [
     (r"\bpsira\b", "Your PSIRA registration certificate."),
     (r"\bsacpcmp\b", "Proof of registration with the SACPCMP."),
     (r"\bsacnasp\b", "Proof of registration with SACNASP."),
+    (r"\beapasa\b|environmental assessment practitioners", "Proof of registration with the Environmental Assessment Practitioners Association of South Africa (EAPASA)."),
     (r"\beapa\b", "Proof of registration with the Employee Assistance Professionals Association (EAPA-SA)."),
+    (r"\bsacpvp\b|council for the property valuers", "Proof of registration with the South African Council for the Property Valuers Profession (SACPVP)."),
     (r"\bsacap\b|council for the architectural profession", "Proof of registration with the South African Council for the Architectural Profession (SACAP)."),
     (r"\bsavc\b|veterinary council", "Proof of registration with the South African Veterinary Council (SAVC)."),
     (r"\bsagc\b|geomatics council", "Proof of registration with the South African Geomatics Council (SAGC)."),
@@ -148,7 +150,7 @@ DOCS = [
     (r"first aid", "Your first aid certificate."),
     (r"security clearance|subject to (?:a |security )?(?:vetting|screening)|security vetting", None),
 ]
-REGISTER = ("SANC", "HPCSA", "SACE", "SACSSP", "ECSA", "SAPC", "PSIRA", "SACPCMP", "SACNASP", "EAPA-SA", "SACAP", "SAVC",
+REGISTER = ("SANC", "HPCSA", "SACE", "SACSSP", "ECSA", "SAPC", "PSIRA", "SACPCMP", "SACNASP", "EAPASA", "EAPA-SA", "SACPVP", "SACAP", "SAVC",
             "SAGC", "SACQSP", "SACLAP", "SACPLAN")
 OPTIONAL = re.compile(r"advantage|preferab|preferred|preference will be given|desir|beneficial|\bideal|recommended|would be nice|not essential|"
                       r"if (?:you are |applicable|available)|where applicable|\bmay\b", re.I)
