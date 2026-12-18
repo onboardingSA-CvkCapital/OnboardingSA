@@ -565,12 +565,17 @@ def fix_title(j):
     t = re.sub(r":\s([a-z]{2,4})$", lambda m: ": " + m.group(1).upper(), t)   # a short lowercase unit is an acronym (MID)
     for bad, good in (("Surveyour", "Surveyor"), ("Investement", "Investment"), ("Accomodation", "Accommodation"),
                       ("Technican", "Technician"), ("Clek", "Clerk"), ("Intergovermental", "Intergovernmental"),
-                      ("Remuniration", "Remuneration"), ("Offcer", "Officer"), ("Patroler", "Patroller"), ("Ennvironmental", "Environmental"),
+                      ("Remuniration", "Remuneration"), ("Offcer", "Officer"), ("Patroler", "Patroller"), ("Ennvironmental", "Environmental"), ("^Unior", "Junior"),
                       ("Administrative Office(?=:)", "Administrative Officer"), (r"\bComplianc\b", "Compliance")):
         t = re.sub(rf"\b{bad}\b", good, t)                   # misspelt titles ("Quantity Surveyour")
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)   # "IGR, MPP, Rr"
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)
     body = " ".join(str(j.get(k) or "") for k in ("about_role", "responsibilities", "requirements"))
+    COMMON = {"Head", "Unit", "Area", "Data", "Main", "Desk", "Fleet", "Pay", "Bid", "Art", "Arts", "Law", "Land", "Port", "Care"}
+    t = re.sub(r"\b([A-Z][a-z]{2,3})\b(?= System| Controller| Officer| Clerk| Administrator)",   # "Bas System Controller" when the advert says BAS
+               lambda m: m.group(1).upper() if m.group(1) not in COMMON and
+               len(re.findall(rf"\b{m.group(1).upper()}\b", " ".join(str(j.get(k) or "") for k in ("responsibilities", "requirements")))) >= 2
+               else m.group(1), t)
     t = re.sub(r"\b([A-Z][a-z]{2,5})\b",                    # "Assistant Director: Mcep" when the advert says "(MCEP)"
                lambda m: m.group(1).upper() if re.search(rf"\({m.group(1).upper()}\)", body) else m.group(1), t)
     mx = re.search(r"\s*\(\s*[Xx]\s*(\d+)\s*Posts?\s*\)|\s+[Xx]\s?(\d{1,2})$", t)   # "... Monitoring (X2 Posts)", "Administration Clerk X5"
@@ -957,6 +962,10 @@ def fix_category(j):
         return
     if cat == "Security" and re.search(r"\binspector\b.*\bmin(?:e|ing)\b|\bmine\b.*\binspector\b|mine survey|\bworks? inspector|building inspector", title, re.I):
         j["category"] = "Engineering"                     # "Inspector: Mine Surveying" works in mining, not security
+        return
+    if cat in ("Engineering", "Government") and re.search(r"\banaly(?:st|sis)\b.*\b(?:infrastructure|capital projects?|appraisal|investment)|"
+                                                       r"\b(?:infrastructure|capital projects?|appraisal|investment)\b.*\banaly(?:st|sis)\b", title, re.I):
+        j["category"] = "Finance"                         # "Junior Infrastructure Analysis" appraises projects' economics
         return
     if cat == "Engineering" and re.search(r"acquisition|procurement|supply chain|\bdemand\b|\bbids?\b|asset management|"
                                           r"immovable asset|financial|budget", title, re.I) and \
