@@ -1449,6 +1449,7 @@ def _clean_once(j):
     if j.get("requirements"):                               # "Knowledge of relevant Public Service Acts" / "Regulations and frameworks"
         j["requirements"] = re.sub(r"\bActs\s*\n\s*Regulations and frameworks\b", "Acts, regulations and frameworks", j["requirements"])
         j["requirements"] = re.sub(r"(?m)^-\s*(?=[A-Z])", "", j["requirements"])          # "-Assets Management procedures"
+        j["requirements"] = re.sub(r"(?<=[a-z]{3})\.\s+(must|should|candidates|applicants)\b", lambda m: ".\n" + m.group(1).capitalize(), j["requirements"])   # "Animal Health. must be registered"
         j["requirements"] = re.sub(r"(?m)^(Knowledge|Skills|Competencies)\s*:\s*(?=\1\b)", "", j["requirements"])   # "Knowledge: Knowledge and ..."
     if j.get("requirements"):                               # "LLB/B." / "Iuris/B.Proc": a degree name cut at its full stop
         j["requirements"] = re.sub(r"(?<=/)([A-Z])\.\n(?=[A-Z][a-z]+)(?!At least|Minimum|Experience)", r"\1.", j["requirements"])
