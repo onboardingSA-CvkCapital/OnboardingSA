@@ -1823,7 +1823,58 @@ def _clean_once(j):
     fix_posts_from_refs(j)
     fix_plural_posts(j)
     fix_category(j)
+    fix_caps(j)
     return j
+
+
+CAPS_WORD = (r"HOSPITAL|CLINIC|CAMPUS|CENTRE|CENTER|DISTRICT|REGIONAL|MEMORIAL|TERTIARY|NURSE|NURSING|PROFESSIONAL|MEDICAL|"
+             r"SPECIALIST|SPECIALITY|GRADE|ASSISTANT|MANAGER|ADMINISTRATIVE|CLERK|OFFICE|WARDS?|VARIOUS|COMMUNITY|HEALTH|KING")
+SMALL = {"THE": "the", "AND": "and", "OF": "of", "FOR": "for", "OR": "or", "IN": "in"}
+
+
+def _uncaps(text):
+    """'MAHATMA GANDHI MEMORIAL HOSPITAL' -> 'Mahatma Gandhi Memorial Hospital'; 'GJ', 'MCWH', 'CEO' stay."""
+    def run(m):
+        words = m.group(0).split(" ")
+        if not any(re.fullmatch(CAPS_WORD, w.strip("()-,")) for w in words):
+            return m.group(0)
+        out = []
+        for i, w in enumerate(words):
+            core = w.strip("()-,'’")
+            if core in SMALL and i:
+                out.append(w.replace(core, SMALL[core]))
+            elif len(core) <= 3 or not re.search(r"[AEIOUY]", core):
+                out.append(w)                               # an acronym: GJ, R.K, MCWH, CEO
+            else:
+                out.append(w.replace(core, core.capitalize()))
+        return " ".join(out)
+    return re.sub(r"(?<![\w'’])[A-Z][A-Z.'’()-]*(?: [A-Z(][A-Z.'’()&-]*)+(?![\w'’])", run, text or "")
+
+
+def fix_caps(j):
+    """Shouting names from scanned adverts: 'GJ CROOKES HOSPITAL', 'PROFESSIONAL NURSE (SPECIALITY) GRADE 1 or 2'."""
+    t = j.get("job_title") or ""
+    new = _uncaps(t)
+    new = re.sub(r"\bNhi\b", "NHI", new)
+    new = re.sub(r"\bGrade(\d)", r"Grade \1", new)
+    new = re.sub(r"\bA&b\b", "A&B", new)
+    new = re.sub(r"\bRadographer", "Radiographer", new)
+    new = re.sub(r"\(\s+", "(", new)
+    new = re.sub(r"(\w)- \(", r"\1 (", new)                    # "HOSPITAL- (VARIOUS WARDS)"
+    if new != t:
+        j["job_title"] = new
+        j["about_role"] = (j.get("about_role") or "").replace(t, new)
+    loc = j.get("location") or ""
+    if re.match(r"\s*[\uf0b7•]|\s*(?:Use|Ensure|Provide|Manage) of\b|.*\bas per\b", loc):
+        m = re.search(r"\b(?:for|at) ((?:[A-Z][\w'’-]+ )+(?:Clinic|Hospital|CHC|Gateway Clinic|Centre))\b", t)
+        new_loc = m.group(1) if m else ""                   # a duty line read as the place: "\uf0b7 Use of clinical algorithms ..."
+        j["about_role"] = (j.get("about_role") or "").replace(loc, new_loc or (j.get("province") or ""), 1)
+        j["location"], loc = new_loc, new_loc
+    new = _uncaps(loc)
+    new = re.sub(r"(\w)- \(", r"\1 (", new).replace("Communty", "Community")
+    if new != loc:
+        j["location"] = new
+        j["about_role"] = (j.get("about_role") or "").replace(loc, new)
 
 
 def fix_posts_from_refs(j):

@@ -154,9 +154,9 @@ def facts(jobs, short):
     cats = cats[:3]
     if types:
         top, cnt = types.most_common(1)[0]
-        lead = "All are" if cnt == n else "Most are" if cnt > n / 2 else "Many are"
+        lead = "It is a" if n == 1 else "All are" if cnt == n else "Most are" if cnt > n / 2 else "Many are"
         s2 = f"{lead} {top}"
-        s2 += f" posts in {nice_list(cats)}" if cats else " posts"
+        s2 += (" post" if n == 1 else " posts") + (f" in {nice_list(cats)}" if cats else "")
         out.append(s2 + ".")
     elif cats:
         out.append(f"Most are in {nice_list(cats)}.")
@@ -170,7 +170,8 @@ def facts(jobs, short):
     elif yearly:
         out.append(f"Pay is {money(min(yearly))} a year.")
     elif any((j.get("salary") or "").lower().startswith("market") for j in jobs):
-        out.append("Salaries are market related and not published in the adverts.")
+        out.append("The salary is market related and not published in the advert." if n == 1 else
+                   "Salaries are market related and not published in the adverts.")
     week = sum(1 for j in jobs if (lambda d: d is not None and 0 <= d <= 7)(days_left(j.get("closing_date"))))
     if week:
         out.append(f'<span class="soon">{week} close{"s" if week == 1 else ""} this week</span>, so don\'t wait.')
