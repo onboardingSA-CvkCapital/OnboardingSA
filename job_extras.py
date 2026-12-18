@@ -68,6 +68,10 @@ def how_to_apply(j, src):
         steps = [f"{emp} uses a short online application form. You can upload your CV and fill in your details without creating an account.",
                  "Check your phone number and email address carefully, because that is how the recruiter will contact you.",
                  "Add a short message if the form allows one. Our <a href=\"../guide-cover-letter.html\">cover letter guide</a> shows how to keep it specific."]
+    elif src == "tfg" and not re.search(r"\(\d+\s*h?r\)|store|sales|floor|cashier|merchandis|beauty|stock|consultant", j.get("job_title") or "", re.I):
+        steps = ["TFG takes applications on its own careers site. It asks for your email address first.",
+                 "Read the whole advert and make sure your CV shows each requirement clearly.",
+                 "Apply before the closing date, and keep a note of the post and the date you applied."]
     elif src == "tfg":
         steps = ["TFG takes applications on its own careers site. It asks for your email address first.",
                  "Store jobs name the brand and the store in the title. Apply for stores you can reach easily, because shifts start early and end late.",
@@ -280,11 +284,12 @@ GUIDE_RULES = [
     (r"police trainee|\bconstable\b", "guide-saps-police-trainee", "Joining SAPS"),
     (r"^eskom", "guide-eskom-careers", "Eskom careers explained"),
     (r"^transnet", "guide-transnet-careers", "Transnet careers explained"),
-    (r"^(?!.*\bveterinary).*\bnurs", "guide-public-sector-nursing", "Nursing posts in the public sector"),
+    (r"(?<!veterinary )\bnurs", "guide-public-sector-nursing", "Nursing posts in the public sector"),
     (r"correctional", "guide-correctional-services-jobs", "Correctional Services jobs"),
     (r"traffic (?:officer|warden|police|law)|law enforcement officer|examiner of (?:vehicles|driving)", "guide-traffic-officer", "Becoming a traffic officer"),
     (r"^(capitec|firstrand|standard bank|outsurance)", "guide-bank-jobs", "Getting a job at a bank"),
-    (r"^(pick n pay|tfg)", "guide-retail-jobs", "Getting a retail job"),
+    (r"^pick n pay", "guide-retail-jobs", "Getting a retail job"),
+    (r"\bTFG\b.*\|.*(?:\(\d+\s*h?r\)|store|sales|floor|cashier|merchandis|beauty|stock|consultant)", "guide-retail-jobs", "Getting a retail job"),
     (r"learnership", "guide-learnership-stipends", "Learnership allowances"),
     (r"\bintern(?:s|ships?)?\b|graduate|trainee|in training", "guide-graduate-programmes", "Graduate programmes and internships"),
     (r"artisan|apprentice|electrician|\bfitter|boilermaker|millwright|plumber|\bmechanic\b|\bdiesel mechanic|welder|rigger", "guide-artisan-trade-test", "Becoming a qualified artisan"),
