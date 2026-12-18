@@ -1632,6 +1632,11 @@ def _clean_once(j):
             j[k] = re.sub(r"\bExprience\b", "Experience", j[k])
     if j.get("about_role"):
         j["about_role"] = re.sub(r"\s+\|\s+((?:Fixed[- ]term |Temporary )?Contract|Temporary|Part[- ]time)(?=, based|\.)", r" (\1)", j["about_role"], count=1, flags=re.I)
+    if j.get("about_role") and not re.match(r"PSV-|KZN", str(j.get("id", ""))):
+        lines = j["about_role"].split("\n")                 # "Safety:" / "Performance and Delivery:" left over from the duties' headings
+        while len(lines) > 1 and re.fullmatch(r"[A-Z][\w&,/ ]{2,40}:", lines[-1].strip()):
+            lines.pop()
+        j["about_role"] = "\n".join(lines)
     if j.get("requirements"):
         j["requirements"] = re.sub(r"\bSap erp\b", "SAP ERP", j["requirements"])
         j["requirements"] = re.sub(r"(?<=[a-z]) (?=Able to [a-z])", "\n", j["requirements"])   # "...Clothing Industry Able to operate"
