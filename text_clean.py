@@ -1877,7 +1877,7 @@ def fix_caps(j):
         j["about_role"] = (j.get("about_role") or "").replace(loc, new_loc or (j.get("province") or ""), 1)
         j["location"], loc = new_loc, new_loc
     new = _uncaps(loc)
-    new = re.sub(r"(\w)- \(", r"\1 (", new).replace("Communty", "Community")
+    new = re.sub(r"(\w)- \(", r"\1 (", new).replace("Communty", "Community").replace("Crookers", "Crookes")
     if new != loc:
         j["location"] = new
         j["about_role"] = (j.get("about_role") or "").replace(loc, new)

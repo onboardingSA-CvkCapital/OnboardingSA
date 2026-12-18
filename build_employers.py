@@ -397,7 +397,28 @@ def render_index(rows):
     return page
 
 
-def update_homepage(rows, total=None):
+LOGOS = [   # the homepage logo band, in this order; an employer with fewer than MIN_JOBS live jobs is left out
+    ('government-jobs', '<a href="employers/government-jobs.html" title="Government jobs"><img src="government.png" alt="Government jobs" width="58" height="58"></a>'),
+    ('saps-jobs', '<a href="employers/saps-jobs.html" title="SAPS jobs"><img src="saps.png" alt="SAPS jobs" width="58" height="58"></a>'),
+    ('transnet-jobs', '<a href="employers/transnet-jobs.html" title="Transnet jobs"><img src="Transnet.png" alt="Transnet jobs" width="58" height="58"></a>'),
+    ('rand-water-jobs', '<a href="employers/rand-water-jobs.html" title="Rand Water jobs"><img src="Rand-Water.png" alt="Rand Water jobs" width="58" height="58"></a>'),
+    ('eskom-jobs', '<a href="employers/eskom-jobs.html" title="Eskom jobs"><img src="Eskom.png" alt="Eskom jobs" width="58" height="58"></a>'),
+    ('valterra-platinum-jobs', '<a href="employers/valterra-platinum-jobs.html" title="Valterra Platinum jobs"><img class="wide" src="logos/Valterra-Platinum.png" alt="Valterra Platinum jobs"></a>'),
+    ('sasol-jobs', '<a href="employers/sasol-jobs.html" title="Sasol jobs"><img src="Sasol.png" alt="Sasol jobs" width="58" height="58"></a>'),
+    ('firstrand-jobs', '<a href="employers/firstrand-jobs.html" title="FirstRand jobs"><img class="wide" src="logos/FirstRand.png" alt="FirstRand jobs"></a>'),
+    ('standard-bank-jobs', '<a href="employers/standard-bank-jobs.html" title="Standard Bank jobs"><img src="Standard-Bank.png" alt="Standard Bank jobs" width="58" height="58"></a>'),
+    ('capitec-jobs', '<a href="employers/capitec-jobs.html" title="Capitec jobs"><img class="wide" src="logos/Capitec.png" alt="Capitec jobs"></a>'),
+    ('pick-n-pay-jobs', '<a href="employers/pick-n-pay-jobs.html" title="Pick n Pay jobs"><img class="wide" src="logos/Pick-n-Pay.png" alt="Pick n Pay jobs"></a>'),
+    ('outsurance-jobs', '<a href="employers/outsurance-jobs.html" title="OUTsurance jobs"><img src="OUTsurance.png" alt="OUTsurance jobs" width="58" height="58"></a>'),
+    ('tfg-jobs', '<a href="employers/tfg-jobs.html" title="TFG jobs"><img src="TFG.png" alt="TFG jobs" width="58" height="58"></a>'),
+    ('sab-jobs', '<a href="employers/sab-jobs.html" title="SAB jobs"><img src="SAB.png" alt="SAB jobs" width="58" height="58"></a>'),
+    ('heineken-jobs', '<a href="employers/heineken-jobs.html" title="Heineken jobs"><img class="wide" src="logos/Heineken.png" alt="Heineken jobs"></a>'),
+    ('aeci-jobs', '<a href="employers/aeci-jobs.html" title="AECI jobs"><img class="wide" src="logos/AECI.png" alt="AECI jobs"></a>'),
+    ('omnia-jobs', '<a href="employers/omnia-jobs.html" title="Omnia jobs"><img src="Omnia.png" alt="Omnia jobs" width="58" height="58"></a>'),
+]
+
+
+def update_homepage(rows, total=None, counts=None):
     if not os.path.exists(INDEX_FILE):
         return
     h = open(INDEX_FILE, encoding="utf-8").read()
@@ -408,6 +429,9 @@ def update_homepage(rows, total=None):
                            f'<span>{n} open post{"s" if n != 1 else ""}</span></a></li>' for g, n in rows)
     block = f"<!--EMPLOYERS_START-->\n      {cards}\n      <!--EMPLOYERS_END-->"
     h = re.sub(r"<!--EMPLOYERS_START-->.*?<!--EMPLOYERS_END-->", lambda _m: block, h, flags=re.S)
+    if counts is not None and "<!--LOGOS_START-->" in h:
+        band = "\n".join("    " + a for slug, a in LOGOS if counts.get(slug, 0) >= MIN_JOBS)
+        h = re.sub(r"<!--LOGOS_START-->.*?<!--LOGOS_END-->", lambda _m: f"<!--LOGOS_START-->\n{band}\n    <!--LOGOS_END-->", h, flags=re.S)
     if total is not None:   # live job count in the hero
         h = re.sub(r"<!--LIVECOUNT-->.*?<!--/LIVECOUNT-->", f"<!--LIVECOUNT-->{total:,}<!--/LIVECOUNT-->", h, flags=re.S)
     open(INDEX_FILE, "w", encoding="utf-8").write(h)
@@ -459,7 +483,9 @@ def main():
         urls.append(f"{SITE}/{OUT_DIR}/{GOVERNMENT['slug']}.html")
     rows.sort(key=lambda r: -r[1])
     open(os.path.join(OUT_DIR, "index.html"), "w", encoding="utf-8").write(render_index(rows))
-    update_homepage(rows, len(jobs))
+    counts = {g["slug"]: len(by.get(g["slug"], [])) for g in GROUPS}
+    counts[GOVERNMENT["slug"]] = len(gov)
+    update_homepage(rows, len(jobs), counts)
     update_sitemap(urls)
     print(f"Employer pages: {len(GROUPS)} built, {len(rows)} indexable.", file=sys.stderr)
     for g, n in rows:
