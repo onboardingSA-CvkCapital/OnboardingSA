@@ -565,7 +565,7 @@ def fix_title(j):
     t = re.sub(r":\s([a-z]{2,4})$", lambda m: ": " + m.group(1).upper(), t)   # a short lowercase unit is an acronym (MID)
     for bad, good in (("Surveyour", "Surveyor"), ("Investement", "Investment"), ("Accomodation", "Accommodation"),
                       ("Technican", "Technician"), ("Clek", "Clerk"), ("Intergovermental", "Intergovernmental"),
-                      ("Remuniration", "Remuneration"), ("Offcer", "Officer"), ("Patroler", "Patroller"), ("Ennvironmental", "Environmental"), ("^Unior", "Junior"), ("^Ecretary", "Secretary"),
+                      ("Remuniration", "Remuneration"), ("Offcer", "Officer"), ("Patroler", "Patroller"), ("Ennvironmental", "Environmental"), ("^Unior", "Junior"), ("^Ecretary", "Secretary"), ("Assest", "Assets"),
                       ("Administrative Office(?=:)", "Administrative Officer"), (r"\bComplianc\b", "Compliance")):
         t = re.sub(rf"\b{bad}\b", good, t)                   # misspelt titles ("Quantity Surveyour")
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)   # "IGR, MPP, Rr"
@@ -1487,6 +1487,8 @@ def _clean_once(j):
         j["requirements"] = re.sub(r"\bActs\s*\n\s*Regulations and frameworks\b", "Acts, regulations and frameworks", j["requirements"])
         j["requirements"] = re.sub(r"(?m)^-\s*(?=[A-Z])", "", j["requirements"])          # "-Assets Management procedures"
         j["requirements"] = re.sub(r"\bGrade(\d{1,2})\b", r"Grade \1", j["requirements"])      # "Grade10/ABET"
+        j["requirements"] = re.sub(r"(?<=[a-z]) (?=(?:A|a) valid driver)", ".\n", j["requirements"])            # "...should be supervisory A valid driver's licence"
+        j["requirements"] = re.sub(r"(?<=[a-z]{3})\.\s+(?=\d{1,2}\s*(?:-\s*\d+\s*)?years)", ".\n", j["requirements"])   # "majoring in Finance. 5 years' experience"
         j["requirements"] = re.sub(r"(?<=[a-z]) (?=(?:Basic|Sound|Good|Excellent|Strong) (?:knowledge|understanding|communication)\b)", ".\n", j["requirements"])   # "...require it Basic knowledge of"
         j["requirements"] = re.sub(r"\b(Post[- ]?Graduate|Advanced|National|Higher)\s*\n\s*(Diploma|Degree|Certificate)\b", r"\1 \2", j["requirements"])
         j["requirements"] = re.sub(r"(?<=[a-z]{3})\.\s+(must|should|candidates|applicants)\b", lambda m: ".\n" + m.group(1).capitalize(), j["requirements"])   # "Animal Health. must be registered"
