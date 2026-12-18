@@ -954,6 +954,9 @@ def fix_category(j):
             not re.search(r"education|school|college|university|higher", (j.get("employer") or "") + " " + title, re.I):
         j["category"] = "Management"                      # "Chief Director: Research, Training and Capacity Building"
         return
+    if cat != "Admin" and re.match(r"(?:Secretary|Personal Assistant|Receptionist|Typist)\b", title):
+        j["category"] = "Admin"                           # "Secretary: Chief Financial Officer (CFO)"
+        return
     if cat == "Admin" and re.match(r"(?:Deputy |Chief )?Director(?:[ -]General)?\b|Head of\b", title):
         j["category"] = "Management"                      # "Director General: Limpopo Provincial Administration"
         return
@@ -1139,6 +1142,7 @@ def fix_place(j):
         return " (" + "; ".join(out) + ")" if out else ""
     new = re.sub(r"\s*\(((?:[^()]*\([^()]*\))+[^()]*)\)", _nested, new)
     new = re.sub(r"^These posts are based (?:on|at|in)\s+", "", new)          # "These posts are based on Technical and ..."
+    new = re.sub(r"^(?:regional|district|head) offices?\s*:\s*", "", new)          # "regional offices: Limpopo Regional Office; ..."
     if ";" in new:                                                     # "...Museum (Vhembe District); (Mopani District Office)"
         segs = [x.strip() for x in new.split(";")]
         keep = []
@@ -1286,7 +1290,7 @@ def unglue(text):
     """'Computercomputer literacy': a word pasted twice. Also 'Abet Level 4' -> 'ABET Level 4', and
     'Driver’s license.3 years’ experience' (two items glued at the full stop)."""
     text = re.sub(r"\bAbet\b", "ABET", text or "")
-    text = re.sub(r"(?:(?<=SAQA)|(?<=[A-Za-z]\)))\.([A-Za-z])(?=[a-z]*[ :])", lambda m: ".\n" + m.group(1).upper(), text)   # "SAQA.at least"
+    text = re.sub(r"(?:(?<=SAQA)|(?<=[A-Za-z0-9]\)))\.([A-Za-z])(?=[a-z]*[ :])", lambda m: ".\n" + m.group(1).upper(), text)   # "SAQA.at least", "1999).Skills"
     text = re.sub(r"(?<=[A-Z])\.(?=(?:At least|A minimum|Minimum of|Experience)\b)", ".\n", text)        # "Grade A/B.At least 03 years"
     text = re.sub(r"\bSAQA (?=A qualification|Qualification as|An? (?:[Dd]iploma|[Dd]egree|relevant)|Valid driver)", "SAQA.\n", text)
     text = re.sub(r"(?<=\w) ,(?=[A-Za-z])", ", ", text)
