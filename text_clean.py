@@ -1505,10 +1505,12 @@ def drop_repeats(text, short=False):
         w = set(norm(body).split())
         nums = tuple(re.findall(r"\d+", body))
         dup = len(w) >= 6 and any(n == nums and len(w & x) / len(w | x) >= 0.85 for x, n in seen)
-        if short and 2 <= len(w) < 6 and not line.endswith(":") and not nums:
-            dup = any(n == nums and w == x for x, n in seen)  # a company advert that repeats its lists
-            if not dup:
-                seen.append((w, nums))
+        wl = set(norm(line).split())
+        if short and 2 <= len(wl) < 6 and not line.endswith(":") and not re.fullmatch(
+                r"\W*(?:(?:more|less) than |at least |minimum (?:of )?)?\d+\+?\s*(?:-\s*\d+\s*)?years?\W*", line, re.I):
+            if any(n == nums and wl == x for x, n in seen):  # a company advert that repeats its lists
+                continue
+            seen.append((wl, nums))
         if dup:
             if m:
                 out.append(m.group(1))
