@@ -138,15 +138,16 @@ def facts(jobs, short):
                                                 if j.get("province") and j.get("province") != "National").most_common()]
     s1 = f"There {'is' if n == 1 else 'are'} {n:,} {short.lower() if short == 'Government' else short} post{'s' if n != 1 else ''} open right now"
     if len(provs) == 1:
-        s1 += f", all in {provs[0]}"
+        s1 += f", in {provs[0]}" if n == 1 else f", all in {provs[0]}"
     elif len(provs) > 1:
         s1 += f", mostly in {nice_list(provs[:3])}" if len(provs) > 3 else f", in {nice_list(provs)}"
     out.append(s1 + ".")
     types = collections.Counter((j.get("employment_type") or "").lower() for j in jobs if j.get("employment_type"))
     def cat_word(c):
         c = c.split(",")[0].replace(" and Telecommunications", "").strip()   # 'Engineering, Technical, ...' -> 'Engineering'
+        c = {"General Worker": "general work", "Social Services": "social services"}.get(c, c)
         return " ".join(w if w.isupper() else w.lower() for w in c.split())
-    skip = {"government", "internship", "learnership", "apprenticeship"}
+    skip = {"government", "internship", "learnership", "apprenticeship", "other"}
     cats = []
     for c, _ in collections.Counter(cat_word(j.get("category")) for j in jobs if j.get("category")).most_common():
         if c not in skip and c not in cats:
@@ -154,10 +155,13 @@ def facts(jobs, short):
     cats = cats[:3]
     if types:
         top, cnt = types.most_common(1)[0]
-        lead = "It is a" if n == 1 else "All are" if cnt == n else "Most are" if cnt > n / 2 else "Many are"
-        s2 = f"{lead} {top}"
-        s2 += (" post" if n == 1 else " posts") + (f" in {nice_list(cats)}" if cats else "")
-        out.append(s2 + ".")
+        if n == 1 or cnt > n / 2:
+            lead = "It is a" if n == 1 else "All are" if cnt == n else "Most are"
+            s2 = f"{lead} {top}"
+            s2 += (" post" if n == 1 else " posts") + (f" in {nice_list(cats)}" if cats else "")
+            out.append(s2 + ".")
+        elif cats:                                      # most adverts do not say: no type to name
+            out.append(f"Most are in {nice_list(cats)}.")
     elif cats:
         out.append(f"Most are in {nice_list(cats)}.")
     yearly = []
@@ -238,6 +242,7 @@ def _title_family(t):
     t = re.sub(r"\(.*?\)|\[.*?\]", " ", t or "")
     t = re.sub(r"\s[-:|]\s.*$", "", t)
     t = re.sub(r"\b(x\s*\d+|\d+\s*posts?|re-?advert(isement)?|senior|junior|principal|chief|assistant|deputy|lead|trainee)\b", " ", t, flags=re.I)
+    t = re.sub(r"\b(?:Grade|Gr\.?|Level|Lvl)\s*\d+(?:\s*(?:-|to|or|&|and)\s*\d+)*", " ", t, flags=re.I)   # "Grade 1 to 3"
     t = re.sub(r"\bProf\b\.?", "Professional", t)
     t = re.sub(r"[^A-Za-z&/ ]", " ", t)
     t = re.sub(r"\s+", " ", t).strip()
@@ -283,7 +288,8 @@ def analysis(jobs, g):
     yrs = [int(m) for j in jobs for m in re.findall(r"\b(\d{1,2})\s*(?:\+\s*)?years?'?\s*(?:of\s+)?(?:relevant\s+|working\s+|work\s+)?experience", j.get("requirements") or "", re.I) if 0 < int(m) < 30]
     if len(yrs) >= 3:
         yrs.sort()
-        req.append((len(yrs), f"Experience asked for: usually {yrs[len(yrs)//2]} years (from {yrs[0]} to {yrs[-1]})"))
+        req.append((len(yrs), f"Experience asked for: {yrs[0]} years" if yrs[0] == yrs[-1] else
+                    f"Experience asked for: usually {yrs[len(yrs)//2]} years (from {yrs[0]} to {yrs[-1]})"))
     if req:
         sec.append(("What they look for", [x for _, x in sorted(req, reverse=True)]))
     pay = []
@@ -315,6 +321,8 @@ def analysis(jobs, g):
     first = re.sub(r"<[^>]+>", "", steps[1] if s0 == "gov" else steps[0])
     first = re.sub(r"\s*Quote the post's reference number.*?advert\.", "", first)
     first = re.sub(r"\s*Our Z83 guide.*$", "", first)
+    first = first.replace("for this post", "for each post")
+    first = re.sub(r"\s*using the button above", "", first)     # there is no button on the employer page
     how.append(_html.unescape(first))
     open_days = []
     for j in jobs:
@@ -326,8 +334,9 @@ def analysis(jobs, g):
             pass
     if len(open_days) >= 3:
         open_days.sort()
-        how.append(f"Posts usually stay open for about {open_days[len(open_days)//2]} days, so apply early")
-    soon = sum(1 for j in jobs if j.get("closing_date") and (days_left(j["closing_date"]) or 99) <= 7 and (days_left(j["closing_date"]) or -1) >= 0)
+        days = open_days[len(open_days)//2]
+        how.append(f"Posts usually stay open for about {days} days" + (", so apply early" if days <= 30 else ""))
+    soon = sum(1 for j in jobs if (lambda d: d is not None and 0 <= d <= 7)(days_left(j.get("closing_date"))))   # posts closing today count too
     if soon:
         how.append(f"{soon} post{'s close' if soon != 1 else ' closes'} in the next 7 days")
     sec.append(("Good to know", how))
