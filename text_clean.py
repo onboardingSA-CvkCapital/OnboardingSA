@@ -1648,10 +1648,23 @@ def _clean_once(j):
         stay = [l for l in about[k:] if re.match(r"This role is (?:at|in)\b", l)]
         j["about_role"] = "\n".join(about[:k] + stay)
         j["responsibilities"] = "\n".join(tail + ([j["responsibilities"]] if j.get("responsibilities") else []))
-    if j.get("requirements"):
-        r = re.sub(r"(?m)^o (?=[A-Z])", "", j["requirements"])                        # Eskom "o Qualification(s)"
-        r = re.sub(r"\n(?:Our GBV Stand|\S+ Platinum takes a stand against gender-based violence)[^\n]*", "", r)
-        j["requirements"] = re.sub(r"\nDisclaimer:?\s*$", "", r)
+    m = re.match(r"(Skills and Competencies(?: Required)?.*?)(?:;\s*|\n)Key Responsibilities:?(?:;\s*|\n)(.+)$",
+                 j.get("responsibilities") or "", re.S)
+    if m:                                                   # Eskom puts the skills before the duties, under "Responsibilities"
+        sep = "; " if "; " in (j.get("requirements") or "") else "\n"
+        j["requirements"] = ((j.get("requirements") or "") + sep + m.group(1)).strip("; \n")
+        j["responsibilities"] = m.group(2)
+    if str(j.get("id", "")).startswith("eskom_") and re.match(r"(?:Position|Area of specialization|Position/Task Grade):", j.get("about_role") or ""):
+        a = re.sub(r"\s+(?=(?:Position/Task Grade|Area of specialization|Department|Business Unit|Location|Reference(?: number)?):\s)",
+                   "\n", j["about_role"])                  # one Eskom label per line
+        j["about_role"] = re.sub(r"(?m)^Position: [^\n]*\n", "", a)       # the title again
+    for k in ("requirements", "responsibilities"):
+        if j.get(k):                                        # Eskom "o Qualification(s)" / "• B Sc ...", lines kept apart by "; "
+            r = re.sub(r"(?m)(?:^|(?<=; ))[o•]\s+(?=[A-Z(])", "", j[k])
+            r = re.sub(r"\n(?:Our GBV Stand|\S+ Platinum takes a stand against gender-based violence)[^\n]*", "", r)
+            r = re.sub(r"(?:\n|;\s*)Disclaimer:?\s*$", "", r)
+            r = re.sub(r"\b([Ee])xperiance\b", r"\1xperience", r)
+            j[k] = re.sub(r"\n(?=\([A-Z]{3,}\) as\b)", " ", r)          # "...Professionals\n(SACPCMP) as a Professional ..."
     if j.get("requirements"):
         j["requirements"] = re.sub(r"\bSap erp\b", "SAP ERP", j["requirements"])
         j["requirements"] = re.sub(r"(?<=[a-z]) (?=Able to [a-z])", "\n", j["requirements"])   # "...Clothing Industry Able to operate"
