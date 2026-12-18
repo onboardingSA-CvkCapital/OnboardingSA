@@ -305,18 +305,16 @@ def our_post(j):
                 (f" (code {code.group(1).upper()})" if code else "") + " is required."
         # The qualification asked for rules people out too: when the advert's first requirement names an NQF level,
         # degree or diploma and "Read this first" names no qualification, copy that line in.
-        q = next((l.strip() for l in (j.get("requirements") or "").split("\n")
-                  if re.search(r"\bNQF\b|\bdegree\b(?! of)|\bdiploma\b|bachelor|B\.?\s?Com\b|B\.?\s?Tech\b|\bLLB\b|honours|\bN[3-6]\b", l, re.I)), "")
-        if q and re.search(r"grade 12|matric", post.get("read_first") or "", re.I) and \
-                not re.search(r"\bNQF\s*(?:level\s*)?[5-9]|\bdegree\b(?! of)|\bdiploma\b|bachelor|B\.?\s?Com\b|B\.?\s?Tech\b|\bLLB\b|honours|\bN[3-6]\b", q, re.I):
-            q = ""                                         # "NQF level 4/Grade 12": already said
+        STRONG = (r"\bNQF\s*(?:level\s*)?0?[5-9]|\bdegree\b(?! of)|\bdiploma\b|bachelor|B\.?\s?Com\b|B\.?\s?Tech\b|\bLLB\b|"
+                  r"honours|\bN[3-6]\b|post-?graduate|masters?\b|undergraduate|tertiary qualification")
+        q = next((l.strip() for l in (j.get("requirements") or "").split("\n") if re.search(STRONG, l, re.I)), "")
         if q and post.get("read_first") and not OPTIONAL_WORDS.search(q) and len(q) < 300 and \
-                not re.search(r"\bNQF\b|\bdegree|\bdiploma\b|bachelor|B\.?\s?Com\b|B\.?\s?Tech\b|\bLLB\b|honours|qualification|\bN[3-6]\b",
-                              post["read_first"], re.I):
+                not re.search(STRONG + r"|\bqualification\b(?! at NQF level 0?4)", post["read_first"], re.I):
             q = re.sub(r"^(?:An?|The)\s+", "", q.rstrip(". "))
             first = q.split(" ", 1)[0]
             if re.fullmatch(r"(?:Degree|Diploma|Bachelor\w*|Relevant|Appropriate|Recognised|Recognized|Undergraduate|Minimum|Senior|National)\b.*", first):
                 q = q[0].lower() + q[1:]
+            q = re.sub(r"(?<=\w )Qualification\b", "qualification", q)
             post["read_first"] = post["read_first"].rstrip() + " The advert asks for: " + q + "."
         # An SMS post needs the Nyukela certificate: say so when the advert asks for it.
         if re.search(r"nyukela|pre-?entry (?:certificate|programme)|senior management (?:service )?pre-?entry",
