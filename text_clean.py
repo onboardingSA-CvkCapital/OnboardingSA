@@ -559,6 +559,7 @@ def fix_title(j):
     t = re.sub(r"\bKwazulu[- ]Natal\b", "KwaZulu-Natal", t)
     t = re.sub(r"\bGisc\b", "GISc", t)
     t = re.sub(r"\s*\(These posts are based [^)]*\)?", "", t)                    # "Principal (These posts are based in Community)"
+    t = re.sub(r"^\(([^()]+)\),?\s+(.+)$", r"\2 (\1)", t)                              # "(Business Solutions), Head of Marketing"
     t = re.sub(r":?\s*\((?:\d+ Years? )?Contract Position Available[^)]*\)", "", t)   # ": (2 Years Contract Position Available- 2 Positions Available)"
     t = re.sub(r"\s*-\s*\d+ Positions? Available(?=\))", "", t)                   # "(Specialised Production- 4 Positions Available)"
     t = re.sub(r"^Principal \(TVET\) Colleges:.*$", "Principal: TVET Colleges", t)     # "Principal (TVET) Colleges: Tshwane North TVET"
@@ -1005,7 +1006,7 @@ COMPANY_RULES = [                                           # company job titles
                     r"shift (?:boss|supervisor)|chemist|laboratory|quality|\bQA\b|packaging|brew|SHEQ|safety|machinist|"
                     r"upholster|pattern|assembly|foreman|material handler"),
     ("Finance", r"account|financ|audit|credit|actuar|tax|treasury|payroll|procure|buyer|risk|invest|underwrit|claims|"
-                r"lending|banking|commercial portfolio|acquisitions"),
+                r"lending|banking|commercial portfolio|acquisitions|syndication|\bdeal"),
     ("HR", r"\bHR\b|human|talent|recruit|people|learning and development|payroll|\bER consultant|reward"),
     ("Logistics", r"driver|chauffeur|warehouse|logistic|supply chain|distribution|dispatch|fleet|transport|planner|allocator"),
     ("Legal", r"legal|compliance|attorney|counsel|company secretar"),
