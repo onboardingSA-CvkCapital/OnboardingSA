@@ -1494,7 +1494,7 @@ def join_slash(text):
     return re.sub(r"\s*/\s*\n\s*(?=\S)", " / ", text)
 
 
-def drop_repeats(text):
+def drop_repeats(text, short=False):
     """The same duty listed twice ('Design, implement and oversee ...' under two headings): keep it once.
     A heading in front of the repeat ('Customer Care & Experience Management: Design ...') stays as a heading."""
     norm = lambda x: re.sub(r"[^a-z0-9 ]", "", x.lower())
@@ -1505,6 +1505,10 @@ def drop_repeats(text):
         w = set(norm(body).split())
         nums = tuple(re.findall(r"\d+", body))
         dup = len(w) >= 6 and any(n == nums and len(w & x) / len(w | x) >= 0.85 for x, n in seen)
+        if short and 2 <= len(w) < 6 and not line.endswith(":") and not nums:
+            dup = any(n == nums and w == x for x, n in seen)  # a company advert that repeats its lists
+            if not dup:
+                seen.append((w, nums))
         if dup:
             if m:
                 out.append(m.group(1))
@@ -1512,6 +1516,16 @@ def drop_repeats(text):
         if len(w) >= 6:
             seen.append((w, nums))
         out.append(line)
+    if short:                                           # a heading repeated with nothing new under it
+        heads, keep = set(), []
+        for i, line in enumerate(out):
+            nxt = out[i + 1] if i + 1 < len(out) else ""
+            if line.endswith(":") and len(line) < 60 and (not nxt or nxt.endswith(":") and len(nxt) < 60) and line in heads:
+                continue
+            if line.endswith(":"):
+                heads.add(line)
+            keep.append(line)
+        out = keep
     return "\n".join(out)
 
 
@@ -1581,7 +1595,8 @@ def _clean_once(j):
                 new = re.sub(r"^(?:Knowledge|Core [Aa]nd Process)\.\s*$\n?", "", new, flags=re.M)     # a heading cut off its list
                 new = re.sub(r"(?<=[a-z)])\.,\s*", ", ", new)                                       # "equipment., Facilitate"
                 new = re.sub(r"\.\.$", ".", new, flags=re.M)
-                new = drop_repeats(split_sentences(join_fragments(join_tech(join_slash(unglue(new))))))
+                new = drop_repeats(split_sentences(join_fragments(join_tech(join_slash(unglue(new))))),
+                                   short=not re.match(r"PSV-|KZN", str(j.get("id", ""))))
                 if k == "responsibilities":
                     new = split_duties(new)
                 if k == "requirements":
