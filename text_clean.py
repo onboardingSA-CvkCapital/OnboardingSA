@@ -1098,16 +1098,16 @@ def fix_place(j):
     loc = j.get("location")
     if not isinstance(loc, str):
         return
-    m = re.search(r";\s*I?REQUI\w*\b\s*:?\s*(.*)$", loc)           # "Groote Schuur Hospital; REQUIREMETNS Minimum ..."
+    m = re.search(r";\s*(?:I?R)?EQUI(?:RE|RM)\w*\b\s*:?\s*(.*)$", loc)   # "Groote Schuur Hospital; REQUIREMETNS Minimum ...", "EQUIREMENTS"
     if m and len(loc[:m.start()].strip()) > 2:
         if not (j.get("requirements") or "").strip():
-            part = re.sub(r"\s*/\s*;\s*", " / ", m.group(1)).rstrip("…. /").strip()
+            part = re.sub(r"\s*/\s*;\s*", " / ", re.sub(r"\s+and other places listed in the official advert$", "", m.group(1))).rstrip("…. /").strip()
             part = re.sub(r"^(?:Qualifications?|Minimum requirements)(?: and [Ee]xperience)?\s*:?\s*", "", part)
             part = re.sub(r"\s*;\s*(?=(?:plus|and|or)\b)", " ", part)
             part = re.sub(r"\s*;\s*", "\n", part)
             if re.search(r"\s(?:plus|and|or)$", part):         # cut off mid-sentence: "Matric plus…"
                 part += " further requirements listed in the official advert."
-            elif loc.endswith("…"):
+            elif loc.endswith("…") or "and other places listed" in loc or not part.endswith("."):
                 part += "\nThe full requirements are in the official advert."
             j["requirements"] = part
         loc2 = loc[:m.start()].strip(" ;,")

@@ -63,7 +63,7 @@ TOWN_PROVINCE = {
 FIELD_LABELS = {
     "SALARY": "salary", "STIPEND": "stipend", "CENTRE": "centre",
     "REQUIREMENTS": "requirements", "REQUIREMETNS": "requirements", "REQUIRMENTS": "requirements",
-    "REQUIREMENT": "requirements", "REQUIREMNTS": "requirements", "DUTIES": "duties", "DUTES": "duties",
+    "REQUIREMENT": "requirements", "REQUIREMNTS": "requirements", "EQUIREMENTS": "requirements", "DUTIES": "duties", "DUTES": "duties",
     "ENQUIRIES": "enquiries", "EENQUIRIES": "enquiries", "ENQUIRY": "enquiries",
     "APPLICATIONS": "applications", "APPLICATION": "applications",
     "NOTE": "note", "NOTES": "note", "CLOSING DATE": "closing",

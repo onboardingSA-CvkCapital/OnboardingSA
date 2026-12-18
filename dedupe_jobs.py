@@ -96,6 +96,25 @@ def same_post_elsewhere(jobs):
     return kept
 
 
+def same_post_split(jobs):
+    """One post scraped twice from the same circular ('...-js-moroka-municipality' and '...-2'): same employer,
+    reference, title, place and date. Keep the copy with the most advert text (the other was cut)."""
+    groups = {}
+    for j in jobs:
+        refs = tuple(sorted(quoted_refs(j)))
+        if not refs:
+            continue
+        key = (norm(j.get("employer")), refs, norm(j.get("job_title")), norm(j.get("location")), j.get("posted_date"))
+        groups.setdefault(key, []).append(j)
+    drop = set()
+    size = lambda j: len(j.get("requirements") or "") + len(j.get("responsibilities") or "")
+    for g in groups.values():
+        if len(g) > 1:
+            best = max(g, key=size)
+            drop.update(id(x) for x in g if x is not best)
+    return [j for j in jobs if id(j) not in drop]
+
+
 def readvertised(jobs):
     """A post advertised again in a later circular (same employer, same reference, same title) replaces the
     earlier copy: the new advert often adds requirements, so the old page would show outdated ones.
@@ -212,6 +231,7 @@ def main():
         seen.add(sig)
         kept.append(j)
 
+    kept = same_post_split(kept)
     kept = same_post_elsewhere(kept)
     kept = readvertised(kept)
     kept = distinguish_titles(kept)
