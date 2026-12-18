@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Mineral and Petroleum Resources is hiring a Senior Security Risk Officer in Cape Town, Western Cape. The role involves managing security risks and ensuring the safety of Departmental buildings and assets.",
   "read_first": "Applicants must have a Grade 12 Certificate (NQF 4) and a Grade B PSIRA Certificate. They must have at least 3 years’ experience as a Security Risk Officer. A valid driver’s licence is required.",
   "duties": [
@@ -46,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

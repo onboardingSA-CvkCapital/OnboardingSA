@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid driver’s licence (with exception of people with disabilities)."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is looking for an Organisational Development Practitioner. The post is based in Polokwane and is permanent.",
   "read_first": "Applicants must have Grade 12 and a NQF level 6 qualification in Organisation and Work study, Management Services, Production Management, Operations Management, or Industrial and Organisation Psychology. They must have at least 1-2 years’ experience in organisational development. A valid driver’s licence is required unless the applicant has a disability.",
   "duties": [
@@ -40,5 +37,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

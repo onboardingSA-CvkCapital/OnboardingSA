@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-119",
- "hash": "30442187ca15ce99",
+ "hash": "19735df155979b91",
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A Grade 12 Certificate."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Land Reform and Rural Development is hiring a Senior Project Officer in Mbombela, Mpumalanga. The role involves managing land claims and supporting rural development projects.",
   "read_first": "Applicants must have a Bachelor’s Degree or National Diploma at NQF Level 6 in relevant fields. They must have at least 2 years’ experience in land reform. A valid driver’s license is required.",
   "duties": [
@@ -46,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

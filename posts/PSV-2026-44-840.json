@@ -1,19 +1,14 @@
 {
  "id": "PSV-2026-44-840",
- "hash": "a10707e94939f1cd",
+ "hash": "2fb7c6b500be4ec3",
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Certified copies of all qualifications, Senior Certificate, identity document and driver's license on or before the day of the interview.",
-  "not supported by the advert: It is the applicant's responsibility to have foreign qualifications evaluated by the South African Qualifications Authority (SAQA).",
-  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Senior Agricultural Advisor: Crop Production in Ehlanzeni South District. The job involves advising farmers on crop production and irrigation to ensure optimal output.",
   "read_first": "Applicants must have a Grade 12 and a 4-year BSc Degree NQF Level 8 in Agriculture or Post Graduate Diploma in Agriculture, majoring in Crop/Plant production. They must have at least 4 years working experience in extension and advisory services. They must be registered with SACNASP.",
   "duties": [
@@ -51,5 +46,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

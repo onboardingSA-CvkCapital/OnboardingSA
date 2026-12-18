@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-719",
- "hash": "6765bc8865b8592c",
+ "hash": "b738362b7a8a6a80",
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Valid driver’s license, with the exception of applicants with disabilities."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring for two Civil/Structural Engineer (Grade A-C) posts. These are permanent roles based in Polokwane. The job involves planning, designing and managing civil engineering projects.",
   "read_first": "Applicants must have a Grade 12/Matric certificate and a qualification at NQF level 07 in Civil Engineering. They must have 03 years’ experience. They must be registered with ECSA as a Professional Engineer. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
@@ -46,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

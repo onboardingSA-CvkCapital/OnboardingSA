@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Applicants must have a Senior Certificate (or equivalent). They must have experience in Office administration, Health Information Management and Health Information Systems. A valid (Code B/EB) driver’s license is required."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health and Wellness (Western Cape) is hiring an Administration Clerk: Support (Community Based Services) in Northern/Tygerberg Sub-structure. The job involves providing administrative and general office support in Metro Health Services.",
   "read_first": "Applicants must have a Senior Certificate (or equivalent). They must have experience in Office administration, Health Information Management and Health Information Systems. A valid (Code B/EB) driver’s license is required.",
   "duties": [
@@ -40,5 +37,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

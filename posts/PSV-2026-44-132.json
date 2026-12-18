@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Coloured or White male and persons and persons with disability are encouraged to apply."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Mineral and Petroleum Resources is hiring an Assistant Director: Mineral Laws Administration in Klerksdorp, North West. The role involves overseeing legal processes related to mining and mineral rights.",
   "read_first": "Applicants must have a Bachelor’s degree/BTech Degree/Advanced Diploma in Law (NQF 7). They must have at least 3 years’ experience as a Mineral Laws Officer. A valid driver’s licence is required. Coloured or White male and persons with disability are encouraged to apply.",
   "duties": [
@@ -43,5 +40,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

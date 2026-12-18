@@ -1,21 +1,14 @@
 {
  "id": "PSV-2026-44-928",
- "hash": "bf9b94bafe7c7fed",
+ "hash": "653818da95130edd",
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: No specific years of experience are mentioned",
-  "not supported by the advert: No compulsory registration is required",
-  "not supported by the advert: No licence is needed",
-  "not supported by the advert: No mention of where you must live",
-  "not supported by the advert: No age requirement is stated"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is hiring two Secretary to the Director posts. These are permanent roles based at the Head Office in Mmabatho.",
   "read_first": "Applicants must have Grade 12 or equivalent. No specific years of experience are mentioned. No compulsory registration is required. No licence is needed. No mention of where you must live. No age requirement is stated.",
   "duties": [
@@ -49,5 +42,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

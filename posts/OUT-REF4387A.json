@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: FAIS credits or Full Insurance Qualifications (depending on Dofa).",
-  "not supported by the advert: RE5 (depending on Dofa)."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "OUTsurance is hiring an OUTsurance Broker in Centurion, Gauteng. The role involves selling personal and commercial lines of short-term insurance.",
   "read_first": "Applicants must have completed Matric or National Senior Certificate. They must have 3 years of external sales experience. A valid code B driver’s license is required. They must have their own reliable vehicle.",
   "duties": [
@@ -41,5 +37,7 @@
   "documents": [],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

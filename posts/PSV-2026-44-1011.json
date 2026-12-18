@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-1011",
- "hash": "b4b176b0bdaa5272",
+ "hash": "f5fbec5597fd7d03",
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Applicants must have a trade test certificate in Industrial Electrical Engineering. They must have 10 years of post-qualification experience as Artisan or Artisan Foreman. A valid driver's licence is required. Willingness to do standby duties is compulsory."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health and Wellness (Western Cape) is looking for a Chief Artisan Production Grade A (Electrical). The post is based at Groote Schuur Hospital in Observatory, Western Cape. The role involves managing electrical systems and supervising staff.",
   "read_first": "Applicants must have a trade test certificate in Industrial Electrical Engineering. They must have 10 years of post-qualification experience as Artisan or Artisan Foreman. A valid driver's licence is required. Willingness to do standby duties is compulsory.",
   "duties": [
@@ -42,5 +39,7 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

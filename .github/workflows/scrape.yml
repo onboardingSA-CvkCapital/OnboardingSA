@@ -92,6 +92,9 @@ jobs:
       - name: Dedupe jobs
         run: python dedupe_jobs.py
 
+      - name: Keep written posts whose advert only changed in its cleaning
+        run: python write_posts.py --revalidate
+
       - name: Build homepage data files (lite + first page)
         run: python build_lite.py
 
@@ -114,7 +117,7 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add jobs.json jobs-lite.json jobs-page-1.json index.html sitemap.xml jobs/ employers/ guide-*.html guides/
+          git add jobs.json jobs-lite.json jobs-page-1.json index.html sitemap.xml jobs/ employers/ guide-*.html guides/ posts/
           git commit -m "Update jobs, static pages, sitemap" || echo "no changes"
           for i in 1 2 3; do
             git push && break

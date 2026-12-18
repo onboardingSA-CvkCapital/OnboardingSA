@@ -4,21 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Knowledge of small-stock production systems, particularly wool sheep, meat sheep, goats and mohair production.",
-  "not supported by the advert: Knowledge of livestock production and management.",
-  "not supported by the advert: Knowledge of animal production principles and sustainable production systems.",
-  "not supported by the advert: Knowledge of agricultural extension principles.",
-  "not supported by the advert: Knowledge of project management practices.",
-  "not supported by the advert: Knowledge of land reform programmes and agricultural project implementation.",
-  "not supported by the advert: Knowledge of farmer development and capacity-building approaches.",
-  "not supported by the advert: Knowledge of agricultural production economics and market principles."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture (Western Cape) is hiring a Senior Agricultural Advisor (Livestock) in Beaufort West. The role involves providing technical advice and support to farmers in livestock production and management.",
   "read_first": "Applicants must have a 4 year qualification at NQF level 8 in Agriculture or equivalent. They must have at least 3 years of relevant experience. Registration with SACNASP or another recognized professional body is compulsory. A valid code B driving licence is required.",
   "duties": [
@@ -53,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

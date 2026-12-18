@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-1003",
- "hash": "11e25c85d95ede4f",
+ "hash": "4a2cce73088545b9",
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: After-hours duties, including nights, weekends, and public holidays, are compulsory."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health and Wellness (Western Cape) is hiring a Medical Officer Grade 1 to 3 (Anaesthetics) at Mowbray Maternity Hospital. The role involves providing anaesthesia and critical care services to patients.",
   "read_first": "Applicants must have a qualification that allows registration with the Health Professional Council of South Africa (HPCSA) as a Medical Practitioner. South African qualified employees need at least 5 to 10 years’ experience depending on the grade. Foreign qualified employees need at least 6 to 11 years’ experience. A valid driver’s licence is required.",
   "duties": [
@@ -41,5 +38,7 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

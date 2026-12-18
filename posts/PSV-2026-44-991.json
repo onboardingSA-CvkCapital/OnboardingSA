@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Provide expert opinion on inquest dockets or relevant cases."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health and Wellness (Western Cape) is hiring a Medical Specialist Grade 1 to 3 (Forensic Pathology) at the Observatory Forensic Pathology Institute. The role involves providing medico-legal death investigative services and supporting clinical and administrative functions.",
   "read_first": "Candidates must have an appropriate qualification. Minimum experience is not stated. Registration with the Health Professions Council of South Africa is compulsory. Candidates without registration may apply but must provide proof of application for registration and payment of fees by the interview date.",
   "duties": [
@@ -29,5 +26,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Exposure in the field will be an added advantage.",
-  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring a Household Aid: (Student Administration) at Tompi Seleka College. The job involves cleaning, maintenance and ensuring hygiene in the facilities.",
   "read_first": "Applicants must have a NQF level 1 or 2 (ABET level 2 certificate) or equivalent qualification. No experience is required. No compulsory registration is mentioned.",
   "duties": [
@@ -39,5 +35,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

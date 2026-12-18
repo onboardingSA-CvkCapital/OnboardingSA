@@ -1,22 +1,14 @@
 {
  "id": "PSV-2026-44-846",
- "hash": "322614bd880dd78a",
+ "hash": "f3ca6f988d316a58",
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Must be computer literate",
-  "not supported by the advert: Good communication and organisational skills",
-  "not supported by the advert: Valid driver's license",
-  "not supported by the advert: Knowledge of extension methodology",
-  "not supported by the advert: Compulsory registration with SACNASP",
-  "not supported by the advert: Knowledge of project planning and implementation process, communication skills and report writing"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Agricultural Advisor: Crop Production. The post is based in Bushbuckridge North Municipality, Mpumalanga. The role involves advising farmers on crop production and irrigation.",
   "read_first": "Applicants must have a Grade 12 and a 4-year BSc Degree in Agriculture or Post Graduate Diploma in Agriculture NQF Level 8, majoring in Crop/Plant Science. They must have at least 2 years working experience in extension and advisory services. They must be registered with SACNASP.",
   "duties": [
@@ -53,5 +45,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

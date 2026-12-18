@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-122",
- "hash": "d6ebf0fb1088d2e5",
+ "hash": "4bc3a588232bec2d",
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Land Reform and Rural Development is hiring a Secretary in Quality Assurance and Administration. The post is based in Pretoria, Gauteng, and is a permanent position.",
   "read_first": "Applicants must have a Grade 12 Certificate. They must also have computer literacy with Microsoft Word, Microsoft Excel, PowerPoint, etc. They must be able to communicate well with people at different levels and from different backgrounds, both written and verbal.",
   "duties": [
@@ -40,5 +37,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Preference will be given to youth and persons with disability in accordance with our employment equity plan and males and females Coloureds, Indians and Whites."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Civilian Secretariat for Police Service is hiring two Accounting Clerk posts in Pretoria. The job involves handling financial transactions and supporting salary administration.",
   "read_first": "Applicants must have a Grade 12 certificate or equivalent. No specific years of experience are mentioned. No compulsory registration is required. No licence is needed. No mention of where you must live. No age requirement is stated.",
   "duties": [
@@ -46,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

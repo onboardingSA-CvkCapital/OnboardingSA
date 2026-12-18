@@ -1,17 +1,14 @@
 {
  "id": "KZNH-EST03-2026-e9261",
- "hash": "46cec622e70a3b5d",
+ "hash": "06f09f3eb67fc649",
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Previous and current work experience! certificate of Service endorsed by your Human resource department"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring a Laundry Manager based in Estcourt District Hospital. The role involves managing laundry operations and ensuring a safe working environment.",
   "read_first": "Applicants must have a Senior Certificate Grade 12. They must have 3-5 years experience in a laundry department. They must have a certificate of Service endorsed by their Human resource department.",
   "duties": [
@@ -41,5 +38,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

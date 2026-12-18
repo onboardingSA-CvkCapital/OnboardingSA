@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-770",
- "hash": "d097c6407917fb08",
+ "hash": "0b3e23ec962e47a8",
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring 4 General Worker: Stores Assistant posts. These are permanent roles in Polokwane, Thohoyandou and Naphuno. The job involves assisting with deliveries, cleaning and general store tasks.",
   "read_first": "Applicants must have a qualification at NQF Level 02 as recognized by SAQA. No experience is mentioned. No compulsory registration is required. No specific licence is needed. No mention of where you must live or age.",
   "duties": [
@@ -30,5 +27,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

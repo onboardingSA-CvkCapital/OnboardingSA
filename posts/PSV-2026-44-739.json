@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid driver’s license is required, with the exception of applicants with disabilities."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administrative Officer: Acquisition Management: Infrastructure. The post is based in Polokwane and is permanent.",
   "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 in Financial Management/Supply Chain Management/Logistics as recognized by SAQA. They must have at least 03 years’ experience in Supply Chain environment. A valid driver’s license is required, with the exception of applicants with disabilities.",
   "duties": [
@@ -44,5 +41,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

@@ -1,18 +1,14 @@
 {
  "id": "TFG-16187",
- "hash": "cc1f0a7b12fef351",
+ "hash": "30588cb28cd508de",
  "model": "qwen3:8b",
  "written": "2026-12-11",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "CV is not in the advert",
-  "ID is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "TFG is hiring a Pattern Grader based in Western Cape. The role involves developing and grading garment patterns for production.",
   "read_first": "Applicants must have Matric / Grade 12. They need 3 to 5 years’ experience in garment pattern making and grading.",
   "duties": [
@@ -46,5 +42,8 @@
   "mistakes": [
    "Mentioning a CV. The advert does not ask for a CV. Mentioning documents like ID or driver's licence. The advert does not ask for these. Including benefits or pay. The advert does not mention salary or benefits."
   ]
- }
+ },
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

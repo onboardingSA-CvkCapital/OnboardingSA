@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-902",
- "hash": "e38d191db6e54865",
+ "hash": "06bfb97be87df378",
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Candidates must submit certified copies of all qualifications, Senior Certificate, identity document and driver's license on the day of the interview"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring two General Assistant posts in Amsterdam EC. These are permanent roles providing general support services.",
   "read_first": "Applicants must have Grade 10 or ABET Level 4. Relevant work experience is an added advantage. Candidates must submit certified copies of all qualifications, Senior Certificate, identity document and driver's license on the day of the interview.",
   "duties": [
@@ -50,5 +47,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

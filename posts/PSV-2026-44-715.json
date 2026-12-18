@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-715",
- "hash": "1d1448e02ad70e5d",
+ "hash": "b4648bda6c86a7ce",
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Valid driver’s license, with the exception of applicants with disabilities."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Project Manager: Mechanical in Sekhukhune District. The role involves managing road maintenance machinery and equipment.",
   "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 as recognised by SAQA in Mechanical Engineer. They must have 03-05 years relevant experience in road maintenance or construction at junior management level.",
   "duties": [
@@ -46,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

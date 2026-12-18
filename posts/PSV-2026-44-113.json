@@ -1,26 +1,14 @@
 {
  "id": "PSV-2026-44-113",
- "hash": "e4b87a7a212ef235",
+ "hash": "7f00635ae51334ed",
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Thorough knowledge of the interpretation of the Deeds Registries Act, Ordinances and other Acts.",
-  "not supported by the advert: Computer literacy.",
-  "not supported by the advert: Client Relations.",
-  "not supported by the advert: The Constitution.",
-  "not supported by the advert: Government decision-making processes.",
-  "not supported by the advert: Internal performance evaluation and reporting.",
-  "not supported by the advert: Good governance and Batho Pele Principles.",
-  "not supported by the advert: Diversity Management.",
-  "not supported by the advert: Labour and Employment Legislation.",
-  "not supported by the advert: Public Service Regulations."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Land Reform and Rural Development is hiring an Assistant Registrar of Deeds: Tracking and Information Services in Kimberley, Northern Cape. The job involves managing deeds information and supporting registration and information services.",
   "read_first": "Applicants must have a Grade 12 Certificate and a National Diploma in Law/National Diploma Deeds Registration Law/Buris/B Proc/LLB or related equivalent qualification. They must have 4 years’ experience at junior management level in Deeds environment. They must know the Deeds Registries Act, Ordinances and other Acts.",
   "duties": [
@@ -55,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

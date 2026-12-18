@@ -1,29 +1,14 @@
 {
  "id": "PSV-2026-44-98",
- "hash": "e11bac8f5699371d",
+ "hash": "b2ed82eafc33b0bb",
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A relevant postgraduate qualification in the Post Schooling Education and Training sector will be an added advantage.",
-  "not supported by the advert: No appointment will occur without successfully completing the pre-entry certificate and submission thereof.",
-  "not supported by the advert: All shortlisted candidates for SMS posts will be subjected to a technical exercise and interview.",
-  "not supported by the advert: Following the technical exercise and interview, a maximum of three (3) SMS candidates will undergo psychometric assessments to assess cognitive capabilities, behavioural preferences, emotional intelligence, and integrity.",
-  "not supported by the advert: One of the minimum entry requirements for the SMS position is the Pre-entry Certificate.",
-  "not supported by the advert: The candidate(s) will be required to sign an annual performance agreement, disclose his/her financial interests, and be subjected to security clearance.",
-  "not supported by the advert: Candidates whose appointments promote representativity in terms of race, gender, and disability will receive preference.",
-  "not supported by the advert: All shortlisted candidates, including the SMS, shall undertake two pre-entry assessments.",
-  "not supported by the advert: Selection panels shall score both technical exercises as an additional criterion in the interview process.",
-  "not supported by the advert: Applications received after the closing date will not be considered.",
-  "not supported by the advert: If you have not been contacted within three (3) months of the closing date of this advertisement, please accept that your application was unsuccessful.",
-  "not supported by the advert: DHET is committed to providing equal opportunities and practising affirmative action employment. It is our intention to promote equity in terms of (race, gender, and disability) through the filling of this post with a candidate whose transfer/ promotion/ appointment will promote representativity in line with the numeric targets as contained in our Employment Equity plan.",
-  "not supported by the advert: Suitable candidates will be subjected to personnel suitability checks (criminal record check, citizenship verification, qualification/study verification, and previous employment verification)."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Higher Education and Training is hiring 6 Principal posts at Tshwane North TVET College and other TVET Colleges. These are permanent posts with a salary of R1,317,384 a year.",
   "read_first": "Applicants must have a Bachelor’s Degree (NQF Level 7) in Education/Public/Business Administration or related qualification. They must have at least 5 years’ experience at middle management level and 5 years’ experience at middle/senior managerial level. They must have completed the Nyukela Public Service SMS Pre-entry Programmed as endorsed by NSG. A valid driver’s license is required.",
   "duties": [
@@ -59,5 +44,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

@@ -4,20 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Knowledge of legislative framework, Acts and regulations governing the Public Service.",
-  "not supported by the advert: Knowledge of agricultural extension and advisory regulations, policies and plans.",
-  "not supported by the advert: Experience in agricultural environment.",
-  "not supported by the advert: Knowledge of Project Management.",
-  "not supported by the advert: Knowledge of Financial management, supply chain and asset management policies and prescripts.",
-  "not supported by the advert: Leadership & Management skills.",
-  "not supported by the advert: Interpersonal relations and communications skills."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development in Limpopo is hiring Assistant Directors for Extension and Advisory Services. These are permanent posts based in various districts across Limpopo.",
   "read_first": "Applicants must have a Grade 12 and an NQF Level 8 qualification in agriculture or equivalent. They must also have at least 3-5 years’ experience in an agricultural environment, with 2 years at Agricultural Advisor level. A valid compulsory registration with SACNASP is required. A valid driver's license is needed, except for people with disabilities.",
   "duties": [
@@ -47,5 +38,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

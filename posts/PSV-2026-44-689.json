@@ -4,18 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Knowledge of fleet work and procedures.",
-  "not supported by the advert: Interpretation of reports.",
-  "not supported by the advert: Report writing.",
-  "not supported by the advert: Interpretation of policies.",
-  "not supported by the advert: Good communication skills."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Provincial Treasury (Limpopo) is hiring an Assistant Director: Transport Services in Polokwane. The role involves managing transport services and fleet operations.",
   "read_first": "Applicants must have a National Senior Certificate and an NQF level 6 qualification in Transport Management or Logistics. They must have 3 years’ experience in transport management. A valid driver’s license is required, except for persons with disabilities.",
   "duties": [
@@ -41,5 +34,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-983",
- "hash": "b8d94bb16e3ad3f9",
+ "hash": "c5eaa664c1499683",
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of the Environmental Affairs and Development Planning (Western Cape) is hiring an Administrative Officer: Office Administration. The post is permanent and based in the Western Cape Government.",
   "read_first": "Applicants must have a relevant qualification at NQF level 6 or higher. They must have at least 1 year of relevant experience. Applications must be submitted online via the provided links. The reference number EADP 32/2026 must be quoted.",
   "duties": [
@@ -41,5 +38,7 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-866",
- "hash": "eb6ac967692bd197",
+ "hash": "11abf44b54f8080f",
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid driver’s license is required."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administration Officer: Demand and Acquisition in Gert Sibande District. The role involves managing procurement activities and supporting supply chain operations.",
   "read_first": "Applicants must have a National Diploma NQF Level 6 in Financial/Management Accounting or Supply Chain Management. They must have 2 to 3 years of relevant work experience. A valid driver’s license is required. Foreign qualifications must be evaluated by SAQA.",
   "duties": [
@@ -50,5 +47,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

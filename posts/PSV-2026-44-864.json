@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-864",
- "hash": "ab6b435eb0659585",
+ "hash": "67093cf0513ac36d",
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid driver's licence is required."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer: Supply Chain Management Services in Ehlanzeni South District. The post is permanent and based in Ehlanzeni South District.",
   "read_first": "Applicants must have a Grade 12 and a National Diploma or Undergraduate NQF Level 6 in Supply Chain Management or Finance. They must have at least 1-2 years of related experience. A valid driver's licence is required.",
   "duties": [
@@ -45,5 +42,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

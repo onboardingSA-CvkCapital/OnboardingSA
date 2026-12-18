@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Applicants must have a qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a Medical Practitioner. South African qualified employees need at least 5 years’ experience for Grade 2 and 10 years’ experience for Grade 3. Foreign qualified employees need 6 years’ experience for Grade 2 and 11 years’ experience for Grade 3."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health and Wellness (Western Cape) is hiring a Medical Officer Grade 1 to 3. The post is based in Bishop Lavis CHC, stationed at Northern Tygerberg Sub-structure Office. The role involves providing medical care and managing health services at a PHC level.",
   "read_first": "Applicants must have a qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a Medical Practitioner. South African qualified employees need at least 5 years’ experience for Grade 2 and 10 years’ experience for Grade 3. Foreign qualified employees need 6 years’ experience for Grade 2 and 11 years’ experience for Grade 3.",
   "duties": [
@@ -46,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

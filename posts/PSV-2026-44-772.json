@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-772",
- "hash": "b465fc1f2d2671d6",
+ "hash": "3d959db49aad6dac",
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid driver’s license is required unless the applicant has a disability."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Sport, Arts and Culture (Limpopo) is looking for a Chief Director: District Coordination. The post is based in Polokwane. The role involves managing and coordinating departmental programmes and services across districts.",
   "read_first": "Applicants must have a Bachelor’s Degree or Advanced Diploma (NQF level 07) or equivalent. They must have at least 5 years’ experience at Senior Management level. A valid driver’s license is required unless the applicant has a disability. SMS pre-entry (Nyukela) certificate is needed upon appointment.",
   "duties": [
@@ -46,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

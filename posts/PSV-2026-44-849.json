@@ -1,24 +1,14 @@
 {
  "id": "PSV-2026-44-849",
- "hash": "5b07f76fb7c49770",
+ "hash": "72fe3845826881d1",
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Must have a valid driver's licence.",
-  "not supported by the advert: Must have a valid identity document.",
-  "not supported by the advert: Must have a Senior Certificate.",
-  "not supported by the advert: Must have foreign qualifications evaluated by SAQA.",
-  "not supported by the advert: Must have a Z83 form.",
-  "not supported by the advert: Must have a detailed CV.",
-  "not supported by the advert: Must have contactable references.",
-  "not supported by the advert: Must have telephone numbers and email addresses indicated."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring two Agricultural Advisor: Animal Production posts. These are permanent roles in the Nkangala District Agricultural Services.",
   "read_first": "Applicants must have a Grade 12 certificate plus a recognised 4-year BSc Degree in Agriculture or Post Graduate. Applications must be submitted online through the link provided.",
   "duties": [
@@ -54,5 +44,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

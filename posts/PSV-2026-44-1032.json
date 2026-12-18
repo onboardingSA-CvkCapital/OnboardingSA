@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Applicants must have a qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a Speech Therapist. SA-qualified candidates need 10 to 20 years of experience depending on the grade. Foreign-qualified candidates need 11 to 21 years of experience after registration with the HPCSA."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health and Wellness (Western Cape) is hiring a Speech Therapist Grade 1 to 3. The post is based in Southern Western Sub-Structure Office, Western Cape. The role involves providing speech therapy services to patients and supporting health awareness activities.",
   "read_first": "Applicants must have a qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a Speech Therapist. SA-qualified candidates need 10 to 20 years of experience depending on the grade. Foreign-qualified candidates need 11 to 21 years of experience after registration with the HPCSA. A valid (Code B/EB) driver’s license is required.",
   "duties": [
@@ -46,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

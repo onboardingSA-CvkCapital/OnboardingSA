@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-117",
- "hash": "ff04e14e6f7082af",
+ "hash": "1ce8ace90b122b5b",
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A Grade 12 Certificate"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Land Reform and Rural Development is looking for an Assistant Director: Project Implementation in Polokwane, Limpopo. The role involves managing the National Rural Youth Service Corps programme.",
   "read_first": "Applicants must have a National Diploma in Business/Community Development/Project Management/Public Administration (NQF Level 6) or equivalent. They must have at least 3 years of experience in youth development at a supervisory level. A valid driver’s licence is required.",
   "duties": [
@@ -38,5 +35,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

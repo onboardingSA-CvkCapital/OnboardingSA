@@ -1,19 +1,14 @@
 {
  "id": "TFG-16169",
- "hash": "349f013276dd1c2b",
+ "hash": "947fd3cc8b7d49ee",
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Experience with AI tools is advantageous.",
-  "not supported by the advert: SAP knowledge is advantageous.",
-  "not supported by the advert: Working knowledge of the Insurance Act, FAIS, POPIA and contract law as it relates to insurance."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "TFG is hiring an Insurance Manager based in Western Cape. The role involves managing insurance policies and supporting business growth through technology and decision-making.",
   "read_first": "Applicants must have a working knowledge of the Insurance Act, FAIS, POPIA and contract law as it relates to insurance. Experience with AI tools is advantageous. SAP knowledge is advantageous.",
   "duties": [
@@ -40,5 +35,7 @@
   "documents": [],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

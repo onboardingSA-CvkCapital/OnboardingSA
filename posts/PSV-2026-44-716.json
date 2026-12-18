@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Grade 12/Matric and a qualification at NQF Level 6 in Built Environment with at least 4 years’ and six months experience.",
-  "not supported by the advert: NQF Level 7 in Built Environment with at least 4 years’ experience.",
-  "not supported by the advert: NQF Level 8 in Built Environment with at least 3 years’ experience."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring two Construction Project Manager Grade A-C posts. These are permanent roles based in Polokwane. The job involves managing and coordinating construction projects.",
   "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF Level 6 in Built Environment with at least 4 years’ and six months experience. They must also have NQF Level 7 in Built Environment with at least 4 years’ experience or NQF Level 8 in Built Environment with at least 3 years’ experience. Compulsory registration with SACPCMP as a Professional Construction Project Manager is required.",
   "duties": [
@@ -48,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

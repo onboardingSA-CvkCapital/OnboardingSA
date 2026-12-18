@@ -4,24 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Shortlisted candidates will be required to submit certified copies of qualifications, Senior Certificate, identity document and driver’s license on or before the day of the interview.",
-  "not supported by the advert: It is the applicant’s responsibility to have foreign qualifications evaluated by the South African Qualification Authority (SAQA).",
-  "not supported by the advert: Entry level requirements for SMS posts: In terms of the Directive on Compulsory Capacity Development, Mandatory Training Days & Minimum Entry Requirements for SMS that was introduced on 1 April 2015, a requirement for all applicants for SMS posts from 1 April 2020 is a successful completion of the Senior Management Pre-Entry Programme as endorsed by the National School of Government (NSG) prior to appointment.",
-  "not supported by the advert: Furthermore, Shortlisted candidates must provide proof of successful completion of the course.",
-  "not supported by the advert: All shortlisted candidates, including the SMS, shall undertake two pre-entry assessments.",
-  "not supported by the advert: One will be a practical exercise to determine a candidate’s suitability based on the post’s technical and generic requirements and the other must be an integrity (ethical conduct) Selection panels shall score both technical exercises as an additional criterion in the interview process assessment.",
-  "not supported by the advert: Following the interview and the technical exercise of all SMS posts, the Selection Panel will recommend candidates to attend a generic managerial competency assessment in compliance with the DPSA Directive on the implementation of competency-based assessments.",
-  "not supported by the advert: Persons appointed will be subjected to a security clearance, the signing of performance agreement and employment contract.",
-  "not supported by the advert: The Department reserves the right not to make an appointment.",
-  "not supported by the advert: If you have not been contacted within three 3 months after the closing date of the advertisement, please accept that your application was unsuccessful.",
-  "not supported by the advert: By submitting the employment application form, you agree and consent in terms of Section 11(1) of the Protection of Personal Information Act (POPIA), 2013 (Act 4 of 2013), for your personal information which you provide to the DFFE to being processed by the department and its employees, agents, Cabinet committees, and subcontractors for recruitment purposes, in accordance with the POPIA of 2013."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Forestry, Fisheries and the Environment is hiring a Human Resource Officer: Recruitment, Service Conditions & Benefits in the Eastern Cape. The role involves supporting recruitment, service conditions and benefits processes.",
   "read_first": "Applicants must have Grade 12 (NQF level 4) or equivalent. They must have at least three contactable references. Shortlisted candidates must submit certified copies of qualifications, Senior Certificate, identity document and driver’s license on the day of the interview.",
   "duties": [
@@ -53,5 +40,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

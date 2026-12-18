@@ -4,22 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Knowledge of public sector SCM policies and procedures.",
-  "not supported by the advert: Knowledge of technical/standards/procedures.",
-  "not supported by the advert: Knowledge of finance.",
-  "not supported by the advert: Planning and organising.",
-  "not supported by the advert: Computer skills.",
-  "not supported by the advert: Needs and priorities of the department.",
-  "not supported by the advert: Legal background.",
-  "not supported by the advert: Analytical and communication skills.",
-  "not supported by the advert: Ability to operate computer."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Provincial Treasury (Limpopo) is hiring an Assistant Director: SCM Client Support (Mopani) based in Mopani SCM Client Support. The role involves supporting client services and managing supply chain operations.",
   "read_first": "Applicants must have a National Senior Certificate and an NQF level 7 qualification in Supply Chain Management/Financial Management or related field. They must have 3 years’ experience at Supervisory level/Senior/Admin Officer/SCM Practitioner in Supply Chain Management. A valid vehicle driver’s license is required unless the applicant has a disability.",
   "duties": [
@@ -49,5 +38,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

@@ -4,24 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Grade 12.",
-  "not supported by the advert: NQF level 6 qualification in Public Management/Administration.",
-  "not supported by the advert: Facilities Management Qualification or equivalent qualification as recognised by SAQA. 2-3 years’ experience in facilities management environment.",
-  "not supported by the advert: Valid driver’s licence (with exception of people with disabilities).",
-  "not supported by the advert: Knowledge of working procedure in terms of the working government.",
-  "not supported by the advert: Problem-solving skills.",
-  "not supported by the advert: Customer service skills.",
-  "not supported by the advert: Knowledge of the PFMA.",
-  "not supported by the advert: Computer proficiency.",
-  "not supported by the advert: Report writing skills.",
-  "not supported by the advert: Knowledge of Batho Pele Principles."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring an Administrative Officer: Facilities and Record Management. The post is based in Sekhukhune District, Limpopo, and involves managing facilities and records.",
   "read_first": "Applicants must have a Grade 12 and an NQF level 6 qualification in Public Management/Administration, Facilities Management Qualification or equivalent as recognised by SAQA. They must have 2-3 years’ experience in facilities management environment. A valid driver’s licence is required, except for people with disabilities.",
   "duties": [
@@ -53,5 +40,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

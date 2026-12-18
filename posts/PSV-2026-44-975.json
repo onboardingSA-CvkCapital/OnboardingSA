@@ -1,23 +1,14 @@
 {
  "id": "PSV-2026-44-975",
- "hash": "793194cf0780185e",
+ "hash": "34f32b7d7b6a87b9",
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid Code-B driving licence (or higher) is required. People with disabilities that restrict driving abilities, but who have reasonable access to transport, may also apply.",
-  "not supported by the advert: Knowledge of ecological infrastructure",
-  "not supported by the advert: Knowledge of catchment and water resource management",
-  "not supported by the advert: Knowledge of biodiversity management and the biodiversity economy, including relevant legislation and policy instruments",
-  "not supported by the advert: Knowledge of environmental finance and resource mobilisation, including funding mechanisms and investment case development, project management",
-  "not supported by the advert: Knowledge of people management and financial systems, monitoring",
-  "not supported by the advert: Knowledge of evaluation and knowledge management"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of the Environmental Affairs and Development Planning (Western Cape) is hiring an Environmental Control Officer: Ecological Infrastructure. The post is based in the Western Cape and involves policy, legislation and strategic planning for biodiversity economy and ecological infrastructure.",
   "read_first": "Applicants must have a post-graduate degree in Natural, Environmental or relevant Engineering Sciences. They must have 6 years relevant experience. A valid Code-B driving licence (or higher) is required. People with disabilities that restrict driving abilities, but who have reasonable access to transport, may also apply.",
   "duties": [
@@ -52,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

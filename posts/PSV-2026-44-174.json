@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA and a valid driver’s license are an added advantage.",
-  "not supported by the advert: A grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA.",
-  "not supported by the advert: A valid driver’s license."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Office of the Chief Justice is hiring two Usher Messenger posts in Division of The High Court Durban. The job involves supporting court operations and assisting with courtroom activities.",
   "read_first": "Applicants must have a grade ten (10)/ABET level three (3) or equivalent qualification as recognised by SAQA. No experience is required. A grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA and a valid driver’s license are an added advantage.",
   "duties": [
@@ -45,5 +40,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

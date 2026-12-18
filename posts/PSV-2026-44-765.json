@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-765",
- "hash": "6d7f9978f6599dcc",
+ "hash": "5f4ff117f62ec083",
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: No experience is stated as required"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring Tradesman Aid posts in Mopani district. These are permanent roles involving maintenance of buildings and equipment.",
   "read_first": "Applicants must have a qualification at NQF Level 04 as recognized by SAQA. No experience is stated as required.",
   "duties": [
@@ -39,5 +36,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

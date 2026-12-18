@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-847",
- "hash": "c632208b105ac23e",
+ "hash": "23ade20398bc28cb",
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Valid driver's license"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Agricultural Advisor: Crop Production in Chief Albert Luthuli Municipality. The job involves advising farmers on crop production and irrigation to ensure optimal output.",
   "read_first": "Applicants must have a Grade 12 and a 4-year BSc Degree in Agriculture or Post Graduate Diploma in Agriculture NQF Level 8, majoring in Crop/Plant Science. They must have at least 2 years of experience in extension and advisory services. They must be registered with SACNASP.",
   "duties": [
@@ -47,5 +44,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

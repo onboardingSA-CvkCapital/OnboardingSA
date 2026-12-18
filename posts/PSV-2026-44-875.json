@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-875",
- "hash": "d51b234a6102b3c9",
+ "hash": "7612b1cc75dd491a",
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: driver's license"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Clerk in Elukwatini EC. The role involves providing administrative and logistical support, managing documents, and assisting with budgetary tasks.",
   "read_first": "Applicants must have Grade 12 and a Higher Certificate/National Diploma NQF Level 5 in Public Administration. They must also have a driver's license. Applications must be submitted online through the e-recruitment system.",
   "duties": [
@@ -49,5 +46,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

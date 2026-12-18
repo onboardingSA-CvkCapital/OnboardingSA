@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A recent comprehensive CV, ID and contactable references (telephone numbers and email addresses must be indicated). The e-recruitment system will automatically generate the initialled Z83. Shortlisted candidates will be required to submit certified copies of all qualifications, Senior Certificate, identity document and driver's license on or before the day of the interview. It is the applicant's responsibility to have foreign qualifications evaluated by the South African Qualifications Authority (SAQA).",
-  "not supported by the advert: Use the new Z83 form and attach a detailed CV."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Deputy Director: Agricultural Municipal Manager in Emakhazeni Municipality. The role involves managing agricultural activities and supporting development in the area.",
   "read_first": "Applicants must have a Grade 12 and a BSc/Post Graduate Diploma in Agriculture/Agri- Economics/Natural Science at NQF Level 8. They must have at least 3 years' management experience. SACNASP registration is compulsory. A valid driver's license is required.",
   "duties": [
@@ -51,5 +47,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

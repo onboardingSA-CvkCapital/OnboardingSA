@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-940",
- "hash": "46cb6c99790f56be",
+ "hash": "02e6c44b317750de",
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: ITIL foundation certification is compulsory."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Office of the Premier (North West) is hiring a Senior Customer Support Officer in Mmabatho. The job involves providing technical ICT helpdesk support to Provincial Departments.",
   "read_first": "Applicants must have a three-year tertiary qualification in Information Technology at NQF level 6 or related qualifications. They must have 3 years’ experience in IT customer support, with 2 years at supervisory level. ITIL foundation certification is compulsory.",
   "duties": [
@@ -46,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

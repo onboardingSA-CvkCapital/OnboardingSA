@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-976",
- "hash": "c1e5502660436bc5",
+ "hash": "1a57b9cadc78ec74",
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid code 08 (EB) Driver’s License is required. People with disabilities that restrict driving abilities, but who have reasonable access to transport, may also apply."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of the Environmental Affairs and Development Planning (Western Cape) is hiring an Environmental Officer (Specialised Production). This is a contract position in the Western Cape. The job involves processing appeals and objections related to environmental decisions.",
   "read_first": "Applicants must have at least a BSc Honours or equivalent 4-year Tertiary Degree in Environmental Management or related field. A valid code 08 (EB) Driver’s License is required. People with disabilities that restrict driving abilities, but who have reasonable access to transport, may also apply.",
   "duties": [
@@ -41,5 +38,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

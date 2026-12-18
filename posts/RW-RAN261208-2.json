@@ -1,17 +1,14 @@
 {
  "id": "RW-RAN261208-2",
- "hash": "b18f36c30ba3dc82",
+ "hash": "c08501efb073cfdc",
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Professional Membership with Compliance Institute Southern Africa or any other relevant professional membership is compulsory."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Rand Water is hiring three Corporate Compliance Officers for a full-time role based in Glenvista, Gauteng. The job involves supporting the Group Regulatory and Compliance Services Division with compliance risk management and reporting.",
   "read_first": "Applicants must have a minimum of 3 or 4 years relevant tertiary qualification in law or related field. They must have at least 2 years proven experience in a Legal or Compliance Risk Management role. Professional Membership with Compliance Institute Southern Africa or any other relevant professional membership is compulsory.",
   "duties": [
@@ -43,5 +40,7 @@
   "documents": [],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

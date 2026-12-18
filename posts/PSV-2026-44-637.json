@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Attach copy of ILS."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (Limpopo) is hiring Emergency Care Officer: Grade 3 (Shifts) posts. These are permanent posts in various locations across Limpopo.",
   "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric. They must also have completed an Intermediate Life Support Course (ILS) and be registered with the Health Professions Council of South Africa (HPCSA) as an Ambulance Emergency Assistant (AEA). They must have a valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers.",
   "duties": [
@@ -42,5 +39,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

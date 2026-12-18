@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-488",
- "hash": "9d9f59d97ab5cb12",
+ "hash": "27b7d6ed004ec8dc",
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Compulsory registration with SACPLAN as a professional Town and Regional Planner is required."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Town & Regional Planner: Strategic Spatial Development in Mopani District. The role involves planning and developing spatial frameworks for human settlements and related initiatives.",
   "read_first": "Applicants must have Matric plus an undergraduate qualification (NQF 7) in Urban/Town and Regional Planning or related. They must have 3 years post qualification experience. Compulsory registration with SACPLAN as a professional Town and Regional Planner is required.",
   "duties": [
@@ -41,5 +38,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-905",
- "hash": "1aa3cf7203f0449f",
+ "hash": "e8c53f2abf481f62",
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A driver's licence is required"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a General Worker in Bushbuckridge South. The role involves providing general support services and performing maintenance tasks.",
   "read_first": "Applicants must have Grade 10 or ABET Level 4. Relevant work experience is an added advantage. A driver's licence is required. Certified copies of qualifications, identity document and driver's licence must be submitted on the day of the interview.",
   "duties": [
@@ -49,5 +46,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

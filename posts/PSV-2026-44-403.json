@@ -4,18 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: At least 14 years appropriate or recognizable experience in nursing after registration. At least 10 of those years must be in a PHC setting after obtaining a 1 year post basic qualification in Primary Health Care.",
-  "not supported by the advert: Senior Certificate/Matric supplied by UMALUSI not statement of symbols Degree/Diploma in Nursing and Midwifery.",
-  "not supported by the advert: Knowledge of all applicable legislation and guidelines, including scientific nursing and nursing principles.",
-  "not supported by the advert: Good interpersonal relationship skills and good listening skills.",
-  "not supported by the advert: Good communication and problem-solving skills."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring Clinical Nurse Practitioner: Grade 1 nurses in uThukela Health District. These are permanent posts in various health institutions within the district.",
   "read_first": "Applicants must have a Senior Certificate/Matric. They must have a Degree/Diploma in General Nursing and Midwifery. They must be registered with SANC as a General Nurse, Midwife and Primary Health Care Nurse. They must have at least 14 years of nursing experience after registration. At least 10 of those years must be in a PHC setting. They must have Grade 2.",
   "duties": [
@@ -50,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

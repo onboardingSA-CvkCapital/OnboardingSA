@@ -4,19 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid driver’s license is an added advantage.",
-  "not supported by the advert: Portfolio of previous publications (added advantage).",
-  "not supported by the advert: certified copies of all qualifications",
-  "not supported by the advert: Senior Certificate",
-  "not supported by the advert: identity document",
-  "not supported by the advert: driver's license"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Senior Communications Officer: Graphic Designer. The post is based in Head Office, Mpumalanga, and is permanent.",
   "read_first": "Applicants must have a Grade 12 and a National Diploma NQF Level 6 in Graphic Design or equivalent. They must have experience in graphic design. A valid driver’s license is an added advantage.",
   "duties": [
@@ -53,5 +45,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

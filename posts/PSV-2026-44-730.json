@@ -1,18 +1,14 @@
 {
  "id": "PSV-2026-44-730",
- "hash": "26ed9ec8006f3954",
+ "hash": "470e01577a02f727",
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Grade 12/Matric and a qualification at NQF level 6 (T/N/S streams) as recognized by SAQA or N3 and a Trade Test Certificate in Building environment, or registration as an Engineering Technician.",
-  "not supported by the advert: A valid driver’s license with the exception of applicants with disabilities."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring 3 Chief Works Inspector posts. These are permanent posts in Sekhukhune and Capricorn districts. The job involves inspecting and managing construction and maintenance work.",
   "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 (T/N/S streams) as recognized by SAQA or N3 and a Trade Test Certificate in Building environment, or registration as an Engineering Technician. They must have at least 03 years of experience in built environment. A valid driver’s license is required, except for applicants with disabilities.",
   "duties": [
@@ -47,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

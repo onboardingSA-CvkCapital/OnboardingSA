@@ -1,17 +1,14 @@
 {
  "id": "KZNH-FNH-07-2026-99181",
- "hash": "95a2db2347a1274c",
+ "hash": "c9fde83e04e8936e",
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: GRADE 3: 10 years post registered experience as a Specialist in Psychiatry"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring a Medical Specialist for a permanent post at Fort Napier Hospital. The role involves managing forensic psychiatry services and treating mental health care users.",
   "read_first": "Applicants must have a Senior Certificate (matric), MBChB degree, and a Master degree MMed Psychiatry or Psychiatry Fellowship. They must be registered with HPCSA as a Medical Specialist with a 2026 receipt. Experience is required for Grade 2 and Grade 3 posts.",
   "duties": [
@@ -46,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

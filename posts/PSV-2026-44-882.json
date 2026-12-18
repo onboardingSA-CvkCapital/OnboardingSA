@@ -1,18 +1,14 @@
 {
  "id": "PSV-2026-44-882",
- "hash": "e67e094243e680a9",
+ "hash": "0baabe244a87983f",
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Valid driver's license Code EC and PDP",
-  "not supported by the advert: Public driver's permit"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a General Foreman in ElukwatinI EC. The role involves managing tasks related to environmental empowerment services.",
   "read_first": "Applicants must have Grade 12 or equivalent. They need at least 3 years' experience in ground or nursery management. A valid driver's license is required. Foreign qualifications must be evaluated by SAQA.",
   "duties": [
@@ -52,5 +48,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

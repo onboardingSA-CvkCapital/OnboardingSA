@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Registered at least as an EAP Candidate with EAPASA is an added advantage.",
-  "not supported by the advert: At least having handled at least 2 EIA applications is an added advantage."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Environmental Officer Production Grade A: Environmental Impact Assessment (EIA) posts in Bloemfontein. These are permanent roles focused on managing environmental impact assessments and related projects.",
   "read_first": "Applicants must have a Bachelors’ Degree in Natural Science/Environmental Science/Management or environmental related field. They must have at least 1 year experience in environmental management. A valid driver’s license is compulsory. Registration with EAPASA is an added advantage.",
   "duties": [
@@ -42,5 +38,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

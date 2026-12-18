@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-903",
- "hash": "4d962d8c48af1957",
+ "hash": "f89e5279903d0ff2",
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A driver's licence is required"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a General Assistant in Pilgrim’s Rest EC. The role involves providing general support services in cleaning, maintenance, and administrative tasks.",
   "read_first": "Applicants must have Grade 10 or ABET Level 4. Relevant work experience is an advantage. A driver's licence is required. Certified copies of qualifications, identity document, and Senior Certificate must be submitted with the application.",
   "duties": [
@@ -47,5 +44,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

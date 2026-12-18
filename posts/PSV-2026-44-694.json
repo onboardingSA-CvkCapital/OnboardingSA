@@ -4,21 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Knowledge of LOGIS and BAS",
-  "not supported by the advert: Knowledge of government policies, procurement, expenditure and budget practices and related Acts and regulations such as PFMA",
-  "not supported by the advert: Good communication skill",
-  "not supported by the advert: Liaison skill",
-  "not supported by the advert: Networking skill",
-  "not supported by the advert: Interpersonal skill",
-  "not supported by the advert: Analytical skills",
-  "not supported by the advert: Planning and organizing skill"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Provincial Treasury (Limpopo) is looking for an Assistant Director: Provincial Asset Management. The role is based in Polokwane and is a permanent position.",
   "read_first": "Applicants must have a National Senior Certificate plus an NQF level 7 qualification in Financial Management/Supply Chain Management or related field. They must have 3 years’ functional experience at Supervisory level/Senior/Admin Officer within fixed assets and inventory in Public Sector. A valid vehicle driver’s license is required, except for persons with disabilities.",
   "duties": [
@@ -53,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-771",
- "hash": "8a9189688697ab94",
+ "hash": "552ce36aacf697c8",
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: No experience is stated as required"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring cleaners. These are permanent posts based in Polokwane, Ba-Phalaborwa, and other locations. The job involves cleaning offices, restrooms, and kitchens.",
   "read_first": "Applicants must have a qualification at NQF level 02 as recognised by SAQA. No experience is stated as required.",
   "duties": [
@@ -42,5 +39,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-109",
- "hash": "67ab50dbb44a0a9d",
+ "hash": "89426100b3d0408d",
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Nyukela certificate (Pre-entry Certificate to the SMS) submitted prior to appointment"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Land Reform and Rural Development is looking for a District Director in George or Beafort West. The role involves managing land reform and rural development projects in the area.",
   "read_first": "Applicants must have a Grade 12 Certificate and a Bachelor’s Degree or Advanced Diploma in Business Administration/Public Management/Public Administration/Project Management/Bachelor of Arts in Sociology/Anthropology/Community Development Studies (NQF level 7) or related equivalent qualification. They must also have a Nyukela certificate (Pre-entry Certificate to the SMS). Minimum 5 years of experience at middle/senior managerial level is required. A valid driver’s licence is compulsory.",
   "duties": [
@@ -40,5 +37,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

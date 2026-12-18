@@ -4,19 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A qualification in Financial Management will be an added advantage.",
-  "not supported by the advert: Knowledge of BAS will be an added advantage.",
-  "not supported by the advert: certified copies of all qualifications",
-  "not supported by the advert: Senior Certificate",
-  "not supported by the advert: identity document",
-  "not supported by the advert: driver's license"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a State Accountant: Budget Management. The post is based in Head Office, Mpumalanga, and is permanent.",
   "read_first": "Applicants must have a Grade 12 plus a National Diploma/Undergraduate qualification NQF Level 6. They must have at least 2 years’ experience. A valid driver’s license is required. Foreign qualifications must be evaluated by SAQA.",
   "duties": [
@@ -49,5 +41,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

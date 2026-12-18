@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-977",
- "hash": "ee8f07034fb39df8",
+ "hash": "c7cf16d3d84ee532",
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of the Environmental Affairs and Development Planning (Western Cape) is hiring an Environmental Officer (Specialised Production): Biodiversity Management. This is a permanent post based in the Western Cape.",
   "read_first": "Applicants must have an Honours Degree in Natural, Environmental or Engineering Sciences (or equivalent). A valid (Code B) driving license is required. People with disabilities that restrict driving abilities, but who have reasonable access to transport, may also apply.",
   "duties": [
@@ -41,5 +38,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

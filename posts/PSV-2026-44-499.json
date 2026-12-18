@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Valid driver’s license (with exception of person with disability)"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring an Assistant Director: Facilities & Office Management in Polokwane. The role involves managing office and facilities services for the department.",
   "read_first": "Applicants must have Matric and an undergraduate qualification (NQF Level 6) in Facilities Management/Property Management/Built Environment/Public Management/Public Administration or related. Minimum 3 years relevant experience at supervisory level is required. A valid driver’s license is needed unless the applicant has a disability.",
   "duties": [
@@ -46,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

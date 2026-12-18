@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: One (1) to (3) 3 years’ relevant administration experience is an added advantage.",
-  "not supported by the advert: A valid unexpired driver’s license is an added advantage.",
-  "not supported by the advert: Disclosure of a valid unexpired driver’s license (added advantage)."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Water and Sanitation is hiring an Administration Clerk Production. The post is based in Jericho Dam (Usutu River), Mpumalanga. The role involves providing administrative support for electrical maintenance activities.",
   "read_first": "Applicants must have a Senior/Grade 12 certificate or relevant qualification. One (1) to (3) 3 years’ relevant administration experience is an added advantage. A valid unexpired driver’s license is an added advantage. Preference will be given to candidates from the geographical area.",
   "duties": [
@@ -48,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

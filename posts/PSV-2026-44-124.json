@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A driver’s license is required."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Mineral and Petroleum Resources is hiring a Chief Director: Legal Services in Gauteng. The job involves providing legal advice and managing legal matters for the department.",
   "read_first": "Applicants must have a Bachelor of Laws (LLB) Degree (NQF 7). They must have at least 5 years’ experience at Senior Managerial level (Director or equivalent) in Legal service environment. A driver’s license is required. Coloured or white female including persons with disability are encouraged to apply.",
   "duties": [
@@ -43,5 +40,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

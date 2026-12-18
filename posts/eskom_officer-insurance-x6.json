@@ -1,25 +1,14 @@
 {
  "id": "eskom_officer-insurance-x6",
- "hash": "2a449bf72f85c453",
+ "hash": "871ab7255e9382d0",
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Knowledge of insurance principles (Level 3).",
-  "not supported by the advert: Knowledge of customer service (Level 2).",
-  "not supported by the advert: Knowledge of planning (Level 3).",
-  "not supported by the advert: Knowledge of insurance policy wording interpretation (Level 3).",
-  "not supported by the advert: Knowledge of insurance products and services (Level 3).",
-  "not supported by the advert: Knowledge of claims processes (Level 3).",
-  "not supported by the advert: Knowledge of corporate short-term insurance claims (Level 3).",
-  "not supported by the advert: Knowledge of legal liability principles (Level 2).",
-  "not supported by the advert: Knowledge of claims reserving and reinsurance (Level 2)."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is hiring for an Officer Insurance position in Sunninghill, Gauteng. The role involves administering and finalising corporate claims within insurance and legal principles.",
   "read_first": "Applicants must have a National Diploma in Commerce/Legal/Business Administration at NQF6 with 240 credits or an Associate of the Insurance Institute of South Africa. They need 3 years of insurance experience.",
   "duties": [
@@ -50,5 +39,7 @@
   "documents": [],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

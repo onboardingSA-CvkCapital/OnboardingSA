@@ -4,22 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Knowledge of variety of work ranges and procedures such as Managerial functions",
-  "not supported by the advert: Knowledge of variety of work ranges and procedures such as finance",
-  "not supported by the advert: Knowledge of variety of work ranges and procedures such as Human Resource matters",
-  "not supported by the advert: Knowledge of variety of work ranges and procedures such as Planning & organising",
-  "not supported by the advert: Knowledge of variety of work ranges and procedures such as Compilation of reports",
-  "not supported by the advert: Knowledge of variety of work ranges and procedures such as Technical/Standards",
-  "not supported by the advert: Knowledge of variety of work ranges and procedures such as computer skills",
-  "not supported by the advert: Ability to interpret policies",
-  "not supported by the advert: Ability to interpret Financial Management"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Provincial Treasury (Limpopo) is hiring a Senior State Accountant: Credit Management. The post is based in Polokwane and involves financial accounting tasks.",
   "read_first": "Applicants must have a National Senior Certificate and an NQF level 6 qualification in Financial Accounting or related field. They must have 3 years’ experience in Financial Accounting. They must use the new Z83 form and attach a detailed CV.",
   "duties": [
@@ -51,5 +40,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

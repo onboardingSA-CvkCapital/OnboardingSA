@@ -1,19 +1,14 @@
 {
  "id": "KZNH-NE16-2026-ec28d",
- "hash": "589f61102cdba5c4",
+ "hash": "b8869f1d094d7c85",
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Enrolled Nursing Assistant Grade 1: R181 230.00 to R207 225.00 pa.",
-  "not supported by the advert: Enrolled Nursing Assistant Grade 2: R211 401.00 to R239 922.00 pa.",
-  "not supported by the advert: Enrolled Nursing Assistant Grade 3: R249 141.00 R310 890.00 pa. 10 years’ appropriate experience as an Enrolled Nursing Assistant after registration with the SANC. 20 years’ appropriate experience as an Enrolled Nursing Assistant after registration with the SANC."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring an Enrolled Nursing Assistant (Grade1-3) at NEWCASTLE REGIONAL HOSPITAL. The job is permanent and involves providing nursing care and support to patients.",
   "read_first": "Applicants must have a Senior Certificate / Grade 12 and a One Year Nursing Assistant certificate. They must be registered with the South African Nursing Council (SANC) as Enrolled Nursing Auxiliary. They must also have current SANC receipt 2026. They must have one to 20 years’ appropriate experience as an Enrolled Nursing Assistant after registration with the SANC, depending on the grade.",
   "duties": [
@@ -48,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

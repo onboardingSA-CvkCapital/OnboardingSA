@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Have own transport"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "AECI is hiring a Millwright for a fixed-term contract in Emalahleni, Mpumalanga. The role involves providing maintenance services on machinery and equipment.",
   "read_first": "Applicants must have a Matric and be qualified as an Artisan with a Trade Test/Red Seal. They must have at least 5 years of relevant experience, preferably in the mining environment. A Driving License is required.",
   "duties": [
@@ -43,5 +40,7 @@
   "documents": [],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

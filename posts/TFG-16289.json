@@ -1,20 +1,14 @@
 {
  "id": "TFG-16289",
- "hash": "2fd43ad28ab38bb1",
+ "hash": "c3178f8f74bb1971",
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Planning is a 12-month horizon",
-  "not supported by the advert: Impact of role will be seen immediately as solutions are deployed",
-  "not supported by the advert: Finance business processes span different systems including POS Settlement and Reconciliation, multiple tender types at Store, eCommerce Platform, Recon Assist (Tender Transactions), Trade Debtors Book, Sundry, Debtors, Merchandise, Imports, Manufacturing, Non-Merchandise (Coupa), Real Estate (Lease Contracts)",
-  "not supported by the advert: Onboarding of new acquisitions into TFG financial processes"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "TFG is hiring a Finance ERP Systems Analyst in the Western Cape. The role involves improving and maintaining finance solutions in the Finance Shared Service Centre.",
   "read_first": "Applicants must have an Honours Degree in Finance Accounting, Business or Mathematics. They must have ERP Systems experience, specifically SAP. No specific years of experience are mentioned.",
   "duties": [
@@ -46,5 +40,7 @@
   "documents": [],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

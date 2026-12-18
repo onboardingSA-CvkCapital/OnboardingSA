@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Registration with SACE or a recognised professional interpreting body is an added advantage."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Higher Education and Training is hiring a South African Sign Language Practitioner for a contract post at Mafikeng Campus in North West. The role involves providing interpretation and support for Deaf students in academic settings.",
   "read_first": "Applicants must have Grade 12 or equivalent. They must have a recognised South African Sign Language interpreting qualification or a National Diploma or degree in Language Practice, Linguistics, Inclusive Education or a relevant qualification. They must have at least 1 year's relevant practical SASL interpreting experience.",
   "duties": [
@@ -38,5 +35,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

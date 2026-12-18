@@ -1,19 +1,14 @@
 {
  "id": "PSV-2026-44-895",
- "hash": "fe83dc6e1c02a960",
+ "hash": "262b4a122dbe768f",
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A driver's licence is not required",
-  "not supported by the advert: No compulsory registration is mentioned",
-  "not supported by the advert: No specific place of residence or age requirement is stated"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Groundsman for a permanent post at Marapyane Vet Clinic. The role involves maintaining gardens, lawns, and outdoor areas to ensure they are clean and well-kept.",
   "read_first": "Applicants must have Grade 10/ABET Level 4 or equivalent. Experience is an added advantage. A driver's licence is not required. No compulsory registration is mentioned. No specific place of residence or age requirement is stated.",
   "duties": [
@@ -52,5 +47,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

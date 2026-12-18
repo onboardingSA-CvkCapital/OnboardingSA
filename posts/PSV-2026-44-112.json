@@ -1,18 +1,14 @@
 {
  "id": "PSV-2026-44-112",
- "hash": "43798c063de5cb9f",
+ "hash": "5265b7f1bec3f668",
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A Grade 12 Certificate.",
-  "not supported by the advert: A National Diploma in Law/National Diploma Deeds Registration Law/Buris/B Proc/LLB or related equivalent qualification. 4 years’ experience at junior management level in Deeds environment."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Land Reform and Rural Development is hiring an Assistant Registrar Deeds: Mechanisation and Digitisation in Kimberley, Northern Cape. The role involves managing data, workflows, and systems related to deeds registration.",
   "read_first": "Applicants must have a Grade 12 Certificate and a National Diploma in Law/National Diploma Deeds Registration Law/Buris/B Proc/LLB or related equivalent qualification. They must have 4 years’ experience at junior management level in Deeds environment.",
   "duties": [
@@ -47,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

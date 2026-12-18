@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-900",
- "hash": "93f9003b04211060",
+ "hash": "67dee8e23ec66cc3",
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A driver's licence is not required"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a General Assistant. The post is based in Bushbuckridge South State Vet Office. The role involves providing general support services.",
   "read_first": "Applicants must have Grade 10 or ABET Level 4 or equivalent. Relevant work experience is an added advantage. A driver's licence is not required. Applicants must submit a recent comprehensive CV, ID and contactable references.",
   "duties": [
@@ -50,5 +47,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

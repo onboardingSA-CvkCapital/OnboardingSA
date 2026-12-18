@@ -4,18 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Knowledge of Problem Solving and Analysis.",
-  "not supported by the advert: Client Orientation and Customer Focus.",
-  "not supported by the advert: Communication Time Management.",
-  "not supported by the advert: Skills in Analysis Defensive Reading, writing and arithmetic.",
-  "not supported by the advert: Personal Attributes: Observant Participants knowledge."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Deputy Director: Sport and Recreation. The post is based in Capricorn District, Limpopo. The role involves managing sport and recreation programs across the district.",
   "read_first": "Applicants must have a NQF level 4/Grade 12 certificate or equivalent. They must have at least three (3) - 5 years of experience in Sport and Recreation, with 3 years at Assistant Director level. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
@@ -47,5 +40,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

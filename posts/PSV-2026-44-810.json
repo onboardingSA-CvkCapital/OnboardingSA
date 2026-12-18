@@ -4,22 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: At least 5 years' experience at middle/senior management Level",
-  "not supported by the advert: Proven managerial and financial management competencies",
-  "not supported by the advert: Sound knowledge of Accounting Standards",
-  "not supported by the advert: In-depth understanding of the PFMA",
-  "not supported by the advert: Knowledge of Treasury Regulations and other applicable legislation",
-  "not supported by the advert: Knowledge of revenue, debtors control, internal controls, audit processes, and risk management",
-  "not supported by the advert: Knowledge of project management, change management, HR policies, and stakeholder engagement",
-  "not supported by the advert: Interpretation of accounts",
-  "not supported by the advert: Analytical and Innovative thinking"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Director: Financial Accounting. The post is based in Head Office, Mpumalanga. The role involves managing financial accounting functions and ensuring compliance with financial regulations.",
   "read_first": "Applicants must have a NQF Level 7 in Accounting/Financial Management. They must have 5 years’ relevant experience in Financial Accounting at management level qualification as recognised by SAQA. They must have completed the Senior Management Pre-Entry Programme (Nyukela).",
   "duties": [
@@ -59,5 +48,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

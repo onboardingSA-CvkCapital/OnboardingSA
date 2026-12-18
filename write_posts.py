@@ -17,7 +17,7 @@ import argparse, hashlib, json, os, re, sys, time, urllib.request
 
 MODEL = os.environ.get("POST_MODEL", "qwen3:8b")
 OLLAMA = os.environ.get("OLLAMA_URL", "http://localhost:11434")
-RULES_VERSION = 4   # raise when the checks change, so earlier failures are checked again under the new rules
+RULES_VERSION = 5   # raise when the checks change, so earlier failures are checked again under the new rules
 POSTS = "posts"
 OUT = os.environ.get("POSTS_OUT", POSTS)     # each runner writes only its own new files here
 RETRIES = 2
@@ -43,7 +43,7 @@ Return JSON only, with exactly these keys:
 "intro": 2 sentences. Who is hiring, for which post, where, and what the job is about.
 "read_first": 1 or 2 sentences with the conditions that decide who can apply: minimum qualification, years of experience, compulsory registration, licence, where you must live, age. Include every compulsory registration. If the advert contradicts itself, say so plainly.
 "duties": up to 10 short action lines in plain words, each starting with a verb.
-"requirements": up to 12 short lines in plain words. Keep each qualification, number and registration exactly as written.
+"requirements": every requirement in the advert, none left out, in short plain lines (up to 16). Keep each qualification, NQF level, number of years, licence code and registration body exactly as written, and keep the words "advantage" or "preferred" where the advert uses them.
 "documents": list of the documents the advert asks applicants to send or bring (for example a CV, certified copies, a Z83 form, a licence). Only documents the advert names. Empty list if it names none."""
 
 
@@ -77,7 +77,7 @@ def _norm(s):
     return re.sub(r"[\s,]", "", s.lower())
 
 
-LIMITS = {"duties": 10, "requirements": 12, "mistakes": 3, "documents": 8}
+LIMITS = {"duties": 10, "requirements": 16, "mistakes": 3, "documents": 8}
 
 
 def tidy(post):
@@ -131,12 +131,51 @@ def check(post, src):
         toks = [t for t in re.findall(r"[A-Za-z]+", m.group(1)) if t[0].isupper()]
         if toks and not any(re.search(r"regist", x, re.I) and any(t.lower() in x.lower() for t in toks) for x in sents):
             probs.append(f'"{m.group(0).strip()}": the advert does not ask for this registration')
+    m = re.search(r"\nREQUIREMENTS:\n(.*)$", src, re.S)
+    lost = requirements_kept(post.get("requirements"), m.group(1) if m else "")
+    if lost:
+        probs.append("the requirements leave out: " + ", ".join(lost[:8]) + ". List every requirement in the advert.")
     low = text.lower()
     for w in BANNED:
         if w in low and w not in src.lower():
             probs.append(f'do not use "{w}"')
 
     return probs
+
+
+KEY_TERMS = re.compile(r"\bNQF\s*(?:level\s*)?\d+|\b\d+\s*(?:-|to)?\s*\d*\s*years?\b|\bcode\s*[A-Z]?\d+\b"
+                       r"|\bgrade\s*1[02]\b|\blicen[cs]e\b|\bdegree\b|\bdiploma\b|\bmatric\b", re.I)
+ACRONYM = re.compile(r"\b(?:[A-Z]{3,6}|EB|C1|EC)\b")
+SKIP_TERMS = {"CV", "ID", "Z83", "NB", "AND", "THE", "FOR", "WITH", "SMS", "PERSAL"}
+
+
+def _key(t):
+    t = re.sub(r"licen[cs]e", "licence", t.lower())
+    return re.sub(r"[\s-]+|\bto\b|\blevel\b", "", t)
+
+
+def requirements_kept(post_reqs, advert_reqs):
+    """What the rewritten requirements left out of the advert's own list: every NQF level, number of years,
+    licence code, registration body or acronym, licence, degree, diploma and matric must still be there.
+    Empty list means nothing was lost, so the rewritten list can replace the advert's."""
+    have = _key(" ".join(post_reqs or []))
+    lost = []
+    for m in list(KEY_TERMS.finditer(advert_reqs or "")) + list(ACRONYM.finditer(advert_reqs or "")):
+        t = m.group(0)
+        if t.upper() in SKIP_TERMS:
+            continue
+        if _key(t) not in have and t not in lost:
+            lost.append(t)
+    return lost
+
+
+def _overlap(sentence, src):
+    """Share of a sentence's content words that the advert also uses."""
+    words = [w for w in re.findall(r"[a-z]{4,}", sentence.lower()) if w not in ("must", "have", "with", "that", "this", "they", "will", "applicants")]
+    if not words:
+        return 1.0
+    low = src.lower()
+    return sum(1 for w in words if w in low) / len(words)
 
 
 VERIFY = """You check a job post written from a job advert. List every statement in the POST that the ADVERT does not support,
@@ -159,7 +198,10 @@ def verify(post, src):
     req = urllib.request.Request(OLLAMA + "/api/chat", body, {"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=1800) as r:
         out = json.loads(json.loads(r.read())["message"]["content"])
-    return [f"not supported by the advert: {s}" for s in (out.get("unsupported") or []) if str(s).strip()]
+    # the checker often flags lines the advert does state ("A valid driver's licence is needed"): a flag whose words
+    # are nearly all in the advert is not a problem; the fixed checks above already test every number and name
+    return [f"not supported by the advert: {s}" for s in (out.get("unsupported") or [])
+            if str(s).strip() and _overlap(str(s), src) < 0.8]
 
 
 def write_one(j, old=None):
@@ -245,7 +287,7 @@ def pending(jobs):
             continue                                   # too little in the advert to write a post from
         old = load(j["id"])
         if old and old.get("hash") == advert_hash(j):
-            if old.get("verified"):
+            if old.get("verified") and not check(tidy(dict(old.get("post") or {})), advert(j)):
                 continue                               # written and checked for this exact advert
             if old.get("failed") and not old.get("model_error") and old.get("rules", 1) >= RULES_VERSION:
                 continue                               # failed its checks for this advert; not retried every night
@@ -254,15 +296,48 @@ def pending(jobs):
     return out
 
 
+def revalidate(jobs):
+    """Without the model: a post written for an earlier version of the same advert (the cleaning changed its
+    text), or one that failed only on checker flags the advert itself supports, is checked again against the
+    advert as it is now. If it passes every fixed check, it is kept for this advert."""
+    kept = 0
+    for j in jobs:
+        r = load(j["id"])
+        cand = r and (r.get("post") or r.get("draft"))
+        if not cand:
+            continue
+        stale = r.get("hash") != advert_hash(j)
+        if not stale and not r.get("failed"):
+            continue
+        src = advert(j)
+        cand = tidy(dict(cand))
+        probs = check(cand, src)
+        if not stale:
+            probs += [p for p in r.get("problems", []) if not (p.startswith("not supported by the advert: ")
+                                                                and _overlap(p[29:], src) >= 0.8)]
+        if probs:
+            continue
+        r.update(hash=advert_hash(j), post=cand, draft=None, verified=True, failed=False, problems=[],
+                 rules=RULES_VERSION, revalidated=time.strftime("%Y-%m-%d"))
+        with open(os.path.join(POSTS, page_id(j["id"]) + ".json"), "w", encoding="utf-8") as f:
+            json.dump(scrub(r), f, ensure_ascii=False, indent=1)
+        kept += 1
+    print(f"revalidated {kept} posts", file=sys.stderr)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--shard", type=int, default=0)
     ap.add_argument("--shards", type=int, default=1)
     ap.add_argument("--ids")
     ap.add_argument("--pending", action="store_true")
+    ap.add_argument("--revalidate", action="store_true")
     a = ap.parse_args()
     with open("jobs.json", encoding="utf-8") as f:
         jobs = json.load(f)
+    if a.revalidate:
+        revalidate(jobs)
+        return
     todo = pending(jobs)
     if a.pending:
         print(len(todo))

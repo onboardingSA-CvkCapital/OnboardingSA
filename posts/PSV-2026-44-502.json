@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Valid driver’s license (with exception of person with disability)."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Senior Admin Officer: Anthropological Services. The post is based in Capricorn District and is permanent.",
   "read_first": "Applicants must have Matric and an undergraduate qualification (NQF Level 6) in Anthropology or Social Science or related as recognized by SAQA. They must have at least 2 years’ relevant experience. A valid driver’s license is required unless the applicant has a disability.",
   "duties": [
@@ -42,5 +39,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

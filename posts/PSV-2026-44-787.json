@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-787",
- "hash": "a5ced268af801e06",
+ "hash": "90983a55c92c7872",
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid driver’s license level (except for persons with disabilities)."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring an Assistant Director: Ethics and Integrity Management. The post is based in Polokwane and is permanent.",
   "read_first": "Applicants must have a Grade 12 certificate or equivalent. They must have at least 03 years’ supervisory experience in Ethics and Integrity Management at salary level 7/8. A valid driver’s license is required, except for persons with disabilities.",
   "duties": [
@@ -46,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

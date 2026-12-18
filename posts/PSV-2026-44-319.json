@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid (Code 8) driving license is compulsory"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is looking for a General Assistant. The post is based in OR Tambo District (Mthatha), Eastern Cape. The role involves supporting administrative and cleaning tasks in the district and at the Mthatha Museum.",
   "read_first": "Applicants must have ABET Level 4 or grade 10. No experience is required. A valid (Code 8) driving license is compulsory. Applicants must be willing to work after hours. They must also be willing to work in a museum environment, including areas where historical and archaeological collections are stored.",
   "duties": [
@@ -44,5 +41,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

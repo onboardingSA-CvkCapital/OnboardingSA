@@ -1,17 +1,14 @@
 {
  "id": "KZNH-VRH12-2026-ec7e7",
- "hash": "58be1c0a3d41c16b",
+ "hash": "26927d1e65eafa72",
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Minimum of sixteen (16) years relevant experience after registration with Health Professional Council of South Africa (HPCSA) as Independent Psychologist in respect of RSA qualified employees who performed Community Service as required in South Africa."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring a Clinical Psychologist for Vryheid District Hospital. The role involves providing psychological services to patients and supporting mental health initiatives in the area.",
   "read_first": "Applicants must have a Master’s degree in Clinical Psychology. They must be registered with the HPCSA as a Clinical Psychologist. RSA qualified employees must have completed Community Service. Foreign qualified employees need one year of relevant experience after registration. Minimum experience varies depending on qualification status.",
   "duties": [
@@ -46,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

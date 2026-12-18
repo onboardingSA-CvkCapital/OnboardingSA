@@ -619,8 +619,12 @@ def render(j):
         sections+='<div class="section"><h2>What the role involves</h2><ul>'+li_items(post["duties"])+'</ul></div>'
         # the advert's own requirement lines, all of them: the written post shortens lists and once left out a
         # required driver's licence. Its own list is used only when the advert gave none.
+        # the rewritten requirements, when they keep every qualification, level, year, licence and registration of
+        # the advert's own list; otherwise the advert's list as published
+        from write_posts import requirements_kept
         adv_reqs=to_list(j.get("requirements"))
-        sections+='<div class="section"><h2>Requirements</h2><ul>'+li_items(adv_reqs or post["requirements"])+'</ul></div>'
+        use_post=post.get("requirements") and not requirements_kept(post["requirements"], j.get("requirements") or "")
+        sections+='<div class="section"><h2>Requirements</h2><ul>'+li_items(post["requirements"] if use_post else (adv_reqs or post["requirements"]))+'</ul></div>'
         how=apply_lines(j)
         if how:
             sections+='<div class="section"><h2>How to apply</h2>'+"".join(f'<p>{esc(l)}</p>' for l in how)+'</div>'
@@ -641,7 +645,12 @@ def render(j):
                    'requirements. Read them in the official advert before you apply.</p></div>')
 
     foot_meta=""
-    if j.get("reference_no") and not str(j.get("reference_no")).startswith(("OMNIA-", "HEINEKEN-", "TFG-")): foot_meta+=f'<span>Ref: {esc(re.sub(r"^(TRANSNET|AECI|CAPITEC|SAB|PNP|FRB|SB|VP|OUT|RW)-", "", j.get("reference_no")))}</span>'
+    ref=str(j.get("reference_no") or "")
+    if ref.startswith("eskom_"):                       # our own page name, not Eskom's number: use the advert's own
+        m=re.search(r"Reference [Nn]umber:\s*([A-Z0-9/-]+)", j.get("about_role") or "")
+        ref=m.group(1) if m else ""
+    ref=re.sub(r"^sasol_", "", ref)                    # Sasol's own requisition number
+    if ref and not ref.startswith(("OMNIA-", "HEINEKEN-", "TFG-")): foot_meta+=f'<span>Ref: {esc(re.sub(r"^(TRANSNET|AECI|CAPITEC|SAB|PNP|FRB|SB|VP|OUT|RW)-", "", ref))}</span>'
     else: foot_meta+="<span></span>"
     if j.get("posted_date"): foot_meta+=f'<span>Posted {esc(fmt_date(j.get("posted_date")))}</span>'
 

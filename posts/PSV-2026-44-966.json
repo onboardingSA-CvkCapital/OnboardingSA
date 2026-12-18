@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Applicants must have a tertiary qualification in Financial Management at NQF level 7. They must have at least 3 years of relevant supervisory experience. They must use the new Z83 form and attach a detailed CV."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Cultural Affairs and Sport (Western Cape) is hiring an Assistant Director: Budget Administration in the Western Cape. The job is permanent and pays between R487,197 and R573,897 a year.",
   "read_first": "Applicants must have a tertiary qualification in Financial Management at NQF level 7. They must have at least 3 years of relevant supervisory experience. They must use the new Z83 form and attach a detailed CV.",
   "duties": [
@@ -46,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

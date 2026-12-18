@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Applicants must have a Grade 10 or equivalent qualification. They must have 7-12 months of relevant experience. They must have a valid driver’s license. They must have a PDP."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring two Driver/Messenger posts. These are permanent roles based in Sekhukhune District and Madzivhandila College.",
   "read_first": "Applicants must have a Grade 10 or equivalent qualification. They must have 7-12 months of relevant experience. They must have a valid driver’s license. They must have a PDP.",
   "duties": [
@@ -33,5 +30,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

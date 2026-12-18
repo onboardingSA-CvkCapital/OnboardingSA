@@ -1,20 +1,14 @@
 {
  "id": "PSV-2026-44-908",
- "hash": "cbf4eca6b4a3e29a",
+ "hash": "0a486026f189b246",
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A Postgraduate qualification in Administration/Management will serve as an added advantage.",
-  "not supported by the advert: SMS pre-entry programme must be REF NO: 2026/ACSR50/NW and a Nyukela Certificate be obtained and submitted before an appointment can be considered.",
-  "not supported by the advert: application form Z83",
-  "not supported by the advert: CV"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is hiring three Director: District Directors. These are permanent posts based at Dr Ruth Segomotsi Mompati District Office, Ngaka Modiri Molema District Office and Bojanala District Office in the North West province.",
   "read_first": "Applicants must have a Grade12 Certificate. They must have a Degree/Advanced Diploma/B-Tech at NQF Level 7 in Social Science, Management or Administration. They must have at least 5 years relevant experience at Middle/Senior Management level. They must have a valid driver license.",
   "duties": [
@@ -49,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

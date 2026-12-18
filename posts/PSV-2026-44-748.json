@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Valid driver’s license, with the exception of applicants with disabilities."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administrative Officer: Integrity Management. The post is based in Polokwane and involves investigating fraud and corruption within the department.",
   "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 as recognized by SAQA. They must also have 03 years’ experience in fraud risk assessments, fraud risk monitoring, ethics management, fraud and corruption investigation. A valid driver’s license is required, except for applicants with disabilities.",
   "duties": [
@@ -46,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

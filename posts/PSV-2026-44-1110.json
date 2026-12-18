@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-1110",
- "hash": "64259b52bb7d431b",
+ "hash": "f35198e59f384f94",
  "model": "qwen3:8b",
  "written": "2026-12-12",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of the Local Government (Western Cape) is hiring two Professional Civil Engineer (Production Level - Grade A): Municipal Capital Budget Implementation posts. The role involves providing engineering support to municipalities in planning, designing, and delivering infrastructure projects.",
   "read_first": "Applicants must have a Civil Engineering Degree (B Eng/BSC(Eng)) or relevant qualification. They must have 3 years post-qualification engineering experience. Compulsory registration with ECSA as a Professional Engineer is required. A valid code B or higher driving licence is needed.",
   "duties": [
@@ -38,5 +35,7 @@
   ],
   "about_employer": ""
  },
- "rules": 3
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Applicants must have a qualification that allows registration with the Health Professions Council of South Africa (HPSCA) as a Physiotherapist. RSA-qualified candidates need 10 years of experience for Grade 2 and 20 years for Grade 3. Foreign-qualified candidates need 11 years for Grade 2 and 21 years for Grade 3."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health and Wellness (Western Cape) is looking for a Physiotherapist Grade 1 to 3 (6/8th) at Alexandra Hospital. The role involves providing physiotherapy services and supporting clinical and administrative tasks.",
   "read_first": "Applicants must have a qualification that allows registration with the Health Professions Council of South Africa (HPSCA) as a Physiotherapist. RSA-qualified candidates need 10 years of experience for Grade 2 and 20 years for Grade 3. Foreign-qualified candidates need 11 years for Grade 2 and 21 years for Grade 3.",
   "duties": [
@@ -42,5 +39,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

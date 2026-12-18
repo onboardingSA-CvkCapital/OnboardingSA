@@ -1,20 +1,14 @@
 {
  "id": "KZNH-OTH-CHC-09-2026-57f4f",
- "hash": "3ff1d4b2bccd8878",
+ "hash": "fdc9f62a60fc9f0b",
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: PROFESSIONAL NURSE GRADE 1.",
-  "not supported by the advert: PROFESSIONAL NURSE GRADE 2.",
-  "not supported by the advert: E A minimum of 10 years appropriate/recognizable experience in nursing after registration as a Registered Nurse with SANC.",
-  "not supported by the advert: They must be African males."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional nurse. The post is based in OTHOBOTHINI CHC, KwaZulu-Natal. The job involves providing nursing care and supporting quality healthcare services.",
   "read_first": "Applicants must have Matric / Grade 12. They must have a Diploma/ Degree in Nursing (Registered Nurse). They must have South African Nursing Council (SANC) Registration Certificate as a Registered Nurse. They must have Annual Practicing Certificate (APC) with SANC 2026. They must be African males.",
   "duties": [
@@ -49,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

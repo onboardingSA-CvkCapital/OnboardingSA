@@ -4,19 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: State Security Agency (SSA)/National Intelligence Agency (NIA) Security Managers Course, Event Management and Computer literacy will be an added advantage.",
-  "not supported by the advert: Skills: Coordination.",
-  "not supported by the advert: Good communication (Verbally and in writing), investigation.",
-  "not supported by the advert: Conflict management and Presentation.",
-  "not supported by the advert: Knowledge of Minimum Physical Security Standards (MPSS) and other related security prescripts.",
-  "not supported by the advert: Valid driver’s license."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Office of the Premier (North West) is hiring an Assistant Director: Physical Security in Mmabatho. The role involves coordinating and managing physical security measures across provincial departments.",
   "read_first": "Applicants must have a three-year qualification in Security Management/Risk Management at NQF level 6 and/or equivalent/Grade A certificate in Security, registered with PSIRA. They must also have a Code 8 driver’s license and 3-5 years’ experience in Security Management, with 2 years at supervisory level.",
   "duties": [
@@ -44,5 +36,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

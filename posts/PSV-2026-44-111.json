@@ -1,24 +1,14 @@
 {
  "id": "PSV-2026-44-111",
- "hash": "02b3efe5acd022bf",
+ "hash": "50c30379e0f990b1",
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Knowledge of Public Service Regulations.",
-  "not supported by the advert: Knowledge of Treasury Regulations.",
-  "not supported by the advert: Knowledge of Public Finance Management Act, 1999 (PFMA).",
-  "not supported by the advert: Knowledge of Government Immovable Asset Management Act, 2007.",
-  "not supported by the advert: Knowledge of Provision of Land and Assistance Act, 1993.",
-  "not supported by the advert: Knowledge of State Land Disposal Act, 1961.",
-  "not supported by the advert: Knowledge of any other relevant law.",
-  "not supported by the advert: Project management."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Land Reform and Rural Development is hiring a Deputy Director for Property Holdings and Disposals in Cape Town. The role involves managing and processing vesting applications and overseeing the disposal of state land.",
   "read_first": "Applicants must have a Grade 12 Certificate and a Bachelor's Degree or National Diploma in Real Estates/Property Management/Property Portfolio Management/Town and Regional Planning, LLB/BProc or related equivalent qualification. They must have at least 3 years' experience at junior management level in property management. A valid driver’s Licence is required.",
   "duties": [
@@ -53,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

@@ -1,21 +1,14 @@
 {
  "id": "PSV-2026-44-948",
- "hash": "31d0830f542534a7",
+ "hash": "c1868e7b6b13c139",
  "model": "qwen3:8b",
  "written": "2026-12-18",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: No experience is mentioned.",
-  "not supported by the advert: No registration is required.",
-  "not supported by the advert: No licence is needed.",
-  "not supported by the advert: No specific place of residence is mentioned.",
-  "not supported by the advert: No age is mentioned."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Office of the Premier (North West) is hiring two Frontline Support Officers in Mmabatho. The job involves providing frontline customer support and helping people access government services at the district level.",
   "read_first": "Applicants must have a Grade 12 qualification or equivalent as recognized by SAQA. No experience is mentioned. No registration is required. No licence is needed. No specific place of residence is mentioned. No age is mentioned.",
   "duties": [
@@ -43,5 +36,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

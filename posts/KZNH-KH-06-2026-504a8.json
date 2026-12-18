@@ -1,17 +1,14 @@
 {
  "id": "KZNH-KH-06-2026-504a8",
- "hash": "a08fc29e7f8cbf2a",
+ "hash": "31ff141b10b3ab84",
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Proof of current and previous experience endorsed by Human Resource Department (not certificate of service)."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is looking for a Professional Nurse (Specialty: Advanced Midwife) Grade1-2. The post is based at KWAMAGWAZA DISTRICT HOSPITAL and involves providing maternal and neonatal care.",
   "read_first": "Applicants must have Grade 12/Senior Certificate. Grade 1 requires a Diploma/Degree in General Nursing and Midwifery or equivalent qualification. Grade 2 requires a minimum of fourteen (14) years actual service in nursing. Current registration with the SANC as a Professional Nurse and Midwife/Accoucheur is compulsory.",
   "duties": [
@@ -44,5 +41,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

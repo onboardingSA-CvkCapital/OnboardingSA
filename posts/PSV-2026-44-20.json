@@ -4,21 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Nyukela Senior Management Pre-Entry Programme must be completed before appointment to the post.",
-  "not supported by the advert: Strategic Capacity and Leadership.",
-  "not supported by the advert: People Management and Empowerment.",
-  "not supported by the advert: Programme and Project Management.",
-  "not supported by the advert: Financial Management.",
-  "not supported by the advert: Change Management.",
-  "not supported by the advert: Knowledge Management.",
-  "not supported by the advert: Service Delivery Innovation."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Cooperative Governance is hiring a Director: Information and Knowledge Management in Pretoria. The role involves managing knowledge and information strategies for the department and its provinces.",
   "read_first": "Applicants must have an Undergraduate qualification in Information Science/Information Systems/Knowledge Management or equivalent at NQF Level 7. They must have 5 years of relevant managerial experience. A valid driver’s license is required. Intensive travelling is needed.",
   "duties": [
@@ -53,5 +43,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

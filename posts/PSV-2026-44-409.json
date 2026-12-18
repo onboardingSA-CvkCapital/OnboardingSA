@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Proof of completion of SMS pre-entry certificate is needed."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is looking for a Director: Crop Science. The role is based in Polokwane. The job involves managing research and administrative services in agriculture.",
   "read_first": "Applicants must have a Grade 12 and an undergraduate qualification in Agricultural Science or equivalent. They must have at least 5 years of managerial experience. A valid driver's license is required unless the applicant has a disability. Proof of SMS pre-entry certificate is needed.",
   "duties": [
@@ -40,5 +37,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

@@ -1685,6 +1685,13 @@ def _clean_once(j):
             j["responsibilities"] = sep.join(duties)
         if j.get("requirements"):
             j["requirements"] = re.sub(r"(?:(?<=;)|(?<=\n)|^)\s*Disclaimer:?\s*(?:;\s*|\n|$)", "", j["requirements"]).strip("; \n")
+        for k in ("requirements", "responsibilities"):     # Eskom's sub-headings ("Behavioural", "Knowledge", "Skill") shown as headings
+            if j.get(k):
+                j[k] = re.sub(r"(?:(?<=; )|(?<=\n)|^)(?:\d\.\s*)?(Behaviou?ral|Leadership|Knowledge|Skills?|Skills and Competencies(?: Required)?|"
+                              r"Competencies(?: Required)?|Qualifications?(?:\(s\))?|(?:Related |Minimum )*(?:Minimum )?(?:Related )?Experience|"
+                              r"Professional Registration(?: Body)?|Minimum Requirements|Related Minimum Requirements|Additional requirements)"
+                              r"(?=\s*(?:;|\n|$))", r"\1:", j[k])
+                j[k] = re.sub(r"::", ":", j[k])
         for k in ("requirements", "responsibilities"):     # a sentence broken over two items: "...to ensue effective; implementation of ..."
             if j.get(k):
                 j[k] = re.sub(r"(?<=[a-z,]);\s*(?=[a-z])", " ", j[k])

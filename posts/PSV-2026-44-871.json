@@ -1,17 +1,14 @@
 {
  "id": "PSV-2026-44-871",
- "hash": "da3b2a2944a22214",
+ "hash": "3dc88f7ab9f413c3",
  "model": "qwen3:8b",
  "written": "2026-12-15",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid driver's license is required."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer in Dr. JS Moroka Municipality. The role involves handling administrative duties for the Nkangala Agricultural District Services.",
   "read_first": "Applicants must have a Grade 12 and a National Diploma/Undergraduate NQF Level 6 qualification in Office Administration. They must have 2 years' experience post qualification. A valid driver's license is required.",
   "duties": [
@@ -50,5 +47,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }

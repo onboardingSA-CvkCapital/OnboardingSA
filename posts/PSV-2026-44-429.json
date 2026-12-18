@@ -4,19 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-14",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Valid driver’s license.",
-  "not supported by the advert: Exception for people with disabilities.",
-  "not supported by the advert: Knowledge of relevant prescripts and applications of supply chain and assets management.",
-  "not supported by the advert: Understanding of legislative framework governing the Public Service.",
-  "not supported by the advert: Understanding of People Management.",
-  "not supported by the advert: Understanding of Financial Management."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring two Senior State Accountant: Supply Chain and Asset Management posts. These are permanent roles based in Capricorn District and Vhembe District.",
   "read_first": "Applicants must have a Grade 12 and an NQF level 6 qualification in Supply chain management, Logistics management, Purchasing Management or an equivalent tertiary qualification recognized by SAQA. They must have at least 2-3 years’ experience in supply chain and management. A valid driver’s license is required, except for people with disabilities.",
   "duties": [
@@ -46,5 +38,7 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5,
+ "revalidated": "2026-12-18"
 }
