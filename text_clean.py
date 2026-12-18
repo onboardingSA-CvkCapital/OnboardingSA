@@ -558,6 +558,7 @@ def fix_title(j):
     t = re.sub(r"\bB-?Bbee\b", "B-BBEE", t)
     t = re.sub(r"\bKwazulu[- ]Natal\b", "KwaZulu-Natal", t)
     t = re.sub(r"\bGisc\b", "GISc", t)
+    t = re.sub(r"\s*\(These posts are based [^)]*\)?", "", t)                    # "Principal (These posts are based in Community)"
     ini = "".join(w[0] for w in re.findall(r"\b[A-Z][a-z]+", j.get("employer") or "") if w not in ("And", "Of", "The"))
     if len(ini) >= 3:
         t = re.sub(r"\((" + ini[0] + ini[1:].lower() + r")\)", "(" + ini + ")", t)   # "(Gtac)" for Government Technical Advisory Centre
@@ -1004,6 +1005,13 @@ def fix_category(j):
             not re.search(r"engineer|technician|technologist|artisan|surveyor|architect|project manager", title, re.I):
         j["category"] = "Finance"                         # "Administrative Officer: Acquisition Management: Infrastructure"
         return
+    if cat == "Medical" and re.search(r"\bmuseum\b", title, re.I):
+        j["category"] = "Government"                      # "Museum Assistant: Cape Medical Museum"
+        return
+    if cat == "Medical" and re.search(r"\bagricultur", j.get("employer") or "", re.I) and \
+            not re.search(r"psycholog|nurse|wellness|medical practitioner|doctor|pharmac", title, re.I):
+        j["category"] = "Agriculture"                     # an agriculture laboratory, not a hospital one
+        return
     if re.search(r"\bfood security\b|\bfood and nutrition security\b", title, re.I) and cat != "Agriculture":
         j["category"] = "Agriculture"                     # "Deputy Director: Food Security Services"
         return
@@ -1018,6 +1026,8 @@ def fix_category(j):
     if cat in ("Government", "Other", ""):                 # a fixed title can now be placed ("Quantity Surveyor")
         from scrape_dpsa import guess_category
         new = guess_category(title, j.get("employer", ""))
+        if new == "Medical" and re.search(r"\bmuseum\b", title, re.I):
+            return                                          # see "Museum Assistant" above
         if new == "Security" and re.search(r"\binspector\b", title, re.I) and \
                 not re.search(r"security|police|traffic|firearm|correctional|investigat|vetting|protection|law enforcement|provincial inspector", title, re.I):
             return                                          # see "Property Inspector" above
@@ -1170,6 +1180,8 @@ def fix_place(j):
                 out.append(p)
         return " (" + "; ".join(out) + ")" if out else ""
     new = re.sub(r"\s*\(((?:[^()]*\([^()]*\))+[^()]*)\)", _nested, new)
+    for ac in re.findall(r"\(([A-Z]{2,5})\)", new):                     # "(CET) Colleges: KZN Cet College"
+        new = re.sub(rf"\b{ac[0]}{ac[1:].lower()}\b", ac, new)
     new = re.sub(r"^These posts are based (?:on|at|in)\s+", "", new)          # "These posts are based on Technical and ..."
     new = re.sub(r"^(?:regional|district|head) offices?\s*:\s*", "", new)          # "regional offices: Limpopo Regional Office; ..."
     if ";" in new:                                                     # "...Museum (Vhembe District); (Mopani District Office)"
