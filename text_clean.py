@@ -288,11 +288,15 @@ def fix_ref_missing_multi(j):
     if not (j.get("location") or "").strip() and re.search(r"^[^\n]*\bhiring \d+ ", about) and \
             not re.search(r"relevant Cent(?:er|re)s", about):
         line = "Centres: the official advert lists where each post is based."
+        if line in about:
+            return
         new = re.sub(r"^(How to apply:.*)$", lambda m: m.group(1) + "\n" + line, about, count=1, flags=re.M)
         j["about_role"] = new if new != about else re.sub(r"^([^\n]*)", lambda m: m.group(1) + "\n" + line, about, count=1)
         return
     if not (j.get("location") or "").strip() and re.search(r"relevant Cent(?:er|re)s", about):
         line = "Centre and reference number: not stated in the circular text. Copy them from the official advert."
+        if line in about:
+            return
         new = re.sub(r"^(How to apply:.*)$", lambda m: m.group(1) + "\n" + line, about, count=1, flags=re.M)
         j["about_role"] = new if new != about else about.rstrip() + "\n" + line
         return
@@ -301,6 +305,8 @@ def fix_ref_missing_multi(j):
     if not re.search(r"Hand[ -]deliver|post(?:ed)? to|e-?mail|forwarded|Private Bag", about, re.I):
         return
     line = "Reference numbers to quote: each centre has its own number. Copy it from the official advert."
+    if line in about:
+        return
     new = re.sub(r"^(How to apply:.*)$", lambda m: m.group(1) + "\n" + line, about, count=1, flags=re.M)
     j["about_role"] = new if new != about else about.rstrip() + "\n" + line
 
@@ -458,10 +464,12 @@ def fix_summary(j):
     t = j.get("job_title") or ""
     m = re.search(r"\b(?:hiring|offering) .*?(?<!based) in ([^.]+?)(?=, based in|\. )", new)
     if m and t and m.group(1).strip().lower() in t.lower() and \
+            m.group(1).strip().lower() in new.replace(" in " + m.group(1), "", 1).lower() and \
             not re.search(r"internships?,", new.replace(" in " + m.group(1), "", 1)):
         new = new.replace(" in " + m.group(1), "", 1)          # "Marketing and Communication in Marketing and Communication"
     m = re.search(r"\b(?:hiring|offering) .*(?<!based) in ([^.:]+?)(?=, based in|\. )", new)
     if m and t and m.group(1).strip().lower() in t.lower() and new.count(" in ") > 1 and \
+            m.group(1).strip().lower() in (new[:m.start(1) - 4] + new[m.end(1):]).lower() and \
             not re.search(r"internships?,", new[:m.start(1) - 4] + new[m.end(1):]):
         new = new[:m.start(1) - 4] + new[m.end(1):]           # "internship in Private Office ...: Communications in Private Office ..."
     new = re.sub(r"(Management: )(Fs|Ec|Nc|Mp|Lp|Nw|Gp|Kzn|Wc)\b", lambda x: x.group(1) + x.group(2).upper(), new)
@@ -929,6 +937,7 @@ def tidy(t):
     t = re.sub(r"[ \t]{2,}", " ", t)
     t = re.sub(r"[ \t]+\n", "\n", t)
     t = re.sub(r"\n{3,}", "\n\n", t)
+    t = re.sub(r"(?m)^([A-Z][A-Za-z ]{2,40}?):?\n(such as|including|e\.g\.):?$", r"\1, \2:", t)   # "Technical Competencies:" / "such as:"
     return t.strip()
 
 
@@ -1038,6 +1047,9 @@ def fix_place(j):
         j["location"] = loc = loc2
     new = re.sub(r"\s*[,\-]\s*;\s*|\s*;\s*(?=[,)])", ", ", loc).replace(", )", ")")
     new = re.sub(r"[\s.,;]+$", "", new).strip()
+    new = re.sub(r"\s*\(\s*[Xx]\s*\d+\s*;?\s*Posts?\s*\)", "", new)            # "Kimberley (X1; Post); Seshego": before the ';' split
+    new = re.sub(r"\s*\(\s*[Xx]\s*\d+\s*;?\s*Posts?\s*;\s*([^()]*)\)?\s*$", r"; \1", new)   # "Kimberley (X1; Post; Seshego)"
+    new = re.sub(r"\s*\(\s*[Xx]\s*\d+\s*;?\s*Posts?\s+(and other places[^()]*)\)?\s*$", r" \1", new)
     new = re.sub(r"\s*\(\s*\)", "", new)                                 # "Joe Gqabi (); OR Tambo ()"
     if re.search(r"\(\s*;", new):                                          # "South Central (; Towoomba ...; Vhembe West)"
         new = re.sub(r"\s*\(\s*;", ";", new)
@@ -1137,7 +1149,8 @@ def split_duties(text):
             for m in re.finditer(rf"(?<=[a-z0-9)])\s+(?=(?:{CAP_VERB}|Improve|Formulate|Responsible|The management|The overall|Supervision(?= of))\s+[a-z(])", line):
                 prev = re.search(r"(\S+)$", line[:m.start()]).group(1)
                 nxt = line[m.end():].split(" ", 1)[0]
-                if prev[:1].isupper() or prev.lower() in FUNC_WORDS or nxt in AMBIG_VERBS:
+                if prev[:1].isupper() or prev.lower() in FUNC_WORDS or prev.lower().rsplit("/", 1)[-1] in FUNC_WORDS \
+                        or nxt in AMBIG_VERBS:
                     continue                                 # not inside a name ("(a) Animal Research"), not "to Monitor"
                 nc.append(line[last:m.start()]); last = m.end()
             nc.append(line[last:])
@@ -1262,6 +1275,18 @@ def _same(a, b):
 
 
 def clean_job(j):
+    """Clean until nothing changes: some fixes only see their input after another fix has run, and the
+    nightly build cleans once, so a single pass left known problems on the live pages."""
+    import copy, json as _json
+    for _ in range(4):
+        before = _json.dumps(j, sort_keys=True, ensure_ascii=False)
+        j = _clean_once(j)
+        if _json.dumps(j, sort_keys=True, ensure_ascii=False) == before:
+            break
+    return j
+
+
+def _clean_once(j):
     fix_title(j)
     scanned = "kznhealth" in (j.get("source_url") or "")      # PDFs read with OCR
     if scanned:

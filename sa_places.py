@@ -17,7 +17,7 @@ TOWNS = {
                    "Tutuka", "Majuba", "Volksrust", "Komati", "Camden", "Grootvlei", "Kusile", "Ogies",
                    "Bethal", "Piet Retief", "Mkhondo", "Lydenburg", "Barberton", "Delmas", "Hazyview",
                    "Sabie", "Mashishing", "KwaMhlanga", "Kwa- Mhlanga", "Kwa-Mhlanga", "Dryden"],
-    "Limpopo": ["Mankweng", "Lephalale", "Ellisras", "Polokwane", "Matimba", "Medupi", "Tzaneen", "Thohoyandou",
+    "Limpopo": ["Seshego", "Mankweng", "Lephalale", "Ellisras", "Polokwane", "Matimba", "Medupi", "Tzaneen", "Thohoyandou",
                 "Mokopane", "Musina", "Phalaborwa", "Bela-Bela", "Modimolle", "Giyani", "Louis Trichardt", "Burgersfort", "Thabazimbi", "Steelpoort", "Lephalale"],
     "Free State": ["Deneysville", "Dealesville", "Bloemfontein", "Welkom", "Kroonstad", "Bethlehem",
                    "Sasolburg", "Parys", "Harrismith", "Phuthaditjhaba", "Virginia", "Wesselsbron",

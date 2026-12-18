@@ -53,7 +53,8 @@ def _source(j):
 
 
 def _words(t):
-    return {w for w in re.findall(r"[a-z]{3,}", str(t).lower()) if w not in {"the", "and", "for", "grade", "post", "posts"}}
+    return {w for w in re.findall(r"[a-z]{3,}", str(t).lower().replace("speciality", "specialty"))
+            if w not in {"the", "and", "for", "grade", "post", "posts"}}
 
 
 def same_post_elsewhere(jobs):
@@ -61,6 +62,7 @@ def same_post_elsewhere(jobs):
     DPSA circular) carries the same reference number and title. Keep the first copy. Jobs from the same
     source are never merged (one reference can cover several districts there)."""
     first = {}                                   # (province, ref) -> [(source, title words), ...]
+    loose = {}                                   # (province, closing date, pay) -> [(source, title, place, ref prefixes)]
     kept = []
     for j in jobs:
         prov, src, words = norm(j.get("province")), _source(j), _words(j.get("job_title"))
@@ -71,8 +73,23 @@ def same_post_elsewhere(jobs):
             for osrc, owords in first.get((prov, r), []):
                 if osrc != src and words and owords and len(words & owords) / len(words | owords) >= 0.5:
                     dup = True
+        # The same post with its number misread on one side ('DPKISMH 19.2026' / 'DPKISMH39/2026'): same title,
+        # same place, same pay and closing date, and the same reference prefix.
+        key2 = (prov, norm(j.get("closing_date")), norm(j.get("salary")))
+        pref = {re.sub(r"\d.*", "", r) for r in quoted_refs(j)} - {""}
+        for entry in loose.get(key2, []):
+            osrc, owords, olw, opref, idx = entry
+            lw = _words(j.get("location"))
+            if osrc != src and pref & opref and words and owords and \
+                    len(words & owords) / len(words | owords) >= 0.8 and lw and olw and len(lw & olw) / len(lw | olw) >= 0.6:
+                dup = True
+                if "dpsa.gov.za" in src and "dpsa.gov.za" not in osrc:   # the circular's number is the checked one
+                    kept[idx] = j
+                    entry[0] = src
+                break
         if dup:
             continue
+        loose.setdefault(key2, []).append([src, words, _words(j.get("location")), pref, len(kept)])
         for r in quoted_refs(j):
             first.setdefault((prov, r), []).append((src, words))
         kept.append(j)
