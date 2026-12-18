@@ -834,6 +834,14 @@ def fix_province(j):
     if "other places listed in the official advert" in loc and not re.search(r"\((?:" + "|".join(PROVINCES) + r")\)$", j.get("employer") or ""):
         j["province"] = ""                                 # a national department's list of colleges: not one province
         return
+    if loc.strip() in PROVINCES:                            # "Store Manager (45hr) - Exact - Piketberg" filed as "Western Cape"
+        segs = [x.strip() for x in (j.get("job_title") or "").split(" - ")]
+        segs = [x for x in segs[1:] if x not in PROVINCES]
+        if len(segs) >= 2 and (province_of(segs[-1]) == loc.strip() or
+                               (j.get("employer") == "TFG" and re.fullmatch(r"[A-Z][A-Za-z' ]{2,30}", segs[-1]))):
+            new = segs[-1]
+            j["about_role"] = (j.get("about_role") or "").replace(f"based in {loc.strip()}", f"based in {new}", 1)
+            j["location"], loc = new, new
     if not loc.strip():                                     # "BDR Pipeline (Hartswater)" with no location
         m = re.search(r"\(([A-Z][A-Za-z' -]{2,30})\)\s*$", j.get("job_title") or "")
         if m and province_of(m.group(1)):
