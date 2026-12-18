@@ -1387,6 +1387,9 @@ def _clean_once(j):
             else:
                 out.append(L[i]); i += 1
         j["responsibilities"] = "\n".join(out)
+    for k in ("requirements", "responsibilities"):          # "Planning and Implementation of." / "Skills Development Interventions"
+        if j.get(k):
+            j[k] = re.sub(rf"\b(of|the|with)\.\n(?!(?:{CAP_VERB})\b)(?=[A-Z][a-z])", r"\1 ", j[k])
     if j.get("requirements"):                               # "Knowledge of relevant Public Service Acts" / "Regulations and frameworks"
         j["requirements"] = re.sub(r"\bActs\s*\n\s*Regulations and frameworks\b", "Acts, regulations and frameworks", j["requirements"])
         j["requirements"] = re.sub(r"(?m)^-\s*(?=[A-Z])", "", j["requirements"])          # "-Assets Management procedures"
