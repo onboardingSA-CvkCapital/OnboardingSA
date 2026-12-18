@@ -1651,16 +1651,16 @@ def _clean_once(j):
     if str(j.get("id", "")).startswith("eskom_") and j.get("responsibilities"):
         # Eskom files its "Skills and Competencies Required" lists under the duties, before or after "Key Responsibilities"
         sep = "; " if "; " in (j.get("requirements") or "") else "\n"
-        parts = re.split(r"(?:;\s*|\n|^)(?=(?:Key Responsibilities|Key Performance Areas|Skills and Competencies(?: Required)?):?(?:;|\n|$))",
-                         j["responsibilities"])
+        parts = re.split(r"(?:;\s*|\n|^)(?=(?:Key Responsibilities|Key Performance Areas|Key Requirements|"
+                         r"(?:Skills and )?Competencies(?: Required)?):?(?:;|\n|$))", j["responsibilities"])
         duties, skills = [], []
         for i, part in enumerate(parts):
             part = part.strip("; \n")
             if not part:
                 continue
-            if re.match(r"Key Responsibilities:?(?:;|\n|$)", part):
-                duties.append(re.sub(r"^Key Responsibilities:?[;\n]\s*", "", part))
-            elif re.match(r"Skills and Competencies|(?:Behaviou?ral|Leadership):?(?:;|\n)", part) and len(parts) > 1:
+            if re.match(r"Key (?:Responsibilities|Requirements):?(?:;|\n|$)", part):
+                duties.append(re.sub(r"^Key (?:Responsibilities|Requirements):?[;\n]\s*", "", part))
+            elif re.match(r"(?:Skills and )?Competencies|(?:Behaviou?ral|Leadership):?(?:;|\n)", part) and len(parts) > 1:
                 skills.append(part)
             else:
                 duties.append(part)
@@ -1669,6 +1669,10 @@ def _clean_once(j):
             j["responsibilities"] = sep.join(duties)
         if j.get("requirements"):
             j["requirements"] = re.sub(r"(?:(?<=;)|(?<=\n)|^)\s*Disclaimer:?\s*(?:;\s*|\n|$)", "", j["requirements"]).strip("; \n")
+        for k in ("requirements", "responsibilities"):     # a sentence broken over two items: "...to ensue effective; implementation of ..."
+            if j.get(k):
+                j[k] = re.sub(r"(?<=[a-z,]);\s*(?=[a-z])", " ", j[k])
+                j[k] = re.sub(r"\b(NQF\s?\d)with\b", r"\1 with", j[k])
     if str(j.get("id", "")).startswith("eskom_") and (j.get("location") or "") in ("International", "South Africa", ""):
         m = re.search(r"Location: ([^\n]+)", j.get("about_role") or "")
         place = next((x.strip() for x in re.split(r"[,/]|\s-\s", m.group(1)) if province_of(x.strip())), "") if m else ""
@@ -1676,7 +1680,8 @@ def _clean_once(j):
             j["location"], j["province"] = ("Sunninghill" if place == "Megawatt Park" else place), province_of(place)
     if str(j.get("id", "")).startswith("eskom_") and re.search(r"(?:Task Grade|Area of specialization|Business Unit):", j.get("about_role") or ""):
         a = re.sub(r"\s+(?=(?:Position/Task Grade|Task Grade|Area of specialization|Department|Business Unit|Location|"
-                   r"Reference [Nn]umber|Closing Date):\s)", "\n", j["about_role"])    # one Eskom label per line
+                   r"Reference [Nn]umber|Closing Date):\s?)", "\n", j["about_role"])    # one Eskom label per line
+        a = re.sub(r"(?m)^(Task Grade|Position/Task Grade):(?=\S)", r"\1: ", a)
         a = re.sub(r"(?m)^Closing Date: [^\n]*\n?", "", a)       # the closing date is shown above, from the portal
         j["about_role"] = re.sub(r"(?m)^Position: [^\n]*\n", "", a)       # the title again
     for k in ("requirements", "responsibilities"):
