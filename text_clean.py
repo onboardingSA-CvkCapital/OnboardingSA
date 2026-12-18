@@ -576,6 +576,8 @@ def fix_title(j):
                       ("Administrative Office(?=:)", "Administrative Officer"), (r"\bComplianc\b", "Compliance")):
         t = re.sub(rf"\b{bad}\b", good, t)                   # misspelt titles ("Quantity Surveyour")
     t = re.sub(r"\((\d)ohrs?\)", r"(\g<1>0hr)", t)                   # "Floor Supervisor (4ohr)"
+    t = re.sub(r"\s*\((?:(?:" + "|".join(PROVINCES) + r")\s*){2,}\)", "", t)          # "Somerset West, Western Cape (Western Cape Western Cape)"
+    t = re.sub(r"^Talent Pool(?:ing)?:\s*(.+)$", r"\1 (Talent Pool)", t)               # "Talent Pooling: Senior Buyer"
     t = re.sub(r"\s+\|\s+((?:Fixed[- ]term |Temporary )?Contract|Temporary|Part[- ]time)$", r" (\1)", t, flags=re.I)  # "Clerk | Fixed-term Contract"
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)   # "IGR, MPP, Rr"
     t = re.sub(r"\b([A-Z]{2,4}, [A-Z]{2,4}, [A-Z]{2,4}, )([A-Z][a-z])\b", lambda m: m.group(1) + m.group(2).upper(), t)
@@ -1039,6 +1041,9 @@ COMPANY_RULES = [                                           # company job titles
 
 def fix_category(j):
     cat, title = j.get("category") or "", j.get("job_title") or ""
+    if re.search(r"talent pipeline|talent pool", title, re.I) and re.search(r"\bplann|allocat", title, re.I) and cat != "Logistics":
+        j["category"] = "Logistics"                       # "Planning Talent Pipeline" is a merchandise planning post, not HR
+        return
     if re.search(r"\banimal health\b|\bveterinar|^environmental (?:control )?officer|\bbiodiversity officer|\bnature conservation",
                  title, re.I) and cat != "Agriculture":
         j["category"] = "Agriculture"                     # "Animal Health Technician" is not a medical post
@@ -1612,13 +1617,33 @@ def _clean_once(j):
         j["about_role"] = re.sub(r"\s+\|\s+((?:Fixed[- ]term |Temporary )?Contract|Temporary|Part[- ]time)(?=, based|\.)", r" (\1)", j["about_role"], count=1, flags=re.I)
     if j.get("requirements"):
         j["requirements"] = re.sub(r"\bSap erp\b", "SAP ERP", j["requirements"])
+    for k in TEXT:
+        if isinstance(j.get(k), str):
+            j[k] = re.sub(r"\bPrefrence\b", "Preference", j[k])
     if j.get("about_role"):
         j["about_role"] = re.sub(r"\((\d)ohrs?\)", r"(\g<1>0hr)", re.sub(r"\bC ape\b", "Cape", j["about_role"]))
     role = re.split(r" - ", j.get("job_title") or "")[0].strip()
     about = j.get("about_role") or ""
+    about = about.replace("is hiring a Talent Pooling: ", "is hiring a ").replace("is hiring a Talent Pool: ", "is hiring a ")
+    m = re.fullmatch(r"(.+?) Talent Pipeline", role)
+    if m and f"is hiring a {role}" in about:                # "TFG is hiring a Planning Talent Pipeline"
+        about = about.replace(f"is hiring a {role}", f"is building a talent pool for {m.group(1).lower()} posts", 1)
+    j["about_role"] = about
+    segs = [x.strip() for x in (j.get("job_title") or "").split(" - ")]
+    TFG_BRANDS = r"Jet|Foschini|@[Hh]ome|Exact|Markham|Sportscene|Totalsports|Sterns|American Swiss.*|Volpes|Relay Jeans|The Fix|" \
+                 r"Sneaker Factory|JD Sports|Fabiani|Coricraft|Dial a Bed|Prestige Clothing|Cotton Traders|G-Star RAW|1896 Jewellery|hi|Hi|TFG"
+    if j.get("employer") == "TFG" and len(segs) == 3 and not re.fullmatch(TFG_BRANDS, segs[1]) and segs[2] in PROVINCES and (j.get("location") or "") == segs[2] \
+            and f"TFG ({segs[1]}) is hiring" in about:        # "Store Manager - Vangate - Western Cape": Vangate is the mall
+        about = about.replace(f"TFG ({segs[1]}) is hiring", "TFG is hiring", 1).replace(f"based in {segs[2]}", f"based in {segs[1]}", 1)
+        j["about_role"], j["location"] = about, segs[1]
     m = re.search(r"\bis hiring an? (.+?)(?=, based| in |\.|$)", about.split("\n")[0])
     if role and m and m.group(1) != role and m.group(1).lower() == role.lower():   # "a Head Of Mechanic" for "Head of Mechanic"
         j["about_role"] = about.replace(m.group(0), m.group(0).replace(m.group(1), role), 1)
+    j["about_role"] = re.sub(r"^TFG \(TFG\) is hiring", "TFG is hiring", j.get("about_role") or "")
+    if "(Talent Pipeline)" in (j.get("location") or ""):  # "Canal Walk, Western Cape (Talent Pipeline)": the note says it
+        j["about_role"] = j["about_role"].replace(j["location"], j["location"].replace(" (Talent Pipeline)", ""), 1)
+        j["location"] = j["location"].replace(" (Talent Pipeline)", "")
+    about = j["about_role"]
     m = re.match(r"(?:TFG|.+?) \((.+?)\) is hiring", about)
     if m and re.search(r"\s-\s*[A-Z]", m.group(1)):            # "TFG (Sneaker Factory -Philippi)": the brand, not the store
         brand = re.split(r"\s-\s*", m.group(1))[0].strip()
@@ -1627,10 +1652,11 @@ def _clean_once(j):
         if j.get(k):
             j[k] = re.sub(r"(?<=[a-z,])\n(?=[a-z])", " ", j[k])
     body = " ".join(str(j.get(k) or "") for k in TEXT)
-    if re.search(r"not an active vacancy|join our talent pool|talent pool for future", body, re.I):
+    if re.search(r"not an active vacancy|join our talent pool|talent pool for future", body, re.I) or \
+            re.search(r"^Talent Pool|\bTalent Pool\)|\(Talent Pipeline\)|Talent Pipeline\b(?! Manag)", j.get("job_title") or "", re.I):
         note = "This is a talent pool for future roles, not an open vacancy."
         about = j.get("about_role") or ""
-        if note not in about:                               # TFG "Please note: This is not an active vacancy ..."
+        if note not in about and "talent pool" not in about.split("\n")[0].lower():   # TFG "Please note: This is not an active vacancy ..."
             first, _, rest = about.partition("\n")
             j["about_role"] = first + "\n" + note + ("\n" + rest if rest else "")
     for k in ("requirements", "responsibilities"):          # "Planning and Implementation of." / "Skills Development Interventions"
