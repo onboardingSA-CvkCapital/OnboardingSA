@@ -556,6 +556,9 @@ def fix_title(j):
     t = re.sub(r"\bB-?Bbee\b", "B-BBEE", t)
     t = re.sub(r"\bKwazulu[- ]Natal\b", "KwaZulu-Natal", t)
     t = re.sub(r"\bGisc\b", "GISc", t)
+    ini = "".join(w[0] for w in re.findall(r"\b[A-Z][a-z]+", j.get("employer") or "") if w not in ("And", "Of", "The"))
+    if len(ini) >= 3:
+        t = re.sub(r"\((" + ini[0] + ini[1:].lower() + r")\)", "(" + ini + ")", t)   # "(Gtac)" for Government Technical Advisory Centre
     t = re.sub(r"\bGrade ([A-D1-4])[’'](?=\s)", r"Grade \1", t)             # "Grade A’ Ruminants"
     t = re.sub(r"\s*:(?=[A-Za-z])", ": ", t)                    # "Construction Project Manager:mid", "Director :Pharmaceutical"
     t = re.sub(r"\s+:\s", ": ", t)
@@ -959,6 +962,9 @@ def fix_category(j):
                                           r"immovable asset|financial|budget", title, re.I) and \
             not re.search(r"engineer|technician|technologist|artisan|surveyor|architect|project manager", title, re.I):
         j["category"] = "Finance"                         # "Administrative Officer: Acquisition Management: Infrastructure"
+        return
+    if re.search(r"\bfood security\b|\bfood and nutrition security\b", title, re.I) and cat != "Agriculture":
+        j["category"] = "Agriculture"                     # "Deputy Director: Food Security Services"
         return
     if cat == "Security" and re.search(r"\binspector\b", title, re.I) and \
             not re.search(r"security|police|traffic|firearm|correctional|investigat|vetting|protection|law enforcement|provincial inspector", title, re.I):
