@@ -1637,6 +1637,21 @@ def _clean_once(j):
         while len(lines) > 1 and re.fullmatch(r"[A-Z][\w&,/ ]{2,40}:", lines[-1].strip()):
             lines.pop()
         j["about_role"] = "\n".join(lines)
+    about = (j.get("about_role") or "").split("\n")
+    k = next((i for i, l in enumerate(about) if re.fullmatch(r"Performance and Delivery:?", l.strip())), None)
+    if k:                                                   # Valterra: the duties under "Safety" / "Performance and Delivery"
+        if re.match(r"Safety:", about[k - 1]) and k > 1:
+            k -= 1
+        elif k > 2 and about[k - 2].strip() == "Safety:":
+            k -= 2
+        tail = [l for l in about[k:] if not re.match(r"This role is (?:at|in)\b", l)]
+        stay = [l for l in about[k:] if re.match(r"This role is (?:at|in)\b", l)]
+        j["about_role"] = "\n".join(about[:k] + stay)
+        j["responsibilities"] = "\n".join(tail + ([j["responsibilities"]] if j.get("responsibilities") else []))
+    if j.get("requirements"):
+        r = re.sub(r"(?m)^o (?=[A-Z])", "", j["requirements"])                        # Eskom "o Qualification(s)"
+        r = re.sub(r"\n(?:Our GBV Stand|\S+ Platinum takes a stand against gender-based violence)[^\n]*", "", r)
+        j["requirements"] = re.sub(r"\nDisclaimer:?\s*$", "", r)
     if j.get("requirements"):
         j["requirements"] = re.sub(r"\bSap erp\b", "SAP ERP", j["requirements"])
         j["requirements"] = re.sub(r"(?<=[a-z]) (?=Able to [a-z])", "\n", j["requirements"])   # "...Clothing Industry Able to operate"

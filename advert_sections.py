@@ -11,13 +11,13 @@ H_ABOUT = re.compile(r"^((main )?purpose of the (job|role|position)|job purpose|
 H_RESP = re.compile(r"^(key roles?( &| and)? responsibilities|roles? and responsibilities|key responsibilities|"
                     r"responsibilities|your responsibilities|duties|main duties|key duties|key performance areas|kpas?|"
                     r"key result areas|are you someone who can|required outputs?|what you will learn|what you'll learn|outputs|job profile|what you will do|what you'll do|"
-                    r"what will you do|your main tasks|the job|key accountabilities|accountabilities|job functions)\b", re.I)
+                    r"what will you do|your main tasks|the job|key accountabilities|accountabilities|job functions|performance and delivery)\b", re.I)
 H_REQ = re.compile(r"^(requirements|minimum requirements|job requirements|qualifications?|education|experience|"
                    r"knowledge|skills|key competencies|competencies|personal attributes|behavioural|technical skills|"
                    r"what you need|what you will need|what you'll need|what we are looking for|what we're looking for|"
                    r"applicants must|must be based|the (successful|ideal) candidate|you will be an ideal candidate|additional requirements|we'?re looking for|we are looking for|who are we looking for|who you are|your profile|profile|candidate profile|about you|you have|must have|nice to have|"
                    r"advantageous|preferred|conditions of employment)\b", re.I)
-H_STOP = re.compile(r"^(thank you for your interest|important closing date|application process|candidates who do not receive|additional information|what we offer|we offer|what's in it for you|benefits|our offer|about us|about the company|"
+H_STOP = re.compile(r"^(thank you for your interest|our gbv stand|important closing date|application process|candidates who do not receive|additional information|what we offer|we offer|what's in it for you|benefits|our offer|about us|about the company|"
                     r"who we are|why join|equal opportunit|employment equity|disclaimer|please note|note:|"
                     r"if you do not hear|only shortlisted|closing date|how to apply|privacy|discover who we are|"
                     r"summary$|.* respects your right to privacy|.* is an equal opportunity)", re.I)
