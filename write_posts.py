@@ -380,7 +380,7 @@ def pending(jobs):
         seen.add(j.get("id"))
         if not j.get("id") or j.get("status", "live") != "live":
             continue
-        if len(((j.get("responsibilities") or "") + (j.get("requirements") or "")).split()) < 25:
+        if len(" ".join(j.get(k) or "" for k in ("about_role", "responsibilities", "requirements")).split()) < 40:
             continue                                   # too little in the advert to write a post from
         old = load(j["id"])
         if old and old.get("hash") == advert_hash(j):
