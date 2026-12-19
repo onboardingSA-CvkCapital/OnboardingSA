@@ -4,19 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: The advert does not clarify whether these knowledge and skills are compulsory or preferred.",
-  "not supported by the advert: The advert does not state the exact place of work beyond the Head Office in Pretoria.",
-  "not supported by the advert: It is unclear whether the Z83 form and detailed CV are mandatory to attach.",
-  "not supported by the advert: The advert does not specify the exact number of years of experience required.",
-  "not supported by the advert: The contract length is not stated.",
-  "not supported by the advert: The exact responsibilities related to Batho Pele Principles are not specified."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Employment and Labour is seeking three Senior Registry Clerk positions based at the Head Office in Pretoria. These are permanent roles focused on providing efficient and effective registry services within the department.",
   "role": "The Senior Registry Clerk will be responsible for opening and filing records according to approved classification plans, processing records for archiving and disposal, and managing both incoming and outgoing departmental correspondence. The role involves ensuring that all registry activities are conducted in line with organisational standards and procedures.",
   "requirements": "Applicants must hold a Matric Certificate or Grade 12 qualification. No specific work experience is required. Knowledge of Registry and Records Management is mentioned, as well as familiarity with Batho Pele Principles. Computer literacy, interpersonal relations, and customer relations skills are also listed. The advert does not clarify whether these knowledge and skills are compulsory or preferred. The exact responsibilities related to Batho Pele Principles are not specified.",
@@ -26,5 +18,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

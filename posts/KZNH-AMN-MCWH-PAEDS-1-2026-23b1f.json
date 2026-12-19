@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is seeking an Assistant Manager Nursing for the MCWH and Paediatric Unit at Benedictine Hospital. This is a permanent position that involves managing and leading specialized nursing units, ensuring quality patient care and adherence to health policies.",
   "role": "The Assistant Manager Nursing will provide leadership in the MCWH and Paediatric Unit, ensuring effective management of resources and promoting patient care in line with Batho Pele principles. They will oversee staff development, implement and evaluate EPMDS, maintain clinical standards, and manage conflicts and disciplinary matters. The role also involves ensuring compliance with national standards and quality data management.",
   "requirements": "Applicants must hold a Senior certificate/Grade 12 or equivalent qualification. A Diploma or Degree in General Nursing and Midwifery is required, along with a Post Basic Diploma in Advanced Midwifery and Neonatal Nursing Science. They must be currently registered with SANC as a General Nurse and Midwife. A minimum of 09 years of appropriate experience after registration is needed, with at least 5 years after obtaining the Post Basic qualification and at least 3 years at a management level. A certificate of service from previous employers is compulsory, and verification of employment from the current employer, endorsed and signed by Human Resource Management, is also required. Additional advantages include a Diploma or Degree in Nursing Management, computer literacy with proficiency in MS office software, and knowledge of public service policies and health-related prescripts.",
@@ -23,5 +20,6 @@
    "verification of employment from current employer"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

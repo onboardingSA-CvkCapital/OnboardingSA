@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"Use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Land Reform and Rural Development is seeking an Assistant Registrar Deeds: Mechanisation and Digitisation to work in Kimberley, Northern Cape. This is a permanent position that involves managing data, workflows, and systems related to deeds registration and digitisation.",
   "role": "The Assistant Registrar Deeds: Mechanisation and Digitisation will oversee data management, workflow processes, and system standards. They will review system change requests, ensure quality in deeds capture and verification, and manage compliance with DRS standards. The role also involves handling data queries, scanning deeds, managing archives, and providing guidance to clients.",
   "requirements": "Applicants must have a Grade 12 Certificate and a National Diploma in Law, National Diploma Deeds Registration Law, Buris, B Proc, LLB, or a related equivalent qualification. They must have at least 4 years of experience at a junior management level in a deeds environment. Required skills include proficiency in computer software, strong written and verbal communication, good judgment, assertiveness, project management, people management, organisation, planning, strategic thinking, budgeting, financial management, communication and information management, customer focus, diversity management, impact and influence, conflict resolution, networking, problem-solving, decision-making, and team leadership.",
@@ -20,5 +17,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

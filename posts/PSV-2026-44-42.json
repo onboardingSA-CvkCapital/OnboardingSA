@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: The advert does not specify the exact location within Gauteng, the contract length, or the exact responsibilities beyond what is listed. It also does not mention the process for shortlisted candidates to submit additional documents."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Defence is seeking an Administration Clerk: Production to work at the Defence Intelligence Division in Gauteng. This is a permanent position that involves providing clerical support and administrative services within a military intelligence environment.",
   "role": "The Administration Clerk: Production will be responsible for delivering general clerical support, assisting with personnel administration tasks, liaising with clients, and ensuring effective communication. The role requires maintaining organisational efficiency and supporting the smooth operation of the unit through routine administrative duties.",
   "requirements": "Applicants must have at least Grade 12 (NQF Level 4) or equivalent. No specific work experience is required. They must demonstrate knowledge of clerical duties, data collection, and the legislative framework governing the public service. Understanding of workplace procedures and proficiency in English are essential. Computer skills in MS Word, Excel, and PowerPoint are necessary. Strong interpersonal, organisational, and communication skills are required, along with flexibility and teamwork abilities. The ability to perform routine tasks is also important.",
@@ -21,5 +18,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Education (Free State) is seeking a Staff Nurse Grade 1 to Grade 3 for Jimmie Roos Special School, located in Dewetsdorp. This is a permanent position that involves providing nursing care to patients within a special school setting.",
   "role": "The Staff Nurse will be responsible for delivering basic nursing care in line with legal and ethical standards. They will work as part of a multidisciplinary team, communicate effectively with patients and colleagues, and ensure quality nursing care. The role also involves promoting patient welfare and responding to patients’ needs in accordance with professional standards.",
   "requirements": "Applicants must have a Grade 12 qualification. They must also hold a qualification that allows registration with the South African Nursing Council (SANC) as a Staff Nurse. Registration with the SANC as an Enrolled Nurse is required, along with a Driver’s license. For Grade 1 nurses, no specific experience is required. Grade 2 nurses must have at least 10 years of relevant nursing experience after registration with the SANC. Grade 3 nurses must have at least 20 years of relevant nursing experience after registration with the SANC. Having 3 years’ experience working with youth who have severe emotional and behavioural challenges is an added advantage.",
@@ -21,5 +18,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

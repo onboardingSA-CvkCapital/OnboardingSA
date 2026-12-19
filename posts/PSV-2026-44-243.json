@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: The role includes managing technical documentation, maintaining databases, and supervising technical staff. They will contribute to budgeting, report preparation, and the development of technical solutions using engineering principles."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Water and Sanitation is seeking a Control Engineering Technologist Grade A to work in the Pretoria Head Office. This is a permanent position within the Infrastructure Management division, specifically in the Technical Engineering Support Services Sub-directorate under the Drawing Services team. The role involves managing technical design and drafting processes to support infrastructure projects.",
   "role": "The Control Engineering Technologist Grade A will oversee the planning, distribution, and quality assurance of drafting and design work. They will provide technical support to engineers and professionals, evaluate and approve technical designs, and ensure compliance with safety and regulatory standards. The role also includes managing technical documentation, maintaining databases, and supervising technical staff. They will contribute to budgeting, report preparation, and the development of technical solutions using engineering principles.",
   "requirements": "The candidate must hold a Bachelor of Technology (BTech) Degree in Engineering or a related qualification approved by SAQA. They must have at least 6 years of post-qualification experience as an Engineering Technologist. Compulsory registration with the Engineering Council of South Africa (ECSA) as a Professional Engineering Technologist (Pr Tech Eng) is required. A valid unexpired driver’s licence is also mandatory, except for individuals with disabilities. Experience in evaluating technical designs, providing technological support, and managing a drawing office or team is essential. Knowledge of engineering drawing standards like SANS 10111 is necessary. Practical experience in mentoring and training technical personnel is required. Understanding of the National Water Act, Water Services Act, and PFMA is compulsory. Additional advantages include knowledge of contract administration, project management, and CADD software such as AutoCAD.",
@@ -20,5 +17,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

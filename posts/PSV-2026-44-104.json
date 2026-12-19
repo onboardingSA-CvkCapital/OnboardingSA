@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Home Affairs is seeking a Deputy Director: Births and Deaths to work at its Head Office in Tshwane, Gauteng. This is a permanent position that involves managing and overseeing the operations related to births and deaths registration across various service channels.",
   "role": "The Deputy Director will be responsible for leading and managing national births and deaths operations, developing strategies for service delivery, and coordinating end-to-end registration processes. They will also monitor performance targets, analyse trends, and implement improvements to ensure efficient service delivery. The role includes managing risks, ensuring business continuity, and providing strategic guidance to provincial managers and stakeholders.",
   "requirements": "The candidate must hold a qualification in Business Management, Public Management, Public Administration, Operations Management, Management/Administration, or Social Science at NQF level 6 as recognised by SAQA. They must have 3 years of experience in a junior management or assistant director role within an operations environment. Knowledge of departmental legislation, public service prescripts, regulations, and the Constitution of South Africa is required. A valid drivers’ license is also required. The role demands skills in programme and project management, people management, decision making, service delivery innovation, policy development, and communication. Willingness to travel and work extended hours is compulsory.",
@@ -21,5 +18,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

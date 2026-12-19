@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Civilian Secretariat for Police Service is seeking a Chief Director: Corporate Services to join its team in Pretoria, Gauteng. This is a permanent position that involves providing strategic leadership and support to the department in the area of Integrated Corporate Support Services.",
   "role": "The Chief Director: Corporate Services will be responsible for developing, reviewing and ensuring the implementation of corporate policies, frameworks, systems and procedures. They will provide strategic advice to management on corporate support services and ensure alignment with the department’s strategic priorities. The role also involves overseeing recruitment, selection, retention, and the implementation of employment equity, diversity and disability policies.",
   "requirements": "The candidate must hold an undergraduate qualification at NQF Level 7 in Business Administration, Management, Public Administration, Human Resources Management or Development, as recognised by SAQA. They must have 5 years of experience at a senior managerial level and 5 years’ experience in a Corporate Services environment, either public or private. A pre-entry certificate into the Senior Management Services (SMS): Nyukela is required. Knowledge of Human Resources Management and Development, Human Resource Systems, Labour Relations, ICT Governance and Information Security is compulsory. The candidate must also have knowledge of Records and Information Management, managing Facilities and Security services, Occupational Health and Safety, Government Legislation, regulations and prescripts. Understanding of several key Acts and regulations, including the Civilian Secretariat for Police Service Act, South African Police Service Act, Public Service Act, Public Service Regulations, Public Finance Management Act, Basic Conditions of Employment Act, Employment Equity Act, Promotion of Access to Information Act, Protection of Personal Information Act, Skills Development Act, and Occupational Health and Safety Act is required. Knowledge of applicable Treasury Regulations, DPSA Directives and other government prescripts is also necessary. The candidate must demonstrate good computer literacy, verbal and written communication skills, presentation skills, planning and organising abilities, problem solving and decision-making skills, strategic and analytical skills, facilitation skills, team leadership, project management, research and report writing skills. A valid Driver’s license is required.",
@@ -21,5 +18,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

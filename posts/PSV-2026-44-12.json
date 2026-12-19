@@ -4,22 +4,20 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the requirements paragraph leaves out: SAQA. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Civilian Secretariat for Police Service is seeking a Senior Practitioner: Asset Management to work in Pretoria, Gauteng. This is a permanent position that involves managing and maintaining assets within the department, ensuring compliance with relevant policies and procedures.",
-  "role": "The Senior Practitioner: Asset Management will implement the Asset Management Plan, oversee the recording and verification of assets, and ensure they are properly allocated. They will also manage the disposal of assets, compile reports, and provide support to the Asset Disposal Management Committee. The role includes liaising with internal and external parties, managing resources, and ensuring adherence to regulations and procedures.",
-  "requirements": "The candidate must hold an undergraduate qualification at NQF Level 6 in Logistics/Supply Chain Management/Purchasing Management/Public Management or an equivalent field. They must have at least 3 years of experience in a Supply Chain Management environment. Knowledge of the Public Finance Management Act, Treasury regulations, and SCM policies is essential. Familiarity with BAS and LOGIS systems, logistics and procurement processes, asset disposal management, and asset valuation methods is required. The role demands computer literacy, strong communication skills, problem-solving abilities, and project management skills. Ethical conduct, integrity, accountability, and transparency are compulsory. A valid driver’s licence is also required. Preference is given to youth, persons with disabilities, and individuals from Coloured, Indian, and White communities.",
-  "apply": "Applicants should email their application to SPAsset@csp.gov.za, quoting the reference number CSP/21/2026. The application must include the new Z83 form and a detailed CV. The closing date for applications is 23 December 2026.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Civilian Secretariat for Police Service is seeking a Senior Practitioner: Asset Management to work in Pretoria, Gauteng. This is a permanent position that involves managing and overseeing the asset management processes within the department.",
+  "role": "The Senior Practitioner: Asset Management will implement the Asset Management Plan, ensure all assets are barcoded and recorded in the asset register, and conduct physical asset verification. They will monitor the asset register, allocate assets according to policy, and supervise the capturing of asset information. The role also involves managing asset verification, compiling reports, advising staff on asset management, facilitating asset transfers and disposal, and providing support to the Asset Disposal Management Committee. Additionally, they will manage fleet resources and maintain disposal documentation.",
+  "requirements": "The candidate must hold an undergraduate qualification at NQF Level 6, as recognised by SAQA, in Logistics/Supply Chain Management/Purchasing Management/Public Management or an equivalent field. They must have at least 3 years’ experience in a Supply Chain Management environment. Knowledge of the Public Finance Management Act, Treasury regulations, Supply Chain Management Framework, and SCM Policies and Procedures is required. Familiarity with BAS and LOGIS systems, logistics and procurement processes, and asset and disposal management is compulsory. The candidate must also understand asset valuation methods, asset life cycle, and asset classification. They should be able to communicate with suppliers, internal stakeholders, and management. Computer literacy, verbal and written communication, planning, organisation, problem solving, report writing, negotiation, and project management skills are essential. Ethical conduct, integrity, accountability, transparency, and time management are required. A valid driver’s licence is mandatory.",
+  "apply": "Applicants should email their application to SPAsset@csp.gov.za, quoting reference number CSP/21/2026. They must use the new Z83 form and attach a detailed CV. The closing date for applications is 23 December 2026.",
   "documents": [
    "new Z83 form",
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

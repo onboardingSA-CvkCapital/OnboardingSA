@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Community Safety, Roads and Transport (Free State) is seeking a Director: Legal Services to work at its Head Office in Bloemfontein. This is a permanent position that involves providing strategic leadership and ensuring the efficient delivery of legal services within the department.",
   "role": "The Director: Legal Services will oversee the provision of legal advice and support, manage litigation and contract negotiations, and ensure compliance with statutory obligations. They will also lead the drafting and review of legislation, prepare reports, and provide training to departmental staff. The role includes managing resources, budgets, and assets in line with legal and financial regulations.",
   "requirements": "The candidate must hold an NQF 7 Bachelor’s Degree in Law (LLB) as recognised by SAQA, along with at least 5 years of experience in middle or senior management or private practice. They must have extensive experience in legal practice, either as an admitted Attorney or Advocate. A valid driver’s license is required. The Nyukela Public Service SMS Pre-entry Programme certificate is mandatory. The candidate must demonstrate skills in litigation, legislative drafting, contract management, negotiation, legal research, compliance, and dispute resolution. They should also have good communication, project management, and analytical skills. Knowledge of legal prescripts such as the Constitution, PFMA, PAJA, PAIA, and CCMA Rules is essential. Computer literacy in Microsoft Office applications is required, along with the ability to manage people and resources, write reports, and present information effectively.",
@@ -21,5 +18,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

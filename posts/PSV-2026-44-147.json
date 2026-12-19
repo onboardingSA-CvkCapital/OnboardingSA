@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The National Prosecuting Authority is seeking a Senior State Advocate to join its team in East London, located in the Eastern Cape province. This is a permanent position that involves working on legal matters related to asset forfeiture, specifically focusing on civil litigation and the freezing of property for the State.",
   "role": "The Senior State Advocate will handle civil litigation cases on behalf of the State, focusing on the freezing of property and obtaining final forfeiture or confiscation orders. They will also work closely with Prosecutors to identify cases with potential for asset forfeiture, draft and present applications in court, and provide training to Prosecutors and Investigators on asset forfeiture law. The role requires staying updated with legal developments and maintaining strong advocacy and legal drafting skills.",
   "requirements": "The candidate must hold an LLB degree. For those seeking promotion from serving prosecutors, any appropriate legal qualification is acceptable. They must demonstrate competency in acting independently, professionally, and with accountability and credibility. A minimum of 8 years of post-qualification legal experience in civil and/or criminal litigation is required. The candidate must have the right of appearance as outlined in section 25(2) of the NPA Act, 32 of 1998. Good advocacy and legal drafting skills are essential. Knowledge of civil and/or criminal procedure is necessary. Being an admitted Advocate and/or Attorney is an added advantage. Knowledge of Asset Forfeiture law is also an added advantage. Strong computer skills, including proficiency with MS Word, Excel, Outlook, and PowerPoint, are required. The candidate must be willing to travel and work extended hours. They should also have the ability to conduct legal research and possess a valid driver's license.",
@@ -21,5 +18,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

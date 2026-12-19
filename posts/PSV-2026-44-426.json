@@ -4,17 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: The advert does not specify the exact locations within the listed districts where the posts will be based.",
-  "not supported by the advert: It also does not mention the contract length, the number of hours per week, or the exact process for language proficiency testing.",
-  "not supported by the advert: Additionally, it does not clarify whether the NQF Level 8 qualification must be completed before or after obtaining the Grade 12 qualification.",
-  "not supported by the advert: The exact responsibilities related to the IDPS, PGDS, and CASP programs are not detailed."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development in Limpopo is seeking 30 Agricultural Advisors for permanent positions. These roles involve working across various districts in Limpopo, focusing on promoting sustainable agricultural development and supporting farmers through technical assistance and advisory services.",
   "role": "The Agricultural Advisor will be responsible for promoting sustainable agricultural practices and providing technical support to farmers and stakeholders. They will conduct demonstrations, information sessions, and farmer days to educate communities. The role also involves researching local needs, maintaining databases, and preparing regular reports. Advisors will work closely with internal and external stakeholders to ensure the implementation of best practices and the adoption of new technologies.",
   "requirements": "Applicants must have a Grade 12 qualification along with an NQF Level 8 qualification in Agriculture or an equivalent tertiary qualification recognized by SAQA. Registration with SACNASP or another relevant statutory body is compulsory. A valid driver’s licence is required, except for individuals with disabilities. Knowledge of agricultural advisory, production planning, public service legislation, and extension norms and standards is essential. Skills in report writing, computer use, problem solving, and communication are necessary. Familiarity with programs such as IDPS, PGDS, CASP, Letsema, ERP, and Land care is required. Language proficiency will be tested as part of the selection process.",
@@ -24,5 +18,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"December 2026. Use the new Z83 form and attach a\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs in Limpopo is seeking a Senior Admin Officer: Anthropological Services to work in the Capricorn District. This is a permanent position that involves providing administrative support in traditional affairs, including the management of traditional leadership matters.",
   "role": "The Senior Admin Officer will be responsible for offering administrative assistance in the recognition, replacement, and review of traditional leaders. They will also manage succession disputes, support applications for the recognition of traditional communities, and develop a database for traditional leaders. The role requires maintaining an understanding of relevant legislation and policies.",
   "requirements": "Applicants must have a Matric certificate along with an undergraduate qualification at NQF Level 6 in Anthropology, Social Science, or a related field as recognized by SAQA. They must also have a minimum of 2 years of relevant experience. A valid driver’s license is required, except for individuals with disabilities. Sound knowledge of traditional leadership legislation is compulsory, as is a good understanding of traditional communities’ cultures and protocols. Competencies include report writing, communication, problem solving, typing, analytical skills, negotiation, facilitation, planning, and organizational abilities. Leadership is also an essential skill.",
@@ -21,5 +18,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

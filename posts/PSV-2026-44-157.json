@@ -1,47 +1,23 @@
 {
  "id": "PSV-2026-44-157",
- "hash": "df563867599940c1",
+ "hash": "ed9e70a55189c2fe",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-19",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "NPA is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "The National Prosecuting Authority is hiring 10 Regional Court Prosecutor posts. These are permanent roles based in various locations across South Africa.",
-  "read_first": "Applicants must have an LLB. They must have at least 4 years of legal experience after qualification. A valid driver’s licence is required.",
-  "duties": [
-   "Study case dockets.",
-   "Decide on criminal proceedings.",
-   "Draft charge sheets and other documents.",
-   "Represent the State in courts.",
-   "Lead witnesses and address the court.",
-   "Perform administrative duties.",
-   "Promote community involvement.",
-   "Follow the NPA's Code of Conduct."
-  ],
-  "requirements": [
-   "An LLB.",
-   "For serving prosecutors seeking promotion any appropriate legal qualification.",
-   "At least 4 years post qualification legal experience.",
-   "Demonstrable competency in acting Independently, Professionally, Accountable and with Credibility.",
-   "Ability to act independently or with minimum supervision.",
-   "Experience in guiding investigations and giving instructions in law and statutory offences in regional court.",
-   "Good interpersonal skills.",
-   "Good analytical skills.",
-   "Good presentation skills.",
-   "Good project management skills.",
-   "Valid driver’s licence."
-  ],
+ "problems": [],
+ "post": {
+  "intro": "The National Prosecuting Authority is seeking ten Regional Court Prosecutor positions across various locations in South Africa. These are permanent roles that involve representing the State in criminal proceedings and ensuring the fair and effective administration of justice.",
+  "role": "The Regional Court Prosecutor will be responsible for studying case dockets, deciding on the institution of criminal proceedings, and conducting prosecutions in regional courts. They will draft charge sheets and other legal documents, represent the State in court, lead witnesses, and cross-examine individuals. The role also includes addressing the court on matters such as conviction and sentencing, performing administrative duties, and promoting collaboration with partners in the criminal justice system.",
+  "requirements": "The candidate must hold an LLB qualification. For those seeking promotion, any appropriate legal qualification is acceptable. They must have at least 4 years of post-qualification legal experience. Demonstrable competency in acting independently, professionally, accountably, and with credibility is required. The individual must be capable of working independently or with minimal supervision. Experience in guiding investigations and providing instructions in law and statutory offences within regional courts is essential. Good interpersonal, analytical, presentation, and project management skills are necessary. A valid driver’s licence is also required.",
+  "apply": "Applications should be submitted via email to the specified addresses for each location, quoting the relevant reference number. The closing date for applications is 22 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "rules": 4
+ "draft": null,
+ "rules": 7
 }

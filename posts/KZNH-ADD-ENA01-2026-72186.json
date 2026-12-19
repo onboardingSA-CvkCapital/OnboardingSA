@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"Use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health in KwaZulu-Natal is seeking an Enrolled Nursing Assistant for Grade 1, 2, or 3 to work at Addington Hospital. This is a permanent position offering a salary range of R181,230 to R204,156 per year.",
   "role": "The Enrolled Nursing Assistant will provide nursing care as directed by the scope of practice, assist with maintaining patients' nutritional status and elimination processes, measure and record vital signs, and report any abnormalities to the supervisor. They will also provide health education, use equipment safely, maintain a therapeutic environment, ensure infection prevention, keep accurate records, and engage in continuous professional development.",
   "requirements": "Applicants must hold a Senior certificate, National Senior Certificate, or Matric. They must also be enrolled with the South African Nursing Council (SANC) and provide proof of current registration with a receipt for the 2026 Annual Practicing Certificate (APC). For Grade 1, no experience is required. Grade 2 requires a minimum of ten years of appropriate experience as an Enrolled Nursing Assistant, with a certificate of service endorsed by HR. Grade 3 requires a minimum of twenty years of appropriate experience, also with a certificate of service endorsed by HR. Applicants must demonstrate understanding of nursing legislation and legal and ethical practices, along with good interpersonal and communication skills. They must also have knowledge of nursing practice standards, Batho Pele Principles, and the Patients’ Rights and responsibilities charter.",
@@ -24,5 +21,6 @@
    "Detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

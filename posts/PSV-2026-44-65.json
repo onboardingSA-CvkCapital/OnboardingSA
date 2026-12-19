@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Some of these skills may be considered an advantage depending on the candidate's background."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Employment and Labour is seeking ten Medical Claims Processor roles based in the Compensation Fund in Pretoria, Gauteng. These are permanent positions that involve handling medical claims and ensuring accurate financial processes are followed.",
   "role": "The Medical Claims Processor will be responsible for verifying and assessing medical documents, capturing invoices related to medical refunds, and managing financial activities. They will also process and reject medical payments to service providers, ensuring compliance with relevant regulations and procedures.",
   "requirements": "Applicants must hold a Grade 12 Certificate. No prior experience is required. Knowledge of the Compensation Fund's objectives and business functions is compulsory, as is understanding of Biology and medical anatomy. Familiarity with customer service principles, including the Batho Pele Principles, is also required. Knowledge of COIDA medical tariffs, the Basic Conditions of Employment Act (BCEA), and legislative requirements such as COIDA, the Public Service Act, and PFMA and National Treasury Regulations is essential. Skills in clinical excellence, information analysis, financial account management, digital acumen with IT systems, clinical risk mitigation, clinical coding, and quality assurance are necessary. Some of these skills may be considered an advantage depending on the candidate's background.",
@@ -21,5 +18,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

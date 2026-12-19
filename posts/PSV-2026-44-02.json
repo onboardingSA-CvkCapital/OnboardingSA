@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"be submitted by hand delivery during office hours to 20\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture is seeking a Chief Food Service Manager to work at the Grootfontein Agricultural Development Institute, located in Middelburg, Eastern Cape. This is a permanent position that involves managing food service operations and ensuring the provision of nutritious meals for the college.",
   "role": "The Chief Food Service Manager will be responsible for providing nutritious and wholesome meals for the college, developing menus, addressing complaints, and ensuring food storage meets nutritional standards. They will also manage daily operations, including overseeing food presentation, organizing schedules, and maintaining kitchen cleanliness. The role includes liaising with food suppliers, managing the kitchen budget, and ensuring compliance with health and safety regulations.",
   "requirements": "The advert requires a Grade 12 Certificate and a National Diploma in Hospitality Management at NQF Level 6. Applicants must have at least 3 years of experience in food service operations. Job-related knowledge includes understanding the Constitution, internal performance evaluation, good governance, public service regulations, government systems, diversity management, labour legislation, and sanitation practices. They must also know how to handle and serve food safely and use proper lifting techniques. Required skills include computer and communication skills, time management, attention to detail, and the ability to keep records. A valid driver’s license is also needed. These are all compulsory requirements for the role.",
@@ -21,5 +18,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

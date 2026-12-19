@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: The advert does not specify the exact responsibilities related to the veterinary trade or the nature of the resources to be managed.",
-  "not supported by the advert: It also does not mention the contract length, the exact number of years of experience required, or whether the experience must be in a specific sector.",
-  "not supported by the advert: Additionally, it does not clarify how to apply for the position if the electronic application method is not used."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development in Limpopo is seeking a Director for Veterinary Services to work from the Head Office in Polokwane. The role involves managing veterinary services across the province and ensuring compliance with relevant legislation and directives.",
   "role": "The Director will be responsible for preventing and controlling animal diseases, providing veterinary public health services, and coordinating laboratory services. They will also regulate trade in animals and animal products, manage resources effectively, and ensure the delivery of primary animal health care and advisory services.",
   "requirements": "Applicants must have a Grade 12 qualification along with an undergraduate degree at NQF level 7 in BVMCH or BVSC, or an equivalent recognized by SAQA. They must be registered with SAVC and hold a valid driver's license, except for those with disabilities. At least 5 years of experience in a middle or senior managerial role is required. Proof of completing an SMS pre-entry certificate is necessary. Knowledge of the legislative framework governing the Public Service, understanding of the department’s vision and strategy, and expertise in veterinary services are essential. Skills in strategic leadership, people management, financial management, and change management are also required.",
@@ -23,5 +18,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

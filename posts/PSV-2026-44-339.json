@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"Use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is seeking three Environmental Officer Production Grade A: Environmental Impact Assessment (EIA) professionals to work in Bloemfontein. These are permanent positions that involve managing environmental impact assessments and providing technical support to stakeholders.",
   "role": "The Environmental Officer will handle EIA applications, provide technical and procedural advice, attend Environmental Management Committee meetings, and develop environmental advice notes. They will also conduct site inspections, draft environmental authorizations, and ensure all EIA projects are completed within legal timeframes. The role includes administrative tasks and supporting cross-functional environmental management activities.",
   "requirements": "Applicants must hold a Bachelors’ Degree in Natural Science, Environmental Science, Management, or an environmental-related field, as recognised by SAQA. They must have a minimum of 1 year of experience in environmental management. Good communication and report writing skills are essential, as is computer literacy. A valid driver’s license is required. Registration as an EAP Candidate with EAPASA is an added advantage, as is having handled at least 2 EIA applications.",
@@ -20,5 +17,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

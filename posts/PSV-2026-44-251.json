@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Water and Sanitation is seeking a Control Survey Technician Grade A to work in the Infrastructure Management section. The position is based in Port Elizabeth/Gqeberha, Eastern Cape, and involves conducting various types of surveys for infrastructure projects.",
   "role": "The Control Survey Technician Grade A will perform precise engineering surveys to monitor deformation and settlement of structures. They will also conduct topographic and detailed surveys for design and construction purposes. The role includes hydrographic surveys to determine water capacity and process echo soundings. The technician will carry out cadastral surveys to establish servitudes and purchase lines. They will use computer equipment to create maps and reports. The role requires traveling away from the office and covering long distances. The technician will plan, execute, supervise, and evaluate different survey types, including deformation, tacheometrical, hydrographic, aerial, cadastral, and ground control surveys. They will also conduct GPS static and kinematic surveys and process the data. The technician will train and supervise other survey staff, compile specifications for equipment procurement, manage equipment maintenance, and transfer responsibilities to the Agency.",
   "requirements": "The candidate must hold a National Diploma in Surveying or a relevant qualification. They must have 6 years of technical survey experience after completing their qualification. Professional registration as a Surveyor with the South African Geomatics Council under the Act of 1984 is required. A valid code EB driver’s license that is unexpired must be disclosed. The candidate should possess project management and planning skills, supervisory skills, financial management skills, and good interpersonal skills. They must have strong written and verbal communication abilities and be physically fit. Computer literacy is preferred, particularly in MS Excel, MS Word, and MS Power Point. Knowledge of CAD and survey calculation packages such as Arc GIS, Model Maker, HYPACK, and Trimble business Centre is required. Practical experience in precise engineering surveys, topographic surveys, hydrographic surveys, and cadastral surveys is necessary. The candidate must be fully conversant with GPS and other survey equipment like total stations and levels. Good leadership qualities are essential. A valid skipper’s license category R for power-driven vessels is an added advantage.",
@@ -20,5 +17,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

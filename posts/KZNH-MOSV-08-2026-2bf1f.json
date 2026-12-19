@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"Use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health in KwaZulu-Natal is seeking an Operational Manager Specialty (Paediatric) to work at Mosvold District Hospital. This is a permanent position that involves managing and coordinating paediatric care within the hospital's facilities.",
   "role": "The Operational Manager Specialty (Paediatric) will be responsible for coordinating specialised nursing care, ensuring compliance with legal and professional standards, and managing resources efficiently. They will also oversee staff development, manage risks in the paediatric unit, and contribute to quality improvement initiatives. The role includes participating in multidisciplinary teams, maintaining a safe environment, and providing leadership in training and development.",
   "requirements": "The candidate must hold a Matric Certificate or Senior certificate. A Diploma or Degree in General Nursing and Midwifery is required, along with a post-basic nursing qualification in Child Nursing Science, accredited by the South African Nursing Council, with a duration of at least one year. They must have a minimum of 9 years of appropriate experience as a registered Professional Nurse with SANC, with at least 5 years of that experience after obtaining the post-basic qualification in Child Nursing Science. A 2027 Annual Practising Certificate with SANC is also required. Proof of current and previous work experience, endorsed by the Human Resource Office, is mandatory. A Diploma in Nursing Management is an added advantage. Computer literacy is necessary, along with knowledge of the Public Service Act, regulations, and policies, as well as SANC rules and regulations. The candidate must have knowledge of nursing care delivery approaches and possess good communication, organisational, leadership, interpersonal, problem-solving, conflict management, supervisory, and decision-making skills. They should also have knowledge and experience in implementing Batho Pele Principles, Patients’ Rights Charter, and code of conduct. High levels of integrity and professionalism are essential, along with teaching and supervisory skills.",
@@ -27,5 +24,6 @@
    "Knowledge of Public Service Act, regulations and policies"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

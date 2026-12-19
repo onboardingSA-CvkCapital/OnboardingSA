@@ -2,46 +2,22 @@
  "id": "PSV-2026-44-261",
  "hash": "5045dd0deb5bbf02",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-19",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: No experience is mentioned.",
-  "not supported by the advert: No compulsory registration is required.",
-  "not supported by the advert: No licence is needed.",
-  "not supported by the advert: No specific place of residence is mentioned.",
-  "not supported by the advert: No age is specified."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Water and Sanitation is hiring a Human Resource Clerk Production in Pretoria Head Office. The role involves providing administrative and clerical support in human resources.",
-  "read_first": "Applicants must have a Senior/Grade 12 certificate or relevant qualification. No experience is mentioned. No compulsory registration is required. No licence is needed. No specific place of residence is mentioned. No age is specified.",
-  "duties": [
-   "Provide clerical support in human resources.",
-   "Assist with appointments, probation, translations, transfers, and salary progressions.",
-   "Handle salary-related enquiries.",
-   "Support HR administration from internal and external stakeholders.",
-   "Update personal information on PERSAL.",
-   "Draft routine correspondences.",
-   "Implement HR policies and guidelines."
-  ],
-  "requirements": [
-   "A Senior/Grade 12 certificate or relevant qualification.",
-   "Computer literacy with proficiency in Microsoft Office applications.",
-   "Good communication skills (verbal and written).",
-   "Sound organisational and administrative skills.",
-   "Ability to work under pressure and meet deadlines.",
-   "Ability to maintain confidentiality and work effectively both independently and in a team.",
-   "Client orientation and customer focus.",
-   "Knowledge of the Public Services Act, Public Services Regulation, HR prescripts and PERSAL system."
-  ],
+ "problems": [],
+ "post": {
+  "intro": "The Department of Water and Sanitation is seeking a Human Resource Clerk Production to join its team in the Pretoria Head Office. This permanent position is part of the Corporate Support Services Chief Directorate, specifically within the Human Resources Management Directorate. The role involves providing clerical and administrative support to human resource operations within the department.",
+  "role": "The Human Resource Clerk Production will perform a range of administrative tasks related to human resource management. This includes supporting appointment and probation processes, handling translations, transfers, and pay progression on the PERSAL system. The role also involves attending to salary and HR administration enquiries from both internal and external stakeholders. The individual will be responsible for maintaining accurate records on the PERSAL system and updating personal information. They will also draft routine correspondences and ensure the effective implementation of HR policies and guidelines.",
+  "requirements": "The candidate must hold a Senior/Grade 12 certificate or a relevant qualification. They should demonstrate computer literacy with proficiency in Microsoft Office applications. Good communication skills, both verbal and written, are essential. The role requires strong organisational and administrative abilities. The individual must be able to work under pressure and meet deadlines. They should also be capable of maintaining confidentiality and working effectively both independently and as part of a team. Client orientation and customer focus are important. Knowledge of the Public Services Act, Public Services Regulation, HR prescripts, and the PERSAL system is required.",
+  "apply": "Interested candidates are required to apply online via the link https://erecruitment.dws.gov.za/. Applications must include the reference number 211226/26. The closing date for submissions is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "rules": 4
+ "draft": null,
+ "rules": 7
 }

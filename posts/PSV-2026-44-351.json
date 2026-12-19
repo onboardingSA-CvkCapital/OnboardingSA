@@ -2,41 +2,22 @@
  "id": "PSV-2026-44-351",
  "hash": "807adc484f05b578",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-19",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Prepare budgets",
-  "not supported by the advert: Compare spending with budgets",
-  "not supported by the advert: Track variances in budgets"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring State Accounting Clerk posts. These are permanent roles based in Glen Financial and Management Accounting.",
-  "read_first": "Applicants must have a grade 12 certificate or equivalent. No experience is required.",
-  "duties": [
-   "Record financial transactions",
-   "Handle salary advices",
-   "Manage cash payments",
-   "Prepare budgets",
-   "Compare spending with budgets",
-   "Track variances in budgets",
-   "Process electronic banking",
-   "Maintain accounting records",
-   "Prepare journals",
-   "Support management accounting"
-  ],
-  "requirements": [
-   "Grade 12 certificate or equivalent",
-   "No experience required"
-  ],
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is seeking four State Accounting Clerk positions to be based in Glen Financial and Management Accounting. These are permanent roles that involve handling financial and accounting tasks within the department.",
+  "role": "The State Accounting Clerk will be responsible for processing financial transactions, including receiving and verifying invoices, capturing payments, and filing documents. They will also support salary administration by processing salary advices and managing deductions. Additionally, they will assist with bookkeeping tasks, such as recording debtors and creditors, clearing suspense accounts, and compiling journals. The role also includes providing budget support by collecting information, comparing expenditure against budgets, and identifying variances.",
+  "requirements": "Applicants must hold a grade 12 certificate or an equivalent qualification. No specific work experience is required for this position. The advert does not mention any additional qualifications, licences, or skills as compulsory. However, it is implied that candidates should have basic knowledge of financial accounting and bookkeeping principles to perform the duties effectively.",
+  "apply": "Applicants should submit their applications through the e-Recruitment System at https://www.erecruitment.fs.gov.za. The reference number to quote is SAC/2026. Applications must be submitted by 16h00 on 23 December 2026. Candidates are required to use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "rules": 4
+ "draft": null,
+ "rules": 7
 }

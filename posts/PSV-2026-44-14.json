@@ -4,17 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: The advert does not specify the exact responsibilities related to the implementation of appointments, transfers, and termination of services.",
-  "not supported by the advert: It also does not mention the exact nature of the duties involving the auditing of personnel and leave files, pension administration, and amendments to establishment.",
-  "not supported by the advert: The advert does not state whether the experience must be in a specific sector or type of organisation.",
-  "not supported by the advert: It also does not clarify the process for submitting the Z83 form or the detailed CV, nor does it specify the format or content required for these documents."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Civilian Secretariat for Police Service is seeking a Human Resource Practitioner to work in Pretoria, Gauteng. This is a permanent position that involves managing various human resource functions within the department.",
   "role": "The Human Resource Practitioner will be responsible for implementing recruitment and selection processes, preparing advertisements, and coordinating shortlisting and interviews. They will also support the processing of candidate submissions, manage leave administration, and ensure compliance with conditions of service. Additional duties include auditing personnel files, handling pension administration, and maintaining accurate records on PERSAL.",
   "requirements": "Applicants must hold an undergraduate qualification at NQF level 6 in Human Resources Management, Human Resource Development, Public Administration, Public Management, or Industrial Psychology. They should have 2 to 3 years of experience in a human resource management or development environment. Knowledge of human resource systems and processes, including recruitment, selection, and employee benefits administration, is essential. Familiarity with PERSAL, including an introduction to PERSAL certificate, is required. Understanding of public service legislative frameworks and human resources prescripts is also necessary. Good interpersonal and communication skills, along with strong report writing and organisational abilities, are compulsory. Problem-solving and decision-making skills are required. Knowledge of public service legislative frameworks and human resources prescripts is necessary.",
@@ -24,5 +18,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

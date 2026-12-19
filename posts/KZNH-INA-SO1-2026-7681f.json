@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"Use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health in KwaZulu-Natal is seeking a Health and Safety Officer (Level8) to work at Inanda C Community Health Centre. This is a permanent position that involves ensuring health and safety standards are met within the institution.",
   "role": "The Health and Safety Officer will identify potential risks that could lead to injury, disability, or death, and report these to the Assistant Director. They will also assist in developing policies and protocols for health and safety training programs. The role includes conducting safety audits, ensuring compliance with health and safety regulations, and maintaining relevant health and safety committees. The officer will also submit required reports to the Districts and Head Office on time.",
   "requirements": "The candidate must have a Senior Certificate or Grade 12 or equivalent. They must also hold an appropriate degree or National Diploma in Safety Management or Environmental Health, or a B Tech degree in the same fields. Current registration with the HPCSA and SACPCMP is required. A minimum of three years’ experience as a Safety Officer is necessary. Proof of previous and current work experience, endorsed by HR, is also required. A valid driver’s license is compulsory. Knowledge of Occupational Health and Safety legislation, hazard identification, and control is needed. The candidate should have good communication skills and the ability to work in a multidisciplinary team. They must also possess computer literacy and knowledge of Public Service Legislation, Regulation, and Policies.",
@@ -20,5 +17,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

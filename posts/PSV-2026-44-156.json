@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The National Prosecuting Authority is seeking three Head Control Prosecutor 2 candidates to work in different locations across the Free State and Limpopo provinces. These are permanent positions that involve managing and guiding legal proceedings in regional and district courts.",
   "role": "The Head Control Prosecutor 2 will oversee and train prosecutors, review case dockets, and decide on the initiation and conduct of criminal proceedings. They will prepare cases for court, draft charge sheets, and present the State’s case in court. They will also manage court and case flow independently, assist in staff performance assessments, and ensure all duties are carried out in line with the National Prosecuting Authority’s policies and directives.",
   "requirements": "Applicants must hold an LLB qualification. Those seeking promotion should have any appropriate legal qualification. They must have at least 4 years of legal experience after obtaining their qualification. Demonstrable competency in acting independently, professionally, and with credibility is required. They should be proficient in prosecuting and litigation, guiding investigations, and giving instructions in complex common law and statutory offences in lower courts. They must be able to draft complex charge sheets and court documents. Good management and administrative skills are essential, along with general computer literacy, including expertise in Microsoft Word, PowerPoint, Excel, and Outlook. High reliability, tact, discretion, and the ability to handle confidential matters are also required. Knowledge of relevant legislation, policies, and procedures in the public sector is necessary.",
@@ -21,5 +18,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }
