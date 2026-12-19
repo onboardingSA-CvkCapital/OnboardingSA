@@ -4,22 +4,21 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "runs": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the requirements paragraph leaves out: APC. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health in KwaZulu-Natal is seeking an Enrolled Nursing Assistant to work at Townhill Hospital. The role involves providing nursing care and supporting patient needs in a hospital setting. This is a permanent position with a salary of R181,230 per year.",
-  "role": "The Enrolled Nursing Assistant will support patients by maintaining their nutritional status and assisting with elimination processes. They will measure and record vital signs, report any abnormalities to a supervisor, and provide health education based on their knowledge. The role also includes using medical equipment safely, ensuring a safe environment for patients, and keeping accurate records. The assistant will participate in continuous professional development training and uphold infection prevention standards.",
-  "requirements": "Applicants must hold a Senior certificate, National Senior Certificate, or Matric, along with a SANC enrolment certificate as an Enrolled Nursing Assistant. They must also have a current South African Nursing Council receipt for 2026. For Grade 1, no experience is required. Grade 2 requires a minimum of ten years of relevant experience as an Enrolled Nursing Assistant, with a certificate of service endorsed by HR. Grade 3 requires twenty years of relevant experience, also with a certificate of service endorsed by HR. Knowledge of nursing legislation, legal and ethical practices, and the Batho Pele Principles and Patient’s Rights Charter is compulsory. Good interpersonal and communication skills are also required.",
-  "apply": "Applications should be sent to the Human Resource Department at Townhill Hospital, Private Bag x 400, Pietermaritzburg 3200, with attention to the Assistant Director:HRM. Include the reference number THH01/2026 and use the new Z83 form with a detailed CV. The closing date for applications is 28 December 2026.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking an Enrolled Nursing Assistant to work at Townhill Hospital. This is a permanent position that involves providing quality nursing care and supporting patient needs in a healthcare setting.",
+  "role": "The Enrolled Nursing Assistant will provide nursing care as directed by the scope of practice, assist with maintaining patients' nutritional status and elimination processes, and measure, interpret, and record vital signs. They will also provide health education, use equipment safely, maintain a therapeutic environment, follow infection prevention protocols, keep accurate records, and participate in continuing professional development training.",
+  "requirements": "Applicants must hold a Senior certificate, National Senior Certificate, or Matric, along with a SANC enrolment certificate as an Enrolled Nursing Assistant. They must also have a current South African Nursing Council receipt for 2026 Annual Professional Competence (APC). For Grade 1, no experience is required. Grade 2 requires a minimum of ten years of appropriate experience as an Enrolled Nursing Assistant after registration with SANC, with a certificate of service endorsed by HR as proof. Grade 3 requires a minimum of twenty years of appropriate experience with the same certificate of service. Applicants must understand nursing legislation and legal and ethical practices, have good interpersonal and communication skills, and possess knowledge of nursing practice standards, Batho Pele Principles, and the Patients’ Rights and responsibilities charter.",
+  "apply": "Applications should be forwarded to the Human Resource Department at Townhill Hospital, Private Bag x 400, Pietermaritzburg 3200, with attention to the Assistant Director:HRM. Include the reference number THH01/2026 and use the new Z83 form with a detailed CV. The closing date for applications is 28 December 2026.",
   "documents": [
-   "new Z83 form",
+   "Z83 form",
    "detailed CV"
   ]
  },
+ "draft": null,
  "rules": 7
 }

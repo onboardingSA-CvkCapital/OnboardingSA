@@ -4,19 +4,16 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "runs": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"The Department reserves the right not to make an appointment.\" is copied from the advert: say it in your own words",
-  "the requirements paragraph leaves out: 5 years, SDI. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Forestry, Fisheries and the Environment is seeking a Director: National Infrastructure Projects to be based in Pretoria, Gauteng. This is a permanent position that involves managing and overseeing national infrastructure projects with a focus on environmental decision-making and sustainable development.",
-  "role": "The Director will be responsible for overseeing, processing, and reviewing national infrastructure applications within regulated time frames. They will ensure the implementation and promotion of integrated environmental decision-making, manage the processing of NEMA Section 30A directives and Initial Environmental Evaluation applications, and respond to queries from the Minister, PAIA, Parliament, and other relevant bodies. The role also involves reviewing and improving Integrated Environmental Management tools to support sustainable development.",
-  "requirements": "The candidate must hold an undergraduate qualification at NQF7 level in Natural Science or a relevant field as recognised by SAQA. They must have at least five years of experience in middle or senior managerial roles. Completion of the Senior Management Pre-entry Programme, endorsed by the National School of Government (NSG), is compulsory. Registration with the Environmental Assessment Practitioners Association of South Africa (EAPASA) as a practicing Environmental Assessment Practitioner is also required. Advanced knowledge of implementing Integrated Environmental Management tools and reviewing environmental impact assessment applications is necessary. The candidate must demonstrate thorough understanding of environmental management, planning, and legislation, as well as skills in strategic planning, budgeting, HR management, and policy formulation. They should also possess strong analytical, research, and project management abilities. Computer proficiency and the ability to conduct in-house training for subordinates are essential. Additional competencies include advanced negotiation skills, leadership, stakeholder engagement, public relations, and problem-solving. The role demands excellent communication skills, both written and verbal, and the ability to work under pressure and long hours.",
-  "apply": "Applications must be submitted online via the link: https://erecruitment.environment.gov.za/. The reference number to quote is RSCM42/2026. The closing date is 28 December 2026 at 16:00. Applicants must complete the Z83 form and attach a detailed CV with at least three contactable references. Shortlisted candidates will need to provide certified copies of qualifications, identity documents, and a driver’s license on the day of the interview. Foreign qualifications must be evaluated by SAQA. The Department reserves the right not to make an appointment.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Forestry, Fisheries and the Environment is seeking a Director: National Infrastructure Projects to join its team in Pretoria, Gauteng. This is a permanent position that involves managing and overseeing national infrastructure projects with a focus on environmental compliance and sustainable development.",
+  "role": "The Director will be responsible for overseeing, processing, and reviewing national infrastructure applications within regulated time frames. They will ensure the implementation and promotion of integrated environmental decision-making, and manage the processing of NEMA Section 30A directives and Initial Environmental Evaluation applications. The role also involves responding to queries from the Minister, PAIA, Parliament, and other stakeholders in a timely manner.",
+  "requirements": "The candidate must hold an undergraduate qualification at NQF7 level in Natural Science or a relevant field as recognised by SAQA. They must have at least five years of experience in middle or senior managerial roles. Completion of the Senior Management Pre-entry Programme by the National School of Government (NSG) is compulsory. Registration with the Environmental Assessment Practitioners Association of South Africa (EAPASA) as a practicing Environmental Assessment Practitioner is also required. Knowledge of advanced Integrated Environmental Management tools, environmental impact assessment applications, and environmental management and planning is essential. The candidate must also demonstrate skills in policy formulation, negotiation, financial management, and project management. Additional competencies include strategic capability, leadership, stakeholder engagement, public relations, and service delivery innovation (SDI).",
+  "apply": "Applications must be submitted online via the link: https://erecruitment.environment.gov.za/. The reference number to quote is RSCM42/2026. The closing date is 28 December 2026 at 16:00. Applicants must complete the Z83 form and attach a detailed CV with at least three contactable references. Shortlisted candidates will need to provide certified copies of qualifications, identity documents, and a driver’s license on the day of the interview. Foreign qualifications must be evaluated by SAQA. All applications must be submitted through the official link, and late applications will not be accepted.",
   "documents": [
    "Z83 form",
    "detailed CV",
@@ -25,5 +22,6 @@
    "driver’s license"
   ]
  },
+ "draft": null,
  "rules": 7
 }

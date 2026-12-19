@@ -3,23 +3,21 @@
  "hash": "2806d99798967567",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "runs": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"Candidates may be subjected to a skills and knowledge test.\" is copied from the advert: say it in your own words",
-  "the requirements paragraph leaves out: 1 year. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Water and Sanitation is seeking a General Stores Assistant to work in Potchefstroom, North West. This is a permanent position that involves managing stock and supporting operations within the Water Resource Infrastructure Operations and Maintenance Directorate.",
   "role": "The General Stores Assistant will be responsible for receiving and distributing stock and materials, managing stock issuing and control, maintaining accurate documentation and reporting, ensuring safe and organised storage, and coordinating stock logistics to support operations.",
-  "requirements": "The candidate must have a relevant NQF Level 1 qualification. A Senior/Grade 12 certificate is an added advantage. One year of experience in a store’s or warehouse environment is required. Knowledge of health and safety procedures is compulsory. The candidate must also have knowledge of stores maintenance, receiving and issuing practices. A basic understanding of Government legislation is necessary. Good written and verbal communication skills are required. The ability to work under supervision, independently, in a team, and under pressure is essential. A valid driver’s license is an added advantage.",
-  "apply": "Applications must be submitted online via the link https://erecruitment.dws.gov.za/. Include the reference number 211226/38 when applying. The closing date is 21 December 2026. Use the new Z83 form and attach a detailed CV. Candidates may be subjected to a skills and knowledge test.",
+  "requirements": "Applicants must have a relevant NQF Level 1 qualification. A Senior/Grade 12 certificate is an added advantage. One year of experience in a store’s or warehouse environment is required. Knowledge of health and safety procedures, stores maintenance, receiving and issuing practices, and Government legislation is compulsory. Good written and verbal communication skills are needed, along with the ability to work under supervision, independently, in a team, and under pressure. A valid driver’s license is an added advantage.",
+  "apply": "Applications should be submitted online via the link https://erecruitment.dws.gov.za/. Include the reference number 211226/38 when applying. The closing date for applications is 21 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "detailed CV"
   ]
  },
+ "draft": null,
  "rules": 7
 }

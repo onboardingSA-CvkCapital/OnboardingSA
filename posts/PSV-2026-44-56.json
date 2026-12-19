@@ -3,24 +3,22 @@
  "hash": "a84954498c3ff747",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "runs": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the requirements paragraph leaves out: SAQA, BCEA. Explain every requirement in the advert.",
-  "the email Jobs-CF19@labour.gov.za. is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Employment and Labour is seeking a Senior Practitioner: Medical Payments to work at the Compensation Fund in Pretoria, Gauteng. This is a permanent position that involves managing and processing medical payments in line with specific regulations and guidelines.",
-  "role": "The Senior Practitioner: Medical Payments will be responsible for coordinating and monitoring the processing of medical invoices, ensuring they comply with relevant rules and codes. They will review invoices to confirm they match Gazetted codes and Billing Rules, authorise payments, and handle urgent queries. The role also involves managing resources and overseeing financial activities.",
-  "requirements": "Applicants must hold an undergraduate qualification at NQF Level 6 in fields such as Accounting, Finance, Informatics, Business Management, or Health-related disciplines like Nursing or Occupational Therapy. They must have a minimum of 2 years’ experience, with 1 year specifically at the Practitioner level in financial services, medical aid, or claims processing. Knowledge of Compensation Fund objectives, medical anatomy, customer service principles, COIDA medical tariffs, and relevant legislation is essential. Skills in clinical excellence, advisory, information analysis, financial account management, digital acumen, clinical risk mitigation, and quality assurance are required. Familiarity with the Basic Conditions of Employment Act, COIDA, Public Service Act, PFMA, and National Treasury Regulations is compulsory. Knowledge of Batho Pele Principles, operations systems, and risk awareness is also necessary.",
-  "apply": "Interested candidates should apply by submitting their applications to Jobs-CF19@labour.gov.za. The reference number to include is HR 5/1/2/3/49. Applications must be submitted by 21 December 2026 at 16:00 for walk-ins or 23:59 for online submissions. Use the new Z83 form and attach a detailed CV.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Employment and Labour is seeking a Senior Practitioner: Medical Payments to work at the Compensation Fund in Pretoria, Gauteng. This is a permanent position that involves managing and processing medical payments in accordance with relevant legislation and guidelines.",
+  "role": "The Senior Practitioner: Medical Payments will be responsible for coordinating, monitoring and evaluating the processing of medical invoices received. They will review these invoices to ensure they align with Gazetted codes, Billing Rules and COIDA. The role also involves coordinating financial activities, authorising payments, attending to urgent queries and managing resources effectively.",
+  "requirements": "Applicants must hold an undergraduate qualification at NQF Level 6, as recognized by SAQA, in fields such as Accounting, Finance, Informatics, Business Management, Operations Management, Public Administration, Health-related disciplines like Nursing, Occupational Therapy or Physiotherapy. They must have a minimum of 2 years’ functional experience, with 1 year specifically at Practitioner level within financial services, medical aid or claims processing environments. Knowledge of Compensation Fund objectives and business functions is compulsory, as is understanding of Biology and medical anatomy. Applicants must also be familiar with the Batho Pele Principles, operations systems, risk awareness, COIDA medical tariffs, and the Basic Conditions of Employment Act (BCEA). Legislative knowledge is required in areas such as COIDA, the Public Service Act, PFMA and National Treasury Regulations. Essential skills include Clinical Excellence and advisory, Information Analysis and Interpretation, Financial Account Management, Digital Acumen and Medical Systems, Clinical Risk Mitigation, Clinical Coding, and Quality assurance and improvements.",
+  "apply": "Applications should be directed to Jobs-CF19@labour.gov.za with the reference number HR 5/1/2/3/49 quoted. The closing date is 21 December 2026 at 16:00 for walk-in applications and 23:59 for online submissions. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ]
  },
+ "draft": null,
  "rules": 7
 }
