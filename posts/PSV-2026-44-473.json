@@ -2,45 +2,25 @@
  "id": "PSV-2026-44-473",
  "hash": "12d3c30db4903ff4",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Director: Stakeholder Engagement and Capacity Development in Polokwane. The role involves managing human settlements programs and coordinating stakeholder engagements.",
-  "read_first": "Applicants must have a Matric plus an undergraduate qualification (NQF Level 7) in Human Settlements/Social Sciences/Public Management/Administration or related. They must have at least 5 years’ experience at middle/senior managerial level. A valid driver’s license is required, except for persons with disability. SMS Pre-Entry (Nyukela) Certificate is compulsory.",
-  "duties": [
-   "Oversee contractor capacity development programs.",
-   "Manage human settlements accreditation.",
-   "Develop human settlements research papers and policies.",
-   "Undertake needs analysis.",
-   "Monitor and evaluate human settlements programs.",
-   "Coordinate stakeholder engagements.",
-   "Facilitate consumer education in municipalities.",
-   "Manage financial, human and physical resources."
-  ],
-  "requirements": [
-   "Matric plus an undergraduate qualification (NQF Level 7) in Human Settlements/Social Sciences/Public Management/Administration or related as recognized by SAQA.",
-   "At least 5 years’ experience at middle/senior managerial level within the environment.",
-   "Valid driver’s license (with exception of person with disability).",
-   "SMS Pre-Entry (Nyukela) Certificate prior to appointment.",
-   "Sound and in-depth knowledge of relevant prescripts.",
-   "Application of the legislative framework governing the public service e.g. Public Service Act.",
-   "Labour Relation Act, PFMA.",
-   "Knowledge on the relevant policies/prescripts and procedures etc. Batho Pele principles application.",
-   "Public Service Regulation.",
-   "Public Service Act, Housing Act, Housing Code.",
-   "Breaking New Ground Policies.",
-   "Housing Research and Policy Development."
-  ],
+ "problems": [
+  "\"knowledge of relevant prescripts application of the legislative framework governing\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: SDI. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is seeking a Director for Stakeholder Engagement and Capacity Development in Polokwane. This is a permanent position that involves managing and coordinating various human settlements initiatives and stakeholder interactions.",
+  "role": "The Director will oversee and manage the contractor capacity development program, human settlements accreditation, research papers, policy development, and consumer education in municipalities. They will also ensure the monitoring and evaluation of human settlements programs. The role includes facilitating stakeholder engagements, developing research papers and policies, conducting needs analysis, and managing financial, human, and physical resources.",
+  "requirements": "Applicants must have a Matric certificate along with an undergraduate qualification at NQF Level 7 in Human Settlements, Social Sciences, Public Management, Administration, or a related field as recognized by SAQA. They must have at least 5 years of experience in a middle or senior managerial role within the environment and hold a valid driver’s license, except for persons with disabilities. A SMS Pre-Entry (Nyukela) Certificate is required before appointment. Competencies include sound knowledge of relevant prescripts, application of the legislative framework governing the public service, such as the Public Service Act, Labour Relations Act, PFMA, and understanding of policies and procedures. Batho Pele principles, project management, customer care, and public service regulations are also essential. Additional competencies include strategic capacity and leadership, programme and project management, people management and empowerment, financial management, change management, service delivery innovation, problem-solving analysis, client orientation, workshop facilitation, policy development, communication skills, and research capabilities.",
+  "apply": "Applications should be submitted online via http://erecruitment.limpopo.gov.za or delivered in person to the Registry Office at 28 Market Street, Polokwane, on the first floor by 16h00 each day. Alternatively, applications can be sent by post to The Director: HRMA&EW; Department of Co-Operative Governance, Human Settlements and Traditional Affairs, Private Bag X9485, Polokwane, 0700. The reference number to include is COGHSTA 47/26. Applications must use the new Z83 form and include a detailed CV. The closing date is 30 December 2026.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

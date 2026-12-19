@@ -2,47 +2,24 @@
  "id": "PSV-2026-44-714",
  "hash": "b83e1bc403ca7a6c",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is looking for a Deputy Director: Property and Facilities Management. The post is based in Waterberg District, Limpopo and is permanent.",
-  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF Level 6 in Real Estate/BSc Property Studies /Property Valuation. They must have 5 years’ experience in property management with at least 3 years at Junior management /ASD level. A valid driver’s license is required, except for applicants with disabilities.",
-  "duties": [
-   "Manage land management matters.",
-   "Facilitate land acquisition processes.",
-   "Manage identification, verification and gather documentation for property.",
-   "Participate in integrated development planning.",
-   "Manage, maintain and update property assets register.",
-   "Manage and administer property systems.",
-   "Manage and facilitate vesting of district property and land.",
-   "Manage and facilitate disposal of state land.",
-   "Manage and facilitate transfers.",
-   "Manage and provide residential accommodation."
-  ],
-  "requirements": [
-   "Grade 12/Matric certificate.",
-   "Qualification at NQF Level 6 in Real Estate/BSc Property Studies /Property Valuation as recognized by SAQA. 5 years’ experience in property management environment.",
-   "At least 3 years at Junior management /ASD level.",
-   "Valid driver’s license.",
-   "Knowledge of relevant Public Service Acts, regulations and frameworks.",
-   "Knowledge and understanding of policy analysis, development and interpretation.",
-   "Government Immovable Asset Management Act of 2007.",
-   "Provincial Infrastructure Delivery Management System.",
-   "Provincial Land Administration Act, 1998.",
-   "Spatial Planning and Land Use Management Act, 2013.",
-   "Strategic capability and leadership.",
-   "Problem solving and analysis, decision making, team leadership, creativity, financial management."
-  ],
+ "problems": [
+  "\"12/Matric certificate and a qualification at NQF Level 6 in\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure in Limpopo is seeking a Deputy Director for Property and Facilities Management. The role is based in the Waterberg District and involves managing property and facilities across the district. The position is permanent and offers a salary of R932,292 per year.",
+  "role": "The Deputy Director will oversee land management matters, including facilitating land acquisition processes and managing property assets. They will also handle residential accommodation, rental collection, and municipal levies. Additionally, they will manage facilities services such as physical security, waste management, and cleaning. The role involves budget management, staff performance evaluation, and ensuring compliance with relevant legislation and policies.",
+  "requirements": "Applicants must hold a Grade 12/Matric certificate and a qualification at NQF Level 6 in Real Estate, BSc Property Studies, or Property Valuation, as recognized by SAQA. They must have 5 years of experience in property management, with at least 3 years in a junior management or ASD role. A valid driver’s license is required, except for applicants with disabilities. Knowledge of relevant Public Service Acts, regulations, and frameworks is essential, including the Government Immovable Asset Management Act of 2007, Provincial Infrastructure Delivery Management System, Provincial Land Administration Act, 1998, and Spatial Planning and Land Use Management Act, 2013. Skills in strategic capability, leadership, problem solving, financial management, and communication are compulsory. Computer skills and people management are also required.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za. They may also hand deliver or post applications to the Department of Public Works, Roads and Infrastructure. For Waterberg District, the address is Private Bag X1028, Modimolle, 0510, or hand deliver at Cnr. Thabo Mbeki & Elias Motsoaledi Street. The reference number to quote is S.4/3/3/156. Applications must be submitted by 30 December 2026 at 16h30. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 3
+ "rules": 7
 }

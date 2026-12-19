@@ -2,48 +2,25 @@
  "id": "PSV-2026-44-20",
  "hash": "76aad71e0532be5e",
  "model": "qwen3:8b",
- "written": "2026-12-15",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Cooperative Governance is hiring a Director: Information and Knowledge Management in Pretoria. The role involves managing knowledge and information strategies for the department and its provinces.",
-  "read_first": "Applicants must have an Undergraduate qualification in Information Science/Information Systems/Knowledge Management or equivalent at NQF Level 7. They must have 5 years of relevant managerial experience. A valid driver’s license is required. Intensive travelling is needed.",
-  "duties": [
-   "Oversee the development of knowledge management strategy.",
-   "Oversee the development of knowledge management processes.",
-   "Oversee the development of knowledge management frameworks.",
-   "Oversee coordination of case studies and best practices.",
-   "Oversee facilitation of knowledge sharing.",
-   "Support information sharing activities.",
-   "Monitor knowledge management tools.",
-   "Develop guidelines for knowledge management.",
-   "Coordinate documentation of lessons learned.",
-   "Support implementation of KM strategies."
-  ],
-  "requirements": [
-   "Undergraduate qualification in Information Science/Information Systems/Knowledge Management or equivalent at NQF Level 7 as recognised by SAQA. 5 years relevant experience at middle/senior managerial level in the relevant field.",
-   "Proficiency in Microsoft Office packages (MS Word, MS PowerPoint, MS Teams, MS Excel and Outlook etc.).",
-   "Nyukela Senior Management Pre-Entry Programme must be completed before appointment to the post.",
-   "A valid driver’s license.",
-   "Intensive travelling.",
-   "Strategic Capacity and Leadership.",
-   "People Management and Empowerment.",
-   "Programme and Project Management.",
-   "Financial Management.",
-   "Change Management.",
-   "Knowledge Management.",
-   "Service Delivery Innovation."
-  ],
+ "problems": [
+  "\"equivalent qualification at NQF Level 7 as recognised by SAQA.\" is copied from the advert: say it in your own words",
+  "the email dcog21@tttrecruitment.co.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Cooperative Governance is seeking a Director for Information and Knowledge Management to work in Pretoria, Gauteng. This is a permanent position that involves managing knowledge and information across the department, provinces and municipalities.",
+  "role": "The Director will be responsible for developing and implementing knowledge management strategies, processes and frameworks. They will also coordinate the documentation of case studies and best practices, and support the sharing of knowledge and information. The role requires overseeing the development of guidelines and tools for various levels of government and ensuring effective knowledge management practices are in place.",
+  "requirements": "The candidate must hold an Undergraduate qualification in Information Science, Information Systems or Knowledge Management, or an equivalent qualification at NQF Level 7 as recognised by SAQA. They must have 5 years of relevant experience at middle or senior managerial level. Proficiency in Microsoft Office packages is required, as well as completion of the Nyukela Senior Management Pre-Entry Programme before appointment. A valid driver’s license is compulsory, and the role involves intensive travelling. Core competencies include strategic leadership, people management, programme and project management, financial management, change management, knowledge management, service delivery innovation, problem solving, communication, and client orientation. Technical skills should include extensive knowledge in information management, information database systems and conducting information searches.",
+  "apply": "Applications must be submitted electronically via email to dcog21@tttrecruitment.co.za. The reference number to quote is D-IKM/01. The closing date is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

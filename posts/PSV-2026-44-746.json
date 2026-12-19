@@ -2,45 +2,24 @@
  "id": "PSV-2026-44-746",
  "hash": "aa1e2588dbba5dfd",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring four Personnel Practitioner posts. These are permanent roles based in Waterberg, Sekhukhune and Mopani districts. The job involves managing human resources across different districts.",
-  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 in HRM or related fields. They must have at least 03 years’ experience in HR. A valid driver’s license is required, except for disabled applicants. No specific age or residence is mentioned.",
-  "duties": [
-   "Receive applications and keep records.",
-   "Provide statistics on applications per post.",
-   "Compile scheduling for district posts.",
-   "Administer district selection services.",
-   "Facilitate shortlisting and interviews.",
-   "Administer district appointment services.",
-   "Administer conditions of service.",
-   "Administer employee benefits.",
-   "Facilitate state guarantees.",
-   "Monitor attendance and leave."
-  ],
-  "requirements": [
-   "Grade 12/Matric.",
-   "Qualification at NQF level 6 in HRM or Public Management or Public Administration or Human Resource Training or Human Resource Development as recognized by SAQA.",
-   "At least 03 years’ experience in HR environment.",
-   "Valid driver’s license, with exception for disabled applicants.",
-   "Knowledge of relevant Public Service Acts, regulations and frameworks.",
-   "Knowledge and understanding of policy analysis, development and interpretation.",
-   "Knowledge of PERSAL will be an added advantage.",
-   "Problem solving and analysis, decision making, team leadership, creativity, financial management.",
-   "Customer focus and responsiveness, communication, computer skills, people management.",
-   "Planning and organising, conflict management."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 03 years, HRM. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure in Limpopo is seeking four Personnel Practitioner roles across various districts. These are permanent positions based in Waterberg, Sekhukhune, Mopani and other districts within the province. The role involves managing human resource functions across different areas.",
+  "role": "The Personnel Practitioner will be responsible for handling recruitment processes, including receiving and recording applications, compiling statistics, and organizing selection events. They will also manage employee benefits, monitor attendance and leave, and handle administrative tasks related to appointments and service conditions. The role includes coordinating human resource development, facilitating training and learnerships, and supporting performance management systems. They will also manage employment relations by addressing grievances and organizing labour forums.",
+  "requirements": "Applicants must have a Grade 12/Matric certificate and a qualification at NQF level 6 in Human Resource Management, Public Management, Public Administration, Human Resource Training, or Human Resource Development, as recognized by SAQA. They must have at least three years of experience in a human resource environment. A valid driver’s license is required, except for applicants with disabilities. Knowledge of relevant Public Service Acts, regulations, and frameworks is compulsory. Understanding of policy analysis, development, and interpretation is also required. Knowledge of PERSAL is an added advantage. Problem-solving, decision-making, team leadership, creativity, and financial management skills are essential. Applicants should also demonstrate customer focus, communication skills, computer proficiency, and people management abilities. Planning and organizing skills, along with conflict management, are necessary.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za. They may also submit applications by hand or post to the specified addresses for each district. The closing date is 30 December 2026 at 16h30. Use the new Z83 form and include a detailed CV. Reference numbers to quote are S.4/3/8/162, S.4/3/8/99, and S.4/3/8/152.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

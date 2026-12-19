@@ -1,49 +1,27 @@
 {
  "id": "PSV-2026-44-403",
- "hash": "24cb3930bb7d61a5",
+ "hash": "23d88c8ec2aa1b6c",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring Clinical Nurse Practitioner: Grade 1 nurses in uThukela Health District. These are permanent posts in various health institutions within the district.",
-  "read_first": "Applicants must have a Senior Certificate/Matric. They must have a Degree/Diploma in General Nursing and Midwifery. They must be registered with SANC as a General Nurse, Midwife and Primary Health Care Nurse. They must have at least 14 years of nursing experience after registration. At least 10 of those years must be in a PHC setting. They must have Grade 2.",
-  "duties": [
-   "Communicate with patients, supervisors and other clinicians.",
-   "Assist the unit manager with clinic management.",
-   "Work in a multidisciplinary team to provide good nursing care.",
-   "Promote health for clients and the community.",
-   "Use resources effectively and keep records.",
-   "Plan and organise work for proper nursing care.",
-   "Provide nursing care to improve service delivery.",
-   "Maintain clinical competencies.",
-   "Supervise patients and provide basic needs.",
-   "Ensure quality clinical interventions."
-  ],
-  "requirements": [
-   "Senior Certificate/Matric.",
-   "Degree/Diploma in General Nursing and Midwifery. 1 year post basic qualification in Primary Health Care.",
-   "Registration to practice with SANC as a General Nurse, Midwive and Primary Health Care Nurse.",
-   "At least 4 years appropriate or recognizable experience in nursing after registration.",
-   "Grade 2.",
-   "Senior Certificate/Matric supplied by UMALUSI not statement of symbols.",
-   "Degree/Diploma in Nursing and Midwifery.",
-   "At least 14 years appropriate or recognizable experience in nursing after registration.",
-   "At least 10 years of the period referred above must be appropriate/recognizable experience in PHC setting after obtaining a 1 year post basic qualification in Primary Health Care.",
-   "Knowledge of all applicable legislation and guidelines, including scientific nursing and nursing principles.",
-   "Good interpersonal relationship skills and good listening skills.",
-   "Good communication and problem-solving skills."
-  ],
+ "problems": [
+  "\"qualification in Primary Health Care. Computer literacy with proficiency in\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 10 years, PHC. Explain every requirement in the advert.",
+  "the email UthukelaDistrictHealth.HRJobapplication@kznhealth.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking eight Clinical Nurse Practitioner: Grade 1 professionals to work across various institutions within the uThukela Health District. These are permanent positions that involve providing nursing care and supporting the effective functioning of clinics and health facilities.",
+  "role": "The Clinical Nurse Practitioner will be responsible for delivering nursing care that improves service delivery, working as part of a multidisciplinary team. They will assist in the management of clinics, promote health and prevent illness, and ensure the proper use of resources. The role also involves supervising patients, maintaining clinical records, and participating in programs aimed at reducing disease-related morbidity and mortality. The incumbent will be expected to perform outreach activities and work during extended hours.",
+  "requirements": "Applicants must hold a Senior Certificate/Matric and a Degree or Diploma in General Nursing and Midwifery. They must be registered with SANC as a General Nurse, Midwife, and Primary Health Care Nurse. A minimum of 14 years of appropriate or recognizable experience in nursing after registration is required, with at least 10 of those years in a Primary Health Care setting following a 1-year post-basic qualification in Primary Health Care. Computer literacy with proficiency in MS software applications is an added advantage. Knowledge of all applicable legislation and guidelines, including scientific nursing principles, is compulsory. Good interpersonal, communication, and problem-solving skills are required, along with coordinating and planning abilities. Team building, supervisory, and decision-making skills are also essential. Applicants must demonstrate the ability to work under pressure, meet deadlines, and translate transformation objectives into practical plans.",
+  "apply": "Applications should be sent to The Human Resource Manager at the UThukela Health District Office, either by hand delivering to 32 Lyell Street, Ladysmith 3370, or by email to UthukelaDistrictHealth.HRJobapplication@kznhealth.gov.za. All applications must include the reference number UTHUK 13/2026. The Z83 form and a detailed CV must be submitted. Shortlisted candidates will be required to provide certified copies of qualifications and other documents on the day of the interview. Applications must be received by 23 December 2026.",
   "documents": [
    "Application for Employment form (Z83)",
    "Detailed Curriculum Vitae"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-19"
+ "rules": 7
 }

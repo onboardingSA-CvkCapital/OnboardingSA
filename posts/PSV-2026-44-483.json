@@ -2,43 +2,25 @@
  "id": "PSV-2026-44-483",
  "hash": "1582d1a9e6cd66e8",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is looking for a Deputy Director: Developmental Programmes & RPL in Polokwane. The role involves managing various learning and development programs.",
-  "read_first": "Applicants must have Matric plus an undergraduate qualification (NQF Level 6) in Human Resource Management or related field. They must have at least 5 years’ experience, with 3 years at Assistant Director level. A valid driver’s license is required unless the applicant has a disability.",
-  "duties": [
-   "Develop learnerships and internships policies.",
-   "Review learnerships and internships strategies.",
-   "Manage internship and experiential learning programme.",
-   "Manage learnership programme.",
-   "Manage mentorship program.",
-   "Manage recognition of prior learning programme."
-  ],
-  "requirements": [
-   "Matric plus an undergraduate qualification (NQF Level 6) in Human Resource Management/Human Resource Development/Management of Training/Public Administration or related as recognized by SAQA.",
-   "At least 5 years’ experience within the environment of which 3 years MUST be at Assistant Director/Junior Management level.",
-   "Valid driver’s license.",
-   "Sound and in-depth knowledge of relevant prescripts.",
-   "Application of the legislative framework governing the public service e.g Cabinet EXCO s Decision: Cabinet Minute No 5.5 April 25, 2001.",
-   "Constitution of the Republic of South Africa.",
-   "Growth and Development Summit Agreement, 2003.",
-   "Human Resource Development Strategy.",
-   "Human Resource Development Strategy for the Public Service, 2002-2006.",
-   "National Skills Development Strategy for NSDS 2001-2005.",
-   "National Skills Development Strategy for NSDS 2006-2010.",
-   "Public Service Act 103 of 1994."
-  ],
+ "problems": [
+  "\"in Corporate Services based in Polokwane. This is a permanent\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: EXCO, NSDS. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is seeking a Deputy Director: Developmental Programmes & RPL to work in Corporate Services, based in Polokwane. This is a permanent position that involves managing and developing various learning and development initiatives within the department.",
+  "role": "The Deputy Director will be responsible for creating and updating policies and strategies related to learnerships and internships. They will oversee the implementation of internship and experiential learning programs, as well as manage learnership and mentorship initiatives. The role also involves handling the recognition of prior learning program, ensuring that all activities align with departmental goals and legislative requirements.",
+  "requirements": "Applicants must hold a Matric certificate along with an undergraduate qualification at NQF Level 6 in Human Resource Management, Human Resource Development, Management of Training, Public Administration, or a related field as recognized by SAQA. They must have at least 5 years of relevant experience, with a minimum of 3 years at Assistant Director or Junior Management level. A valid driver’s license is required, except for individuals with disabilities. The role demands a thorough understanding of various legislative and policy frameworks, including the Public Service Act, Skills Development Act, and the National Skills Development Strategy. Knowledge of programme and project management, financial management, change management, and knowledge management is essential. Additionally, strong client orientation, problem-solving skills, and effective communication are necessary for success in this role.",
+  "apply": "Applications should be submitted online via http://erecruitment.limpopo.gov.za or delivered in person to 28 Market Street (Next to UNISA) Registry Office, First Floor, by 16h00 daily. Alternatively, applications can be posted to The Director: HRMA&EW; Department of Co-operative Governance, Human Settlements and Traditional Affairs, Private Bag X9485, Polokwane, 0700. The reference number to quote is COGHSTA 57/26. The closing date is 30 December 2026. Use the new Z83 form and include a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

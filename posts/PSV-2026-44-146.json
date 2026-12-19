@@ -1,48 +1,26 @@
 {
  "id": "PSV-2026-44-146",
- "hash": "2d9959ce0b820136",
+ "hash": "a4a90e2f490720f6",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The National Prosecuting Authority is looking for a Senior State Advocate. The post is based in Bellville, Western Cape, and Durban, KwaZulu-Natal. The role involves prosecuting serious and complex commercial crime cases.",
-  "read_first": "Applicants must have an LLB. They must have at least 8 years’ experience after qualification. They must have the right of appearance under section 25(2) of the NPA Act, 32 of 1998. A valid driver's license is required.",
-  "duties": [
-   "Study case dockets.",
-   "Decide on criminal proceedings.",
-   "Conduct prosecutions of commercial crime and corruption.",
-   "Prepare cases for court.",
-   "Present the state’s case in court.",
-   "Manage court and case flow.",
-   "Study and deal with appeals.",
-   "Advise police on investigations.",
-   "Guide and supervise junior advocates.",
-   "Promote partner integration and community involvement."
-  ],
-  "requirements": [
-   "LLB.",
-   "Appropriate legal qualification for serving prosecutors seeking promotion.",
-   "At least 8 years’ post qualification experience in civil and/or criminal litigation.",
-   "Demonstrable competency in acting independently, professionally, accountably, and with Credibility.",
-   "Right of appearance as contemplated in section 25(2) of the NPA Act, 32 of 1998.",
-   "Proficiency in prosecuting common law offences such as fraud, theft, forgery and uttering, commercial crimes and related matters.",
-   "Proficiency in guiding investigations in complex or more difficult matters, including commercial matters, drafting charge sheets, including indictments and court documents, dealing with representations.",
-   "Knowledge of asset forfeiture law will be an added advantage.",
-   "Well-developed skills in legal research and legal drafting.",
-   "Strong interpersonal and communication skills.",
-   "General computer proficiency and knowledge of programs in MS Office.",
-   "Good interpersonal, analytical, organization and communication skills."
-  ],
+ "problems": [
+  "\"common law offences such as fraud theft forgery and uttering\" is copied from the advert: say it in your own words",
+  "the number 2056 is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The National Prosecuting Authority is seeking two Senior State Advocate positions based in Bellville, Western Cape, and Durban, KwaZulu-Natal. These are permanent roles that involve handling complex and serious criminal cases, particularly in the area of commercial crime and corruption.",
+  "role": "The Senior State Advocate will be responsible for studying case dockets, deciding on the initiation and conduct of criminal proceedings, and preparing cases for court. They will also present the state’s case in court, manage court and case flow independently, and handle appeals and reviews. The role includes advising the police on complex criminal investigations and guiding and supervising junior advocates.",
+  "requirements": "Applicants must hold an LLB degree. Those seeking promotion should have any appropriate legal qualification. A minimum of 8 years’ experience in civil and/or criminal litigation is required. Demonstrable ability to act independently, professionally, and with credibility is essential. The right of appearance under section 25(2) of the NPA Act, 32 of 1998, is mandatory. Proficiency in prosecuting common law offences such as fraud, theft, forgery, and uttering, as well as commercial crimes, is required. Experience in guiding complex investigations, drafting charge sheets, and dealing with representations is compulsory. Knowledge of asset forfeiture law is an added advantage. Strong legal research and drafting skills are needed, along with good interpersonal and communication abilities. General computer proficiency and familiarity with MS Office programs are required. A valid driver's license is also necessary.",
+  "apply": "Interested candidates should apply by submitting the new Z83 form along with a detailed CV. Applications should be emailed to Recruit2026455@npa.gov.za for the Bellville position and Recruit2026456@npa.gov.za for the Durban position. Reference numbers Recruit 2026/455 and Recruit 2056/456 must be included. The closing date for applications is 22 December 2026.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

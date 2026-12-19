@@ -2,45 +2,24 @@
  "id": "PSV-2026-44-270",
  "hash": "5b05b71c08ed3aca",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation is hiring an Assistant Technical Officer: Hydrological Services in Bloemfontein, Free State. The role involves managing gauging stations, collecting water samples and assisting with data collection.",
-  "read_first": "Applicants must have an NQF level 4 qualification with Mathematics/Mathematical literacy. A valid unexpired driver’s license is required. The job requires willingness to travel and work away from home.",
-  "duties": [
-   "Manage and perform routine maintenance tasks at gauging stations",
-   "Manage and perform betterment works at gauging stations",
-   "Assist with collection of water samples",
-   "Help with data collection, surveys and current gaugings",
-   "Procure equipment and materials for division",
-   "Perform administration tasks",
-   "Manage people",
-   "Be willing to travel and work away from home"
-  ],
-  "requirements": [
-   "NQF level 4 qualification (with Mathematics/Mathematical literacy)",
-   "Disclosure of a valid unexpired driver’s license",
-   "Computer literacy",
-   "Willingness to acquire new skills and acceptance of responsibility",
-   "Basic knowledge in routine maintenance tasks and betterment works",
-   "Knowledge of Occupational Health and Safety Act (OHS)",
-   "A sound understanding of Government Policies",
-   "Knowledge and understanding of Government Procurement System",
-   "Basic knowledge of Environment Conservation and the National Water Act (Act no.36 of 1998)",
-   "Good interpersonal relations",
-   "Technical skills",
-   "Good technical problem-solving skills"
-  ],
+ "problems": [
+  "\"government procurement system. Basic knowledge of environment conservation and the\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: OHS. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is seeking an Assistant Technical Officer: Hydrological Services to work in the Free State province, based in Bloemfontein. This is a permanent position that involves managing hydrological services and supporting technical operations within the department.",
+  "role": "The Assistant Technical Officer will be responsible for performing routine maintenance tasks at gauging stations, including cleaning, painting, and managing workshop and personal stores. They will also carry out betterment works such as pipe work for electronic equipment, steel work, and concrete work. The role includes assisting with the collection of water samples, maintaining records, and dispatching sampling materials. The individual will support data collection, surveys, and current gaugings. They will also handle procurement tasks, perform administrative duties, and manage people. The position requires a willingness to travel and work away from home.",
+  "requirements": "The candidate must hold an NQF level 4 qualification with Mathematics or Mathematical literacy. A valid unexpired driver’s license must be disclosed. Computer literacy is required. The individual must be willing to acquire new skills and accept responsibility. They should have basic knowledge of routine maintenance tasks and betterment works. Knowledge of the Occupational Health and Safety Act is compulsory. A sound understanding of government policies is needed. The candidate must have knowledge of the government procurement system. Basic knowledge of environment conservation and the National Water Act is required. Good interpersonal skills and technical skills are essential. The role demands good technical problem-solving abilities, strong communication skills in both verbal and written formats, and the ability to work effectively in a team.",
+  "apply": "Applications should be submitted online via the provided link: https://erecruitment.dws.gov.za/. Applicants must include the reference number 211226/35 when applying. The closing date for submissions is 21 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

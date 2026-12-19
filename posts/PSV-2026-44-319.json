@@ -2,46 +2,24 @@
  "id": "PSV-2026-44-319",
  "hash": "e97943b89d4a1122",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is looking for a General Assistant. The post is based in OR Tambo District (Mthatha), Eastern Cape. The role involves supporting administrative and cleaning tasks in the district and at the Mthatha Museum.",
-  "read_first": "Applicants must have ABET Level 4 or grade 10. No experience is required. A valid (Code 8) driving license is compulsory. Applicants must be willing to work after hours. They must also be willing to work in a museum environment, including areas where historical and archaeological collections are stored.",
-  "duties": [
-   "Receive, load and offload goods in the district",
-   "Take stock and verify assets",
-   "Deliver documents to provincial office and other departments",
-   "Photocopy documents",
-   "Collect delivery items and correspondence from various offices",
-   "Ferry officials to departmental events",
-   "Collect and deliver mail to registry office",
-   "Paste notices on district notice boards",
-   "Provide cleaning services for offices and public areas",
-   "Prepare venues for functions and meetings"
-  ],
-  "requirements": [
-   "ABET Level 4 or grade 10",
-   "National Senior Certificate will be an added advantage",
-   "No experience required",
-   "Exposure to the environment will be an added advantage",
-   "Prepared to work after hours",
-   "Basic knowledge of work procedures in terms of the working environment",
-   "Interpersonal relations and communication skills",
-   "A valid (Code 8) driving license",
-   "Previous experience in cleaning, housekeeping or general maintenance will be an added advantage",
-   "Willingness to work in a museum environment, including areas where historical and archaeological collections are stored"
-  ],
+ "problems": [
+  "\"to work in a museum environment including areas where historical\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is seeking a General Assistant to work in OR Tambo District (Mthatha). This is a permanent position that involves providing support services across various locations, including the Mthatha Museum.",
+  "role": "The General Assistant will assist with receiving, loading, and offloading goods, as well as stock taking and verification of assets. They will ensure documents are delivered promptly and kept secure during transit. The role includes photocopying documents, collecting and delivering mail, and pasting notices on notice boards. The assistant will also ferry officials to events, provide cleaning services for offices and public areas, and maintain cleanliness in the Mthatha Museum, ensuring a safe and hygienic environment. Additional responsibilities include preparing venues for meetings and functions, making tea during meetings, and assisting with the cleaning and preparation of venues for museum exhibitions and events.",
+  "requirements": "Applicants must have ABET Level 4 or grade 10. A National Senior Certificate is an added advantage. No experience is required, but exposure to the environment is an added advantage. The candidate must be prepared to work outside regular hours. They should have basic knowledge of work procedures in the working environment and good interpersonal relations and communication skills. A valid driving license with code 8 is required. Previous experience in cleaning, housekeeping, or general maintenance is an added advantage. The candidate must be willing to work in a museum environment, including areas where historical and archaeological collections are stored.",
+  "apply": "Applications must be submitted by hand delivering them to the specified addresses in the respective districts or via the provincial e-recruitment system at https://ecprov.gov.za and https://erecruitment.ecotp.gov.za. The reference number to quote is DSRAC 20/12/2026. Applications must be received by 21 December 2026. Use the new Z83 form and attach a detailed CV. Do not send applications to recruitment@ecscrac.gov.za as they will be considered lost. Technical support is available from 08:00 to 16:30 on weekdays.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "new Z83 form",
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

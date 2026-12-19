@@ -2,45 +2,24 @@
  "id": "PSV-2026-44-761",
  "hash": "2655e7c621f90686",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administration Clerk in Capricorn district. The job involves managing rental services and providing clerical support to the department.",
-  "read_first": "Applicants must have a qualification at NQF level 04 as recognised by SAQA. They must also have a valid driver’s license, except for those with disabilities.",
-  "duties": [
-   "Administer rental services",
-   "Update and issue monthly rental statements",
-   "Update the rental register",
-   "Capture and update rental payments system for cash payments",
-   "Update register and statistics",
-   "Provide safekeeping of rental documents by filing in the respective files",
-   "Folio numbers the files",
-   "Update the refund register",
-   "Update the arrear rental register",
-   "Write arrear notifications to tenants"
-  ],
-  "requirements": [
-   "A qualification at NQF level 04 as recognised by SAQA",
-   "Valid driver’s license, with the exception of applicants with disabilities",
-   "Knowledge of clerical duties",
-   "Practices as well as the ability to capture data",
-   "Operate computer and collecting statistics",
-   "Knowledge and understanding of the legislative framework governing the Public Service",
-   "Knowledge of working procedures in terms of the working environment, computer",
-   "Planning and organising, language",
-   "Good verbal and written communication"
-  ],
+ "problems": [
+  "\"a qualification at NQF level 04 as recognised by SAQA.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure in Limpopo is seeking an Administration Clerk to work in Lease and Municipal services. The role is based in the Capricorn district and is a permanent position.",
+  "role": "The Administration Clerk will manage rental services by updating and issuing monthly rental statements, maintaining the rental register, and handling rental payments. They will also ensure the safekeeping of rental documents by filing, numbering files, and updating relevant registers. The role involves providing general clerical support, such as recording and organizing correspondence, managing the filling system, and preparing statements of accounts. The clerk will also support supply chain and personnel administration tasks, including liaising with stakeholders, ordering stationery, and maintaining asset and leave registers.",
+  "requirements": "Applicants must hold a qualification at NQF level 04 as recognised by SAQA. A valid driver’s license is required, except for applicants with disabilities. Knowledge of clerical duties, data capture, and computer operations is essential. They must also understand the legislative framework governing the Public Service and be familiar with working procedures in the computer environment. Good verbal and written communication skills are necessary. Planning and organising abilities are also required.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za. They may also hand deliver or post their applications to the Department of Public Works, Roads and Infrastructure. For Capricorn District, applications can be sent to Private Bag X9378, Polokwane 0700 or delivered at 15 Landros Mare street, next to Correctional Services. The reference number to quote is S.4/3/3/136. Applications must be submitted by 30 December 2026 at 16h30. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-19"
+ "rules": 7
 }

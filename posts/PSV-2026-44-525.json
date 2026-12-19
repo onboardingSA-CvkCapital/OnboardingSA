@@ -2,43 +2,25 @@
  "id": "PSV-2026-44-525",
  "hash": "bb90a12c82e271df",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Education (Limpopo) is looking for a Senior Officer: Labour Relations in Mopani West. The role involves providing advisory services and managing Labour Relations strategies.",
-  "read_first": "Applicants must have Matric/Grade 12 plus NQF 06 in Labour Relations or related field. They must have at least 3-5 years’ experience. A valid driver’s license is required unless the applicant has a disability.",
-  "duties": [
-   "Provide advisory services to management and employees.",
-   "Implement Labour Relations strategies.",
-   "Implement Departmental Labour Relations policies.",
-   "Coordinate and implement disciplinary processes.",
-   "Coordinate and facilitate grievance processes.",
-   "Coordinate and facilitate dispute resolution mechanisms."
-  ],
-  "requirements": [
-   "Matric/Grade 12 plus NQF 06 as recognized by SAQA in Labour Relations or Human Resources Management/Public Administration or any related qualifications.",
-   "At least 3-5 years’ relevant experience in Labour Relations.",
-   "Valid driver’s license with the exception of people with disabilities.",
-   "In-depth knowledge of Labour Relations, Human Resource Management, Public Service Legislative Frameworks, Collective Agreements and PSCBC Resolutions.",
-   "Knowledge of PERSAL System and Organisational Design, transformation, and its challenges.",
-   "Strategic capability and leadership.",
-   "Programme and project management.",
-   "Negotiation skills.",
-   "Conflict management.",
-   "Financial and knowledge management.",
-   "Good verbal and written communication skills.",
-   "Report writing skills."
-  ],
+ "problems": [
+  "\"grievances discipline abscondments and suspensions in line with the Public\" is copied from the advert: say it in your own words",
+  "\"leadership programme and project management negotiation skills conflict management financial\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Education in Limpopo is seeking a Senior Officer: Labour Relations to work in Corporate Management. The role is based in Mopani West and is a permanent position.",
+  "role": "The Senior Officer: Labour Relations will provide advisory services to management and employees, including trade union officials, on Labour Relations matters. They will implement Labour Relations strategies, policies, and procedures. The role involves handling grievances, discipline, abscondments, and suspensions in line with the Public Services Framework. The officer will also coordinate disciplinary processes, grievance processes, and dispute resolution during Conciliation and Arbitration, including Collective Bargaining.",
+  "requirements": "The candidate must have Matric/Grade 12 and NQF 06 as recognized by SAQA in Labour Relations, Human Resources Management, Public Administration, or any related field. They must have at least 3 to 5 years of relevant experience in Labour Relations. A valid driver’s license is required, except for individuals with disabilities. The candidate should have in-depth knowledge of Labour Relations, Human Resource Management, Public Service Legislative Frameworks, Collective Agreements, and PSCBC Resolutions. They must also be familiar with the PERSAL System, Organisational Design, transformation, and its challenges. Strategic capability, leadership, programme and project management, negotiation skills, conflict management, financial knowledge, and good verbal and written communication skills are essential. Report writing skills are also required.",
+  "apply": "Applications should be sent to the relevant Centers listed in the advert, quoting the reference number LDOE 12/10/2026. Alternatively, applications can be submitted via the e-Recruitment system at the link provided. The closing date is 22 January 2027. Applications received after this date or submitted by fax will not be considered. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

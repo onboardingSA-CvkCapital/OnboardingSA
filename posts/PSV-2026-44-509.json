@@ -2,41 +2,24 @@
  "id": "PSV-2026-44-509",
  "hash": "784a31ed93870798",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Property Inspector in Polokwane. The job involves inspecting buildings and handling rental disputes.",
-  "read_first": "Applicants must have Matric and an undergraduate qualification in Built environment at NQF 6. They must have at least 2 years of relevant experience. A valid driver’s license is required, except for persons with disability.",
-  "duties": [
-   "Inspect rented residential buildings.",
-   "Investigate rental disputes between landlords and tenants.",
-   "Evaluate properties for comparable rentals.",
-   "Check compliance with the Rental Housing Act and Regulations."
-  ],
-  "requirements": [
-   "Matric plus an undergraduate qualification (NQF 6) in Built environment as recognized by SAQA.",
-   "At least 2 years relevant experience.",
-   "Valid driver’s license (with exception of person with disability).",
-   "Sound knowledge of relevant prescripts.",
-   "Understanding of the Public Service Act.",
-   "Knowledge of Labour Relations Act.",
-   "Knowledge of PFMA.",
-   "Negotiation skills.",
-   "Presentation skills.",
-   "People management skills.",
-   "Time management.",
-   "Communication skills (formal and informal)."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 2 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is seeking a Property Inspector to work in the ISHS division, based in Polokwane. This is a permanent position offering a salary of R413,001 per year. The role involves inspecting residential properties and handling rental-related issues.",
+  "role": "The Property Inspector will conduct technical inspections of rented residential buildings to ensure compliance with regulations. They will also investigate disputes between landlords and tenants concerning evictions and lockouts. Additionally, they will evaluate properties and conduct comparable rental assessments in accordance with the Rental Housing Act and its regulations.",
+  "requirements": "Applicants must have a Matric certificate along with an undergraduate qualification in the Built environment, recognized by SAQA at NQF level 6. They must also have at least two years of relevant experience. A valid driver’s license is required, except for individuals with disabilities. Sound knowledge of relevant prescripts and the legislative framework governing the public service, including the Public Service Act, Labour Relations Act, and PFMA, is compulsory. Negotiation, presentation, people management, time management, and communication skills, both formal and informal, are also required. These competencies are essential for performing the duties effectively.",
+  "apply": "Applications should be submitted online via the provided portal or hand delivered to the Registry Office at 28 Market Street, Polokwane, by 16h00 daily. Alternatively, applications can be posted to The Director: HRMA&EW at the Department of Co-Operative Governance, Human Settlements and Traditional Affairs, Private Bag X9485, Polokwane, 0700. Include the reference number COGHSTA 83/26 when applying. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

@@ -2,50 +2,30 @@
  "id": "PSV-2026-44-393",
  "hash": "9c4bf7a18387042e",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Education (KwaZulu-Natal) is looking for a Deputy Director: Social Work Manager Planning, Monitoring and Evaluation in ECD: Early Childhood Development. The post is based in Pietermaritzburg, Head Office and is a contract position.",
-  "read_first": "Applicants must have a Bachelor’s degree in social work. They must be registered with the South African Council for Social Service Professions as a Social Worker. They must have at least 10 years’ experience in social work, with 5 years in ECD Conditional Grant.",
-  "duties": [
-   "Coordinate services and resources for ECD Centres.",
-   "Plan and manage ECD Centres.",
-   "Maintain a database of ECD Centres.",
-   "Manage ECD Conditional Grant registration.",
-   "Facilitate stakeholder meetings.",
-   "Implement ECD policies and standards.",
-   "Provide technical support for ECD programmes.",
-   "Consolidate provincial reports.",
-   "Manage capacity building for ECD grants.",
-   "Advocate for ECD Centres and children’s rights."
-  ],
-  "requirements": [
-   "Bachelor’s degree in social work.",
-   "Registration with the South African Council for Social Service Professions as a Social Worker.",
-   "At least 10 years’ experience in social work after registration as a Social Worker with the SACSSP of which 5 years must be appropriate experience in ECD Conditional Grant.",
-   "Computer literacy.",
-   "A valid South African driver’s licence (Code8).",
-   "Strong proficiency in Microsoft Excel and data validation.",
-   "Business Intelligence tools (e.g, Power BI, Tableau) advantageous.",
-   "Basic database and reporting processes.",
-   "Ability to support endusers and provide helpdesk-style guidance.",
-   "Good communication (verbal & written) and stakeholder coordination skills.",
-   "Problem-solving, attention to detail, and the ability to work independently."
-  ],
+ "problems": [
+  "\"at least 10 years’ experience in social work after registration\" is copied from the advert: say it in your own words",
+  "\"may also be hand delivered to uMgungundlovu District Old Mutual\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: SACSSP. Explain every requirement in the advert.",
+  "the email Kznhrrecruitment@kzndoe.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Education (KwaZulu-Natal) is seeking a Deputy Director: Social Work Manager Planning, Monitoring and Evaluation for a contract position based in Pietermaritzburg, Head Office. The role involves managing and coordinating services for ECD Centres, ensuring compliance with conditional grant requirements, and supporting the implementation of ECD policies.",
+  "role": "The Deputy Director will coordinate services and resources for ECD Centres, plan and manage projects, maintain databases of refurbished and low-cost centres, and facilitate stakeholder engagement. They will also provide technical support, monitor funded centres, supervise social workers, and prepare reports in line with ECD Conditional Framework guidelines. The role includes attending meetings at various levels and managing capacity building initiatives related to the ECD conditional grant.",
+  "requirements": "Applicants must hold a Bachelor’s degree in social work and be registered with the South African Council for Social Service Professions as a Social Worker. They must have at least 10 years’ experience in social work after registration, with 5 years specifically in ECD Conditional Grant. Computer literacy is compulsory, and a valid South African driver’s licence (Code8) is required. Competencies include strong proficiency in Microsoft Excel and data validation, basic database and reporting processes, and the ability to support end-users with helpdesk-style guidance. Good communication and stakeholder coordination skills are also required. Business Intelligence tools like Power BI and Tableau are advantageous. Knowledge of ECD policies, strategies, and minimum technical norms is essential.",
+  "apply": "Applications must be sent by post to Directorate: Human Resource Services, KwaZulu-Natal Department of Education, Private Bag X9044, Pietermaritzburg, 3200. They may also be hand delivered to uMgungundlovu District, Old Mutual Building 185 Langalibalele Street, 7th Floor, Room 709, Pietermaritzburg, 3201. Applications can be emailed to Kznhrrecruitment@kzndoe.gov.za. Use the new Z83 form and attach a detailed CV. Include the full post description and reference number DOE/01/2026. Applications must reach the office on or before 21 December 2026.",
   "documents": [
-   "Z83 form",
-   "detailed CV",
    "certified copy of ID document",
-   "valid driver’s licence (if specified as a job requirements)",
+   "valid driver’s licence (Code8)",
    "relevant educational qualifications",
-   "evaluated results of foreign qualifications from SAQA"
-  ],
-  "about_employer": ""
+   "evaluated results of foreign qualifications (if applicable)",
+   "detailed CV with full particulars of training, qualifications, skills, competencies, knowledge, and experience"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

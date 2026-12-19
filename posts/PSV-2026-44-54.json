@@ -2,41 +2,25 @@
  "id": "PSV-2026-44-54",
  "hash": "64bfecbc3db881a3",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Employment and Labour is hiring a Senior Practitioner: Human Resource Development. The post is based in Pretoria, Gauteng. The role involves implementing bursary programs and training initiatives.",
-  "read_first": "Applicants must have an undergraduate qualification at NQF level 6 in Human Resources Management or related fields. They must have 2 years’ experience in Human Resource Development. Knowledge of specific legislation and policies is required.",
-  "duties": [
-   "Implement bursary programs for the province and Fund.",
-   "Coordinate Compulsory Induction Programmes and departmental orientation.",
-   "Facilitate training interventions based on personal development plans.",
-   "Implement workplace Skills programs."
-  ],
-  "requirements": [
-   "Undergraduate qualification (NQF level 6) as recognised by SAQA in Human Resources Management/Training & Development/Management of Training. 2 years’ functional experience in Human Resource Development Environment.",
-   "Knowledge of Performance Management Methodology, Principles and Strategies.",
-   "Knowledge of Digital Acumen/Relevant HRM systems/Learning Systems/Performance Systems etc. Knowledge of DEL and Compensation Fund business strategies and goals.",
-   "Knowledge of Customer Service (Batho Pele Principles).",
-   "Knowledge of COIDA Act, Regulations and Policies, DPSA guidelines, Labour Relations Act.",
-   "Knowledge of PFMA and National Treasury Regulations.",
-   "Knowledge of Public Service Act.",
-   "Knowledge of Public Service Regulations.",
-   "Knowledge of Skills Development Levies Act, 1999 (Act No 9 of 1999).",
-   "Knowledge of South African Qualification Authority Act, 1995 (Act No 58 of 1995).",
-   "Knowledge of South African HRD Strategic Framework.",
-   "Knowledge of White paper on the transformation of the Public Service, 1995."
-  ],
+ "problems": [
+  "\"HRD Strategic Framework White paper on the transformation of the\" is copied from the advert: say it in your own words",
+  "\"Priority will be given to Persons with disability Indians and\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Employment and Labour is seeking a Senior Practitioner: Human Resource Development to work in the Compensation Fund, Pretoria. This is a permanent position that involves implementing and managing various human resource development initiatives within the department.",
+  "role": "The Senior Practitioner will be responsible for implementing bursary programs for the province and Fund. They will also coordinate Compulsory Induction Programmes and departmental orientation programs. The role includes facilitating training interventions based on personal development plans and implementing workplace Skills programs. The individual will also be involved in planning, managing, and monitoring various HRD initiatives.",
+  "requirements": "The candidate must hold an undergraduate qualification at NQF level 6 in Human Resources Management, Training & Development, or Management of Training, as recognised by SAQA. They must have at least 2 years of functional experience in a Human Resource Development environment. Knowledge of Performance Management Methodology, Principles, and Strategies is required. They must also be familiar with Digital Acumen, relevant HRM systems, Learning Systems, Performance Systems, and DEL and Compensation Fund business strategies and goals. Understanding of Customer Service principles based on Batho Pele Principles is compulsory. The candidate must know the COIDA Act, Regulations and Policies, DPSA guidelines, Labour Relations Act, PFMA and National Treasury Regulations, Public Service Act, Public Service Regulations, Skills Development Levies Act, 1999, South African Qualification Authority Act, 1995, South African HRD Strategic Framework, White paper on the transformation of the Public Service, 1995, and White Paper on Public Service Education and Training, 1997. Legislative requirements include the Skills Development Act. Required skills include Data Gathering, Analysis, Data/Record Management, Research and Benchmarking, Coaching and Mentoring, Conflict Management, Inspire Commitment, People Management, Performance and oversight, Quality Assurance, Programme/Project Planning & Management, Monitoring and assurance, Research and Development, skill development, Human Resource Planning skills, and Training and Development (HRD) Skills.",
+  "apply": "Applicants should direct their applications to Jobs-CF21@labour.gov.za with the reference number HR 5/1/2/3/47. The closing date is 21 December 2026 at 16:00 (walk-in) and 23:59 (online). Use the new Z83 form and attach a detailed CV. Priority will be given to Persons with disability, Indians, and Whites.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

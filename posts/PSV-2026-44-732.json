@@ -2,48 +2,25 @@
  "id": "PSV-2026-44-732",
  "hash": "7309b26ed28c1cb4",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is looking for an Administrative Officer: Immovable Assets Register. The post is based in Polokwane and is permanent.",
-  "read_first": "Applicants must have a Grade 12/Matric certificate and a qualification at NQF Level 6 in Real Estate, BSc Property Studies /Property Valuation as recognized by SAQA. They must have 2 years’ experience in Property Management environment. A valid driver’s license is required, except for applicants with disabilities.",
-  "duties": [
-   "Update immovable asset register on changes in information",
-   "Collect information and documentation for the register",
-   "Extract and analyze data for Annual Financial Statements",
-   "Submit documents related to property according to the Asset System and Plans",
-   "Check alignment between leases and register information",
-   "Update register for disposals",
-   "Conduct physical verification of Provincial Immovable assets",
-   "Provide Immovable Asset Management System",
-   "Implement the immovable asset register system",
-   "Report system failure"
-  ],
-  "requirements": [
-   "Grade 12/Matric certificate",
-   "Qualification at NQF Level 6 in Real Estate",
-   "Qualification at NQF Level 6 in BSc Property Studies /Property Valuation as recognized by SAQA",
-   "2 years’ experience in Property Management environment",
-   "Valid driver’s license (except for applicants with disabilities)",
-   "Knowledge of relevant Public Service Acts, regulations and frameworks",
-   "Knowledge and understanding of policy analysis and interpretation",
-   "Government Immovable Asset Management Act of 2007",
-   "Provincial Infrastructure Delivery Management System",
-   "Provincial Land Administration Act, 1998",
-   "Spatial Planning and Land Use Management Act, 2013",
-   "Property valuation"
-  ],
+ "problems": [
+  "\"12/Matric certificate and a qualification at NQF Level 6 in\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 2 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure in Limpopo is seeking an Administrative Officer: Immovable Assets Register to work at its Head Office in Polokwane. The role involves managing and maintaining records of immovable assets, ensuring accuracy and compliance with relevant legislation and policies.",
+  "role": "The Administrative Officer will be responsible for updating and maintaining the immovable asset register, collecting necessary documentation, and analyzing data for financial statements. They will also verify lease agreements, manage asset disposal processes, and conduct physical inspections of provincial assets. The role includes facilitating document submissions, supporting procurement activities, managing office supplies, and overseeing subordinate staff through training, performance evaluation, and motivation.",
+  "requirements": "Applicants must have a Grade 12/Matric certificate and a qualification at NQF Level 6 in Real Estate, BSc Property Studies, or Property Valuation as recognized by SAQA. They must also have at least two years of experience in a property management environment. A valid driver’s license is required, except for applicants with disabilities. Knowledge of relevant Public Service Acts, regulations, and frameworks is compulsory, as well as understanding of the Government Immovable Asset Management Act of 2007, Provincial Infrastructure Delivery Management System, Provincial Land Administration Act, 1998, Spatial Planning and Land Use Management Act, 2013, and property valuation. Skills in problem solving, decision making, financial management, communication, and people management are also required. Strategic capability and leadership are essential.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za. They may also hand deliver or post applications to the Department of Public Works, Roads and Infrastructure at the specified addresses for each district. The reference number to quote is S.4/3/9/24. Applications must be submitted by 30 December 2026 at 16h30. Use the new Z83 form and include a detailed CV.",
   "documents": [
    "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

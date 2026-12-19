@@ -2,15 +2,22 @@
  "id": "PSV-2026-44-494",
  "hash": "6a111c4fa0b64514",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
+ "written": "2026-12-19",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is seeking an Assistant Director for Housing Finance and Contractual Payments in Polokwane. This is a contract position within the Financial Management Services division, focusing on managing financial processes and contractual payments.",
+  "role": "The Assistant Director will be responsible for handling conditional grants, preparing beneficiary reports, and overseeing payment claims. They will also ensure that payments are accurately reconciled between different systems, maintain proper records for audit purposes, and support the smooth operation of financial processes.",
+  "requirements": "Applicants must hold a Matric certificate along with an undergraduate qualification in Accounting or Financial Management at NQF Level 6, as recognized by SAQA. They must have a minimum of three years of relevant experience at a supervisory level and a valid driver’s license, unless they have a disability. Sound knowledge of relevant regulations and legislative frameworks is required, including PFMA, PPPFA, treasury regulations, and the Public Service Act. Competencies include Batho Pele principles, DORA, and computer literacy. Additional skills such as negotiation, presentation, people management, time management, communication, numeracy, and conflict resolution are necessary. Some of these skills may be considered an advantage.",
+  "apply": "Applications should be submitted online via the provided portal or delivered in person to the Registry Office at 28 Market Street, Polokwane, by 16h00 daily. Alternatively, applications can be sent by post to The Director: HRMA&EW at the specified address. Include the reference number COGHSTA 68/26 and use the new Z83 form with a detailed CV.",
+  "documents": [
+   "new Z83 form",
+   "detailed CV"
+  ]
+ },
  "draft": null,
- "rules": 4
+ "rules": 7
 }

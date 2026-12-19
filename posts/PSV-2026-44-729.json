@@ -2,43 +2,24 @@
  "id": "PSV-2026-44-729",
  "hash": "3fbf1e24104ffa48",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring Road Work Superintendent posts. These are permanent roles in Routine Maintenance across several districts in Limpopo.",
-  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 in Civil Engineering or Construction Management. They must have 6 years of road work maintenance or Construction experience. A valid driver’s license is required, except for applicants with disabilities.",
-  "duties": [
-   "Monitor road surface maintenance and repair.",
-   "Develop maintenance schedules for assets.",
-   "Plan and prepare weekly or monthly site programmes.",
-   "Manage contracted services and project management.",
-   "Provide technical advice on claims.",
-   "Monitor work quality done by contractors.",
-   "Manage and develop staff."
-  ],
-  "requirements": [
-   "Grade 12/Matric.",
-   "Qualification at NQF level 6 in Civil Engineering or Construction Management as recognized by SAQA. 6 years road work maintenance or Construction experience.",
-   "Valid driver’s license, with the exception of applicants with disabilities.",
-   "Knowledge of Artisan-related activities.",
-   "Knowledge of relevant Acts and regulations.",
-   "Knowledge and understanding of policy analysis, development and interpretation.",
-   "Strategic capability and leadership.",
-   "Problem solving and analysis, decision making, team leadership, creativity, financial management.",
-   "Customer focus and responsiveness, communication, computer skills, people management.",
-   "Planning and organizing, conflict management."
-  ],
+ "problems": [
+  "\"and a qualification at NQF level 6 in Civil Engineering\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure in Limpopo is seeking three Road Work Superintendent positions. These roles are based in various districts across Limpopo, including Waterberg, Vhembe and others. The work involves overseeing the maintenance and repair of roads and related infrastructure.",
+  "role": "The Road Work Superintendent will be responsible for monitoring the maintenance and repair of road surfaces, including resurfacing, culvert and bridge replacement, line painting, sign replacement, and grading gravel roads. They will also develop maintenance schedules for assets, plan and prepare weekly or monthly site programs, manage contracted services and project management for capital projects, and provide technical advice on claims. The role includes monitoring the quality of work done by contractors, managing staff, and ensuring compliance with relevant regulations.",
+  "requirements": "Applicants must have a Grade 12/Matric qualification and a qualification at NQF level 6 in Civil Engineering or Construction Management, as recognized by SAQA. They must also have at least 6 years of experience in road work maintenance or construction. A valid driver’s license is required, except for applicants with disabilities. Technical competencies include knowledge of artisan-related activities, relevant Acts and regulations, policy analysis and interpretation, strategic leadership, problem-solving, decision-making, team leadership, financial management, customer focus, communication, computer skills, people management, planning, organizing and conflict management. Some of these competencies are considered an advantage.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za. They may also submit their applications by hand or post to the specified addresses for each district. Applications must include the new Z83 form and a detailed CV. The closing date is 30 December 2026 at 16h30. Reference numbers to quote are S.4/3/10/38, S.4/3/10/39, and S.4/3/16/240.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

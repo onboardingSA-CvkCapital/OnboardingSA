@@ -2,31 +2,23 @@
  "id": "PSV-2026-44-666",
  "hash": "d29b5b4a670950c8",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Office of the Premier (Limpopo) is hiring an Administrative Officer: Demand Management in Polokwane. The role is permanent and pays between R338,106 and R398,277 a year.",
-  "read_first": "Applicants must have a National Senior certificate and an undergraduate qualification in Supply Chain Management or related field. They must have 02 years’ experience in Supply Chain Management.",
-  "duties": [
-   "Administer procurement plan.",
-   "Serve as secretariat of the bid specification committee.",
-   "Conduct market, commodity, and industrial analysis.",
-   "Attend to internal and external stakeholders' queries."
-  ],
-  "requirements": [
-   "National Senior certificate.",
-   "Undergraduate qualification (NQF level 6) in Supply Chain Management/Logistics or equivalent qualification in related field/area as recognized by the South African Qualification Authority (SAQA). 02 years’ experience in Supply Chain Management."
-  ],
+ "problems": [
+  "\"must be submitted on the fully completed and signed new\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Office of the Premier in Limpopo is seeking an Administrative Officer: Demand Management to join its Supply Chain Management team in Polokwane. This is a permanent position that involves managing procurement plans and supporting stakeholder interactions within the office.",
+  "role": "The Administrative Officer: Demand Management will be responsible for administering procurement plans, serving as the secretariat for the bid specification committee, and conducting market, commodity, and industrial analysis. The role also involves addressing queries from internal and external stakeholders, ensuring effective communication and coordination across the organization.",
+  "requirements": "The candidate must hold a National Senior certificate along with an undergraduate qualification at NQF level 6 in Supply Chain Management or Logistics. Alternatively, an equivalent qualification in a related field recognized by the South African Qualification Authority (SAQA) is acceptable. Additionally, the applicant must have 02 years of experience in Supply Chain Management. These qualifications and experience are essential for performing the duties of the role effectively.",
+  "apply": "Applications should be submitted through the Provincial Government e-Recruitment website at https://erecruitment.limpopo.gov.za. Online applications must include a Curriculum Vitae (CV) in PDF format as an attachment. Hand delivery applications must be submitted on the fully completed and signed new Z83 application form, addressed to: Director: Human Resource Management Services, Office of the Premier, Private Bag X9483, Polokwane, 0700, or hand delivered to the Office of the Premier at 40 Hans van Rensburg Street, Polokwane, Mowaneng Building, Office No. A013, General Records: Registry, Ground Floor. Reference number OTP: 11 must be quoted. The closing date is 21 December 2026, with applications due by 16h00 for manual submissions and 23h59 for online submissions.",
   "documents": [
-   "CV in PDF",
-   "Z83 application form"
-  ],
-  "about_employer": ""
+   "Curriculum Vitae (CV) in PDF format"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

@@ -2,51 +2,30 @@
  "id": "PSV-2026-44-905",
  "hash": "e8c53f2abf481f62",
  "model": "qwen3:8b",
- "written": "2026-12-15",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a General Worker in Bushbuckridge South. The role involves providing general support services and performing maintenance tasks.",
-  "read_first": "Applicants must have Grade 10 or ABET Level 4. Relevant work experience is an added advantage. A driver's licence is required. Certified copies of qualifications, identity document and driver's licence must be submitted on the day of the interview.",
-  "duties": [
-   "Clean and maintain buildings and surrounding areas",
-   "Assist with gardening and basic maintenance",
-   "Load and offload goods",
-   "Move furniture and equipment",
-   "Collect and distribute departmental items",
-   "Receive, pack and store supplies",
-   "Prepare venues for meetings and events",
-   "Maintain tools and equipment",
-   "Handle departmental property properly",
-   "Follow occupational health and safety requirements"
-  ],
-  "requirements": [
-   "Grade 10 or ABET Level 4",
-   "Relevant work experience in general support, cleaning, maintenance, gardening or manual labour is an added advantage",
-   "Basic knowledge of general support services, cleaning",
-   "Maintenance and safe use of tools and equipment",
-   "Good communication, interpersonal, teamwork, planning, organising and time management skills",
-   "Ability to follow instructions, work independently and under pressure",
-   "Perform physically demanding tasks",
-   "Adapt to various duties",
-   "Knowledge of occupational health and safety requirements",
-   "Good problem-solving skills and attention to detail",
-   "Demonstrate honesty, reliability, punctuality, accountability and a willingness to learn"
-  ],
+ "problems": [
+  "\"Relevant work experience in general support cleaning maintenance gardening or\" is copied from the advert: say it in your own words",
+  "\"to submit certified copies of all qualifications Senior Certificate identity\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is seeking a General Worker to provide support services in Bushbuckridge South. The role involves general maintenance, cleaning, and administrative tasks within the department's operations. This is a permanent position offering stable employment in the public sector.",
+  "role": "The General Worker will support the department by cleaning and maintaining buildings and surrounding areas, assisting with gardening and basic maintenance tasks, and handling the loading and unloading of goods. They will also move furniture and equipment, collect and distribute departmental items, and help with receiving, packing, and storing supplies. The role includes preparing venues for meetings and events, maintaining tools and equipment, and ensuring proper handling of departmental property. The worker must follow occupational health and safety guidelines, report any faults or hazards, and carry out other duties as directed by the supervisor.",
+  "requirements": "Applicants must have a Grade 10 certificate or ABET Level 4 qualification or an equivalent. Relevant work experience in general support, cleaning, maintenance, gardening, or manual labour is an added advantage. They should possess basic knowledge of general support services, cleaning, maintenance, and the safe use of tools and equipment. Good communication, interpersonal, teamwork, planning, organising, and time management skills are required. The candidate must be able to follow instructions, work independently, and handle physically demanding tasks. Knowledge of occupational health and safety requirements, along with problem-solving skills and attention to detail, is necessary. The individual must demonstrate honesty, reliability, punctuality, accountability, and a willingness to learn.",
+  "apply": "Applications must be submitted online through the link: https://erecruitment.mpg.gov.za. Applicants should use the new Z83 form and attach a detailed CV. A recent comprehensive CV, ID, and contactable references with telephone numbers and email addresses must be included. Shortlisted candidates will need to submit certified copies of all qualifications, Senior Certificate, identity document, and driver's license on or before the day of the interview. The reference number to quote is DARDLEA/EHN/2026/12/111. The closing date for applications is 21 December 2026.",
   "documents": [
    "recent comprehensive CV",
    "ID",
+   "contactable references (telephone numbers and email addresses)",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
-   "driver's licence"
-  ],
-  "about_employer": ""
+   "driver's license"
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

@@ -1,40 +1,26 @@
 {
  "id": "PSV-2026-44-36",
- "hash": "9d30407950c0015e",
+ "hash": "5e323daab531692b",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Correctional Services is looking for a Regional Head: Incarcerations, Corrections and Rehabilitation. The post is based in the Eastern Cape region and is permanent.",
-  "read_first": "Applicants must have an undergraduate qualification (NQF level 7) in Behavioural Science or equivalent. They must also have a certificate for entry into the Senior Management Services from the National School of Government. Five years of middle or senior managerial experience is needed. Security clearance is compulsory.",
-  "duties": [
-   "Ensure a safe and secure environment for the public, staff and people in custody.",
-   "Manage healthcare services and incarceration.",
-   "Manage self-sufficiency and sustainability programs.",
-   "Manage human resources, finances and assets.",
-   "Manage performance information."
-  ],
-  "requirements": [
-   "Undergraduate qualification (NQF level 7) in Behavioural Science or equivalent.",
-   "Certificate for entry into the Senior Management Services (SMS) from the National School of Government (NSG). 5 years of experience at a middle/senior managerial level.",
-   "Security clearance.",
-   "Computer literate.",
-   "Valid driver’s licence.",
-   "Knowledge of the South African Criminal Justice System and Correctional Services architecture.",
-   "Understanding of public service policy and legislative framework including the Public Service Act, Public Finance Management Act and Correctional Services Act 111 of 1998.",
-   "Competencies include strategic capability, leadership, policy development, communication, project management, transformation management, change management, client orientation, problem solving, analysis, service delivery innovation, decision making, financial management, people management and empowerment.",
-   "Integrity, honesty, confidentiality, interpersonal relations, assertiveness, networking, diplomacy, tact, influence and impact."
-  ],
+ "problems": [
+  "\"A certificate for entry into the Senior Management Services (SMS)\" is copied from the advert: say it in your own words",
+  "\"//careers.dcs.gov.za/. Emailed post or hand delivered applications will not be\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Correctional Services is seeking a Regional Head for Incarcerations, Corrections and Rehabilitation to serve in the Eastern Cape region. This is a permanent position that involves managing correctional services and ensuring the safety and security of all individuals within the department's care. The role requires a strong understanding of the legal and operational framework of the correctional services sector.",
+  "role": "The Regional Head will be responsible for overseeing the management of incarceration, corrections, and rehabilitation services within the Eastern Cape region. This includes ensuring a secure environment for the public, personnel, and those in custody. The role also involves managing healthcare services, promoting self-sufficiency and sustainability programs, and handling human resources, finances, and assets. The individual will also be tasked with managing performance information and ensuring compliance with relevant legislation and policies.",
+  "requirements": "The candidate must hold an undergraduate qualification at NQF level 7 in Behavioural Science or an equivalent field, as recognised by SAQA. A certificate for entry into the Senior Management Services (SMS) must be obtained from the National School of Government (NSG). The applicant must have at least 5 years of experience in a middle or senior managerial position. Security clearance is required, along with being computer literate and holding a valid driver’s licence. Knowledge of the South African Criminal Justice System and the Correctional Services architecture is essential. The candidate must also understand public service policy and the legislative framework, including the Public Service Act, Public Finance Management Act, and the Correctional Services Act 111 of 1998 as amended. Required competencies include strategic leadership, policy development, communication, project management, and people management. Attributes such as integrity, honesty, confidentiality, and strong interpersonal skills are also necessary.",
+  "apply": "Applications should be submitted online at https://careers.dcs.gov.za/. Emailed, post, or hand delivered applications will not be considered. The reference number to quote is HO 2026/12/05. The closing date is 21 December 2026 at 15h45. Applicants must use the new Z83 form and attach a detailed CV. The Department of Correctional Services reserves the right not to fill any of these advertised posts.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

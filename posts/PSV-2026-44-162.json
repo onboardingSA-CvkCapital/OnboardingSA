@@ -2,42 +2,25 @@
  "id": "PSV-2026-44-162",
  "hash": "505296e22d237306",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The National Prosecuting Authority wants an Assistant Director: Salaries and Banking. The post is based in Pretoria, Gauteng. The role involves managing financial accounts and supporting tax compliance.",
-  "read_first": "Applicants must have a B Degree (NQF level 7) or 3 year Diploma (NQF level 6) in Financial Management or equivalent. They must have at least 3 years’ experience in Finance in the public sector. Experience in authorising transactions on PERSAL is compulsory.",
-  "duties": [
-   "Manage payroll/salaries and suspense accounts",
-   "Manage PMG bank account and Bookkeeping in the Public Sector",
-   "Manage the BAS/PERSAL reconciliation",
-   "Provide monthly information for management report",
-   "Provide support to auditors and implement audit recommendations",
-   "Manage decentralized functions (petty cash and overtime)",
-   "Conduct awareness sessions with regional offices and provide support",
-   "Manage tax related matters (e-filing, tax directives etc) and ensure compliance with SARS requirements",
-   "Provide support and awareness sessions to regional offices for all decentralised functions and tax matters"
-  ],
-  "requirements": [
-   "An appropriate B Degree (NQF level 7) or 3 year Diploma (NQF level 6) in Financial Management or equivalent",
-   "Demonstrable competency in acting independently, Professionally, Accountable and with Credibility",
-   "Minimum 3 years relevant experience in Finance in the public sector",
-   "At least 3 years’ experience in the post of Senior State Accountant in Salaries or Banking section and 3 years’ experience in managing subordinates",
-   "Experience in authorising transactions on PERSAL",
-   "In depth knowledge of PERSAL, BAS, Safety web, PFMA, Treasury Regulations and relevant prescripts",
-   "Extensive knowledge and experience in South African taxation and SARS e-filing processes",
-   "Ability to resolve tax related queries from officials"
-  ],
+ "problems": [
+  "\"extensive knowledge and experience in South African taxation and SARS\" is copied from the advert: say it in your own words",
+  "the email Recruit2026486@npa.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The National Prosecuting Authority is seeking an Assistant Director: Salaries and Banking to join its team in Head Office Pretoria. This is a permanent position that involves managing financial and payroll-related tasks within the organisation. The role requires a strong background in financial management and a commitment to ensuring compliance with relevant regulations.",
+  "role": "The Assistant Director: Salaries and Banking will be responsible for managing payroll and suspense accounts, as well as overseeing the PMG bank account and bookkeeping processes in the public sector. They will also handle the reconciliation of BAS and PERSAL, provide monthly reports for management, and support auditors by implementing audit recommendations. The role includes managing decentralised functions such as petty cash and overtime, conducting awareness sessions with regional offices, and handling tax-related matters including e-filing and compliance with SARS requirements.",
+  "requirements": "The candidate must hold an appropriate B Degree (NQF level 7) or a 3 year Diploma (NQF level 6) in Financial Management or an equivalent qualification. They must demonstrate competency in acting independently, professionally, accountably, and with credibility. A minimum of 3 years of relevant experience in finance within the public sector is required, along with at least 3 years of experience in the role of Senior State Accountant in a Salaries or Banking section and 3 years of experience in managing subordinates. Experience in authorising transactions on PERSAL is compulsory. The candidate must have in-depth knowledge of PERSAL, BAS, Safety web, PFMA, Treasury Regulations, and relevant prescripts. They must also have extensive knowledge and experience in South African taxation and SARS e-filing processes, as well as the ability to resolve tax-related queries from officials.",
+  "apply": "Interested candidates should apply by emailing Recruit2026486@npa.gov.za. The reference number to quote is RECRUIT 2026/486. Applications must be submitted by the closing date of 22 December 2026. Candidates are required to use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

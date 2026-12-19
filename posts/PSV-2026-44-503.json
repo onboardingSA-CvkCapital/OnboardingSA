@@ -2,38 +2,24 @@
  "id": "PSV-2026-44-503",
  "hash": "eeea7d67ebaf9929",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring two Occupational Health & Safety Practitioner posts in Polokwane. The role involves implementing health and safety programs and conducting workplace inspections.",
-  "read_first": "Applicants must have a Matric and an NQF Level 6 qualification in Safety Management, Environmental Science, Nursing or related field. They must have at least 2 years of experience. Registration with HPCSA, SAIOSH or other recognized statutory body is required. A valid driver’s license is also needed.",
-  "duties": [
-   "Implement occupational health and safety programs. Conduct workplace inspections. Investigate incidents. Run awareness campaigns. Prepare reports."
-  ],
-  "requirements": [
-   "Matric plus an undergraduate qualification (NQF Level 6) in Safety Management, Environmental Science, Nursing or related as recognized by SAQA.",
-   "At least 2 years in Occupational Health and Safety environment.",
-   "Registration with HPCSA, SAIOSH or other recognized statutory body.",
-   "Valid driver’s license.",
-   "Knowledge of OHS Act (85 of 1993) Legislation and its related regulations.",
-   "Strong knowledge of safety regulations and legislation.",
-   "Risk assessment and hazard identification skills.",
-   "Excellent communication and training ability.",
-   "Attention to detail and analytical thinking.",
-   "Problem-solving and decision-making skills.",
-   "Report writing and documentation skills.",
-   "Problem solving, analytical skills, computer skills, interpersonal skills, presentation, facilitation skills."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 2 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is seeking two Occupational Health & Safety Practitioners to work in Corporate Services. The posts are based in Polokwane, Limpopo, and are permanent roles focused on ensuring workplace safety and compliance with relevant legislation.",
+  "role": "The Occupational Health & Safety Practitioner will be responsible for implementing health and safety programs, conducting workplace inspections, and managing risk control. They will also investigate incidents, organize awareness campaigns, and prepare detailed reports. The role involves ensuring compliance with legal requirements and promoting a safe working environment across the department.",
+  "requirements": "Applicants must hold a Matric certificate along with an undergraduate qualification at NQF Level 6 in Safety Management, Environmental Science, Nursing, or a related field as recognized by SAQA. They should have at least two years of experience in an occupational health and safety setting. Registration with a recognized statutory body such as HPCSA, SAIOSH, or another relevant organization is compulsory, along with a valid driver’s license. Essential competencies include knowledge of the OHS Act (85 of 1993) and its regulations, risk assessment skills, and the ability to communicate effectively. Strong report writing and analytical skills are also required. Additional skills such as problem-solving, project management, and interpersonal abilities are advantageous.",
+  "apply": "Interested candidates should apply online via the provided portal or submit hand delivered applications to the Registry Office at 28 Market Street, Polokwane, by 16h00 daily. Applications can also be posted to The Director: HRMA&EW at the specified address. All applicants must include the reference number from the official advert and attach a detailed CV using the new Z83 form.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

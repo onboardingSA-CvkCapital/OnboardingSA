@@ -2,48 +2,26 @@
  "id": "PSV-2026-44-301",
  "hash": "1ecdaca551738eea",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Cooperative Governance & Traditional Affairs (Eastern Cape) is hiring 30 Community Development Workers. These are permanent posts in Amahlathi, Great Kei and Ngqushwa local municipalities. The role involves helping communities understand government programmes and managing stakeholder relationships.",
-  "read_first": "Applicants must have a National Senior Certificate plus National Higher Certificate/Diploma (NQF Level 5). They need 1 to 2 years of experience in community development. A valid Code 08 (B) Driving Licence is required.",
-  "duties": [
-   "Give information to community members.",
-   "Listen to feedback and pass it on.",
-   "Supervise volunteers in community projects.",
-   "Help communities with development plans.",
-   "Work with different departments.",
-   "Talk to community groups.",
-   "Promote community involvement.",
-   "Report problems to service providers.",
-   "Help with government projects.",
-   "Speak for communities to government and donors."
-  ],
-  "requirements": [
-   "National Senior Certificate plus National Higher Certificate/Diploma (NQF Level 5). 1 to 2 years working experience in Community Development, Social Facilitation, Stakeholder Management and Community Concerns Resolution.",
-   "Computer Literacy programmes.",
-   "A valid Code 08 (B) Driving Licence.",
-   "Knowledge of Community Development Facilitation and Community participation process at Municipal level.",
-   "Understanding of government programmes and projects.",
-   "Must be able to interpret government policy to communities.",
-   "Good working relations with the community.",
-   "Positive attitude towards the public.",
-   "Team building skills, conflict management and interpersonal skills.",
-   "Creative thinking and innovative skills, communication and interpersonal skills.",
-   "Cultural sensitivity, being able to respect the culture, values and customs of the community, recognising the important role, cultural, historical and social factors play as an integral part of balance development.",
-   "Adult educational skills, being able to teach experientially using participatory techniques."
-  ],
+ "problems": [
+  "\"health education social development environmental protection forestry transport housing sports\" is copied from the advert: say it in your own words",
+  "\"system is available 24/7 and closes at 23 59 on\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 2 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Cooperative Governance & Traditional Affairs (Eastern Cape) is seeking 30 Community Development Workers to manage Integrated Rural Development, Municipal Planning, Integrated Development Plans, Resource Rights and Stakeholder Management. These are permanent positions based in various areas across the Eastern Cape province, including Amahlathi, Great Kei and Ngqushwa local municipalities. The role involves supporting communities through development initiatives and ensuring effective communication between local populations and government structures.",
+  "role": "The Community Development Worker will be responsible for sharing information about government and other relevant services with community members. They will also collect feedback and pass it on to the appropriate parties. They will oversee volunteer and community teams working on projects like those under the Public Works Programmes. They will help communities understand government programs, assist in creating and submitting Integrated Development Plans, and work with different organizations to improve service delivery. They will also promote community participation and ensure that communities are informed about issues affecting basic services. They will support the implementation of government projects and work with various stakeholders to advocate for communities. They will monitor the impact of government programs and report back to relevant authorities. They will also help communities address the HIV/AIDS pandemic through education and awareness.",
+  "requirements": "Applicants must hold a National Senior Certificate along with a National Higher Certificate or Diploma at NQF Level 5. They must have between one and two years of experience in areas such as Community Development, Social Facilitation, Stakeholder Management and Community Concerns Resolution. Computer literacy is required. A valid Code 08 (B) Driving Licence is also needed. Understanding of Community Development work and development processes is an added advantage. Competencies include knowledge of Community Development Facilitation and participation at the municipal level, understanding of government programs and projects, and the ability to explain government policy to communities. Good relationships with the community, a positive attitude towards the public, team building, conflict management and interpersonal skills are essential. Creative thinking, communication and interpersonal skills are required, meaning the ability to communicate clearly and effectively. Cultural sensitivity, respect for community values and customs, and recognition of the role of cultural, historical and social factors in development are important. Adult education skills, such as teaching through participatory techniques, are necessary. Programming and development skills are required, including the ability to plan, manage, implement, monitor and evaluate programs across various developmental areas like water supply, agriculture, infrastructure, health, education, social development, environmental protection, forestry, transport, housing, sports and recreation. Personal attributes include self-motivation, flexibility and the ability to work in a team on participatory projects.",
+  "apply": "Applications must be submitted through the provincial e-recruitment system at https://ecprov.gov.za or https://erecruitment.ecotp.gov.za. The system is available 24/7 and closes at 23:59 on 21 December 2026. Applications received after this date will not be considered. Faxed, emailed or posted applications will not be accepted. Use the new Z83 form and include a detailed CV. Reference numbers to quote are COGTA 03/12/2026, COGTA 04/12/2026, COGTA 05/12/2026, COGTA 06/12/2026, COGTA 07/12/2026, COGTA 08/12/2026, COGTA 09/12/2026, 10/12/2026, COGTA 11/12/2026, COGTA 12/12/2026, COGTA 13/12/2026, COGTA15/12/2026, COGTA 16/12/2026, COGTA 17/12/2026, COGTA 19/12/2026, COGTA 20/12/2026, COGTA 21/12/2026, COGTA 22/12/2026, COGTA 23/06/2026, COGTA 24/12/2026, COGTA 25/12/2026, COGTA 26/12/2026, COGTA 27/12/2026, COGTA 28/12/2026, COGTA 29/12/2026, COGTA 30/12/2026, COGTA 31/12/2026.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

@@ -2,45 +2,23 @@
  "id": "PSV-2026-44-246",
  "hash": "af3743f7923febcb",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation is hiring a Control Environmental Officer Grade A in Mbombela, Mpumalanga. The role involves enforcing water and environmental laws and managing water use authorizations.",
-  "read_first": "Applicants must have a four-year tertiary qualification in Natural Sciences or a relevant field. They must have 6 years of experience in environmental and water management. A valid driver’s license is required. Applications must be submitted online.",
-  "duties": [
-   "Enforce water and environmental laws.",
-   "Develop policies for the water sector.",
-   "Conduct inspections and audits of water use.",
-   "Plan and lead compliance checks.",
-   "Compile inspection reports.",
-   "Suspend or withdraw water use authorizations.",
-   "Investigate unlawful water use.",
-   "Manage a database of water users.",
-   "Investigate noncompliance and gather evidence.",
-   "Initiate enforcement actions."
-  ],
-  "requirements": [
-   "A four-year tertiary qualification (B-Tech degree or relevant) in Natural Sciences or relevant field.",
-   "A valid unexpired driver’s license. 6 years post qualification experience in environmental and water management field, waste management, industries, urban development and mining.",
-   "Computer Literacy.",
-   "Clear understanding of the department’s role, policies and regulations.",
-   "Knowledge of the National Water Act, 36 of 1998 (NWA), policies and regulations, strategies and relevant environmental legislation.",
-   "Understanding of Integrated Water Resource Management and Compliance Monitoring and Enforcement (CME) protocols.",
-   "Innovative thinking, negotiating and stakeholder engagement skills.",
-   "Proven managerial and communication skills.",
-   "Knowledge of Human Resource Policies.",
-   "Clear understanding of transformation in the Public Service."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 6 years, NWA, CME. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is seeking a Control Environmental Officer Grade A to work in Water and Sanitation Services Management within the MP Chief Directorate, Provincial Operations, Mpumalanga Sub-directorate, Drinking Water Regulation, based in Mbombela. This is a permanent position that involves enforcing water and environmental legislation and managing water use authorizations.",
+  "role": "The Control Environmental Officer Grade A will implement and enforce the National Water Act and other relevant legislation. They will conduct inspections and audits to ensure compliance with water use authorizations. They will also investigate unlawful water use, compile reports, and initiate enforcement actions. The role includes managing a database of authorized water users, collaborating with other departments, and supervising Environmental Officers and Graduate Trainees.",
+  "requirements": "The candidate must hold a four-year tertiary qualification, such as a B-Tech degree or a relevant qualification in Earth Science, Environmental Science, or Water Care. They must have a valid unexpired driver’s license. Six years of post-qualification experience in environmental and water management, waste management, industries, urban development, or mining is required. Computer literacy is essential. The candidate must demonstrate a clear understanding of the Department’s role, policies, and regulations related to water resource management. Knowledge of the National Water Act, 36 of 1998, and relevant environmental legislation is compulsory. Understanding of Integrated Water Resource Management and Compliance Monitoring and Enforcement protocols is also required. Proven managerial and communication skills, knowledge of Human Resource Policies, and an understanding of transformation in the Public Service are necessary. These requirements ensure the candidate is equipped to manage compliance, enforce legislation, and lead teams effectively.",
+  "apply": "Applications should be submitted online via the link https://erecruitment.dws.gov.za/. Applicants must quote reference number 211226/11 and use the new Z83 form, attaching a detailed CV. The closing date for applications is 21 December 2026.",
   "documents": [
-   "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

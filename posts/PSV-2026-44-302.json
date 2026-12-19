@@ -2,35 +2,25 @@
  "id": "PSV-2026-44-302",
  "hash": "71ecd9fb134a9f44",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Cooperative Governance & Traditional Affairs (Eastern Cape) is hiring an HR Registry Clerk: Security & Work Environment. The post is based in Bhisho, Eastern Cape, and is permanent.",
-  "read_first": "Applicants must have a National Senior Certificate plus National Higher Certificate (NQF Level 5). They must have one to 2 years’ experience. Computer literacy and competency in MS Word, Excel, Outlook are required.",
-  "duties": [
-   "Open and close files. File correspondence. Number folios. Record documents for circulation. Monitor movement of files from and to the registry."
-  ],
-  "requirements": [
-   "National Senior Certificate.",
-   "National Higher Certificate (NQF Level 5).",
-   "One to 2 years’ experience.",
-   "Computer literacy.",
-   "Competency in MS Word.",
-   "Competency in Excel.",
-   "Competency in Outlook.",
-   "Good verbal communication skills.",
-   "Good written communication skills."
-  ],
+ "problems": [
+  "\"system is available 24/7 and closes at 23 59 on\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 2 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Cooperative Governance & Traditional Affairs (Eastern Cape) is seeking an HR Registry Clerk: Security & Work Environment to work at its Head Office in Bhisho. This is a permanent position that involves managing records and correspondence related to security and work environment matters.",
+  "role": "The HR Registry Clerk will be responsible for safekeeping records by opening and closing files, filing correspondence, and numbering folios. They will also circulate documents for distribution and monitor the movement of files within the registry. The role requires attention to detail and the ability to manage administrative tasks efficiently.",
+  "requirements": "Applicants must hold a National Senior Certificate along with a National Higher Certificate at NQF Level 5. They must have between one to two years of relevant experience. Computer literacy is essential, with proficiency in MS Word, Excel, and Outlook. Good verbal and written communication skills are also required. These qualifications and skills are compulsory for the role.",
+  "apply": "Applications should be submitted via the provincial e-recruitment system at https://ecprov.gov.za and/or https://erecruitment.ecotp.gov.za. The system is available 24/7 and closes at 23:59 on 21 December 2026. Use the reference number COGTA 32/12/2026 when applying. Do not send applications to recruitment@eccogta.gov.za. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

@@ -2,43 +2,27 @@
  "id": "PSV-2026-44-918",
  "hash": "28fff1637816691d",
  "model": "qwen3:8b",
- "written": "2026-12-15",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is hiring an Integrity and Risk Management Practitioner. The post is based in Mmabatho, North West. The role involves managing risk and integrity within the department.",
-  "read_first": "Applicants must have a Grade 12 Certificate. They must have a 3 year National Diploma (NQF level 6)/Bachelor’s Degree (NQF level 7) in Risk Management/Internal Auditing/Finance or equivalent. They must have at least 3 years’ relevant experience. They must have at least 1 year supervisory experience. They must have a valid driver’s licence.",
-  "duties": [
-   "Support planning, facilitation, monitoring and reporting of the Risk Management Framework.",
-   "Participate in risk analysis, assessment, monitoring and reporting.",
-   "Conduct risk and fraud awareness campaigns.",
-   "Support planning of quarterly risk committee meetings.",
-   "Provide technical support to the directorate.",
-   "Perform other duties assigned."
-  ],
-  "requirements": [
-   "Grade 12 Certificate.",
-   "Appropriate 3 year National Diploma (NQF level 6)/Bachelor’s Degree (NQF level 7) in Risk Management/Internal Auditing/Finance, or an equivalent qualification.",
-   "At least 3 years’ relevant experience in Risk Management, Fraud Prevention and Ethics Management field.",
-   "At least 1 year experience at a supervisory level.",
-   "A valid driver’s licence.",
-   "Knowledge and Skills: Analytical thinking.",
-   "Written and spoken communication.",
-   "Interpersonal, planning and organising.",
-   "Time management and coordination skills.",
-   "Honesty and integrity.",
-   "Demonstrated experience and detailed technical knowledge of the Public Sector Risk Management Framework, PFMA, Treasury Regulations and all other legal prescripts that govern Risk Management.",
-   "Computer literacy and good presentation and facilitation skills."
-  ],
+ "problems": [
+  "\"support the planning facilitation monitoring and reporting of the implementation\" is copied from the advert: say it in your own words",
+  "\"analytical thinking written and spoken communication interpersonal planning and organising\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: NQF level 7. Explain every requirement in the advert.",
+  "the email ACSRJOBS@nwpg.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is seeking an Integrity and Risk Management Practitioner to work at its Head Office in Mmabatho. This is a permanent position that involves managing organisational risk and integrity within the department.",
+  "role": "The Integrity and Risk Management Practitioner will support the planning, facilitation, monitoring and reporting of the implementation of the Risk Management Framework, Ethics and Fraud Prevention Strategy. They will participate in and guide risk analysis, assessment, monitoring and reporting processes across various areas including Strategic, Operational, Fraud, ICT and specific project risks. The role also involves conducting risk and fraud awareness campaigns, supporting the planning of quarterly risk committee meetings, and providing technical support to the directorate.",
+  "requirements": "Applicants must hold a Grade 12 Certificate. They must have an appropriate 3 year National Diploma (NQF level 6) or Bachelor’s Degree (NQ, level 7) in Risk Management, Internal Auditing, Finance, or an equivalent qualification. A minimum of 3 years’ relevant experience in Risk Management, Fraud Prevention and Ethics Management is required, along with at least 1 year of supervisory level experience. A valid driver’s licence is compulsory. Competencies include analytical thinking, written and spoken communication, interpersonal, planning and organising, time management and coordination skills, honesty and integrity. The candidate must be trustworthy, proactive, reliable and committed to service delivery. They must also demonstrate the ability to work under pressure and have detailed technical knowledge of the Public Sector Risk Management Framework, PFMA, Treasury Regulations and all other legal prescripts that govern Risk Management. Computer literacy and good presentation and facilitation skills are also required.",
+  "apply": "Applicants should submit their applications via post to the Head of Department, Department of Arts, Culture, Sports and Recreation, Private Bag x90, Mmabatho, 2735, or hand deliver to Human Capital Management, 760 Dr James Moroka Drive, Gaabomotho Building, Mmabatho. Applications can also be emailed to ACSRJOBS@nwpg.gov.za. All email applications must quote the reference number 2026/ACSR65/NW in the subject line. All attachments must include an application form Z83 and CV combined in one PDF document as a single attachment. Zipped, IMG and JPEG documents will not be accepted. If applying for more than one post, separate applications must be made for each post.",
   "documents": [
    "application form Z83",
    "CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

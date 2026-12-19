@@ -2,42 +2,24 @@
  "id": "PSV-2026-44-965",
  "hash": "a1bbb12cd2d49929",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture (Western Cape) is hiring a Laboratory Assistant: Nutrition and Product Quality in Elsenburg. The role involves supporting laboratory work in nutrition and product quality testing.",
-  "read_first": "Applicants must have a Senior Certificate (Grade 12 or equivalent). No experience is stated as compulsory. No registration is required. No licence is required. No age or residence requirements are mentioned.",
-  "duties": [
-   "Prepare samples for testing",
-   "Perform routine analysis under supervision",
-   "Maintain laboratory equipment",
-   "Report faulty equipment",
-   "Keep laboratories clean and tidy",
-   "Clean and sterilize glassware",
-   "Handle administrative tasks",
-   "Follow health and safety rules"
-  ],
-  "requirements": [
-   "Senior Certificate (Grade 12 or equivalent qualification)",
-   "Knowledge of laboratory (soil, plants and water)",
-   "Good analytical skills",
-   "Attention to detail",
-   "Technical accuracy",
-   "Computer literacy",
-   "Ability to plan and meet strict deadlines",
-   "Ability to work under pressure",
-   "Follow methods"
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: Grade 12. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture (Western Cape) is seeking a Laboratory Assistant: Nutrition and Product Quality to work in Elsenburg. This is a permanent position offering a salary range of R201,093 to R236,877 a year. The role involves supporting laboratory operations related to nutrition and product quality.",
+  "role": "The Laboratory Assistant will prepare samples for analysis, perform routine testing under supervision, and maintain laboratory equipment. They will also ensure cleanliness and safety in the lab environment. Additional responsibilities include administrative tasks and adhering to health and safety regulations.",
+  "requirements": "Applicants must hold a Senior Certificate or an equivalent qualification. They should demonstrate knowledge of laboratory procedures related to soil, plants, and water. Good analytical skills and attention to detail are essential. Computer literacy is required. The candidate must be able to plan and meet strict deadlines, work under pressure, and follow established methods. These competencies are compulsory for the role.",
+  "apply": "Applications must be submitted online via http://www.westerncape.gov.za/jobs or https://westerncapegov.erecruit.co. Include the reference number AGR 76/2026 when applying. The closing date for applications is 25 January 2027. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "new Z83 form",
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

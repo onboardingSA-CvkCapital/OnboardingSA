@@ -2,42 +2,25 @@
  "id": "PSV-2026-44-601",
  "hash": "077710a9ae4ba854",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (Limpopo) is hiring Clinical Nurse Practitioner PHC Grade 1-2 (PN-B1) (Shifts) posts. These are permanent posts in Primary Health Care clinics across Limpopo.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus Basic R425 qualification in nursing or equivalent. They must be registered with the South African Nursing Council [SANC] as Professional Nurse. They must have at least 4 years of nursing experience for Grade 1 and 14 years for Grade 2. They must be willing to work shifts, including night duty and public holidays.",
-  "duties": [
-   "Provide direction for the Nursing plan.",
-   "Implement standards for quality Nursing.",
-   "Practice nursing according to laws and regulations.",
-   "Maintain good relationships with stakeholders.",
-   "Use resources efficiently."
-  ],
-  "requirements": [
-   "Qualification and Experience: National Senior Certificate/Grade 12/Matric plus Basic R425 qualification in nursing or equivalent.",
-   "Post basic nursing qualification in a specialty with at least 1 year.",
-   "Current registration with the South African Nursing Council [SANC] as Professional Nurse.",
-   "Experience for Grade 1: at least 4 years nursing experience after registration.",
-   "Experience for Grade 2: at least 14 years nursing experience after registration and at least 10 years with the 1-year post-basic qualification.",
-   "Must be able to work shifts.",
-   "Willingness to work extra hours on short notice.",
-   "Knowledge of nursing care processes and procedures.",
-   "Knowledge of Nursing Act, Health Act, Occupational Health and Safety Act, Patients’ right charter, Batho Pele principles, Public Service Regulations, 2016, Labour Relations Act, 1995, Disciplinary code and procedure, Grievance procedure.",
-   "Good communication, report writing, facilitation, liaison, networking, problem-solving, information management.",
-   "Knowledge of Management, Planning and organizing.",
-   "Personal Attributes: Integrity and professionalism."
-  ],
+ "problems": [
+  "\"that allows registration with the South African Nursing Council as\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: diploma, degree, 1 year, 10 years, 1-year. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in Limpopo is seeking 143 Clinical Nurse Practitioner PHC Grade 1-2 (PN-B1) (Shifts) candidates for permanent positions. These roles are based in various Primary Health Care clinics across the Capricorn District, including A Mamabolo Clinic, Buffelshoek Clinic, Dithabaneng, Goedegvonden Clinic, Lonsdale Clinic, and other locations detailed in the official advert. The work involves providing nursing care and supporting the implementation of healthcare plans.",
+  "role": "The Clinical Nurse Practitioner will be responsible for directing and supervising the execution of nursing plans to ensure quality patient care. They will implement standards and practices for nursing care, adhere to legal and regulatory frameworks, and maintain positive relationships with colleagues and stakeholders. The role also involves the efficient use of resources and ensuring compliance with health and safety regulations.",
+  "requirements": "Applicants must hold a National Senior Certificate/Grade 12/Matric along with a Basic R425 qualification in nursing or an equivalent that allows registration with the South African Nursing Council as a Professional Nurse. They must also have a post-basic nursing qualification in a specialty area, accredited by the SANC, with at least one year of experience. Current registration with the SANC as a Professional Nurse is compulsory. For Grade 1, at least 4 years of nursing experience after registration is required, while Grade 2 requires at least 14 years of experience, with 10 of those years being in a specialty area after obtaining the post-basic qualification. Candidates must be able to work shifts, including night duty and public holidays, and be willing to work extra hours when needed. Knowledge of nursing care processes, legal frameworks such as the Nursing Act and Health Act, occupational health and safety, patients’ rights, Batho Pele principles, and public service regulations is essential. Good communication, report writing, and problem-solving skills are also required. Personal attributes such as integrity, attention to detail, accountability, and adaptability are important.",
+  "apply": "Applicants should register and submit their applications through the e-Recruitment website at https://erecruitment.limpopo.gov.za. Use the new Z83 form and include a detailed CV. The closing date for applications is 21 December 2026.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

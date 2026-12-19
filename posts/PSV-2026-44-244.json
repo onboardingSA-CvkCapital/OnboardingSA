@@ -2,42 +2,24 @@
  "id": "PSV-2026-44-244",
  "hash": "9174baf1dbdd96f8",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation is looking for a Control Engineering Technologist Grade A. The post is based in Groblersdal Area Office, Limpopo. The role involves managing technical operations and ensuring safety and quality in infrastructure projects.",
-  "read_first": "Applicants must have a Bachelor of Technology in Engineering or relevant qualification. They need 6 years’ experience as an Engineering Technologist. Compulsory registration with ECSA as a Professional Engineering Technologist is required. A valid driver’s license is needed.",
-  "duties": [
-   "Manage an Area Office with technical support from a team.",
-   "Ensure safety follows legal requirements.",
-   "Lead work streams to update technical manuals and procedures.",
-   "Ensure quality of technical designs and authorize them.",
-   "Manage administrative and human resources functions.",
-   "Handle financial management and budgeting.",
-   "Compile and submit reports.",
-   "Participate in committees like OHS and security forums.",
-   "Attend to risk and disaster management.",
-   "Research new technologies through professional development."
-  ],
-  "requirements": [
-   "A Bachelor of Technology in Engineering (B-Tech) or relevant Engineering qualification. 6 years’ post qualification experience as an Engineering Technologist.",
-   "Compulsory registration with Engineering Council of South Africa (ECSA) as a Professional Engineering Technologist (Pr Tech Eng).",
-   "Disclosure of a valid unexpired driver’s license.",
-   "Knowledge of Operations and Maintenance management (O&M), project management, contracts management and procurement processes (SCM).",
-   "Knowledge of legal compliance and technical report writing.",
-   "Good communication skills both verbal and written, conflict management and negotiation skills.",
-   "Problem solving and analysis, decision making, teamwork, creativity, financial management, people management, customer focus, responsiveness, planning and organizing."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: SCM. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is seeking a Control Engineering Technologist Grade A to work in the Groblersdal Area Office, located in the Limpopo province. This is a permanent position that involves managing technical operations and ensuring the effective delivery of water resource infrastructure services.",
+  "role": "The Control Engineering Technologist Grade A will oversee the operations of the Area Office, working alongside engineers, technologists, technicians, and other professionals. Responsibilities include managing technical projects, ensuring compliance with safety regulations, leading evaluations of technical processes, and maintaining quality standards. The role also involves administrative tasks, financial planning, and contributing to reports and committees. The individual will also be expected to travel frequently and provide guidance to team members.",
+  "requirements": "Applicants must hold a Bachelor of Technology in Engineering (B-Tech) or a similar engineering qualification. They must have at least 6 years of experience as an Engineering Technologist after obtaining their qualification. Compulsory registration with the Engineering Council of South Africa (ECSA) as a Professional Engineering Technologist (Pr Tech Eng) is required. A valid, unexpired driver’s license is necessary. Knowledge of operations and maintenance management, project management, contracts management, and procurement processes is essential. Understanding of legal compliance and technical report writing is also required. Good communication skills, both verbal and written, along with conflict management and negotiation abilities, are needed. The role demands problem-solving, analytical thinking, decision-making, and the ability to work effectively in a team. Financial management, leadership, customer service orientation, responsiveness, and organizational skills are also important.",
+  "apply": "Interested candidates should apply online via the provided link: https://erecruitment.dws.gov.za/. Applications must include the reference number 211226/09. The new Z83 form should be used, and a detailed CV must be attached. The closing date for applications is 21 December 2026.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

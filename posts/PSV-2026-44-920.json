@@ -2,47 +2,24 @@
  "id": "PSV-2026-44-920",
  "hash": "1f91b46c11404917",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is looking for a Senior Provisioning Administration Officer: Asset & Disposal Management. The post is based in Mmabatho and is permanent.",
-  "read_first": "Applicants must have a Grade 12 Certificate. They must have a National Diploma (NQF level 6) or Bachelor’s Degree (NQF level 7) in Accounting/Financial Management or equivalent. At least 3 years’ experience in Provisioning Administration is needed. At least 1 year experience in a supervisory role is required. A valid driver’s license is compulsory.",
-  "duties": [
-   "Account for assets in the Asset Register.",
-   "Update additions, movements, transfers and disposals.",
-   "Reconcile BAS with the Asset Register monthly.",
-   "Monitor entries on the Asset Register.",
-   "Update inventory lists.",
-   "Implement asset policies and procedures.",
-   "Include asset requirements in the budget.",
-   "Perform quarterly asset counts.",
-   "Conduct bi-annual physical verification of movable assets.",
-   "Manage Finance Lease registers."
-  ],
-  "requirements": [
-   "Grade 12 Certificate.",
-   "Appropriate 3 year National Diploma (NQF level 6)/Bachelor’s Degree (NQF level 7) in Accounting/Financial Management or equivalent tertiary qualification in a recognized accounting field.",
-   "At least 3 years’ experience in a role relating to Provisioning Administration.",
-   "At least 1 year experience in supervisory level.",
-   "Knowledge of the PFMA, Asset Management Framework and Treasury Regulations and other relevant legislation.",
-   "Knowledge of Basic Accounting System (BAS), and Walker System.",
-   "Computer literacy with sound knowledge of the MS Office suite, preferably Excel.",
-   "Demonstrate leadership/interpersonal relationship and asset management skills.",
-   "Good client service orientation skills.",
-   "Ability to monitor and check information as well as set up and maintain information system.",
-   "Willingness to work cooperatively with others as a team and good communication skills.",
-   "A valid driver’s license."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 3 year, 3 years, 1 year. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is seeking a Senior Provisioning Administration Officer: Asset & Disposal Management to work at its Head Office in Mmabatho. This is a permanent position that involves managing and maintaining the Department’s assets and ensuring compliance with relevant guidelines and regulations.",
+  "role": "The Senior Provisioning Administration Officer will be responsible for ensuring that all assets are accurately recorded and managed in the Asset Register. This includes updating records for new assets, movements, transfers and disposals, as well as reconciling the Asset Register with the BAS on a monthly basis. The role also involves conducting physical verification of assets, preparing reports for audits, and supervising staff within the Asset Management team.",
+  "requirements": "Applicants must hold a Grade 12 Certificate. They must also have a National Diploma (NQF level 6) or Bachelor’s Degree (NQF level 7) in Accounting, Financial Management, or an equivalent tertiary qualification in a recognized accounting field. A minimum of three years’ experience in a provisioning administration role is required, along with at least one year of supervisory experience. Knowledge of the PFMA, Asset Management Framework, Treasury Regulations, and other relevant legislation is compulsory. Applicants must also be familiar with the Basic Accounting System (BAS) and Walker System. Computer literacy with proficiency in MS Office, especially Excel, is necessary. Leadership, interpersonal relationship, and asset management skills are essential. Good client service orientation, communication skills, and the ability to monitor and maintain information systems are required. A valid driver’s license is also needed.",
+  "apply": "Applicants should submit their applications via post to the Head of Department, Department of Arts, Culture, Sports and Recreation, Private Bag x90, Mmabatho, 2735. Alternatively, applications can be hand delivered to Human Capital Management, 760 Dr James Moroka Drive, Gaabomotho Building, Mmabatho. Email applications should be sent to ACSRJOBS@nwpg.gov.za, with the reference number and post title included in the subject line. All attachments must be a single PDF document containing an application form Z83 and CV. The closing date for applications is 21 December 2026. The reference number to quote is 2026/ACSR67/NW.",
   "documents": [
    "application form Z83",
    "CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

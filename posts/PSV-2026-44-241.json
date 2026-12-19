@@ -2,47 +2,23 @@
  "id": "PSV-2026-44-241",
  "hash": "4537d30b9c4f0f5a",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation is looking for a Chief Engineer Grade A in Pretoria. The role involves managing technical services and providing engineering support to the water and sanitation sector.",
-  "read_first": "Applicants must have an Engineering Degree or relevant qualification. They need 6 years of post-qualification experience. Compulsory registration with Engineering Council of South Africa (ECSA) as a Professional Engineer is required. A valid unexpired driver’s license is needed.",
-  "duties": [
-   "Manage technical services at Operations Central.",
-   "Provide Engineering support to the water and sanitation sector.",
-   "Develop business perspectives and make recommendations.",
-   "Evaluate and monitor technical manuals and procedures.",
-   "Ensure quality assurance of technical solutions.",
-   "Design and prepare engineering specifications.",
-   "Manage contracts.",
-   "Provide inputs into the budgeting process.",
-   "Supervise personnel and assets.",
-   "Manage professional service providers."
-  ],
-  "requirements": [
-   "An Engineering Degree (B Eng/BSc Eng) or relevant qualification. 6 years post qualification experience required as a registered professional Engineer.",
-   "Compulsory registration with Engineering Council of South Africa (ECSA) as a Professional Engineer.",
-   "Disclosure of a valid unexpired driver’s license.",
-   "Experience in planning, design and construction of water resources infrastructure projects.",
-   "Extensive experience in project management of large water infrastructure projects.",
-   "Detailed understanding of construction procurement processes.",
-   "Experience in financial planning and financial management.",
-   "Knowledge of project risk analysis and risk management.",
-   "Ability to work with associated professional fields in a multi-disciplinary team.",
-   "Site supervision and project close-out.",
-   "Knowledge of programme, project and financial management.",
-   "Ability to liaise with a wide range of sector role players."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: PFMA. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is seeking a Chief Engineer Grade A to work in Infrastructure Management within the Central Operation Chief Directorate. The role is based in Pretoria, Gauteng, and involves managing technical services and providing engineering support to the water and sanitation sector.",
+  "role": "The Chief Engineer Grade A will oversee technical services at Operations Central and provide engineering support to the water and sanitation sector. They will also contribute to strategic development and offer recommendations to the Area Office and Cluster. The role includes evaluating and updating technical manuals, ensuring quality assurance through engineering principles, and managing contracts. They will also be involved in budgeting, supervising personnel and assets, and overseeing work conducted by professional service providers.",
+  "requirements": "Applicants must hold an Engineering Degree (B Eng/BSc Eng) or a relevant qualification. They must have 6 years of post-qualification experience as a registered professional Engineer. Compulsory registration with the Engineering Council of South Africa (ECSA) as a Professional Engineer is required. A valid unexpired driver’s license must be disclosed. Experience in planning, designing, and constructing water resources infrastructure projects is necessary. Extensive experience in project management, particularly for large water infrastructure projects, is compulsory. A detailed understanding of construction procurement processes is required. Experience in financial planning and financial management is needed. Knowledge of project risk analysis and risk management is essential. The ability to work with multidisciplinary teams and supervise site operations and project close-out is mandatory. Knowledge of programme, project, and financial management, along with effective liaison with sector stakeholders, is required. Familiarity with water sector legislation and legal compliance in technical environments is compulsory. Professional judgement, financial management, people management, customer focus, and excellent communication skills are essential. Strategic capability and leadership are also required.",
+  "apply": "Applications should be submitted online via the link https://erecruitment.dws.gov.za/. Applicants must quote reference number 211226/06 and use the new Z83 form, attaching a detailed CV. The closing date for applications is 21 December 2026.",
   "documents": [
-   "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

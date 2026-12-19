@@ -2,36 +2,27 @@
  "id": "PSV-2026-44-935",
  "hash": "83a480d61a1da0d8",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Office of the Premier (North West) is looking for a Deputy Director: Operations and Backup in Mmabatho. The role involves managing and administering storage backup environment in the NWPG.",
-  "read_first": "Applicants must have a three-year tertiary qualification in Information Technology at NQF level 6 or related qualifications. They must have 6 years’ experience in operations and backup, with 3 years at Assistant Director Level. A valid Driver’s license is required.",
-  "duties": [
-   "Manage mainframe operations and storage facilities.",
-   "Facilitate salary reports and document distribution.",
-   "Monitor and evaluate mainframe environment.",
-   "Monitor and evaluate disaster recovery plan.",
-   "Provide backups and restores.",
-   "Manage contracts for back storage environment."
-  ],
-  "requirements": [
-   "Three-year tertiary qualification in Information Technology at NQF level 6 and/or related qualifications (NQF level and credits). 6 years’ experience in operations and backup of which 3 years should be at Assistant Director Level.",
-   "Valid Driver’s license.",
-   "COBIT certification/qualification will be an added advantage.",
-   "Skills and Competencies: Current IBM mainframe systems in use by NWPG, IT infrastructure.",
-   "Computer literacy skills in Excel, Word, PowerPoint, reporting skills, Leadership, Organizing, Conflict management, Time management, Adaptability, Communication, Planning and organizing, Facilitation, Conflict resolution and Problem solving."
-  ],
+ "problems": [
+  "\"facilitate the provision of salary reports and document distribution. The\" is copied from the advert: say it in your own words",
+  "\"leadership organizing conflict management time management adaptability communication planning and\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 6 years, 3 years. Explain every requirement in the advert.",
+  "the email ooprecruitment3@nwpg.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Office of the Premier (North West) is seeking a Deputy Director: Operations and Backup to work in Mmabatho. This is a permanent position that involves managing and administering the storage backup environment within the North West Provincial Government.",
+  "role": "The Deputy Director: Operations and Backup will be responsible for managing mainframe operations and storage facilities. They will also facilitate the provision of salary reports and document distribution. The role includes monitoring and evaluating the performance of the mainframe environment, as well as overseeing the disaster recovery plan. The individual will also be tasked with providing backups and restores, and managing contracts related to the backup storage environment.",
+  "requirements": "The candidate must hold a three-year tertiary qualification in Information Technology at NQF level 6 or related qualifications at the same level. They must have six years of experience in operations and backup, with a minimum of three years at the Assistant Director Level. A valid Driver’s license is required. COBIT certification or qualification is an added advantage. The candidate must have current knowledge of IBM mainframe systems used by the NWPG and be computer literate in Excel, Word, PowerPoint, and reporting. They should also possess skills in leadership, organizing, conflict management, time management, adaptability, communication, planning and organizing, facilitation, conflict resolution, and problem solving.",
+  "apply": "Applicants should apply by emailing ooprecruitment3@nwpg.gov.za. The reference number to quote is NWP/OOP/2026/53. The closing date is 21 December 2026 at 16H00. Late applications will not be considered. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

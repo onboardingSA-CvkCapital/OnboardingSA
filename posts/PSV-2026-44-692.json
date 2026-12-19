@@ -2,43 +2,24 @@
  "id": "PSV-2026-44-692",
  "hash": "5a653cd8f5c1469d",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Provincial Treasury (Limpopo) is looking for an Assistant Director: Change & Service Delivery Improvement. The post is based in Polokwane and is permanent.",
-  "read_first": "Applicants must have a National Senior Certificate and an NQF level 6 qualification in Public Management, Public Administration or a related field. They must have 3 years’ experience at Supervisory level/Senior/Admin Officer. A valid vehicle driver’s license is required, except for persons with disabilities.",
-  "duties": [
-   "Facilitate the provision of change management and service delivery improvement mechanisms.",
-   "Facilitate the implementation of Batho Pele change management engagement programmes.",
-   "Coordinate logistics for SMS Khaedu deployments.",
-   "Develop, review and monitor the Service Delivery Improvement Plan (SDIP).",
-   "Process implementation of service standards.",
-   "Facilitate Public Sector service excellent awards."
-  ],
-  "requirements": [
-   "National Senior Certificate.",
-   "NQF level 6 qualification in Public Management, Public Administration or a related field as recognized by SAQA. 3 years’ functional experience at Supervisory level/Senior/Admin Officer within service delivery improvement programmes/change management engagement programmes.",
-   "Valid vehicle driver’s license.",
-   "Knowledge of public service legislation and regulations.",
-   "Knowledge of the White Paper on Transforming Public Service Delivery (Batho Pele).",
-   "Knowledge of service delivery improvement programmes.",
-   "Knowledge of Thusong Service Centre monitoring.",
-   "Research, analysis, report writing, presentation and facilitation skills.",
-   "Project and event management.",
-   "Strategic planning.",
-   "Budget management.",
-   "Time management."
-  ],
+ "problems": [
+  "\"qualification in Public Management Public Administration or a related field\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Provincial Treasury in Limpopo is seeking an Assistant Director for Change & Service Delivery Improvement. The position is based at the Head Office in Polokwane and involves managing initiatives related to change management and improving service delivery across public services.",
+  "role": "The Assistant Director will oversee the implementation of change management strategies and service delivery improvement mechanisms. They will coordinate Batho Pele engagement programs, manage logistics for SMS Khaedu deployments, and support the development and monitoring of the Service Delivery Improvement Plan. The role also involves promoting public sector service excellence through various initiatives and awards.",
+  "requirements": "Applicants must hold a National Senior Certificate along with an NQF level 6 qualification in Public Management, Public Administration, or a related field as recognized by SAQA. They must have at least 3 years of experience in a supervisory or senior administrative role within service delivery improvement or change management programs. A valid vehicle driver’s license is required, except for persons with disabilities. Knowledge of public service legislation, Batho Pele, service delivery improvement programs, and service standards is essential. Familiarity with Thusong Service Centre monitoring is also required. The candidate must possess skills in research, analysis, report writing, presentation, facilitation, project and event management, strategic planning, budget management, time management, conflict management, and computer literacy.",
+  "apply": "Applicants should apply through the official website at https://erecruitment.limpopo.gov.za or submit their applications to the Director: Human Resource Management at Private Bag X9486, Polokwane, 0700. Applications can also be hand delivered to ISMINI Towers Building, Office No. GOO2 (Ground Floor) Registry, 46 Hans van Ransburg Street, Polokwane, 0700. The closing date is 12 January 2027 at 16H00. Late applications will not be considered. Reference number LPT/65 must be quoted. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

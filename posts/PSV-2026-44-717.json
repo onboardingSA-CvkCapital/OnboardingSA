@@ -2,48 +2,24 @@
  "id": "PSV-2026-44-717",
  "hash": "3c47a9e47948e353",
  "model": "qwen3:8b",
- "written": "2026-12-15",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Mechanical Engineer (Grade A-C) in Polokwane. The role involves planning, designing and managing mechanical engineering projects.",
-  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 07 in Mechanical Engineering. They must have 03-05 years of experience. They must be registered with ECSA as a Professional Engineer. They must have a valid driver’s license, unless they have a disability.",
-  "duties": [
-   "Design systems to solve mechanical engineering challenges.",
-   "Plan and manage mechanical engineering projects.",
-   "Develop cost-effective solutions.",
-   "Evaluate technical manuals and procedures.",
-   "Develop tender specifications.",
-   "Approve mechanical engineering works.",
-   "Train technicians and engineers.",
-   "Supervise mechanical engineering work.",
-   "Administer performance management.",
-   "Manage resources and budgets."
-  ],
-  "requirements": [
-   "Grade 12/Matric certificate.",
-   "Qualification at NQF level 07 in Mechanical Engineering as recognised by SAQA. 03-05 years post experience in mechanical engineering.",
-   "Compulsory registration with ECSA as a Professional Engineer.",
-   "Valid driver’s license.",
-   "Technical Competencies: Programme and project management.",
-   "Engineering design and analysis knowledge.",
-   "Research and development.",
-   "Computer-aided engineering applications.",
-   "Knowledge of legal compliance.",
-   "Technical report writing.",
-   "Creating high performance culture, professional judgment, networking.",
-   "Generic Competencies: Strategic Capability and Leadership."
-  ],
+ "problems": [
+  "\"Grade 12/Matric certificate and a qualification at NQF level 07\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure in Limpopo is seeking a Mechanical Engineer (Grade A-C) to work in Health Infrastructure Delivery. The position is based at the Head Office in Polokwane and involves planning, designing, and managing mechanical engineering projects.",
+  "role": "The Mechanical Engineer will be responsible for designing systems to solve mechanical engineering challenges, improving efficiency and safety. They will also develop cost-effective solutions, evaluate technical manuals and procedures, and create tender specifications. The role includes approving mechanical engineering works, supervising projects, and managing resources and budgets. They will also engage in research and development to stay updated with new technologies and procedures.",
+  "requirements": "Applicants must have a Grade 12/Matric certificate and a qualification at NQF level 07 in Mechanical Engineering, as recognised by SAQA. They must have 03-05 years of post-qualification experience in mechanical engineering. Compulsory requirements include valid registration with ECSA as a Professional Engineer and a valid driver’s license, unless the applicant has a disability. Technical competencies required include programme and project management, engineering design and analysis knowledge, research and development, computer-aided engineering applications, legal compliance knowledge, technical report writing, and creating a high-performance culture. Generic competencies include strategic capability and leadership, people management, financial management, change management, service delivery innovation, problem-solving, client orientation, communication, and planning and organizing skills.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za. They may also hand deliver or post their applications to the Department of Public Works, Roads and Infrastructure at the provided addresses. The reference number to quote is S.4/3/13/3. Applications must be submitted by 30 December 2026 at 16h30. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

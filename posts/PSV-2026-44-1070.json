@@ -2,43 +2,25 @@
  "id": "PSV-2026-44-1070",
  "hash": "aa33c73b3453da28",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is hiring an Administration Clerk: Supply Chain Management. The post is based in Emergency Medical Services and is permanent.",
-  "read_first": "Applicants must have a Senior Certificate (or equivalent) with Mathematics and/or Accountancy as a passed subject. They must have experience in Supply Chain Management and the LOGIS system. A valid driver's licence (Code B/EB) is required.",
-  "duties": [
-   "Process contract-related invoices for payment.",
-   "Receive and validate invoices.",
-   "Maintain the invoice register.",
-   "Keep contract files and records up to date.",
-   "Capture LOGIS requisitions correctly.",
-   "Provide general support service.",
-   "Perform assisting and relief duties within the SCM component."
-  ],
-  "requirements": [
-   "Minimum educational qualification: Senior Certificate (or equivalent) with Mathematics and/or Accountancy as a passed subject and/or Senior Certificate (or equivalent) with experience/competencies that focus on the Key Performance Areas (KPA’s) of the post.",
-   "Experience: Appropriate experience in Supply Chain Management.",
-   "Experience: Appropriate experience in the LOGIS system.",
-   "Inherent requirements of the job: Valid driver's licence (Code B/EB).",
-   "Computer literacy in the MS Office package.",
-   "Competencies (knowledge/skills): Computer literate in Microsoft Office.",
-   "Knowledge of Supply Chain Management processes.",
-   "PFMA and AOS.",
-   "Knowledge of LOGIS.",
-   "Ability to effectively communicate (verbal and written)"
-  ],
+ "problems": [
+  "\"Certificate (or equivalent) with Mathematics and/or Accountancy as a passed\" is copied from the advert: say it in your own words",
+  "\"No payment of any kind is required when applying for\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health and Wellness (Western Cape) is seeking an Administration Clerk: Supply Chain Management to work in Emergency and Clinical Support Services, based in Emergency Medical Services. This is a permanent position offering a salary of R237,453 a year.",
+  "role": "The Administration Clerk: Supply Chain Management will process contract-related invoices for payment, receive and validate invoices, and maintain the invoice register. They will also keep contract files and records up to date, capture LOGIS requisitions correctly, and provide general support service while assisting and performing relief duties within the Supply Chain Management component.",
+  "requirements": "Applicants must have a minimum educational qualification of Senior Certificate (or equivalent) with Mathematics and/or Accountancy as a passed subject, or Senior Certificate (or equivalent) with experience or competencies that focus on the Key Performance Areas (KPA’s) of the post. They must have appropriate experience in Supply Chain Management and appropriate experience in the LOGIS system. A valid driver's licence (Code B/EB) is required. Computer literacy in the MS Office package is compulsory. Competencies include being computer literate in Microsoft Office, having knowledge of Supply Chain Management processes, understanding PFMA and AOS, knowledge of LOGIS, and the ability to effectively communicate both verbally and in writing.",
+  "apply": "Applications must be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026, 17:00PM. Applicants are required to use the new Z83 form and attach a detailed CV. No payment of any kind is required when applying for this post.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

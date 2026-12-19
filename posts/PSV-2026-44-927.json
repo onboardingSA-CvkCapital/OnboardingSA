@@ -2,42 +2,25 @@
  "id": "PSV-2026-44-927",
  "hash": "ecb075f030a51d15",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is looking for a Cultural Officer based in Mafikeng Service Point. The role involves promoting arts, culture and heritage through projects and awareness programmes.",
-  "read_first": "Applicants must have a Grade 12 Certificate and a 3-year National Diploma or Bachelor’s Degree in Arts Administration or related field. They must have 1 year of relevant experience. A valid driver’s license is required.",
-  "duties": [
-   "Identify and promote artists and crafters.",
-   "Develop and implement art projects.",
-   "Create awareness programmes for arts and crafts.",
-   "Handle administrative tasks for art programmes.",
-   "Administer language programmes.",
-   "Update the database."
-  ],
-  "requirements": [
-   "Grade 12 Certificate. 3-year National Diploma or Bachelor’s Degree in Arts Administration or related field. 1 year relevant experience.",
-   "Computer literacy.",
-   "Valid driver’s license.",
-   "Knowledge of provincial and national policies.",
-   "Knowledge of arts and culture.",
-   "Knowledge of public service delivery strategies.",
-   "Indigenous knowledge."
-  ],
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "\"Knowledge of applicable policies and procedures at provincial and national\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 1 year. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is seeking a Cultural Officer to work at the Mafikeng Service Point. This is a permanent position that involves promoting arts, culture, and heritage through various projects and programmes.",
+  "role": "The Cultural Officer will be responsible for identifying and developing artists and crafters, implementing projects related to performing and visual arts, and creating awareness programmes for crafts and arts. They will also handle administrative functions for implemented programmes, promote arts and culture initiatives, administer language programmes in the service point area, and maintain and update a database.",
+  "requirements": "Applicants must hold a Grade 12 Certificate. A relevant 3-year National Diploma or Bachelor’s Degree (NQF level 6 or 7) in Arts Administration, Project Management, or Public Administration is compulsory. One year of relevant experience in the field of Arts and Culture is required. Computer literacy is mandatory. A valid driver’s license is necessary. Knowledge of applicable policies and procedures at provincial and national levels is essential. Understanding of arts and culture and Public Service delivery strategies is compulsory. Indigenous knowledge is also required. These qualifications and experiences ensure the candidate can effectively perform the duties outlined in the job description.",
+  "apply": "Applicants should submit their applications via post to the Head of Department at the Department of Arts, Culture, Sports and Recreation, Private Bag x90, Mmabatho, 2735, or hand deliver to Human Capital Management at 760 Dr James Moroka Drive, Gaabomotho Building, Mmabatho. Email applications should be sent to ACSRJOBS@nwpg.gov.za, with the reference number and post title in the subject line. All attachments must include an application form Z83 and CV combined in one PDF document. Zipped, IMG and JPEG documents will not be accepted. If applying for more than one post, separate applications are required. The reference number to quote is 2026/ACSR75/NW, and the closing date is 21 December 2026.",
   "documents": [
    "application form Z83",
    "CV"
-  ],
-  "about_employer": "The Department of Arts, Culture, Sports and Recreation (North West) is based in Mafikeng Service Point. It is a permanent post with a salary of R338,106 a year.",
-  "mistakes": [
-   "Not quoting the reference number. Quote 2026/ACSR75/NW in the subject line.",
-   "Sending multiple documents. Combine Z83 and CV into one PDF file.",
-   "Using incorrect file formats. Only PDF files are accepted."
   ]
  },
- "draft": null,
- "verified": true,
- "rules": 4
+ "rules": 7
 }

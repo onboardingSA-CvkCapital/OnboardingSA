@@ -2,43 +2,24 @@
  "id": "PSV-2026-44-537",
  "hash": "02d6bd70846b6f4a",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Education (Limpopo) is looking for an Administrative Officer: Assets Management Services in Finance. The post is based in Capricorn South and is permanent.",
-  "read_first": "Applicants must have Matric/Grade 12 plus NQF level 6 in Public Administration, Supply Chain Management, Asset Management, Logistics, Financial Management or relevant qualification. They must have at least 02 years’ experience in Assets Management Services. A valid driver’s license is required, except for people with disabilities.",
-  "duties": [
-   "Keep asset register up to date.",
-   "Track where assets are and their location.",
-   "Do regular audits.",
-   "Handle asset maintenance and repairs.",
-   "Update asset records and databases.",
-   "Write reports on asset performance and status.",
-   "Make sure policies and procedures are followed.",
-   "Arrange for asset disposal or write-off."
-  ],
-  "requirements": [
-   "Matric/Grade 12 plus NQF level 6 as recognized by SAQA in Public Administration, Supply Chain Management, Asset Management, Logistics, Financial Management or relevant qualification.",
-   "At least 02 years’ experience within Assets Management Services.",
-   "Valid driver’s license with the exception of people with disabilities.",
-   "Knowledge of Asset Management principles and practices.",
-   "Ability to keep records and manage data.",
-   "Understanding of audit and compliance procedures.",
-   "Ability to coordinate maintenance and repair.",
-   "Skill in report writing and communication.",
-   "Analytical and problem-solving skills.",
-   "Attention to details and organizational skills."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: SAQA. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Education in Limpopo is seeking an Administrative Officer for Assets Management Services in the Finance sector. The role is based in Capricorn South and is a permanent position.",
+  "role": "The Administrative Officer will be responsible for maintaining an asset register and tracking the movement and location of assets. They will conduct regular audits, manage asset maintenance and repairs, and update asset records and databases. The role also involves preparing reports on asset performance and status, ensuring compliance with policies and procedures, and coordinating asset disposal or write-off processes.",
+  "requirements": "The candidate must hold a Matric/Grade 12 certificate and a NQF level 6 qualification in Public Administration, Supply Chain Management, Asset Management, Logistics, Financial Management, or a relevant field. They must have at least 02 years of experience in Assets Management Services. A valid driver’s license is required, except for individuals with disabilities. Knowledge of Asset Management principles and practices is essential, as is expertise in record-keeping, data management, audit procedures, and compliance. The candidate should also possess skills in maintenance and repair coordination, report writing, communication, analytical thinking, problem-solving, attention to detail, and organizational abilities.",
+  "apply": "Applications should be submitted quoting the reference number LDOE 41/10/2026. They should be sent to the relevant Centers listed in the advert or submitted via the e-Recruitment system at https://erecruitment.limpopo.gov.za. Applications must include the new Z83 form and a detailed CV. The closing date for applications is 22 January 2027, and applications received after this date or submitted by fax will not be considered.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

@@ -2,43 +2,25 @@
  "id": "PSV-2026-44-586",
  "hash": "875629cf32565577",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (Limpopo) is looking for a Deputy Director: Rehabilitation. The post is based in Polokwane. The role involves managing rehabilitation services across the province.",
-  "read_first": "Applicants must have a qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as an independent therapist. They must also have 5 years of relevant experience as a Chief therapist or Assistant Director. Current HPCSA registration is compulsory. A valid driver’s license is required unless the applicant has a disability.",
-  "duties": [
-   "Coordinate rehabilitation services including occupational therapy and physiotherapy.",
-   "Support allied health teams in districts and hospitals.",
-   "Manage assistive devices in the province.",
-   "Develop standard operating procedures for rehabilitation.",
-   "Implement rehabilitation policies and guidelines.",
-   "Provide leadership for rehabilitation services.",
-   "Integrate rehabilitation into priority programmes."
-  ],
-  "requirements": [
-   "Qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as independent therapist, viz: Occupational therapist, Physiotherapist, Medical Orthotist & Prosthetist, Podiatrist, Speech, Language Therapist & Audiologist.",
-   "Current registration with the Health Professions Council of South Africa (HPCSA). 5 years appropriate/recognizable & relevant experience as Chief therapist or Assistant Director in the health environment.",
-   "Willingness and ability to work under pressure and outside normal working hours.",
-   "Computer literacy including MS Outlook, Word, Excel and PowerPoint, Virtual meeting platforms literacy.",
-   "Valid driver’s license except for people with disabilities.",
-   "Knowledge, understanding and application of rehabilitation theory and practice.",
-   "Knowledge, understanding and application of legal aspects relevant to rehabilitation practice & Allied Health service in South Africa.",
-   "Sound rehabilitation knowledge and skills.",
-   "Good leadership and communication [Verbal and written] skills, Presentation skills and budgeting skills.",
-   "Strategic capabilities and leadership Programme and Project management skills.",
-   "Financial and Human Resource Management skills"
-  ],
+ "problems": [
+  "\"appropriate qualification that allows registration with the Health Professions Council\" is copied from the advert: say it in your own words",
+  "\"Applicants are encouraged to register and submit their applications through\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (Limpopo) is seeking a Deputy Director: Rehabilitation to work at the Head Office in Polokwane. This is a permanent position that involves managing and coordinating rehabilitation services across various health sectors within the province.",
+  "role": "The Deputy Director: Rehabilitation will be responsible for coordinating rehabilitation services such as Occupational therapy, Physiotherapy, Medical Orthotics & Prosthetics, Podiatry, Speech, Language Therapy & Audiology. They will support Allied health teams in District, Regional, Tertiary and Specialised hospitals. The role also involves managing the provision of assistive devices, developing standard operating procedures, and implementing rehabilitation policy guidelines. The individual will provide strategic leadership for Rehabilitation Services and integrate these services within priority programmes.",
+  "requirements": "Applicants must hold an appropriate qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as an independent therapist, such as Occupational therapist, Physiotherapist, Medical Orthotist & Prosthetist, Podiatrist, Speech, Language Therapist & Audiologist. They must also be currently registered with the HPCSA. A minimum of 5 years of relevant experience as a Chief therapist or Assistant Director in the health environment is compulsory. Candidates must demonstrate willingness and ability to work under pressure and outside normal working hours. Computer literacy is required, including proficiency in MS Outlook, Word, Excel and PowerPoint, as well as Virtual meeting platforms. A valid driver’s license is needed, except for people with disabilities. Knowledge of rehabilitation theory and practice, as well as legal aspects relevant to rehabilitation practice and Allied Health services in South Africa, is essential. Sound rehabilitation knowledge and skills are required, along with good leadership and communication skills, including verbal and written communication, presentation skills, and budgeting skills. Strategic capabilities and leadership in Programme and Project management, as well as financial and Human Resource Management skills, are also necessary.",
+  "apply": "Applicants are encouraged to register and submit their applications through the e-Recruitment website at https://erecruitment.limpopo.gov.za. The closing date for applications is 21 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

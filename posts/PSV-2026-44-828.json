@@ -1,54 +1,30 @@
 {
  "id": "PSV-2026-44-828",
- "hash": "ff08d811d7f7e963",
+ "hash": "ee4a79702caf13e6",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Control Veterinary Public Health Technician. The post is based in Ermelo (Nooitgedacht ADC) and involves inspecting and monitoring meat safety and food hygiene.",
-  "read_first": "Applicants must have a Grade 12 and a National Diploma or BTech NQF Level 6 in Environmental Health or Animal Health. They must also have a valid driver's license (Code B). At least 3 years' experience in veterinary public health or a related field is required.",
-  "duties": [
-   "Inspect export products of animal origin and their documentation.",
-   "Monitor abattoir hygiene and compliance with standards.",
-   "Inspect abattoirs and food establishments.",
-   "Recommend improvements to facilities.",
-   "Verify the Hygiene Assessment System.",
-   "Train meat inspection and quality control staff.",
-   "Inspect cold stores for hygiene.",
-   "Educate the public on meat safety.",
-   "Coordinate disease control programs.",
-   "Investigate illegal slaughtering and unsafe meat distribution."
-  ],
-  "requirements": [
-   "Grade 12 plus a recognised National Diploma, BTech NQF Level 6 in Environmental Health or Animal Health.",
-   "Registered with the South African Veterinary Council as an Animal Health Technician or with the Health Professions Council of South Africa as an Environmental Health Practitioner.",
-   "Valid driver's license (Code B).",
-   "At least 3 years' work experience in veterinary public health or related field.",
-   "Sound knowledge of veterinary public health, food safety, food hygiene, meat inspection, zoonotic diseases.",
-   "Animal disease control.",
-   "Disease surveillance and prevention of foodborne diseases.",
-   "Knowledge of relevant veterinary public health legislation, food safety regulations, meat safety requirements, occupational health and safety, biosecurity measures and government policies.",
-   "Ability to conduct inspections, monitor compliance, identify public health risks and recommend corrective measures.",
-   "Hygiene Assessment System (HAS) and Hygiene Monitoring System (HMS).",
-   "Project and programme management.",
-   "Good analytical, problem-solving, decisionmaking, planning and organising skills."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: HAS, HMS. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is seeking a Control Veterinary Public Health Technician to work in Veterinary Public Health Services Gert Sibande District. The post is based in Ermelo (Nooitgedacht ADC) and involves implementing and monitoring meat safety regulations and food hygiene standards.",
+  "role": "The Control Veterinary Public Health Technician will inspect and monitor export products of animal origin, conduct routine sampling and inspections of abattoirs and food establishments, and ensure compliance with international standards. They will also implement the Hygiene Assessment System, provide training to staff, and coordinate surveillance programmes related to food safety and zoonotic diseases. The role includes auditing hygiene practices, investigating illegal slaughtering, and managing and supervising staff.",
+  "requirements": "Applicants must have a Grade 12 qualification along with a recognised National Diploma or BTech NQF Level 6 in Environmental Health or Animal Health. They must be registered with either the South African Veterinary Council as an Animal Health Technician or the Health Professions Council of South Africa as an Environmental Health Practitioner. A valid driver's license with Code B is required. At least 3 years of work experience in veterinary public health or a related field is compulsory. Knowledge of veterinary public health legislation, food safety regulations, and meat safety requirements is essential. Skills in conducting inspections, monitoring compliance, and identifying public health risks are required. Applicants must also demonstrate proficiency in the Hygiene Assessment System and Hygiene Monitoring System, as well as project and programme management. Good analytical, communication, and organisational skills are necessary. The ability to work independently and under pressure is also required. Proof of registration with the South African Veterinary Council (SAVC) or the Health Professions Council of South Africa (HPCSA) must be included in the application.",
+  "apply": "Applications must be submitted online through the link: https://erecruitment.mpg.gov.za. A recent comprehensive CV, ID and contactable references must be included. The reference number to quote is DARDLEA/2026/GRT/12/20. The closing date is 21 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references",
+   "contactable references (telephone numbers and email addresses must be indicated)",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
-   "driver's license",
-   "Z83 form"
-  ],
-  "about_employer": ""
+   "driver's license"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

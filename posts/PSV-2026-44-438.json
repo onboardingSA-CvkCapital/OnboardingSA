@@ -4,16 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: The advert does not specify the exact responsibilities related to fleet management procedures or the legislative framework in detail.",
-  "not supported by the advert: It also does not mention the contract length, whether experience must be gained after obtaining the qualification, or how to apply through the online portal beyond quoting the reference number.",
-  "not supported by the advert: The exact nature of the 'detailed CV' required is not specified."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development in Limpopo is seeking two Administrative Officers for Supply Chain and Asset Management roles. These positions are based in Mopani District and Sekhukhune District. The work involves managing vehicle provisioning, payments, maintenance, and fleet systems, as well as resource management in line with relevant legislation.",
   "role": "The Administrative Officer will be responsible for facilitating the provisioning of government and subsidized vehicles, ensuring their payment and maintenance are handled efficiently. They will conduct vehicle inspections and manage internal control systems for the fleet. The role also involves managing human and physical resources in accordance with directives and legislation. The individual will need to demonstrate thorough knowledge of fleet management procedures and the legislative framework governing public service.",
   "requirements": "Applicants must hold a Grade 12 qualification along with an appropriate NQF level 6 qualification in Logistics Management, Transport Management, Transport Economics, Public Management, Administration, or an equivalent tertiary qualification recognized by SAQA. They must have at least 1 to 2 years of experience in Transport Management. Knowledge of relevant prescripts and fleet management services is required, as well as an understanding of the legislative framework governing the Public Service. Experience with legislation impacting fleet management and proven management competencies are compulsory. Skills in being action-oriented, results-driven, and able to work in a pressured environment are required. A thorough understanding of policy formulation and coordination is also needed.",
@@ -23,5 +18,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

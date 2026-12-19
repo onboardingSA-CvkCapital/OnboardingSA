@@ -2,49 +2,31 @@
  "id": "PSV-2026-44-903",
  "hash": "f89e5279903d0ff2",
  "model": "qwen3:8b",
- "written": "2026-12-18",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a General Assistant in Pilgrim’s Rest EC. The role involves providing general support services in cleaning, maintenance, and administrative tasks.",
-  "read_first": "Applicants must have Grade 10 or ABET Level 4. Relevant work experience is an advantage. A driver's licence is required. Certified copies of qualifications, identity document, and Senior Certificate must be submitted with the application.",
-  "duties": [
-   "Clean and maintain buildings and surrounding areas",
-   "Assist with gardening and basic maintenance",
-   "Load and offload goods",
-   "Move furniture and equipment",
-   "Collect and distribute departmental items",
-   "Receive, pack, and store supplies",
-   "Prepare venues for meetings and events",
-   "Maintain tools and equipment",
-   "Handle departmental property properly",
-   "Follow occupational health and safety requirements"
-  ],
-  "requirements": [
-   "Grade 10 or ABET Level 4",
-   "Relevant work experience in general support, cleaning, maintenance, gardening, or manual labour is an advantage",
-   "Basic knowledge of general support services, cleaning, maintenance, and safe use of tools and equipment",
-   "Good communication, interpersonal, teamwork, planning, organising, and time management skills",
-   "Ability to follow instructions, work independently, and under pressure",
-   "Perform physically demanding tasks and adapt to various duties",
-   "Knowledge of occupational health and safety requirements",
-   "Good problem-solving skills and attention to detail",
-   "Must demonstrate honesty, reliability, punctuality, accountability, and a willingness to learn"
-  ],
+ "problems": [
+  "\"and surrounding areas assisting with gardening and basic maintenance loading\" is copied from the advert: say it in your own words",
+  "\"Relevant work experience in general support cleaning maintenance gardening or\" is copied from the advert: say it in your own words",
+  "\"ID and contactable references (telephone numbers and email addresses must\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is seeking a General Assistant to work in Ehlanzeni North District Environmental Empowerment Services, based in Pilgrim’s Rest EC. This is a permanent position that involves providing general support services within a local environmental department.",
+  "role": "The General Assistant will provide general support services, including cleaning and maintaining buildings and surrounding areas, assisting with gardening and basic maintenance, loading and offloading goods, moving furniture and equipment, and collecting and distributing departmental items. They will also assist with receiving, packing and storing supplies, preparing venues for meetings and official events, and maintaining tools and equipment. The role requires ensuring proper handling of departmental property, complying with occupational health and safety requirements, reporting faults and safety hazards, and performing other general duties as assigned by the supervisor.",
+  "requirements": "Applicants must have a Grade 10 or ABET Level 4 qualification or equivalent. Relevant work experience in general support, cleaning, maintenance, gardening or manual labour is an added advantage. Basic knowledge of general support services, cleaning, maintenance and the safe use of tools and equipment is required. Good communication, interpersonal, teamwork, planning, organising and time management skills are necessary. The candidate must be able to follow instructions, work independently and under pressure, perform physically demanding tasks and adapt to various duties. Knowledge of occupational health and safety requirements, with good problem-solving skills and attention to detail is compulsory. The applicant must demonstrate honesty, reliability, punctuality, accountability and a willingness to learn.",
+  "apply": "Applications must be submitted online through the link: https://erecruitment.mpg.gov.za. A recent comprehensive CV, ID and contactable references (telephone numbers and email addresses must be indicated) are required. The e-recruitment system will automatically generate the initialled Z83. Shortlisted candidates will be required to submit certified copies of all qualifications, Senior Certificate, identity document and driver's license on or before the day of the interview. It is the applicant's responsibility to have foreign qualifications evaluated by the South African Qualifications Authority (SAQA). Reference number to quote: DARDLEA/EHN/2026/12/109. Closing date: 21 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "recent comprehensive CV",
    "ID",
+   "contactable references (telephone numbers and email addresses must be indicated)",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
    "driver's license"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

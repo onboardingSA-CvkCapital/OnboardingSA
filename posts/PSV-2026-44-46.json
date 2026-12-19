@@ -2,43 +2,24 @@
  "id": "PSV-2026-44-46",
  "hash": "f92dfe60d513f8fe",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Electricity and Energy is looking for a Chief Registry Clerk. The post is based in Pretoria, Gauteng. The role involves managing registry services and supporting administrative tasks.",
-  "read_first": "Applicants must have a Matric/Grade 12 Certificate at NQF level 4 recognised by SAQA. They must have 3-5 years’ experience in a registry environment. A certificate in Records and Archives Management and a valid driver’s licence are an added advantage.",
-  "duties": [
-   "Supervise registry counter services",
-   "Handle incoming and outgoing correspondence",
-   "Manage filing and record management",
-   "Operate office machines for registry functions",
-   "Process documents for archiving or disposal",
-   "Supervise human resources and staff"
-  ],
-  "requirements": [
-   "Matric/Grade 12 Certificate at NQF level 4 recognised by SAQA",
-   "Certificate in Records and Archives Management (added advantage)",
-   "Valid driver’s licence (added advantage)",
-   "3-5 years’ experience in registry environment",
-   "Knowledge of National Archives and Records Services Act (NARSA)",
-   "Knowledge of Promotion of Access to information Act (PAIA)",
-   "Knowledge of Public Finance Management Act (PFMA)",
-   "Knowledge of Protection of Personal Information Act (POPIA)",
-   "Knowledge of Minimum Information Security Standards (MISS)",
-   "Managing interpersonal, conflict and problem-solving skills",
-   "Networking and Building bonds",
-   "Decision-making skills"
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: PLUS. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Electricity and Energy is seeking a Chief Registry Clerk to work at its Head Office in Pretoria. This is a permanent position that involves managing registry services and ensuring efficient administrative operations within the department.",
+  "role": "The Chief Registry Clerk will oversee the day-to-day operations of the registry counter, including the handling of incoming and outgoing correspondence. They will also manage the filing and record management systems, operate office equipment related to registry functions, and process documents for archiving or disposal. Additionally, they will supervise human resources and staff to ensure smooth workflow and compliance with departmental standards.",
+  "requirements": "The candidate must hold a Matric/Grade 12 Certificate at NQF level 4, which is recognised by the South African Qualification Authority (SAQA). They must have 3 to 5 years of experience working in a registry environment. Knowledge of several key acts is required, including the National Archives and Records Services Act (NARSA), Promotion of Access to Information Act (PAIA), Public Finance Management Act (PFMA), Protection of Personal Information Act (POPIA), and Minimum Information Security Standards (MISS). Additional advantages include a certificate in Records and Archives Management and a valid driver’s licence. The role demands strong interpersonal, conflict resolution, and problem-solving skills, as well as the ability to make decisions, plan and organise tasks, apply technology, and manage budgets and finances. The individual must also demonstrate logical thinking, creativity, objectivity, accuracy, and diplomacy.",
+  "apply": "Applicants should email their application to Vacancies5@dee.gov.za, quoting the reference number DEE2026/030. The closing date for applications is 21 December 2026 at 16h00. It is the applicant’s responsibility to ensure their application is received on or before this deadline. Use the new Z83 form and include a detailed CV with the application.",
   "documents": [
    "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 3
+ "rules": 7
 }

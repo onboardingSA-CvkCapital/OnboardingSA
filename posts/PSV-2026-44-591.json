@@ -2,42 +2,24 @@
  "id": "PSV-2026-44-591",
  "hash": "c1a61ea43a6bd903",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (Limpopo) is hiring 13 Operational Manager Hospital (Nursing Speciality) (PN-B3) (Shifts) posts. These are permanent posts based at various hospitals in Limpopo.",
-  "read_first": "Applicants must have a Basic R425 qualification in nursing or equivalent. They must be registered with the South African Nursing Council as a Professional Nurse. They must have at least 9 years of nursing experience, with 5 years after obtaining a post-basic qualification. A valid driver’s license is required unless the applicant has a disability.",
-  "duties": [
-   "Demonstrate understanding of nursing legislation and legal practices.",
-   "Ensure effective clinical nursing practice.",
-   "Promote quality nursing care.",
-   "Demonstrate understanding of HR and financial policies.",
-   "Demonstrate understanding of public service legislation."
-  ],
-  "requirements": [
-   "Basic R425 qualification i.e. diploma/degree in nursing or equivalent qualification that allows registration with the South African Nursing Council [SANC] as a Professional Nurse.",
-   "Current registration with SANC as a Professional Nurse.",
-   "A post-basic qualification, with a duration of at least 1 year, accredited with SANC in one of the relevant specialty.",
-   "At least 9 years appropriate/recognizable experience in nursing after registration as professional nurse with the SANC in general nursing of which at least 5 years of the period referred to above must be appropriate/recognizable experience after obtaining the 1 year post basic qualification in the relevant specialty.",
-   "Willingness to do after-hours of work and be on call including shift work.",
-   "Computer literacy including MS Outlook, Word, Excel and PowerPoint, Virtual meeting platforms literacy.",
-   "Valid driver’s license except for people with disabilities.",
-   "Good writing and verbal communication skills.",
-   "Ability to work independently.",
-   "Sound understanding of Performance Management & Development Systems (PMDS).",
-   "Computer literacy (MS word/power point/excel).",
-   "Good interpersonal relations and leadership qualities."
-  ],
+ "problems": [
+  "\"equivalent qualification that allows registration with the South African Nursing\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in Limpopo is seeking 13 Operational Manager Hospital (Nursing Speciality) (PN-B3) (Shifts) positions. These are permanent roles based at various hospitals across Limpopo, including Pietersburg Hospital Trauma and Emergency, Mankweng Hospital Peri-operative, and Tshilidzini Hospital Advanced midwifery. The work involves managing nursing operations and ensuring quality care in specialized areas.",
+  "role": "The Operational Manager Hospital (Nursing Speciality) will oversee the nursing team to ensure effective clinical practice and quality care. They will support the implementation of nursing legislation and legal practices, manage HR and financial policies, and contribute to the development of nursing services at the facility level. The role requires working independently, managing units, and being available for shift work and on-call duties.",
+  "requirements": "Applicants must hold a Basic R425 qualification, such as a diploma or degree in nursing, or an equivalent qualification that allows registration with the South African Nursing Council [SANC] as a Professional Nurse. They must also be currently registered with SANC. A post-basic qualification, accredited by SANC in a relevant specialty, is required, with a duration of at least 1 year. They must have at least 9 years of appropriate nursing experience after registration, of which at least 5 years must be in the relevant specialty following the post-basic qualification. Computer literacy is essential, including proficiency in MS Outlook, Word, Excel, PowerPoint, and virtual meeting platforms. A valid driver’s license is required, except for individuals with disabilities. Knowledge of Performance Management & Development Systems (PMDS) is necessary. Good communication skills, leadership qualities, and the ability to manage work and units reporting to the post are also required.",
+  "apply": "Applicants should register and submit their applications through the e-Recruitment website at https://erecruitment.limpopo.gov.za. Use the new Z83 form and attach a detailed CV. The closing date for applications is 21 December 2026.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

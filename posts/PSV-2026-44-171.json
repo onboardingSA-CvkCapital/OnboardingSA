@@ -2,41 +2,26 @@
  "id": "PSV-2026-44-171",
  "hash": "ea6225d6aac9084b",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Office of the Chief Justice is hiring a Registrar’s Clerk in Kwazulu-Natal Division of The High Court Durban. This is a permanent position involving clerical and administrative work within the court.",
-  "read_first": "Applicants must have a Grade twelve certificate or equivalent qualification at NQF level four. At least 1 year relevant experience is required. A valid driver’s license is an added advantage.",
-  "duties": [
-   "Perform clerical and administrative work within the Court.",
-   "Assist with the management and control of Court Records.",
-   "Fill and issue civil processes and criminal matter.",
-   "Process reviews and appeals.",
-   "Compile statistics.",
-   "Attend and oversee general public enquiries and correspondence.",
-   "Handle Court online related duties.",
-   "Deal with requests for files and filing.",
-   "Keep statistics.",
-   "Perform any other duties required for the effective and efficient functioning of the court."
-  ],
-  "requirements": [
-   "A Grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA.",
-   "At least 1 year relevant experience.",
-   "Understanding of appeal process and petition procedures.",
-   "Experience in general administration or Court-related functions.",
-   "A valid driver’s license will serve as an added advantage."
-  ],
+ "problems": [
+  "\"for the effective and efficient functioning of the court as\" is copied from the advert: say it in your own words",
+  "\"equivalent qualification at NQF level four (4) as recognised by\" is copied from the advert: say it in your own words",
+  "the email OCJ@judiciary.org.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Office of the Chief Justice is seeking a Registrar’s Clerk to work in the Kwazulu-Natal Division of The High Court Durban. This is a permanent position that involves performing clerical and administrative tasks within the court environment.",
+  "role": "The Registrar’s Clerk will assist with the management and control of court records, handle the filling and issuing of civil processes and criminal matters, process reviews and appeals, compile statistics, attend to public enquiries and correspondence, manage court online duties, deal with file requests and filing, and keep statistics. The role also includes performing any other duties necessary for the effective and efficient functioning of the court as directed by the Judiciary, Court Manager and Chief Registrar.",
+  "requirements": "Applicants must hold a Grade twelve (12) certificate or an equivalent qualification at NQF level four (4) as recognised by SAQA. They must also have at least 1 year of relevant experience, particularly in understanding the appeal process and petition procedures, or have appropriate experience in general administration or court-related functions. A valid driver’s license is an added advantage. Knowledge of document management and filing is compulsory, as is skill in communication (both written and verbal), computer literacy with MS Office, and interpersonal and public relations skills. The ability to work under pressure and provide customer service is also required.",
+  "apply": "Applications should be sent via email to 2026/196/OCJ@judiciary.org.za. The reference number to quote is 2026/196/OCJ. The closing date for applications is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

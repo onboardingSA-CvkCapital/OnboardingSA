@@ -2,39 +2,24 @@
  "id": "PSV-2026-44-613",
  "hash": "353f5be5686db93a",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (Limpopo) is hiring EMS Station Manager Grade 3 (Shifts) posts. These are permanent posts in Limpopo.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric. They must have completed the intermediate Life Support (ILS) and be registered with the HPCSA as an Ambulance Emergency Assistant (AEA). They must have 3 years’ experience after registration. They must have a valid driver’s license (C1/Code 10) with a Professional Driving Permit for Passengers.",
-  "duties": [
-   "Manage EMS vehicles, equipment and staff at station level.",
-   "Treat patients according to relevant protocols.",
-   "Keep best clinical practices according to quality standards.",
-   "Follow standing operational procedures."
-  ],
-  "requirements": [
-   "Qualification and Experience: A National Senior Certificate/Grade 12/Matric.",
-   "Successful completion of the intermediate Life Support (ILS) that allows registration with the HPCSA as an Ambulance Emergency Assistant (AEA). 3 Years’ experience after registration with the HPCSA as an ILS.",
-   "Willingness to do after-hours work and be on call including shift work.",
-   "Computer literacy including MS Outlook, Word, Excel and PowerPoint, Literacy in virtual meeting platforms.",
-   "Valid driver’s license (C1/Code 10) with a Professional Driving Permit for Passengers.",
-   "Knowledge of ILS protocols.",
-   "Understanding of EMS and its line of business.",
-   "Proven managerial and interpersonal skills.",
-   "Good verbal and written communication skills.",
-   "Knowledge of Public Finance Management Act"
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 3 Years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in Limpopo is seeking three EMS Station Manager Grade 3 (Shifts) candidates for permanent positions. These roles involve managing emergency medical services at the station level, ensuring the proper operation of vehicles and equipment, and providing patient care in line with established protocols. The work environment is focused on maintaining high standards of clinical practice and operational efficiency.",
+  "role": "The EMS Station Manager Grade 3 will oversee the daily operations of the station, including the management of emergency vehicles and equipment. They will be responsible for treating patients according to established protocols and ensuring that all clinical practices meet quality standards. The role also involves following operational procedures and maintaining a safe and effective working environment. The manager will work on shifts and may be required to be on call outside of regular hours.",
+  "requirements": "Applicants must have a National Senior Certificate/Grade 12/Matric. They must also have successfully completed the intermediate Life Support (ILS) course and be registered with the HPCSA as an Ambulance Emergency Assistant (AEA). A minimum of three years of experience is required after registration with the HPCSA as an ILS. Candidates must be willing to work during after-hours and be on call, including shift work. Computer literacy is essential, with proficiency in MS Outlook, Word, Excel, and PowerPoint, as well as literacy in virtual meeting platforms. A valid driver’s license (C1/Code 10) with a Professional Driving Permit for Passengers is required. Knowledge of ILS protocols and an understanding of EMS operations are necessary. Proven managerial and interpersonal skills are needed, along with good verbal and written communication abilities. Knowledge of the Public Finance Management Act is also required.",
+  "apply": "Applicants should register and submit their applications through the e-Recruitment website at https://erecruitment.limpopo.gov.za. The closing date for applications is 21 December 2026. Use the new Z83 form and attach a detailed CV. Ensure all required documents are included with the application.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

@@ -2,48 +2,24 @@
  "id": "PSV-2026-44-731",
  "hash": "06fa493e2823f0b6",
  "model": "qwen3:8b",
- "written": "2026-12-15",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring Artisan Foreman Grade A posts. These are permanent roles in building maintenance across different districts in Limpopo.",
-  "read_first": "Applicants must have a Trade Test Certificate recognised by SAQA. They must have 5 years of postqualification experience. A valid driver’s license is required, except for people with disabilities.",
-  "duties": [
-   "Supervise and produce designs according to client specifications.",
-   "Produce objects with materials and equipment according to job specifications.",
-   "Quality assure produced objects.",
-   "Inspect equipment and facilities for technical faults.",
-   "Repair equipment and facilities according to standards.",
-   "Test repair equipment against specifications.",
-   "Service equipment according to schedule.",
-   "Quality assure serviced equipment.",
-   "Update register of maintained and repaired faults.",
-   "Obtain quotations and purchase required equipment and materials."
-  ],
-  "requirements": [
-   "Appropriate Trade Test Certificate as recognised by SAQA. 5 years of postqualification experience as an Artisan.",
-   "Valid driver’s license with the exception of people with disabilities.",
-   "Team leadership.",
-   "Technical analysis.",
-   "Computer aided technical applications.",
-   "Legal compliance.",
-   "Technical report writing.",
-   "Production, process knowledge and skills.",
-   "Problem solving and analysis.",
-   "Decision making.",
-   "Teamwork.",
-   "Creativity."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 5 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure in Limpopo is seeking four Artisan Foreman Grade A candidates for roles in building maintenance across various districts. These are permanent positions that involve overseeing and managing maintenance and repair tasks in both plumbing and carpentry sectors.",
+  "role": "The Artisan Foreman Grade A will be responsible for designing and producing objects according to specifications, ensuring quality in all work, and maintaining equipment and facilities. They will also inspect and repair technical systems, test repaired items, and service equipment as required. The role includes administrative tasks such as updating records, preparing reports, and managing resources. They will supervise staff, plan work schedules, and ensure compliance with safety and legal standards.",
+  "requirements": "Applicants must hold a Trade Test Certificate recognised by SAQA. They must have at least five years of experience as an Artisan after obtaining their qualification. A valid driver’s license is required, except for individuals with disabilities. Technical competencies include team leadership, technical analysis, the use of computer-aided technical applications, legal compliance, and technical report writing. They should also possess knowledge of production processes and skills. Generic competencies required are problem-solving, decision-making, teamwork, creativity, self-management, customer focus, communication, computer skills, planning, organisation, and conflict management.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za or submit their applications by hand or post to the specified addresses in the official advert. Applications must include the new Z83 form and a detailed CV. The closing date for applications is 30 December 2026 at 16h30. Reference numbers to quote are S.4/3/2/17, S.4/3/2/63, and S.4/3/2/15.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

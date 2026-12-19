@@ -2,43 +2,24 @@
  "id": "PSV-2026-44-536",
  "hash": "9702aedfe728ea24",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Education (Limpopo) is hiring a Senior Administrative Officer: Contract Management. The post is based in Polokwane and involves managing contracts and ensuring compliance with procurement policies.",
-  "read_first": "Applicants must have Matric/Grade 12 and NQF level 6 in Supply Chain/Logistics/Purchasing/Public Management or related field. They must have at least 3 to 5 years’ experience in Contract Management or SCM. A valid driver’s licence is required unless the applicant has a disability.",
-  "duties": [
-   "Ensure contract administrative activities are compliant daily.",
-   "Maintain performance records for reporting.",
-   "Analyse evaluation reports and develop a reporting tool for non-compliant service providers.",
-   "Monitor contract performance and compliance with stipulations and policies.",
-   "Administer contract variations.",
-   "Manage disputes in contract management.",
-   "Draft and maintain a Comprehensive Contract Register.",
-   "Monitor contract management policy and procedures.",
-   "Ensure contract documentation is safe and accessible.",
-   "Prepare monthly, quarterly and ad hoc reports."
-  ],
-  "requirements": [
-   "Matric/Grade 12 plus NQF level 6 in Supply Chain/Logistics/Purchasing/Public Management or equivalent in a related field.",
-   "At least 3- 5 years’ Admin Officer level experience in Contract Management/SCM environment.",
-   "A valid driver’s licence except for people with disabilities.",
-   "Knowledge, understanding and application of relevant applicable acts, Treasury Regulations and Instruction Notes in relation to SCM.",
-   "Computer Literacy.",
-   "Demonstrate experience in a contract management or equivalent role in a procurement environment.",
-   "Good working knowledge of contract management processes and techniques including the implementation of the contract life cycle.",
-   "High level of interpersonal skills, including the ability to liaise effectively with a range of stakeholders to resolve queries."
-  ],
+ "problems": [
+  "\"No. H03 (Registry). Applications submitted via e-Recruitment system through the\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Education (Limpopo) is seeking a Senior Administrative Officer: Contract Management to work in Procurement Management Services. The role is based at the Head Office in Polokwane, Limpopo, and involves managing contract-related administrative tasks within a permanent employment arrangement.",
+  "role": "The Senior Administrative Officer: Contract Management will be responsible for ensuring all contract administrative activities are conducted in compliance with relevant regulations. This includes maintaining performance records, analysing evaluation reports, and developing tools for reporting on non-compliant service providers. The role also involves monitoring contract performance, administering contract variations, and managing disputes. The individual will also be tasked with drafting and maintaining a Comprehensive Contract Register, preparing various reports, and ensuring alignment with SAP or other relevant systems for contract tracking.",
+  "requirements": "Applicants must hold a Matric/Grade 12 qualification along with a NQF level 6 qualification in Supply Chain, Logistics, Purchasing, Public Management, or an equivalent field. They must have at least 3 to 5 years of experience at an Admin Officer level in a Contract Management or SCM environment. A valid driver’s licence is required, except for individuals with disabilities. Knowledge of relevant acts, Treasury Regulations, and Instruction Notes related to SCM is essential. Computer literacy is necessary, with experience in contract management or a similar role in a procurement environment. Applicants should also demonstrate a good working knowledge of contract management processes, including the implementation of the contract life cycle. Strong interpersonal skills are required, particularly the ability to liaise effectively with stakeholders to resolve queries.",
+  "apply": "Applications should be submitted quoting the reference number LDOE 40/10/2026 to the relevant Centers listed in the advert. Applications can be sent to the addresses provided or handed in at 113 Biccard Street, Polokwane, at the Records Management Directorate - Office No. H03 (Registry). Applications submitted via e-Recruitment system through the link https://erecruitment.limpopo.gov.za will also be accepted. The closing date for applications is 22 January 2027, and applications received after this date or submitted as faxed copies will not be considered.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

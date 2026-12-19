@@ -2,47 +2,25 @@
  "id": "PSV-2026-44-237",
  "hash": "aeca2e44d6b1fe90",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation is hiring a Director for Water Services Infrastructure Development and Refurbishment Programmes in King William’s Town, Eastern Cape. The role involves managing grant-funded projects and ensuring alignment with departmental strategies.",
-  "read_first": "Applicants must have a Degree in Civil Engineering or Construction Project Management at NQF level 7. They must have 6 to 10 years of programme and project management experience in civil engineering within the water sector. A valid and unexpired driver’s license is required.",
-  "duties": [
-   "Provide strategic direction for water services infrastructure programmes",
-   "Ensure policies align with the departmental strategic plan",
-   "Make plans available for water services infrastructure grant programmes",
-   "Support implementation of water services infrastructure grant programmes",
-   "Implement the Regional Bulk Infrastructure programme in the province",
-   "Consult various water sector stakeholders on water issues",
-   "Cater for business sector needs in water bulk infrastructure grant programmes",
-   "Implement water policies for regional bulk infrastructure supply",
-   "Promote partnerships between government, private sector, and civil society",
-   "Ensure water supply is available for all business sectors"
-  ],
-  "requirements": [
-   "Degree in Civil Engineering or Construction Project Management at NQF level 7",
-   "6 to 10 years programme and project management in civil engineering within the water sector",
-   "5 years of experience at a middle/senior managerial level",
-   "Experience should preferably be in the water sector",
-   "Successful completion of the Pre-entry Certificate for the Senior Management Service (SMS) as endorsed by the National School of Government",
-   "Working knowledge of the Public Finance Management Act (PMFA) and Division of Revenue Act (DORA)",
-   "Possess a general understanding of contract administration, business principles, and business law",
-   "A valid and unexpired driver’s license",
-   "A broad understanding of each engineering discipline",
-   "Working knowledge of drafting of agreements, submissions, effective computer skills (Microsoft Office Software, lotus notes, and other company and discipline-specific software applications)",
-   "Effective and excellent communication skills both verbally and in writing with management, colleagues, and individuals inside and outside the Department",
-   "Effective analytical and problem-solving skills"
-  ],
+ "problems": [
+  "\"possess a general understanding of contract administration business principles and\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 10 years, 5 years, PMFA, DORA, SDI. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is seeking a Director for Water Services Infrastructure Development and Refurbishment Programmes in King William’s Town, Eastern Cape. This permanent role involves managing and implementing water services infrastructure programmes across various sectors and stakeholders.",
+  "role": "The Director will provide strategic direction for the implementation of water services infrastructure policies, working with provincial and national entities to prioritise grant-funded projects. They will ensure alignment of grant programmes with the departmental strategic plan and oversee the development of implementation plans. The role also involves facilitating the execution of grant programmes, managing regional bulk infrastructure initiatives, and ensuring that all key stakeholders are informed about water-related issues. The Director will compile budgets, manage early warning systems, and ensure proper use of funds according to approved plans. They will also conduct monitoring and evaluation, compile reports, and ensure projects are completed as planned.",
+  "requirements": "The candidate must hold a Degree in Civil Engineering or Construction Project Management at NQF level 7. They must have six to ten years of experience in programme and project management within the water sector, specifically in civil engineering. Five years of experience at a middle or senior managerial level is also required. Preference is given to candidates with experience in the water sector. Completion of the Pre-entry Certificate for the Senior Management Service (SMS) endorsed by the National School of Government is compulsory. The candidate must have a working knowledge of the Public Finance Management Act and the Division of Revenue Act. They should possess a general understanding of contract administration, business principles, and business law. A valid and unexpired driver’s license is required. The candidate must have a broad understanding of engineering disciplines and be proficient in drafting agreements and using computer software such as Microsoft Office, Lotus Notes, and other relevant applications. Excellent communication skills, both verbal and written, are necessary for interacting with management, colleagues, and external stakeholders. Strong analytical and problem-solving abilities are essential. Knowledge of Human Resources Management Legislations, policies, and procedures is required, as well as understanding of the Performance Management and Development System (PMDS). The candidate should demonstrate client orientation, customer focus, problem management, empowerment, accountability, and ethical conduct.",
+  "apply": "Applications should be submitted online via the link https://erecruitment.dws.gov.za/. Include the reference number 211226/02 in the application. The closing date is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

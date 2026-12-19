@@ -2,43 +2,24 @@
  "id": "PSV-2026-44-547",
  "hash": "bd81219cb6bb3f13",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Education (Limpopo) is hiring two Administrative Officer: Assets Management Services posts. These are permanent roles in Finance.",
-  "read_first": "Applicants must have Matric/Grade 12 plus NQF level 6 in Public Administration, Supply Chain Management, Asset Management, Logistics, Financial Management or any relevant qualification. At least 02 years’ experience in Assets Management Services or related field. A valid driver’s license is required, except for people with disabilities.",
-  "duties": [
-   "Keep asset register up to date.",
-   "Track where assets are and their location.",
-   "Do regular audits.",
-   "Manage asset maintenance and repairs.",
-   "Update asset records and databases.",
-   "Prepare reports on asset performance and status.",
-   "Make sure policies and procedures are followed.",
-   "Arrange for asset disposal or write-off."
-  ],
-  "requirements": [
-   "Matric/Grade 12 plus NQF level 6 as recognized by SAQA in Public Administration, Supply Chain Management, Asset Management, Logistics, Financial Management or any relevant qualification.",
-   "At least 02 years’ experience in Assets Management Services or related field.",
-   "A valid driver’s license with the exception of people with disabilities.",
-   "Knowledge of Asset Management principles and practices.",
-   "Skill in record-keeping and data management.",
-   "Understanding of audit and compliance procedures.",
-   "Ability to coordinate maintenance and repair.",
-   "Skill in report writing and communication.",
-   "Analytical and problem-solving skills.",
-   "Attention to details and organizational skills."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 02 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Education in Limpopo is seeking two Administrative Officers for Assets Management Services in the Finance sector. These are permanent positions that involve managing and maintaining assets within the department's operations.",
+  "role": "The Administrative Officer will be responsible for maintaining an asset register, tracking the movement and location of assets, and conducting regular audits. They will also manage asset maintenance and repairs, update asset records and databases, and prepare reports on asset performance and status. Ensuring compliance with internal policies and procedures, as well as coordinating asset disposal or write-off, are also key responsibilities.",
+  "requirements": "Applicants must hold a Matric certificate or Grade 12, along with a qualification at NQF level 6 in Public Administration, Supply Chain Management, Asset Management, Logistics, Financial Management, or any related field recognized by SAQA. They must have at least two years of experience in Assets Management Services or a related field. A valid driver’s license is required, except for individuals with disabilities. Knowledge of Asset Management principles and practices, record-keeping and data management, audit and compliance procedures, maintenance and repair coordination, report writing, communication, analytical and problem-solving skills, attention to detail, and organizational skills are essential. These competencies are necessary to perform the duties effectively.",
+  "apply": "Applications should be submitted quoting the relevant reference number and sent to the specified addresses or via the e-Recruitment system at https://erecruitment.limpopo.gov.za. Applications must be received by 22 January 2027. Use the new Z83 form and include a detailed CV. Fax or late submissions will not be considered.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

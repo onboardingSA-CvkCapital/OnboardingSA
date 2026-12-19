@@ -2,38 +2,24 @@
  "id": "PSV-2026-44-661",
  "hash": "4fbf7c4d1bfa748c",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Office of the Premier (Limpopo) is looking for a Personnel Practitioner: Conditions of Service in Polokwane. The role is in Human Resource Management Services and is a permanent position.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric/plus an equivalent undergraduate qualification in Human Resource Management/Public Administration/Public Management or equivalent. They must have at least 02 years' experience in Human Resource Management. They must have a PERSAL Certificate/Results.",
-  "duties": [
-   "Handle leave matters.",
-   "Process overtime claims.",
-   "Facilitate resettlement and relocation costs.",
-   "Facilitate medical aid processing.",
-   "Facilitate long service processing.",
-   "Facilitate pension benefits processing.",
-   "Facilitate payment of leave gratuity.",
-   "Facilitate homeowner allowance processing.",
-   "Facilitate state guarantees on housing loans."
-  ],
-  "requirements": [
-   "National Senior Certificate/Grade 12/Matric/plus an equivalent undergraduate qualification in Human Resource Management/Public Administration/Public Management or equivalent.",
-   "At least 02 years' experience in Human Resource Management environment.",
-   "PERSAL Certificate/Results."
-  ],
+ "problems": [
+  "\"facilitate the processing of resettlement and relocation costs medical aid\" is copied from the advert: say it in your own words",
+  "\"must be submitted on the fully completed and signed new\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Office of the Premier in Limpopo is seeking a Personnel Practitioner: Conditions of Service to work in Human Resource Management Services. The position is based in Polokwane and is a permanent role. The role involves managing various aspects of employee conditions and benefits.",
+  "role": "The Personnel Practitioner will handle leave matters, process overtime claims, and facilitate the processing of resettlement and relocation costs, medical aid, long service, pension benefits, and payment of leave gratuity. They will also manage homeowner allowance and state guarantees on housing loans. The role requires attention to detail and the ability to manage multiple tasks efficiently.",
+  "requirements": "Applicants must hold a National Senior Certificate/Grade 12/Matric or an equivalent undergraduate qualification at NQF level 6 in Human Resource Management, Public Administration, Public Management, or a related field recognized by SAQA. They must have at least 02 years of experience in a Human Resource Management environment. A PERSAL Certificate/Results is also required. These qualifications and experience ensure the candidate has the necessary knowledge and skills to perform the duties effectively.",
+  "apply": "Applications should be submitted through the Provincial Government e-Recruitment website at https://erecruitment.limpopo.gov.za. Online applications must include a Curriculum Vitae (CV) in PDF format as an attachment. Hand delivery applications must be submitted on the fully completed and signed new Z83 application form, addressed to: Director: Human Resource Management Services, Office of the Premier, Private Bag X9483, Polokwane, 0700, or hand delivered to the Office of the Premier at 40 Hans van Rensburg Street, Polokwane, Mowaneng Building, Office No. A013, General Records: Registry, Ground Floor. The reference number to quote is found in the official advert and starts with OTP. The closing date is 21 December 2026, with manual submissions due by 16h00 and online submissions by 23h59.",
   "documents": [
-   "Curriculum Vitae (CV) in PDF",
-   "Z83 application form",
-   "certified copies"
-  ],
-  "about_employer": ""
+   "Curriculum Vitae (CV) in PDF"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

@@ -2,45 +2,25 @@
  "id": "PSV-2026-44-174",
  "hash": "89a656fdecf97cc6",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Office of the Chief Justice is hiring two Usher Messenger posts in Division of The High Court Durban. The job involves supporting court operations and assisting with courtroom activities.",
-  "read_first": "Applicants must have a grade ten (10)/ABET level three (3) or equivalent qualification as recognised by SAQA. No experience is required. A grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA and a valid driver’s license are an added advantage.",
-  "duties": [
-   "Support judges and courtrooms by escorting members of the bench.",
-   "Ensure order in courtrooms before judges arrive.",
-   "Organise court crews and inform them of starting times.",
-   "Maintain silence and order in courtrooms when judges enter or leave.",
-   "Check motion court rolls and generate copies for distribution.",
-   "Maintain courtroom records and arrange criminal and civil files.",
-   "Report missing files to judges.",
-   "File and archive documents, registers, etc. Ensure courtrooms run smoothly.",
-   "Assist with scheduling court matters.",
-   "Arrange case representation and negotiate courtroom allocation."
-  ],
-  "requirements": [
-   "A grade ten (10)/ABET level three (3) or equivalent qualification as recognised by SAQA.",
-   "No experience required.",
-   "A grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA.",
-   "A valid driver’s license.",
-   "Knowledge and Skills: Skilled in communication (verbal and written), problem solving, public relation.",
-   "Monitoring and analytical.",
-   "Computer literacy.",
-   "Planning and organising.",
-   "Client orientation and customer focus."
-  ],
+ "problems": [
+  "\"grade twelve (12) certificate or equivalent qualification at NQF level\" is copied from the advert: say it in your own words",
+  "the email OCJ@judiciary.org.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Office of the Chief Justice is seeking two Usher Messenger roles based in the Division of The High Court Durban, KwaZulu-Natal. These are permanent positions that involve supporting the smooth operation of courtrooms and assisting with administrative tasks related to court proceedings.",
+  "role": "The Usher Messenger will provide administrative support to judges and courtrooms, including escorting members of the bench, maintaining order in courtrooms, and ensuring the correct handling of court files. They will also assist with the organisation of court crews, the scheduling of court matters, and the distribution of court documents. The role requires ensuring that court records are properly maintained and that all necessary files are available for court sessions.",
+  "requirements": "Applicants must have a grade ten (10) or equivalent qualification at ABET level three (3) as recognised by SAQA. No experience is required for this role. A grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA, along with a valid driver’s license, is considered an added advantage. The role demands strong communication skills, both verbal and written, as well as problem-solving abilities. Candidates should also possess monitoring and analytical skills, computer literacy, and the ability to plan and organise tasks effectively. They must be client-oriented and focused on providing excellent customer service.",
+  "apply": "Interested candidates should apply by sending their applications via email to 2026/198/OCJ@judiciary.org.za. The reference number to include in the application is 2026/198/OCJ. The closing date for applications is 21 December 2026. Applicants are required to use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

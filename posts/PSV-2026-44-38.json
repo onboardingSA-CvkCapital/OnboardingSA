@@ -2,47 +2,24 @@
  "id": "PSV-2026-44-38",
  "hash": "8e544f4b01bfc891",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Correctional Services needs an Area Coordinator: Finance in Gauteng region Kgoši Mampuru II. The role involves managing financial and logistics services in a correctional services environment.",
-  "read_first": "Applicants must have an undergraduate qualification in Financial and Management Accounting at NQF level 7. Five years of managerial experience is needed. A certificate for entry into the Senior Management Services is compulsory. A valid driver’s licence is required.",
-  "duties": [
-   "Manage supply chain services",
-   "Coordinate procurement and demand services",
-   "Handle logistics and disposal services",
-   "Manage financial and management accounting services",
-   "Monitor budget usage",
-   "Collect revenue in the area",
-   "Control expenditure",
-   "Develop compliance strategies",
-   "Manage performance information",
-   "Manage human resources, finances and assets"
-  ],
-  "requirements": [
-   "Undergraduate qualification (NQF level 7) in Financial and Management Accounting or equivalent",
-   "Five [5] years of experience at a middle/senior managerial level",
-   "Certificate for entry into the Senior Management Services (SMS) from the National School of Government (NSG)",
-   "Computer literate",
-   "Valid driver’s licence",
-   "Knowledge of Justice Cluster dynamics and White Paper on Corrections",
-   "Knowledge of White Paper on Remand Detainees",
-   "Understanding of Public Service Act and Regulations",
-   "Understanding of Public Finance Management Act",
-   "Understanding of Correctional Service Act 111 of 1998 as amended",
-   "Understanding of Treasury Regulations",
-   "Knowledge of Tax Legislation"
-  ],
+ "problems": [
+  "\"in a similar environment. A certificate for entry into the\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Correctional Services is seeking an Area Coordinator: Finance to work in the Gauteng region Kgoši Mampuru II. This is a permanent position that involves managing financial and administrative functions within the correctional services sector.",
+  "role": "The Area Coordinator: Finance will oversee financial and management accounting services, manage the budget, collect revenue, and control expenditure. They will also coordinate procurement, logistics, and supply chain management. The role includes developing strategies to ensure compliance with internal controls and managing performance information, human resources, and assets.",
+  "requirements": "Applicants must hold an undergraduate qualification at NQF level 7 in Financial and Management Accounting or an equivalent field, as recognised by SAQA. They must have five years of experience in a middle or senior managerial role in a similar environment. A certificate for entry into the Senior Management Services (SMS) from the National School of Government (NSG) is compulsory. Computer literacy is required, along with a valid driver’s licence. Knowledge of the Justice Cluster dynamics, the White Paper on Corrections, and the White Paper on Remand Detainees is necessary. Understanding of public service policy, the Public Service Act, and the Correctional Service Act 111 of 1998 is also required. Applicants must be familiar with Treasury Regulations, Tax Legislation, BAS system, LOGIS, PERSAL, and Supply Chain Management processes. Communication skills, financial knowledge, managerial skills, change management, strategic leadership, and good interpersonal relations are essential. Integrity, honesty, and the ability to make and implement decisions are also required.",
+  "apply": "Applications should be submitted online at https://careers.dcs.gov.za/. Emailed, postal, or hand-delivered applications will not be considered. The reference number to quote is HO 2026/12/10. The closing date is 21 December 2026 at 15h45. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "new Z83 form",
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

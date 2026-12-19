@@ -2,44 +2,24 @@
  "id": "PSV-2026-44-993",
  "hash": "5aabb10f1c525da7",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is looking for a Deputy Manager Nursing (Level 1 and 2 Hospital). The post is based at New Somerset Hospital in the Western Cape. The role involves managing nursing services and ensuring quality patient care.",
-  "read_first": "Applicants must have a Basic R425 qualification or equivalent that allows registration with the South African Nursing Council. They must have at least 9 years of nursing experience, with 4 years in management. Registration with the SANC as a Professional Nurse or General Nurse is compulsory. A valid driver’s license is required.",
-  "duties": [
-   "Manage nursing services in the hospital.",
-   "Ensure nursing care is delivered efficiently.",
-   "Provide leadership in nursing operations.",
-   "Support quality patient care through programs and audits.",
-   "Promote nursing standards and ethics.",
-   "Use resources according to directives.",
-   "Work with other health professionals.",
-   "Use information technology for service improvement."
-  ],
-  "requirements": [
-   "Minimum educational qualification: Basic R425 qualification (i.e. diploma/degree in nursing) or equivalent qualification (R683) that allows registration with the South African Nursing Council (SANC) as a Professional Nurse OR A 4 year Bachelor Degree in Nursing (R174) that allows registration with the South African Nursing Council (SANC) as a Professional Nurse OR A 3 year Diploma in Nursing (R171) that allows registration with the South African Nursing Council (SANC) as a General Nurse.",
-   "Registration with a professional council: Registration with the SANC as Professional Nurse or General Nurse.",
-   "Experience: At least 9 years appropriate/recognizable experience in nursing after registration as a Professional Nurse.",
-   "At least 4 years of the period referred to above must be appropriate/recognizable experience at management level.",
-   "Inherent requirements of the job: Valid driver’s license.",
-   "Willingness to perform standby.",
-   "Competencies (knowledge/skills): Must be computer literate and able to work with MS Office packages.",
-   "Knowledge of nursing care and procedures, nursing statutes and relevant legal framework.",
-   "Nursing Act, Health Act, Skills Development Act, Public Service Regulations, Labour Relations Act, Occupational Health and Safety Act, Patient’s Right, Batho Pele Principles.",
-   "Strong leadership, management, planning, organizing, decision making, delegation, problem solving, discipline management and resource control abilities including knowledge and understanding of People, Finance and Supply Chain Management at a hospital level.",
-   "Clinical competencies and policy formulation skills, knowledge of nursing care delivery approach and good verbal and written communication skills, mentorship and management skills."
-  ],
+ "problems": [
+  "\"registration with the South African Nursing Council (SANC) as a\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health and Wellness (Western Cape) is seeking a Deputy Manager Nursing (Level 1 and 2 Hospital) to work at New Somerset Hospital in the Western Cape. This is a permanent position that involves managing nursing services and ensuring high-quality patient care in a hospital setting.",
+  "role": "The Deputy Manager Nursing will oversee the delivery of nursing care services, ensuring they are efficient, cost-effective, and equitable. They will manage the operational, human resources, and financial aspects of the nursing department. The role includes providing leadership and guidance to align nursing practices with hospital goals, supporting quality patient care through program management and clinical record auditing, and promoting professional nursing standards. They will also manage resources in line with legislation and collaborate with multidisciplinary teams to enhance healthcare delivery.",
+  "requirements": "Applicants must have a minimum educational qualification of a Basic R425 qualification, which includes a diploma or degree in nursing, or an equivalent qualification that enables registration with the South African Nursing Council (SANC) as a Professional Nurse. Alternatively, they may hold a 4-year Bachelor Degree in Nursing (R174) or a 3-year Diploma in Nursing (R171) that allows registration with the SANC as a Professional Nurse or General Nurse. Registration with the SANC as a Professional Nurse or General Nurse is compulsory. They must have at least 9 years of relevant nursing experience after registration, with a minimum of 4 years at a management level. A valid driver’s license is required, as is willingness to perform standby duties. Computer literacy with MS Office packages is essential. Knowledge of nursing care procedures, statutes, and legal frameworks such as the Nursing Act, Health Act, and Labour Relations Act is necessary. Strong leadership, management, and organizational skills are required, along with expertise in planning, decision-making, and resource control. Good verbal and written communication skills, mentorship abilities, and understanding of People, Finance, and Supply Chain Management at a hospital level are also needed. These competencies are essential for the role.",
+  "apply": "Applications should be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00PM. Use the new Z83 form and attach a detailed CV. No payment is required when applying for this post.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 3
+ "rules": 7
 }

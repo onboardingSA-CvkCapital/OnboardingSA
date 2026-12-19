@@ -2,47 +2,25 @@
  "id": "PSV-2026-44-549",
  "hash": "b49a3b4416c0d88c",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Education (Limpopo) is hiring three Personnel Practitioner: Conditions of Service posts. These are permanent roles based in Mopani West and Waterberg. The job involves managing human resources and service-related processes.",
-  "read_first": "Applicants must have Matric/Grade 12 plus NQF Level 6 in Human Resource Management/Public Administration/Management or related fields. They must have at least 02 years’ experience in HRM. A valid driver’s licence is required unless the applicant has a disability. The Introductory PERSAL Certificate is compulsory.",
-  "duties": [
-   "Implement service terminations.",
-   "Write letters for retiring employees.",
-   "Request tax directives from SARS.",
-   "Verify liabilities.",
-   "Audit leave files.",
-   "Calculate leave gratuity.",
-   "Capture leave gratuity on PERSAL.",
-   "Enrol payment on pension case management.",
-   "Process applications for Housing Allowances and Homeowners Allowances.",
-   "Process claims on Resettlement and Relocation Benefits."
-  ],
-  "requirements": [
-   "Matric/Grade 12 plus NQF Level 6 as recognized by SAQA in Human Resource Management/Public Administration/Management or any relevant qualifications.",
-   "At least 02 years’ relevant experience in the HRM environment.",
-   "Certificate for Introductory PERSAL is compulsory.",
-   "A valid driver’s licence except for people with disabilities.",
-   "Problem Solving and analysis.",
-   "Programme & Project Management.",
-   "Change Management.",
-   "Financial Management.",
-   "Client orientation & Customer focus.",
-   "Communication.",
-   "Knowledge of Public Service Regulations/Act, Collective agreements, Labour Relations Act, Employment Equity Act, Basic Conditions of Employment Act, Public Finance Management Act and all other relevant legislations, policies and procedures regulating Human Resources in the Public Service/Sector.",
-   "Good Interpersonal skills, sound planning & organizing skills, communication skills (verbal and written), presentation skills, conflict management and problem-solving skills."
-  ],
+ "problems": [
+  "\"organizing skills communication skills (verbal and written) presentation skills conflict\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: SAQA. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Education in Limpopo is seeking three Personnel Practitioners: Conditions of Service to work in Corporate Management. These permanent positions are based in Mopani West and Waterberg. The role involves managing various aspects of human resources and employee-related services.",
+  "role": "The Personnel Practitioner will be responsible for implementing service terminations, writing letters for retiring employees, and requesting tax directives from SARS. They will also verify liabilities, audit leave files, and calculate leave gratuity. The role includes capturing leave gratuity on PERSAL, enrolling payments on pension case management, and processing applications for Housing Allowances and Homeowners Allowances. They will handle claims on Resettlement and Relocation Benefits, process long service awards, and manage service benefits related to OSD and Resolution 3 of 2009. The role also involves implementing leave administration, preparing leave reconciliation reports, processing and managing PILIR applications, and supervising human resources and staff.",
+  "requirements": "Applicants must have a Matric/Grade 12 qualification along with NQF Level 6 in Human Resource Management, Public Administration, Management, or any relevant field. They must have at least 02 years of relevant experience in an HRM environment. A Certificate for Introductory PERSAL is compulsory. A valid driver’s licence is required, except for individuals with disabilities. Knowledge of Public Service Regulations/Act, Collective agreements, Labour Relations Act, Employment Equity Act, Basic Conditions of Employment Act, Public Finance Management Act, and other relevant legislations, policies, and procedures is essential. Good interpersonal skills, sound planning and organizing skills, communication skills (verbal and written), presentation skills, conflict management, and problem-solving skills are required. Administrative, analytical, and organizational skills are also necessary. Supervisory skills and computer literacy are mandatory. These competencies and qualifications are essential for the role.",
+  "apply": "Applications should be submitted quoting the reference numbers LDoE 74/10/2026 and LDoE 75/10/2026. They should be sent to the relevant Centers, including Capricorn North, Capricorn South, Sekhukhune South, Mogalakwena, Mopani East, Mopani West, Sekhukhune East, Vhembe East, Vhembe West, Waterberg, and the Head Office. Applications can also be submitted via the e-Recruitment system at https://erecruitment.limpopo.gov.za. The closing date is 22 January 2027. Applications received after this date or faxed copies will not be considered. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

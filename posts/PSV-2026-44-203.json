@@ -2,43 +2,24 @@
  "id": "PSV-2026-44-203",
  "hash": "520ac67fe3cfe385",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Trade, Industry and Competition is looking for an Assistant Director: Events Management Unit in Pretoria. The role involves managing events and promoting the department’s brand through communication and public relations campaigns.",
-  "read_first": "Applicants must have a qualification at NQF level 7 in Communications, Events Management, Journalism, Marketing, Public Relations or related field. They must have 3-5 years’ experience in Events, Journalism, Marketing, Public Relations or related environment. A valid B/EB Driver’s Licence is required. Preference is given to African males, Coloured males, Indian males, White males and persons with disabilities.",
-  "duties": [
-   "Coordinate and manage all departmental events",
-   "Plan, organise and coordinate departmental events, workshops, product launches, symposium, summit conferences, strategic meetings, special projects, public participation and exhibitions",
-   "Ensure compliance with applicable policies and governance frameworks",
-   "Facilitate the development, review and implementation of applicable policies, procedures, guidelines and operational frameworks relating to event management",
-   "Develop and implement marketing, communication and awareness initiatives to promote departmental programmes and products",
-   "Manage performance information, human resources, finance and assets",
-   "Prepare reports",
-   "Compile monthly progress reports and manage a database"
-  ],
-  "requirements": [
-   "Qualification at NQF level 7 in Communications/Events Management/Journalism/Marketing/Public Relations or relevant qualification",
-   "3-5 years’ experience in Events/Journalism/Marketing/Public Relations/Communication or related environment",
-   "Computer literate",
-   "Valid B/EB Driver’s Licence",
-   "Project management and planning/organising skills",
-   "Stakeholder management and interdepartmental coordination",
-   "Events Administration and Reporting",
-   "People Management and Administration",
-   "Communication (written and verbal) and ability to engage senior management",
-   "Ability to work under pressure, manage logistics, and lead multidisciplinary teams"
-  ],
+ "problems": [
+  "\"ability to work under pressure manage logistics and lead multidisciplinary\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Trade, Industry and Competition is seeking an Assistant Director for the Events Management Unit based in Pretoria. This is a permanent position that involves promoting the department’s corporate identity and ensuring its products and services are effectively communicated to internal and external stakeholders through events and public relations campaigns.",
+  "role": "The Assistant Director will be responsible for coordinating and managing all departmental events, including workshops, product launches, symposiums, summits, strategic meetings, and exhibitions. They will also ensure compliance with relevant policies and governance frameworks, develop marketing and communication initiatives, and manage performance information, human resources, finance, and assets. The role includes compiling monthly progress reports and handling database management.",
+  "requirements": "Applicants must hold a qualification at NQF level 7 in Communications, Events Management, Journalism, Marketing, Public Relations, or a relevant field. They should have 3 to 5 years’ experience in Events, Journalism, Marketing, Public Relations, or a related environment. Computer literacy is required, along with a valid B/EB Driver’s Licence. Key requirements include project management and planning skills, stakeholder management, events administration and reporting, people management and administration, strong communication abilities, and the capacity to engage senior management. The ability to work under pressure, manage logistics, and lead multidisciplinary teams is also essential.",
+  "apply": "Applications should be submitted via email to applications@thedtic.gov.za with the reference number included in the subject line. Applications can also be sent by post to The Director: Human Resources Management, Private Bag X84, Pretoria, 0001, or delivered in person to the dtic Campus, corner of Meintjies and Robert Sobukwe Streets, Sunnyside, Pretoria. The reference number to quote is ODG 120, and the closing date is 04 January 2027. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

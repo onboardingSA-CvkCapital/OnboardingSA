@@ -2,44 +2,25 @@
  "id": "PSV-2026-44-762",
  "hash": "9852a964e4730eb1",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring three Driver/Messenger posts. The roles are based in Polokwane and the Mopani district. The job involves driving and delivering documents, as well as some clerical tasks.",
-  "read_first": "Applicants must have a qualification at NQF level 04 as recognized by SAQA. They must have 7 to 12 months of relevant experience. A valid driver’s license is required, except for applicants with disabilities. Applications must be submitted through the specified website or by post.",
-  "duties": [
-   "Drive light and medium motor vehicles to transport passengers",
-   "Deliver mail and documents",
-   "Perform routine vehicle maintenance",
-   "Report vehicle defects promptly",
-   "Complete required vehicle and goods logs",
-   "Provide clerical support in the office",
-   "Collect and deliver documentation",
-   "Copy and fax documents",
-   "Assist in the registry"
-  ],
-  "requirements": [
-   "Qualification at NQF level 04 as recognized by SAQA",
-   "7 to 12 months relevant experience",
-   "Valid driver’s license, with exception for applicants with disabilities",
-   "Knowledge of procedures to operate motor vehicle",
-   "Ability to complete logbooks",
-   "Knowledge of consumables and basic services",
-   "Understanding of prescripts for motor vehicle use",
-   "Procedure to ensure proper vehicle maintenance",
-   "Confidentiality",
-   "Good communication skills"
-  ],
+ "problems": [
+  "\"light and medium motor vehicles to transport passengers and deliver\" is copied from the advert: say it in your own words",
+  "\"a qualification at NQF level 04 as recognized by SAQA.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is seeking three Driver/Messenger candidates for positions in Records and Knowledge Management. These roles are based in the Head Office in Polokwane and the Mopani district. The work involves driving and delivering items, as well as providing clerical support.",
+  "role": "The Driver/Messenger will be responsible for driving light and medium motor vehicles to transport passengers and deliver mail and documents. They will also perform routine vehicle maintenance, complete required records and logs, and assist with clerical tasks such as copying, faxing, and delivering documentation. The role includes supporting the office by collecting and delivering items, and ensuring the proper handling of goods.",
+  "requirements": "Applicants must hold a qualification at NQF level 04 as recognized by SAQA. They should have between 7 to 12 months of relevant experience. A valid driver’s license is required, with the exception of applicants with disabilities. Knowledge is needed on procedures to operate a motor vehicle, including obtaining trip authorities, completing logbooks, using consumables and basic services, following prescripts for correct vehicle utilisation, and ensuring proper vehicle maintenance. Good communication skills and confidentiality are also essential. These requirements are compulsory for the role.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za. Applications may also be hand delivered or posted to the Department of Public Works, Roads and Infrastructure at the provided addresses. The closing date is 30 December 2026 at 16h30. Reference numbers to quote are S.4/3/8/33 and S.4/3/8/57. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

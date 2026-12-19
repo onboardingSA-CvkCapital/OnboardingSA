@@ -2,40 +2,24 @@
  "id": "PSV-2026-44-519",
  "hash": "9eaa3d999ff9fbc8",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring two Admin Clerk: Fleet Services posts in Polokwane. The job involves managing subsidized transport and parking within the department.",
-  "read_first": "Applicants must have Grade 12/Matric/NQF level 4 as recognized by SAQA. They must also have a valid driver’s license, except for persons with disability. Knowledge of Transport Management, Transport Circulars, Public Finance Management Act, Public Service Act 1994, and Public Service Regulations 2001 as amended is required.",
-  "duties": [
-   "Manage subsidized transport services",
-   "Handle fleet management tasks",
-   "Administer parking within the department"
-  ],
-  "requirements": [
-   "Grade 12 / Matric / NQF level 4 as recognized by SAQA",
-   "Valid driver’s license (with exception of person with disability)",
-   "Knowledge of Transport Management",
-   "Knowledge of Transport Circulars",
-   "Knowledge of Public Finance Management Act",
-   "Knowledge of Public Service Act 1994",
-   "Knowledge of Public Service Regulations 2001 as amended",
-   "Communication skills",
-   "Negotiating skills",
-   "Facilitation skills",
-   "Report writing skills",
-   "Co-operation skills"
-  ],
+ "problems": [
+  "\"by 16h00 daily) or alternatively post to The Director HRMA&EW\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is seeking two Admin Clerk: Fleet Services candidates to work in Financial Management Services. The posts are based in Polokwane, Limpopo, and are permanent positions. The role involves managing subsidized transport and fleet services as well as parking administration within the department.",
+  "role": "The Admin Clerk: Fleet Services will be responsible for administering subsidized transport and fleet management services. They will also manage parking within the department. The role requires coordination with various stakeholders, preparation of reports, and adherence to relevant legislation and regulations.",
+  "requirements": "Applicants must hold a Grade 12 / Matric qualification recognized by SAQA and possess a valid driver’s license, with the exception of persons with disabilities. The NQF level 4 qualification is also required. Knowledge of Transport Management, Transport Circulars, the Public Finance Management Act, the Public Service Act 1994, and the Public Service Regulations 2001 as amended is compulsory. Skills in communication, negotiation, facilitation, report writing, cooperation, liaison, and networking are essential. These competencies are necessary to effectively perform the duties of the role.",
+  "apply": "Applications should be submitted online through http://erecruitment.limpopo.gov.za. Hand delivered applications must be submitted to 28 Market Street (Next to UNISA) Registry Office (First Floor by 16h00 daily) or alternatively post to The Director: HRMA&EW; Department of Co-operative Governance, Human Settlements and Traditional Affairs, Private Bag X9485, Polokwane, 0700. Reference number COGHSTA 93/26 must be quoted. The closing date is 30 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

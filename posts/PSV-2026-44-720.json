@@ -2,48 +2,24 @@
  "id": "PSV-2026-44-720",
  "hash": "6756f21009d1da64",
  "model": "qwen3:8b",
- "written": "2026-12-15",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Civil Engineer (Grade A-C) in Polokwane. The role involves planning, designing and maintaining civil engineering projects related to roads and bridges.",
-  "read_first": "Applicants must have Grade 12/Matric and a NQF level 07 Civil Engineering qualification. They must have 03 years’ experience. They must be registered with ECSA as a Professional Engineer. A valid driver’s license is required unless the applicant has a disability.",
-  "duties": [
-   "Design systems to solve civil engineering challenges.",
-   "Plan, design, operate and maintain civil projects.",
-   "Develop cost-effective solutions.",
-   "Evaluate technical manuals and procedures.",
-   "Develop tender specifications.",
-   "Approve civil engineering works.",
-   "Train technicians and engineers.",
-   "Supervise civil engineering work.",
-   "Administer performance management.",
-   "Manage resources and budgets."
-  ],
-  "requirements": [
-   "Grade 12/Matric certificate.",
-   "Qualification at NQF level 07 in Civil Engineering as recognised by SAQA. 03 years’ experience in Civil Engineering.",
-   "Compulsory registration with ECSA as Professional Engineer.",
-   "Valid driver’s license.",
-   "Technical Competencies: Programme and project management.",
-   "Engineering design and analysis knowledge.",
-   "Research and development.",
-   "Computer-aided engineering applications.",
-   "Knowledge of legal compliance.",
-   "Technical report writing.",
-   "Creating high performance culture, professional judgment, networking.",
-   "Generic Competencies: Decision making."
-  ],
+ "problems": [
+  "\"Grade 12/Matric certificate and a qualification at NQF level 07\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure in Limpopo is seeking a Civil Engineer (Grade A-C) to work in Roads and Bridges Maintenance. The position is based at the Head Office in Polokwane and involves managing civil engineering projects related to infrastructure development and maintenance.",
+  "role": "The Civil Engineer will be responsible for designing systems to address civil engineering challenges, planning and maintaining projects, and ensuring compliance with engineering standards. They will also evaluate technical documents, develop tender specifications, and approve civil engineering works. Additional responsibilities include supervising engineering processes, managing resources, and contributing to research and development in civil engineering technology.",
+  "requirements": "Applicants must hold a Grade 12/Matric certificate and a qualification at NQF level 07 in Civil Engineering, as recognised by SAQA. They must have 03 years of relevant experience in Civil Engineering. Registration with ECSA as a Professional Engineer is compulsory. A valid driver’s license is required, unless the applicant has a disability. Technical competencies include programme and project management, engineering design and analysis, research and development, computer-aided engineering applications, legal compliance knowledge, technical report writing, and creating a high-performance culture with professional judgment and networking. Generic competencies required are decision making, team leadership, analytical skills, creativity, self-management, financial management, customer focus, communication, computer literacy, planning and organizing, conflict management, problem solving, analysis, and people management.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za. They may also hand deliver or post applications to the Department of Public Works, Roads and Infrastructure at the specified addresses for each district. The reference number to quote is S.4/3/10/96. Applications must be submitted by 30 December 2026 at 16h30. Use the new Z83 form and include a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

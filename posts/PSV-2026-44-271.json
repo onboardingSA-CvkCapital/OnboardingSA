@@ -2,47 +2,24 @@
  "id": "PSV-2026-44-271",
  "hash": "765e28103647503f",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation is looking for an Assistant Technical Officer: Geohydrological Services in Bloemfontein, Free State. The role involves monitoring groundwater resources and managing data related to groundwater.",
-  "read_first": "Applicants must have an NQF level 4 qualification with Mathematics/Physical Science. They must also disclose a valid unexpired driver’s license. Computer literacy in Microsoft Excel and Word is required.",
-  "duties": [
-   "Monitor groundwater resources",
-   "Collect and file groundwater level data",
-   "Maintain monitoring stations",
-   "Maintain field equipment",
-   "Register monitoring stations on databases",
-   "Capture data collected",
-   "Assist senior officials when needed",
-   "Collect groundwater samples according to standards",
-   "Maintain water sample register and field forms",
-   "Dispatch water sampling materials"
-  ],
-  "requirements": [
-   "NQF level 4 qualification (with Mathematics/Physical Science)",
-   "Valid unexpired driver’s license",
-   "Computer literate in Microsoft Excel and Word",
-   "Ability to operate the GPS",
-   "Willingness to travel",
-   "Knowledge of groundwater monitoring instruments",
-   "Knowledge of Occupational Health and Safety Act (OHS)",
-   "Sound understanding of Government policies",
-   "Basic knowledge of Environment Conservation",
-   "Knowledge of National Water Act (Act no.36 of 1998)",
-   "Good interpersonal relations",
-   "Good technical skills"
-  ],
+ "problems": [
+  "\"of environment conservation and the National Water Act (Act no.36\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: OHS. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is seeking an Assistant Technical Officer: Geohydrological Services to work in the Free State province, based in Bloemfontein. This is a permanent position that involves managing groundwater resources and supporting technical operations within the department.",
+  "role": "The Assistant Technical Officer will be responsible for monitoring groundwater resources, collecting and recording groundwater level data, and maintaining monitoring stations and field equipment. They will also register monitoring stations on relevant databases, assist with the collection of groundwater samples, and support procurement activities. The role requires the ability to travel and work away from home, as well as collaboration with senior officials and team members.",
+  "requirements": "Applicants must hold an NQF level 4 qualification with Mathematics and Physical Science. A valid unexpired driver’s license is required. They must be computer literate in Microsoft Excel and Word and able to operate a GPS. Knowledge of groundwater monitoring instruments and the Occupational Health and Safety Act is compulsory. A sound understanding of government policies, along with basic knowledge of environment conservation and the National Water Act (Act no.36 of 1998), is also required. Good interpersonal and communication skills, both verbal and written, are essential. The ability to work in a team and solve technical problems is necessary. Willingness to travel is a mandatory requirement.",
+  "apply": "Applications should be submitted online via the provided link: https://erecruitment.dws.gov.za/. Applicants must include the reference number 211226/36 and use the new Z83 form, attaching a detailed CV. The closing date for applications is 21 December 2026.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

@@ -2,47 +2,25 @@
  "id": "PSV-2026-44-705",
  "hash": "d728fc5ca76d0235",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is looking for a Chief Financial Officer. The post is based in Polokwane and involves managing financial systems and ensuring compliance with financial regulations.",
-  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 7 as recognised by SAQA. They must have 05 years of experience at a middle or senior managerial level in Finance. A valid driver’s license is required unless the applicant has a disability.",
-  "duties": [
-   "Provide internal controls and compliance with financial regulations",
-   "Monitor systems and policies for effective resource management",
-   "Formulate solutions to improve cost efficiency",
-   "Advise the HOD on strategic and financial matters",
-   "Establish financial and risk management systems",
-   "Manage procurement and provisioning systems",
-   "Evaluate major capital projects before final decisions",
-   "Provide advice on Auditor General and Scopa recommendations",
-   "Develop financial management policies in line with regulations",
-   "Provide financial systems and manage procurement"
-  ],
-  "requirements": [
-   "Grade 12/Matric",
-   "Qualification at NQF level 7 as recognised by SAQA",
-   "05 years of experience at a middle/senior managerial level in Finance",
-   "Valid driver’s license with the exception of applicants with disabilities",
-   "Sound and in-depth knowledge of the Public Finance Management Act",
-   "Knowledge of Treasury Notes",
-   "Knowledge of Labour Relations Act",
-   "Knowledge of Public Service Act",
-   "Knowledge of Promotion of Access to Information Act",
-   "Knowledge of Public Service Regulations",
-   "Knowledge of Government Immovable Assets Management Act (GIAMA)"
-  ],
+ "problems": [
+  "\"and a qualification at NQF level 7 as recognised by\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: GIAMA. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is seeking a Chief Financial Officer to manage financial operations within the department. The role is based in Polokwane and involves overseeing financial management, compliance, and strategic planning to support the department's objectives.",
+  "role": "The Chief Financial Officer will be responsible for ensuring compliance with financial regulations and managing internal controls. They will formulate strategies to improve cost efficiency, implement national standards, and provide strategic advice to senior management. The role also involves managing procurement processes, financial systems, and departmental banking services, as well as coordinating with treasury and the auditor-general.",
+  "requirements": "Applicants must have a Grade 12/Matric qualification and a qualification at NQF level 7 as recognised by SAQA. They should have at least 05 years of experience in a middle or senior managerial role within finance. A valid driver’s license is required, except for applicants with disabilities. Knowledge of relevant legislation such as the Public Finance Management Act, Treasury Notes, Labour Relations Act, and others is essential. Technical competencies include programme and project management, legal and operational compliance, engineering communication, process knowledge, maintenance skills, and computer-aided engineering applications. These competencies are compulsory for the role.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za. They may also hand deliver or post their applications to the Department of Public Works, Roads and Infrastructure at the specified addresses. The reference number to quote is S.4/3/9/2. Applications must be submitted by 30 December 2026 at 16h30. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

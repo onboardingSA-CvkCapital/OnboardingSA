@@ -2,49 +2,28 @@
  "id": "PSV-2026-44-394",
  "hash": "193dfbcb375b4117",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Education (KwaZulu-Natal) is looking for 4 Social Worker Supervisor: Early Childhood Development workers. These are contract posts in different districts of KwaZulu-Natal. The job involves supporting ECD programmes and managing registration and subsidy processes.",
-  "read_first": "Applicants must have a Certificate or Bachelor’s degree in Social Auxiliary Work or Social Work. They must also be registered with the South African Council for Social Service Profession. At least 7 years’ experience in Social Work or Social Auxiliary Work is needed. A valid South African driver’s licence (Code8) is required.",
-  "duties": [
-   "Provide administrative and compliance support for ECD registration and subsidy processes.",
-   "Process and track centre-level documentation for registration and funding.",
-   "Upload and manage digital records of ECD programmes.",
-   "Monitor application progress and flag incomplete or incorrect submissions.",
-   "Prepare district reports and data updates.",
-   "Liaise with district officials, ECD centres, and field staff.",
-   "Map and update ECD centre information at the district level.",
-   "Accompany officials on ECD site visits to support document collection and registration queries."
-  ],
-  "requirements": [
-   "An appropriate Certificate or Bachelor’s degree in Social Auxiliary Work/Social Work.",
-   "Registration with the South African Council for Social Service Profession as a Social Worker/Social Auxiliary Worker.",
-   "At least 7 years’ experience in Social Work/Social Auxiliary Work.",
-   "A valid South African driver’s licence (Code8).",
-   "Knowledge of early child development.",
-   "Knowledge of policies and legislation regulating ECD.",
-   "Knowledge of age-appropriate stimulation and play-based learning.",
-   "Knowledge of ECD registration requirements and the ECD subsidy process.",
-   "Strong administrative and compliance skills in record keeping and documentation.",
-   "Ability to monitor attendance, incidents and progress in ECD programmes.",
-   "Ability to mobilise community resources and collaborate with NGOs, clinics, schools and other government departments.",
-   "Knowledge of data confidentiality and the ethical handling of information."
-  ],
+ "problems": [
+  "\"The ability to monitor attendance incidents and progress in ECD\" is copied from the advert: say it in your own words",
+  "\"may also be hand delivered to uMgungundlovu District Old Mutual\" is copied from the advert: say it in your own words",
+  "the email Kznhrrecruitment@kzndoe.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Education in KwaZulu-Natal is seeking four Social Worker Supervisor: Early Childhood Development professionals for contract positions. These roles are based in various districts within the province and involve supporting administrative and compliance tasks related to early childhood development programs.",
+  "role": "The successful candidate will provide administrative and compliance support across registration, infrastructure, and ECD subsidy processes. They will process and track centre-level documentation for registration and funding, manage digital records on DBE-approved platforms, and monitor application progress. They will also prepare district reports, liaise with officials and ECD centres, and accompany officials on site visits to support documentation and query resolution.",
+  "requirements": "Applicants must hold an appropriate Certificate or Bachelor’s degree in Social Auxiliary Work or Social Work. They must also be registered with the South African Council for Social Service Profession as a Social Worker or Social Auxiliary Worker. A minimum of 7 years’ experience in Social Work or Social Auxiliary Work is required. A valid South African driver’s licence with Code8 is compulsory. Knowledge of early child development, ECD policies and legislation, age-appropriate stimulation, and the ECD subsidy process is essential. Strong administrative and compliance skills, particularly in record keeping and documentation, are required. The ability to monitor attendance, incidents, and progress in ECD programmes is necessary. Candidates must also demonstrate the ability to mobilise community resources and collaborate with NGOs, clinics, schools, and other government departments. Knowledge of data confidentiality and ethical information handling is mandatory. Registration with the South African Council for Social Service Profession is compulsory, while knowledge of foreign qualifications evaluation is an advantage.",
+  "apply": "Applications must be sent by post to the Directorate: Human Resource Services, KwaZulu-Natal Department of Education, Private Bag X9044, Pietermaritzburg, 3200. They may also be hand delivered to uMgungundlovu District, Old Mutual Building 185 Langalibalele Street, 7th Floor, Room 709, Pietermaritzburg, 3201. Applications can be emailed to Kznhrrecruitment@kzndoe.gov.za. Reference numbers to quote are UMG/02/2026, UTH/03/2026, UML/04/2026, PTN/05/2026. The closing date is 21 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "detailed CV",
    "certified copy of ID document",
-   "valid driver’s licence (if specified as a job requirements)",
+   "valid driver’s licence (Code8)",
    "relevant educational qualifications",
-   "evaluated results of foreign qualifications from SAQA"
-  ],
-  "about_employer": ""
+   "evaluated results of foreign qualifications (if applicable)"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

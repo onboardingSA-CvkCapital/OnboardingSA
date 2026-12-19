@@ -2,47 +2,25 @@
  "id": "PSV-2026-44-471",
  "hash": "830925a7ba9bec4f",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Chief Director for Human Resource Management and Development in Polokwane. The role involves providing leadership and strategic direction in human resource management.",
-  "read_first": "Applicants must have a Matric plus an undergraduate qualification (NQF Level 7) in Human Resource Management/Labour Relations or related field. They must have at least 5 years’ experience at senior managerial level. A valid driver’s license is required unless the applicant is a person with disability. SMS Pre-Entry (Nyukela) Certificate is compulsory.",
-  "duties": [
-   "Provide leadership and strategic direction to the Chief Directorate.",
-   "Oversee human resource administration and employee wellness.",
-   "Render Strategic Human Resource Services.",
-   "Facilitate talent management and retention strategy.",
-   "Oversee training and development interventions.",
-   "Facilitate employee performance management and relations systems.",
-   "Provide labour relations services.",
-   "Provide organisational development and human resource planning.",
-   "Manage financial, human and physical resources."
-  ],
-  "requirements": [
-   "Matric plus an undergraduate qualification (NQF Level 7) in Human Resource Management/Labour Relations or related as recognized by SAQA.",
-   "At least 5 years’ experience at senior managerial level.",
-   "Valid driver’s license (with exception of person with disability).",
-   "SMS Pre-Entry (Nyukela) Certificate.",
-   "Extensive work experience in a complete range of Human Resources functions.",
-   "Sound and in-depth knowledge of Human Resources legislation and regulatory framework.",
-   "Proven experience, skills in policy development, implementation, stakeholder management.",
-   "Application of legislative framework governing the public service eg, Public Service Act, Labour Relation Act, PFMA, and Treasury Regulations.",
-   "Verbal and Written Communication Skills.",
-   "Computer Literacy.",
-   "Knowledge of Government Planning and Delivery Cycle.",
-   "Strategic capability and leadership."
-  ],
+ "problems": [
+  "\"leadership programme and project management financial management change management knowledge\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: PFMA. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is seeking a Chief Director for Human Resource Management and Development in Polokwane. This is a permanent position within the Corporate Services division, focusing on strategic human resource management and development.",
+  "role": "The Chief Director will provide leadership and strategic direction to the Chief Directorate. They will oversee human resource administration, employee wellness, and the development of human resource strategies. The role involves managing talent, training, performance management, and employee relations. They will also handle labour relations, organisational development, and resource management, including financial, human, and physical resources.",
+  "requirements": "Applicants must hold a Matric certificate along with an undergraduate qualification at NQF Level 7 in Human Resource Management, Labour Relations, or a related field recognized by SAQA. They must have at least 5 years of experience in senior managerial roles within human resources or labour relations, along with a valid driver’s license, except for persons with disabilities. A SMS Pre-Entry (Nyukela) Certificate is required before appointment. Competencies include extensive experience in all human resources functions, knowledge of human resources legislation, and experience in policy development and stakeholder management. Required skills include verbal and written communication, computer literacy, and knowledge of the government planning and delivery cycle. Generic competencies include strategic leadership, programme and project management, financial management, change management, knowledge management, service delivery innovation, problem-solving, people management, client orientation, and communication skills.",
+  "apply": "Applications should be submitted online through http://erecruitment.limpopo.gov.za. Hand delivered applications must be sent to 28 Market Street (Next to UNISA) Registry Office, First Floor by 16h00 daily, or posted to The Director: HRMA&EW; Department of Co-operative Governance, Human Settlements and Traditional Affairs, Private Bag X9485, Polokwane, 0700. Reference number COGHSTA 44/26 must be quoted. The closing date is 30 December 2026. Use the new Z83 form and include a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

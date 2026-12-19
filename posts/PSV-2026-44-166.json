@@ -2,44 +2,24 @@
  "id": "PSV-2026-44-166",
  "hash": "afef6fdc37a28e0f",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The National Prosecuting Authority is hiring an Administrative Clerk in Pretoria Head Office. The role involves providing clerical support across different areas of the Investigating Directorate Against Corruption.",
-  "read_first": "You must have a Grade 12 or equivalent. You must use the new Z83 form and attach a detailed CV.",
-  "duties": [
-   "Provide general clerical support",
-   "Offer supply chain clerical support",
-   "Give personnel administration clerical support",
-   "Provide financial administration support"
-  ],
-  "requirements": [
-   "Grade 12 or equivalent",
-   "Able to type",
-   "Ability to work independently and under pressure",
-   "Integrity, reliable, tolerant, and determined",
-   "Ability to identify and handle highly confidential matters",
-   "Demonstrable competency in acting Independently, Professionally, Accountable and with Credibility",
-   "Sound planning and organising skills, written and verbal communication",
-   "General computer literacy skills and knowledge of programs such as MS Word, Excel, PowerPoint, and Outlook",
-   "Good people skills",
-   "Strong interpersonal and communication skills",
-   "Knowledge of clerical duties, practices as well as the ability to capture data, operate computer and collecting statistics",
-   "Knowledge and understanding of the legislative framework governing the public services"
-  ],
+ "problems": [
+  "the email Recruit2026490@npa.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The National Prosecuting Authority is seeking an Administrative Clerk to join its team in the Pretoria Head Office. This is a permanent position that involves providing clerical support across various administrative functions within the Investigating Directorate Against Corruption.",
+  "role": "The Administrative Clerk will be responsible for offering general clerical support, including supply chain, personnel administration, and financial administration tasks. The role requires managing confidential information and ensuring accurate data handling. The individual will also support the component by maintaining organisational efficiency and ensuring effective communication across teams.",
+  "requirements": "The candidate must have completed Grade 12 or an equivalent qualification. They should be able to type and demonstrate the ability to work independently and under pressure. Integrity, reliability, tolerance, and determination are essential qualities. The role demands the ability to handle highly confidential matters and to act independently, professionally, and with accountability. Sound planning and organisational skills, along with strong written and verbal communication abilities, are required. General computer literacy is necessary, including knowledge of software such as Microsoft Word, Excel, PowerPoint, and Outlook. Good people skills and strong interpersonal communication are also important. The candidate must have knowledge of clerical duties, practices, data capture, computer operation, and statistics collection. Understanding of the legislative framework governing public services is an advantage.",
+  "apply": "Interested candidates should apply by emailing Recruit2026490@npa.gov.za. The reference number to quote is RECRUIT 2026/490. Applications must be submitted by the closing date of 22 December 2026. Candidates are required to use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": "The National Prosecuting Authority is a government body responsible for prosecuting serious crimes.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV."
+   "new Z83 form",
+   "detailed CV"
   ]
  },
- "draft": null
+ "rules": 7
 }

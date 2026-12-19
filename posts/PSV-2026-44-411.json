@@ -2,42 +2,24 @@
  "id": "PSV-2026-44-411",
  "hash": "306e28ee84109ec4",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring two Deputy Director: Extension and Advisory Services posts. These are permanent roles based in Mopani East and Vhembe East. The job involves managing agricultural services and supporting farmers.",
-  "read_first": "Applicants must have a Grade 12 and a Bachelor’s degree (NQF 7) in agriculture or equivalent. They must have 3-5 years of experience in a junior management role in the agricultural environment. A valid driver's license is required, except for people with disabilities.",
-  "duties": [
-   "Manage crop and animal production services.",
-   "Coordinate extension services and link with stakeholders.",
-   "Facilitate farmer training.",
-   "Provide administrative support.",
-   "Use resources according to directives and laws."
-  ],
-  "requirements": [
-   "Grade 12 plus Bachelor’s degree (NQF 7) in agriculture or equivalent.",
-   "At least 3-5 years’ experience in junior management in agricultural environment.",
-   "Valid driver's license (except for people with disabilities).",
-   "Knowledge of legislative framework, Acts and regulations governing public service.",
-   "Knowledge of agricultural extension and advisory regulations, policies and plans.",
-   "Knowledge of project management.",
-   "Working knowledge of financial management, supply chain and asset management policies and prescripts.",
-   "Leadership and management skills.",
-   "Interpersonal relations and communication skills.",
-   "Conflict management skills.",
-   "Policy analysis and interpretation skills.",
-   "Report writing and presentation skills."
-  ],
+ "problems": [
+  "\"of the legislative framework Acts and regulations governing the Public\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development in Limpopo is seeking two Deputy Directors for Extension and Advisory Services. These permanent positions are based in Mopani East and Vhembe East. The role involves managing services related to crop and animal production, extension services, farmer development, and administrative support.",
+  "role": "The Deputy Director will oversee the delivery of crop and animal production services, coordinate extension services and stakeholder linkages, facilitate farmer capacity development, and provide administrative support. They will also manage human and physical resources in line with relevant laws and regulations.",
+  "requirements": "Applicants must hold a Grade 12 certificate along with a Bachelor’s degree or equivalent at NQF level 7 in agriculture, as recognized by SAQA. They should have at least 3 to 5 years of experience in a junior management role within the agricultural environment. A valid driver's license is required, except for individuals with disabilities. Knowledge of the legislative framework, Acts, and regulations governing the Public Service is essential. Understanding of agricultural extension and advisory policies, regulations, and plans is also required. Applicants must demonstrate knowledge of project management, financial management, supply chain, and asset management policies. Leadership, interpersonal, and communication skills are compulsory, as well as conflict management, policy analysis, and report writing abilities. Labour relations skills and a willingness to work in challenging conditions are also needed. Being client-focused and a strategic thinker are advantages.",
+  "apply": "Applicants must use the new Z83 form and include a detailed CV. Those applying electronically should visit https://erecruitment.limpopo.gov.za and quote the reference numbers LDARD 3/12/2026 or LDARD 4/12/2026. For printed applications, they should be sent to the relevant addresses listed in the advert, also quoting the reference numbers. The closing date is 21 December 2026 at 16:00 for walk-ins and 00:00 for online submissions.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

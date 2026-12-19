@@ -2,42 +2,24 @@
  "id": "PSV-2026-44-541",
  "hash": "ecb1490edf3bdf1c",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Education (Limpopo) is hiring two Chief Registry Clerk: Records Management posts. These are permanent roles in Corporate Management.",
-  "read_first": "Applicants must have a Grade 12/Senior Certificate and an undergraduate qualification at NQF level 6 in Archives/Records Management/library and information science as recognized by SAQA. They must have at least 2 years’ relevant experience. A valid driver's license is required except for people with disabilities.",
-  "duties": [
-   "Manage records by filing, retrieving, storing, keeping safe and allowing access",
-   "Provide registry services including filing, sending mail and managing internal and external correspondence",
-   "Keep control registers",
-   "Control access to records storage rooms",
-   "Ensure information remains confidential",
-   "Implement a disposal program for records",
-   "Prepare records needed for audits",
-   "Maintain records storage rooms to required standards",
-   "Supervise subordinates"
-  ],
-  "requirements": [
-   "Grade 12/Senior Certificate",
-   "Undergraduate qualification at NQF level 6 in Archives/Records Management/library and information science as recognized by SAQA",
-   "Any relevant qualification",
-   "At least 2 years’ relevant experience in a Registry and/Records management environment",
-   "Valid driver's license except for people with disabilities",
-   "Understanding and application of registry duties including procedures and directives for effective and safe management, storage and archiving of administrative and patient records",
-   "Knowledge, understanding and application of various filing and cataloguing systems",
-   "Knowledge, understanding and application of relevant legislations applicable to records management"
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 2 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Education in Limpopo is seeking two Chief Registry Clerk: Records Management professionals for permanent positions. These roles involve managing records and providing registry services within the corporate management structure of the department.",
+  "role": "The Chief Registry Clerk will be responsible for managing records through filing, retrieval, storage, and access. They will also handle registry services such as filing, postage, and correspondence management. The role includes maintaining control registers, ensuring secure access to records storage rooms, and maintaining confidentiality. The individual will also implement record disposal programs, prepare records for audits, and ensure storage rooms meet required standards. Supervision of subordinates is also part of the role.",
+  "requirements": "Applicants must have a Grade 12/Senior Certificate and an undergraduate qualification at NQF level 6 in Archives, Records Management, or Library and Information Science, as recognized by SAQA. They must also have at least two years of relevant experience in a registry or records management environment. A valid driver's license is required, except for individuals with disabilities. Knowledge of registry duties, procedures, and directives for managing administrative and patient records is essential. Applicants should also demonstrate understanding and application of filing and cataloguing systems, as well as relevant legislation applicable to records management.",
+  "apply": "Applications should be submitted to the relevant Centers listed in the advert, quoting the reference number from the official advertisement. Alternatively, applications can be sent via the e-Recruitment system at https://erecruitment.limpopo.gov.za. Applications must include the new Z83 form and a detailed CV. The closing date for applications is 22 January 2027, and applications received after this date or submitted by fax will not be considered.",
   "documents": [
    "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

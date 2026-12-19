@@ -2,38 +2,24 @@
  "id": "PSV-2026-44-325",
  "hash": "916a6954b94e8075",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Control Engineering Technician Grade A-B posts. These are permanent roles based in Lejweleputswa District Welkom, Free State.",
-  "read_first": "Applicants must have a National Diploma or B Tech in Engineering. They must be compulsorily registered with the Engineering Council of South Africa as a Professional Engineering Technician. They must have 6 years post qualification technical experience and a valid driver’s license (code B).",
-  "duties": [
-   "Manage technical services and support.",
-   "Ensure safety compliance with regulations.",
-   "Evaluate technical manuals and procedures.",
-   "Ensure quality assurance of technical designs.",
-   "Manage administrative functions.",
-   "Provide inputs for budgeting.",
-   "Compile and submit reports.",
-   "Provide inputs to the technical plan.",
-   "Develop and maintain databases.",
-   "Manage and supervise technical personnel."
-  ],
-  "requirements": [
-   "National Diploma or B Tech in Engineering.",
-   "Compulsory registration with the Engineering Council of South Africa as a Professional Engineering Technician.",
-   "Valid driver’s license (code B). 6 years post qualification technical experience."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 6 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is seeking three Control Engineering Technician Grade A-B professionals to join their team. The role is based in Glen Soil Conservation and Land Care, Agricultural Engineering Section, Lejweleputswa District Welkom, and involves technical support and management in agricultural engineering projects.",
+  "role": "The Control Engineering Technician Grade A-B will manage technical services and support alongside engineers and technologists across field, workshop and technical office activities. They will ensure safety compliance, evaluate technical manuals and procedures, and maintain quality assurance of technical designs. The role also involves administrative tasks, budgeting inputs, report compilation, and database management. They will supervise technical personnel and assets, conduct research and development, and engage in continuous professional development.",
+  "requirements": "Applicants must hold a National Diploma or B Tech in Engineering. They are required to be compulsorily registered with the Engineering Council of South Africa as a Professional Engineering Technician. A valid driver’s license (code B) is also mandatory. Six years of post-qualification technical experience is compulsory. These requirements ensure that the candidate has the necessary educational background, professional standing, and practical experience to perform the duties effectively.",
+  "apply": "Interested candidates should apply via the e-Recruitment System at https://www.erecruitment.fs.gov.za. Applications must include the new Z83 form and a detailed CV. The reference number to quote is CET/2026. The closing date is 23 December 2026 at 16h00.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

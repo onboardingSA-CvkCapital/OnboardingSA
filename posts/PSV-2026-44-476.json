@@ -2,43 +2,24 @@
  "id": "PSV-2026-44-476",
  "hash": "64a7fd546c12fa2d",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Chief Construction Project Manager: Municipal Infrastructure Delivery in Capricorn District. The role involves managing and supporting municipalities in implementing Free Basic Services programmes and monitoring infrastructure projects.",
-  "read_first": "Applicants must have Matric and an undergraduate qualification (NQF Level 6) in any Built Environment field. They must also have at least 6 years’ experience as a registered Professional Construction Project Manager with the SACPCMP. A valid driver’s license is required unless the applicant has a disability.",
-  "duties": [
-   "Manage municipalities in implementing Free Basic Services programmes.",
-   "Develop and monitor indigent policies.",
-   "Compile indigent register.",
-   "Manage capacity building for asset management.",
-   "Build FBS management capacity.",
-   "Monitor infrastructure assets transfer process."
-  ],
-  "requirements": [
-   "Matric plus an undergraduate qualification (NQF Level 6) in any Built Environment field as recognized by SAQA.",
-   "At least 6 years’ experience as a registered Professional Construction Project Manager with the SACPCMP.",
-   "Valid driver’s license (with exception of person with disability).",
-   "Compulsory registration with the SACPCMP as a Professional Construction Project Manager on appointment.",
-   "Sound and in-depth knowledge of Programme and project management.",
-   "Project management skills.",
-   "Principles and methodologies.",
-   "Project and professional judgement.",
-   "Computer-aided engineering and project applications.",
-   "Project design and analysis knowledge.",
-   "Project operational communication.",
-   "Process knowledge and skills."
-  ],
+ "problems": [
+  "\"experience as a registered Professional Construction Project Manager with the\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is seeking a Chief Construction Project Manager: Municipal Infrastructure Delivery to work in the Cooperative Governance division, based in the Capricorn District. This is a permanent position that involves managing and supporting municipalities in the delivery of municipal infrastructure projects.",
+  "role": "The Chief Construction Project Manager will oversee the implementation of Free Basic Services (FBS) Programmes and provide support to municipalities. They will also develop and monitor the execution of indigent policies, compile indigent registers, and manage a capacity building programme for asset management in municipalities. The role includes building FBS management capacity, monitoring infrastructure assets transfer processes, and ensuring compliance with legal and operational standards.",
+  "requirements": "Applicants must hold a Matric certificate along with an undergraduate qualification at NQF Level 6 in any Built Environment field recognized by SAQA. They must have at least 6 years of experience as a registered Professional Construction Project Manager with the SACPCMP. Registration with the SACPCMP as a Professional Construction Project Manager is mandatory upon appointment. A valid driver’s license is required, except for individuals with disabilities. The role demands sound knowledge of programme and project management, including principles and methodologies, project design and analysis, and computer-aided engineering and project applications. Strong communication, planning, and organizational skills are essential. Additional competencies include leadership, problem-solving, financial management, and customer focus.",
+  "apply": "Applications should be submitted online through http://erecruitment.limpopo.gov.za. Hand delivered applications must be submitted to 28 Market Street (Next to UNISA) Registry Office, First Floor by 16h00 daily, or alternatively posted to The Director: HRMA&EW; Department of Co-operative Governance, Human Settlements and Traditional Affairs, Private Bag X9485, Polokwane, 0700. The reference number to quote is COGHSTA 50/26. The closing date is 30 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

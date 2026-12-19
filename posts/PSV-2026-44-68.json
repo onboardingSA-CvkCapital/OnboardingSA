@@ -2,33 +2,24 @@
  "id": "PSV-2026-44-68",
  "hash": "a801b453b45793b4",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Employment and Labour is hiring two Accounting Clerk: Financial Control posts. The posts are based in Pretoria, Gauteng, and are permanent.",
-  "read_first": "Applicants must have Grade 12/Matric/National Senior Certificate with Accounting as a passed subject. No experience is required. You must use the new Z83 form and attach a detailed CV.",
-  "duties": [
-   "Respond to queries about Financial Control. Capture BAS documents. Compile Financial Control reports. Manage stationery. Safeguard documents."
-  ],
-  "requirements": [
-   "Grade 12/Matric/National Senior Certificate with Accounting as a passed subject.",
-   "Basic knowledge of transversal systems of Government.",
-   "Knowledge of Departmental policies, Financial Delegation and Authority, Treasury Regulations, Public Finance Management Act, Batho Pele principles.",
-   "Computer literacy.",
-   "Communication skills (verbal and writing).",
-   "Analytical, planning and organisation skills."
-  ],
+ "problems": [
+  "\"Knowledge of transversal systems of Government departmental policies financial delegation\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Employment and Labour is seeking two Accounting Clerk: Financial Control positions based at their Head Office in Pretoria, Gauteng. These are permanent roles that involve handling financial control tasks and supporting the department's financial operations.",
+  "role": "The Accounting Clerk: Financial Control will be responsible for managing queries related to financial control, capturing BAS documents, compiling and analysing financial reports, and managing stationery and documents within the financial control section. The role also involves ensuring the safety and organisation of all financial records.",
+  "requirements": "Applicants must have a Grade 12/Matric/National Senior Certificate with Accounting as a passed subject. No prior work experience is required. Knowledge of transversal systems of Government, departmental policies, financial delegation and authority, treasury regulations, the Public Finance Management Act, and the Batho Pele principles is necessary. Skills in computer literacy, verbal and written communication, and analytical, planning, and organisational abilities are compulsory. These qualifications and skills are essential for performing the duties of the role effectively.",
+  "apply": "Applications should be submitted either by hand delivering them to 215 Francis Baard Street or by post to Private Bag X117, Pretoria, 0001. Electronic applications must be submitted online via the link https://essa.labour.gov.za/EssaOnline/WebBeans/ following all steps. The reference number must be included as specified in the official advert. The closing date is 21 December 2026 at 16:00 for walk-ins and 23:59 for online submissions.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

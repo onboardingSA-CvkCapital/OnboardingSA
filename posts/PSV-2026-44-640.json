@@ -2,43 +2,24 @@
  "id": "PSV-2026-44-640",
  "hash": "4b85c5e4dcf10ccf",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (Limpopo) is hiring 16 Driver/Messenger posts. These are permanent roles based at various health centres and hospitals in Limpopo.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric or equivalent at NQF level 4. They must have a Valid Driver’s License (C1) and Professional Driver Permit (PDP). A driving test is required for shortlisted candidates.",
-  "duties": [
-   "Drive safely and on time for the department.",
-   "Check and follow up on driving plans.",
-   "Collect, deliver, pack and secure goods and services.",
-   "Transport officials and patients.",
-   "Deliver correspondence and help with vehicle permits.",
-   "Maintain vehicles by checking oil, water, brake fluid, cleaning, battery and tyres.",
-   "Keep vehicles clean inside and out.",
-   "Ensure vehicles have enough petrol.",
-   "Service vehicles on time and report minor repairs.",
-   "Track car license renewals."
-  ],
-  "requirements": [
-   "A National Senior Certificate/Grade 12/Matric or equivalent at NQF level 4 as recognized by SAQA.",
-   "Advanced driving skills will be an added advantage.",
-   "A Valid Driver’s License (C1) and Professional Driver Permit (PDP).",
-   "Knowledge of Batho Pele Principles.",
-   "Excellent knowledge of routes and respect for South African driving law.",
-   "Communication, teamwork.",
-   "Job Focused learning.",
-   "Basic literacy and Integrity."
-  ],
+ "problems": [
+  "\"collect deliver pack and secure goods and services for the\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in Limpopo is seeking 16 Driver/Messenger positions. These are permanent roles based at various health centres and hospitals across the province. The work involves providing transportation services and ensuring the safe and timely movement of goods and people.",
+  "role": "The Driver/Messenger will be responsible for driving vehicles to transport officials and patients to different locations. They will also collect, deliver, pack, and secure goods and services for the department. Additional duties include maintaining vehicle cleanliness, checking vehicle conditions, ensuring proper fuel levels, and scheduling servicing. The role also involves delivering correspondence and assisting with vehicle permit processes.",
+  "requirements": "Applicants must hold a National Senior Certificate or Grade 12/Matric qualification at NQF level 4 as recognized by SAQA. A valid Driver’s License (C1) and Professional Driver Permit (PDP) are compulsory. Advanced driving skills are an added advantage. Shortlisted candidates will need to undergo a driving test. Knowledge of Batho Pele Principles is required, along with basic literacy, integrity, communication, and teamwork skills. Job-focused learning is also necessary.",
+  "apply": "Applicants should register and submit their applications through the e-Recruitment website at https://erecruitment.limpopo.gov.za. The closing date for applications is 21 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

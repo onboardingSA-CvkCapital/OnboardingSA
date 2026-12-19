@@ -2,38 +2,25 @@
  "id": "PSV-2026-44-178",
  "hash": "22b57b76ae85eaac",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Service and Administration is looking for a Director: Macro Organising of the State in Pretoria. The role involves managing the development and implementation of policies related to macro organising of the state.",
-  "read_first": "Applicants must have a minimum qualification at NQF level 7 in specified fields. They must have 5 years of middle or senior managerial experience and 8 years in an Organisational Development environment.",
-  "duties": [
-   "Manage development of prescripts on macro organising of the state.",
-   "Provide implementation support to departments and public entities.",
-   "Monitor compliance and impact of prescripts.",
-   "Manage operations and processes of the Directorate.",
-   "Give advice to the Minister, Cabinet, Parliament and stakeholders.",
-   "Take part in task teams and committees."
-  ],
-  "requirements": [
-   "Qualification at NQF level 7 in Management Services/Operations Management/Organisational Development/Industrial and Organisational Psychology.",
-   "Minimum 5 years’ experience at middle/senior managerial level. 8 years’ experience in Organisational Development environment.",
-   "Knowledge of the Constitution, government legislative frameworks, Public Service legislative and policy frameworks, National Development Plan, Outcome 12, key strategic priorities, and legislative prescripts.",
-   "Managerial.",
-   "Skills include decisionmaking, problem-solving, communication, stakeholder management, strategic thinking, leadership, analytical skills, interpersonal relations, teamwork, confidentiality, financial management, human resources management, change management, project and program management.",
-   "Generic skills include diversity management, communication and information management, facilitation, negotiation, presentation, report writing, computer literacy, conflict management, ethics, loyalty, honesty, resilience, adaptability, discipline, integrity, innovation.",
-   "Technical skills include macro organising of the state theory and practice, data analysis and policy development."
-  ],
+ "problems": [
+  "\"the development of prescripts on the Macro Organising of the\" is copied from the advert: say it in your own words",
+  "\"experience in an Organisational Development environment. Knowledge of the Constitution\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Service and Administration is seeking a Director: Macro Organising of the State to join its team in Pretoria, Gauteng. This is a permanent position that involves managing and developing prescripts related to the Macro Organising of the State, as well as providing support and advice to various stakeholders.",
+  "role": "The Director will be responsible for managing the development of prescripts on the Macro Organising of the State, providing implementation support to departments and public entities, and offering technical advice and capacity building. They will also oversee the monitoring and evaluation of compliance and impact assessments of these prescripts. The role includes managing all operations, systems, and processes of the Directorate, providing information and support to the Minister for Public Service and Administration, Cabinet, Parliament, and other stakeholders. The Director will also participate in transversal task teams and committees as required.",
+  "requirements": "The candidate must hold a minimum qualification at NQF level 7 in Management Services, Operations Management, Organisational Development, or Industrial and Organisational Psychology. They must have a minimum of 5 years’ experience at a middle or senior managerial level and 8 years’ experience in an Organisational Development environment. Knowledge of the Constitution of the Republic of South Africa, government legislative frameworks, Public Service legislative and policy frameworks, government programs such as the National Development Plan, Outcome 12, key strategic priorities of government, and legislative prescripts governing the public service is required. The role requires managerial skills, including decision-making, problem-solving, written and verbal communication, stakeholder management, strategic thinking, leadership, analytical skills, interpersonal relations, teamwork, confidentiality, financial management, human resources management, change management, and project and program management. Generic skills such as diversity management, communication and information management, facilitation, negotiation, presentation, report writing, computer literacy, conflict management, ethics, loyalty, honesty, resilience, adaptability, discipline, integrity, and innovation are also required. Technical skills in Macro Organising of the State theory and practice, data analysis, and policy development are compulsory.",
+  "apply": "To apply, email your application to Advert302026@dpsa.gov.za with the reference number DPSA 30/2026. The closing date is 22 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

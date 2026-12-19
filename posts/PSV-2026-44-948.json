@@ -2,41 +2,24 @@
  "id": "PSV-2026-44-948",
  "hash": "c1868e7b6b13c139",
  "model": "qwen3:8b",
- "written": "2026-12-18",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Office of the Premier (North West) is hiring two Frontline Support Officers in Mmabatho. The job involves providing frontline customer support and helping people access government services at the district level.",
-  "read_first": "Applicants must have a Grade 12 qualification or equivalent as recognized by SAQA. No experience is mentioned. No registration is required. No licence is needed. No specific place of residence is mentioned. No age is mentioned.",
-  "duties": [
-   "Provide frontline customer support to walk-in clients.",
-   "Receive and attend to service delivery complaints, enquiries and requests.",
-   "Facilitate referrals to relevant government departments and institutions.",
-   "Provide feedback to complainants on progress and resolution of cases.",
-   "Capture, update and maintain case management databases.",
-   "Provide information on government programmes and services."
-  ],
-  "requirements": [
-   "Grade 12 and/or equivalent qualification as recognized by SAQA.",
-   "Computer literate.",
-   "Knowledge of customer care.",
-   "Batho Pele Principles.",
-   "Government services and community structures.",
-   "Good communication.",
-   "Interpersonal skills.",
-   "Report-writing skills.",
-   "Ability to deal with members of the public professionally and courteously."
-  ],
+ "problems": [
+  "the email ooprecruitment16@nwpg.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Office of the Premier (North West) is seeking two Frontline Support Officers to work in Mmabatho. These are permanent positions that involve providing frontline customer support and helping people access government services at the district level.",
+  "role": "The Frontline Support Officer will interact directly with clients, offering assistance and support. They will handle complaints, enquiries, and requests, and ensure these are referred to the appropriate government departments. They will also update case management databases and provide information about government programmes and services. The role requires maintaining professional and courteous interactions with the public and keeping accurate records of all cases.",
+  "requirements": "Applicants must have a Grade 12 qualification or an equivalent as recognized by SAQA and be computer literate. They should have knowledge of customer care, Batho Pele Principles, and government services, as well as an understanding of community structures. Good communication skills, interpersonal abilities, and proficiency in report-writing and using computers are essential. These skills are compulsory for the role. The advert does not mention any additional qualifications or experience as advantages.",
+  "apply": "Interested candidates should apply by email to ooprecruitment16@nwpg.gov.za. They must include the reference number NWP/OOP/2026/66 in their application. Applications must be submitted by 16:00 on 21 December 2026. Candidates should use the new Z83 form and attach a detailed CV. Late applications will not be considered.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

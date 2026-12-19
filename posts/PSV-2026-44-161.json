@@ -2,47 +2,24 @@
  "id": "PSV-2026-44-161",
  "hash": "ed8f6c0eb7930126",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The National Prosecuting Authority is hiring an Assistant Director: Administration in DPP Cape Town. The role involves supporting court administration and managing office operations.",
-  "read_first": "Applicants must have a B Degree (NQF level 7) or 3 year Diploma (NQF level 6) in Administration or equivalent. Minimum 3 years relevant experience is required. Registration with the Public Service Commission is compulsory.",
-  "duties": [
-   "Support court administration",
-   "Manage court rolls",
-   "Compile court statistical data",
-   "Ensure compliance with policies and procedures",
-   "Liaise with stakeholders",
-   "Conduct monthly inspections",
-   "Manage registry service",
-   "Maintain file and document tracking system",
-   "Sort and care for mail and parcels",
-   "Manage case files"
-  ],
-  "requirements": [
-   "B Degree (NQF level 7) or 3 year Diploma (NQF level 6) in Administration or equivalent qualification",
-   "Minimum 3 years relevant experience in a related field",
-   "Demonstrable competency in acting independently, professionally, accountably, and with Credibility",
-   "Sound experience in supervision",
-   "Excellent written and verbal communication skills",
-   "Decisive under pressure and solution orientated",
-   "Problem solving skills and ability to meet strict deadlines",
-   "Knowledge of legislation and regulations pertaining to public service administration specifically the Public Service Act, Basic Conditions of Employment Act, Skills Development Act, Labour Relations Act, NPA Act, Public Finance Management Act (PFMA) and applicable public service prescripts",
-   "Strong organisational and general office management skills",
-   "Good planning skills",
-   "Computer literacy in programmes such as MS Word, Excel, PowerPoint and Outlook",
-   "Proven experience to Supervise/manage staff"
-  ],
+ "problems": [
+  "\"relevant experience in a related field. Demonstrable competency in acting\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The National Prosecuting Authority is seeking an Assistant Director: Administration to work in DPP Cape Town, Western Cape. This is a permanent position that involves providing administrative and operational support to ensure the effective functioning of court and office operations.",
+  "role": "The Assistant Director: Administration will provide support to court administration and manage court rolls. They will compile and submit court statistical data, implement policies and procedures, liaise with stakeholders, and conduct monthly inspections. The role also involves managing registry services, maintaining records, handling mail, managing case files, and overseeing library and messenger services. They will support the Head of the component in strategic engagements and ensure staff are supervised for efficient operations.",
+  "requirements": "The candidate must hold an appropriate B Degree (NQF level 7) or a 3 year Diploma (NQF level 6) in Administration or an equivalent qualification. They must have a minimum of 3 years of relevant experience in a related field. Demonstrable competency in acting independently, professionally, accountably, and with credibility is required. Sound experience in supervision is essential. Excellent written and verbal communication skills, decisiveness under pressure, and a solution-oriented approach are compulsory. Problem-solving skills and the ability to meet strict deadlines are also required. Knowledge of legislation and regulations such as the Public Service Act, Basic Conditions of Employment Act, Skills Development Act, Labour Relations Act, NPA Act, Public Finance Management Act (PFMA), and applicable public service prescripts is essential. Strong organisational and office management skills, good planning skills, and computer literacy in MS Word, Excel, PowerPoint, and Outlook are required. Proven experience in supervising and managing staff is compulsory.",
+  "apply": "Applicants should email their application to Recruit2026485@npa.gov.za, quoting the reference number RECRUIT 2026/485. The closing date for applications is 22 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "new Z83 form",
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

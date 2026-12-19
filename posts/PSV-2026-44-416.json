@@ -2,44 +2,24 @@
  "id": "PSV-2026-44-416",
  "hash": "f50ea237fb4a1702",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring Control Animal Health Technicians. These are permanent posts in Sekhukhune East, Waterberg East, Vhembe Central and Vhembe Far North. The job involves managing animal health and disease control.",
-  "read_first": "Applicants must have Grade 12 and a NQF level 6 qualification in Animal Health as recognised by SAQA. They must have at least 3 years of relevant experience. Current registration with the South African Veterinary Council as an Animal Health Technician is compulsory. A valid driver’s licence is required unless the applicant has a disability.",
-  "duties": [
-   "Coordinate animal health regulatory support services.",
-   "Manage detection, prevention, eradication and control of diseases.",
-   "Support the State Veterinarian with disease control.",
-   "Collect samples and enforce laws.",
-   "Provide extension services to animal owners.",
-   "Stay updated on policies and developments.",
-   "Perform administrative tasks."
-  ],
-  "requirements": [
-   "Grade 12.",
-   "NQF level 6 qualification in Animal Health as recognised by SAQA.",
-   "Current registration with South African Veterinary Council as Animal Health Technician.",
-   "Valid driver’s licence (with exception of people with disabilities).",
-   "At least 3 years relevant experience in Animal Health.",
-   "Knowledge of Animal Health Disease Act.",
-   "Knowledge of Animal Identification Act, 2002 (Act 6 of 2002).",
-   "Knowledge of Meat Safety Act, 2000 (Act 40 of 2000).",
-   "Knowledge of international trade and associated legislations.",
-   "Knowledge of Animal Disease Act, 1984 (Act 35 of 1984).",
-   "Report writing skills.",
-   "Knowledge of difference animal diseases."
-  ],
+ "problems": [
+  "\"in Animal Health as recognised by SAQA. Current registration with\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development in Limpopo is seeking four Control Animal Health Technicians to work in Sekhukhune East, Waterberg East, Vhembe Central and Vhembe Far North. These are permanent positions that involve providing animal health support services and managing disease control in line with relevant legislation.",
+  "role": "The Control Animal Health Technician will coordinate animal health regulatory services, manage the detection and control of diseases and zoonosis, and support the State Veterinarian in disease control and animal production. They will also collect samples, enforce laws, provide extension services to animal owners, and keep up to date with policies and technologies. Administrative tasks are also part of the role.",
+  "requirements": "Applicants must have a Grade 12 certificate and an NQF level 6 qualification in Animal Health, as recognised by SAQA. Current registration with the South African Veterinary Council as an Animal Health Technician is compulsory. A valid driver’s licence is required, except for people with disabilities. At least 3 years of relevant experience in animal health is needed. Knowledge of animal health acts, report writing skills, and understanding of animal diseases are required. Applicants must also have thorough knowledge of the Animal Disease Act, 1984, the Animal Identification Act, 2002, and the Meat Safety Act, 2000. Knowledge of international trade and associated legislations is also required.",
+  "apply": "Applicants must use the new Z83 form and attach a detailed CV. Those applying electronically should visit https://erecruitment.limpopo.gov.za and quote the relevant reference number. For printed applications, they should be sent to the specified addresses with the reference number included. The closing date is 21 December 2026 at 16:00 for walk-ins and 00:00 for online applications.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

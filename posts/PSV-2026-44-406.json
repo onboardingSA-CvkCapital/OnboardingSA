@@ -2,45 +2,21 @@
  "id": "PSV-2026-44-406",
  "hash": "539de6699789c2fc",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring two Lecturer Nursing posts at Benedictine Campus KwaZulu Natal. These are permanent roles involving teaching and training nursing students.",
-  "read_first": "Applicants must have a Grade 12 (Senior Certificate). They must have at least 4 years (PN-D1) experience as a Professional Nurse and at least fourteen (14) years (PN-D2) experience, with 10 years in Nursing Education Institution. They must be registered with the South African Nursing Council for 2026. They must have an unendorsed valid RSA Drivers Licence (Code EB).",
-  "duties": [
-   "Teach nursing students.",
-   "Train nurse learners.",
-   "Coordinate clinical placements.",
-   "Support the College's mission.",
-   "Assess student competencies.",
-   "Manage nurse learners.",
-   "Implement quality management systems."
-  ],
-  "requirements": [
-   "Grade 12 (Senior Certificate).",
-   "Degree/diploma in General Nursing, Midwifery, Psychiatric Nursing, Community Health and Nursing Education.",
-   "Current Registration with South African Nursing Council for the year 2026.",
-   "At least 4 years (PN-D1) appropriate/recognizable experience after registration as a Professional Nurse with the South African Nursing Council in General Nursing.",
-   "At least fourteen (14) years (PN-D2) appropriate/recognizable experience after registration as a Professional Nurse with the South African Nursing Council of which 10 years of the period must be appropriate recognizable experience in Nursing Education Institution after obtaining the 1 year post qualification in Nursing Education.",
-   "An unendorsed valid RSA Drivers Licence (Code EB).",
-   "Possess knowledge of relevant Legislation, Acts, Prescripts and Policy frameworks. informing the area of operation.",
-   "Have in-depth knowledge of procedures and processes related to nursing and nursing education.",
-   "Possess sound knowledge and understanding of nursing code of ethics and professional practice.",
-   "Possess in-depth knowledge of teaching and clinical approaches in General Nursing/Midwifery.",
-   "Have good research and analytical skills.",
-   "Competence in conflict management and problem-solving skills."
-  ],
-  "documents": [
-   "Z83 form",
-   "detailed Curriculum Vitae"
-  ],
-  "about_employer": ""
+ "problems": [
+  "the requirements paragraph leaves out: 4 years, 10 years, 1year. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking two Lecturer Nursing positions to be based at the Benedictine Campus in KwaZulu-Natal. These are permanent roles that involve providing education and training to nursing students within a healthcare setting.",
+  "role": "The Lecturer Nursing will be responsible for educating and training nurse learners, coordinating their clinical learning experiences between the college and clinical areas, and supporting the mission of the institution. They will also implement assessment strategies to evaluate learner competencies, manage nurse learners, and ensure the quality management system for the nursing education institution is upheld.",
+  "requirements": "Applicants must hold a Grade 12 certificate and a degree or diploma in General Nursing, Midwifery, Psychiatric Nursing, Community Health, or Nursing Education. They must be currently registered with the South African Nursing Council for the year 2026. A minimum of four years of appropriate experience as a Professional Nurse after registration is required. Additionally, they must have at least fourteen years of experience, ten of which must be in a Nursing Education Institution, following a one-year post-qualification in Nursing Education. A valid RSA Drivers Licence (Code EB) is also required. Knowledge of relevant legislation, acts, and policy frameworks is essential, along with understanding of nursing procedures, ethics, and teaching approaches. Strong research, analytical, communication, and conflict management skills are necessary. Willingness to travel is also required.",
+  "apply": "Applications must be submitted in person to the Academic Registrar at the Benedictine Campus, located on Vryheid Main Road, Nongoma, 3950. Use the prescribed Z83 form, which must be originally signed and dated, and include a detailed Curriculum Vitae. The Reference Number BEN CAMP 1/2026 must be indicated in the column provided on the Z83 form. Applications must be submitted by 29 December 2026. Fax applications will not be accepted.",
+  "documents": []
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

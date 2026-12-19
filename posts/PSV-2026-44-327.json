@@ -2,36 +2,24 @@
  "id": "PSV-2026-44-327",
  "hash": "d9db76b54ee39cba",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is looking for an Assistant Director: Finance. The post is based in Glen Financial and Management Accounting, Free State. The role involves managing financial processes and ensuring compliance with financial regulations.",
-  "read_first": "Applicants must have a tertiary qualification in financial management at NQF level 7. They must have 3 years of relevant and supervisory experience. A valid driver’s license is required.",
-  "duties": [
-   "Collect and record revenue from cash, banking and electronic payments.",
-   "Monitor procedures for collecting and keeping money safely.",
-   "Check that money is collected according to tariffs and recorded properly.",
-   "Ensure banking of money follows prescribed processes.",
-   "Check that bank reconciliations are correct.",
-   "Verify and allocate payments from electronic transfers.",
-   "Safeguard source documents and face value forms.",
-   "Identify and record debts owed to the department.",
-   "Liaise with debtors on complex cases to set payback terms.",
-   "Obtain approval for debt collection conditions."
-  ],
-  "requirements": [
-   "A relevant tertiary qualification in financial management at NQF level 7. 3 years relevant and supervisory experience. A valid driver’s license."
-  ],
+ "problems": [
+  "\"a relevant tertiary qualification in financial management at NQF level\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is seeking an Assistant Director: Finance to work in Glen Financial and Management Accounting. This is a permanent position that involves managing financial operations and ensuring compliance with financial regulations.",
+  "role": "The Assistant Director: Finance will be responsible for overseeing the collection and recording of revenue, including cashier, banking services, and electronic payments. They will also monitor and review procedures for the safekeeping of monies and ensure compliance with relevant regulations. The role includes managing debt, monitoring and reporting on revenue, overseeing expenditure management, and compiling reports. Additionally, they will supervise employees, allocate duties, and ensure quality control of work delivered.",
+  "requirements": "The candidate must hold a relevant tertiary qualification in financial management at NQF level 7. They must have 3 years of relevant and supervisory experience. A valid driver’s license is also required. These are all compulsory requirements for the position.",
+  "apply": "Applicants should submit their applications via the online link provided on the e-Recruitment System at https://www.erecruitment.fs.gov.za. They must include the reference number from the official advert, which starts with ASD/FIN. The closing date for applications is 23 December 2026 at 16h00. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

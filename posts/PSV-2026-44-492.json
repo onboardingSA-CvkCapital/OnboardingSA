@@ -2,38 +2,24 @@
  "id": "PSV-2026-44-492",
  "hash": "6928b39bebb1a741",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring two Control Survey Technician Grade A posts in Mopani & Sekhukhune District. These are permanent posts.",
-  "read_first": "Applicants must have a Matric and an undergraduate qualification (NQF 6) in Survey/Cartography or related as recognized by SAQA. They must have 6 years of post technical (Survey) experience. Compulsory registration with PLATO as a Survey Technician/Surveyor and a valid driver’s license are required.",
-  "duties": [
-   "Manage QS technological advisory services"
-  ],
-  "Monitor and evaluate QS technologies”, ": "Manage administrative and related functions",
-  "requirements": [
-   "Matric plus an undergraduate qualification (NQF 6) in Survey/Cartography or related as recognized by SAQA"
-  ],
-  "6-year post technical (Survey) experience”, ": "Compulsory registration with PLATO as a Survey Technician/Surveyor",
-  "Valid driver’s license”, ": "Sound and in-depth knowledge of application of the legislative framework governing the public service eg, Land Survey Act",
-  "Spatial Data Infrastructure Act”, ": "National Geomatics Information (NGI) standards and procedures",
-  "Etc”, ": "Negotiation skills",
-  "Presentation skills”, ": "People management skills",
-  "Time management”, ": "Communication, both formal, and informal",
-  "Programme and project management”, ": "Facilitation skills",
-  "Dispute/conflict resolution skills”, ": "Team building",
-  "Problem solving and analysis”, ": "Managerial skills",
-  "Financial managerial skills”": "",
+ "problems": [
+  "the requirements paragraph leaves out: 6-year. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is seeking two Control Survey Technician Grade A professionals to work in the Cooperative Governance division. The posts are based in the Mopani and Sekhukhune districts of Limpopo and are permanent in nature.",
+  "role": "The Control Survey Technician Grade A will be responsible for managing QS technological advisory services and overseeing the monitoring and evaluation of QS technologies. The role also involves handling administrative and related functions within the department.",
+  "requirements": "Applicants must hold a Matric certificate along with an undergraduate qualification at NQF level 6 in Survey, Cartography, or a related field as recognized by SAQA. They must have a minimum of six years of post-technical experience in Survey work. Compulsory registration with PLATO as a Survey Technician or Surveyor is required, along with a valid driver’s license. Knowledge of the legislative framework governing the public service, including the Land Survey Act, Spatial Data Infrastructure Act, and National Geomatics Information (NGI) standards and procedures is essential. Generic competencies include negotiation, presentation, people management, time management, communication, programme and project management, facilitation, dispute and conflict resolution, team building, problem solving, analysis, managerial, and financial managerial skills.",
+  "apply": "Applications should be submitted online via http://erecruitment.limpopo.gov.za or hand delivered to the Registry Office at 28 Market Street (Next to UNISA), First Floor by 16h00 daily. Alternatively, applications can be posted to The Director: HRMA&EW; Department of Co-operative Governance, Human Settlements and Traditional Affairs, Private Bag X9485, Polokwane, 0700. The reference number to quote is COGHSTA 66/26. The closing date is 30 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

@@ -2,35 +2,24 @@
  "id": "PSV-2026-44-389",
  "hash": "5c44f09379df49db",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Education (Free State) is hiring two Child and Youth Care Worker Grade 1 posts. The posts are based in Rosenhof Special school and Jimmie Roos Special School. The job involves supporting learners with barriers to learning.",
-  "read_first": "Applicants must have a Grade 12 Certificate and a Child Youth & Care Certificate or equivalent. They must have 3 years’ experience working with youth with severe barriers to learning.",
-  "duties": [
-   "Support educators and learners to address barriers to learning.",
-   "Create social conditions for effective teaching and learning.",
-   "Provide child and youth care services to learners with emotional, social and behavioural challenges.",
-   "Review Individual Developmental Plans.",
-   "Develop and implement support programmes for learners.",
-   "Keep records of learners under care including daily observations and activity information."
-  ],
-  "requirements": [
-   "A Grade 12 Certificate.",
-   "A Child Youth & Care Certificate or equivalent qualification. 3 years’ experience in working with youth with severe barriers to learning.",
-   "Promote the optimum holistic development of learners in need of care and protection.",
-   "Assess and emotional and behavioural challenges will be an added advantage."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 3 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Education in the Free State is seeking two Child and Youth Care Worker Grade 1 professionals to work at Rosenhof Special school and Jimmie Roos Special School. These are permanent positions focused on supporting learners with special needs through tailored care and educational assistance.",
+  "role": "The Child and Youth Care Worker Grade 1 will assist educators and learners by addressing challenges that hinder learning and creating a supportive environment for teaching and learning. They will provide care services to students facing emotional, social, and behavioural difficulties, and develop individual plans to support their growth. They will also monitor and record the progress of learners under their care.",
+  "requirements": "Applicants must hold a Grade 12 Certificate and a Child Youth & Care Certificate or an equivalent qualification. They must have at least three years of experience working with youth who have significant barriers to learning. They should be able to promote the overall development of learners requiring care and protection. Assessing and addressing emotional and behavioural challenges is an added advantage but not a requirement.",
+  "apply": "Interested candidates should apply electronically by visiting the provided link: https://systems.fshealth.gov.za/e- Recruitment/Login. Applications must include the reference numbers PS15/2026/03 and PS15/2026/04. The closing date for submissions is 08 January 2027. Applicants are required to use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

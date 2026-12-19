@@ -2,46 +2,24 @@
  "id": "PSV-2026-44-527",
  "hash": "7e4027ea46ecbff6",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Education (Limpopo) is hiring 7 Senior Administrative Officer: Security and Facilities Management posts. These are permanent roles in Corporate Management across various districts and head offices in Limpopo.",
-  "read_first": "Applicants must have a Matric/Grade 12 and NQF level 6 qualification in Financial/Risk Management or Security Management. They must have 3 to 5 years of relevant experience. A Grade-B PSIRA certificate is an added advantage. A valid driver’s license is required unless the applicant has a disability.",
-  "duties": [
-   "Monitor access control to prevent unauthorized entry",
-   "Authorize equipment, documents, and stores into or out of buildings",
-   "Monitor and support during emergencies",
-   "Provide administrative and related functions",
-   "Administer key control system",
-   "Identify risks and threats to department security",
-   "Provide information on incidents to investigating officers",
-   "Report faulty equipment or systems",
-   "Administer control room operations to safeguard assets",
-   "Review footages upon request through proper procedure"
-  ],
-  "requirements": [
-   "Matric/Grade 12",
-   "NQF level 6 qualification as recognized by SAQA in Financial/Risk Management /Security Management or related qualification",
-   "Grade-B PSIRA certificate will be an added advantage",
-   "At least 3 - 5 years relevant experience in Security & Facilities Management or related field",
-   "A valid driver’s license except for people with disabilities",
-   "Sound knowledge of Criminal Procedure Act",
-   "Minimum Information Security Standard",
-   "Control of Access to Public Premises and Vehicles Act",
-   "Computer literacy",
-   "Occupational Health and Safety Act [OHS]",
-   "Willingness to undergo security vetting"
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: OHS. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Education in Limpopo is seeking seven Senior Administrative Officers specializing in Security and Facilities Management. These permanent positions are based in various districts and the head office across Limpopo. The role involves managing security and administrative functions to ensure the safety and efficient operation of departmental premises.",
+  "role": "The Senior Administrative Officer will be responsible for monitoring access control and preventing unauthorized entry. They will authorize equipment, documents, and stores, and provide support during emergencies. The role also includes administering key control systems, identifying security risks, and reporting on incidents. The officer will manage control room operations, review footage, and maintain incident registers as required.",
+  "requirements": "Applicants must hold a Matric/Grade 12 qualification along with an NQF level 6 certification in Financial/Risk Management, Security Management, or a related field, as recognized by SAQA. A Grade-B PSIRA certificate is an added advantage. They must have at least 3 to 5 years of relevant experience in Security and Facilities Management or a related field. A valid driver’s license is required, except for individuals with disabilities. Knowledge of the Criminal Procedure Act, Minimum Information Security Standard, Control of Access to Public Premises and Vehicles Act, and Occupational Health and Safety Act is essential. Computer literacy is also required. The applicant must be willing to undergo security vetting.",
+  "apply": "Applications should be submitted quoting the reference number LDOE 06/09/2026 to the relevant District Directors or the Head of Department at the Head Office. Addresses for submission include Capricorn North, Capricorn South, Sekhukhune South, Mogalakwena, Mopani East, Mopani West, Sekhukhune East, Vhembe East, Vhembe West, Waterberg, and Head Office. Applications can also be submitted via the e-Recruitment system at https://erecruitment.limpopo.gov.za. The closing date is 22 January 2027. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "new Z83 form",
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

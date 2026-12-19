@@ -2,45 +2,24 @@
  "id": "PSV-2026-44-552",
  "hash": "b331fcd65b551e40",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Education (Limpopo) is looking for a Provisioning Administration Officer: Demand Management Services. The post is based in Giyani CPTD Centre, Limpopo. The role involves managing procurement processes and supporting tender activities.",
-  "read_first": "Applicants must have a Matric/Grade 12 and a NQF level 6 qualification in Supply Chain Management or related field. They must have at least 02 years of relevant experience in finance. A valid driver’s license is required, except for people with disabilities.",
-  "duties": [
-   "Consolidate procurement plans.",
-   "Compile tender documents.",
-   "Place adverts for tenders.",
-   "Manage supplier database.",
-   "Support Bid Specification Committee.",
-   "Maintain tender register.",
-   "Write specifications.",
-   "Supervise staff in demand management."
-  ],
-  "requirements": [
-   "Matric/Grade 12.",
-   "NQF level 6 Qualification as recognized by SAQA in Supply Chain Management /Logistic Management /Finance /Commerce/Internal Auditing /Management /Business Management /Accounting or any related qualifications.",
-   "At least 02 years relevant experience in the finance environment.",
-   "Valid driver’s license with the exception of people with disabilities.",
-   "Knowledge of PFMA, Treasury Regulations.",
-   "Knowledge of PPPFA, BBBEE and other relevant prescripts.",
-   "Knowledge of Supply chain Management Process.",
-   "Client orientation and customer focus and Change Management.",
-   "Computer literacy: Ms word, PowerPoint, Excel and Outlook.",
-   "Ability to compile report.",
-   "Strong communication skills, (written and verbal), good interpersonal skills, problem solving skills, planning and organizational skills.",
-   "Good record keeping"
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 02 years, SAQA. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Education in Limpopo is seeking a Provisioning Administration Officer: Demand Management Services to work at the Head Office, Giyani CPTD Centre. This is a permanent position that involves managing procurement processes and supporting demand management activities within the department.",
+  "role": "The Provisioning Administration Officer will be responsible for compiling procurement plans, preparing tender documents, placing tenders, and managing a supplier database. They will also support the Bid Specification Committee with secretarial duties, maintain a tender register, and produce monthly reports on bids awarded. The role includes providing guidance on writing specifications and supervising staff involved in demand management tasks.",
+  "requirements": "Applicants must hold a Matric/Grade 12 certificate along with a NQF level 6 qualification in Supply Chain Management, Logistic Management, Finance, Commerce, Internal Auditing, Management, Business Management, Accounting, or a related field. They must have at least two years of relevant experience in a finance environment. A valid driver’s license is required, except for individuals with disabilities. Knowledge of PFMA, Treasury Regulations, PPPFA, BBBEE, and other relevant prescripts is essential. Candidates should also have knowledge of supply chain management processes. Computer literacy in Microsoft Word, PowerPoint, Excel, and Outlook is compulsory, along with the ability to compile reports. Strong communication skills, both written and verbal, and good interpersonal, problem-solving, planning, and organizational skills are required. These skills are necessary for effectively managing procurement activities and supporting team operations.",
+  "apply": "Applications should be sent to the relevant District Directors or the Head of Department, Limpopo Department of Education, quoting reference number LDOE 82/10/2026. The applications must be submitted by 22 January 2027. They should include the new Z83 form and a detailed CV. Applications can also be submitted through the e-Recruitment system at https://erecruitment.limpopo.gov.za. Fax or late submissions will not be considered.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

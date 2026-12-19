@@ -2,41 +2,24 @@
  "id": "PSV-2026-44-798",
  "hash": "44a5f805764e2c52",
  "model": "qwen3:8b",
- "written": "2026-12-15",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring an Asset Management Clerk. The post is based in Polokwane and is permanent.",
-  "read_first": "Applicants must have a NQF level 4/Grade 12 certificate or equivalent qualification. A valid driver’s license is required, except for persons with disabilities.",
-  "duties": [
-   "Allocate assets as per purchasing request.",
-   "Maintain and update the fixed asset register.",
-   "Conduct asset verification in line with asset management policy and procedures.",
-   "Render disposal service of assets."
-  ],
-  "requirements": [
-   "NQF level 4/Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education.",
-   "An undergraduate Qualification (NQF level 06/07) in Finance/SCM or equivalent qualification related to the field as recognised by SAQA will be an added advantage.",
-   "A valid driver’s license (except for persons with disabilities).",
-   "Knowledge of data capturing, collecting statistics.",
-   "Knowledge of SCM regulations, policies and legislations, report writing.",
-   "Computer skill & communication skills.",
-   "Planning and organizing.",
-   "Basic Numeracy.",
-   "Good interpersonal.",
-   "Creative.",
-   "Hard working."
-  ],
+ "problems": [
+  "\"from a recognized institution of basic education. An undergraduate qualification\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Arts and Culture in Limpopo is seeking an Asset Management Clerk to work at their Head Office in Polokwane. This is a permanent position that involves managing and tracking assets within the department.",
+  "role": "The Asset Management Clerk will be responsible for allocating assets based on purchasing requests, maintaining and updating the fixed asset register, conducting asset verification according to established policies and procedures, and handling the disposal of assets as needed.",
+  "requirements": "Applicants must hold a NQF level 4 certificate or a Grade 12 certificate from a recognized institution of basic education. An undergraduate qualification at NQF level 06 or 07 in Finance, Supply Chain Management, or a related field, as recognized by SAQA, is an added advantage. A valid driver’s license is required, except for individuals with disabilities. Knowledge of data capturing, collecting statistics, SCM regulations, policies, legislations, and report writing is essential. Skills in computer use, communication, planning and organizing, and basic numeracy are required. Good interpersonal skills, creativity, and a hardworking attitude are also important.",
+  "apply": "Applicants should apply through the E-Recruitment system at https://erecruitment.limpopo.gov.za by clicking on browse jobs and selecting the Department of Sport, Arts and Culture. The reference number to quote is DSAC 2026/36. The closing date is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

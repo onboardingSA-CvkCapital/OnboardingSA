@@ -2,36 +2,25 @@
  "id": "PSV-2026-44-598",
  "hash": "d35f77335671d854",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (Limpopo) is hiring two Lecturer (PND-1) (Grade 1-2) posts at Sovenga Campus. The job involves teaching and training student nurses.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus Basic R425 qualification. They must be registered with the South African Nursing Council [SANC] as a Professional Nurse. They must have at least 4 years of nursing experience for Grade 1 and 14 years for Grade 2, with 10 years in nursing education for Grade 2. A valid driver's license is required unless the applicant has a disability.",
-  "duties": [
-   "Teach student nurses. Train students in nursing skills. Take students to clinical areas."
-  ],
-  "requirements": [
-   "Qualification and Experience: National Senior Certificate/Grade 12/Matric plus Basic R425 qualification (Diploma/Degree in Nursing) or equivalent.",
-   "Post basic qualification in Nursing Education registered with the SANC.",
-   "Current registration with SANC as a Professional Nurse in Nursing Education.",
-   "Experience for Grade 1: at least 4 years appropriate/recognizable nursing experience after registration as a Professional Nurse with SANC in General Nursing.",
-   "Experience for Grade 2: at least 14 years appropriate/recognizable nursing experience after registration as Professional Nurse with the SANC in General Nursing and at least 10 years of the period referred to above must be appropriate/recognizable experience in Nursing Education after obtaining the 1-year postbasic qualification in Nursing Education.",
-   "Computer literacy including MS Outlook, Word, Excel and PowerPoint, and Virtual meeting platforms literacy.",
-   "A valid driver's license except for people with disabilities.",
-   "Knowledge of procedures and processes related to nursing.",
-   "Good Communication, leadership, management, problem solving, presentation, research, basic financial and human resource management skills.",
-   "Good interpersonal relations."
-  ],
+ "problems": [
+  "\"equivalent qualification that allows registration with the South African Nursing\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 10 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (Limpopo) is seeking two Lecturer (PND-1) (Grade 1-2) candidates to join its team at the Sovenga Campus. These are permanent positions that involve providing education and training to student nurses within a healthcare setting.",
+  "role": "The lecturer will be responsible for delivering education and training to student nurses, facilitating their learning, and accompanying them during clinical placements. The role involves teaching, mentoring, and ensuring students gain practical experience in nursing environments.",
+  "requirements": "Applicants must hold a National Senior Certificate/Grade 12/Matric along with a Basic R425 qualification, which includes a Diploma or Degree in Nursing or an equivalent qualification that allows registration with the South African Nursing Council [SANC] as a Professional Nurse. They must also have a Post basic qualification in Nursing Education registered with the SANC. Current registration with the SANC as a Professional Nurse in Nursing Education is compulsory. For Grade 1, applicants need at least 4 years of appropriate nursing experience after registration as a Professional Nurse with SANC in General Nursing. For Grade 2, they must have at least 14 years of appropriate nursing experience, with at least 10 of those years being in Nursing Education after obtaining a 1-year postbasic qualification in Nursing Education. Computer literacy is required, including proficiency with MS Outlook, Word, Excel, and PowerPoint, as well as virtual meeting platforms. A valid driver's license is needed, except for individuals with disabilities. Knowledge of nursing procedures and processes is essential, along with strong communication, leadership, management, problem-solving, presentation, research, basic financial, and human resource management skills. Good interpersonal relations are also required. Personal attributes such as integrity, professionalism, attention to detail, accountability, reliability, being proactive and results-oriented, remaining calm under pressure, adaptability, respectfulness, diplomacy, teamwork, and a commitment to continuous learning and Batho Pele principles are necessary.",
+  "apply": "Applicants should register and submit their applications through the e-Recruitment website at https://erecruitment.limpopo.gov.za. The closing date for applications is 21 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

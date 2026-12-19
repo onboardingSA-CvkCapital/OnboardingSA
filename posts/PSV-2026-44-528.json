@@ -2,47 +2,24 @@
  "id": "PSV-2026-44-528",
  "hash": "d753561236549926",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Education (Limpopo) is hiring a Senior State Accountant. The post is based in Polokwane and involves managing payroll and salary-related tasks.",
-  "read_first": "Applicants must have a Matric/Grade 12 and a NQF level 6 qualification in Financial Accounting or related field. They must have 03 - 05 years’ experience in salaries administration. A BAS Certificate is compulsory. A valid driver’s license is required, except for people with disabilities.",
-  "duties": [
-   "Administer payroll.",
-   "Collect and reconcile payroll reports.",
-   "Distribute payroll to directorates and regional offices.",
-   "Coordinate salary advice.",
-   "Ensure payroll reports are returned on time.",
-   "Compile certified payroll reports.",
-   "Clear payroll suspense accounts.",
-   "Attend to comments on payroll reports.",
-   "Request tax directives.",
-   "Administer salary transactions."
-  ],
-  "requirements": [
-   "Matric/Grade 12 plus NQF level 6 Qualification as recognized by SAQA in Financial Accounting or Commerce/Accounting/Auditing or any relevant related qualification.",
-   "At least 03 - 05 years’ relevant administrative experience in the Salaries Administration environment.",
-   "BAS Certificate.",
-   "A valid driver’s license with exception for people with disabilities.",
-   "Understanding of the Public Finance Management Act, Treasury regulations, Expenditure Management, BAS and other prevailing policies and resolutions, procedures and prescripts.",
-   "Knowledge of PERSAL.",
-   "Computer Literacy (MS Office Packages) with excel at an advanced level.",
-   "Interpersonal skills.",
-   "Presentation skills.",
-   "Service delivery innovation.",
-   "Policy implementation."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 03 - 05 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Education in Limpopo is seeking a Senior State Accountant to work in the Salaries and Wages section. The role is based at the Head Office in Polokwane and involves managing financial and administrative tasks related to payroll and salary administration.",
+  "role": "The Senior State Accountant will be responsible for administering payroll, collecting and reconciling payroll reports, distributing payroll to various directorates and regional offices, and coordinating salary advice. They will also compile reports on certified payroll runs, clear payroll suspense accounts, and attend to comments on payroll reports. The role includes requesting tax directives, administering salary transactions, implementing deductions, and preparing recall and reversal for employees. The individual will also manage debt route forms, provide reports for financial statements, and ensure that payroll reports are returned within the allocated time frame.",
+  "requirements": "Applicants must hold a Matric/Grade 12 qualification along with a NQF level 6 qualification in Financial Accounting, Commerce, Accounting, Auditing, or a related field, as recognized by SAQA. They must have at least three to five years of relevant administrative experience in a Salaries Administration environment. A BAS Certificate is compulsory. A valid driver’s license is required, with an exception for people with disabilities. Knowledge of the Public Finance Management Act, Treasury regulations, Expenditure Management, BAS, and other relevant policies and procedures is essential. Computer literacy with advanced Excel skills in MS Office packages is required. Interpersonal, presentation, and service delivery skills are also necessary. Policy implementation and service delivery innovation are important competencies.",
+  "apply": "Applications should be submitted quoting the reference number LDOE 25/10/2026. They can be sent to the relevant Centers listed in the advert, or handed in at 113 Biccard Street, Polokwane, at the Records Management Directorate - Office No. H03 (Registry). Applications can also be submitted via the e-Recruitment system at the link provided: https://erecruitment.limpopo.gov.za. The closing date is 22 January 2027, and applications received after this date or sent by fax will not be considered.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

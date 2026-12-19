@@ -2,53 +2,29 @@
  "id": "PSV-2026-44-841",
  "hash": "3b1c43e1cb11f497",
  "model": "qwen3:8b",
- "written": "2026-12-18",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Senior Agricultural Advisor: Crop Production in Ehlanzeni North District. The job involves advising farmers on crop production and irrigation to improve farming practices.",
-  "read_first": "Applicants must have a 4-year BSc Degree NQF Level 8 in Agriculture or Post Graduate Diploma in Agriculture, majoring in Crop/Plant production. They must have at least 4 years working experience in extension and advisory services. They must be registered with SACNASP.",
-  "duties": [
-   "Advise farmers on crop production and irrigation",
-   "Help farmers use soil and water efficiently",
-   "Supervise officials in the municipality",
-   "Coordinate other departmental activities in the municipality",
-   "Support farmers through CASP, Land Care, ILLIMA/LETSEMA",
-   "Promote best farming practices and new technologies",
-   "Give practical advice to farmers",
-   "Coordinate agricultural activities",
-   "Transfer farming skills to farms, feedlots and abattoirs",
-   "Do newly assigned tasks under senior staff guidance"
-  ],
-  "requirements": [
-   "Grade 12",
-   "Recognised 4-year BSc Degree NQF Level 8 in Agriculture",
-   "Post Graduate Diploma in Agriculture, majoring in Crop/Plant production",
-   "At least 4 years working experience in extension and advisory services",
-   "Registered with SACNASP",
-   "Knowledge of extension methodology",
-   "Compulsory registration with SACNASP",
-   "Knowledge of project planning and implementation process",
-   "Communication skills and report writing",
-   "Computer literate",
-   "Good Communication and organizational skills",
-   "Valid driver's license"
-  ],
+ "problems": [
+  "\"to submit certified copies of all qualifications Senior Certificate identity\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is seeking a Senior Agricultural Advisor: Crop Production to work in Ehlanzeni North District. The role involves providing expert advice on crop production and irrigation to support farmers in achieving optimal yields. The position is based in Ehlanzeni North District and is a permanent role.",
+  "role": "The Senior Agricultural Advisor will provide general agricultural advice on crop production and irrigation to farmers. They will also advise on the efficient use of resources such as soil and water. The role includes supervising officials in the municipality, coordinating departmental activities, and supporting farmers through various programs. The advisor will promote best farming practices and technologies, provide practical advice, and maintain up-to-date records of farmers' information. They will also compile and submit regular reports and stay informed about relevant policies and developments.",
+  "requirements": "Applicants must hold a Grade 12 qualification along with a recognised 4-year BSc Degree NQF Level 8 in Agriculture or a Post Graduate Diploma in Agriculture, majoring in Crop or Plant production. They must have at least 4 years of experience in extension and advisory services. Registration with a Professional Council, specifically SACNASP, is compulsory. Knowledge of extension methodology, project planning, and implementation processes is required. Good communication and report writing skills are essential, as well as computer literacy. A valid driver's license is also required. While communication and organizational skills are compulsory, the ability to transfer farming skills and knowledge is an advantage.",
+  "apply": "Applications must be submitted online through the link: https://erecruitment.mpg.gov.za. Applicants should use the new Z83 form and attach a detailed CV. A recent comprehensive CV, ID, and contactable references with telephone numbers and email addresses must be included. Shortlisted candidates will need to submit certified copies of all qualifications, Senior Certificate, identity document, and driver's license on the day of the interview. The reference number to quote is DARDLEA/EHN/2026/08/34. The closing date for applications is 21 December 2026.",
   "documents": [
-   "Recent comprehensive CV",
+   "recent comprehensive CV",
    "ID",
-   "Contactable references (telephone numbers and email addresses)",
-   "Certified copies of all qualifications",
+   "contactable references (telephone numbers and email addresses must be indicated)",
+   "certified copies of all qualifications",
    "Senior Certificate",
-   "Identity document",
-   "Driver's license"
-  ],
-  "about_employer": ""
+   "identity document",
+   "driver's license"
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

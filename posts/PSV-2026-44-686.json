@@ -2,45 +2,24 @@
  "id": "PSV-2026-44-686",
  "hash": "92c342f2f99bf36d",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Provincial Treasury (Limpopo) is looking for a Senior Legal Administration Officer (MR-6) to work in Legal Services. The post is based in Polokwane and is permanent.",
-  "read_first": "Applicants must have an NQF level 7 legal qualification in LLB/B.Iuris/B.Proc as recognised by SAQA. They must also be admitted as an Attorney or Advocate of the High Court of South Africa. At least 8 years' experience is required. A valid vehicle driver’s license is compulsory, except for persons with disabilities.",
-  "duties": [
-   "Provide legal advice and opinions.",
-   "Conduct legal research.",
-   "Monitor legislative developments.",
-   "Review departmental policies for legal compliance.",
-   "Manage departmental litigation.",
-   "Prepare instructions for approval.",
-   "Liaise with the State Attorney or external counsel.",
-   "Monitor cases, deadlines and court orders.",
-   "Maintain the litigation register.",
-   "Report on case progress."
-  ],
-  "requirements": [
-   "Undergraduate NQF level 7 legal qualification in LLB/B.Iuris/B.Proc as recognised by SAQA.",
-   "Admission as an Attorney or Advocate of the High Court of South Africa.",
-   "At least 8 years' appropriate post-admission experience as an Attorney or Advocate.",
-   "Exposure to complex legal advisory work.",
-   "Exposure to legal research.",
-   "Exposure to drafting and/or quality assurance of legal opinions.",
-   "Exposure to contract vetting.",
-   "Exposure to litigation management.",
-   "Valid vehicle driver’s license.",
-   "Exception for persons with disabilities."
-  ],
+ "problems": [
+  "\"an undergraduate NQF level 7 legal qualification in LLB/B.Iuris/B.Proc as\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Provincial Treasury in Limpopo is seeking a Senior Legal Administration Officer (MR-6) to work in the Legal Services department. The position is based at the Head Office in Polokwane and is a permanent role.",
+  "role": "The Senior Legal Administration Officer will provide legal advice and opinions, conduct legal research, and monitor legislative developments to ensure departmental policies and procedures comply with the law. They will manage litigation, prepare instructions for approval, liaise with legal representatives, and track court cases. The role also involves drafting and reviewing legal documents, assessing contractual risks, and mentoring staff. They will ensure legal compliance, respond to audit queries, and support the implementation of legal frameworks.",
+  "requirements": "Applicants must hold an undergraduate NQF level 7 legal qualification in LLB/B.Iuris/B.Proc as recognised by SAQA and be admitted as an Attorney or Advocate of the High Court of South Africa. They must have at least 8 years of relevant post-admission experience, including work in legal advisory roles, legal research, drafting legal opinions, contract vetting, and managing litigation. A valid vehicle driver’s license is required, except for persons with disabilities. Knowledge of public service prescripts, constitutional law, administrative law, procurement law, labour law, and statutory interpretation is essential. Skills in negotiation, communication, facilitation, coordination, planning, time management, strategic planning, policy analysis, leadership, people management, and knowledge management are necessary. These qualifications and skills are compulsory for the role.",
+  "apply": "Applicants should apply through the official website at https://erecruitment.limpopo.gov.za or submit their applications to the Director: Human Resource Management, Private Bag X9486, Polokwane, 0700. Applications can also be hand delivered to ISMINI Towers Building, Office No. GOO2 (Ground Floor) Registry, 46 Hans van Ransburg Street, Polokwane, 0700. The reference number to quote is LPT/20. The closing date is 12 January 2027 at 16H00. Late applications will not be considered. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

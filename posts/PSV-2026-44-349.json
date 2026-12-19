@@ -2,49 +2,26 @@
  "id": "PSV-2026-44-349",
  "hash": "36827766376e29dd",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Artisan Production Grade A (Diesel Mechanic) in Facilities Management. The job involves maintaining and repairing equipment used in facilities management.",
-  "read_first": "Applicants must have a Diesel Mechanic (Section 26D) Red Seal Trade Certificate or relevant qualification. They must have 3 years’ post trade experience. Computer literacy is required.",
-  "duties": [
-   "Maintain and operate power generators and related equipment.",
-   "Repair airconditioning, refrigeration, water reticulation and wastewater systems.",
-   "Replace and repair mechanical pumps and valves.",
-   "Fit pipes.",
-   "Maintain forklift, telescopic cranes, portable generators and transfer pumps.",
-   "Operate forkllet and cargo handling equipment.",
-   "Maintain field huts and field equipment.",
-   "Report to team leader.",
-   "Prepare monthly and annual reports.",
-   "Do stock-takes to order spares and equipment."
-  ],
-  "requirements": [
-   "Diesel Mechanic (Section 26D) Red Seal Trade Certificate issued by the Quality Council for Trades and Occupations (QCTO) or relevant qualification. 3 years’ post trade experience as Diesel Mechanic or relevant field.",
-   "Competency in diesel engine and generator maintenance, diagnostics, repairs and fault-finding.",
-   "Knowledge of engine management systems.",
-   "Experience in operating electronic diagnostic tools.",
-   "Ability to interpret results.",
-   "Familiarity with good workshop practices.",
-   "Correct use of basic workshop tools.",
-   "Understanding of current work, health and safety policies.",
-   "Experience on refrigeration would be an advantage.",
-   "Computer literate.",
-   "Good verbal and written communication skills.",
-   "Ability to work in a team."
-  ],
+ "problems": [
+  "\"issued by the Quality Council for Trades and Occupations (QCTO)\" is copied from the advert: say it in your own words",
+  "the number 434,371 is not in the advert",
+  "R434 is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is seeking an Artisan Production Grade A (Diesel Mechanic) to work in Facilities Management. The role involves maintaining and operating various mechanical and electrical systems within the department's infrastructure. This is a permanent position with a salary range of R253,341 to R434,371 per year.",
+  "role": "The Diesel Mechanic will carry out maintenance and repairs on power generators and related equipment. They will also handle the upkeep of airconditioning, refrigeration, water reticulation, and wastewater systems. The role includes replacing and fixing mechanical pumps, valves, and pipe fittings. The incumbent will maintain and repair forklifts, telescopic cranes, portable generators, and transfer pumps. They will operate forklift and cargo handling equipment and maintain field huts and field equipment. The person will report to the team leader and be part of the technical team, which may involve additional technical tasks. They will also prepare monthly and annual reports, conduct stock-takes, order spares and equipment, and perform other general duties as needed.",
+  "requirements": "The candidate must hold a Diesel Mechanic (Section 26D) Red Seal Trade Certificate issued by the Quality Council for Trades and Occupations (QCTO) or have a relevant qualification. They must have at least 3 years of post-trade experience as a Diesel Mechanic or in a related field. They should demonstrate competency in diesel engine and generator maintenance, diagnostics, repairs, and fault-finding, with knowledge of engine management systems, experience using electronic diagnostic tools, and the ability to interpret results. Good workshop practices, correct use of basic tools, and understanding of current work, health, and safety policies are compulsory. Experience in refrigeration is an advantage. The candidate must be computer literate and possess good verbal and written communication skills, as well as the ability to work effectively in a team.",
+  "apply": "Applicants should submit their applications via the online link provided by the Free State Provincial Department of Agriculture, Rural Development and Environmental Affairs at https://www.erecruitment.fs.gov.za. The reference number to quote is DM/2026. Applications must be submitted by 16h00 on 23 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is part of the provincial government and manages facilities related to agriculture, rural development and environmental affairs.",
-  "mistakes": [
-   "Not quoting the reference number DM/2026. Always include the reference number when applying. Applying after 23 December 2026. Submit your application before the closing date."
   ]
  },
- "draft": null
+ "rules": 7
 }
