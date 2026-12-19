@@ -65,6 +65,8 @@ jobs:
         env:
           MAX_SECONDS: '14400'
           POSTS_OUT: out
+          PROGRESS_BRANCH: posts-progress-${{ matrix.shard }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python write_posts.py --shard ${{ matrix.shard }} --shards ${{ strategy.job-total }}
       - uses: actions/upload-artifact@v4
         if: always()

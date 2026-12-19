@@ -414,6 +414,15 @@ def revalidate(jobs):
     print(f"revalidated {kept} posts", file=sys.stderr)
 
 
+def push_progress(branch):
+    """Push what this runner has written so far to its own branch, so the posts can be read while the run goes on."""
+    import subprocess
+    cmd = (f'cd {OUT} && (git init -q 2>/dev/null; git checkout -q -B {branch}; git add -A; '
+           f'git -c user.name=github-actions -c user.email=actions@github.com commit -qm progress; '
+           f'git push -qf "https://x-access-token:$GITHUB_TOKEN@github.com/$GITHUB_REPOSITORY" {branch}) >/dev/null 2>&1')
+    subprocess.run(cmd, shell=True)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--shard", type=int, default=0)
@@ -447,6 +456,8 @@ def main():
             json.dump(rec, f, ensure_ascii=False, indent=1)
         done += 1
         failed += rec["failed"]
+        if os.environ.get("PROGRESS_BRANCH") and done % 5 == 0:
+            push_progress(os.environ["PROGRESS_BRANCH"])
         print(f'{j["id"]} {round(time.time() - t0)}s tries={rec["tries"]} {"FAILED " + "; ".join(rec["problems"]) if rec["failed"] else "ok"}',
               file=sys.stderr, flush=True)
     print(f"Shard {a.shard}/{a.shards}: {done} written, {failed} failed checks, {len(todo) - done} left.", file=sys.stderr)
