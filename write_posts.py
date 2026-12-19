@@ -314,8 +314,10 @@ def write_one(j, old=None):
         if not probs:
             break
         feedback = "\n".join("- " + p for p in probs)
+    prev_rec = load(j["id"]) or {}
+    runs = (prev_rec.get("runs", 1) + 1) if prev_rec.get("hash") == advert_hash(j) and prev_rec.get("rules") == RULES_VERSION else 1
     return {"id": j["id"], "hash": advert_hash(j), "model": MODEL, "written": time.strftime("%Y-%m-%d"),
-            "tries": tries, "failed": bool(probs), "verified": not probs, "model_error": model_error,
+            "tries": tries, "runs": runs, "failed": bool(probs), "verified": not probs, "model_error": model_error,
             "problems": probs, "post": post if not probs else None, "draft": post if probs else None,
             "rules": RULES_VERSION}
 
@@ -358,6 +360,9 @@ def load(jid):
         return None
 
 
+MAX_RUNS = 5   # a post that fails is written again in later runs, up to this many runs for the same advert
+
+
 def pending(jobs):
     out, seen = [], set()
     for j in jobs:
@@ -372,8 +377,9 @@ def pending(jobs):
         if old and old.get("hash") == advert_hash(j):
             if old.get("verified") and not check(tidy(dict(old.get("post") or {})), advert(j)):
                 continue                               # written and checked for this exact advert
-            if old.get("failed") and not old.get("model_error") and old.get("rules", 1) >= RULES_VERSION:
-                continue                               # failed its checks for this advert; not retried every night
+            if old.get("failed") and not old.get("model_error") and old.get("rules", 1) >= RULES_VERSION \
+                    and old.get("runs", 1) >= MAX_RUNS:
+                continue                               # failed its checks in MAX_RUNS runs for this advert; stop trying
         out.append(j)
     out.sort(key=lambda j: j.get("posted_date") or "", reverse=True)   # newest first
     return out
