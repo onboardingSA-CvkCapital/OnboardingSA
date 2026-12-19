@@ -571,7 +571,7 @@ def render(j):
 
     # thin pages (little unique content) get noindex and are left out of the sitemap
     # a page is indexed only with a finished OnboardingSA post for its current advert; the employer's text alone is not
-    unique_words=len(" ".join(post[k] for k in ("intro", "role", "requirements", "unclear", "apply")).split()) if post else 0
+    unique_words=len(" ".join(post[k] for k in ("intro", "role", "requirements", "apply")).split()) if post else 0
     is_thin = not post or unique_words < THIN_WORDS
     robots = '<meta name="robots" content="noindex,follow">\n' if is_thin else ''
 
@@ -617,7 +617,6 @@ def render(j):
         sections+=f'<div class="section">{paras(post["intro"])}</div>'
         sections+=f'<div class="section"><h2>What the job involves</h2>{paras(post["role"])}</div>'
         sections+=f'<div class="section"><h2>What you need</h2>{paras(post["requirements"])}</div>'
-        sections+=f'<div class="section"><h2>What the advert leaves unclear</h2>{paras(post["unclear"])}</div>'
         sections+=f'<div class="section"><h2>How to apply</h2>{paras(post["apply"])}</div>'
     elif j.get("about_role"):
         sections+=f'<div class="section"><h2>About the role</h2><p>{esc(j.get("about_role"))}</p></div>'

@@ -17,7 +17,7 @@ import argparse, hashlib, json, os, re, sys, time, urllib.request
 
 MODEL = os.environ.get("POST_MODEL", "qwen3:8b")
 OLLAMA = os.environ.get("OLLAMA_URL", "http://localhost:11434")
-RULES_VERSION = 6   # 6: paragraphs only, every requirement explained, what the advert leaves unclear   # raise when the checks change, so earlier failures are checked again under the new rules
+RULES_VERSION = 7   # 6: paragraphs only; 7: no gaps paragraph   # raise when the checks change, so earlier failures are checked again under the new rules
 POSTS = "posts"
 OUT = os.environ.get("POSTS_OUT", POSTS)     # each runner writes only its own new files here
 RETRIES = 2
@@ -30,7 +30,7 @@ RULES = """You write one South African job advert as an original OnboardingSA jo
 Facts:
 - Use ONLY facts stated in the advert. Never add pay, dates, benefits, places, years, qualifications or duties that are not in it.
 - Copy every number, date, amount, qualification name, NQF level, licence code, registration body, acronym, reference number, address and email exactly as the advert writes it.
-- If the advert does not say something, do not guess: say in "unclear" that the advert does not say it.
+- If the advert does not say something, leave it out. Do not guess.
 - Requirements come only from what the advert says applicants must have. Documents that shortlisted candidates bring later are not requirements. Never call something required if the advert says it is an advantage or preferred.
 
 Style:
@@ -44,7 +44,6 @@ Return JSON only, with exactly these keys, each a string:
 "intro": one paragraph of 2 or 3 sentences: who is hiring, for which post, where, and what kind of work it is.
 "role": one paragraph of 3 to 6 sentences explaining what the person in this post will do day to day.
 "requirements": one or two paragraphs that explain EVERY requirement in the advert, none left out: each qualification, NQF level, number of years and kind of experience, licence and code, registration, knowledge and skill. Say plainly which are compulsory and which are only an advantage, and what each one means for someone deciding whether to apply.
-"unclear": one paragraph that points out what the advert leaves unclear or does not say (for example the pay, the exact place of work, the licence code, whether experience must come after the qualification, contract length, or how to apply), so readers know what to check in the official advert. Only real gaps; do not invent problems.
 "apply": one paragraph on how and where to apply and by when, with the reference number, email, address or portal exactly as the advert gives them. If the advert gives none, say to apply through the official advert.
 "documents": a JSON list of the documents the advert asks applicants to send. Empty list if it names none."""
 
@@ -82,7 +81,7 @@ def _norm(s):
 LIMITS = {"duties": 10, "requirements": 16, "mistakes": 3, "documents": 8}
 
 
-PARAS = ("intro", "role", "requirements", "unclear", "apply")
+PARAS = ("intro", "role", "requirements", "apply")
 
 
 def tidy(post):
@@ -142,7 +141,7 @@ def check(post, src):
     if "role" not in post:
         return ["written in the old list format, not as paragraphs"]
     for k in PARAS:
-        if not isinstance(post.get(k), str) or len(post[k].split()) < (15 if k in ("unclear", "apply") else 25 if k != "intro" else 15):
+        if not isinstance(post.get(k), str) or len(post[k].split()) < (15 if k in ("apply", "intro") else 25):
             probs.append(f'"{k}" is missing or too short')
         elif re.search(r"(?m)^\s*(?:[-*\u2022]|\d+[.)])\s|\|", post[k]):
             probs.append(f'"{k}" has a list or a table: write it as paragraphs')
