@@ -11,6 +11,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: write
   contents: write
 
 concurrency:
@@ -104,3 +105,12 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "Write job posts"
           for i in 1 2 3; do git push && break; git pull --rebase -X theirs || { git rebase --abort; exit 1; }; sleep 5; done
+      - name: Keep writing until every job has a post
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git pull -q --rebase || true
+          n=$(python write_posts.py --pending)
+          echo "$n posts still pending"
+          if [ "$n" -gt 0 ]; then gh workflow run write-posts.yml --ref main; fi
