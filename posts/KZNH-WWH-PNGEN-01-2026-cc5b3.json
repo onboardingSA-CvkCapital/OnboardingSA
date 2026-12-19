@@ -1,43 +1,43 @@
 {
  "id": "KZNH-WWH-PNGEN-01-2026-cc5b3",
- "hash": "0d9fecc626df144f",
+ "hash": "575fb527a907a9d8",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-19",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Certificate of Service from previous and current employer endorsed and stamped by HR.",
-  "not supported by the advert: Salary Notch (Grade 2): R411 978.00 to R485 289.00 per annum",
-  "not supported by the advert: Salary Notch (Grade 3): R495 423.00 to R635 088.00 per annum"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse - General. The post is based in Wentworth Hospital and is permanent.",
-  "read_first": "Applicants must have Matric/Senior Certificate or equivalent. They must have a Diploma/Degree in General Nursing. They must be registered with SANC. They must have at least 10 years of experience as a Professional Nurse with SANC in General Nursing.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Professional Nurse - General. The post is based at Wentworth Hospital in KwaZulu-Natal. The role involves providing nursing care and supporting hospital operations.",
+  "read_first": "Applicants must have a Diploma or Degree in General Nursing. They must have at least 10 years of experience after registration with SANC. Current registration with SANC is compulsory. A Grade 12 certificate is required.",
   "duties": [
-   "Perform clinical nursing practice.",
-   "Use resources effectively.",
-   "Provide accurate statistics for evaluation.",
-   "Create safe and therapeutic environments.",
-   "Take part in clinical records audits.",
-   "Promote quality nursing care.",
-   "Show concern for patients."
+   "Provide nursing care according to hospital standards.",
+   "Use hospital resources effectively.",
+   "Keep accurate records for evaluation.",
+   "Ensure safe and therapeutic patient environments.",
+   "Take part in record audits.",
+   "Promote quality care as per hospital guidelines.",
+   "Advocate for patients' needs.",
+   "Follow legal and safety regulations."
   ],
   "requirements": [
    "Standard 10 certificate/Grade 12.",
    "Basic R425 (Degree/ Diploma) in General Nursing with Midwifery.",
    "Proof of current registration with the SANC (2026).",
    "Certificate of Service from previous and current employer endorsed and stamped by HR.",
+   "Salary Notch (Grade 2): R411 978.00 to R485 289.00 per annum.",
    "Matric/Senior Certificate or equivalent qualification.",
    "Diploma/Degree in General Nursing.",
    "A minimum of 10 years appropriate / recognizable experience in nursing after registration as a Professional Nurse with SANC in General Nursing.",
+   "Salary Notch (Grade 3): R495 423.00 to R635 088.00 per annum.",
+   "Matric/Senior Certificate or equivalent qualification.",
+   "Diploma/Degree in General Nursing.",
+   "A minimum of 20 years appropriate / recognizable experience in nursing after registration as a Professional Nurse with SANC in General Nursing.",
    "Knowledge of nursing care processes and procedures, nursing statutes and other relevant legal framework.",
    "Nursing act, Health act, Occupational Health & Safety, Patient Right Charter, Public Services Regulation, Labour Relation act, Disciplinary and Grievance Procedure etc. Good communication and interpersonal skills.",
    "Ability to function as part of the team.",
-   "Batho Pele Principles.",
-   "Knowledge Management."
+   "Batho Pele Principles."
   ],
   "documents": [
    "Z83 form",
@@ -45,5 +45,6 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5
 }

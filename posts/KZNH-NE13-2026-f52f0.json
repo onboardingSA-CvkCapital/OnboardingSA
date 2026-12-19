@@ -1,27 +1,30 @@
 {
  "id": "KZNH-NE13-2026-f52f0",
- "hash": "557c6a5ef257f1f3",
+ "hash": "6e5d4bf246db86ae",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Operational Manager Nursing (Neonatal ICU) based in Newcastle Regional Hospital. The role involves managing nursing care in the Neonatal ICU and ensuring compliance with legal and professional standards.",
-  "read_first": "Applicants must have a Matric certificate, a Diploma or Degree in General Nursing plus Midwifery, and at least 9 years of nursing experience. They must also be registered with the South African Nursing Council as a General Nurse and Midwife. A 1-year Post Basic qualification in Critical Care Nursing Science or Neonatology Nursing Science is required.",
+ "problems": [
+  "the requirements leave out: 1-year. List every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Operational Manager Nursing (Neonatal ICU) in Newcastle Regional Hospital. The role involves managing and coordinating nursing care in the Neonatal ICU.",
+  "read_first": "Applicants must have a Matric certificate (Grade 12/ Standard 10). They must have a Diploma / Degree in General Nursing PLUS Midwifery. They must have at least 9 years of experience in nursing after registration with the SANC. At least 5 years of that experience must be in the specific speciality. They must have a 1-year Post Basic qualification in Critical Care Nursing Science/ Neonatology Nursing Science. They must be registered with the South African Nursing Council as a General Nurse and Midwife.",
   "duties": [
-   "Manage nursing care in the Neonatal ICU.",
-   "Participate in quality improvement programs.",
-   "Attend monthly morbidity and mortality meetings.",
-   "Identify and manage risks in the unit.",
-   "Uphold patient rights and Batho Pele principles.",
-   "Provide a safe environment for patients.",
+   "Manage and coordinate nursing care in the Neonatal Unit.",
+   "Participate in Quality improvement Programs and Clinical Audits.",
+   "Attend Morbidity and Mortality Meetings Monthly.",
+   "Identify and develop preventative measures to control risks.",
+   "Uphold Batho Pele and Patient’s Right Charter principles.",
+   "Provide a safe, therapeutic environment.",
    "Maintain accurate patient records.",
-   "Teach staff, students, and patients.",
-   "Handle discipline and labour relations.",
-   "Manage hospital resources."
+   "Participate in staff, student and patient teaching.",
+   "Exercise control over discipline and Labour Relation issues.",
+   "Manage and supervise resources."
   ],
   "requirements": [
    "Matric certificate (Grade 12/ Standard 10).",
@@ -30,12 +33,14 @@
    "Atleast 5 years of the period referred to above must be appropriate recognizable experience in the specific speciality after registration in the specific speciality.",
    "One (1) year Post Basic qualification in Critical Care Nursing Science/ Neonatology Nursing Science.",
    "Proof of current SANC receipt 2026 e Registration with the South African Nursing Council as a General Nurse and Midwife.",
+   "SANC rules, regulations and scope of practice.",
    "Supervisory and analytic thinking skills.",
-   "Good communication and interpersonal skills.",
+   "Good communication and interpersonal skills and ability to function well within the team.",
    "Sound knowledge of nursing procedures, management and supervision.",
    "Ability to formulate patient care related policies.",
    "Sound knowledge of Labour Relation Act.",
-   "Knowledge and experience in implementation of Batho Pele principles, Patients’ Rights Charter and Code of Conduct."
+   "Knowledge and experience in implementation of Batho Pele principles, Patients’ Rights Charter and Code of Conduct.",
+   "Financial and budgetary knowledge pertaining to the relevant resources under management."
   ],
   "documents": [
    "Z83 form",
@@ -43,6 +48,5 @@
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 4
+ "rules": 5
 }

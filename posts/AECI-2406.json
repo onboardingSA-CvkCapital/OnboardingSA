@@ -2,44 +2,50 @@
  "id": "AECI-2406",
  "hash": "2068407443ec7e0b",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "AECI is hiring a Site Manager in Emalahleni, Mpumalanga. The role involves managing site operations and ensuring compliance with technical and quality standards.",
-  "read_first": "Applicants must have a Grade 12. They must have a valid Code 08 Drivers Licence (B). They must be able to obtain a Red Ticket and a PrDP. Minimum of 3 years in an explosives & mining environment. Minimum of 5 years opencast experience, of which a minimum of two years has been in a supervisory position.",
+ "problems": [
+  "the requirements leave out: AECI. List every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "AECI is hiring a Site Manager in Emalahleni, Mpumalanga. The role involves managing a site to meet World Class and ISO standards while providing technical support to customers.",
+  "read_first": "Applicants must have a Grade 12. They must hold a valid Code 08 Drivers Licence (B). They must be able to obtain a Red Ticket and a PrDP. Minimum of 3 years in an explosives & mining environment. Minimum of 5 years opencast experience, of which a minimum of two years has been in a supervisory position. Surface Blasting certificate is essential. A Mining degree / diploma will be an advantage.",
   "duties": [
-   "Operate safely and efficiently at company and customer sites",
+   "Operate in a safe and efficient manner at company and customer sites",
    "Generate Explosive Engineering recommendations to customers",
-   "Coordinate effective use of people and equipment resources",
-   "Conduct research for improved blasting practices",
-   "Operate technical blasting tools competently",
-   "Manage logistics for supply of explosives products",
-   "Maintain compliance with World Class Standards",
-   "Conduct post blast evaluations",
-   "Identify opportunities for value adding services",
-   "Compile monthly Environmental Report and maintain ISO14001 compliance"
+   "Co-ordinate effective utilization of people and equipment resources and manage site to AEL World Class Standards",
+   "Conduct research and development for improved blasting practices",
+   "Competent operation of technical blasting tools",
+   "Responsible for logistics of supply of explosives products for blasting",
+   "Responsible for maintenance of World Class Standards",
+   "Conducts post blast evaluation",
+   "Identifies and analyses opportunities for value adding services to improve customer operations",
+   "Compile monthly Environmental Report and maintain site’s compliance to ISO14001 standard"
   ],
   "requirements": [
    "Grade 12",
-   "Valid Code 08 Drivers Licence (B)",
-   "Must be able to obtain a Red Ticket and a PrDP",
+   "Valid Code 08 Drivers Licence. (B)",
+   "The applicants must be able to obtain a Red Ticket and a PrDP",
    "Mechanical aptitude",
-   "Diploma in Explosives Technology or Level Two of Technical Development Program",
+   "Diploma in Explosives Technology/and, or/Level Two of Technical Development Program",
+   "Mining degree / diploma will be an advantage",
+   "Minimum of 3 years in an explosives & mining environment",
    "Surface Blasting certificate is essential",
-   "Minimum of 5 years opencast experience, of which a minimum of two years has been in a supervisory position"
+   "A minimum of 5 years opencast experience, of which a minimum of two years has been in a supervisory position",
+   "Personal attributes Competencies: (skills, knowledge and characteristics): Applicable",
+   "Sense of urgency",
+   "Be able to work under pressure",
+   "Good communication skills within all levels in the organisation",
+   "Problem solving skills",
+   "Accuracy",
+   "Ability to meet deadlines"
   ],
   "documents": [],
-  "about_employer": "AECI is a company that provides technical support and maintains compliance with World Class and ISO standards.",
-  "mistakes": [
-   "Mentioning a Mining degree / diploma as an advantage. Do not include this as it is not stated as a requirement.",
-   "Including 'Personal attributes Competencies: (skills, knowledge and characteristics): Applicable'. Do not include this as it is not a requirement.",
-   "Including 'Follow up on actions for completion'. Do not include this as it is not a requirement."
-  ]
+  "about_employer": ""
  },
- "draft": null,
- "rules": 2
+ "rules": 5
 }

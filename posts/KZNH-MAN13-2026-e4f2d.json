@@ -1,44 +1,43 @@
 {
  "id": "KZNH-MAN13-2026-e4f2d",
- "hash": "bbf9dcf20713fb29",
+ "hash": "ab1d8037acb9054b",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-19",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Applicants must have Grade 12 / Senior Certificate. They must be registered with HPCSA as an Occupational Therapy Technician. They must have at least 10 years relevant experience after registration. They must have a valid driver's license."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Occupational Therapy Technician. The post is based at MANGUZI HOSPITAL. The role involves supporting Occupational Therapists in patient care and rehabilitation.",
-  "read_first": "Applicants must have Grade 12 / Senior Certificate. They must be registered with HPCSA as an Occupational Therapy Technician. They must have at least 10 years relevant experience after registration. They must have a valid driver's license.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Occupational Therapy Technician. The post is based in Manguzi Hospital and is permanent.",
+  "read_first": "Applicants must have Grade 12 or Senior Certificate. They must be registered with HPCSA as an Occupational Therapy Technician. They must have at least 10 years of relevant experience after registration. A valid driver's license is essential.",
   "duties": [
    "Assist with OT intervention in inpatient and outpatient departments.",
-   "Screen and assess clients / patients needing OT treatment.",
-   "Treat clients by implementing treatment plans as delegated.",
+   "Screen and assess clients who need OT treatment.",
+   "Treat clients according to treatment plans.",
    "Render OT treatment for physical, psychiatric and pediatric patients.",
    "Provide adult and pediatric rehabilitation.",
-   "Offer neurological and orthopedic rehabilitation.",
-   "Focus on upper-limb rehabilitation and functional retraining.",
+   "Do neurological and orthopedic rehabilitation.",
+   "Do upper-limb rehabilitation and functional retraining.",
    "Assess and intervene in Activities of Daily Living under OT supervision.",
    "Fabricate, fit and maintain splints and assistive devices.",
-   "Issue assistive devices to patients."
+   "Issue assistive devices."
   ],
   "requirements": [
-   "Grade 12 / Senior Certificate.",
-   "Appropriate qualification with duration of at least 2 years, or prescribed in-service training of at least 2 years.",
-   "Registration with HPCSA as an Occupational Therapy Technician.",
-   "At least 10 years relevant experience after registration.",
+   "Grade 12 / Senior Certificate plus an appropriate qualification with duration of at least 2 years, or prescribed in-service training of at least 2 years, that allows registration with HPCSA as an Occupational Therapy Technician.",
+   "Current registration with HPCSA as an Occupational Therapy Technician.",
+   "Grade 2: Minimum 10 years appropriate / recognizable experience after registration.",
    "Knowledge of Community-Based Rehabilitation (CBR) and Primary Health Care services.",
-   "Knowledge of Health and Safety Act.",
-   "Knowledge of OT scope of practice for OTT.",
+   "Knowledge of relevant Health and Safety Act.",
+   "Knowledge of OT scope of practice for OTT - work under supervision of an Occupational Therapist.",
    "Good verbal and written communication skills.",
    "Good interpersonal relations.",
    "Problem solving skills and innovative skills.",
    "Good report writing skills.",
-   "Ability to work in a multidisciplinary team."
+   "Ability to work within a multidisciplinary team approach.",
+   "Ability to perform basic quality assurance tests.",
+   "Computer literacy.",
+   "Valid driver's license is essential."
   ],
   "documents": [
    "Z83 form",
@@ -46,5 +45,6 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5
 }

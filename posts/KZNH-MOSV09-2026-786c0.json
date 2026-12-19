@@ -2,15 +2,18 @@
  "id": "KZNH-MOSV09-2026-786c0",
  "hash": "aef3a943606e4d89",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Operational Manager Gr1 specialty for the ICDM Department. The post is based in Mosvold Hospital and involves managing operational aspects of healthcare services.",
-  "read_first": "Applicants must have a National Diploma or Degree in General Nursing. They must also have a valid driver’s license. Proof of current registration with SANC is required. Minimum 9 years of experience in nursing after registration is needed, with at least 5 years in the specific specialty after obtaining a 1year Post Basic qualification.",
+ "problems": [
+  "the requirements leave out: HIV, AIDS. List every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Operational Manager Gr1 specialty for the ICDM Department. The post is based at Mosvold Hospital and is permanent.",
+  "read_first": "Applicants must have a National Diploma / Degree in General Nursing. They must have a minimum of 9 years appropriate experience in nursing after registration with SANC. They must also have a valid driver’s license.",
   "duties": [
    "Supervise Hast programme.",
    "Implement, monitor and evaluate national strategic plan on HIV, STI’s and TB.",
@@ -35,15 +38,17 @@
    "Computer Literacy.",
    "Diploma in Nursing Management will be an added advantage.",
    "Knowledge of Nursing Care and procedures.",
-   "Knowledge of disciplinary process and grievance procedures."
+   "Knowledge of disciplinary process and grievance procedures.",
+   "Leadership, organizational, decision making and problem-solving skills.",
+   "Report writing skills, and time management skills good communication, interpersonal relations, counselling and conflict management skills.",
+   "Ability to formulate patient care related policies.",
+   "Knowledge of public service policies, Acts and regulations."
   ],
   "documents": [
    "Z83 form",
-   "detailed CV",
-   "Certificate/s of Service endorsed and stamped by HR office"
+   "detailed CV"
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 4
+ "rules": 5
 }

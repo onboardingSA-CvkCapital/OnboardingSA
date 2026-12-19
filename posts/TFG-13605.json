@@ -2,32 +2,37 @@
  "id": "TFG-13605",
  "hash": "ecdc983defc056cd",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "TFG is hiring a Learning and Development Business Partner in the Western Cape. The role involves developing learning strategies and working with other teams to deliver training initiatives.",
-  "read_first": "Applicants must have a BCom Degree in Learning and Development or equivalent. They must have more than 8 years of work experience in L&D. They must understand Skills Development, Learning Design and Delivery. They must know relevant skills legislations and SETA processes.",
+ "problems": [
+  "SAITD is not in the advert",
+  "\"registered with the South African Institute of Training and Development (SAITD)\": the advert does not ask for this registration",
+  "the requirements leave out: TFG. List every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "TFG is hiring a Learning and Development Business Partner based in Western Cape. The role involves developing a learning strategy aligned to Group needs and working with other teams to deliver training initiatives.",
+  "read_first": "Applicants must have a BCom Degree in Learning and Development or equivalent. They must have more than 8 years of working experience in L&D. They must be registered with the South African Institute of Training and Development (SAITD).",
   "duties": [
-   "Work with Retail Heads of Function to find key development needs",
-   "Understand Retail Business Strategy",
-   "Find learning and development needs that match business strategy",
-   "Tell stakeholders about requirements and make sure delivery matches business needs",
-   "Report progress to the business",
-   "Assess current learning and development offerings to find gaps",
-   "Work with SPA Talent to align with future Group strategy",
-   "Tell the business about learning needs that help achieve strategic goals",
-   "Attend key business meetings to find learning opportunities",
-   "Make sure learning opportunities are on the agenda for monthly and quarterly meetings"
+   "Partner with Retail Heads of Function to identify key strategic development needs",
+   "Ensure a comprehensive understanding of Retail Business Strategy",
+   "Brief requirements into various stakeholders and ensure delivery aligned to business need",
+   "Report back on progress to business",
+   "Conduct a needs assessment of current business learning and development offering",
+   "Partner with SPA Talent to align with future Group strategy",
+   "Attend and participate in key business meetings for the pro-active identification of learning & development opportunities",
+   "Ensure on agenda for the following key business meetings",
+   "Populate a training strategy (aligned to Group) for each Retail business",
+   "Ensure a consolidated training strategy is populated for the Retail Brands"
   ],
   "requirements": [
    "BCom Degree in Learning and Development or equivalent",
-   "More than 8 years of work experience in L&D",
+   "Proven experience (>8 years) working experience in L&D",
    "Working understanding of Skills Development, Learning Design and Delivery",
-   "Effective project management, ability to work on multiple projects",
+   "Effective project management, the ability to work on multiple projects simultaneously",
    "Excellent understanding of relevant skills legislations",
    "Good understanding of SETA processes and initiatives",
    "Deciding and Initiating Action",
@@ -35,11 +40,14 @@
    "Working with People",
    "Adhering to Principles and Values",
    "Persuading and Influencing",
-   "Presenting and Communicating Information"
+   "Presenting and Communicating Information",
+   "Writing and Reporting",
+   "Applying Expertise and Technology",
+   "Analysing",
+   "Learning and Researching"
   ],
   "documents": [],
   "about_employer": ""
  },
- "draft": null,
- "rules": 4
+ "rules": 5
 }

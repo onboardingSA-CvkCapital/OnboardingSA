@@ -2,26 +2,29 @@
  "id": "KZNH-BEN01-2026-AMENDED-60326",
  "hash": "9563baf3ebbb7387",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Assistant Nursing Manager Speciality Unit. The post is based at Benedictine Hospital in KwaZulu-Natal and is permanent.",
-  "read_first": "Applicants must have a Senior Certificate or Grade 12 plus, 2026 SANC Receipt. They must have a Diploma in Critical Care or Trauma or Peri-Operative Care (DOTT). A SANC Registration certificate as a Professional Nurse and Midwife/Accoucher is compulsory. A valid Code 08 or 10 Drivers Licence is required.",
+ "problems": [
+  "the requirements leave out: EPMDS. List every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Assistant Nursing Manager Speciality Unit. The post is based in Benedictine Hospital, KwaZulu-Natal. The role involves managing nursing operations and ensuring quality care.",
+  "read_first": "Applicants must have a Senior Certificate or Grade 12 plus, 2026 SANC Receipt. They must have a Degree or Diploma in Nursing and Midwifery. A Diploma in Critical Care or Trauma or Peri-Operative Care (DOTT) is required. Minimum 9 years’ experience in Nursing after registration as a Professional Nurse with SANC in General Nursing. At least 5 years of that experience must be in appropriate/recognizable expedience after obtaining 1 year Diploma in Specialty skill. At least 3 years Managerial experience is needed. SANC Registration certificate as a Professional Nurse and Midwife/Accoucher is compulsory. SANC Registration certificate for Critical Care or Trauma or Peri-Operative Care as an additional qualification is required. Certificate of service from previous employers is compulsory. Verification of employment from current employer, endorsed and signed by Human Resource Management, is needed.",
   "duties": [
    "Ensure prescribed policies and procedures are followed.",
-   "Manage and supervise human resources.",
+   "Manage, use and supervise human resources and other resources.",
    "Ensure customer care through Batho Pele Principles.",
-   "Maintain professional growth for self and others.",
-   "Monitor and set service standards.",
-   "Handle discipline and grievance issues.",
+   "Develop professionally and help subordinates do the same.",
+   "Keep clients satisfied by monitoring and setting service standards.",
+   "Handle discipline, grievance and labour issues according to procedures.",
    "Implement EPMDS.",
-   "Monitor National Core Standards.",
-   "Improve quality care by reducing complaints and waiting times.",
-   "Perform management tasks."
+   "Implement and monitor National Core Standards.",
+   "Improve quality care by reducing public complaints and waiting times.",
+   "Do performance management."
   ],
   "requirements": [
    "Senior Certificate or Grade 12 plus, 2026 SANC Receipt.",
@@ -33,9 +36,13 @@
    "SANC Registration certificate as a Professional Nurse and Midwife/Accoucher.",
    "SANC Registration certificate for Critical Care or Trauma or Peri-Operative Care as an additional qualification.",
    "Certificate of service from previous employers is compulsory.",
-   "Verification of employment from current employer, endorsed and signed by Human Resource Management.",
+   "Verification of employment from current employer, which must be endorsed and signed by Human Resource Management.",
    "Computer Literacy.",
-   "Diploma in Psychiatry or Community Health Nursing."
+   "Diploma in Psychiatry or Community Health Nursing.",
+   "Diploma or Degree in Nursing Administration/Management/Health Care Management.",
+   "Valid Code 08 or 10 Drivers Licence.",
+   "Working knowledge of health policies and current public service and health related legislation.",
+   "High level of interpersonal relationship skills."
   ],
   "documents": [
    "Z83 form",
@@ -44,10 +51,9 @@
    "verification of employment from current employer",
    "SANC Registration certificate as a Professional Nurse and Midwife/Accoucher",
    "SANC Registration certificate for Critical Care or Trauma or Peri-Operative Care",
-   "certified copies of qualifications"
+   "certified copies of documents"
   ],
   "about_employer": ""
  },
- "draft": null,
- "rules": 4
+ "rules": 5
 }

@@ -1,39 +1,50 @@
 {
  "id": "KZNH-CTK02-2026-8428c",
- "hash": "cab1716fed129119",
+ "hash": "d0774f6239f72aaa",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-19",
+ "tries": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Proof of current and previous work experience verified by Human Resource department.",
-  "not supported by the advert: Demonstrate knowledge of nursing legislation and legal ethical practices.",
-  "not supported by the advert: Perform clinical practice within the scope of nursing standards set by the health facility."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Enrolled Nursing Assistant at CHRIST THE KING HOSPITAL. The job is a permanent position.",
-  "read_first": "Applicants must have a Senior Certificate / Grade 12. They must have current SANC registration with a receipt for 2026. They must have at least 10 years of experience in nursing as an Enrolled Nursing Assistant.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Enrolled Nursing Assistant. The post is based in Christ the King Hospital, KwaZulu-Natal. The role involves providing nursing care and supporting hospital operations.",
+  "read_first": "Applicants must have a Senior Certificate / Grade 12. They must have either 10 or 20 years of experience in nursing. They must have current SANC registration. Applications must be hand delivered to the hospital's HR office or private bag address.",
   "duties": [
-   "Provide nursing care according to national standards and policies."
+   "Provide quality nursing care using national standards and procedures.",
+   "Monitor patients' conditions during their hospital stay.",
+   "Give health education based on knowledge and practice.",
+   "Support quality improvement programs and clinical audits.",
+   "Follow Batho Pele Principles and Patients Right Charter.",
+   "Keep the hospital environment safe and therapeutic.",
+   "Maintain infection prevention standards.",
+   "Keep accurate records.",
+   "Take part in CPD in-service training."
   ],
-  "Monitor patients' condition during their hospital stay.": "Assist with health education based on knowledge and scope of practice.",
-  "Help with quality improvement programs and clinical audits.": "Follow Batho Pele Principles and Patients' Rights Charter.",
-  "Maintain a safe and therapeutic environment as required by law.": "Keep accurate records of patient care.",
-  "Participate in continuing professional development training.": "",
   "requirements": [
-   "Current SANC registration with a receipt for 2026."
+   "GRADE 1 to R 181 230.00 to R207 225.00 per annum.",
+   "Senior Certificate / Grade 12.",
+   "Proof of Current SANC Registration (receipt for 2026).",
+   "Nursing Auxiliary Certificate GRADE 2 to R 211 401.00 - R 239 922.00per annum.",
+   "Senior Certificate / Grade 12.",
+   "A minimum of 10 years appropriate /recognizable experience in nursing after registration as a Enrolled Nursing Assistant.",
+   "Current SANC Registration (receipt for 2026.) Proof of current and previous working experience endorsed by Human Resource department (Verification of employment) GRADE 3 to R 249 141.00- R 310 890.00.00per annum.",
+   "Senior Certificate / Grade 12.",
+   "A minimum of 20 years appropriate /recognizable experience in nursing after registration as a Enrolled Nursing Assistant.",
+   "Proof of current and previous working experience endorsed by Human Resource department (Verification of employment).",
+   "Demonstrate a comprehensive understanding of nursing legislation and related legal.",
+   "Ethical nursing practices.",
+   "Perform a clinical practice in accordance with the scope of practice and nursing standards a Determined by the relevant health facility.",
+   "Good interpersonal relationship and communication skills.",
+   "Knowledge of Batho Pele Principles and Patients rights charter."
   ],
-  "Senior Certificate / Grade 12.": "At least 10 years of experience as an Enrolled Nursing Assistant.",
-  "Proof of current and previous work experience verified by Human Resource department.": "Demonstrate knowledge of nursing legislation and legal ethical practices.",
-  "Perform clinical practice within the scope of nursing standards set by the health facility.": "",
   "documents": [
    "Z83 form",
    "detailed CV"
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5
 }

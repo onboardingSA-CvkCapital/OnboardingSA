@@ -1,16 +1,19 @@
 {
  "id": "eskom_senior-technical-control-plant",
- "hash": "be280352bda0abb6",
+ "hash": "2a10789cc0e7bab2",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Eskom is looking for a Senior Technical Control Plant worker in Gauteng. The role involves maintaining and repairing control plant equipment to ensure reliable electricity supply.",
-  "read_first": "Applicants must have a National Diploma/National N Diploma in Engineering at NQF6 with 240 credits. They must have 3 years of experience in a technical environment.",
+ "problems": [
+  "the requirements leave out: code 08, licence. List every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Eskom is hiring a Senior Technical Control Plant officer in Midrand, Gauteng. The role involves maintaining, installing, and repairing control plant equipment.",
+  "read_first": "Applicants must have a National Diploma in Engineering at NQF6 with 240 credits. They must have 3 years of experience in a technical environment. A valid code 08 driver's licence is required.",
   "duties": [
    "Maintain control plant equipment.",
    "Install and commission control plant equipment.",
@@ -18,14 +21,28 @@
    "Lead work execution.",
    "Perform investigation.",
    "Ensure mentoring and coaching.",
-   "Adhere to safety, health, environment, quality and security(SHEQS)."
+   "Adhere to safety, health, environment, quality and security requirements."
   ],
   "requirements": [
-   "National Diploma/National N Diploma in Engineering at NQF6 with 240 credits. 3 Years related knowledge and experience in technical environment."
+   "Qualification(s): National Diploma/National N Diploma in Engineering at NQF6 with 240 credits.",
+   "Experience: 3 Years related knowledge and experience in technical environment.",
+   "Skills and Competencies Required: Behavioural: Integrity.",
+   "Honest.",
+   "Professionalism.",
+   "Trustwortniness.",
+   "Leadership: Team Player.",
+   "Motivating teams.",
+   "Coaching.",
+   "Mentoring.",
+   "Knowledge: Understanding control plant technologies, standards, procedure and philosophies operating Regulations for High Voltage Systems (ORHVS).",
+   "Authorisation on Low Voltage Operating Regulations (LVOR) and Outcome 3. responsible person.",
+   "Fault finding, Investigation.",
+   "Control plant specific work execution.",
+   "Accredited to level 2 or Intermediate for control plant specific maintenance discipline.",
+   "Skill: Computer literate."
   ],
   "documents": [],
   "about_employer": ""
  },
- "draft": null,
- "rules": 4
+ "rules": 5
 }

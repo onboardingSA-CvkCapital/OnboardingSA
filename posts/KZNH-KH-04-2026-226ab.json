@@ -1,19 +1,16 @@
 {
  "id": "KZNH-KH-04-2026-226ab",
- "hash": "968c216c02c626eb",
+ "hash": "07e84082c92e8ac8",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-19",
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Minimum 1-year relevant experience is needed after registration. Foreign applicants must have 7 years’ experience. Foreign applicants must attach an evaluation certification from SAQA."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Dentist Grade1 and 2. The post is based in KWAMAGWAZA DISTRICT HOSPITAL. The job involves providing dental services and managing patient care.",
-  "read_first": "Applicants must have a Senior Certificate or equivalent. They must be registered with HPCSA as a Dentist. Minimum 1-year relevant experience is needed after registration. Foreign applicants must have 7 years’ experience. Foreign applicants must attach an evaluation certification from SAQA.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Dentist Grade 1 and 2. The post is based in Kwamagwaza District Hospital. The role involves providing dental services to patients.",
+  "read_first": "Applicants must have a Senior Certificate or equivalent. They must be registered with HPCSA as a Dentist. They must have at least 1 year of experience after registration. Foreign applicants need 7 years of experience for Grade 2. Preference is given to African males and people with disabilities.",
   "duties": [
    "Provide dental services to patients.",
    "Deal with dental emergencies.",
@@ -22,23 +19,26 @@
    "Use resources and equipment properly.",
    "Provide oral and dental services in Mthonjaneni sub-District hospital and PHC.",
    "Manage human resources.",
-   "Ensure high quality of care.",
-   "Support institutional aims.",
-   "Execute duties according to legislation."
+   "Ensure quality dental care.",
+   "Support institutional aims and objectives."
   ],
   "requirements": [
    "Senior Certificate or equivalent qualification.",
    "Appropriate qualification that allows registration with HPCSA as Dentist.",
-   "Current registration with HPCSA as a Dentist.",
+   "Current registration with the HPCSA as a Dentist.",
    "Minimum of 1-year relevant experience after registration with HPCSA as Dentist for Foreign applicants.",
    "Applicants in possession of foreign qualifications must attach the evaluation certification from the South African Qualification Authority (SAQA) to their applications.",
    "Proof of current and previous experience endorsed by Human Resource Department will be only required from the shortlisted candidates. (not certificate of service).",
-   "Minimum of 7 years’ experience after registration with HPCSA as Dentist.",
+   "Grade 1: None after registration with the HPCSA as a Dentist.",
+   "Minimum of 1-year relevant experience after registration with HPCSA as Dentist for Foreign applicants.",
+   "Grade 2: Minimum of 7 years’ experience after registration with HPCSA as Dentist.",
+   "Minimum of 8 years relevant experience after registration with HPCSA as Dentist for Foreign applicants.",
    "Sound clinical supervisory skills.",
    "Leadership and management skills.",
    "Good communication skills, leadership and decision-making qualities.",
    "Computer literacy.",
-   "Planning and organizational skills."
+   "Planning and organizational skills.",
+   "Knowledge relevant legislation governing the public service."
   ],
   "documents": [
    "Z83 form",
@@ -46,5 +46,6 @@
   ],
   "about_employer": ""
  },
- "rules": 4
+ "draft": null,
+ "rules": 5
 }
