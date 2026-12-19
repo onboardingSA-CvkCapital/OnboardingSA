@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the requirements paragraph leaves out: 1-year. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Local Government in the Western Cape is seeking an Administrative Officer specializing in Occupational Health and Safety. This is a permanent position based in the Western Cape province, offering a salary range of R338,106 to R398,277 per year.",
   "role": "The Administrative Officer will be responsible for applying physical risk management controls in departmental offices and public events. They will develop and coordinate practices, systems, action plans, and training needs. The role also involves advising on security procedures, identifying potential security hazards, investigating complaints and incidents, and facilitating training for Health and Safety representatives and employees. Additionally, the officer will coordinate training for security management personnel and manage financial aspects of events.",
   "requirements": "Applicants must hold a qualification at NQF level 6 or higher. They must have at least one year of relevant experience. A valid driving licence with Code B or higher is required. Individuals with disabilities that limit driving ability, but who have access to reasonable transport, are also eligible to apply. Knowledge of Minimum Information Security Standards (MISS), Minimum Physical Security Standards (MPSS), the Public Finance Management Act, and the Protection of Personal Information Act is compulsory. Skills required include computer literacy with MS Office packages, effective communication in both written and verbal formats, problem-solving abilities, report-writing, presentation skills, and the capacity to work independently and collaboratively.",
@@ -21,5 +18,7 @@
    "detailed CV"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

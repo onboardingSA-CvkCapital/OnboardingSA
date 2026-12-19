@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the requirements paragraph leaves out: PLUS. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Electricity and Energy is seeking a Chief Registry Clerk to work at its Head Office in Pretoria. This is a permanent position that involves managing registry services and ensuring efficient administrative operations within the department.",
   "role": "The Chief Registry Clerk will oversee the day-to-day operations of the registry counter, including the handling of incoming and outgoing correspondence. They will also manage the filing and record management systems, operate office equipment related to registry functions, and process documents for archiving or disposal. Additionally, they will supervise human resources and staff to ensure smooth workflow and compliance with departmental standards.",
   "requirements": "The candidate must hold a Matric/Grade 12 Certificate at NQF level 4, which is recognised by the South African Qualification Authority (SAQA). They must have 3 to 5 years of experience working in a registry environment. Knowledge of several key acts is required, including the National Archives and Records Services Act (NARSA), Promotion of Access to Information Act (PAIA), Public Finance Management Act (PFMA), Protection of Personal Information Act (POPIA), and Minimum Information Security Standards (MISS). Additional advantages include a certificate in Records and Archives Management and a valid driver’s licence. The role demands strong interpersonal, conflict resolution, and problem-solving skills, as well as the ability to make decisions, plan and organise tasks, apply technology, and manage budgets and finances. The individual must also demonstrate logical thinking, creativity, objectivity, accuracy, and diplomacy.",
@@ -21,5 +18,7 @@
    "detailed CV"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

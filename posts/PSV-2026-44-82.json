@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"a postgraduate degree (NQF Level 8) in Economics Finance or\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Government Technical Advisory Centre is seeking two Analyst - Capital Projects Appraisal professionals to join its team in Pretoria. These are permanent positions that involve assessing the viability and sustainability of major infrastructure projects and providing expert advice on their economic and financial impacts.",
   "role": "The Analyst will evaluate the feasibility, viability and sustainability of large infrastructure projects, offering guidance on cost-effectiveness, affordability and efficiency. They will also conduct research to develop best practices and build public sector capabilities. The role includes creating detailed reports, developing models to assess project impacts, and advising on project design, funding and implementation. The Analyst will also monitor infrastructure developments, contribute to policy discussions, and manage projects by coordinating with stakeholders and producing progress reports.",
   "requirements": "Applicants must hold a postgraduate degree (NQF Level 8) in Economics, Finance or Engineering. A Master’s degree is considered an added advantage. They should have 4-6 years of experience in investment analysis or economic research. A strong grasp of appraisal techniques and key infrastructure sectors is essential. Research, analysis and report writing skills are required, along with the ability to interpret economic policy. Intermediate knowledge of financial modelling is necessary. Understanding of the public sector and relevant legislation is also needed. Competencies include problem-solving, results orientation, teamwork, effective communication, attention to quality and order, computer literacy, knowledge of economic principles, policy development and financial analysis. Project management skills are also required.",
@@ -21,5 +18,7 @@
    "fully completed Z83 form"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

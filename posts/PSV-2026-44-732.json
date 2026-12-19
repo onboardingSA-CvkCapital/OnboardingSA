@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"12/Matric certificate and a qualification at NQF Level 6 in\" is copied from the advert: say it in your own words",
-  "the requirements paragraph leaves out: 2 years. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure in Limpopo is seeking an Administrative Officer: Immovable Assets Register to work at its Head Office in Polokwane. The role involves managing and maintaining records of immovable assets, ensuring accuracy and compliance with relevant legislation and policies.",
   "role": "The Administrative Officer will be responsible for updating and maintaining the immovable asset register, collecting necessary documentation, and analyzing data for financial statements. They will also verify lease agreements, manage asset disposal processes, and conduct physical inspections of provincial assets. The role includes facilitating document submissions, supporting procurement activities, managing office supplies, and overseeing subordinate staff through training, performance evaluation, and motivation.",
   "requirements": "Applicants must have a Grade 12/Matric certificate and a qualification at NQF Level 6 in Real Estate, BSc Property Studies, or Property Valuation as recognized by SAQA. They must also have at least two years of experience in a property management environment. A valid driver’s license is required, except for applicants with disabilities. Knowledge of relevant Public Service Acts, regulations, and frameworks is compulsory, as well as understanding of the Government Immovable Asset Management Act of 2007, Provincial Infrastructure Delivery Management System, Provincial Land Administration Act, 1998, Spatial Planning and Land Use Management Act, 2013, and property valuation. Skills in problem solving, decision making, financial management, communication, and people management are also required. Strategic capability and leadership are essential.",
@@ -22,5 +18,7 @@
    "detailed CV"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

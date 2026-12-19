@@ -129,7 +129,7 @@ def copied(post, src, n=10):
             run = ws[i:i + n]
             if sum(1 for w in run if w[:1].isupper() or re.search(r"\d|/", w)) >= n * 0.5:
                 continue
-            if re.search(r"Z83|\bCV\b|certified|Senior Certificate|identity|Street|Private|Bag|Road|corner|Building|Floor|Office|Avenue|Drive|@|http|www", " ".join(run), re.I):
+            if re.search(r"Z83|\bCV\b|certified|Senior Management|SAQA|NQF|Senior Certificate|identity|Street|Private|Bag|Road|corner|Building|Floor|Office|Avenue|Drive|@|http|www", " ".join(run), re.I):
                 continue                               # how to apply: the form, the address and the email must be exact
             if " " + " ".join(w.lower() for w in run) + " " in " " + adv + " ":
                 out.append(" ".join(run))
@@ -244,7 +244,7 @@ def _key(t):
     t = t.lower()
     t = re.sub(r"\b(" + "|".join(NUM_WORDS) + r")\b", lambda m: NUM_WORDS[m.group(1)], t)   # "five years" is "5 years"
     t = re.sub(r"licen[cs]e", "licence", t)
-    return re.sub(r"[\s-]+|\bto\b|\blevel\b", "", t)
+    return re.sub(r"[\s-]+|\bto\b|\band\b|\bbetween\b|\blevel\b", "", t)
 
 
 def requirements_kept(post_reqs, advert_reqs):

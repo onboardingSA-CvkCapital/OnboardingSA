@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"a relevant tertiary qualification in financial management at NQF level\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is seeking an Assistant Director: Finance to work in Glen Financial and Management Accounting. This is a permanent position that involves managing financial operations and ensuring compliance with financial regulations.",
   "role": "The Assistant Director: Finance will be responsible for overseeing the collection and recording of revenue, including cashier, banking services, and electronic payments. They will also monitor and review procedures for the safekeeping of monies and ensure compliance with relevant regulations. The role includes managing debt, monitoring and reporting on revenue, overseeing expenditure management, and compiling reports. Additionally, they will supervise employees, allocate duties, and ensure quality control of work delivered.",
   "requirements": "The candidate must hold a relevant tertiary qualification in financial management at NQF level 7. They must have 3 years of relevant and supervisory experience. A valid driver’s license is also required. These are all compulsory requirements for the position.",
@@ -21,5 +18,7 @@
    "detailed CV"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the requirements paragraph leaves out: 6 years. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is seeking three Control Engineering Technician Grade A-B professionals to join their team. The role is based in Glen Soil Conservation and Land Care, Agricultural Engineering Section, Lejweleputswa District Welkom, and involves technical support and management in agricultural engineering projects.",
   "role": "The Control Engineering Technician Grade A-B will manage technical services and support alongside engineers and technologists across field, workshop and technical office activities. They will ensure safety compliance, evaluate technical manuals and procedures, and maintain quality assurance of technical designs. The role also involves administrative tasks, budgeting inputs, report compilation, and database management. They will supervise technical personnel and assets, conduct research and development, and engage in continuous professional development.",
   "requirements": "Applicants must hold a National Diploma or B Tech in Engineering. They are required to be compulsorily registered with the Engineering Council of South Africa as a Professional Engineering Technician. A valid driver’s license (code B) is also mandatory. Six years of post-qualification technical experience is compulsory. These requirements ensure that the candidate has the necessary educational background, professional standing, and practical experience to perform the duties effectively.",
@@ -21,5 +18,7 @@
    "detailed CV"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

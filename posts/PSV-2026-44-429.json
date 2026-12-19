@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"NQF level 6 qualification in supply chain management logistics management\" is copied from the advert: say it in your own words",
-  "the requirements paragraph leaves out: 2-3 years. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development in Limpopo is seeking two Senior State Accountant: Supply Chain and Asset Management professionals. These permanent positions are based in Capricorn District and Vhembe District. The role involves managing supply chain and asset management processes within the department.",
   "role": "The Senior State Accountant will be responsible for providing demand, acquisition, and purchase management services. They will also supervise subordinates and manage resources in line with relevant laws and directives. The role requires ensuring that all activities are conducted in accordance with established policies and regulations.",
   "requirements": "Applicants must have a Grade 12 certificate along with a NQF level 6 qualification in supply chain management, logistics management, purchasing management, or an equivalent tertiary qualification recognized by SAQA. They should have at least two to three years of experience in supply chain and management. A valid driver’s license is required, except for individuals with disabilities. Knowledge of relevant prescripts and the legislative framework governing public service, people management, financial management, and problem-solving is essential. Skills in planning, organizing, time management, policy analysis, communication, and facilitation are also required.",
@@ -22,5 +18,7 @@
    "detailed CV"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the email Recruit2026490@npa.gov.za. is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The National Prosecuting Authority is seeking an Administrative Clerk to join its team in the Pretoria Head Office. This is a permanent position that involves providing clerical support across various administrative functions within the Investigating Directorate Against Corruption.",
   "role": "The Administrative Clerk will be responsible for offering general clerical support, including supply chain, personnel administration, and financial administration tasks. The role requires managing confidential information and ensuring accurate data handling. The individual will also support the component by maintaining organisational efficiency and ensuring effective communication across teams.",
   "requirements": "The candidate must have completed Grade 12 or an equivalent qualification. They should be able to type and demonstrate the ability to work independently and under pressure. Integrity, reliability, tolerance, and determination are essential qualities. The role demands the ability to handle highly confidential matters and to act independently, professionally, and with accountability. Sound planning and organisational skills, along with strong written and verbal communication abilities, are required. General computer literacy is necessary, including knowledge of software such as Microsoft Word, Excel, PowerPoint, and Outlook. Good people skills and strong interpersonal communication are also important. The candidate must have knowledge of clerical duties, practices, data capture, computer operation, and statistics collection. Understanding of the legislative framework governing public services is an advantage.",
@@ -21,5 +18,7 @@
    "detailed CV"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

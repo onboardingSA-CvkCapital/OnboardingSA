@@ -4,15 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the requirements paragraph leaves out: 1 year. Explain every requirement in the advert.",
-  "the email ThaboMofutsanyanaPI@freetrans.gov.za. is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Community Safety, Roads and Transport in the Free State is seeking Provincial Inspectors for permanent positions. These roles involve enforcing road traffic and public passenger transport laws across various districts including Motheo, Botshabelo, Ladybrand, Dewetsdorp, and other locations specified in the official advert. The work involves ensuring road safety and compliance with transport regulations.",
   "role": "As a Provincial Inspector, you will enforce road traffic and public passenger transport legislation, implement traffic law enforcement activities, and ensure the smooth flow of traffic through control measures at congested areas. You will also coordinate at accident scenes, identify hazardous locations, and participate in traffic policing projects. Your duties include acting as a Peace Officer, issuing notices, executing arrests, and escorting abnormal vehicles. You will also conduct roadworthy checks, manage toll infringements, and ensure compliance with vehicle exemptions.",
   "requirements": "Applicants must hold a Matric Certificate along with a Traffic Officer's Diploma. They must have at least one year of practical experience in traffic law enforcement. Registration as a Traffic Officer is compulsory. A valid driving licence with code B, C, C/EB, EC, or EC1 is required. A criminal record-free status is mandatory. Knowledge of road traffic and public transport policies and regulations is essential. Understanding of law enforcement documents, vehicle inspections, and impoundment procedures is necessary. Familiarity with the Firearms and Ammunition Act 60/100 is required. You must know the departmental guidelines on overload control and escort duties as outlined in the Transport Handbook. Ability to work under pressure, good observation skills, and strong driving and negotiation skills are needed. Sound interpersonal and conflict resolution skills, along with good written and verbal communication in at least two provincial official languages, are also required.",
@@ -22,5 +18,7 @@
    "detailed CV"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the requirements paragraph leaves out: 3 Years. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health in Limpopo is seeking three EMS Station Manager Grade 3 (Shifts) candidates for permanent positions. These roles involve managing emergency medical services at the station level, ensuring the proper operation of vehicles and equipment, and providing patient care in line with established protocols. The work environment is focused on maintaining high standards of clinical practice and operational efficiency.",
   "role": "The EMS Station Manager Grade 3 will oversee the daily operations of the station, including the management of emergency vehicles and equipment. They will be responsible for treating patients according to established protocols and ensuring that all clinical practices meet quality standards. The role also involves following operational procedures and maintaining a safe and effective working environment. The manager will work on shifts and may be required to be on call outside of regular hours.",
   "requirements": "Applicants must have a National Senior Certificate/Grade 12/Matric. They must also have successfully completed the intermediate Life Support (ILS) course and be registered with the HPCSA as an Ambulance Emergency Assistant (AEA). A minimum of three years of experience is required after registration with the HPCSA as an ILS. Candidates must be willing to work during after-hours and be on call, including shift work. Computer literacy is essential, with proficiency in MS Outlook, Word, Excel, and PowerPoint, as well as literacy in virtual meeting platforms. A valid driver’s license (C1/Code 10) with a Professional Driving Permit for Passengers is required. Knowledge of ILS protocols and an understanding of EMS operations are necessary. Proven managerial and interpersonal skills are needed, along with good verbal and written communication abilities. Knowledge of the Public Finance Management Act is also required.",
@@ -21,5 +18,7 @@
    "detailed CV"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

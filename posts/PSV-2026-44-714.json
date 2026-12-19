@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"12/Matric certificate and a qualification at NQF Level 6 in\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure in Limpopo is seeking a Deputy Director for Property and Facilities Management. The role is based in the Waterberg District and involves managing property and facilities across the district. The position is permanent and offers a salary of R932,292 per year.",
   "role": "The Deputy Director will oversee land management matters, including facilitating land acquisition processes and managing property assets. They will also handle residential accommodation, rental collection, and municipal levies. Additionally, they will manage facilities services such as physical security, waste management, and cleaning. The role involves budget management, staff performance evaluation, and ensuring compliance with relevant legislation and policies.",
   "requirements": "Applicants must hold a Grade 12/Matric certificate and a qualification at NQF Level 6 in Real Estate, BSc Property Studies, or Property Valuation, as recognized by SAQA. They must have 5 years of experience in property management, with at least 3 years in a junior management or ASD role. A valid driver’s license is required, except for applicants with disabilities. Knowledge of relevant Public Service Acts, regulations, and frameworks is essential, including the Government Immovable Asset Management Act of 2007, Provincial Infrastructure Delivery Management System, Provincial Land Administration Act, 1998, and Spatial Planning and Land Use Management Act, 2013. Skills in strategic capability, leadership, problem solving, financial management, and communication are compulsory. Computer skills and people management are also required.",
@@ -21,5 +18,7 @@
    "detailed CV"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

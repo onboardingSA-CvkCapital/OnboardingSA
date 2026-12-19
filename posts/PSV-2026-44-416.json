@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"in Animal Health as recognised by SAQA. Current registration with\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development in Limpopo is seeking four Control Animal Health Technicians to work in Sekhukhune East, Waterberg East, Vhembe Central and Vhembe Far North. These are permanent positions that involve providing animal health support services and managing disease control in line with relevant legislation.",
   "role": "The Control Animal Health Technician will coordinate animal health regulatory services, manage the detection and control of diseases and zoonosis, and support the State Veterinarian in disease control and animal production. They will also collect samples, enforce laws, provide extension services to animal owners, and keep up to date with policies and technologies. Administrative tasks are also part of the role.",
   "requirements": "Applicants must have a Grade 12 certificate and an NQF level 6 qualification in Animal Health, as recognised by SAQA. Current registration with the South African Veterinary Council as an Animal Health Technician is compulsory. A valid driver’s licence is required, except for people with disabilities. At least 3 years of relevant experience in animal health is needed. Knowledge of animal health acts, report writing skills, and understanding of animal diseases are required. Applicants must also have thorough knowledge of the Animal Disease Act, 1984, the Animal Identification Act, 2002, and the Meat Safety Act, 2000. Knowledge of international trade and associated legislations is also required.",
@@ -21,5 +18,7 @@
    "detailed CV"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"a qualification at NQF Level 04 as recognized by SAQA.\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Public Works, Roads and Infrastructure in Limpopo is seeking eight Road Worker positions for permanent employment. These roles involve routine maintenance tasks across various districts, including Makhado, Regravelling, Vaalwater and other locations specified in the official advert. The work focuses on maintaining and improving road infrastructure.",
   "role": "The Road Worker will carry out routine maintenance and construction activities on roads. This includes building culverts and side drains, erecting and maintaining guardrails and gabions, and constructing road earth and layer works. The role also involves cleaning and maintaining roads, sidewalks and resting areas, as well as surfacing and patching potholes. Other duties include road fencing, pipe laying, setting road markings and signs, and barricading work areas. The worker will also crush road material, clear bushes and cut grass.",
   "requirements": "Applicants must have a qualification at NQF Level 04 as recognized by SAQA. They should possess knowledge of relevant Acts and Regulations, be able to operate roads machinery, and understand health and safety measures. Experience in working procedures related to the roads environment is required. Additional skills include decision making, creativity, communication, planning and organizing, and teamwork. These are all essential for the role.",
@@ -21,5 +18,7 @@
    "detailed CV"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

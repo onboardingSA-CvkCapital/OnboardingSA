@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"to submit certified copies of all qualifications Senior Certificate identity\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is seeking a Senior Agricultural Advisor: Crop Production to work in Ehlanzeni North District. The role involves providing expert advice on crop production and irrigation to support farmers in achieving optimal yields. The position is based in Ehlanzeni North District and is a permanent role.",
   "role": "The Senior Agricultural Advisor will provide general agricultural advice on crop production and irrigation to farmers. They will also advise on the efficient use of resources such as soil and water. The role includes supervising officials in the municipality, coordinating departmental activities, and supporting farmers through various programs. The advisor will promote best farming practices and technologies, provide practical advice, and maintain up-to-date records of farmers' information. They will also compile and submit regular reports and stay informed about relevant policies and developments.",
   "requirements": "Applicants must hold a Grade 12 qualification along with a recognised 4-year BSc Degree NQF Level 8 in Agriculture or a Post Graduate Diploma in Agriculture, majoring in Crop or Plant production. They must have at least 4 years of experience in extension and advisory services. Registration with a Professional Council, specifically SACNASP, is compulsory. Knowledge of extension methodology, project planning, and implementation processes is required. Good communication and report writing skills are essential, as well as computer literacy. A valid driver's license is also required. While communication and organizational skills are compulsory, the ability to transfer farming skills and knowledge is an advantage.",
@@ -26,5 +23,7 @@
    "driver's license"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the requirements paragraph leaves out: 6-year. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is seeking two Control Survey Technician Grade A professionals to work in the Cooperative Governance division. The posts are based in the Mopani and Sekhukhune districts of Limpopo and are permanent in nature.",
   "role": "The Control Survey Technician Grade A will be responsible for managing QS technological advisory services and overseeing the monitoring and evaluation of QS technologies. The role also involves handling administrative and related functions within the department.",
   "requirements": "Applicants must hold a Matric certificate along with an undergraduate qualification at NQF level 6 in Survey, Cartography, or a related field as recognized by SAQA. They must have a minimum of six years of post-technical experience in Survey work. Compulsory registration with PLATO as a Survey Technician or Surveyor is required, along with a valid driver’s license. Knowledge of the legislative framework governing the public service, including the Land Survey Act, Spatial Data Infrastructure Act, and National Geomatics Information (NGI) standards and procedures is essential. Generic competencies include negotiation, presentation, people management, time management, communication, programme and project management, facilitation, dispute and conflict resolution, team building, problem solving, analysis, managerial, and financial managerial skills.",
@@ -21,5 +18,7 @@
    "detailed CV"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

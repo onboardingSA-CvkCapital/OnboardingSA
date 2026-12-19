@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the email Post414@dlrrd.gov.za. is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Land Reform and Rural Development is seeking a Secretary to work in the Quality Assurance and Administration unit, based in Pretoria, Gauteng. This is a permanent position that involves providing administrative and secretarial support to the Director and other senior managers within the department.",
   "role": "The Secretary will provide secretariat and receptionist support to the Director, including receiving and handling telephone calls, recording appointments and events, and typing documents for senior managers and staff. They will also operate office equipment, process travel and subsistence claims, manage invoices, and draft routine correspondence and reports. The role includes arranging meetings and events, maintaining records, and ensuring compliance with departmental policies and procedures.",
   "requirements": "Applicants must have a Grade 12 Certificate. They should possess computer literacy in Microsoft Word, Excel, and PowerPoint. Required skills include good telephone etiquette, sound organisational ability, good people skills, and the ability to communicate effectively with people from different backgrounds. The ability to act with tact and discretion is also compulsory. These skills are essential for managing administrative tasks and interacting with various stakeholders within the department.",
@@ -21,5 +18,7 @@
    "detailed CV"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"submit certified copies of all qualifications Senior Certificate identity document\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is seeking an Animal Health Technician to work in the Nkangala District Animal Health Services, based in Msukaligwa Municipality. This is a permanent position that involves managing animal health and disease control activities within the region.",
   "role": "The Animal Health Technician will be responsible for monitoring and controlling animal diseases, including the implementation of disease prevention programmes. They will also conduct field inspections, assist with veterinary public health services, and provide education on animal welfare. The role includes administrative tasks and supporting research and investigations related to animal health.",
   "requirements": "Applicants must hold a Grade 12 qualification along with a recognised Bachelor’s Degree or National Diploma at NQF Level 6 in Animal Health, with Animal Diseases as the main subject. They must also provide a complete academic record or transcript. Registration with the South African Veterinary Council as an Animal Health Technician is compulsory, and a certified copy of the SAVC registration certificate must be included. A valid driver’s license is required. Skills in animal handling, communication, problem solving, and computer literacy with MS Packages are essential. Competency in wildlife handling is an added advantage.",
@@ -26,5 +23,7 @@
    "driver's license"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

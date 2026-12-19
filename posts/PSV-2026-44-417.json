@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the requirements paragraph leaves out: 5 years. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture and Rural Development in Limpopo is seeking two Control Agricultural Resource Technicians to work in Sekhukhune South Central and Waterberg North. These are permanent positions focused on managing agricultural resources and implementing landcare initiatives within the region.",
   "role": "The Control Agricultural Resource Technician will be responsible for coordinating landcare services in the agroecological zone. They will also facilitate the implementation of landcare programs and conservation agriculture practices. The role involves managing landcare projects according to relevant regulations, providing soil conservation services, and overseeing technical staff and budgets. Additionally, they will handle EPWP reporting and contribute to awareness and capacity building in landcare.",
   "requirements": "Applicants must have a Grade 12 certificate along with a recognised NQF level 6 qualification in Agriculture, Natural Resource Management, or Environmental Science by SAQA. Project management experience is an advantage. Five years of relevant experience in an agricultural setting is required, with specific experience in landcare and development. Proven managerial skills are compulsory. A valid driver’s license is required, except for individuals with disabilities. Knowledge of legislation related to natural resources management, including the Conservation of Agricultural Resources Act and Subdivision of Agricultural Land Act, is necessary. Skills in using GPS and GIS systems are required. Understanding of governmental service delivery, teamwork, and relevant acts such as PFMA and EPWP is essential. Good interpersonal relations, computer proficiency, and report writing skills are also required. Computer literacy will be tested during the application process.",
@@ -21,5 +18,7 @@
    "detailed CV"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

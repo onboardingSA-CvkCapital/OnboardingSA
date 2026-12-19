@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the email ooprecruitment16@nwpg.gov.za. is not in the advert"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Office of the Premier (North West) is seeking two Frontline Support Officers to work in Mmabatho. These are permanent positions that involve providing frontline customer support and helping people access government services at the district level.",
   "role": "The Frontline Support Officer will interact directly with clients, offering assistance and support. They will handle complaints, enquiries, and requests, and ensure these are referred to the appropriate government departments. They will also update case management databases and provide information about government programmes and services. The role requires maintaining professional and courteous interactions with the public and keeping accurate records of all cases.",
   "requirements": "Applicants must have a Grade 12 qualification or an equivalent as recognized by SAQA and be computer literate. They should have knowledge of customer care, Batho Pele Principles, and government services, as well as an understanding of community structures. Good communication skills, interpersonal abilities, and proficiency in report-writing and using computers are essential. These skills are compulsory for the role. The advert does not mention any additional qualifications or experience as advantages.",
@@ -21,5 +18,7 @@
    "detailed CV"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

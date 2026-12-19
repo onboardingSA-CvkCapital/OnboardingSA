@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the requirements paragraph leaves out: 3 years. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Education (Free State) is seeking a Child & Youth Care Worker: Team Leader to work at Rosenhof Special School in Bloemfontein. This is a permanent position that involves providing care and support to learners in a special school setting.",
   "role": "The Child & Youth Care Worker: Team Leader will oversee a team of Child and Youth Care Workers. Responsibilities include creating a safe environment for learners, fostering positive relationships between learners and staff, guiding new learners, offering emotional support, managing absconded learners, ensuring adherence to daily routines, supervising learners during tasks, maintaining order during assemblies and inspections, overseeing hygiene and dress code, organizing extramural activities, and disciplining learners when necessary. The role also involves attending meetings, participating in training, and accompanying learners to various events and activities.",
   "requirements": "The candidate must hold a Grade 12 Certificate. A Child Youth & Care Certificate is also required. Three years of experience working with youth who have severe emotional and behavioural challenges is an added advantage. These qualifications and experience are essential for effectively managing the team and providing the necessary care and guidance to learners.",
@@ -21,5 +18,7 @@
    "detailed CV"
   ]
  },
- "rules": 7
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

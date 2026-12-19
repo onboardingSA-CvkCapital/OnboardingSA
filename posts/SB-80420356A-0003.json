@@ -3,21 +3,19 @@
  "hash": "68e2418868fe23a4",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "runs": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"Project management experience with exposure to governance and regulatory matters\" is copied from the advert: say it in your own words",
-  "IT is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "Standard Bank is seeking a Data Quality Management Analyst to join its team in Johannesburg, Gauteng. The role involves shaping and implementing data quality and reporting strategies, as well as supporting remediation strategies that ensure data accuracy and consistency across the business. This position plays a vital part in strengthening data governance and enabling informed decision-making.",
-  "role": "The Data Quality Management Analyst will execute data standards and business rules in collaboration with Data Stewards and stakeholders. They will identify critical data elements, ensure business rules are approved, and enable the extraction and profiling of large data volumes from various systems. The role also involves analysing and resolving data quality issues, developing monitoring dashboards, and supporting governance principles. The individual will assist in enforcing policies, escalating violations, and adhering to IT production change requirements.",
-  "requirements": "The candidate must have a Bachelor's Degree or Advanced Diploma (NQF 7 or higher) in Information Technology, Information Systems, or Computer Science. They should have 3 to 4 years' experience in data management, specifically with data quality management in financial services. Knowledge of systems and data principles related to data quality is essential. Project management experience with exposure to governance and regulatory matters is required. Behavioural competencies include examining information and interpreting data, checking things and upholding standards, adopting practical approaches, taking action, convincing people, and working effectively in a team. These competencies are compulsory for the role.",
-  "apply": "Interested candidates should apply through the official Standard Bank advert. For application details, including the reference number, email, address, or portal, please refer to the original job posting.",
+ "problems": [],
+ "post": {
+  "intro": "Standard Bank is seeking a Data Quality Management Analyst to join its team in Johannesburg, Gauteng. The role involves shaping and implementing data quality and reporting strategies, as well as supporting remediation efforts across the business. The position focuses on ensuring data accuracy and consistency to inform strategic and operational decisions.",
+  "role": "The Data Quality Management Analyst will work closely with Data Stewards and business stakeholders to apply data standards and business rules. They will identify critical data elements and ensure business rules are approved for data quality. The role also involves extracting and profiling large volumes of data from various systems, with automated reporting on a regular basis. The analyst will analyse and resolve data quality issues, develop monitoring dashboards, and support governance principles and policies across the organisation.",
+  "requirements": "The candidate must have a Bachelor's Degree or Advanced Diploma (NQF 7 or higher) in Information Technology, Information Systems, or Computer Science. They should have 3 to 4 years' experience in data management, specifically with data quality management in financial services. Knowledge of systems and data principles that underpin data quality management is essential. Project management experience is required, particularly with exposure to governance and regulatory issues related to data. The role also demands strong behavioural competencies, including examining information, interpreting data, checking standards, adopting practical approaches, taking action, convincing people, and working effectively in a team.",
+  "apply": "Interested candidates should apply through the official Standard Bank advert. For application details, including the reference number, email, and address, please refer to the original job posting.",
   "documents": []
  },
+ "draft": null,
  "rules": 7
 }
