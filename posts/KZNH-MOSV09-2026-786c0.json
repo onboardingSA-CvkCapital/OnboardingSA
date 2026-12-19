@@ -3,19 +3,17 @@
  "hash": "aef3a943606e4d89",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 2,
+ "runs": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the requirements paragraph leaves out: 5 year. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health (KwaZulu-Natal) is seeking an Operational Manager Gr1 specialty for the ICDM Department, based at Mosvold Hospital. This is a permanent position that involves managing and overseeing operational activities within a healthcare setting.",
-  "role": "The Operational Manager Gr1 specialty will be responsible for supervising the Hast programme, implementing and monitoring the national strategic plan on HIV, STI’s and TB, and ensuring the proper implementation of the PHC package and all relevant guidelines. They will also manage financial resources with a focus on cost containment, execute disciplinary and grievance procedures, and conduct orientation for new staff. The role includes maintaining clinical competencies, providing leadership, ensuring client satisfaction through quality care, and participating in multidisciplinary teams and assessments.",
-  "requirements": "The candidate must hold a Matric Certificate and a National Diploma or Degree in General Nursing. They must provide proof of current registration with SANC, including a 2027 receipt. A Diploma in Primary Health Care is also required. The applicant must have a minimum of 9 years of relevant nursing experience after registration, with at least 5 of those years in the specific specialty following a 1-year Post Basic qualification in the relevant field. Proof of previous and current work experience, in the form of endorsed and stamped Certificate/s of Service from the HR office, must be included. A valid driver’s license and computer literacy are compulsory. Knowledge of nursing care and procedures, disciplinary processes, and grievance procedures is required. The candidate should also possess leadership, organizational, decision-making, and problem-solving skills, along with report writing, time management, communication, interpersonal relations, counselling, and conflict management skills. They must be able to formulate patient care policies and have knowledge of public service policies, Acts, and regulations, including HIV/AIDS and TB programmes. A Diploma in Nursing Management is an added advantage.",
-  "apply": "Applications should be sent to The Chief Executive Officer, Mosvold District Hospital, Private Bag X 2211, Ingwavuma, 3968. The reference number to include is MOSV09/2026. The closing date is 4 January 2027. Applicants must use the new Z83 form and attach a detailed CV.",
+  "role": "The Operational Manager Gr1 specialty will be responsible for supervising the Hast programme, implementing and monitoring the national strategic plan on HIV, STI’s and TB, and ensuring the implementation of the PHC package and all applicable guidelines. They will also manage financial resources, execute disciplinary procedures, conduct staff orientation, maintain clinical competencies, and ensure client satisfaction through quality services. The role includes participating in multidisciplinary teams, conducting assessments, and managing administrative functions.",
+  "requirements": "Applicants must hold a Matric Certificate and a National Diploma or Degree in General Nursing. They must provide proof of current registration with SANC, including a 2027 receipt. A Diploma in Primary Health Care is also required. The candidate must have a minimum of 9 years of relevant nursing experience after registration, with at least 5 years in the specific specialty following a 1-year Post Basic qualification in the relevant field. Proof of previous and current work experience, endorsed and stamped by the HR office, must be included. A valid driver’s license and computer literacy are compulsory. Knowledge of nursing care procedures, disciplinary processes, and grievance procedures is required. The role demands leadership, organizational, decision-making, and problem-solving skills, as well as report writing, time management, and good communication, interpersonal relations, counselling, and conflict management skills. Knowledge of public service policies, Acts, and regulations, as well as HIV/AIDS and TB programmes, is also necessary. A Diploma in Nursing Management is an added advantage.",
+  "apply": "Applications should be sent to The Chief Executive Officer, Mosvold District Hospital, Private Bag X 2211, Ingwavuma, 3968. Include the reference number MOSV09/2026 and use the new Z83 form with a detailed CV. The closing date for applications is 4 January 2027.",
   "documents": [
    "Matric Certificate",
    "National Diploma / Degree in General Nursing",
@@ -27,5 +25,6 @@
    "Diploma in Nursing Management (added advantage)"
   ]
  },
+ "draft": null,
  "rules": 7
 }

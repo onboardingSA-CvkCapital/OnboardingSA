@@ -2,39 +2,25 @@
  "id": "PSV-2026-44-764",
  "hash": "04a390335afb0d82",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring two drivers. The posts are in Thohoyandou and Modimolle. The job involves driving vehicles to transport people and deliver items.",
-  "read_first": "Applicants must have a qualification at NQF Level 04. They must have a valid driver’s license with Professional Driving Permit (PDP). They must have between seven and twelve months driving experience.",
-  "duties": [
-   "Drive vehicles to transport people and deliver items.",
-   "Maintain the vehicle and report any defects.",
-   "Complete all required records and logs for the vehicle and goods."
-  ],
-  "requirements": [
-   "Qualification at NQF Level 04 as recognized by SAQA.",
-   "Valid driver’s license with Professional Driving Permit (PDP).",
-   "Seven (7) to twelve (12) months driving experience.",
-   "Knowledge of procedures to operate the motor vehicle.",
-   "Ability to complete logbooks.",
-   "Knowledge of consumables and basic services.",
-   "Knowledge of prescripts for the correct use of the motor vehicle.",
-   "Knowledge of procedures to maintain the vehicle.",
-   "Good communication skills.",
-   "Confidentiality.",
-   "Flexibility."
-  ],
+ "problems": [
+  "\"a qualification at NQF Level 04 as recognized by SAQA.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure in Limpopo is seeking two drivers to work in the Vhembe and Waterberg districts. These are permanent positions that involve driving light and medium motor vehicles to transport people and deliver items such as mail and documents.",
+  "role": "The driver will be responsible for operating motor vehicles to transport passengers and deliver goods. They will also perform routine maintenance on the vehicle and report any defects promptly. The role requires keeping accurate records and logs related to the vehicle and the items being transported.",
+  "requirements": "Applicants must have a qualification at NQF Level 04 as recognized by SAQA. They must also hold a valid driver’s license with a Professional Driving Permit (PDP). Seven to twelve months of driving experience is required. Knowledge of procedures to operate motor vehicles, including obtaining trip authorities, is necessary. Candidates must be able to complete logbooks, manage consumables and basic services, and follow prescripts for correct vehicle use. They should also know procedures to maintain the vehicle properly, maintain confidentiality, communicate effectively, and demonstrate good workmanship.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za. They may also hand deliver or post their applications to the Department of Public Works, Roads and Infrastructure. Addresses vary by district, including Private Bag X9490, Polokwane, 0700, or specific locations in different districts. Applications must include the new Z83 form and a detailed CV. Reference numbers to quote are S.4/3/2/151 and S.4/3/10/110. The closing date is 30 December 2026 at 16h30.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

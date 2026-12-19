@@ -3,22 +3,24 @@
  "hash": "f50ea237fb4a1702",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development in Limpopo is seeking four Control Animal Health Technicians to work in Sekhukhune East, Waterberg East, Vhembe Central and Vhembe Far North. These are permanent positions that involve providing animal health support services and managing disease control in line with relevant legislation.",
-  "role": "The Control Animal Health Technician will coordinate animal health regulatory services, manage the detection and control of diseases and zoonosis, and support the State Veterinarian in disease control and animal production. They will also collect samples, enforce laws, provide extension services to animal owners, and keep up to date with policies and technologies. Administrative tasks are also part of the role.",
-  "requirements": "Applicants must have a Grade 12 certificate and an NQF level 6 qualification in Animal Health, as recognised by SAQA. Current registration with the South African Veterinary Council as an Animal Health Technician is compulsory. A valid driver’s licence is required, except for people with disabilities. At least 3 years of relevant experience in animal health is needed. Knowledge of animal health acts, report writing skills, and understanding of animal diseases are required. Applicants must also have thorough knowledge of the Animal Disease Act, 1984, the Animal Identification Act, 2002, and the Meat Safety Act, 2000. Knowledge of international trade and associated legislations is also required.",
-  "apply": "Applicants must use the new Z83 form and attach a detailed CV. Those applying electronically should visit https://erecruitment.limpopo.gov.za and quote the relevant reference number. For printed applications, they should be sent to the specified addresses with the reference number included. The closing date is 21 December 2026 at 16:00 for walk-ins and 00:00 for online applications.",
+ "problems": [
+  "\"in Animal Health as recognised by SAQA. Current registration with\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development in Limpopo is seeking four Control Animal Health Technicians to work in Sekhukhune East, Waterberg East, Vhembe Central and Vhembe Far North. These are permanent positions that involve providing animal health support services across the province.",
+  "role": "The Control Animal Health Technician will coordinate animal health regulatory services, manage disease detection and control, and support the State Veterinarian. They will also collect samples, enforce laws, provide extension services to animal owners, and stay updated on relevant policies and technologies. Administrative tasks are also part of the role.",
+  "requirements": "Applicants must have a Grade 12 certificate along with a qualification at NQF level 6 in Animal Health, as recognised by SAQA. Current registration with the South African Veterinary Council as an Animal Health Technician is compulsory. A valid driver’s licence is required, except for individuals with disabilities. At least three years of relevant experience in animal health is needed. Knowledge of animal health-related acts, including the Animal Disease Act, 1984, the Animal Identification Act, 2002, and the Meat Safety Act, 2000, is essential. Report writing skills and understanding of international trade legislation are also required.",
+  "apply": "Applicants should use the new Z83 form and attach a detailed CV. Those applying electronically must visit https://erecruitment.limpopo.gov.za and quote the relevant reference number. Hard copy applications should be sent to the specified addresses, also quoting the reference number. The closing date is 21 December 2026 at 16:00 for walk-ins and 00:00 for online submissions.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ]
  },
- "draft": null,
- "rules": 7,
- "revalidated": "2026-12-19"
+ "rules": 7
 }

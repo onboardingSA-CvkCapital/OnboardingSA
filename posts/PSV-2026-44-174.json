@@ -3,22 +3,24 @@
  "hash": "89a656fdecf97cc6",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Office of the Chief Justice is seeking two Usher Messenger roles based in the Division of The High Court Durban, KwaZulu-Natal. These are permanent positions that involve supporting the smooth operation of courtrooms and assisting with administrative tasks related to court proceedings.",
-  "role": "The Usher Messenger will provide administrative support to judges and courtrooms, including escorting members of the bench, maintaining order in courtrooms, and ensuring the correct handling of court files. They will also assist with the organisation of court crews, the scheduling of court matters, and the distribution of court documents. The role requires ensuring that court records are properly maintained and that all necessary files are available for court sessions.",
-  "requirements": "Applicants must have a grade ten (10) or equivalent qualification at ABET level three (3) as recognised by SAQA. No experience is required for this role. A grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA, along with a valid driver’s license, is considered an added advantage. The role demands strong communication skills, both verbal and written, as well as problem-solving abilities. Candidates should also possess monitoring and analytical skills, computer literacy, and the ability to plan and organise tasks effectively. They must be client-oriented and focused on providing excellent customer service.",
-  "apply": "Interested candidates should apply by sending their applications via email to 2026/198/OCJ@judiciary.org.za. The reference number to include in the application is 2026/198/OCJ. The closing date for applications is 21 December 2026. Applicants are required to use the new Z83 form and attach a detailed CV.",
+ "problems": [
+  "\"grade twelve (12) certificate or equivalent qualification at NQF level\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Office of the Chief Justice is seeking two Usher Messenger roles based in the Division of The High Court Durban. These are permanent positions that involve supporting the smooth operation of courtrooms and assisting with administrative tasks related to court proceedings.",
+  "role": "The Usher Messenger will provide administrative support to judges and courtrooms, escort members of the bench, and ensure order is maintained during court sessions. They will also organise court crews, manage court files, and assist with scheduling court matters. The role requires maintaining records, distributing court documents, and ensuring the safety of court files.",
+  "requirements": "Applicants must have a grade ten (10) or equivalent qualification at ABET level three (3) as recognised by SAQA. No experience is required for this position. A grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA, along with a valid driver’s license, is an added advantage. The role demands strong communication skills, problem-solving abilities, and computer literacy. Candidates should also demonstrate monitoring and analytical skills, planning and organising capabilities, client orientation, and customer focus.",
+  "apply": "Applications should be sent via email to 2026/198/OCJ@judiciary.org.za. The reference number to quote is 2026/198/OCJ. The closing date for applications is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "new Z83 form",
    "detailed CV"
   ]
  },
- "draft": null,
- "rules": 7,
- "revalidated": "2026-12-19"
+ "rules": 7
 }

@@ -3,24 +3,22 @@
  "hash": "f111fef552c6ffc9",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "runs": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the requirements paragraph leaves out: 1-year, SAQA, BCEA, PFMA. Explain every requirement in the advert.",
-  "the email Jobs-CF15@labour.gov.za. is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Employment and Labour is seeking a Practitioner: Medical Payments to work at the Compensation Fund in Pretoria. This is a permanent position that involves handling medical payments and ensuring financial processes are correctly managed.",
-  "role": "The Practitioner: Medical Payments will be responsible for receiving and reviewing medical invoices to ensure they are processed accurately. They will also manage financial activities, authorise payments, and oversee resource management. The role requires attention to detail and the ability to work within a structured financial environment.",
-  "requirements": "Applicants must hold an undergraduate qualification at NQF Level 6 in fields such as Accounting, Finance, Informatics, Business Management, or Health-related disciplines like Nursing or Occupational Therapy. They should have at least one year of experience in financial services, medical aid, or claims processing. Knowledge of Compensation Fund objectives, biology, medical anatomy, and customer service principles is essential. Familiarity with COIDA medical tariffs, the Basic Conditions of Employment Act, and other relevant legislation is required. Skills in financial account management, digital systems, clinical risk mitigation, and quality assurance are compulsory. Experience with clinical coding and IT systems control designs is also needed.",
-  "apply": "Interested candidates should apply by sending their applications to Jobs-CF15@labour.gov.za. The reference number to include is HR 5/1/2/3/53. Applications must be submitted by 21 December 2026 at 16:00 for walk-ins or 23:59 for online submissions. Use the Z83 form and include a detailed CV.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Employment and Labour is seeking a Practitioner: Medical Payments to join their team in Pretoria, Gauteng. This is a permanent position that involves handling medical payments and related financial activities within the Compensation Fund.",
+  "role": "The Practitioner: Medical Payments will be responsible for receiving and reviewing medical invoices to ensure they are processed correctly. They will also conduct financial activities and authorise payments. The role includes managing resources and ensuring compliance with relevant legislative requirements.",
+  "requirements": "The candidate must hold an undergraduate qualification at NQF Level 6, as recognised by SAQA, in fields such as Accounting, Finance, Informatics, Business Management, or related disciplines. They must have at least one year of functional experience in financial services, medical aid, or claims processing. Knowledge of Compensation Fund objectives and business functions is compulsory, as is understanding of Biology and medical anatomy. They must also be familiar with the Batho Pele Principles, operations systems, and risk awareness. Knowledge of COIDA medical tariffs, the Basic Conditions of Employment Act (BCEA), and legislative requirements such as COIDA, the Public Service Act, PFMA, and National Treasury Regulations is required. Skills in clinical excellence, information analysis, financial account management, digital acumen, clinical risk mitigation, clinical coding, and quality assurance are essential.",
+  "apply": "Applications should be directed to Jobs-CF15@labour.gov.za with the reference number HR 5/1/2/3/53. The closing date is 21 December 2026 at 16:00 for walk-ins and 23:59 for online submissions. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ]
  },
+ "draft": null,
  "rules": 7
 }
