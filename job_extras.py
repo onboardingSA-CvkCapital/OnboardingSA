@@ -343,11 +343,33 @@ def similar(j, all_jobs, safe_id, group_for):
     return "".join(rows)
 
 
-def render_extras(j, all_jobs, safe_id, group_for, extra_docs=()):
+def _prose(html_items):
+    """List items as one paragraph of sentences: a page with our own post has no bullets."""
+    items = re.findall(r"<li[^>]*>(.*?)</li>", html_items, re.S)
+    return "<p>" + " ".join(x.strip() if re.search(r"[.!?]$|</a>$", x.strip()) else x.strip() + "." for x in items) + "</p>"
+
+
+def render_extras(j, all_jobs, safe_id, group_for, extra_docs=(), prose=False):
     src = source_of(j)
     pay = what_it_pays(j, src)
     g = guides(j, src)
     s = similar(j, all_jobs, safe_id, group_for)
+    if prose:
+        out = ['<section class="prep"><h2 class="prep-title">Before you apply</h2>']
+        out.append(f'<div class="prep-block"><h3>Steps</h3>{_prose(how_to_apply(j, src))}</div>')
+        if pay:
+            out.append(f'<div class="prep-block"><h3>What it pays</h3>{pay}</div>')
+        out.append(f'<div class="prep-block"><h3>Documents to have ready</h3>{_prose(documents(j, src, extra_docs))}</div>')
+        if g:
+            links = re.findall(r"<a [^>]*>.*?</a>", g)
+            out.append('<div class="prep-block"><h3>Read first</h3><p>Our guides that help with this post: ' +
+                       (", ".join(links[:-1]) + " and " + links[-1] if len(links) > 1 else links[0]) + ".</p></div>")
+        out.append('</section>')
+        if s:
+            rows = re.findall(r'<a href="([^"]+)"><span class="st">(.*?)</span><span class="sm">(.*?)</span></a>', s)
+            out.append('<section class="prep sim-wrap"><h2 class="prep-title">Similar jobs</h2>' +
+                       "".join(f'<p><a href="{h}">{t}</a>, {m}.</p>' for h, t, m in rows) + '</section>')
+        return "".join(out)
     out = ['<section class="prep"><h2 class="prep-title">Before you apply</h2>']
     out.append(f'<div class="prep-block"><h3>How to apply</h3><ol class="tl">{how_to_apply(j, src)}</ol></div>')
     out.append('<div class="prep-grid">')

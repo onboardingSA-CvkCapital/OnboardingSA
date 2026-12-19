@@ -17,7 +17,7 @@ import argparse, hashlib, json, os, re, sys, time, urllib.request
 
 MODEL = os.environ.get("POST_MODEL", "qwen3:8b")
 OLLAMA = os.environ.get("OLLAMA_URL", "http://localhost:11434")
-RULES_VERSION = 5   # raise when the checks change, so earlier failures are checked again under the new rules
+RULES_VERSION = 6   # 6: paragraphs only, every requirement explained, what the advert leaves unclear   # raise when the checks change, so earlier failures are checked again under the new rules
 POSTS = "posts"
 OUT = os.environ.get("POSTS_OUT", POSTS)     # each runner writes only its own new files here
 RETRIES = 2
@@ -25,26 +25,28 @@ MAX_SECONDS = int(os.environ.get("MAX_SECONDS", str(5 * 3600)))   # stop cleanly
 BANNED = ["exciting", "dynamic", "amazing", "opportunity awaits", "passionate", "thrilled", "fast-paced",
           "look no further", "dream job", "don't miss", "—", "–"]
 
-RULES = """You rewrite one South African job advert into a short, clear post for job seekers.
+RULES = """You write one South African job advert as an original OnboardingSA job post for job seekers.
 
 Facts:
 - Use ONLY facts stated in the advert. Never add pay, dates, benefits, places, years, qualifications or duties that are not in it.
-- Copy every number, date, amount, qualification name, registration body and acronym exactly as the advert writes it.
-- If the advert does not say something, leave it out. Do not guess.
-- Requirements come only from what the advert says applicants must have. Documents that shortlisted candidates must bring later (for example copies of an ID or a driver's licence) are NOT requirements. Never call something required if the advert says it is an advantage.
+- Copy every number, date, amount, qualification name, NQF level, licence code, registration body, acronym, reference number, address and email exactly as the advert writes it.
+- If the advert does not say something, do not guess: say in "unclear" that the advert does not say it.
+- Requirements come only from what the advert says applicants must have. Documents that shortlisted candidates bring later are not requirements. Never call something required if the advert says it is an advantage or preferred.
 
 Style:
-- Plain South African English. Short sentences. Rewrite in your own plain words; do not copy the advert's sentences.
+- Write everything in your own words, as flowing paragraphs. Never copy a sentence or a long phrase from the advert.
+- No bullet points, no numbered lists, no tables, no headings, no line that starts with a dash or a star.
+- Plain South African English. Short, clear sentences. Write about the employer in the third person.
 - No hype words: exciting, dynamic, amazing, opportunity awaits, passionate, thrilled, fast-paced.
 - Never use the characters — or –.
-- Write about the employer in the third person, for example "Heineken asks for..." or "The advert says...".
 
-Return JSON only, with exactly these keys:
-"intro": 2 sentences. Who is hiring, for which post, where, and what the job is about.
-"read_first": 1 or 2 sentences with the conditions that decide who can apply: minimum qualification, years of experience, compulsory registration, licence, where you must live, age. Include every compulsory registration. If the advert contradicts itself, say so plainly.
-"duties": up to 10 short action lines in plain words, each starting with a verb.
-"requirements": every requirement in the advert, none left out, in short plain lines (up to 16). Keep each qualification, NQF level, number of years, licence code and registration body exactly as written, and keep the words "advantage" or "preferred" where the advert uses them.
-"documents": list of the documents the advert asks applicants to send or bring (for example a CV, certified copies, a Z83 form, a licence). Only documents the advert names. Empty list if it names none."""
+Return JSON only, with exactly these keys, each a string:
+"intro": one paragraph of 2 or 3 sentences: who is hiring, for which post, where, and what kind of work it is.
+"role": one paragraph of 3 to 6 sentences explaining what the person in this post will do day to day.
+"requirements": one or two paragraphs that explain EVERY requirement in the advert, none left out: each qualification, NQF level, number of years and kind of experience, licence and code, registration, knowledge and skill. Say plainly which are compulsory and which are only an advantage, and what each one means for someone deciding whether to apply.
+"unclear": one paragraph that points out what the advert leaves unclear or does not say (for example the pay, the exact place of work, the licence code, whether experience must come after the qualification, contract length, or how to apply), so readers know what to check in the official advert. Only real gaps; do not invent problems.
+"apply": one paragraph on how and where to apply and by when, with the reference number, email, address or portal exactly as the advert gives them. If the advert gives none, say to apply through the official advert.
+"documents": a JSON list of the documents the advert asks applicants to send. Empty list if it names none."""
 
 
 def page_id(jid):
@@ -80,10 +82,25 @@ def _norm(s):
 LIMITS = {"duties": 10, "requirements": 16, "mistakes": 3, "documents": 8}
 
 
+PARAS = ("intro", "role", "requirements", "unclear", "apply")
+
+
 def tidy(post):
-    """Lists sent as one string become lists; long lists are cut to the limits."""
+    """A paragraph post (rules 6): paragraph fields stay strings, sent lists are joined into prose.
+    An older list post is left as it was written."""
     if not isinstance(post, dict):
         return {}
+    if "role" in post:
+        for k in PARAS:
+            v = post.get(k)
+            if isinstance(v, list):
+                v = " ".join(str(x).strip() for x in v)
+            if isinstance(v, str):
+                post[k] = re.sub(r"[ \t]+", " ", re.sub(r"\n{3,}", "\n\n", v)).strip()
+        if isinstance(post.get("documents"), str):
+            post["documents"] = [x.strip(" -*\u2022") for x in post["documents"].split("\n") if x.strip(" -*\u2022")]
+        post["documents"] = [str(x) for x in (post.get("documents") or [])][:8]
+        return post
     for k, n in LIMITS.items():
         v = post.get(k)
         if isinstance(v, str):
@@ -101,8 +118,73 @@ def tidy(post):
     return post
 
 
+def copied(post, src, n=10):
+    """Runs of n words the post takes word for word from the advert. A run made mostly of names, numbers and
+    qualification titles (capitalised words, NQF levels, references) is a fact that must be exact, not copying."""
+    words = lambda t: re.findall(r"[A-Za-z0-9'’/&().-]+", t)
+    adv = " ".join(w.lower() for w in words(src))
+    out = []
+    for k in PARAS:
+        ws = words(str(post.get(k) or ""))
+        for i in range(len(ws) - n + 1):
+            run = ws[i:i + n]
+            if sum(1 for w in run if w[:1].isupper() or re.search(r"\d|/", w)) >= n * 0.5:
+                continue
+            if " " + " ".join(w.lower() for w in run) + " " in " " + adv + " ":
+                out.append(" ".join(run))
+                break
+    return out
+
+
 def check(post, src):
     """Problems that make a post unusable. Empty list means it passed."""
+    probs = []
+    if "role" not in post:
+        return ["written in the old list format, not as paragraphs"]
+    for k in PARAS:
+        if not isinstance(post.get(k), str) or len(post[k].split()) < (15 if k in ("unclear", "apply") else 25 if k != "intro" else 15):
+            probs.append(f'"{k}" is missing or too short')
+        elif re.search(r"(?m)^\s*(?:[-*\u2022]|\d+[.)])\s|\|", post[k]):
+            probs.append(f'"{k}" has a list or a table: write it as paragraphs')
+    if probs:
+        return probs
+    for run in copied(post, src):
+        probs.append(f'"{run}" is copied from the advert: say it in your own words')
+    m = re.search(r"\nREQUIREMENTS:\n(.*)$", src, re.S)
+    lost = requirements_kept([post["requirements"]], m.group(1) if m else "")
+    if lost:
+        probs.append("the requirements paragraph leaves out: " + ", ".join(lost[:8]) + ". Explain every requirement in the advert.")
+    post.setdefault("documents", [])
+    text = re.sub(r"\b(Z83|CV|CVs|ID)\b", " ", json.dumps(facts_only(post), ensure_ascii=False))
+    sents = re.split(r"(?<=[.\n])\s", src)
+    for m in re.finditer(r"\bregist\w*\s+(?:with|at|by)\s+(?:the\s+)?([^.,;\"]+)", text, re.I):
+        toks = [t for t in re.findall(r"[A-Za-z]+", m.group(1)) if t[0].isupper()]
+        if toks and not any(re.search(r"regist", x, re.I) and any(t.lower() in x.lower() for t in toks) for x in sents):
+            probs.append(f'"{m.group(0).strip()}": the advert does not ask for this registration')
+    return probs + facts_check(text, src)
+
+
+def facts_check(text, src):
+    probs = []
+    nsrc = _norm(src)
+    for n in set(re.findall(r"\d[\d,\s]*\d|\d", text)):
+        if _norm(n) not in nsrc:
+            probs.append(f"the number {n.strip()} is not in the advert")
+    for a in set(re.findall(r"\b[A-Z][A-Z0-9]{1,6}\b", text)):
+        if a not in src:
+            probs.append(f"{a} is not in the advert")
+    for e in set(re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", text)):
+        if e.lower() not in src.lower():
+            probs.append(f"the email {e} is not in the advert")
+    low = text.lower()
+    for w in BANNED:
+        if w in low and w not in src.lower():
+            probs.append(f'do not use "{w}"')
+    return probs
+
+
+def check_v5(post, src):
+    """The list-format checks (rules 5), kept for reference."""
     probs = []
     need = {"intro": str, "read_first": str, "duties": list, "requirements": list}
     for k, t in need.items():

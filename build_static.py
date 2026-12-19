@@ -284,8 +284,10 @@ def our_post(j):
     from write_posts import load, advert_hash
     rec = load(j.get("id", ""))
     if rec and rec.get("verified") and rec.get("post") and rec.get("hash") == advert_hash(j):
-        from write_posts import tidy
+        from write_posts import tidy, check, advert
         post = tidy(dict(rec["post"]))
+        # rules 6: the page is our own paragraphs only. A list post from before is not a finished post.
+        return post if "role" in post and not check(dict(post), advert(j)) else None
         # Only when the advert itself lists requirements and duties: with nothing to go on, the model invents them.
         if len((j.get("requirements") or "").split()) < 15 or len(post.get("duties") or []) < 2:
             return None
@@ -543,7 +545,7 @@ def render(j):
     else:
         avatar=f'<div class="avatar{gold}">{ini}</div>'
     # meta description
-    body_txt=(j.get("about_role","") or j.get("responsibilities","") or j.get("requirements",""))
+    body_txt=(post["intro"] if post else (j.get("about_role","") or j.get("responsibilities","") or j.get("requirements","")))
     metadesc=esc((f"{j.get('job_title','')} at {j.get('employer','')}. " + body_txt)[:155])
     # schema
     region=j.get("province","")
@@ -552,8 +554,7 @@ def render(j):
     schema={
         "@context":"https://schema.org/","@type":"JobPosting",
         "title":j.get("job_title",""),
-        "description":(" ".join([post["intro"], post["read_first"], "Duties: "+"; ".join(post["duties"]),
-                                 "Requirements: "+"; ".join(post["requirements"])]+apply_lines(j)) if post else
+        "description":(" ".join(post[k] for k in ("intro", "role", "requirements", "apply")) if post else
                        (j.get("about_role","")+" "+j.get("responsibilities","")+" "+j.get("requirements","")).strip()) or j.get("job_title",""),
         "datePosted":j.get("posted_date","") or TODAY_ISO,
         "validThrough":j.get("closing_date","") or None,
@@ -569,11 +570,9 @@ def render(j):
     schema_json=json.dumps(schema, ensure_ascii=False)
 
     # thin pages (little unique content) get noindex and are left out of the sitemap
-    if post:
-        unique_words=len(" ".join([post["intro"], post["read_first"]]+post["duties"]+post["requirements"]).split())
-    else:
-        unique_words=len((f"{j.get('about_role','')} {j.get('responsibilities','')} {j.get('requirements','')}").split())
-    is_thin = unique_words < THIN_WORDS or not (to_list(j.get("responsibilities")) or to_list(j.get("requirements")))
+    # a page is indexed only with a finished OnboardingSA post for its current advert; the employer's text alone is not
+    unique_words=len(" ".join(post[k] for k in ("intro", "role", "requirements", "unclear", "apply")).split()) if post else 0
+    is_thin = not post or unique_words < THIN_WORDS
     robots = '<meta name="robots" content="noindex,follow">\n' if is_thin else ''
 
     head=HEAD.format(title=title, employer=employer, metadesc=metadesc,
@@ -613,24 +612,13 @@ def render(j):
                  f'OnboardingSA never charges you and never collects your application.</p>') if apply_url else ""
 
     sections=""
+    paras=lambda t: "".join(f"<p>{esc(x.strip())}</p>" for x in re.split(r"\n\s*\n|\n", t) if x.strip())
     if post:
-        sections+=(f'<div class="section"><p>{esc(post["intro"])}</p>'
-                   f'<p><strong>Read this first:</strong> {esc(post["read_first"])}</p></div>')
-        sections+='<div class="section"><h2>What the role involves</h2><ul>'+li_items(post["duties"])+'</ul></div>'
-        # the advert's own requirement lines, all of them: the written post shortens lists and once left out a
-        # required driver's licence. Its own list is used only when the advert gave none.
-        # the rewritten requirements, when they keep every qualification, level, year, licence and registration of
-        # the advert's own list; otherwise the advert's list as published
-        from write_posts import requirements_kept
-        adv_reqs=to_list(j.get("requirements"))
-        use_post=post.get("requirements") and not requirements_kept(post["requirements"], j.get("requirements") or "")
-        sections+='<div class="section"><h2>Requirements</h2><ul>'+li_items(post["requirements"] if use_post else (adv_reqs or post["requirements"]))+'</ul></div>'
-        how=apply_lines(j)
-        if how:
-            sections+='<div class="section"><h2>How to apply</h2>'+"".join(f'<p>{esc(l)}</p>' for l in how)+'</div>'
-        # the post's own document list is merged into "Documents to have ready" below, so a page has one list
-        # "Common application mistakes" and "About the employer" are not shown: in checks the model wrote
-        # nonsense advice and invented company facts (for example AECI "in construction and manufacturing").
+        sections+=f'<div class="section">{paras(post["intro"])}</div>'
+        sections+=f'<div class="section"><h2>What the job involves</h2>{paras(post["role"])}</div>'
+        sections+=f'<div class="section"><h2>What you need</h2>{paras(post["requirements"])}</div>'
+        sections+=f'<div class="section"><h2>What the advert leaves unclear</h2>{paras(post["unclear"])}</div>'
+        sections+=f'<div class="section"><h2>How to apply</h2>{paras(post["apply"])}</div>'
     elif j.get("about_role"):
         sections+=f'<div class="section"><h2>About the role</h2><p>{esc(j.get("about_role"))}</p></div>'
     resp=[] if post else to_list(j.get("responsibilities"))   # the post already covers the duties
@@ -659,7 +647,7 @@ def render(j):
 
     from job_extras import render_extras
     extras=render_extras(j, ALL_JOBS, lambda i: re.sub(r'[^A-Za-z0-9_\-]', '-', i or ''), group_for,
-                         extra_docs=(post or {}).get("documents") or [])
+                         extra_docs=(post or {}).get("documents") or [], prose=bool(post))
     grp=group_for(j.get("employer"))
     more=(f'<div class="section"><a href="../employers/{grp["slug"]}.html" style="font-family:Poppins;font-weight:600;font-size:14.5px;color:var(--navy)">'
           f'See all {esc(grp["short"])} jobs →</a></div>') if grp else ""
