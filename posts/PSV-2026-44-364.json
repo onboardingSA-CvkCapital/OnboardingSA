@@ -4,23 +4,21 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
-  "the requirements paragraph leaves out: 1 Year. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is seeking a Tractor Driver Operator to work at Glen Farm in the Free State province. This is a permanent position that involves operating tractors and various farming equipment to support agricultural activities.",
-  "role": "The Tractor Driver Operator will be responsible for operating tractors with different implements to carry out tasks such as land cultivation, planting, tillage, harvesting, and transportation of goods. They will also perform duties like mowing lawns, applying pesticides and fertilizers, irrigation and maintenance, firefighting, cleaning ditches, and fencing. Additional responsibilities include vehicle maintenance, administrative support, and ensuring the proper reporting of vehicle defects.",
-  "requirements": "Applicants must have basic education at ABET level 2, which covers literacy and numeracy. A valid driver’s license with code EC1 and PDP is required. The candidate must also have at least one year of relevant experience in the field. These are all compulsory requirements for the role. The tractor driver will need to be capable of operating various implements and machinery, as well as performing routine vehicle maintenance tasks.",
-  "apply": "Applicants should apply through the e-Recruitment System by visiting the online link https://www.erecruitment.fs.gov.za. They must submit their applications via the online link and include the reference number from the official advert, which starts with TD/FARM. The closing date is 23 December 2026 at 16h00. Applicants are required to use the new Z83 form and attach a detailed CV.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is seeking a Tractor Driver Operator to work at Glen Farm. This is a permanent position based in the Free State province, involving a range of farming and maintenance activities.",
+  "role": "The Tractor Driver Operator will be responsible for operating tractors and various implements to carry out tasks such as land cultivation, planting, tillage, harvesting, and transportation of goods. They will also perform mowing, pesticide and fertilizer application, irrigation, firefighting, ditch cleaning, and fencing. Additional duties include vehicle maintenance, administrative support, and reporting defects to the Mechanical Workshop.",
+  "requirements": "Applicants must have basic education at ABET level 2, which covers literacy and numeracy. A valid driver’s license with Code EC1 and PDP is compulsory. One year of appropriate experience is required. These qualifications and experience ensure the candidate can safely and effectively operate the machinery and perform the necessary tasks.",
+  "apply": "Applications must be submitted via the e-Recruitment System at https://www.erecruitment.fs.gov.za. Applicants should quote the reference number from the official advert, which starts with TD/FARM. The closing date is 23 December 2026 at 16h00. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

@@ -2,51 +2,25 @@
  "id": "PSV-2026-44-303",
  "hash": "f1c4dcbbbd535652",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "the number 65 is not in the advert",
-  "the number 18 is not in the advert",
-  "\"Registration with the Public Service Commission is compulsory\": the advert does not ask for this registration"
+  "\"system is available 24/7 and closes at 23 59 on\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 5 years, 3 years, MFMA. Explain every requirement in the advert."
  ],
  "post": null,
  "draft": {
-  "intro": "The Provincial Treasury (Eastern Cape) is hiring two Deputy Directors for Municipal Supply Chain Management. These are permanent posts based in Joe Gqabi and OR Tambo. The role involves monitoring and improving supply chain management in municipalities.",
-  "read_first": "Applicants must have a degree at NQF level 7 in Supply Chain Management, Law or Commerce. They must have at least 5 years’ experience in supply chain management, with 3 years at an Assistant Director level. Registration with the Public Service Commission is compulsory. Applicants must live in the Eastern Cape. They must be between 18 and 65 years old.",
-  "duties": [
-   "Monitor compliance with supply chain management regulations.",
-   "Evaluate and report on municipal supply chain processes.",
-   "Support municipalities in identifying irregular expenditure.",
-   "Review and report on contract management.",
-   "Provide guidance on supply chain policies.",
-   "Monitor SCM systems and processes.",
-   "Assist with implementing infrastructure delivery management systems.",
-   "Assess budget and procurement plans.",
-   "Provide advice on SCM issues.",
-   "Monitor and report on remedial actions."
-  ],
-  "requirements": [
-   "Degree (NQF level 7 as recognised by SAQA) in Supply Chain Management/Law/Commerce.",
-   "At least 5 years’ work experience in Supply Chain Management and proven experience related to main objectives/outputs of the post of which 3 years should be at an Assistant Director /Junior Management level.",
-   "Previous experience in monitoring or working in municipal environment is essential.",
-   "In-depth understanding of legislative framework that governs the Public Service.",
-   "Risk Management policies and practices.",
-   "Supply chain management policies and practices.",
-   "Asset Management policies and practices.",
-   "Departmental policies and procedures.",
-   "Understanding local government budgeting, monitoring and reporting system.",
-   "Understanding of local government financial regulatory framework.",
-   "Proven knowledge on local government legislation.",
-   "Knowledge of Policy analysis and developments."
-  ],
+  "intro": "The Provincial Treasury (Eastern Cape) is seeking two Deputy Directors for Municipal Supply Chain Management posts to be based in Joe Gqabi and OR Tambo. These are permanent roles focused on enhancing, monitoring, and enforcing transparent and effective supply chain management practices within municipalities.",
+  "role": "The Deputy Directors will be responsible for monitoring and evaluating compliance with supply chain management regulations, ensuring adherence to the Municipal Finance Management Act and related frameworks. They will support municipalities in implementing systems to identify irregular expenditure, review and report on contract management, and provide guidance on improving supply chain processes. The role also involves conducting assessments, investigations, and site visits, as well as facilitating training and forums to strengthen supply chain management across delegated municipalities.",
+  "requirements": "Applicants must hold a degree (NQF level 7) in Supply Chain Management, Law, or Commerce as recognised by SAQA. They must have at least five years of work experience in supply chain management, with a minimum of three years at an Assistant Director or Junior Management level. Previous experience in a municipal environment is essential. Required skills include a deep understanding of legislative frameworks governing the public service, risk management, supply chain management, asset management, and local government financial regulations. Knowledge of the Municipal Finance Management Act, Preferential Procurement Policy Framework Act (PPPFA), and the Broad Based Black Economic Empowerment Act (BBBEE) BEE Code of Good Practice is also necessary. Additional competencies include strategic planning, project management, financial management, and technical report writing.",
+  "apply": "Applications must be submitted via the provincial e-recruitment system at https://ecprov.gov.za or https://erecruitment.ecotp.gov.za. The system is available 24/7 and closes at 23:59 on 21 December 2026. Use the Z83 form and attach a detailed CV. Reference numbers PT 01/12/2026 and PT 02/12/2026 must be quoted. E-mailed, faxed, or posted applications will not be accepted. For application-related enquiries, contact the specified contact person.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "rules": 4
+ "rules": 7
 }

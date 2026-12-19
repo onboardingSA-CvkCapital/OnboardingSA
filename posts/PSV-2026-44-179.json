@@ -4,22 +4,21 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
-  "the requirements paragraph leaves out: 5 years. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
-  "intro": "Statistics South Africa is seeking a Director for Multi-Dimensional Poverty Statistics to be based at the Head Office. This is a permanent position offering a salary of R1,317,384 per year. The role involves managing the development of poverty data and ensuring the production of relevant statistical products.",
-  "role": "The Director will oversee the creation of multidimensional poverty data items and indicators. They will also manage training and quality assurance for poverty-related content. The role includes producing poverty statistics, addressing stakeholder needs, and developing policies and procedures. The individual will be responsible for managing staff and other resources effectively.",
-  "requirements": "The candidate must hold a Bachelor’s degree or NQF 7 qualification in Statistics, Economics, Econometrics, Demography, Development Studies, or a related field. They should have training in MS Office Suite, STATA, SAS, or other statistical analysis software. Five years of experience at a middle or senior managerial level in data analysis and report writing is required. Knowledge of Mathematics, Statistics, Econometrics, Economics, Development Studies, Demography, and Population Studies is compulsory. Familiarity with the Alkire-Foster methodology for multidimensional poverty computation is necessary. Understanding of the Statistical Value Chain and business-mapping processes within the organisation is also required. Knowledge of statistical standards across the survey value chain is essential. The role demands strong analytical, numeric, and report writing skills, along with basic programming abilities. The candidate must possess conceptualisation, interpretation, and presentation skills. Planning, time management, and interpersonal skills are also required. The individual should be an innovative and analytical thinker with good communication abilities and the capacity to work effectively with team members.",
-  "apply": "Applications must be submitted online via the link provided: www.statssa.gov.za/recruitment. The reference number to quote is 01/12/26HO. Applicants should use the new Z83 form and attach a detailed CV. The closing date for applications is 21 December 2026.",
+ "problems": [],
+ "post": {
+  "intro": "Statistics South Africa is seeking a Director for Multi-Dimensional Poverty Statistics to work at the Head Office. This is a permanent position that involves managing the creation and use of data related to multidimensional poverty. The role requires a strong background in statistics and economics, with a focus on developing and implementing poverty measurement strategies.",
+  "role": "The Director will oversee the development of data items and indicators for multidimensional poverty. They will also manage training and quality control for poverty-related data. The role includes producing poverty-related products and handling requests from stakeholders. The Director will be responsible for creating policies, managing staff, and ensuring that all processes align with statistical standards and organizational goals.",
+  "requirements": "The candidate must hold a Bachelor’s degree or equivalent at NQF level 7 in Statistics, Economics, Econometrics, Demography, or Development Studies. They should have training in software such as MS Office Suite, STATA, SAS, or other statistical analysis tools. Five years of experience in a middle or senior managerial role, specifically in data analysis and report writing, is required. Knowledge in Mathematics, Statistics, Econometrics, Economics, Development Studies, Demography, and Population Studies is essential. The candidate must also understand the Alkire-Foster methodology for calculating multidimensional poverty and the Statistical Value Chain or business-mapping process within the organization. They should be familiar with statistical standards across the survey value chain. Required skills include analytical and numeric abilities, report writing, basic programming, conceptual thinking, interpretation, presentation, planning, time management, innovation, communication, teamwork, consistency, commitment, strategy, and organization.",
+  "apply": "Interested candidates should apply online via the provided link: www.statssa.gov.za/recruitment. Applications must include the reference number 01/12/26HO. The closing date for submissions is 21 December 2026. Applicants are required to use the new Z83 form and attach a detailed CV.",
   "documents": [
+   "Z83 form",
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7,
+ "revalidated": "2026-12-19"
 }

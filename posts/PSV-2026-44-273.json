@@ -2,42 +2,24 @@
  "id": "PSV-2026-44-273",
  "hash": "2806d99798967567",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A Senior/Grade 12 certificate will serve as an added advantage.",
-  "not supported by the advert: A valid driver’s license will be added advantage.",
-  "not supported by the advert: Note: Candidates may be subjected to a skills and knowledge test. Please be advised that the office will transition to an SANWRI agency, preference will be given to candidates from the geographical area."
+  "\"Candidates may be subjected to a skills and knowledge test.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 1 year. Explain every requirement in the advert."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Water and Sanitation is hiring a General Stores Assistant in Potchefstroom. The job involves managing stock, ensuring safe storage, and supporting operations.",
-  "read_first": "Applicants must have a relevant NQF Level 1. One year experience in a store’s or warehouse environment is needed. Preference is given to candidates from the geographical area.",
-  "duties": [
-   "Receive and distribute stock and materials",
-   "Manage stock issuing and control",
-   "Maintain accurate documentation and reporting",
-   "Ensure safe and organised storage",
-   "Coordinate stock logistics and support operations"
-  ],
-  "requirements": [
-   "A relevant NQF Level 1",
-   "1 year experience in a store’s/warehouse environment",
-   "Knowledge of health and safety procedures",
-   "Knowledge of stores maintenance, receiving and issuing practices",
-   "Basic understanding of Government legislation",
-   "Good written and verbal communication skills",
-   "Ability to work under supervision",
-   "Ability to work independently, in a team and under pressure"
-  ],
+  "intro": "The Department of Water and Sanitation is seeking a General Stores Assistant to work in Potchefstroom, North West. This is a permanent position that involves managing stock and supporting operations within the Water Resource Infrastructure Operations and Maintenance Directorate.",
+  "role": "The General Stores Assistant will be responsible for receiving and distributing stock and materials, managing stock issuing and control, maintaining accurate documentation and reporting, ensuring safe and organised storage, and coordinating stock logistics to support operations.",
+  "requirements": "The candidate must have a relevant NQF Level 1 qualification. A Senior/Grade 12 certificate is an added advantage. One year of experience in a store’s or warehouse environment is required. Knowledge of health and safety procedures is compulsory. The candidate must also have knowledge of stores maintenance, receiving and issuing practices. A basic understanding of Government legislation is necessary. Good written and verbal communication skills are required. The ability to work under supervision, independently, in a team, and under pressure is essential. A valid driver’s license is an added advantage.",
+  "apply": "Applications must be submitted online via the link https://erecruitment.dws.gov.za/. Include the reference number 211226/38 when applying. The closing date is 21 December 2026. Use the new Z83 form and attach a detailed CV. Candidates may be subjected to a skills and knowledge test.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "rules": 4
+ "rules": 7
 }

@@ -20,7 +20,7 @@ OLLAMA = os.environ.get("OLLAMA_URL", "http://localhost:11434")
 RULES_VERSION = 7   # 6: paragraphs only; 7: no gaps paragraph   # raise when the checks change, so earlier failures are checked again under the new rules
 POSTS = "posts"
 OUT = os.environ.get("POSTS_OUT", POSTS)     # each runner writes only its own new files here
-RETRIES = 2
+RETRIES = 4
 MAX_SECONDS = int(os.environ.get("MAX_SECONDS", str(5 * 3600)))   # stop cleanly before GitHub's 6 hour limit
 BANNED = ["exciting", "dynamic", "amazing", "opportunity awaits", "passionate", "thrilled", "fast-paced",
           "look no further", "dream job", "don't miss", "—", "–"]
@@ -129,7 +129,7 @@ def copied(post, src, n=10):
             run = ws[i:i + n]
             if sum(1 for w in run if w[:1].isupper() or re.search(r"\d|/", w)) >= n * 0.5:
                 continue
-            if re.search(r"Z83|\bCV\b|Street|Private|Bag|Road|corner|Building|Floor|Office|Avenue|Drive|@|http|www", " ".join(run), re.I):
+            if re.search(r"Z83|\bCV\b|certified|Senior Certificate|identity|Street|Private|Bag|Road|corner|Building|Floor|Office|Avenue|Drive|@|http|www", " ".join(run), re.I):
                 continue                               # how to apply: the form, the address and the email must be exact
             if " " + " ".join(w.lower() for w in run) + " " in " " + adv + " ":
                 out.append(" ".join(run))
@@ -152,7 +152,7 @@ def check(post, src):
     for run in copied(post, src):
         probs.append(f'"{run}" is copied from the advert: say it in your own words')
     m = re.search(r"\nREQUIREMENTS:\n(.*)$", src, re.S)
-    lost = requirements_kept([post["requirements"]], m.group(1) if m else "")
+    lost = requirements_kept([post[k] for k in ("intro", "role", "requirements") if post.get(k)], m.group(1) if m else "")
     if lost:
         probs.append("the requirements paragraph leaves out: " + ", ".join(lost[:8]) + ". Explain every requirement in the advert.")
     post.setdefault("documents", [])
@@ -232,8 +232,18 @@ ACRONYM = re.compile(r"\b(?:[A-Z]{3,6}|EB|C1|EC)\b")
 SKIP_TERMS = {"CV", "ID", "Z83", "NB", "AND", "THE", "FOR", "WITH", "SMS", "PERSAL"}
 
 
+NUM_WORDS = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7", "eight": "8",
+             "nine": "9", "ten": "10", "twelve": "12", "fifteen": "15", "twenty": "20"}
+CAPS_WORDS = {"KINDLY", "NOTE", "NOTES", "PLEASE", "ONLY", "MUST", "APPLY", "WILL", "NOT", "ALL", "ARE", "BE", "YOUR",
+              "MAY", "SHALL", "ANY", "ONE", "TWO", "ALSO", "EACH", "WHO", "HAVE", "HAS", "THIS", "THAT", "FROM", "INTO",
+              "DUTIES", "POST", "POSTS", "CLOSING", "DATE", "ENQUIRIES", "REQUIREMENTS", "APPLICATIONS", "CENTRE",
+              "SALARY", "PLUS", "AND", "OR", "NURSE", "NURSES", "HOSPITAL", "CLINIC", "DISTRICT", "OFFICE", "OFFICER", "SENIOR", "GENERAL"}
+
+
 def _key(t):
-    t = re.sub(r"licen[cs]e", "licence", t.lower())
+    t = t.lower()
+    t = re.sub(r"\b(" + "|".join(NUM_WORDS) + r")\b", lambda m: NUM_WORDS[m.group(1)], t)   # "five years" is "5 years"
+    t = re.sub(r"licen[cs]e", "licence", t)
     return re.sub(r"[\s-]+|\bto\b|\blevel\b", "", t)
 
 
@@ -245,8 +255,10 @@ def requirements_kept(post_reqs, advert_reqs):
     lost = []
     for m in list(KEY_TERMS.finditer(advert_reqs or "")) + list(ACRONYM.finditer(advert_reqs or "")):
         t = m.group(0)
-        if t.upper() in SKIP_TERMS:
+        if t.upper() in SKIP_TERMS or t in CAPS_WORDS:
             continue
+        if t.isupper() and len(t) > 3 and t.lower() in (advert_reqs or "").lower().replace(t.lower(), "", 1):
+            continue                                   # an ordinary word the advert also writes in small letters
         if _key(t) not in have and t not in lost:
             lost.append(t)
     return lost
@@ -360,9 +372,6 @@ def load(jid):
         return None
 
 
-MAX_RUNS = 5   # a post that fails is written again in later runs, up to this many runs for the same advert
-
-
 def pending(jobs):
     out, seen = [], set()
     for j in jobs:
@@ -377,9 +386,6 @@ def pending(jobs):
         if old and old.get("hash") == advert_hash(j):
             if old.get("verified") and not check(tidy(dict(old.get("post") or {})), advert(j)):
                 continue                               # written and checked for this exact advert
-            if old.get("failed") and not old.get("model_error") and old.get("rules", 1) >= RULES_VERSION \
-                    and old.get("runs", 1) >= MAX_RUNS:
-                continue                               # failed its checks in MAX_RUNS runs for this advert; stop trying
         out.append(j)
     out.sort(key=lambda j: j.get("posted_date") or "", reverse=True)   # newest first
     return out
@@ -402,8 +408,8 @@ def revalidate(jobs):
         cand = tidy(dict(cand))
         probs = check(cand, src)
         if not stale:
-            probs += [p for p in r.get("problems", []) if not (p.startswith("not supported by the advert: ")
-                                                                and _overlap(p[29:], src) >= 0.8)]
+            probs += [p for p in r.get("problems", []) if p.startswith("not supported by the advert: ")
+                      and _overlap(p[29:], src) < 0.8]        # the fixed checks were just run again; keep only the reader's flags
         if probs:
             continue
         r.update(hash=advert_hash(j), post=cand, draft=None, verified=True, failed=False, problems=[],

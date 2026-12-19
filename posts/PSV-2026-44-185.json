@@ -2,41 +2,24 @@
  "id": "PSV-2026-44-185",
  "hash": "bc2b69f93638c2af",
  "model": "qwen3:8b",
- "written": "2026-12-18",
+ "written": "2026-12-19",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "do not use \"dynamic\""
  ],
  "post": null,
  "draft": {
-  "intro": "Statistics South Africa is hiring an Assistant Director: Census Content & Population Development. The post is based in Pretoria, Gauteng, and is permanent.",
-  "read_first": "Applicants must have a Bachelor’s Degree/NQF 7 in Demography/Population Studies/Economics/Geography. They must have 3-4 years’ experience in Statistics/Population. Registration with the General Statistics Council is compulsory.",
-  "duties": [
-   "Coordinate the development of Census/Community Survey data collection tools.",
-   "Validate Census and Community Survey products.",
-   "Coordinate and review emerging issues from Censuses.",
-   "Conduct process mapping and project planning.",
-   "Supervise staff."
-  ],
-  "requirements": [
-   "Bachelor’s Degree/NQF 7 in Demography/Population Studies/Economics/Geography.",
-   "Training in report writing and presentation development using AI. 3-4 years’ experience in Statistics/Population.",
-   "Knowledge of Demographic processes and Population.",
-   "Analytical skills in using SAS enterprise guide/SPSS and STATA.",
-   "Technical skill in data management including quality management procedures such as editing and evaluation.",
-   "Interpersonal communication.",
-   "Team work.",
-   "Leadership.",
-   "Problem solving."
-  ],
+  "intro": "Statistics South Africa is seeking an Assistant Director for Census Content & Population Development based at the Head Office in Pretoria. This is a permanent position that involves managing census-related data collection and population development initiatives.",
+  "role": "The Assistant Director will coordinate the development of census and community survey data collection tools, validate census products, and review emerging issues from census activities. They will also conduct process mapping, project planning, and supervise staff involved in these tasks.",
+  "requirements": "Applicants must hold a Bachelor’s Degree or NQF 7 qualification in Demography, Population Studies, Economics, or Geography. They should have training in report writing and presentation development using AI. A minimum of 3 to 4 years’ experience in statistics or population-related fields is required. Knowledge of demographic processes and population dynamics is essential. Candidates must demonstrate analytical skills in using statistical software such as SAS Enterprise Guide, SPSS, and STATA. They should also possess technical skills in data management, including quality management procedures like editing and evaluation. Interpersonal communication, teamwork, leadership, and problem-solving abilities are compulsory. Training in report writing and presentation development using AI is required, while knowledge of demographic processes and population is also required.",
+  "apply": "Applications must be submitted online via the link www.statssa.gov.za/recruitment. Include the reference number 07/12/26HO when applying. The closing date for applications is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "rules": 4
+ "rules": 7
 }

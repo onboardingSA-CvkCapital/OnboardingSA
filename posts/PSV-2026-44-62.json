@@ -2,43 +2,25 @@
  "id": "PSV-2026-44-62",
  "hash": "f111fef552c6ffc9",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "\"Registration with SAQA is not required\": the advert does not ask for this registration"
+  "the requirements paragraph leaves out: 1-year, SAQA, BCEA, PFMA. Explain every requirement in the advert.",
+  "the email Jobs-CF15@labour.gov.za. is not in the advert"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Employment and Labour is hiring a Practitioner: Medical Payments in Pretoria. The role involves managing medical payments and financial activities.",
-  "read_first": "Applicants must have an undergraduate qualification at NQF Level 6 in relevant fields. They must have 1 year of experience in financial services or claims processing. Registration with SAQA is not required.",
-  "duties": [
-   "Receive medical invoices in the workflow",
-   "Review medical invoices and verify if correctly processed",
-   "Conduct financial activities and authorise payments",
-   "Manage resources"
-  ],
-  "requirements": [
-   "Undergraduate qualification (NQF Level 6) as recognised by SAQA in Accounting/Finance/Informatics/Business Management (or Administration)/Operations Management/Public Administration/Health related qualifications (Nursing, Occupational Therapy/Physiotherapy)",
-   "1-year functional experience in financial services /medical aid/claims processing environment",
-   "Knowledge of Compensation Fund objectives and business functions",
-   "Knowledge of Biology and medical anatomy",
-   "Knowledge of Customer service (Batho Pele Principles), operations systems, risk awareness",
-   "Knowledge of COIDA medical tariffs",
-   "Knowledge of Basic Conditions of Employment Act (BCEA)",
-   "Knowledge of Legislative requirements: COIDA",
-   "Knowledge of Public Service Act",
-   "Knowledge of PFMA and National Treasury Regulations",
-   "Skills in Clinical Excellence and advisory",
-   "Skills in Information Analysis and Interpretation"
-  ],
+  "intro": "The Department of Employment and Labour is seeking a Practitioner: Medical Payments to work at the Compensation Fund in Pretoria. This is a permanent position that involves handling medical payments and ensuring financial processes are correctly managed.",
+  "role": "The Practitioner: Medical Payments will be responsible for receiving and reviewing medical invoices to ensure they are processed accurately. They will also manage financial activities, authorise payments, and oversee resource management. The role requires attention to detail and the ability to work within a structured financial environment.",
+  "requirements": "Applicants must hold an undergraduate qualification at NQF Level 6 in fields such as Accounting, Finance, Informatics, Business Management, or Health-related disciplines like Nursing or Occupational Therapy. They should have at least one year of experience in financial services, medical aid, or claims processing. Knowledge of Compensation Fund objectives, biology, medical anatomy, and customer service principles is essential. Familiarity with COIDA medical tariffs, the Basic Conditions of Employment Act, and other relevant legislation is required. Skills in financial account management, digital systems, clinical risk mitigation, and quality assurance are compulsory. Experience with clinical coding and IT systems control designs is also needed.",
+  "apply": "Interested candidates should apply by sending their applications to Jobs-CF15@labour.gov.za. The reference number to include is HR 5/1/2/3/53. Applications must be submitted by 21 December 2026 at 16:00 for walk-ins or 23:59 for online submissions. Use the Z83 form and include a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "rules": 4
+ "rules": 7
 }
