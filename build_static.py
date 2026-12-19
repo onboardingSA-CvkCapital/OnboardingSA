@@ -279,6 +279,34 @@ except Exception as e:
     print("post scrub skipped:", e, file=sys.stderr)
 
 
+FILLER_SENT = re.compile(r"^(?:These (?:are|qualifications|competencies|skills|requirements)\b[^.]*\b(?:essential|compulsory|required|necessary)\b[^.]*"
+                         r"|(?:There are )?[Nn]o (?:other|additional|further)\b[^.]*\b(?:mentioned|stated|listed|specified)\b[^.]*"
+                         r"|The reference number[^.]*\bnot (?:mentioned|specified|given|stated)\b[^.]*"
+                         r"|[^.]*\b(?:opportunit\w+ for growth|well-established company|growth within)\b[^.]*)\.$")
+
+
+def tidy_post(post, j):
+    """Fixed rules on a finished post: no filler sentences about the advert, no line said twice, and for a
+    company post a plain account of how to apply (the writer once sent readers to an email the advert never gave)."""
+    for k in ("intro", "role", "requirements", "apply"):
+        sents = [x for x in re.split(r"(?<=[.!?])\s+", post[k].strip()) if x]
+        out, seen = [], set()
+        for x in sents:
+            key = "licence" if re.search(r"driv\w*.{0,3}s?\s*licen[cs]e", x, re.I) and len(x) < 90 else x.lower()
+            if FILLER_SENT.match(x) or key in seen:
+                continue
+            seen.add(key)
+            out.append(x)
+        post[k] = " ".join(out) if out else post[k]
+    from job_extras import source_of
+    if source_of(j) != "gov":
+        emp = j.get("employer") or "the employer"
+        when = f" before it closes on {fmt_date(j['closing_date'])}" if j.get("closing_date") else ", as soon as you can, because the post closes once it is filled"
+        post["apply"] = (f"Applications go through {emp}'s own careers site. Use the button at the top of this page to open the "
+                         f"official advert, create or sign in to your profile there and apply{when}.")
+    return post
+
+
 def our_post(j):
     """The OnboardingSA write-up of this advert (write_posts.py), if one passed its checks for this exact advert."""
     from write_posts import load, advert_hash
@@ -287,7 +315,9 @@ def our_post(j):
         from write_posts import tidy, check, advert
         post = tidy(dict(rec["post"]))
         # rules 6: the page is our own paragraphs only. A list post from before is not a finished post.
-        return post if "role" in post and not check(dict(post), advert(j)) else None
+        if "role" not in post or check(dict(post), advert(j)):
+            return None
+        return tidy_post(post, j)
         # Only when the advert itself lists requirements and duties: with nothing to go on, the model invents them.
         if len((j.get("requirements") or "").split()) < 15 or len(post.get("duties") or []) < 2:
             return None

@@ -115,6 +115,17 @@ def same_post_split(jobs):
     return [j for j in jobs if id(j) not in drop]
 
 
+def drop_withdrawn(jobs):
+    """A post the employer has withdrawn ("Reference number to quote: EST02/2026 Withdrawn") is not open."""
+    pat = re.compile(r"\bwithdrawn\b", re.I)
+    kept = [j for j in jobs if not (pat.search(str(j.get("reference_no") or "")) or pat.search(str(j.get("job_title") or ""))
+                                    or re.search(r"Reference number to quote:[^\n]*\bwithdrawn\b", str(j.get("about_role") or ""), re.I))]
+    for j in jobs:
+        if j not in kept:
+            print(f"  withdrawn, not listed: {j.get('id')} {j.get('job_title')}", file=sys.stderr)
+    return kept
+
+
 def drop_talent_pools(jobs):
     """Our editorial policy: an advert that only collects CVs for future openings is not a vacancy, so it is not
     listed. text_clean marks such adverts (TFG 'not an active vacancy', 'Talent Pooling:', Capitec 'Talent Pipeline')."""
@@ -295,6 +306,7 @@ def main():
         seen.add(sig)
         kept.append(j)
 
+    kept = drop_withdrawn(kept)
     kept = drop_talent_pools(kept)
     kept = drop_money_requests(kept)
     kept = same_post_split(kept)
