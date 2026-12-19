@@ -2,44 +2,24 @@
  "id": "PSV-2026-44-637",
  "hash": "d73841d8bb7abc1f",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (Limpopo) is hiring Emergency Care Officer: Grade 3 (Shifts) posts. These are permanent posts in various locations across Limpopo.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric. They must also have completed an Intermediate Life Support Course (ILS) and be registered with the Health Professions Council of South Africa (HPCSA) as an Ambulance Emergency Assistant (AEA). They must have a valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers.",
-  "duties": [
-   "Treat and transport primary patients to Health Facility from scene and inbetween Health Facilities.",
-   "Conduct Planned Patient Transfers (PPT).",
-   "Change and replenish surgical sundries and medical gases.",
-   "Ensure items are disposed of timeously and are exchanged for fresh stock.",
-   "Assist in maintaining a clean and tidy base and vehicles.",
-   "Maintain best clinical practices in accordance with quality standards.",
-   "Perform shift work as per Emergency medical services policy.",
-   "Participate in in-service training and refresher courses."
-  ],
-  "requirements": [
-   "A National Senior Certificate/Grade 12/Matric.",
-   "Successfully completed an appropriate Intermediate Life Support Course (ILS).",
-   "Attach copy of ILS.",
-   "Registration with the Health Professions Council of South Africa (HPCSA) as an Ambulance Emergency Assistant (AEA).",
-   "Valid driver’s license (C1/Code 10) with Professional Driving Permit for Passengers.",
-   "Understanding of Emergency Medical Services and its line of business.",
-   "Good communication and presentation skills.",
-   "Understanding of Planned Patient Transport service.",
-   "Knowledge of clinical practice at ILS level."
-  ],
+ "problems": [
+  "\"that allows registration with the Health Professions Council of South\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in Limpopo is seeking 42 Emergency Care Officers at Grade 3 level for permanent positions. These roles involve providing emergency care and transporting patients across various locations including Witpoort EMS, Giyani EMS, and other sites listed in the official advert. The work requires shift work and adherence to emergency medical services protocols.",
+  "role": "The Emergency Care Officer will treat and transport primary patients to health facilities from the scene and between health facilities following relevant protocols. They will conduct planned patient transfers, manage surgical sundries and medical gases, ensure proper disposal and restocking of supplies, and maintain cleanliness in the base and vehicles. The role also involves upholding clinical standards, performing shift work as per policy, and participating in training and refresher courses.",
+  "requirements": "Applicants must hold a National Senior Certificate/Grade 12/Matric and have successfully completed an appropriate Intermediate Life Support Course (ILS) that allows registration with the Health Professions Council of South Africa (HPCSA) as an Ambulance Emergency Assistant (AEA). They must also be currently registered with the HPC.SA as a Basic Ambulance Assistant or an Ambulance Emergency Assistant (AEA). The inherent requirements include willingness to work after hours, be on call, and perform shift work. A valid driver’s license (C1/Code 10) with a Professional Driving Permit for Passengers is mandatory. Knowledge of emergency medical services, good communication and presentation skills, understanding of planned patient transport service, and knowledge of clinical practice at ILS level are required. Registration as an AEA is compulsory, while other skills may be an advantage.",
+  "apply": "Applicants are to apply through the e-Recruitment website at https://erecruitment.limpopo.gov.za. Use the new Z83 form and attach a detailed CV. The closing date for applications is 21 December 2026.",
   "documents": [
-   "Z83 form",
-   "detailed CV",
-   "copy of Intermediate Life Support Course (ILS)"
-  ],
-  "about_employer": ""
+   "Copy of completed Intermediate Life Support Course (ILS)"
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

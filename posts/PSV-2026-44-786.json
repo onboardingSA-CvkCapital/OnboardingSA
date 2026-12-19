@@ -2,47 +2,25 @@
  "id": "PSV-2026-44-786",
  "hash": "5a35a8d36fb754bf",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring an Assistant Director: Competitive Sport. The post is based in Head Office, Limpopo, and is permanent.",
-  "read_first": "Applicants must have a NQF level 4/Grade 12 certificate or equivalent. They must have at least 03 years’ experience in Sport Environment at salary level 07/08. A driver’s licence is required, except for persons with disabilities.",
-  "duties": [
-   "Manage talent identification and nurturing in the province.",
-   "Develop programmes to increase sport participation.",
-   "Identify federations for higher level funding.",
-   "Monitor strategies for athlete development.",
-   "Identify and honour excellent performers.",
-   "Ensure financial support to federations.",
-   "Develop high-performance programmes for elite athletes.",
-   "Rationalise high-performance programmes.",
-   "Maintain high-performance centre.",
-   "Facilitate resourcing of high-performance programmes."
-  ],
-  "requirements": [
-   "NQF level 4/Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education.",
-   "Undergraduate Qualification (NQF level 06/07) in Sport Management/Sport Administration or equivalent qualification related to the field as recognized by SAQA.",
-   "Minimum experience of 03 years’ experience in Sport Environment at salary level 07/08.",
-   "Driver’s licence (except for persons with disabilities).",
-   "Knowledge of Organising and planning.",
-   "Knowledge of Financial Management.",
-   "Knowledge of Workplace Relations.",
-   "Knowledge of Problem Solving.",
-   "Knowledge of communication.",
-   "Knowledge of Computer Literacy.",
-   "Knowledge of group dynamics.",
-   "Facilitation skills."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 03 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Arts and Culture in Limpopo is seeking an Assistant Director: Competitive Sport to work at the Head Office. This is a permanent position that involves managing and developing competitive sport initiatives across the province.",
+  "role": "The Assistant Director: Competitive Sport will be responsible for managing talent identification and development, creating and implementing programs to boost sport participation, and ensuring financial support is provided to relevant federations. They will also oversee high-performance programs, manage leagues and tournaments, and lead human resources activities. The role includes promoting rural sport development and ensuring the smooth operation of sport activities in tribal authority areas.",
+  "requirements": "Applicants must hold a NQF level 4 certificate or a Grade 12 certificate from a recognized institution. They must also have an undergraduate qualification at NQF level 06 or 07 in Sport Management, Sport Administration, or a related field as recognized by SAQA. A minimum of three years’ experience in a sport environment at salary level 07 or 08 is required. A driver’s licence is compulsory, except for persons with disabilities. Knowledge of organising and planning, financial management, workplace relations, problem solving, and communication is needed. Computer literacy and facilitation skills are also required. Personal attributes should include honesty and confidentiality. These qualifications and skills are essential for the role.",
+  "apply": "Applicants should apply through the E-Recruitment system at https://erecruitment.limpopo.gov.za by clicking on browse jobs and selecting the Department of Sport, Arts and Culture. The reference number to quote is DSAC 2026/15. The closing date is 21 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

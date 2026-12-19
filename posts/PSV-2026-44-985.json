@@ -2,41 +2,25 @@
  "id": "PSV-2026-44-985",
  "hash": "e9c1ece3c49c099d",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is looking for a Medical Specialist (Sub-Specialty) Grade 1 to 3 in Cardiology. The post is based at Groote Schuur Hospital in the Western Cape. The role involves providing clinical service and managing cardiac imaging services.",
-  "read_first": "Applicants must have a qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a Medical Sub-Specialist in Cardiology. Experience required depends on the grade: Grade 1 needs none, Grade 2 needs at least 5 years, and Grade 3 needs at least 10 years. Registration with the HPCSA is compulsory.",
-  "duties": [
-   "Provide clinical service.",
-   "Take responsibility for cardiac imaging services.",
-   "Perform cardiac pacing and invasive coronary angiography.",
-   "Teach undergraduate and postgraduate students.",
-   "Conduct clinical research.",
-   "Supervise postgraduate research projects.",
-   "Manage administrative tasks."
-  ],
-  "requirements": [
-   "Minimum educational qualification: Appropriate qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a Medical Sub-Specialist in Cardiology.",
-   "Registration with a professional council: Registration with the HPCSA as a Medical Sub-Specialist in Cardiology.",
-   "Experience: Grade 1: None after registration with the HPCSA as a Medical Sub-Specialist in Cardiology.",
-   "Grade 2: at least 5 years’ appropriate experience as Medical Sub-Specialist after registration with the HPCSA.",
-   "Grade 3: at least 10 years’ appropriate experience as Medical Sub-Specialist after registration with the HPCSA.",
-   "Inherent requirements of the job: Commuted overtime is compulsory.",
-   "Competencies (knowledge/skills): Demonstrated competence and experience with invasive diagnostic and therapeutic cardiac procedures.",
-   "Demonstrated competence and experience with advanced cardiovascular cardiac imaging (e.g, TEE).",
-   "Demonstrated competence and experience looking after Cardiac ICU patients."
-  ],
+ "problems": [
+  "\"qualification that allows registration with the Health Professions Council of\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health and Wellness (Western Cape) is seeking a Medical Specialist (Sub-Specialty) Grade 1 to 3 in the field of Medicine: Cardiology. The position is based at Groote Schuur Hospital in Observatory, Western Cape, and is a permanent role.",
+  "role": "The successful candidate will provide clinical service, lead cardiac imaging services, including echocardiography and transoesophageal echocardiography, and perform invasive procedures such as cardiac pacing and coronary angiography. They will also be involved in teaching, clinical research, supervision of postgraduate projects, and management tasks.",
+  "requirements": "Applicants must hold a qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a Medical Sub-Specialist in Cardiology. Registration with the HPC,SA as a Medical Sub-Specialist in Cardiology is compulsory. Experience requirements vary by grade: Grade 1 requires no experience after registration, Grade 2 needs at least 5 years of appropriate experience, and Grade 3 requires at least 10 years of appropriate experience. Inherent requirements include the ability to work commuted overtime. Competencies required include demonstrated experience with invasive diagnostic and therapeutic cardiac procedures, advanced cardiovascular cardiac imaging such as transoesophageal echocardiography (TEE), and managing Cardiac ICU patients.",
+  "apply": "Applications should be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00. Use the new Z83 form and attach a detailed CV. No payment is required when applying. Candidates without the stipulated registration requirements may apply but must provide proof of application for registration and payment of registration fees by the interview date.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

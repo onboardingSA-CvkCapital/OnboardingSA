@@ -2,45 +2,25 @@
  "id": "PSV-2026-44-1005",
  "hash": "90d9c64c94dd9d71",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is looking for an Operational Manager Nursing (Specialty: Psychiatry) at Lentegueur Hospital. The role involves managing nursing care in the Psychiatry complex.",
-  "read_first": "Applicants must have a Basic R425 qualification or equivalent that allows registration with the South African Nursing Council (SANC) as a Professional Nurse. They must have at least 9 years of experience in nursing after registration, with at least 5 years in psychiatric care. Registration with the SANC is compulsory. A valid code (B/EB) drivers licence is required.",
-  "duties": [
-   "Manage nursing care in the Psychiatry complex.",
-   "Ensure quality care standards are met.",
-   "Supervise and guide staff.",
-   "Keep records and statistics.",
-   "Manage assets and services.",
-   "Support education and training.",
-   "Maintain professional standards.",
-   "Provide support to hospital management after hours."
-  ],
-  "requirements": [
-   "Minimum educational qualification: Basic R425 qualification (i.e. diploma/degree in nursing) or equivalent qualification (R683 plus R880) that allows registration with the South African Nursing Council (SANC) as a Professional Nurse.",
-   "A post-basic nursing qualification with duration of at least 1-year, accredited with the SANC in Advanced Psychiatric Nursing Science (R212).",
-   "Or a 4-year bachelor's degree in nursing (R174) or equivalent qualification (R171 plus R1497) that allows registration with the South African Nursing Council (SANC) as a Professional Nurse.",
-   "A post graduate diploma (R635) accredited with the SANC in Mental Health Nursing.",
-   "Registration with a professional council: Registration with the SANC as Professional Nurse.",
-   "Experience: At least 9 years appropriate/recognisable experience in nursing after registration as Professional Nurse with the SANC in General Nursing.",
-   "At least 5 years of the period referred to above must be appropriate/recognisable experience after obtaining the 1-year post-basic qualification as mentioned above.",
-   "Or a post graduate diploma (R635) accredited with the SANC in Mental Health Nursing.",
-   "Inherent requirements: Valid code (B/EB) drivers licence.",
-   "Willingness to work shifts, after hours, public holidays, day or night and standby duties.",
-   "Willingness to rotate to other wards when required.",
-   "Competencies (knowledge/skills): Ensure that clinical nursing practice rendered by the nursing team and promote quality of nursing care as directed by the professional scope of practice and standards."
-  ],
+ "problems": [
+  "\"registration with the South African Nursing Council (SANC) as a\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health and Wellness (Western Cape) is seeking an Operational Manager Nursing (Specialty: Psychiatry) to work at Lentegueur Hospital in the Western Cape. This is a permanent position that involves managing and coordinating specialised nursing care within a psychiatric setting.",
+  "role": "The Operational Manager Nursing will oversee the delivery of comprehensive psychiatric nursing care, ensuring quality standards are maintained. They will supervise staff, manage resources, and support education and training initiatives. The role also includes providing support to hospital management during after-hours periods and maintaining professional standards.",
+  "requirements": "The candidate must hold a Basic R425 qualification, such as a diploma or degree in nursing, or an equivalent qualification that enables registration with the South African Nursing Council (SANC) as a Professional Nurse. A post-basic nursing qualification, accredited by the SANC in Advanced Psychiatric Nursing Science, with a duration of at least one year is required. Alternatively, a 4-year bachelor's degree in nursing or an equivalent qualification that allows SANC registration is acceptable. A post graduate diploma in Mental Health Nursing, accredited by the SANC, is also required. Registration with the SANC as a Professional Nurse is compulsory. The candidate must have at least 9 years of experience in nursing after registration, with a minimum of 5 years in psychiatric nursing. A valid B/EB drivers licence is needed. The role requires willingness to work shifts, after hours, public holidays, and standby duties, as well as rotating to other wards when necessary. Knowledge of HR and financial policies, computer literacy in MS Office, and understanding of FBU functions and management are essential. Experience in Acute Psychiatric Services is also required.",
+  "apply": "Applications should be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00. Applicants must use the new Z83 form and attach a detailed CV. No payment is required when applying for this post.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

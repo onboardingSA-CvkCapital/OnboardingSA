@@ -2,48 +2,25 @@
  "id": "PSV-2026-44-719",
  "hash": "b738362b7a8a6a80",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring for two Civil/Structural Engineer (Grade A-C) posts. These are permanent roles based in Polokwane. The job involves planning, designing and managing civil engineering projects.",
-  "read_first": "Applicants must have a Grade 12/Matric certificate and a qualification at NQF level 07 in Civil Engineering. They must have 03 years’ experience. They must be registered with ECSA as a Professional Engineer. A valid driver’s license is required unless the applicant has a disability.",
-  "duties": [
-   "Design systems to solve civil engineering challenges.",
-   "Plan, design, operate and maintain projects.",
-   "Develop cost-effective solutions.",
-   "Evaluate technical manuals and procedures.",
-   "Develop tender specifications.",
-   "Approve civil engineering works.",
-   "Train technicians and engineers.",
-   "Supervise civil engineering work.",
-   "Administer performance management.",
-   "Manage resources and prepare budgets."
-  ],
-  "requirements": [
-   "Grade 12/Matric certificate.",
-   "Qualification at NQF level 07 in Civil Engineering as recognised by SAQA. 03 years’ experience in Civil Engineering.",
-   "Compulsory registration with ECSA as Professional Engineer.",
-   "Valid driver’s license.",
-   "Technical competencies include programme and project management.",
-   "Engineering design and analysis knowledge.",
-   "Research and development.",
-   "Computer-aided engineering applications.",
-   "Knowledge of legal compliance.",
-   "Technical report writing.",
-   "Creating high performance culture.",
-   "Professional judgment."
-  ],
+ "problems": [
+  "\"programme and project management engineering design and analysis knowledge research\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure in Limpopo is seeking two Civil/Structural Engineers at Grade A-C level to work in Health and Education Infrastructure Delivery. The posts are based at the Head Office in Polokwane and are permanent positions. The role involves planning, designing, operating and maintaining civil engineering projects.",
+  "role": "The Civil/Structural Engineer will be responsible for designing new systems to address civil engineering challenges and improve efficiency and safety. They will plan, design, operate and maintain civil engineering projects, ensuring that all work adheres to engineering standards and practices. They will also evaluate existing technical manuals and procedures to incorporate new technologies and develop tender specifications. Additionally, they will supervise civil engineering work, manage resources, and ensure compliance with regulations and procedures.",
+  "requirements": "Applicants must hold a Grade 12/Matric certificate and a qualification at NQF level 07 in Civil Engineering, as recognised by SAQA. They must have at least 03 years of experience in Civil Engineering. Compulsory requirements include valid registration with ECSA as a Professional Engineer and a valid driver’s license, with exceptions for applicants with disabilities. Technical competencies required include programme and project management, engineering design and analysis knowledge, research and development, computer-aided engineering applications, knowledge of legal compliance, technical report writing, and the ability to create a high performance culture with professional judgment and networking. Generic competencies include decision making, team leadership, analytical skills, creativity, self-management, financial management, customer focus and responsiveness, communication, computer literacy, planning and organizing, conflict management, problem solving and analysis, and people management.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za. Applications may also be hand delivered or posted to the Department of Public Works, Roads and Infrastructure at the following addresses: Private Bag X9490, Polokwane, 0700 or Works Tower Building, No. 43 Church Street, Polokwane, 0699. For Capricorn District, applications can be hand delivered at 15 Landros Mare Street, next to Correctional Services. For Mopani District, applications can be hand delivered at 570 Parliamentary Building, Giyani. For Sekhukhune District, applications can be hand delivered at Lebowakgomo Zone A, next to traffic department. For Vhembe District, applications can be hand delivered at Cnr. Traffic and Raluswielo Street, Sibasa. For Waterberg District, applications can be hand delivered at Cnr. Thabo Mbeki & Elias Motsoaledi Street. The reference number to quote is S.4/3/13/6. The closing date is 30 December 2026 at 16h30. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

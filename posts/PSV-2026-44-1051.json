@@ -2,44 +2,26 @@
  "id": "PSV-2026-44-1051",
  "hash": "0e0885e852c4221c",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is looking for a Physiotherapist Grade 1 to 3 (6/8th) at Alexandra Hospital. The role involves providing physiotherapy services and supporting clinical and administrative tasks.",
-  "read_first": "Applicants must have a qualification that allows registration with the Health Professions Council of South Africa (HPSCA) as a Physiotherapist. RSA-qualified candidates need 10 years of experience for Grade 2 and 20 years for Grade 3. Foreign-qualified candidates need 11 years for Grade 2 and 21 years for Grade 3.",
-  "duties": [
-   "Provide physiotherapy services to individuals and groups",
-   "Manage human and physical resources effectively",
-   "Handle administrative tasks related to physiotherapy",
-   "Support the clinical education of undergraduate students",
-   "Participate in ongoing professional development",
-   "Engage in outreach and collaborate with stakeholders"
-  ],
-  "requirements": [
-   "Minimum educational qualification: Appropriate qualification that allows registration with the Health Professions Council of South Africa (HPSCA) as a Physiotherapist",
-   "Registration with a professional council: Registration with the HPCSA as Physiotherapist",
-   "Experience: Grade 1: None after registration with the HPCSA in respect of RSA-qualified employees",
-   "1-year relevant experience after registration with the HPCSA as a Physiotherapist in respect of foreign qualified employees, of whom it is not required to perform community service, as required in South Africa",
-   "Grade 2: at least 10 years relevant experience after registration with the HPCSA as a physiotherapist in respect of RSA-qualified employees",
-   "At least 11 years relevant experience after registration with the HPCSA as a physiotherapist in respect of foreign qualified employees, of whom it is not required to perform community service, as required in South Africa",
-   "Grade 3: at least 20 years relevant experience after registration with the HPCSA as a physiotherapist in respect of RSA-qualified employees",
-   "At least 21 years relevant experience after registration with the HPCSA as a physiotherapist in respect of foreign qualified employees, of whom it is not required to perform community service as required in South Africa",
-   "Inherent requirements of the job: A valid Code (B/EB) driver licence",
-   "Competencies (knowledge/skills): Comprehensive knowledge of physiotherapy assessment, treatment, rehabilitation and health promotion across the continuum of care",
-   "Critical Thinking and Clinical Reasoning: Ability to analyse complex clinical situations, make evidence-informed decisions and adapt interventions to individual patient needs",
-   "Sound knowledge of physical health conditions, mental health disorders, intellectual disabilities and the application of physiotherapy interventions within a specialised mental health environment"
-  ],
+ "problems": [
+  "\"Council of South Africa (HPSCA) as a physiotherapist. Registration with\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 1-year, 11 years, 21 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health and Wellness (Western Cape) is seeking a Physiotherapist Grade 1 to 3 (6/8th) to work at Alexandra Hospital. The role involves providing clinical services and supporting administrative and educational activities within the healthcare setting.",
+  "role": "The physiotherapist will deliver individual and group physiotherapy assessments and interventions. They will manage human and physical resources effectively, handle administrative tasks related to physiotherapy, and contribute to the clinical education of undergraduate students. The role also includes participating in outreach activities and collaborating with stakeholders. Ongoing professional development is an essential part of the job.",
+  "requirements": "Applicants must hold a qualification that enables registration with the Health Professions Council of South Africa (HPSCA) as a physiotherapist. Registration with the HPSCA is mandatory. For RSA-qualified employees, Grade 1 requires no experience, Grade 2 needs at least 10 years of relevant experience, and Grade 3 requires at least 20 years of experience. Foreign-qualified employees need one additional year of experience for each grade. A valid B/EB driver licence is required. Knowledge of physiotherapy assessment, treatment, rehabilitation, and health promotion is essential. Candidates must demonstrate critical thinking and clinical reasoning skills, as well as understanding of health legislation, regulations, and ethical standards. They should also have knowledge of public health acts, policies, and clinical governance. The ability to implement risk management strategies and compile monthly reports is necessary. Basic people management and staff development knowledge is also required.",
+  "apply": "Applications should be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00. Use the new Z83 form and include a detailed CV. No payment is required when applying. Candidates without the required registration may apply but must provide proof of application for registration and payment of registration fees by the interview date.",
   "documents": [
    "Z83 form",
-   "CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

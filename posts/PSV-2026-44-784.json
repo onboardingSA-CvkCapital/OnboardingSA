@@ -2,41 +2,25 @@
  "id": "PSV-2026-44-784",
  "hash": "a165c5ab777495ed",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring an Assistant Director: Recreation Promotion. The post is based in Polokwane and involves promoting recreation and organizing programs for different groups.",
-  "read_first": "Applicants must have a NQF level 4/grade 12 certificate or equivalent. They must have at least 3 years of supervisory experience in sport and recreation services at salary level 7/8. A valid driver’s license is required, except for persons with disabilities.",
-  "duties": [
-   "Promote recreation for mass participation.",
-   "Coordinate mass participation programmes.",
-   "Provide accessible recreational opportunities.",
-   "Monitor participation of target groups.",
-   "Identify training needs.",
-   "Conduct performance assessments.",
-   "Evaluate and monitor coordinators.",
-   "Facilitate training through service providers.",
-   "Implement sustainable recreational programmes.",
-   "Coordinate and monitor recreational programmes."
-  ],
-  "requirements": [
-   "NQF level 4/grade 12 certificate or equivalent qualification from a recognized institution of basic Education.",
-   "Undergraduate Qualification (NQF level 06/07) in Sport Management/Sport Administration/Sport Recreation and Leisure Studies or equivalent qualification related to the field as recognized by SAQA.",
-   "At least 3 Years Supervisory experience in Sport and Recreation Services at salary level 7/8.",
-   "A valid driver’s License (except for persons with disabilities).",
-   "Knowledge of the National Sport and Recreation plan and the National Sport and Recreation act.",
-   "Communication, listening and writing skills."
-  ],
+ "problems": [
+  "\"and Recreation plan and the National Sport and Recreation act.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Arts and Culture in Limpopo is seeking an Assistant Director: Recreation Promotion to work at their Head Office in Polokwane. This is a permanent position that involves promoting mass participation in recreation and managing various recreational programs across the province.",
+  "role": "The Assistant Director: Recreation Promotion will be responsible for promoting mass participation in recreation by coordinating mass participation programmes and ensuring accessible recreational opportunities. They will also monitor the participation of specific target groups, implement sustainable recreational programmes, and provide logistical support. The role includes building relationships with stakeholders, liaising with sport officers, and coordinating events such as Indigenous games and Youth Camps. Additionally, they will perform administrative functions related to the programmes, including collecting verification data, writing reports, and distributing equipment.",
+  "requirements": "The candidate must hold a NQF level 4 certificate or a grade 12 certificate from a recognized institution of basic education. They should also have an undergraduate qualification at NQF level 06 or 07 in Sport Management, Sport Administration, Sport Recreation and Leisure Studies, or a related field as recognized by SAQA. At least three years of supervisory experience in Sport and Recreation Services is required, with the experience being at a salary level 7 or 8. A valid driver’s license is necessary, except for persons with disabilities. The candidate must have knowledge of the National Sport and Recreation plan and the National Sport and Recreation act. They should possess communication, listening, and writing skills. The role demands the ability to work under pressure, during weekends, and for long hours away from family.",
+  "apply": "Applicants should apply through the E-Recruitment system at https://erecruitment.limpopo.gov.za by clicking on browse jobs and selecting the Department of Sport, Arts and Culture. The reference number to quote is DSAC 2026/13. The closing date is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV. For assistance with the application process, contact The Department of Sport, Arts and Culture at 21 Biccard Street, Polokwane, Olympic Towers.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

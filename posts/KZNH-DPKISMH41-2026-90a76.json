@@ -2,52 +2,25 @@
  "id": "KZNH-DPKISMH41-2026-90a76",
  "hash": "18d7d466c3bb266a",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse (Speciality) Theatre. The post is based at Dr Pixley Ka Seme Memorial Hospital and is permanent.",
-  "read_first": "You must have a Senior Certificate or equivalent. You must have a Degree or Diploma in General Nursing. You must have a one (01) year Post Basic qualification in Operating Theatre Nursing Science.",
-  "duties": [
-   "Manage patients effectively",
-   "Provide proper treatment and care",
-   "Maintain accurate patient records",
-   "Participate in National Priorities guidelines",
-   "Promote good working relationships",
-   "Assist in supervision of nursing staff",
-   "Reduce maternal and child mortality",
-   "Ensure participation in hospital programs",
-   "Provide a safe and hygienic environment"
-  ],
-  "requirements": [
-   "Senior Certificate or equivalent",
-   "Degree/Diploma in General Nursing",
-   "One (01) year Post Basic qualification in Operating Theatre Nursing Science",
-   "Registration certificate with South African Nursing Council (SANC)",
-   "Current SANC receipt (2026)",
-   "Minimum of 4 years experience after registration",
-   "Proof of work experience endorsed by Human Resource Department",
-   "Successful candidate will spend minimum of one year in service",
-   "Knowledge of nursing statutes and legal framework",
-   "Good communication skills",
-   "Coordination and liaison skills",
-   "Problem solving and critical thinking skills"
-  ],
+ "problems": [
+  "\"experience after registration as a Professional Nurse with SANC in\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Professional Nurse (Speciality) Theatre to join the team at Dr Pixley Ka Seme Memorial Hospital. The role involves providing specialised nursing care in a theatre setting, with a focus on patient management and quality healthcare delivery.",
+  "role": "The Professional Nurse (Speciality) Theatre will be responsible for managing patient care effectively, ensuring proper treatment and care is provided, and responding to patient needs. They will also contribute to setting standards and implementing clinical guidelines. The role includes maintaining accurate patient records, promoting good working relationships, and supporting the development of nursing staff.",
+  "requirements": "Applicants must hold a Senior Certificate or equivalent, along with a Degree or Diploma in General Nursing. They must also have a one-year Post Basic qualification in Operating Theatre Nursing Science. Registration with the South African Nursing Council (SANC) is compulsory, along with a current SANC receipt for 2026. A minimum of four years of relevant experience after registration as a Professional Nurse with SANC in General Nursing is required. Proof of work experience, endorsed and stamped by the Human Resource Department, is also needed. Knowledge of nursing care processes, nursing statutes, and other legal frameworks is essential. Good verbal and written communication skills, coordination abilities, problem-solving skills, and the capacity to work within a multidisciplinary team are required. Maintaining professional growth and ethical standards is also important.",
+  "apply": "Interested candidates should email their applications to Pixley.Recruitment@kznhealth.gov.za or hand deliver them to 310 Bhejane Street (Hospital Gate Number). Applications must include the Z83 form and a detailed CV. The reference number to quote is DPKISMH41/2026. The closing date for applications is 21 December 2026.",
   "documents": [
    "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is hiring for a permanent post at Dr Pixley Ka Seme Memorial Hospital.",
-  "mistakes": [
-   "Mentioning Senior Certificate or equivalent. The advert says you must have it.",
-   "Mentioning Degree or Diploma in General Nursing. The advert says you must have it.",
-   "Mentioning one (01) year Post Basic qualification in Operating Theatre Nursing Science. The advert says you must have it."
+   "detailed CV"
   ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

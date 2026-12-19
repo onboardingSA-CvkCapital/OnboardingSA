@@ -3,23 +3,22 @@
  "hash": "0bf10d30d1075f17",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "runs": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the requirements paragraph leaves out: EDR. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health and Wellness in the Western Cape is seeking an Administration Clerk: Support to work at Piketberg CDC in the Bergriver Sub-district. This is a permanent position that involves providing administrative support within a health facility. The role requires attention to detail and effective communication skills.",
-  "role": "The Administration Clerk: Support will be responsible for delivering efficient service to clients and through telephone. They will also provide administrative assistance to staff and the facility manager. Data collection and entry will be part of the daily tasks, as well as supporting the organization of meetings. The role involves maintaining accurate records and ensuring that administrative processes run smoothly.",
-  "requirements": "Applicants must have a Senior Certificate or equivalent qualification. They should have appropriate administrative experience. A valid driver’s licence with Code B/EB/C1 is required, along with a willingness to travel to the satellites within the sub-district. Knowledge of working on PHCIS and sinjani is necessary. Computer literacy in MS Word, Excel, and PowerPoint, along with presentation skills, is compulsory. Understanding of Health Information Management processes is also required. These competencies are essential for performing the duties effectively.",
-  "apply": "Applications should be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date for applications is 21 December 2026 at 17:00. Applicants must use the new Z83 form and include a detailed CV. No payment is needed when applying for this post. Shortlisted candidates may be required to take a practical test.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health and Wellness in the Western Cape is seeking an Administration Clerk: Support to work at Piketberg CDC in the Bergriver Sub-district. This is a permanent position that involves providing administrative support in a health facility setting.",
+  "role": "The Administration Clerk: Support will be responsible for delivering efficient service to clients and over the phone. They will also provide administrative assistance to staff and the facility manager. Data collection and management will be part of their duties, as well as supporting meetings and ensuring all administrative tasks are completed effectively.",
+  "requirements": "Applicants must have a Senior Certificate or equivalent qualification. They should also have appropriate administrative experience. A valid driver’s licence with Code B/EB/C1 is required, along with a willingness to travel to the satellites within the sub-district. Knowledge of working on PHCIS and sinjani is necessary. Computer literacy in MS Word, Excel, and PowerPoint, along with presentation skills, is compulsory. Understanding of Health Information Management processes is also required. EDR web knowledge is an essential part of the competency requirements.",
+  "apply": "Applications should be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00. Applicants must use the new Z83 form and attach a detailed CV. No payment is required when applying for this post.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ]
  },
+ "draft": null,
  "rules": 7
 }

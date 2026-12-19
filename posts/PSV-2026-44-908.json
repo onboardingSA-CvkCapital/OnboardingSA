@@ -2,48 +2,26 @@
  "id": "PSV-2026-44-908",
  "hash": "0a486026f189b246",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is hiring three Director: District Directors. These are permanent posts based at Dr Ruth Segomotsi Mompati District Office, Ngaka Modiri Molema District Office and Bojanala District Office in the North West province.",
-  "read_first": "Applicants must have a Grade12 Certificate. They must have a Degree/Advanced Diploma/B-Tech at NQF Level 7 in Social Science, Management or Administration. They must have at least 5 years relevant experience at Middle/Senior Management level. They must have a valid driver license.",
-  "duties": [
-   "Develop and implement the district strategic plan, annual performance plans and annual operational plans.",
-   "Manage the District budget according to PFMA and Treasury Regulations.",
-   "Monitor and report on district performance for all programmes.",
-   "Manage stakeholder relations in the District.",
-   "Coordinate services through service points, libraries, museums, and recreation centres.",
-   "Manage service points and facilities in the district.",
-   "Participate in District Development Model activities.",
-   "Attend IGR forum meetings and report to the Accounting Officer.",
-   "Collect performance reports and prepare monthly, quarterly and annual reports.",
-   "Implement the Performance Management and Development System."
-  ],
-  "requirements": [
-   "Grade12 Certificate.",
-   "Degree/Advanced Diploma/B-Tech at NQF Level 7 (as recognised by SAQA) in Social Science, Management or Administration.",
-   "Postgraduate qualification in Administration/Management will serve as an added advantage.",
-   "At least 5 years relevant experience at Middle/Senior Management level.",
-   "Valid driver license.",
-   "SMS pre-entry programme must be REF NO: 2026/ACSR50/NW and a Nyukela Certificate be obtained and submitted before an appointment can be considered.",
-   "Knowledge of government legislation, policies, provincial and national plan of action.",
-   "Knowledge of financial and people management skills.",
-   "Ability to inspire staff and communicate effectively.",
-   "Change management and knowledge management skills.",
-   "Program management and service delivery innovation.",
-   "Problem solving and analytic skills."
-  ],
+ "problems": [
+  "\"manage the district budget in line with PFMA and Treasury\" is copied from the advert: say it in your own words",
+  "\"be obtained and submitted before an appointment can be considered.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is seeking three Director: District Directors to manage operations at three district offices across the North West province. These are permanent positions that involve overseeing the strategic development and implementation of services related to arts, culture, sport, recreation and library services.",
+  "role": "The Director: District Director will be responsible for developing and implementing the district strategic plan, annual performance plans, and operational plans. They will manage the district budget in line with PFMA and Treasury Regulations, monitor and report on the performance of all programmes. They will also coordinate the implementation of services through various facilities, manage stakeholder relations, and participate in District Development Model activities. The role includes attending IGR forum meetings, preparing performance reports, and implementing the Performance Management and Development System.",
+  "requirements": "Applicants must hold a Grade 12 Certificate. A Degree, Advanced Diploma, or B-Tech at NQF Level 7 in Social Science, Management, or Administration, as recognised by SAQA, is compulsory. A Postgraduate qualification in Administration or Management is an added advantage. They must have at least 5 years of relevant experience at Middle or Senior Management level. A valid driver license is required. An SMS pre-entry programme with reference number 2026/ACSR50/NW and a Nyukela Certificate must be obtained and submitted before an appointment can be considered. Knowledge of government legislation, policies, and provincial and national plan of action is essential. Applicants must demonstrate high-level financial and people management skills, the ability to inspire staff, effective communication in various situations, change management, knowledge management, program management, service delivery innovation, problem-solving, and analytical skills. They should also show client orientation, customer focus, strong strategic management and leadership abilities, and broad knowledge of the functional areas covered by the executive authority's portfolio.",
+  "apply": "Applicants should submit their applications via post to the Head of Department, Department of Arts, Culture, Sports and Recreation, Private Bag x90, Mmabatho, 2735, or hand deliver to Human Capital Management, 760 Dr James Moroka Drive, Gaabomotho Building, Mmabatho. Email applications should be sent to ACSRJOBS@nwpg.gov.za. All applications must include the reference number and post title in the subject line. Attachments must be a single PDF document containing an application form Z83 and CV. Zipped, IMG and JPEG documents will not be accepted. If applying for more than one post, separate applications are required. The closing date is 21 December 2026.",
   "documents": [
    "application form Z83",
    "CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

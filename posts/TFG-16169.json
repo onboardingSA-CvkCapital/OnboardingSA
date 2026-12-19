@@ -1,41 +1,24 @@
 {
  "id": "TFG-16169",
- "hash": "947fd3cc8b7d49ee",
+ "hash": "04cb741c6922f0f9",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "TFG is hiring an Insurance Manager based in Western Cape. The role involves managing insurance policies and supporting business growth through technology and decision-making.",
-  "read_first": "Applicants must have a working knowledge of the Insurance Act, FAIS, POPIA and contract law as it relates to insurance. Experience with AI tools is advantageous. SAP knowledge is advantageous.",
-  "duties": [
-   "Use new technology to improve productivity.",
-   "Make informed and timely decisions.",
-   "Work with others to achieve shared goals.",
-   "Adapt quickly to new knowledge and skills.",
-   "Take accountability for performance targets.",
-   "Simplify complex information to resolve problems.",
-   "Lead and manage people using coaching and performance management."
-  ],
-  "requirements": [
-   "Strong knowledge of commercial policy wordings, insurance principles and the South African insurance market, including SASRIA.",
-   "Ability to analyse quotes, loss data and business interruption calculations.",
-   "Negotiation skills with brokers, insurers and loss adjusters.",
-   "People leadership: coaching, delegation, performance management and SA labour law basics.",
-   "Working knowledge of AI: capabilities and limits, effective prompts, checking outputs, data privacy risks.",
-   "Clear written and verbal communication, including executive-level reports.",
-   "Advanced Excel and data analysis",
-   "experience with risk or claims management systems",
-   "SAP knowledge advantageous.",
-   "Working knowledge of the Insurance Act, FAIS, POPIA and contract law as it relates to insurance."
-  ],
-  "documents": [],
-  "about_employer": ""
+ "problems": [
+  "\"the Group insurance programme across all TFG brands and territories\" is copied from the advert: say it in your own words",
+  "\"professional insurance qualification such as FIISA AIISA ACII or the\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "TFG is seeking an Insurance Manager to join their team in the Western Cape. The role involves overseeing the Group insurance programme across all TFG brands and territories, managing claims and leading the insurance and claims team. The position requires a blend of strategic thinking and operational expertise to ensure efficient and effective insurance management.",
+  "role": "The Insurance Manager will be responsible for managing the placement and renewal of group insurance policies, ensuring compliance with regulatory requirements and maintaining accurate records. They will also oversee the claims process, from incident notification to settlement, ensuring timely and fair resolution. The role includes leading and developing the insurance and claims team, implementing AI and data tools to improve efficiency, and managing relationships with brokers and insurers. Additionally, the Insurance Manager will support risk analysis, governance, and stakeholder management, while fostering a strong team culture.",
+  "requirements": "The Insurance Manager must hold a Bachelor’s degree in risk management, insurance, finance, commerce, or law. A professional insurance qualification such as FIISA, AIISA, ACII, or the IISA short-term insurance programme is strongly preferred. Passing the RE5 or FAIS regulatory exam is considered an advantage. The candidate must have at least 8 years of experience in short-term commercial or corporate insurance, with a minimum of 3 years covering both placement and claims. They should also have at least 3 years of team management experience, including performance management and development. Experience at a large corporate, broker, or insurer is essential, while retail or multi-site exposure is advantageous. The role requires hands-on experience with large or complex claims, including business interruption and liability. Practical experience using AI tools such as Claude, ChatGPT, or Copilot in a work setting is also advantageous. The candidate must demonstrate strong knowledge of commercial policy wordings, insurance principles, and the South African insurance market, including SASRIA. They should be able to analyse quotes, loss data, and business interruption calculations, and possess negotiation skills with brokers, insurers, and loss adjusters. Leadership skills, including coaching, delegation, and performance management, are required, along with a basic understanding of South African labour law. The role also demands a working knowledge of AI, including its capabilities and limitations, effective prompt usage, data privacy risks, and human-checked outputs. Strong written and verbal communication skills, advanced Excel and data analysis abilities, and experience with risk or claims management systems are essential. SAP knowledge is advantageous. The candidate must also have a working knowledge of the Insurance Act, FAIS, POPIA, and contract law as they relate to insurance.",
+  "apply": "Interested candidates should apply through the official advert provided by TFG. For specific application details, including the reference number, email, address, or portal, please refer to the original job posting.",
+  "documents": []
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

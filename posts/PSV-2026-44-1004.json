@@ -2,43 +2,25 @@
  "id": "PSV-2026-44-1004",
  "hash": "1fc26ac5a0fd3d87",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is hiring a Psychologist Grade 1 to 3. The post is based in Khayelitsha District Hospital, Western Cape. The role involves providing mental health services and working with vulnerable groups.",
-  "read_first": "Applicants must have a qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a psychologist. Registration with the HPCSA as a Psychologist is compulsory. Experience requirements vary by grade. Grade 1 requires no experience for RSA qualified employees. Grade 2 needs 8 years for RSA qualified employees. Grade 3 needs 16 years for RSA qualified employees. Foreign qualified employees need 1 year and 9 years respectively. Proof of registration and payment may be required for some candidates.",
-  "duties": [
-   "Provide mental health services including treatment, prevention, promotion and protection.",
-   "Ensure quality mental health services according to professional standards.",
-   "Establish referral pathways and coordinate with stakeholders.",
-   "Include suicide and substance use disorders prevention.",
-   "Collaborate with other sectors and disciplines.",
-   "Supervise, mentor and support lay health workers and counsellors."
-  ],
-  "requirements": [
-   "Minimum educational qualification: Appropriate qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a psychologist.",
-   "Registration with a professional council: Registration with the HPCSA as a Psychologist.",
-   "Experience: Grade 1: None after registration with the HPCSA as a Psychologist in respect of RSA qualified employees. 1 Year relevant experience after registration with the HPCSA as Psychologist in respect of foreign qualified employees, of whom it is not required to perform Community Service, as required in South Africa.",
-   "Grade 2: at least 8 years’ relevant experience after registration with the HPCSA as Psychologist in respect of RSA qualified employees.",
-   "At least 9 years’ relevant experience after registration with the HPCSA as Psychologist in respect of foreign qualified employees, of whom it is not required to perform Community Service, as required in South Africa.",
-   "Grade 3: at least 16 years’ relevant experience after registration with the HPCSA as Psychologist in respect of RSA qualified employees.",
-   "At least 17 years’ relevant experience after registration with the HPCSA as Psychologist in respect of foreign qualified employees, of whom it is not required to perform Community Service, as required in South Africa.",
-   "Inherent requirements: Valid (Code B/EB) driver’s licence, Computer Literate.",
-   "Competencies (knowledge/skills): Knowledge and/or experience in counselling, psychometric assessments, and identification of mental health challenges.",
-   "Work within your professional scope of practice and know when to refer for more specialized mental health interventions, must be abreast of the Mental Health Care Act and other laws and policies pertaining to the field and have a sound knowledge of professional ethics.",
-   "Computer literacy (i.e, MS Word, PowerPoint and Excel).",
-   "Good intraand interpersonal skills aimed at professional relational development, maintenance of good professional relations and effective conflict resolution."
-  ],
+ "problems": [
+  "\"and support to lay health workers and registered counsellors as\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health and Wellness (Western Cape) is seeking a Psychologist Grade 1 to 3 to work in Metro Health Services at Khayelitsha District Hospital. The role involves delivering mental health services to individuals and vulnerable groups within a permanent position.",
+  "role": "The psychologist will provide mental health care through treatment, prevention, promotion and protection initiatives. They will ensure services are delivered in line with professional standards and ethical guidelines. The role includes establishing referral pathways, working with stakeholders, and focusing on suicide and substance use disorder prevention. Collaboration across different sectors and disciplines is also required. The psychologist will offer guidance and support to lay health workers and registered counsellors as part of the mental health teams.",
+  "requirements": "Applicants must hold a qualification that enables registration with the Health Professions Council of South Africa as a psychologist. Registration with the HPCSA is mandatory. For Grade 1, no experience is required after registration for RSA qualified employees, while foreign qualified employees need at least 1 year of relevant experience. Grade 2 requires at least 8 years of experience for RSA qualified employees and 9 years for foreign qualified employees. Grade 3 needs at least 16 years for RSA qualified employees and 17 years for foreign qualified employees. A valid driver’s licence with Code B/EB is required, and computer literacy is essential. Knowledge of counselling, psychometric assessments, and identifying mental health challenges is necessary. Applicants must understand their professional scope, know when to refer for specialized care, and be familiar with the Mental Health Care Act and related policies. Good interpersonal and communication skills are also required.",
+  "apply": "Applications should be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00. Use the new Z83 form and include a detailed CV. No payment is required when applying. Candidates without the required registration may apply but must provide proof of registration application and payment of fees by the interview date.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

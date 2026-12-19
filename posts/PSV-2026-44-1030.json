@@ -2,43 +2,26 @@
  "id": "PSV-2026-44-1030",
  "hash": "b51d774c2fcd666d",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is looking for an Occupational Therapist Grade 1 to 3. The post is based in Northern/Tygerberg Sub-Structure Office, Goodwood CDC, Western Cape. The role involves providing occupational therapy services and managing rehab care workers.",
-  "read_first": "Applicants must have a qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as an Occupational Therapist. They must also be registered with HPCSA. Minimum experience varies by grade: Grade 1 needs none, Grade 2 needs 10 years, and Grade 3 needs 20 years. A valid Code B/EB drivers’ licence is required.",
-  "duties": [
-   "Provide occupational therapy services to people in the community.",
-   "Manage rehab care workers, students, and volunteers.",
-   "Work with internal and external groups.",
-   "Assess and treat people as needed.",
-   "Connect people to the right level of care."
-  ],
-  "requirements": [
-   "Minimum educational qualification: An Appropriate qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as practitioner in Occupation Therapist.",
-   "Registration with a professional council: Registration with the Health Professions Council of South Africa (HPCSA) as an Occupational Therapist.",
-   "Experience: Grade 1: None after registration with the HPCSA as either an Occupational Therapist in respect of RSA employees.",
-   "One-year relevant experience after registration as an Occupational Therapist with a recognised foreign HPCSA in respect of foreign qualified employees of whom it is not required to perform Community Service as required in South Africa.",
-   "Grade 2: at least 10 years relevant experience after registration with HPCSA as Occupational Therapist in respect of RSA qualified employees.",
-   "At least 11 years relevant experience after registration as Occupational Therapist in respect of foreign qualified employees, of whom it is not required to perform Community Service as required in South Africa.",
-   "Grade 3: at least 20 years relevant experience after registration with HPCSA as Occupational Therapist in respect with RSA qualified employees.",
-   "At least 21 years relevant experience after registration with HPCSA as Occupational Therapist of foreign qualified employees whom it is not required to perform Community Service as required in SA.",
-   "Inherent requirements: A valid (Code B/EB) drivers’ licence.",
-   "Competencies (knowledge/skills): Relevant skills in assessing, developing and implementing OT interventions.",
-   "Sound knowledge of relevant national, provincial legislation Health and Care 2030.",
-   "Experience in student training/supervision."
-  ],
+ "problems": [
+  "\"an appropriate qualification that allows registration with the Health Professions\" is copied from the advert: say it in your own words",
+  "\"is required when applying for this post. Candidates who are\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health and Wellness (Western Cape) is seeking an Occupational Therapist Grade 1 to 3 to work in Metro Health Services. The position is based in the Northern/Tygerberg Sub-Structure Office, Goodwood CDC, within the Western Cape province. The role involves providing occupational therapy services and supporting health service delivery across different institutions.",
+  "role": "The Occupational Therapist will deliver, coordinate, and manage integrated occupational therapy services for a specific area. They will provide community-based generalist occupational therapy services and manage people such as Rehab Care Workers, students, and volunteers. The role also involves liaising with internal and external stakeholders, screening, assessing, and intervening as needed. They will link individuals to appropriate levels of care.",
+  "requirements": "Applicants must have an appropriate qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as an occupational therapist. Registration with the HPCSA as an occupational therapist is compulsory. For Grade 1, no experience is required after registration with the HPCSA for RSA employees. Foreign qualified employees need one year of relevant experience after registration with a recognised foreign HPCSA. For Grade 2, RSA employees need at least 10 years of relevant experience after registration with the HPCSA, while foreign qualified employees need at least 11 years. For Grade 3, RSA employees need at least 20 years of relevant experience after registration with the HPCSA, while foreign qualified employees need at least 21 years. A valid drivers’ licence with code B/EB is required. Applicants must have relevant skills in assessing, developing, and implementing occupational therapy interventions. They must also have sound knowledge of national and provincial legislation related to Health and Care 2030. Experience in training and supervising students is required. Computer literacy in MS Office (Excel, Word, PowerPoint, and Outlook) is compulsory.",
+  "apply": "Applications should be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00. Applicants must use the new Z83 form and attach a detailed CV. No payment is required when applying for this post. Candidates who are not registered with the HPCSA may apply but must provide proof of application for registration and proof of payment of registration fees by the day of the interview. Candidates will be subjected to a practical or oral assessment.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

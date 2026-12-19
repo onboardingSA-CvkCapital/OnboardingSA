@@ -2,39 +2,22 @@
  "id": "eskom_senior-advisor-insurance-escap-x2",
  "hash": "07a11e82021da2fe",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Eskom is hiring two Senior Advisors Insurance (ESCAP) in Sunninghill, Gauteng. The role involves managing insurance claims and providing advice on policy terms and conditions.",
-  "read_first": "Applicants must have a B Degree/B Tech in Commerce/Sciences/Law/Business at NQF7 with 360 credits or be a Fellow of the Insurance Institute of South Africa. They need 4 years of short term insurance experience.",
-  "duties": [
-   "Administer insurance claims.",
-   "Provide technical insurance advice.",
-   "Manage stakeholder relationships.",
-   "Interpret insurance policies.",
-   "Oversee claims management.",
-   "Report on claims statistics.",
-   "Ensure compliance with regulations.",
-   "Communicate with internal and external stakeholders.",
-   "Conduct research on insurance matters.",
-   "Maintain accurate records of claims."
-  ],
-  "requirements": [
-   "Qualification(s): B Degree/B Tech in Commerce/Sciences/Law/Business at NQF7 with 360 credits.",
-   "OR Fellow of the Insurance Institute of South Africa.",
-   "Related Experience: 4 years - Short term insurance experience."
-  ],
-  "documents": [],
-  "about_employer": "Eskom is a state-owned utility company responsible for electricity generation, transmission, and distribution in South Africa.",
-  "mistakes": [
-   "Not including the NQF7 qualification level. Mention the NQF7 level in your application. Not providing the required 4 years of short term insurance experience. Include this in your application."
-  ]
+ "problems": [
+  "\"corporate claims with a focus on Assets All Risk and\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Eskom is seeking two Senior Advisors Insurance (ESCAP) to join their team in Sunninghill, Gauteng. The role involves providing expert advice on insurance matters and managing corporate claims, with a focus on Assets All Risk and Public Liability claims. The position is a contract role and requires a strong understanding of insurance principles and claims management.",
+  "role": "The Senior Advisor Insurance will be responsible for administering insurance claims and providing technical advice on policy terms and conditions. They will manage internal and external stakeholders, ensuring that claims information is communicated effectively. The role also involves overseeing the management of claims and statistics, as well as maintaining compliance with governance and regulatory requirements.",
+  "requirements": "Applicants must hold a B Degree, B Tech, or equivalent qualification in Commerce, Sciences, Law, or Business at NQF7 with 360 credits, or be a Fellow of the Insurance Institute of South Africa. They must have at least four years of experience in short-term insurance. Key behavioural traits include integrity, honesty, trustworthiness, professionalism, accountability, empathy, methodical thinking, and leadership qualities such as business acumen, customer orientation, and results orientation. Essential knowledge areas include interpreting insurance policies, managing stakeholders and resources, understanding governance and compliance, and familiarity with insurance products and services. Required skills include analytical thinking, communication, computer literacy, interpersonal skills, research and reporting, and the ability to influence and persuade.",
+  "apply": "Interested candidates should apply through the official Eskom advert using reference number 50937262DH. Applications must be submitted by the closing date of 2027-01-11. For more information, contact Eskom directly via the provided contact details in the original advert.",
+  "documents": []
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-19"
+ "rules": 7
 }

@@ -2,52 +2,32 @@
  "id": "PSV-2026-44-893",
  "hash": "a6827918125454ff",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Groundsman in Thulamahashe District. The job involves maintaining gardens, lawns, trees, and outdoor areas to keep them clean and presentable.",
-  "read_first": "Applicants must have Grade 10 or ABET Level 4 or equivalent. Experience is an advantage. Foreign qualifications must be evaluated by SAQA. Shortlisted candidates must bring certified copies of all qualifications, Senior Certificate, identity document, and driver's license on the day of the interview.",
-  "duties": [
-   "Maintain gardens, lawns, trees, flower beds, and outdoor facilities",
-   "Mow lawns, trim grass and hedges, prune trees and shrubs",
-   "Plant and water vegetation, remove weeds, collect and dispose of garden waste",
-   "Sweep pathways and keep outdoor areas clean",
-   "Operate and maintain gardening tools and equipment",
-   "Assist with irrigation and pest control activities",
-   "Ensure proper use and storage of gardening materials",
-   "Follow occupational health and safety requirements",
-   "Identify and report hazards and maintenance problems",
-   "Assist with general maintenance activities"
-  ],
-  "requirements": [
-   "Grade 10 or ABET Level 4 or equivalent",
-   "Knowledge of Batho Pele Principles",
-   "Knowledge of gardening, landscaping, and grounds maintenance",
-   "Knowledge of lawn care and general outdoor maintenance",
-   "Ability to operate and maintain gardening tools and equipment, including lawnmowers and brush cutters",
-   "Basic knowledge of occupational health and safety, waste management, pest and weed control, and safe handling of gardening equipment and chemicals",
-   "Good communication, interpersonal, teamwork, planning, organising, and problem-solving skills",
-   "Ability to follow instructions, work independently and under pressure",
-   "Ability to perform physically demanding tasks",
-   "Ability to maintain a clean, neat, and safe working environment",
-   "Must demonstrate reliability, punctuality, accountability, and a strong work ethic"
-  ],
+ "problems": [
+  "\"keeping gardens lawns trees flower beds and outdoor facilities clean\" is copied from the advert: say it in your own words",
+  "\"to operate and maintain gardening tools and equipment including lawnmowers\" is copied from the advert: say it in your own words",
+  "\"ID and contactable references (telephone numbers and email addresses must\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is seeking a Groundsman to work in Thulamahashe District. The role involves maintaining outdoor areas and ensuring they are clean and well-kept. This is a permanent position based in the Thulamahashe District.",
+  "role": "The Groundsman will be responsible for keeping gardens, lawns, trees, flower beds and outdoor facilities clean, neat and presentable. This includes mowing lawns, trimming grass and hedges, pruning trees and shrubs, planting and watering vegetation, removing weeds, collecting and disposing of garden waste, sweeping pathways and maintaining outdoor areas. The person will also operate and maintain gardening tools and equipment, assist with irrigation and pest control activities, and ensure the proper use and storage of gardening materials and equipment.",
+  "requirements": "Applicants must have Grade 10 or ABET Level 4 or equivalent. Experience is an added advantage. They must have knowledge of Batho Pele Principles. Skills and competencies include gardening, landscaping, grounds maintenance, lawn care and general outdoor maintenance. They should be able to operate and maintain gardening tools and equipment, including lawnmowers and brush cutters. Basic knowledge of occupational health and safety, waste management, pest and weed control, and safe handling of gardening equipment and chemicals is required. Good communication, interpersonal, teamwork, planning, organising and problem-solving skills are needed. The candidate must be able to follow instructions, work independently and under pressure, perform physically demanding tasks and maintain a clean, neat and safe working environment. They must demonstrate reliability, punctuality, accountability and a strong work ethic.",
+  "apply": "Applications must be submitted online through the link: https://erecruitment.mpg.gov.za. A recent comprehensive CV, ID and contactable references (telephone numbers and email addresses must be indicated) are required. The e-recruitment system will automatically generate the initialled Z83. Shortlisted candidates will be required to submit certified copies of all qualifications, Senior Certificate, identity document and driver's license on or before the day of the interview. It is the applicant's responsibility to have foreign qualifications evaluated by the South African Qualifications Authority (SAQA). Reference number to quote: DARDLEA/EHN/2026/12/99. Closing date: 21 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references",
+   "contactable references (telephone numbers and email addresses must be indicated)",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
    "driver's license"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

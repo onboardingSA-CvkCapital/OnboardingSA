@@ -2,43 +2,26 @@
  "id": "PSV-2026-44-1019",
  "hash": "823f91240fa1d4c1",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is looking for 2 Professional Nurse Grade 1 to 2 (Medical Ward Trachy Home Care, Relief) workers. The posts are based at Red Cross Children's War Memorial Hospital in Rondebosch. The job involves providing nursing care and working with a team to support patient health.",
-  "read_first": "Applicants must have a basic R425 qualification or equivalent that allows registration with the South African Nursing Council (SANC). Grade 1 requires at least 4 years of experience after registration. Grade 2 requires at least 14 years of experience, with 10 of those years in the relevant specialty. Registration with SANC is compulsory.",
-  "duties": [
-   "Provide nursing care within legal guidelines.",
-   "Work with a team to deliver health care.",
-   "Keep good records of patient care.",
-   "Support clinical development and research.",
-   "Use resources effectively.",
-   "Help the supervisor and nursing team."
-  ],
-  "requirements": [
-   "Minimum educational qualification: Basic R425 qualification (diploma/degree in nursing) or equivalent (R683) for SANC registration.",
-   "A post-basic nursing qualification with at least 1 year accredited by SANC in Child Nursing Science. 4 year Bachelor Degree in Nursing (R174) or equivalent (R171 plus R1497) for SANC registration.",
-   "A post graduate diploma (R635) accredited in Child Nursing.",
-   "Registration with South African Nursing Council as Professional Nurse.",
-   "Experience: Grade 1: at least 4 years in nursing after SANC registration.",
-   "Grade 2: at least 14 years in nursing after SANC registration.",
-   "At least 10 years of experience in the relevant specialty.",
-   "Willingness to work shifts, public holidays, after-hours, night duty and weekends.",
-   "Deputising for the Operational Manager: Nursing.",
-   "Demonstrate understanding of nursing legislation and legal/ethical practices.",
-   "Ensure quality nursing care as per professional standards.",
-   "Show interpersonal, leadership, organisational, decision making and conflict resolution skills."
-  ],
+ "problems": [
+  "\"equivalent qualification (R683) that allows registration with the South African\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 10 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health and Wellness (Western Cape) is seeking two Professional Nurse Grade 1 to 2 (Medical Ward Trachy Home Care, Relief) candidates to work at Red Cross Children's War Memorial Hospital in Rondebosch. These are permanent positions that involve providing specialized nursing care within a professional and legal framework.",
+  "role": "The successful candidate will provide comprehensive specialized nursing care, collaborate with a multi-disciplinary team to deliver holistic health care, and ensure accurate documentation, care planning, and health education. They will also support clinical practice development, educational activities, and research initiatives. The role includes managing human and financial resources and assisting the Supervisor and Nursing division with support services.",
+  "requirements": "Applicants must hold a minimum educational qualification, which includes a Basic R425 qualification (diploma or degree in nursing) or an equivalent qualification (R683) that allows registration with the South African Nursing Council (SANC) as a Professional Nurse. Alternatively, they may have a post-basic nursing qualification accredited by the SANC in Child Nursing Science with a duration of at least 1 year, or a 4-year Bachelor Degree in Nursing (R174) or an equivalent qualification (R171 plus R1497) that allows registration with the SANC. A postgraduate diploma (R635) accredited in Child Nursing is also acceptable. Registration with the SANC as a Professional Nurse is compulsory. Experience requirements vary by grade: Grade 1 requires at least 4 years of appropriate nursing experience after registration, while Grade 2 requires at least 14 years. At least 10 of these years must be in the relevant specialty after obtaining the 1-year post-basic qualification or postgraduate diploma. Inherent requirements include willingness to work shifts, public holidays, after-hours, night duty, and weekend cover. Deputising for the Operational Manager: Nursing is also required. Competencies include knowledge of nursing legislation, legal and ethical practices, interpersonal and leadership skills, organisational and decision-making abilities, conflict resolution, understanding of people management and financial policies, computer literacy in MS Word, Excel, PowerPoint, and Outlook, and knowledge of FBU functions and management.",
+  "apply": "Applications should be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00PM. Use the new Z83 form and attach a detailed CV. No payment is required when applying for this post.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

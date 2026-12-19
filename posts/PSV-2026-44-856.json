@@ -1,55 +1,32 @@
 {
  "id": "PSV-2026-44-856",
- "hash": "8c6fa0c56fe3d7c6",
+ "hash": "289f7051b3ff0779",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 3,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A Code 10 driver's license and PdP is an added advantage."
+  "\"knowledge of veterinary nursing principles animal health and welfare animal\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: Code 8. Explain every requirement in the advert."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Veterinary Nurse. The post is based in Marapyane Vet Office, Mpumalanga. The role involves providing animal health care and supporting veterinary services in the area.",
-  "read_first": "Applicants must have a Grade 12 and a National Diploma NQF Level 6 in Veterinary Nursing or equivalent. They must be registered with SAVC and provide proof of registration. A valid Code B driver's license is required. A Code 10 driver's license and PdP is an added advantage.",
-  "duties": [
-   "Provide primary animal health care.",
-   "Treat minor cases.",
-   "Deworm animals.",
-   "Dip companion animals.",
-   "Ensure animal welfare.",
-   "Support clinical and community state veterinarians.",
-   "Assist with anaesthesia and postoperative monitoring.",
-   "Organise sterilisation campaigns.",
-   "Sterilise surgical equipment.",
-   "Prepare consulting rooms and operating theatres."
-  ],
-  "requirements": [
-   "Grade 12.",
-   "National Diploma NQF Level 6 in Veterinary Nursing or equivalent qualification.",
-   "SAVC registration.",
-   "Knowledge of veterinary nursing principles.",
-   "Knowledge of animal health and welfare.",
-   "Knowledge of animal handling and restraint.",
-   "Knowledge of veterinary clinical procedures.",
-   "Knowledge of sample collection and handling.",
-   "Knowledge of infection prevention and control.",
-   "Knowledge of sterilisation and biosecurity measures.",
-   "Knowledge of relevant veterinary legislation.",
-   "Knowledge of occupational health and safety requirements."
-  ],
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is seeking a Veterinary Nurse to work in the Nkangala District Veterinary Clinical Services. The position is based in Marapyane Vet Office, Mpumalanga, and involves providing animal health care and support services within the department's operations.",
+  "role": "The Veterinary Nurse will be responsible for delivering primary animal health care, including deworming, treating minor cases, and dipping companion animals. They will also assist clinical and community state veterinarians with tasks such as anaesthesia, postoperative monitoring, and sterilisation campaigns. The role includes maintaining records, managing stock control, and ensuring compliance with animal welfare standards. The nurse will also engage in liaison work, provide veterinary assistance to livestock projects, and contribute to revenue collection processes.",
+  "requirements": "The candidate must hold a Grade 12 qualification along with a recognised National Diploma at NQF Level 6 in Veterinary Nursing or an equivalent qualification. They must also be registered with the South African Veterinary Council (SAVC), providing both a copy of the registration and proof that it is current. Essential skills include knowledge of veterinary nursing principles, animal health and welfare, animal handling, and clinical procedures. They must understand relevant veterinary legislation and occupational health and safety requirements. Good communication, interpersonal, teamwork, analytical, problem-solving, planning, and organisating skills are required. Computer literacy with Microsoft 365 applications is necessary. A valid Code B driver's license is compulsory, while a Code 10 driver's license and PdP are an added advantage. The applicant must also demonstrate compassion towards animals, maintain confidentiality, and uphold professional and ethical standards.",
+  "apply": "Applications must be submitted online via the link: https://erecruitment.mpg.gov.za. Applicants should include a recent comprehensive CV, ID, and contactable references with telephone numbers and email addresses. The reference number to quote is DARDLEA/EHN/2026/12/49. The closing date for applications is 21 December 2026.",
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references",
+   "contactable references (telephone numbers and email addresses)",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
    "driver's license"
-  ],
-  "about_employer": ""
+  ]
  },
- "rules": 4
+ "rules": 7
 }

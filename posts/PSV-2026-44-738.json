@@ -2,48 +2,25 @@
  "id": "PSV-2026-44-738",
  "hash": "fd1dd57bccba87fb",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administrative Officer: Security Management. The post is based in Polokwane and is permanent.",
-  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 in Security Management as recognised by SAQA. They must also have at least 03 years’ experience in Security Management environment. A valid PSIRA security Grade A/B is compulsory. A valid firearm competency is required. A valid driver’s license is required, with the exception of applicants with disabilities.",
-  "duties": [
-   "Provide operational risk and security awareness programmes.",
-   "Implement operational risk and security awareness programmes.",
-   "Implement security awareness plans.",
-   "Conduct workshops on security awareness.",
-   "Facilitate awareness programs.",
-   "Monitor security status within the department.",
-   "Liaise with other departments on security issues.",
-   "Propose control measures to minimise or eliminate the security risks.",
-   "Monitor and evaluate the implementation of Security Policies and Procedures as well as the Security Measures e.g. MISS, MPSS, etc. Implement security procedures.",
-   "Implement policy for security measures."
-  ],
-  "requirements": [
-   "Grade 12/Matric.",
-   "Qualification at NQF level 6 in Security Management as recognised by SAQA.",
-   "Valid PSIRA security Grade A/B.",
-   "At least 03 years’ experience in Security Management environment.",
-   "Valid firearm competency.",
-   "Valid driver’s license, with the exception of applicants with disabilities.",
-   "Knowledge of relevant Public Service Acts, regulations and frameworks.",
-   "Knowledge and understanding of policy analysis, development and interpretation.",
-   "Physical security risk control measures.",
-   "Security principles and practices, MPSS.",
-   "MISS.",
-   "Problem solving and analysis."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 03 years, MISS. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure in Limpopo is seeking an Administrative Officer: Security Management to work at its Head Office in Polokwane. The role involves managing security-related tasks and ensuring compliance with security policies and procedures within the department.",
+  "role": "The Administrative Officer: Security Management will be responsible for implementing and monitoring security awareness programmes, including conducting workshops and facilitating awareness initiatives. They will also liaise with other departments on security matters and propose control measures to address security risks. The role includes monitoring the implementation of security policies, investigating security-related cases, and attending monthly security meetings. Additionally, the officer will manage outsourced security contracts, verify security equipment, and conduct physical security appraisals and information security audits.",
+  "requirements": "Applicants must have a Grade 12/Matric qualification and a qualification at NQF level 6 in Security Management, as recognised by SAQA. A valid PSIRA security Grade A/B licence is required. They must have at least three years of experience in a Security Management environment. A valid firearm competency is compulsory. A valid driver’s license is required, except for applicants with disabilities. Knowledge of relevant Public Service Acts, regulations, and frameworks is necessary. Applicants should also have knowledge and understanding of policy analysis, development, and interpretation. They must be familiar with physical security risk control measures, security principles and practices, and MPSS. Skills in problem solving, decision making, team leadership, creativity, customer focus, communication, computer skills, people management, planning, and organising are essential.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za. Applications may also be hand delivered or posted to the Department of Public Works, Roads and Infrastructure at the specified addresses for each district. The reference number to quote is S.4/3/8/98. The closing date is 30 December 2026 at 16h30. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

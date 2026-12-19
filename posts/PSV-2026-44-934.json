@@ -2,47 +2,25 @@
  "id": "PSV-2026-44-934",
  "hash": "aacb54d63d53199c",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Office of the Premier (North West) is looking for a Deputy Director: Anti-Corruption and Ethics. The post is based in Mmabatho. The role involves managing anti-corruption and ethics programs to prevent corruption and promote ethical behavior.",
-  "read_first": "Applicants must have a three-year tertiary qualification in Commerce at NQF level 6. They must have 06 years’ experience in anti-corruption and ethics, including at least 3 years at Assistant Director level or equivalent. A valid Driver’s license is required.",
-  "duties": [
-   "Implement anti-corruption programs.",
-   "Develop anti-corruption policies.",
-   "Run anti-corruption awareness campaigns.",
-   "Monitor ethics management programs.",
-   "Develop ethics management policies.",
-   "Support the Ethics Committee.",
-   "Advise on conflicts of interest.",
-   "Lead ethics awareness initiatives.",
-   "Manage Ethics Officers.",
-   "Oversee financial disclosure."
-  ],
-  "requirements": [
-   "A three-year tertiary qualification in Commerce (Accounting, Auditing (External and internal audit)), Forensic accounting/investigations, Risk management and Law, at NQF level 6. 06 years’ experience in anti-corruption and ethics, of which at least 3 years' relevant experience should be at the Assistant Director level or equivalent supervisory/management experience in anti-corruption and ethics management, or related fields.",
-   "Valid Driver’s license.",
-   "Sound knowledge of Public-Sector Anti-Corruption and Ethics Management Frameworks, relevant legislative prescripts, Public Administration, the Financial Disclosure Framework, conflict-of-interest management, and Lifestyle audits.",
-   "Knowledge of the Public Service Act, 1994, and Public Service Regulations, 2016.",
-   "Knowledge of the Prevention and Combating of Corrupt Activities Act, 2004.",
-   "Knowledge of the Public Finance Management Act, 1999.",
-   "Knowledge of the Public Administration Management Act, 2014.",
-   "Knowledge of the Protected Disclosures Act, 2000.",
-   "Understanding of the National Anti-Corruption Strategy and Public Service Code of Conduct.",
-   "Knowledge of the Financial Disclosure Framework and Conflict-of-interest Management.",
-   "Knowledge of Lifestyle Audit processes.",
-   "Strategic planning and program management."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 06 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Office of the Premier in the North West is seeking a Deputy Director for Anti-Corruption and Ethics to work in Mmabatho. This is a permanent position that involves managing and implementing programs aimed at preventing and addressing corruption while promoting ethical behavior and maintaining institutional integrity.",
+  "role": "The Deputy Director will be responsible for ensuring the successful execution and monitoring of anti-corruption initiatives. They will create, carry out, and assess anti-corruption policies and strategies, as well as lead awareness campaigns. The role also includes overseeing ethics management programs, guiding on ethical conduct, and managing collaborations with various departments and institutions. The individual will also handle financial disclosure processes, manage stakeholder relationships, and ensure compliance with relevant legal and policy frameworks.",
+  "requirements": "The candidate must hold a three-year tertiary qualification in Commerce, specifically in Accounting, Auditing, Forensic accounting, Risk management, or Law, at NQF level 6. They must have six years of experience in anti-corruption and ethics, with at least three years at the Assistant Director level or in a supervisory role. A valid driver’s license is required. The role demands a thorough understanding of public-sector anti-corruption and ethics frameworks, relevant legislation, and financial disclosure processes. Knowledge of specific acts and regulations, such as the Prevention and Combating of Corrupt Activities Act, is essential. The candidate should also possess strategic planning, project management, and communication skills. They must demonstrate the ability to work under pressure, manage competing priorities, and maintain confidentiality and professionalism when handling sensitive information. Sound judgment and a strong dedication to ethical conduct, governance, and organizational values are also required.",
+  "apply": "Applicants should submit their applications by email to ooprecruitment2@nwpg.gov.za, quoting reference number NWP/OOP/2026/52. The closing date is 21 December 2026 at 16H00. Late applications will not be considered. Use the new Z83 form and include a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

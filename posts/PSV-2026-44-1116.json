@@ -1,16 +1,26 @@
 {
  "id": "PSV-2026-44-1116",
- "hash": "f2d07ba112d80d91",
+ "hash": "17f90b097d6517c1",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "the requirements paragraph leaves out: Grade 12. Explain every requirement in the advert."
  ],
  "post": null,
- "draft": null,
- "rules": 3
+ "draft": {
+  "intro": "The Department of Local Government in the Western Cape is seeking a Chief Accounting Clerk: Financial Accounting. The role is based in the Western Cape and is a permanent position. The post involves managing financial accounting tasks and supporting the department's financial operations.",
+  "role": "The Chief Accounting Clerk will oversee financial accounting transactions and bookkeeping functions. They will also manage petty cash and cashier duties. The role includes assisting with financial reporting and handling banking responsibilities for the department. Additionally, the individual will supervise human resources and staff functions.",
+  "requirements": "The candidate must hold a Senior Certificate or an equivalent qualification. They should have at least 6 years of relevant work experience. They must demonstrate a working knowledge of prescripts and operating systems, financial functions, and data capture. Computer literacy in MS Office Package (Word, Excel, PowerPoint) is required. The role demands basic knowledge of Public Service financial legislations, including PFMA, Financial Manual, National Treasury Regulations, and Treasury regulations. Sound knowledge of financial prescripts and policies, as well as Public Finance Management Act (PFMA), is compulsory. Basic financial operating systems such as PERSAL and BAS are also required. Skills in record keeping, communication (both written and verbal), accuracy, and aptitude for figures are essential. The ability to work both independently and collaboratively within a team is necessary.",
+  "apply": "Applicants must submit their applications online via http://www.westerncape.gov.za/jobs or https://westerncapegov.erecruit.co. The reference number to quote is LG 47/2026. Applications must include the new Z83 form and a detailed CV. The closing date for applications is 25 January 2027.",
+  "documents": [
+   "new Z83 form",
+   "detailed CV"
+  ]
+ },
+ "rules": 7
 }

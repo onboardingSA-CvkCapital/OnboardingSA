@@ -2,44 +2,23 @@
  "id": "SAB-30106806",
  "hash": "db8826bc673eebec",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "SAB is looking for a Business Transformation Lead in Finance & OTC based in Sandton. The role focuses on improving Finance and Order-to-Cash operations across the Africa Zone.",
-  "read_first": "Applicants must have a bachelor’s degree in finance, accounting, information systems, business, engineering or a related field. They need at least 6 years of experience in business transformation, ERP delivery, process improvement, finance systems or operational support. Multi-country experience, preferably in Africa, is required.",
-  "duties": [
-   "Support Finance and OTC process owners with transformation and technology.",
-   "Keep track of BAU issues, enhancements, projects, risks and dependencies.",
-   "Review service and performance with relevant teams and global groups.",
-   "Help with period-end and year-end processes through coordination and issue resolution.",
-   "Provide support for high-impact operational, financial and control issues.",
-   "Manage the lifecycle of incidents, service requests, problems and change requests.",
-   "Prioritise backlog based on business impact, control exposure and deadlines.",
-   "Monitor performance against SLAs and OLAs.",
-   "Lead root-cause analysis for recurring or high-impact incidents.",
-   "Ensure emergency changes are tested, approved and reviewed."
-  ],
-  "requirements": [
-   "Bachelor’s degree in finance, accounting, information systems, business, engineering or a related discipline.",
-   "Approximately 6 years of experience in business transformation, ERP delivery, process improvement, finance systems or operational support.",
-   "At least 3 to 5 years leading cross-functional transformation, ERP support or continuous-improvement initiatives.",
-   "Demonstrated experience in finance and/or OTC processes in shared-services, regional or global environments.",
-   "Experience with SAP S/4HANA and/or SAP ECC, project delivery and BAU support.",
-   "Experience in incident, problem, change and release management, vendor management, SIT, UAT, deployment and hypercare.",
-   "Multi-country experience, preferably in Africa, with exposure to SOX, MICS or a comparable control framework.",
-   "Project management, Agile, Lean Six Sigma, business analysis, ITIL or SAP certification.",
-   "Finance/R2R and Order-to-Cash process knowledge.",
-   "Incident, problem, change and release management.",
-   "Process mapping, business requirements, root-cause analysis, SIT and UAT.",
-   "Internal-control and audit-evidence requirements."
-  ],
-  "documents": [],
-  "about_employer": ""
+ "problems": [
+  "\"bachelor’s degree in finance accounting information systems business engineering or\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: BAU, SIT, UAT. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "SAB is seeking a Business Transformation Lead for Finance and Order-to-Cash operations based in Sandton, Gauteng. The role involves enabling stable and continuously improving Finance and Order-to-Cash processes across the Africa Zone through collaboration with various teams and stakeholders.",
+  "role": "The Business Transformation Lead will work closely with functional process owners, operational teams, technology teams and service providers to resolve operational issues and strengthen controls. They will support critical business cycles, manage incidents and changes, and drive process improvements. The role also involves ensuring compliance with control frameworks and maintaining performance through data and reporting.",
+  "requirements": "The candidate must hold a bachelor’s degree in finance, accounting, information systems, business, engineering or a related discipline. They should have approximately 6 years of experience in business transformation, ERP delivery, process improvement, Finance systems or operational support. At least 3 to 5 years of leading cross-functional transformation, ERP support or continuous-improvement initiatives is required. Experience in Finance and/or OTC processes within a shared-services, regional or global environment is essential. The role requires experience with SAP S/4HANA and/or SAP ECC, project delivery and BA,U support. Knowledge of incident, problem, change and release management, vendor management, system integration testing, user acceptance testing, deployment and hypercare is compulsory. Multi-country experience, preferably in Africa, with exposure to SOX, MICS or a comparable control framework is necessary. Project management, Agile, Lean Six Sigma, business analysis, ITIL or SAP certification are advantageous. The candidate must have knowledge of Finance/R2R and Order-to-Cash processes, incident, problem, change and release management, process mapping, business requirements, root-cause analysis, system integration testing, user acceptance testing, internal-control and audit-evidence requirements. Advanced skills in Microsoft Excel and PowerPoint, and Power BI or equivalent reporting tools are required. Additional advantages include experience with SAP FSCM and credit management, SAP FI/CO and SAP SD integration knowledge, banking, middleware, API and tax-platform integrations, ServiceNow or a comparable ticket-management platform, data migration and master-data governance, Lean Six Sigma, Agile delivery and working-capital analytics, and shared-services and global-business-services operating models.",
+  "apply": "Interested candidates should apply through the official SAB advert. For specific application instructions, including the reference number, email, address or portal, please refer to the original advertisement.",
+  "documents": []
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

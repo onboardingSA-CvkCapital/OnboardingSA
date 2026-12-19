@@ -2,46 +2,26 @@
  "id": "PSV-2026-44-1024",
  "hash": "ef0fe11f208ed41d",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is looking for an Assistant Director: Support Services (Facilities Management). The role is based at Groote Schuur Hospital in Observatory, Western Cape. The post is permanent.",
-  "read_first": "Applicants must have a National Diploma (NQF 6) or equivalent. They must have management experience in Facilities, Security, Administrative Support Services, Telephone Exchange, Medical Records, Parking, Project Management, FBU and personnel/office management. A valid driver’s licence is required.",
-  "duties": [
-   "Manage Facility Management, Security, Access Control and CCTV.",
-   "Manage Parking, Space allocation and Project Management.",
-   "Serve on the PCU Committee.",
-   "Manage Central Support Services.",
-   "Manage contracts for Security, property Leases, parking control, CCTV and Access Control.",
-   "Manage Human Resources.",
-   "Handle recruitment, performance management and disciplinary procedures.",
-   "Manage the FBU budget.",
-   "Ensure compliance with Ideal Hospital Standards and Facilities Regulations."
-  ],
-  "requirements": [
-   "Minimum educational qualification: An appropriate National Diploma (NQF 6) or equivalent.",
-   "Experience: Appropriate management experience in Facilities, Security, Administrative Support Services, Telephone Exchange, Medical Records, Parking, Project Management, FBU and personnel/office management.",
-   "Inherent requirements: Willing to perform standby duties.",
-   "Valid driver’s licence.",
-   "Competencies: Sound knowledge of Facilities Regulations.",
-   "The Health and Safety Act, 1993.",
-   "HR Policies, Disciplinary Code and Procedure.",
-   "Leadership, conflict resolution and problem-solving skills.",
-   "Managing a multi-disciplinary team.",
-   "Excellent report writing skills.",
-   "Ability to motivate and train staff.",
-   "Excellent computer skills (MS Word, Excel and PowerPoint)."
-  ],
+ "problems": [
+  "\"printing registry secretarial services telephone exchange Medico-Legal unit and medical\" is copied from the advert: say it in your own words",
+  "\"No payment of any kind is required when applying for\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health and Wellness (Western Cape) is seeking an Assistant Director: Support Services (Facilities Management) to work at Groote Schuur Hospital in Observatory. This is a permanent position that involves managing various support services and facilities within a healthcare environment.",
+  "role": "The Assistant Director will oversee the management of Facility Management, Security, Access Control and CCTV, Parking, Space allocation, Project Management, and serve on the PCU Committee. They will also manage Central Support Services such as printing, registry, secretarial services, telephone exchange, Medico-Legal unit, and medical records. The role includes contract management for security, property leases, parking control, CCTV, Access Control, Gardening and Estate Maintenance, as well as handling Human Resource management tasks like recruitment, performance management, leave management, disciplinary procedures, grievance procedures, training, and development. The individual will also be responsible for the FBU budget within Facilities Management and provide support to the Deputy Director, Support Services.",
+  "requirements": "The candidate must hold a minimum educational qualification of a National Diploma (NQF 6) or equivalent. They must have appropriate management experience in Facilities, Security, Administrative Support Services, Telephone Exchange, Medical Records, Parking, Project Management, FBU, and personnel/office management. The inherent requirements of the job include being willing to perform standby duties and holding a valid driver’s licence. Competencies required include sound knowledge of Facilities Regulations, The Health and Safety Act, 1993, HR Policies, Disciplinary Code and Procedure, as well as leadership, conflict resolution, problem-solving skills, and managing a multi-disciplinary team. Excellent report writing skills, the ability to motivate and train staff, and strong computer skills in MS Word, Excel, and PowerPoint are also necessary. Sound verbal and written communication skills are essential.",
+  "apply": "Applications should be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00PM. Applicants must use the new Z83 form and attach a detailed CV. No payment of any kind is required when applying for this post.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

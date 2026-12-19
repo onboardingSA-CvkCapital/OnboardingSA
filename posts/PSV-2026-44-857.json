@@ -2,50 +2,31 @@
  "id": "PSV-2026-44-857",
  "hash": "1a581cf30b91a80b",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Senior Communications Officer: Graphic Designer. The post is based in Head Office, Mpumalanga, and is permanent.",
-  "read_first": "Applicants must have a Grade 12 and a National Diploma NQF Level 6 in Graphic Design or equivalent. They must have experience in graphic design. A valid driver’s license is an added advantage.",
-  "duties": [
-   "Create departmental publications like booklets, presentations, and promotional material.",
-   "Maintain corporate identity and visual design guidelines.",
-   "Produce high-quality videos for digital platforms.",
-   "Provide audio-visual services for events.",
-   "Archive pictures, footage, and videos.",
-   "Design layouts, infographics, reports, and social media graphics.",
-   "Work with communications teams to create campaign assets and web visuals."
-  ],
-  "requirements": [
-   "Grade 12.",
-   "National Diploma NQF Level 6 in Graphic Design or equivalent.",
-   "Graphic Design experience.",
-   "Portfolio of previous publications (added advantage).",
-   "Knowledge of Adobe Creative Suite: Photoshop, Adobe Creative Suite: Illustrator, Adobe Creative Suite: InDesign, CorelDRAW, and Microsoft Office.",
-   "Knowledge of prescripts applicable in Public Service.",
-   "Strong written and verbal communication skills.",
-   "Media relations expertise.",
-   "Computer literacy.",
-   "Ability to work under pressure.",
-   "Willingness to work long hours.",
-   "Valid driver’s license (added advantage)."
-  ],
+ "problems": [
+  "\"layouts infographics reports presentations social media graphics signage and event\" is copied from the advert: say it in your own words",
+  "\"prescripts applicable in Public Service strong written and verbal communication\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is seeking a Senior Communications Officer: Graphic Designer to join its Communications Services team at the Head Office. The role involves creating and managing visual content for various communication channels and supporting departmental events through audio-visual services.",
+  "role": "The Senior Communications Officer: Graphic Designer will be responsible for producing departmental publications such as booklets, presentations, and promotional material. They will also maintain and apply corporate identity and visual design guidelines across internal and external platforms. The role includes creating high-quality videos for digital platforms, providing audio-visual services for events, and managing an audio-visual library. The individual will also conceptualize and design layouts, infographics, reports, presentations, social media graphics, signage, and event materials. Collaboration with communications, editorial, and digital teams to develop campaign assets, newsletters, and web visuals is also part of the role.",
+  "requirements": "The candidate must have Grade 12 and a recognised National Diploma NQF Level 6 in Graphic Design or an equivalent qualification. They must have experience in graphic design. Knowledge of design software such as Adobe Creative Suite (Photoshop, Illustrator, InDesign), CorelDRAW, and Microsoft Office is required. Skills in prescripts applicable in Public Service, strong written and verbal communication, and media relations expertise are also required. Computer literacy, the ability to work under pressure, and a willingness to work long hours are essential. A valid driver’s license is considered an added advantage. A portfolio of previous publications is not mandatory but is considered an added advantage.",
+  "apply": "Applications must be submitted online through the link: https://erecruitment.mpg.gov.za. Applicants are required to use the new Z83 form and attach a detailed CV. A recent comprehensive CV, ID, and contactable references with telephone numbers and email addresses must be included. Shortlisted candidates will need to submit certified copies of all qualifications, Senior Certificate, identity document, and driver's license on or before the day of the interview. The reference number to quote is DARDLEA/HO/2026/12/50. The closing date for applications is 21 December 2026.",
   "documents": [
-   "CV",
+   "recent comprehensive CV",
    "ID",
-   "contactable references",
+   "contactable references (telephone numbers and email addresses)",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
    "driver's license"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

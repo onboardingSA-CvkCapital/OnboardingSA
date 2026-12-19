@@ -1,60 +1,29 @@
 {
  "id": "PSV-2026-44-865",
- "hash": "ec12b1e76ff02d12",
+ "hash": "15397ff4db14d00e",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-19",
+ "tries": 1,
+ "runs": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: A valid driver’s license is required.",
-  "not supported by the advert: They must submit applications online through the provided link.",
-  "not supported by the advert: certified copies of all qualifications",
-  "not supported by the advert: Senior Certificate",
-  "not supported by the advert: identity document",
-  "not supported by the advert: driver's license"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring an Administrative Officer: Movable Assets Services in Ehlanzeni South District. The job involves managing movable assets and ensuring accurate records are kept.",
-  "read_first": "Applicants must have Grade 12 and a National Diploma or Undergraduate NQF Level 6 in specific fields. They need 1-3 years of experience in asset management. A valid driver’s license is required. They must submit applications online through the provided link.",
-  "duties": [
-   "Check movable assets exist and the fixed asset register is complete.",
-   "Get documents for monthly reconciliations.",
-   "Make journals and post them correctly.",
-   "Update the FAR with additions and movements.",
-   "Analyse entries on the FAR.",
-   "Barcode all assets.",
-   "Enforce asset policies.",
-   "Talk to security about lost assets.",
-   "Find assets ready for disposal.",
-   "Get inventory sheets signed."
-  ],
-  "requirements": [
-   "Grade 12.",
-   "National Diploma or Undergraduate NQF Level 6 in Asset Management, Accounting, Supply Chain Management, Logistics, Purchasing Management, Public Management, Finance. 1-3 years experience in asset management.",
-   "Knowledge of Public Finance Management Act (PFMA), Treasury Regulations.",
-   "Modified Cash Standard.",
-   "Accounting Manual for Departments & other relevant prescripts.",
-   "Can work under pressure.",
-   "Willing to travel across the province.",
-   "Good communication skills.",
-   "Knowledge of Microsoft word, PowerPoint and excel.",
-   "Knowledge of LOGIS and BAS systems.",
-   "Problem solving analyses.",
-   "People and diversity management."
-  ],
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is seeking an Administrative Officer: Movable Assets Services to work in Ehlanzeni South District. The role involves managing and verifying movable assets within the financial services division of the department. This is a permanent position with a salary of R338,106 a year.",
+  "role": "The Administrative Officer will be responsible for conducting movable asset verification to ensure the existence and completeness of assets in the fixed asset register. They will also request documents for monthly reconciliations, compile journals, and ensure they are correctly posted in the accounting system. The role includes updating the Fixed Asset Register (FAR) with relevant changes, barcoding assets, and liaising with security management to track lost or stolen assets. The officer will also identify assets for disposal, manage inventory sheets, and communicate with districts regarding movable asset issues.",
+  "requirements": "Applicants must hold a Grade 12 qualification along with a recognised National Diploma or Undergraduate NQF Level 6 in fields such as Asset Management, Accounting, Supply Chain Management, Logistics, Purchasing Management, Public Management, or Finance. They must have at least 1 to 3 years of experience in asset management, specifically in movable assets. Knowledge of the Public Finance Management Act (PFMA), Treasury Regulations, Modified Cash Standard, and the Accounting Manual for Departments is essential. Skills in Microsoft Word, PowerPoint, and Excel are required, as well as familiarity with LOGIS and BAS systems. Applicants must possess a valid driver’s license. Good communication skills, problem-solving abilities, and a client-oriented approach are also necessary. While the ability to work under pressure and willingness to travel across the province are advantages, they are not compulsory.",
+  "apply": "Applications must be submitted online through the link: https://erecruitment.mpg.gov.za. Applicants should use the new Z83 form and attach a detailed CV. A recent comprehensive CV, ID, and contactable references must be included. Shortlisted candidates will need to submit certified copies of all qualifications, Senior Certificate, identity document, and driver’s license on or before the day of the interview. The reference number to quote is DARDLEA/EHS/2026/12/71. The closing date is 21 December 2026.",
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references",
+   "contactable references (telephone numbers and email addresses must be indicated)",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
    "driver's license"
-  ],
-  "about_employer": ""
+  ]
  },
- "rules": 4
+ "draft": null,
+ "rules": 7
 }

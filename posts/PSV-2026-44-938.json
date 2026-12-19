@@ -2,39 +2,25 @@
  "id": "PSV-2026-44-938",
  "hash": "c4ee85f79e8c12aa",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Office of the Premier (North West) is looking for a System Programmer in Mmabatho. The role involves managing and maintaining Mainframe Systems.",
-  "read_first": "Applicants must have a three-year tertiary qualification in Information Technology at NQF level 6 or related qualifications. They must have 3 years’ experience in system programming, with 2 years at supervisory level.",
-  "duties": [
-   "Manage Mainframe Systems. Coordinate Mainframe Infrastructure. Plan Provincial Mainframe Infrastructure. Manage Service Levels."
-  ],
-  "requirements": [
-   "A three-year tertiary qualification in Information Technology at NQF level 6 and /or related qualifications (NQF level and credits). 3 years’ experience in system programmer of which 2 years must be at supervisory level.",
-   "Ability to read and implement auditor general findings.",
-   "Interpret documents such as safety rules, operating and maintenance instructions, and procedure manuals, risk management, systems security.",
-   "Mainframe environment procedures and best practices.",
-   "Ability to write technical reports.",
-   "Interpret and apply policy.",
-   "Problem determination and Solution.",
-   "Change management.",
-   "Management/Supervision.",
-   "Compile Management reports.",
-   "Disaster recovery planning.",
-   "Mentoring Skills"
-  ],
+ "problems": [
+  "\"interpret documents such as safety rules operating and maintenance instructions\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Office of the Premier in the North West is seeking a System Programmer to work in Mmabatho. This is a permanent position that involves managing and maintaining Mainframe Systems.",
+  "role": "The System Programmer will be responsible for conducting Mainframe Operations Management, facilitating and coordinating Mainframe Infrastructure, and participating in Provincial Mainframe Infrastructure Planning. They will also be involved in Service Level Management.",
+  "requirements": "Applicants must hold a three-year tertiary qualification in Information Technology at NQF level 6 or related qualifications at the same level. They must have 3 years’ experience in system programming, with 2 years specifically at a supervisory level. Skills include the ability to interpret and apply policy, determine problems and provide solutions, manage change, compile management reports, and plan for disaster recovery. They should also be able to interpret documents such as safety rules, operating and maintenance instructions, and procedure manuals, as well as risk management and systems security. Knowledge of Mainframe environment procedures and best practices is essential. The ability to write technical reports and mentor others is also required. The ability to read and implement auditor general findings is an advantage.",
+  "apply": "Interested candidates should apply by emailing ooprecruitment6@nwpg.gov.za. The reference number to quote is NWP/OOP/2026/56. Applications must be submitted by 16H00 on 21 December 2026. Late applications will not be considered. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

@@ -2,34 +2,25 @@
  "id": "PSV-2026-44-585",
  "hash": "8581971fb96d4dd8",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (Limpopo) is looking for a Deputy Director: Asset Management. The post is based in Capricorn District, Limpopo, and is permanent.",
-  "read_first": "Applicants must have a National Senior Certificate / Grade 12 / Matric plus NQF level 6.",
-  "duties": [
-   "Implement the Operational Plan in line with the strategic objectives of the Department.",
-   "Ensure fixed and mobile assets are properly managed.",
-   "Manage disposal and replacement of movable assets and equipment.",
-   "Coordinate the maintenance of equipment.",
-   "Develop partnerships and network with relevant stakeholders.",
-   "Monitor the identification of all assets that need to be disposed.",
-   "Ensure compliance on the movement of assets from one office to another.",
-   "Manage resources (Financial, Physical and Human)."
-  ],
-  "requirements": [
-   "A National Senior Certificate / Grade 12 / Matric plus NQF level 6. The full requirements are in the official advert."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: Matric. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in Limpopo is seeking a Deputy Director for Asset Management. This is a permanent position based in the Capricorn District. The role involves overseeing the management of both fixed and mobile assets to support the department's strategic goals.",
+  "role": "The Deputy Director will be responsible for implementing plans that align with the department's broader objectives. They will ensure that all assets are properly maintained and managed, including their disposal and replacement. The role also involves coordinating maintenance activities and building relationships with key stakeholders. The individual will monitor asset movements and ensure compliance with procedures for asset transfers. They will also manage financial, physical, and human resources effectively.",
+  "requirements": "The candidate must hold a National Senior Certificate or Grade 12 qualification. They must also have a NQF level 6 certification. The full list of requirements is detailed in the official advertisement. These qualifications are essential for the role and indicate the necessary educational background.",
+  "apply": "Interested applicants should apply through the e-Recruitment website at https://erecruitment.limpopo.gov.za. Applications must be submitted by 21 December 2026. Candidates are required to use the new Z83 form and include a detailed CV with their application.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

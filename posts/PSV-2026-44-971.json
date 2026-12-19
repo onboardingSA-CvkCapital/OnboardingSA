@@ -2,15 +2,23 @@
  "id": "PSV-2026-44-971",
  "hash": "a04e348cb2be26f0",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
+ "written": "2026-12-19",
+ "tries": 1,
+ "runs": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Cultural Affairs and Sport (Western Cape) is seeking a Community Sport Coordinator: Client and Scientific Support to work in the Western Cape. This is a part-time contract position with a salary range of R237,453 to R279,708 per year. The role involves supporting federations and clubs within the Club Development Programme.",
+  "role": "The Community Sport Coordinator will be responsible for maintaining records and databases of supported leagues and clubs, as well as collecting data. They will also provide support to federations and clubs participating in the Club Development Programme, and will be required to monitor and report on progress monthly and quarterly.",
+  "requirements": "Applicants must have a Grade 12 or equivalent qualification. They should demonstrate a good understanding of sport administration, the Club Development Programme, data collection, and information management. Computer literacy is essential, and candidates must have proven skills in monitoring and reporting, as well as report writing. Written and verbal communication skills, along with interpersonal abilities, are also required. These competencies are compulsory for the role.",
+  "apply": "To apply, submit your application online via http://www.westerncape.gov.za/jobs or https://westerncapegov.erecruit.co. Include the reference number CAS 37/2026 when applying. The closing date for applications is 25 January 2027. Use the new Z83 form and attach a detailed CV.",
+  "documents": [
+   "new Z83 form",
+   "detailed CV"
+  ]
+ },
  "draft": null,
- "rules": 4
+ "rules": 7
 }

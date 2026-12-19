@@ -2,42 +2,25 @@
  "id": "PSV-2026-44-923",
  "hash": "714a6da760360813",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is hiring a Principal Language Practitioner. The post is based in Bojanala District Office, North West. The role involves managing language-related activities and ensuring translation and editing services.",
-  "read_first": "Applicants must have a Grade 12 Certificate. They must have a National Diploma (NQF level 6) or Bachelor’s Degree (NQF level 7) in Social Sciences or Management. They must have at least two to three years of relevant experience. A valid driver’s license is required.",
-  "duties": [
-   "Provide translation and editing services.",
-   "Use terminology in previously marginalized languages.",
-   "Develop strategies for Human Language Technologies.",
-   "Implement literature programs with stakeholders.",
-   "Manage unit activities."
-  ],
-  "requirements": [
-   "Grade 12 Certificate.",
-   "Appropriate 3 year National Diploma (NQF level 6)/Bachelor’s Degree (NQF level 7) in Social Sciences or Management.",
-   "At least two (02) to 03 years relevant experience in Language Practice.",
-   "A valid driver’s license.",
-   "Extensive knowledge and understanding of the industry and management.",
-   "In depth knowledge of government legislation, policies, Provincial and national plan of Action.",
-   "High level of financial and people management skills.",
-   "Ability to inspire staff and communicate effectively in a wide range of situations.",
-   "Change management and Knowledge management skills.",
-   "Program management and service delivery innovation.",
-   "Problem, solving and analytical skills.",
-   "Client orientation and customer focus."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: NQF level 7, 03 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is seeking a Principal Language Practitioner to work at the Bojanala District Office. This is a permanent position that involves managing language-related activities and supporting the department’s objectives through translation, terminology and language technology initiatives.",
+  "role": "The Principal Language Practitioner will be responsible for providing translation and editing services, ensuring the use of terminology in previously marginalized languages, and developing strategies for Human Language Technologies. They will also manage unit activities, implement literature programs with stakeholders, and ensure the effective delivery of services. The role involves leadership and coordination across various projects and teams.",
+  "requirements": "Applicants must hold a Grade 12 Certificate. A National Diploma (NQF level 6) or Bachelor’s Degree (NQ 7 level) in Social Sciences or Management is compulsory. A postgraduate qualification in Administration or Management is an added advantage. Candidates must have at least two to three years of relevant experience in language practice. A valid driver’s license is required. Knowledge of government legislation, policies, and national and provincial action plans is essential. Applicants must demonstrate strong financial and people management skills, as well as the ability to inspire staff and communicate effectively in diverse situations. They should also have change management and knowledge management skills, program management abilities, and experience in service delivery innovation. Problem-solving and analytical skills are required, along with a client-oriented approach and strong strategic leadership abilities. A broad understanding of the functional areas covered by the department’s portfolio is necessary. Communication skills, both verbal and written, negotiation skills, report writing, presentation skills, and computer literacy are also required.",
+  "apply": "Applicants should submit their applications via post to the Head of Department, Department of Arts, Culture, Sports and Recreation, Private Bag x90, Mmabatho, 2735, or hand deliver to Human Capital Management, 760 Dr James Moroka Drive, Gaabomotho Building, Mmabatho. Email applications should be sent to ACSRJOBS@nwpg.gov.za. All applications must include the reference number 2026/ACSR70/NW in the subject line. Attachments must be a single PDF document combining an application form Z83 and a detailed CV. Zipped, IMG and JPEG documents will not be accepted. Applications must be submitted by 21 December 2026.",
   "documents": [
    "application form Z83",
    "CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

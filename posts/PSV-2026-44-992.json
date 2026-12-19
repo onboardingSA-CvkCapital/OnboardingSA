@@ -2,53 +2,25 @@
  "id": "PSV-2026-44-992",
  "hash": "1fa245de65f7c3fe",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is hiring a Manager Pharmaceutical Service. The post is based in the Medicine Management Laboratory in the Western Cape. The role involves managing pharmaceutical services and supporting clinical and emergency services.",
-  "read_first": "Applicants must have a qualification accredited by the South African Pharmacy Council (SAPC) and be registered as a pharmacist. They must have at least 3 years of experience after registration. A valid driver’s licence is required. Candidates must be willing to travel.",
-  "duties": [
-   "Lead the Provincial Pharmacy and Therapeutics Committee.",
-   "Support the rational use of medicines.",
-   "Help with prevention, preparedness, and response to disease.",
-   "Ensure pharmacovigilance and quality control.",
-   "Manage finances and contracts.",
-   "Handle information and people management.",
-   "Plan and implement strategies.",
-   "Ensure policy and compliance.",
-   "Monitor and evaluate projects.",
-   "Guide pharmacy and healthcare workers."
-  ],
-  "requirements": [
-   "Minimum educational qualification: Basic qualification accredited with the South African Pharmacy Council (SAPC) that allows registration with the SAPC as a Pharmacist.",
-   "Registration with a professional council: Registration with the South African Pharmacy Council (SAPC) as a pharmacist.",
-   "Experience: At least 3 years appropriate experience after registration as a Pharmacist with the SAPC.",
-   "Inherent requirements of the job: Valid Driver’s licence.",
-   "Must be willing to travel.",
-   "Competencies (knowledge/skills): Knowledge of policies and protocols relating to Rational Medicine Use.",
-   "One Health Initiatives.",
-   "Antimicrobial Stewardship.",
-   "Pharmacovigilance.",
-   "Vaccine and thermolabile management.",
-   "Represent the Province at National Department of Health fora.",
-   "Leadership, management and supervisory skills."
-  ],
+ "problems": [
+  "\"is required when applying for this post. Candidates may undergo\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health and Wellness (Western Cape) is seeking a Manager Pharmaceutical Service to work in the Medicine Management Laboratory. The role involves managing pharmaceutical services within the province and supporting clinical services in emergency and clinical settings. The position is based in the Western Cape and is a permanent appointment.",
+  "role": "The Manager Pharmaceutical Service will serve as the Chairperson of the Provincial Pharmacy and Therapeutics Committee. They will support the rational use of medicines to address the province's health challenges and ensure pharmacovigilance and quality control measures are in place. The role also includes financial management, contract management, information management, and people development. The individual will be responsible for strategic planning, policy compliance, monitoring, and evaluation. They will provide guidance to pharmacy personnel and healthcare workers on pharmaceutical practices and infrastructure.",
+  "requirements": "The candidate must have a basic qualification accredited by the South African Pharmacy Council (SAPC) that allows registration as a pharmacist. They must be registered with the SAPC as a pharmacist. A minimum of 3 years of relevant experience after registration is required. A valid driver’s licence is needed, and the candidate must be willing to travel. Knowledge of policies and protocols related to rational medicine use, One Health Initiatives, antimicrobial stewardship, and pharmacovigilance is compulsory. Experience in vaccine and thermolabile management is also required. The candidate must represent the province at national health fora. Leadership, management, and supervisory skills are essential. Detailed knowledge of electronic stock management systems and public sector accounting principles is needed. Sound knowledge of pharmaceutical supply chain management and financial prescripts, including budget setup and monitoring, is required. In-depth understanding of legislation and national policies related to pharmaceutical services is compulsory. The candidate must be familiar with several key acts, including the Medicines and Related Substances Act, Pharmacy Act, Public Finance Management Act, and others. Advanced analytical, research, and report writing skills are needed, along with excellent communication and interpersonal abilities. Computer skills, including the full MS Office Suite, and big data management skills are required. Financial management and project management skills are also essential. Some competencies, such as advanced analytical skills and big data management, are considered an advantage.",
+  "apply": "Applications should be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00. Applicants must use the new Z83 form and attach a detailed CV. No payment is required when applying for this post. Candidates may undergo a Competency Based Assessment, which includes written, practical, and oral components.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": "The Department of Health and Wellness (Western Cape) is responsible for health services in the Western Cape province.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Including payment details. No payment of any kind is required when applying."
   ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

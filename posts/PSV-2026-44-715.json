@@ -2,48 +2,25 @@
  "id": "PSV-2026-44-715",
  "hash": "b4648bda6c86a7ce",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring a Project Manager: Mechanical in Sekhukhune District. The role involves managing road maintenance machinery and equipment.",
-  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 as recognised by SAQA in Mechanical Engineer. They must have 03-05 years relevant experience in road maintenance or construction at junior management level.",
-  "duties": [
-   "Acquire, provide and dispose of roads maintenance earthmoving machinery, plant and equipment.",
-   "Analyze needs and compile specifications.",
-   "Conduct pre-delivery inspections.",
-   "Identify unserviceable, obsolete and redundant machinery.",
-   "Evaluate machinery condition and draw technical reports.",
-   "Invite Board of survey.",
-   "Transport machinery to scrapyard.",
-   "Manage maintenance of heavy earth moving machinery, trucks and roads related plant.",
-   "Develop service schedules.",
-   "Ensure service schedules are conducted to manufacturer specifications."
-  ],
-  "requirements": [
-   "Grade 12/Matric.",
-   "Qualification at NQF level 6 as recognised by SAQA in Mechanical Engineer.",
-   "Appropriate Trade test certificate. 03-05 years relevant experience in road maintenance or construction at junior management level.",
-   "Valid driver’s license, with the exception of applicants with disabilities.",
-   "Knowledge of relevant Public Service Acts, regulations and frameworks.",
-   "Knowledge of policy analysis, development and interpretation.",
-   "Knowledge of Mechanical manual.",
-   "Knowledge of PFMA and Treasury Regulations.",
-   "Strategic capability and leadership.",
-   "People Management and Empowerment.",
-   "Programme and Project Management.",
-   "Financial Management."
-  ],
+ "problems": [
+  "\"with the exception of applicants with disabilities. Knowledge and skills\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is seeking a Project Manager: Mechanical to work in Mechanical Services, based in Sekhukhune District. This is a permanent position that involves managing mechanical assets and ensuring efficient road maintenance operations.",
+  "role": "The Project Manager: Mechanical will be responsible for overseeing the acquisition, maintenance, and disposal of earthmoving machinery, plant, and equipment. This includes identifying needs, compiling specifications, conducting inspections, and managing repairs. The role also involves monitoring costs, ensuring compliance with regulations, and managing resources effectively. The individual will also be responsible for training subordinates, managing their performance, and ensuring adherence to workshop administration processes.",
+  "requirements": "Applicants must have a Grade 12/Matric qualification and a qualification at NQF level 6, as recognised by SAQA, in Mechanical Engineer. They must also hold an appropriate Trade test certificate. A minimum of 03-05 years of relevant experience in a road maintenance or construction environment at a junior management level is required. A valid driver’s license is necessary, with the exception of applicants with disabilities. Knowledge and skills required include strategic capability and leadership, people management and empowerment, programme and project management, financial management, change management, knowledge management, service delivery innovation, problem solving and analysis, client orientation and customer focus, and communication. Applicants should also have knowledge of relevant Public Service Acts, regulations and frameworks, policy analysis, development and interpretation, mechanical manuals, PFMA and Treasury Regulations.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za. Applications may also be hand delivered or posted to the following addresses: Department of Public Works, Roads and Infrastructure: Private Bag X9490, Polokwane, 0700 or hand delivered at Works Tower Building, No. 43 Church Street, Polokwane, 0699. For specific district addresses, refer to the advert. The reference number to quote is S.4/3/10/113. Applications must be submitted by 30 December 2026 at 16h30. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

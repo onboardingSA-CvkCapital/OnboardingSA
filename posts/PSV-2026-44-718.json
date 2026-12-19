@@ -2,48 +2,25 @@
  "id": "PSV-2026-44-718",
  "hash": "d53d5503716773c2",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Electrical Engineer (Grade A-C) in Health Infrastructure Delivery. The post is based in Polokwane and is permanent.",
-  "read_first": "Applicants must have a Grade 12/Matric certificate and a qualification at NQF level 07 in Electrical Engineering. They must have 03 -05 years’ experience. They must be registered with Engineering Council of South Africa (ECSA) as a Professional Engineer. They must have a valid driver’s license, unless they have a disability.",
-  "duties": [
-   "Design systems to solve electrical engineering challenges.",
-   "Plan, design, operate and maintain electrical projects.",
-   "Develop cost-effective solutions.",
-   "Evaluate technical manuals and procedures.",
-   "Develop tender specifications.",
-   "Approve electrical works.",
-   "Train technicians and engineers.",
-   "Supervise electrical work.",
-   "Manage performance.",
-   "Manage resources and budgets."
-  ],
-  "requirements": [
-   "Grade 12/Matric certificate.",
-   "Qualification at NQF level 07 in Electrical Engineering as recognised by SAQA. 03 -05 years’ experience in Electrical engineering.",
-   "Compulsory valid registration with Engineering Council of South Africa (ECSA) as a Professional Engineer.",
-   "Valid driver’s license, with the exception of applicants with disabilities.",
-   "Programme and project management.",
-   "Engineering design and analysis knowledge.",
-   "Research and development.",
-   "Computer-aided engineering applications.",
-   "Knowledge of legal compliance.",
-   "Technical report writing.",
-   "People Management and Empowerment.",
-   "Financial Management."
-  ],
+ "problems": [
+  "\"programme and project management engineering design and analysis knowledge research\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure in Limpopo is seeking an Electrical Engineer (Grade A-C) to work in the Health Infrastructure Delivery unit. The role is based at the Head Office in Polokwane and involves planning, designing and managing electrical engineering projects that support public infrastructure.",
+  "role": "The Electrical Engineer will be responsible for designing electrical systems to address engineering challenges and improve efficiency and safety. They will plan, design, operate and maintain electrical projects, ensuring they meet technical standards and are cost-effective. The role also involves evaluating technical documents, developing tender specifications, and approving electrical works according to established norms. They will supervise electrical engineering processes, manage performance, and contribute to office administration and budget planning. Additionally, they will engage in research and development to stay updated with new technologies and industry practices.",
+  "requirements": "Applicants must have a Grade 12/Matric certificate and a qualification at NQF level 07 in Electrical Engineering, as recognised by SAQA. They must have between 03 and 05 years of experience in electrical engineering. A valid registration with the Engineering Council of South Africa (ECSA) as a Professional Engineer is compulsory. A valid driver’s license is required, except for applicants with disabilities. Technical competencies include programme and project management, engineering design and analysis knowledge, research and development, computer-aided engineering applications, legal compliance knowledge, technical report writing, and creating a high-performance culture with professional judgment and networking. Generic competencies include strategic capability and leadership, people management and empowerment, financial management, change management, knowledge management, service delivery innovation, problem-solving and analysis, client orientation and customer focus, communication, creativity, computer skills, planning and organizing, and negotiation skills.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za. They may also hand deliver or post their applications to the Department of Public Works, Roads and Infrastructure at the following addresses: Private Bag X9490, Polokwane, 0700; or Works Tower Building, No. 43 Church Street, Polokwane, 0699. For Capricorn District, applications can be delivered to 15 Landros Mare Street, next to Correctional Services. For Mopani District, applications should be sent to 570 Parliamentary Building, Giyani. For Sekhukhune District, applications can be delivered to Lebowakgomo Zone A, next to traffic department. For Vhembe District, applications should be sent to Cnr. Traffic and Raluswielo Street, Sibasa. For Waterberg District, applications can be delivered to Cnr. Thabo Mbeki & Elias Motsoaledi Street, Modimolle, 0510. The reference number to quote is S.4/3/13/4. Applications must be submitted by 30 December 2026 at 16h30. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

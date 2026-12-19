@@ -2,46 +2,26 @@
  "id": "PSV-2026-43-88",
  "hash": "4147ea3268af0c5d",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Higher Education and Training is looking for an Assistant Director: Student Support Services. The post is based in Central Office, North West. The role involves managing student support services and related activities.",
-  "read_first": "Applicants must have a Grade 12 or NC(V) Level 4, a three-year National Diploma or Bachelor’s Degree (NQF Level 6) in Psychology, Social Work or a relevant field. They must have at least 5 years' experience, with at least 3 years in a supervisory role.",
-  "duties": [
-   "Plan and manage the Student Support Services unit.",
-   "Oversee student counselling and career guidance.",
-   "Support student governance and leadership development.",
-   "Coordinate disability inclusion and student retention.",
-   "Manage sports, arts and culture activities.",
-   "Build relationships with stakeholders.",
-   "Maintain student records and report to senior management.",
-   "Manage resources for the unit."
-  ],
-  "requirements": [
-   "Grade 12 or NC(V) Level 4.",
-   "A three-year National Diploma or Bachelor’s Degree (NQF Level 6) in Psychology, Social Work or a relevant qualification.",
-   "At least 5 years' relevant experience, with at least 3 years at supervisory level.",
-   "A valid driver's license.",
-   "Proficiency in Computer skills.",
-   "Knowledge of career guidance, academic support, disability inclusion, student governance, student wellness, NSFAS-related processes, the Continuing Education and Training Act, 2006, as amended, and relevant public-service legislation.",
-   "Proven skills in leadership, counselling coordination, stakeholder management, financial management, planning, reporting, interpersonal communication and problem-solving.",
-   "Ability to work with diverse student communities and outside standard hours when necessary."
-  ],
+ "problems": [
+  "\"Knowledge of career guidance academic support disability inclusion student governance\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: NSFAS. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Higher Education and Training is seeking an Assistant Director: Student Support Services to work in Academic Services at their Central Office in North West. This is a permanent position that involves managing and coordinating student support services across various areas.",
+  "role": "The Assistant Director will be responsible for planning and managing the Student Support Services unit, including overseeing student counselling, career guidance, academic support, and wellness programs. They will also support student governance structures, coordinate disability inclusion and gender mainstreaming initiatives, and manage sports, arts, and culture activities. The role involves maintaining student records, managing resources, and reporting to senior management.",
+  "requirements": "Applicants must hold Grade 12 or NC(V) Level 4, along with a recognised three-year National Diploma or Bachelor’s Degree (NQF Level 6) in Psychology, Social Work, or a related field. They must have at least five years of relevant experience in student support, counselling, or education support, with a minimum of three years in a supervisory role. A valid driver's license and proficiency in computer skills are required. Knowledge of career guidance, academic support, disability inclusion, student governance, and relevant legislation such as the Continuing Education and Training Act, 2006, is necessary. Proven skills in leadership, counselling coordination, stakeholder management, financial management, planning, reporting, interpersonal communication, and problem-solving are compulsory. Ability to work with diverse student communities and outside standard hours is also required.",
+  "apply": "Applications must be emailed to centraloffice.recruitment@taletso.edu.za with the post title and reference number TLT/19/11/2026 in the subject line. Alternatively, applications can be hand-delivered to the HR Office at Taletso TVET College, Kgora Building, Mafikeng Campus, Mahikeng. Faxed applications will not be accepted. The closing date is 15 January 2027 at 16h00.",
   "documents": [
-   "Z83 form (2021 version)",
-   "Detailed CV"
-  ],
-  "about_employer": "The Department of Higher Education and Training is looking for an Assistant Director: Student Support Services. The post is based in Central Office, North West.",
-  "mistakes": [
-   "Not quoting the reference number TLT/19/11/2026. Quote the reference number in the subject line.",
-   "Not using the new Z83 form. Use the new Z83 form and attach a detailed CV.",
-   "Sending a faxed application. Fax applications will not be accepted."
+   "completed and signed prescribed Z83 application form (2021 version)",
+   "comprehensive, updated CV"
   ]
  },
- "draft": null,
- "rules": 2
+ "rules": 7
 }

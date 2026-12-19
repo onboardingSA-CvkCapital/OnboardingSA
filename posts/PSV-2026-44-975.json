@@ -2,48 +2,25 @@
  "id": "PSV-2026-44-975",
  "hash": "34f32b7d7b6a87b9",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of the Environmental Affairs and Development Planning (Western Cape) is hiring an Environmental Control Officer: Ecological Infrastructure. The post is based in the Western Cape and involves policy, legislation and strategic planning for biodiversity economy and ecological infrastructure.",
-  "read_first": "Applicants must have a post-graduate degree in Natural, Environmental or relevant Engineering Sciences. They must have 6 years relevant experience. A valid Code-B driving licence (or higher) is required. People with disabilities that restrict driving abilities, but who have reasonable access to transport, may also apply.",
-  "duties": [
-   "Develop policy, legislation and strategic plans for biodiversity economy and ecological infrastructure",
-   "Implement biodiversity economy and ecological infrastructure programmes and projects",
-   "Build partnerships and coordinate with stakeholders",
-   "Mobilise resources",
-   "Monitor and evaluate ecological infrastructure investments",
-   "Manage governance, financial and human resources",
-   "Prepare reports",
-   "Provide knowledge management",
-   "Build capacity",
-   "Manage projects"
-  ],
-  "requirements": [
-   "Post-graduate degree in Natural, Environmental or relevant Engineering Sciences",
-   "6 years relevant experience in ecological infrastructure, biodiversity management, environmental management, water resource management or conservation management after qualification",
-   "Valid Code-B driving licence (or higher)",
-   "Knowledge of ecological infrastructure",
-   "Knowledge of catchment and water resource management",
-   "Knowledge of biodiversity management and the biodiversity economy, including relevant legislation and policy instruments",
-   "Knowledge of environmental finance and resource mobilisation, including funding mechanisms and investment case development, project management",
-   "Knowledge of people management and financial systems, monitoring",
-   "Knowledge of evaluation and knowledge management",
-   "Computer literacy (MS Office, including Word, Excel and PowerPoint)",
-   "Ability to work independently and as part of a team",
-   "Excellent written and verbal communication and presentation, report writing"
-  ],
+ "problems": [
+  "\"ecological infrastructure biodiversity management environmental management water resource management or\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Environmental Affairs and Development Planning (Western Cape) is seeking an Environmental Control Officer: Ecological Infrastructure. This is a permanent position based in the Western Cape province, focusing on policy, legislation, and strategic planning related to ecological infrastructure and biodiversity management.",
+  "role": "The Environmental Control Officer will be responsible for implementing programmes and projects related to biodiversity and ecological infrastructure. They will coordinate with stakeholders, manage partnerships, and oversee monitoring, evaluation, and reporting. The role also involves governance, financial management, and human resource responsibilities, as well as capacity building and knowledge management.",
+  "requirements": "Applicants must hold a post-graduate degree in Natural, Environmental, or relevant Engineering Sciences. They must have at least 6 years of relevant experience in ecological infrastructure, biodiversity management, environmental management, water resource management, or conservation management after obtaining their qualification. A valid Code-B driving licence is required, though individuals with disabilities that limit driving abilities may apply if they have reasonable access to transport. Knowledge of ecological infrastructure, catchment and water resource management, biodiversity management, and relevant legislation is compulsory. Understanding of environmental finance, resource mobilisation, and project management is also required. Skills in computer literacy, communication, report writing, and stakeholder engagement are essential.",
+  "apply": "Applications must be submitted online via http://www.westerncape.gov.za/jobs or https://westerncapegov.erecruit.co. Include the reference number EADP 31/2026 when applying. The closing date for applications is 25 January 2027. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "new Z83 form",
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

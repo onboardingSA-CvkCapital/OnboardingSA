@@ -2,47 +2,25 @@
  "id": "PSV-2026-44-960",
  "hash": "6ab2c2619b82713e",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture (Western Cape) is hiring an Engineering Technician (Production Level) in Riversdale. The role involves providing technical support and ensuring safety in engineering projects.",
-  "read_first": "Applicants must have a National Diploma in Civil Engineering or relevant qualification. They must be registered compulsorily with the Engineering Council of South Africa (ECSA) as an Engineering Technician. At least 3 years of relevant post qualification experience is required. A valid driving license (Code B or higher) is needed.",
-  "duties": [
-   "Assist engineers and technologists in field and office activities.",
-   "Ensure safety follows legal requirements.",
-   "Update technical manuals and procedures.",
-   "Perform administrative tasks.",
-   "Help with budgeting and reporting.",
-   "Develop and maintain databases.",
-   "Supervise technical staff and assets.",
-   "Conduct research and development.",
-   "Keep up with new technologies.",
-   "Communicate with stakeholders on engineering issues."
-  ],
-  "requirements": [
-   "National Diploma in Civil Engineering or relevant qualification.",
-   "Compulsory registration with the Engineering Council of South Africa (ECSA) as an Engineering Technician.",
-   "At least 3 years relevant post qualification technical (engineering) experience.",
-   "A valid driving license (Code B or higher).",
-   "Knowledge of technical project management.",
-   "Technical design and analysis.",
-   "Research and development.",
-   "Computer-aided engineering applications.",
-   "Legal compliance.",
-   "Technical report writing.",
-   "Technical consulting.",
-   "Problem solving and analysis."
-  ],
+ "problems": [
+  "\"with the Engineering Council of South Africa (ECSA) as an\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture (Western Cape) is seeking an Engineering Technician (Production Level) to work in Riversdale. This is a permanent position that involves providing technical support and assistance in various engineering-related activities.",
+  "role": "The Engineering Technician will assist engineers and technologists in field, workshop and technical office tasks. They will ensure safety standards are met, evaluate technical documents and procedures, and contribute to the development of technical designs. The role also includes administrative duties, budgeting input, report preparation, and supervision of technical personnel and assets. They will engage in research and development activities and maintain continuous professional development to stay updated with new technologies and procedures.",
+  "requirements": "Applicants must hold a National Diploma in Civil Engineering or a relevant qualification. They must be compulsorily registered with the Engineering Council of South Africa (ECSA) as an Engineering Technician. A minimum of three years of relevant technical engineering experience post-qualification is required. A valid driving license, specifically Code B or higher, is also compulsory. Knowledge of technical areas such as project management, technical design and analysis, research and development, and computer-aided engineering applications is essential. Legal compliance and technical report writing skills are also required. Generic competencies include problem solving, decision making, teamwork, creativity, customer focus, communication skills, computer proficiency, people management, planning and organising, and change management. These competencies are necessary for effective performance in the role.",
+  "apply": "Applications must be submitted online via http://www.westerncape.gov.za/jobs or https://westerncapegov.erecruit.co. Use the new Z83 form and attach a detailed CV. Reference number AGR 28/2025 R1 must be quoted. The closing date for applications is 25 January 2027.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

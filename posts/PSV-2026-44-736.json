@@ -2,45 +2,25 @@
  "id": "PSV-2026-44-736",
  "hash": "3489465987da54ce",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administration Officer: Asset Management. The post is based in Polokwane and is permanent.",
-  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 in Financial Management/Supply Chain Management/Logistics. They must have at least 03 years’ experience in Financial/Asset Management. A valid driver’s license is required, except for applicants with disabilities.",
-  "duties": [
-   "Capture all physical assets in the physical asset management registers.",
-   "Receive all movable assets.",
-   "Perform quantity and quality control.",
-   "Allocate inventory and bar code to assets.",
-   "Capture asset information in the relevant registers.",
-   "Authorise updated assets in the financial system.",
-   "Monitor movement of assets.",
-   "Capture asset information on the inventory list of the asset holder.",
-   "Issue assets and inventory list to the asset holder.",
-   "Deliver assets to the asset holder."
-  ],
-  "requirements": [
-   "Grade 12/Matric.",
-   "Qualification at NQF level 6 in Financial Management/Supply Chain Management/Logistics as recognized by SAQA.",
-   "At least 03 years’ experience in Financial/Asset Management.",
-   "Valid driver’s license, with the exception of applicants with disabilities.",
-   "Knowledge of relevant Public Service Acts, regulations and frameworks.",
-   "Knowledge and understanding of policy analysis, development and interpretation, Treasury Regulations.",
-   "Supply Chain Management procedures, Procurement Procedures, PFMA.",
-   "Problem solving and analysis, decision making, team leadership, creativity, financial management.",
-   "Customer focus and responsiveness, communication, computer skills, people management.",
-   "Planning and organising, conflict management."
-  ],
+ "problems": [
+  "\"understanding of policy analysis development and interpretation Treasury Regulations Supply\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is seeking an Administration Officer: Asset Management to work at its Head Office in Polokwane. This is a permanent position that involves managing and recording physical assets as part of the department’s operations.",
+  "role": "The Administration Officer: Asset Management will be responsible for capturing and recording all physical assets, including both movable and immovable items, in the relevant registers. They will also perform quantity and quality control, allocate inventory and bar codes to assets, and ensure asset information is accurately recorded in the financial system. The role includes monitoring asset movement, authorising updates to asset registers, and conducting regular verification and stock-taking of movable assets. They will also identify assets for disposal and resolve discrepancies found during stock-taking.",
+  "requirements": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 in Financial Management, Supply Chain Management, or Logistics, as recognized by SAQA. They must also have at least 03 years’ experience in Financial or Asset Management. A valid driver’s license is required, except for applicants with disabilities. Knowledge of relevant Public Service Acts, regulations, and frameworks is compulsory, as is understanding of policy analysis, development, and interpretation, Treasury Regulations, Supply Chain Management procedures, Procurement Procedures, and PFMA. Skills in problem solving, decision making, team leadership, financial management, customer focus, communication, computer skills, people management, planning, organising, and conflict management are also required.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za. Applications may also be hand delivered or posted to the Department of Public Works, Roads and Infrastructure at the following addresses: Private Bag X9490, Polokwane, 0700; or Works Tower Building, No. 43 Church Street, Polokwane, 0699. For Capricorn District, applications can be hand delivered at 15 Landros Mare Street, next to Correctional Services. For Mopani District, applications can be hand delivered at 570 Parliamentary Building, Giyani. For Sekhukhune District, applications can be hand delivered at Lebowakgomo Zone A, next to traffic department. For Vhembe District, applications can be hand delivered at Cnr. Traffic and Raluswielo Street, Sibasa. For Waterberg District, applications can be hand delivered at Cnr. Thabo Mbeki & Elias Motsoaledi Street. The reference number to quote is S.4/3/9/24. Applications must be submitted by 30 December 2026 at 16h30. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 3
+ "rules": 7
 }

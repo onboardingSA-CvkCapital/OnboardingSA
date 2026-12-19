@@ -2,48 +2,25 @@
  "id": "PSV-2026-44-913",
  "hash": "79c4f70cdd63a99c",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is hiring a Deputy Director: Sports & Recreation. The post is based in Dr Ruth Segomotsi Mompati District Office. The job involves managing sport programmes and working with municipalities.",
-  "read_first": "Applicants must have a Grade 12 Certificate. They must have at least 5 years’ relevant experience in sport and recreation at a Junior Management level. A valid driver’s license is required.",
-  "duties": [
-   "Plan sport programmes.",
-   "Set up sport structures and clubs.",
-   "Get support from the Provincial Sport Council.",
-   "Deal with federation disputes.",
-   "Make sport policies and strategies.",
-   "Work with municipalities on sport facilities.",
-   "Manage the unit strategically."
-  ],
-  "requirements": [
-   "Grade 12 Certificate.",
-   "Degree/Advanced Diploma/B-Tech at NQF Level 7 (as recognised by SAQA) in Sports and Recreation or Public Administration or equivalent qualification in the relevant field of study.",
-   "At least 5 years’ relevant experience in the spheres of Sport and Recreation should be at a Junior Management level (Assistant Director and equivalent).",
-   "A valid driver’s license.",
-   "Knowledge and understanding of the Sport and Recreation industry and management.",
-   "In-depth knowledge of government legislation, policies, provincial and national program of action.",
-   "High level of financial and people management skills.",
-   "Ability to inspire staff and communicate effectively in a wide range of situations.",
-   "Change and knowledge management skills.",
-   "Programme management and Service Delivery Innovation (SDI).",
-   "Problem-solving and analytical skills.",
-   "Client orientation and customer focus."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: SAQA, SDI. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is seeking a Deputy Director: Sports & Recreation to work at the Dr Ruth Segomotsi Mompati District Office. The role involves managing and coordinating sports and recreation initiatives within the district, with a focus on programme development and stakeholder collaboration.",
+  "role": "The Deputy Director will be responsible for overseeing the planning and execution of sport programmes, establishing sport structures and clubs, and ensuring support from the Provincial Sport Council. They will also manage sport policies and strategies, work with municipalities to improve sport facilities, and handle transformation and dispute resolution within federations. The role includes strategic management of the unit and ensuring effective service delivery.",
+  "requirements": "Applicants must hold a Grade 12 Certificate. A Degree, Advanced Diploma, or B-Tech at NQF Level 7 in Sports and Recreation, Public Administration, or a related field is required. They must have at least 5 years of relevant experience in sport and recreation at a Junior Management level. A valid driver’s license is compulsory. Knowledge of the sport and recreation sector and its management is needed. Applicants should also have in-depth understanding of government legislation, policies, and national programs. High-level financial and people management skills are essential. The ability to inspire staff, communicate effectively, and manage change is required. Programme management, service delivery innovation, problem-solving, and analytical skills are necessary. Strong leadership, communication, and networking abilities are also needed. Computer literacy with advanced skills in MS Word, Excel, and PowerPoint is compulsory. Report writing, presentation, and facilitation skills are required.",
+  "apply": "Applicants should submit their applications via post to the Head of Department at the Department of Arts, Culture, Sports and Recreation, Private Bag x90, Mmabatho, 2735, or hand deliver to Human Capital Management at 760 Dr James Moroka Drive, Gaabomotho Building, Mmabatho. Email applications should be sent to ACSRJOBS@nwpg.gov.za. All applications must include the reference number 2026/ACSR58/NW in the subject line. Attachments must be a single PDF document combining an application form Z83 and CV. Zipped, IMG, and JPEG files will not be accepted. If applying for multiple posts, separate applications are required.",
   "documents": [
    "application form Z83",
    "CV"
-  ],
-  "about_employer": "The Department of Arts, Culture, Sports and Recreation (North West) is based in the North West province.",
-  "mistakes": [
-   "Not quoting the reference number. Quote the reference number 2026/ACSR58/NW in the subject line.",
-   "Not attaching the Z83 form with the CV. Combine the Z83 form and CV into one PDF document.",
-   "Sending documents in formats other than PDF. Only accept PDF documents."
   ]
  },
- "draft": null
+ "rules": 7
 }

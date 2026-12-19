@@ -2,45 +2,22 @@
  "id": "PSV-2026-44-582",
  "hash": "66a9024229da41e2",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (Limpopo) is looking for 6 Deputy Manager: Nursing Services (PN A-8) (Shifts) workers. These are permanent roles in Limpopo providing leadership and support in nursing care.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus Basic R425 qualification. They must also be registered with the South African Nursing Council [SANC] as a Professional Nurse. At least 9 years of nursing experience is needed, with 4 years at a management level. A valid driver’s license is required unless the applicant has a disability.",
-  "duties": [
-   "Provide leadership and support for nursing care.",
-   "Ensure policies and procedures are followed.",
-   "Coordinate training and research for professional growth.",
-   "Monitor and evaluate nursing practices.",
-   "Manage human, financial and physical resources.",
-   "Use information technology for data collection.",
-   "Support management and build relationships with stakeholders.",
-   "Participate in developing nursing guidelines and procedures."
-  ],
-  "requirements": [
-   "A National Senior Certificate/Grade 12/Matric plus Basic R425 qualification (i.e. diploma/degree in nursing) or equivalent as recognized by SAQA.",
-   "Current registration with the South African Nursing Council [SANC] as a Professional Nurse.",
-   "At least 9 years appropriate/recognizable experience in nursing after registration as Professional Nurse with the South African Nursing Council in General Nursing.",
-   "At least 4 years of the period referred to above must be appropriate/recognizable experience at Management level.",
-   "Willingness to do after-hours work and be on call including shift work.",
-   "Computer literacy including MS Outlook, Word, Excel and PowerPoint, Literacy in virtual meeting platforms.",
-   "Valid driver’s license except for people with disabilities.",
-   "Knowledge of the application of relevant statutes and policies governing the public service and nursing profession.",
-   "Knowledge of Performance Management and Development System.",
-   "Knowledge of strategic planning.",
-   "Knowledge of PFMA and Treasury Regulations.",
-   "Knowledge of the application of Batho Pele principles, Patients’ Rights Charter and quality assurance system."
-  ],
-  "documents": [
-   "Z83 form",
-   "detailed CV"
-  ],
-  "about_employer": ""
+ "problems": [
+  "the requirements paragraph leaves out: SANC. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in Limpopo is seeking six Deputy Manager: Nursing Services (PN A-8) (Shifts) candidates for permanent positions. These roles involve providing leadership and management support to ensure the delivery of high-quality nursing care within a professional and legal framework. The work requires coordination of training, research, and resource management in line with relevant policies and legislation.",
+  "role": "The Deputy Manager: Nursing Services will provide leadership, guidance, and technical support to ensure the delivery of optimal nursing care. They will ensure adherence to policies and procedures, coordinate training and research for professional growth, and monitor clinical outcomes to deliver cost-effective healthcare. The role also involves managing human, financial, and physical resources, utilizing information technology for data collection, and supporting management through constructive stakeholder relationships. They will participate in the development and implementation of nursing guidelines and standards.",
+  "requirements": "Applicants must hold a National Senior Certificate/Grade 12/Matric along with a Basic R425 qualification, such as a diploma or degree in nursing, as recognized by SAQA. They must be currently registered with the South African Nursing Council as a Professional Nurse. A minimum of 9 years of relevant nursing experience is required, with at least 4 years of that experience at a management level. Candidates must be willing to work during after-hours and be on call, including shift work. Computer literacy is essential, covering MS Outlook, Word, Excel, and PowerPoint, as well as proficiency in virtual meeting platforms. A valid driver’s license is required, except for individuals with disabilities. Knowledge of relevant statutes, policies, and the Performance Management and Development System is compulsory. Understanding of strategic planning, PFMA and Treasury Regulations, Batho Pele principles, Patients’ Rights Charter, and quality assurance systems is also required. Additional skills include managing workplace discipline, communication, presentation, negotiation, and research. Well-developed communication, presentation, negotiation, and research skills are essential for the role.",
+  "apply": "Applicants should register and submit their applications through the e-Recruitment website at https://erecruitment.limpopo.gov.za. The closing date for applications is 21 December 2026. Use the new Z83 form and attach a detailed CV. The reference number for this application is not specified in the advert.",
+  "documents": []
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

@@ -2,47 +2,25 @@
  "id": "PSV-2026-44-967",
  "hash": "5afccca43e2b0a31",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Cultural Affairs and Sport (Western Cape) is hiring an Assistant Director: Revenue and Expenditure Control in the Western Cape. The job is a permanent position with a salary range of R487,197 to R573,897 a year.",
-  "read_first": "Applicants must have a tertiary qualification in Financial Management at NQF level 7. They must have at least 3 years relevant supervisory experience.",
-  "duties": [
-   "Coordinate budget preparation process",
-   "Review budget preparation process",
-   "Analyse budget preparation process",
-   "Quality assure budget preparation process",
-   "Coordinate financial supporting information for planning",
-   "Review financial supporting information for planning",
-   "Analyse financial supporting information for planning",
-   "Quality assure financial supporting information for planning",
-   "Coordinate management accounting reporting processes",
-   "Review management accounting reporting processes"
-  ],
-  "requirements": [
-   "A relevant tertiary qualification in Financial Management at NQF level 7",
-   "At least 3 years relevant supervisory experience",
-   "Knowledge of in year monitoring reporting",
-   "Knowledge of budgeting and budget preparation processes",
-   "Knowledge of financial planning and analysis",
-   "Knowledge of management accounting and reporting processes",
-   "Knowledge of operational management of resources and procedures relating to management accounting functions",
-   "Knowledge of The Public Finance Management Act",
-   "Knowledge of National and Provincial Treasury Regulations",
-   "Knowledge of financial policies, prescripts, directives and collective agreements, public service procedures",
-   "Knowledge of processes and the Basic Accounting System (BAS)",
-   "Communication skills"
-  ],
+ "problems": [
+  "\"monitoring reporting budgeting and budget preparation processes financial planning and\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Cultural Affairs and Sport in the Western Cape is seeking an Assistant Director for Revenue and Expenditure Control. This is a permanent position based in the Western Cape, involving work related to financial management and control within the department.",
+  "role": "The Assistant Director will be responsible for coordinating, reviewing, analysing and ensuring the quality of budget preparation processes. They will also manage financial supporting information for planning purposes and oversee management accounting reporting. The role includes handling operational processes, resources and procedures related to management accounting functions, as well as performing managerial duties.",
+  "requirements": "The candidate must hold a tertiary qualification in Financial Management at NQF level 7. They must also have at least three years of relevant supervisory experience. Knowledge of in-year monitoring reporting, budgeting and budget preparation processes, financial planning and analysis, management accounting and reporting processes, the Public Finance Management Act, National and Provincial Treasury Regulations, financial policies and procedures, and the Basic Accounting System (BAS) is compulsory. Skills in communication, writing, problem-solving, decision-making, report writing, presentation and people management are required. Familiarity with public service procedures and collective agreements is also needed.",
+  "apply": "Applications must be submitted online via the provided portal. Candidates should use the new Z83 form and include a detailed CV. The reference number to quote is CAS 40/2026. The closing date for applications is 25 January 2027. Applications sent by other means will not be considered.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "new Z83 form",
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

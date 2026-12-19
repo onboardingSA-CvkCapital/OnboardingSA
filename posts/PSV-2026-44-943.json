@@ -2,41 +2,25 @@
  "id": "PSV-2026-44-943",
  "hash": "bfd41a5aaac6e7f2",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Office of the Premier (North West) is hiring an Assistant Director: Physical Security in Mmabatho. The role involves coordinating and managing physical security measures across provincial departments.",
-  "read_first": "Applicants must have a three-year qualification in Security Management/Risk Management at NQF level 6 and/or equivalent/Grade A certificate in Security, registered with PSIRA. They must also have a Code 8 driver’s license and 3-5 years’ experience in Security Management, with 2 years at supervisory level.",
-  "duties": [
-   "Coordinate and monitor physical security measures in provincial departments.",
-   "Conduct security inspections and investigations.",
-   "Manage access control.",
-   "Coordinate safety and security for provincial events.",
-   "Manage subordinates."
-  ],
-  "requirements": [
-   "Three-year qualification in Security Management/Risk Management at NQF level 6 and/or equivalent/Grade A certificate in Security, Registered with PSIRA (NQF level and credits).",
-   "Security Managers course offered by SSA, and/or Communication Security certificate(s) will serve as an advantage.",
-   "Registered with PSIRA.",
-   "Code 8 driver’s license. 3-5 years’ experience in Security Management of which 2 years must be at supervisory level.",
-   "State Security Agency (SSA)/National Intelligence Agency (NIA) Security Managers Course, Event Management and Computer literacy will be an added advantage.",
-   "Skills: Coordination.",
-   "Good communication (Verbally and in writing), investigation.",
-   "Conflict management and Presentation.",
-   "Knowledge of Minimum Physical Security Standards (MPSS) and other related security prescripts.",
-   "Valid driver’s license."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: NIA, MPSS. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Office of the Premier (North West) is seeking an Assistant Director: Physical Security to work in Mmabatho. This is a permanent position that involves managing and coordinating physical security across provincial departments.",
+  "role": "The Assistant Director: Physical Security will be responsible for overseeing the implementation of physical security measures. They will conduct inspections, manage access control, and handle security breaches. The role also includes organizing the safety and security of provincial events and supervising subordinates.",
+  "requirements": "Applicants must hold a three-year qualification in Security Management or Risk Management at NQF level 6, or an equivalent Grade A certificate in Security registered with PSIRA. They must also have completed the Security Managers course offered by SSA or hold Communication Security certificate(s). Registration with PSIRA, a Code 8 driver’s license, and 3-5 years’ experience in Security Management, with at least 2 years at a supervisory level, are compulsory. Knowledge of Minimum Physical Security Standards and other relevant security guidelines is required. Skills in coordination, communication, conflict management, and presentation are essential. Computer literacy and experience with State Security Agency or National Intelligence Agency courses are an advantage.",
+  "apply": "Interested candidates should apply by emailing ooprecruitment11@nwpg.gov.za. Include the reference number NWP/OOP/2026/61 in the subject line. Applications must be submitted by 16:00 on 21 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

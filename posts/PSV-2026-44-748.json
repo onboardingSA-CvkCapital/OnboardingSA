@@ -2,48 +2,25 @@
  "id": "PSV-2026-44-748",
  "hash": "d5cc29554a2ce2a3",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring an Administrative Officer: Integrity Management. The post is based in Polokwane and involves investigating fraud and corruption within the department.",
-  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 as recognized by SAQA. They must also have 03 years’ experience in fraud risk assessments, fraud risk monitoring, ethics management, fraud and corruption investigation. A valid driver’s license is required, except for applicants with disabilities.",
-  "duties": [
-   "Investigate fraud and corruption in the department.",
-   "Develop an investigation plan.",
-   "Analyze complaints about fraud or corruption.",
-   "Identify the legislation that has been broken.",
-   "Interview complainants or end users.",
-   "Gather and analyze evidence.",
-   "Conduct background and statutory checks.",
-   "Interview witnesses and implicated people.",
-   "Get explanations for transactions or actions.",
-   "Compile an investigation report with findings and recommendations."
-  ],
-  "requirements": [
-   "Grade 12/Matric.",
-   "Qualification at NQF level 6 as recognized by SAQA.",
-   "National Diploma in Risk management/Law/Internal Audit/Forensic investigation/Juris Criminalis/Fraud and Ethics Management. 03 years’ experience in fraud risk assessments, fraud risk monitoring, ethics management, fraud and corruption investigation.",
-   "Valid driver’s license, with the exception of applicants with disabilities.",
-   "Enterprise Risk Management frameworks.",
-   "Risk assessment methodologies.",
-   "Constitution of the Republic of South Africa.",
-   "Public Finance Management Act.",
-   "Public Sector Integrity Management framework.",
-   "Protected disclosure Act.",
-   "Prevention and Combating of Corrupt Activities Act.",
-   "National Anti-Corruption Strategy."
-  ],
+ "problems": [
+  "\"experience in fraud risk assessments fraud risk monitoring ethics management\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure in Limpopo is seeking an Administrative Officer: Integrity Management to work at its Head Office in Polokwane. This is a permanent position that involves managing fraud and corruption issues within the department.",
+  "role": "The Administrative Officer: Integrity Management will investigate cases of fraud and corruption, analyze complaints, and gather evidence. They will conduct interviews, compile reports, and follow up on recommendations. The role also includes organizing awareness and training programs on anti-fraud and corruption, as well as liaising with law enforcement agencies. The officer will manage ethics-related matters, conduct investigations into code of conduct violations, and support the ethics officer.",
+  "requirements": "Applicants must have a Grade 12/Matric qualification and a National Diploma at NQF level 6, recognized by SAQA, in fields such as Risk Management, Law, Internal Audit, Forensic Investigation, Juris Criminalis, or Fraud and Ethics Management. They must have 03 years of experience in fraud risk assessments, fraud risk monitoring, ethics management, fraud and corruption investigation. A valid driver’s license is required, except for applicants with disabilities. Skills and knowledge include understanding Enterprise Risk Management frameworks, risk assessment methodologies, the Constitution of the Republic of South Africa, the Public Finance Management Act, the Public Sector Integrity Management framework, the Protected Disclosure Act, the Prevention and Combating of Corrupt Activities Act, the National Anti-Corruption Strategy, the Prevention of Organised Crime Act, government reporting frameworks, investigation skills, risk identification and analysis, risk monitoring and evaluation, report writing, presentation skills, policy implementation, problem-solving abilities, communication skills, computer literacy, and Microsoft Office proficiency. Planning and organisational skills are also essential.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za. Applications may also be hand delivered or posted to the Department of Public Works, Roads and Infrastructure at the provided addresses. The reference number to quote is S.4/3/6/15. The closing date is 30 December 2026 at 16h30. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

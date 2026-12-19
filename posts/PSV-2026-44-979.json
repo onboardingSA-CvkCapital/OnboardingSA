@@ -2,45 +2,25 @@
  "id": "PSV-2026-44-979",
  "hash": "33072409a249b588",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of the Environmental Affairs and Development Planning (Western Cape) is hiring an Environmental Officer (Specialised Production): Integrated Planning. The post is based in the Western Cape and involves environmental planning research and analysis.",
-  "read_first": "Applicants must have at least a BSC Honours or equivalent 4-year Tertiary Degree (min NQF 8) in Environmental Management/Natural Science/Geographical sciences/Conservation Biology as recognized by (SAQA) or related field. A valid (Code B) driving license is required. People with disabilities that restrict driving abilities, but who have reasonable access to transport, may also apply.",
-  "duties": [
-   "Undertake research focused on policy pertinent to the Department’s functions",
-   "Participate in policy and legislative reform in environmental management and planning",
-   "Provide strategic advice",
-   "Undertake awareness-raising and capacity building",
-   "Participate in forums specific to environmental planning and policy coordination",
-   "Assist with the development of Environmental Management Frameworks (EMFs) in terms of the EMF Regulations, 2010",
-   "Assist with the development of Environmental Management Instruments in terms of the National Environmental Management Act, 1998 (Act No. 107 of 1998)"
-  ],
-  "requirements": [
-   "At least BSC Honours or equivalent 4-year Tertiary Degree (min NQF 8) in Environmental Management/Natural Science/Geographical sciences/Conservation Biology as recognized by (SAQA) or related field",
-   "A valid (Code B) driving license",
-   "People with disabilities that restrict driving abilities, but who have reasonable access to transport, may also apply",
-   "Knowledge of development planning and environmental legislation",
-   "Knowledge of integrated planning processes",
-   "Knowledge of policy and law reform and policy formulation",
-   "Knowledge of government administrative processes and procedures",
-   "Knowledge of project management",
-   "Interpersonal and written and verbal communication",
-   "Policy formulation and drafting",
-   "Research and planning",
-   "Organising and report writing"
-  ],
+ "problems": [
+  "\"environmental legislation integrated planning processes policy and law reform and\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Environmental Affairs and Development Planning (Western Cape) is seeking an Environmental Officer (Specialised Production): Integrated Planning. The role involves working on environmental planning and policy development within the Western Cape province. The position is permanent and offers a salary range of R518,769 to R717,869 per year.",
+  "role": "The Environmental Officer will conduct research on environmental policies and legislation relevant to the Department’s functions. They will contribute to policy and legislative reforms in environmental management and planning, and provide strategic advice. The role also includes engaging with stakeholders and participating in forums related to environmental planning. The officer will assist in creating Environmental Management Frameworks and Environmental Management Instruments as required by relevant regulations.",
+  "requirements": "Applicants must hold at least a BSC Honours or equivalent 4-year Tertiary Degree (minimum NQF 8) in Environmental Management, Natural Science, Geographical sciences, Conservation Biology, or a related field, as recognized by SAQA. A valid driving license with code B is required. People with disabilities that limit driving ability may apply if they have reasonable access to transport. Knowledge of development planning, environmental legislation, integrated planning processes, policy and law reform, and policy formulation is compulsory. Familiarity with government administrative procedures, project management, and computer literacy in MS Word, Teams, and PowerPoint is also required. Skills in interpersonal communication, written and verbal communication, research, planning, report writing, and time management are essential. The ability to work both independently and in a team under pressure is necessary.",
+  "apply": "Applications must be submitted online via http://www.westerncape.gov.za/jobs or https://westerncapegov.erecruit.co. Use the new Z83 form and include a detailed CV. Reference number EADP 40/2026 must be quoted. The closing date for applications is 25 January 2027.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

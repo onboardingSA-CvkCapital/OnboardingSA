@@ -1,43 +1,26 @@
 {
  "id": "PSV-2026-44-1035",
- "hash": "525a205692e61443",
+ "hash": "654b4f52a2663d1a",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is looking for a Senior Administrative Officer Support Services. The role is based in Forensic Pathology Services in the Western Cape. The post is permanent.",
-  "read_first": "Applicants must have a three-year National Diploma or Degree. They must have supervisory experience. A valid Code B/EB driver’s license is required. They must be willing to wear the prescribed uniform and work in a forensic mortuary environment if needed.",
-  "duties": [
-   "Manage engagements of the Head Clinical Department and Medical Staff.",
-   "Supervise administrative staff.",
-   "Manage assets, stock, equipment and fleet.",
-   "Coordinate meetings, information sessions and training.",
-   "Compile budget requirements and expenditure records."
-  ],
-  "requirements": [
-   "Minimum educational qualification: Appropriate three-year National Diploma or Degree.",
-   "Experience: Appropriate Supervisory experience.",
-   "Appropriate experience in mortuary administration, medico-legal documentation, records management, and coordination of operational support services.",
-   "Appropriate experience in administration, finance, Supply Chain and Contract Management.",
-   "Appropriate experience in LOGIS and EPS (Electronic Content Management).",
-   "Appropriate experience with FPS System and ECM (Electronic Content Management).",
-   "Inherent requirements: Valid (Code B/EB) driver’s license.",
-   "Willingness to wear the prescribed uniform.",
-   "Willingness and ability to perform overtime duties when operationally required.",
-   "Willingness to work in a forensic mortuary environment if required.",
-   "Willingness to respond to urgent operational requirements.",
-   "Competencies (knowledge/skills): Above average ability to communicate clearly and discreetly with management, Staff, Service providers, SAPS, The Department of Justice, Bereaved families, and other stakeholders in person and in writing."
-  ],
+ "problems": [
+  "\"experience in mortuary administration medico-legal documentation records management and coordination\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health and Wellness (Western Cape) is seeking a Senior Administrative Officer Support Services to work in Emergency Clinical Support Services at Forensic Pathology Services. The role involves administrative and operational support within a forensic pathology environment, with responsibilities covering coordination, management, and recordkeeping.",
+  "role": "The Senior Administrative Officer Support Services will manage engagements with the Head Clinical Department and medical staff, supervise administrative staff, and oversee asset and equipment management. They will also coordinate meetings and training sessions, compile budget and expenditure records, and ensure accurate documentation of medico-legal processes. The role requires maintaining detailed records, preparing reports, and ensuring compliance with relevant policies and legislation.",
+  "requirements": "The candidate must hold a minimum educational qualification of a three-year National Diploma or Degree. They must have supervisory experience and relevant experience in mortuary administration, medico-legal documentation, records management, and coordination of operational support services. Experience in administration, finance, supply chain, and contract management is also required. Knowledge of LOGIS and EPS systems, as well as FPS System and ECM, is essential. A valid Code B/EB driver’s license is compulsory. The candidate must be willing to wear the prescribed uniform, work overtime when needed, and operate in a forensic mortuary environment if required. They must also be available to respond to urgent operational needs. Competencies include clear and discreet communication with management, staff, service providers, SAPS, the Department of Justice, bereaved families, and other stakeholders. Sound knowledge of the operational and administrative functions of a forensic pathology facility is required, along with understanding of relevant legislation such as the Inquests Act, National Health Act, and Criminal Procedure Act. Knowledge of Human Resource Management and SCM prescripts is necessary. Strong supervisory, leadership, organisational, and planning skills are essential. The candidate must be able to oversee the preparation, processing, auditing, archiving, and retrieval of medico-legal records, post-mortem reports, inquest documentation, and related correspondence. Above average computer and software literacy is required, as well as the ability to maintain accurate records, compile statistics, monitor administrative performance, and prepare reports for management. The ability to work efficiently under pressure, manage multiple responsibilities, and meet strict deadlines in a demanding environment is important. The candidate must also be able to work independently and effectively within a multidisciplinary team. Knowledge in BAS, CSD, and SEB is required. Creativity and openness to new ideas, along with good interpersonal and relationship skills, are also needed.",
+  "apply": "Applications should be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00. Applicants must use the new Z83 form and attach a detailed CV. No payment is required when applying for this post.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 3
+ "rules": 7
 }

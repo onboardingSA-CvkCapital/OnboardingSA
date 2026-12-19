@@ -2,31 +2,24 @@
  "id": "PSV-2026-44-670",
  "hash": "8ddc9055e35f625c",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Office of the Premier (Limpopo) is looking for a General Worker in Polokwane. The role involves managing assets, disposal and financial systems.",
-  "read_first": "Applicants must have Grade 10 (NQF 3)/AET/ABET.",
-  "duties": [
-   "Help with general office tasks",
-   "Transport assets between offices and storerooms",
-   "Keep assets storerooms clean",
-   "Distribute new assets to offices"
-  ],
-  "requirements": [
-   "Grade 10 (NQF 3)/AET/ABET"
-  ],
+ "problems": [
+  "\"Hand delivery applications are acceptable and must be submitted on\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Office of the Premier in Limpopo is seeking a General Worker to manage assets, disposal and financial systems in the Financial Management and Accounting Services department. The role is based in Polokwane and is a permanent position.",
+  "role": "The General Worker will perform general assistant tasks, move assets between offices and storerooms, clean asset storerooms, and distribute newly allocated assets. The role involves supporting the efficient management of assets and ensuring they are properly maintained and relocated as needed.",
+  "requirements": "The candidate must have completed Grade 10 (NQF 3), AET, or ABET. This is a compulsory requirement for the post. No other qualifications are mentioned in the advert.",
+  "apply": "Applications should be submitted through the Provincial Government e-Recruitment website at https://erecruitment.limpopo.gov.za. Online applications must include a Curriculum Vitae (CV) in PDF format as an attachment. Hand delivery applications are acceptable and must be submitted on the fully completed and signed new Z83 application form. Applications should be addressed to: Director: Human Resource Management Services, Office of the Premier, Private Bag X9483, Polokwane, 0700 or hand delivered to the Office of the Premier at 40 Hans van Rensburg Street, Polokwane, Mowaneng Building, Office No. A013, General Records: Registry, Ground Floor. The reference number to quote is OTP: 11/26/22. The closing date is 21 December 2026 (manual at 16h00 and online at 23h59).",
   "documents": [
-   "Curriculum Vitae (CV) in PDF",
-   "Z83 application form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "Curriculum Vitae (CV) in PDF"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

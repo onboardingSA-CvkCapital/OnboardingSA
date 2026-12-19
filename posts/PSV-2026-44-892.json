@@ -2,52 +2,30 @@
  "id": "PSV-2026-44-892",
  "hash": "37227331dcd2ea59",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Cleaner in Elukwatini Vet. The job involves cleaning different areas within the working environment and maintaining cleaning materials and equipment.",
-  "read_first": "Applicants must have Grade 10/ABET Level 4 or equivalent. Experience in cleaning is an added advantage. Shortlisted candidates must bring certified copies of all qualifications, Senior Certificate, identity document and driver's license on the day of the interview.",
-  "duties": [
-   "Clean different areas within the working environment.",
-   "Maintain cleaning materials and equipment.",
-   "Advise supervisor of areas needing special attention.",
-   "Clean offices, hallways, toilets and other buildings.",
-   "Empty dustbins.",
-   "Request cleaning materials from stores.",
-   "Report defects in the workplace.",
-   "Perform other duties assigned by the supervisor."
-  ],
-  "requirements": [
-   "Grade 10/ABET Level 4 or equivalent.",
-   "Ability for physical execution of manual tasks.",
-   "Experience in cleaning will be an added advantage.",
-   "Must be physically fit to lift heavy objects.",
-   "Ability to operate cleaning machinery and equipment such as vacuum cleaners, polishers and pressure cleaners.",
-   "Basic knowledge of cleaning chemicals, cleaning equipment’s and ablution hygienic principles.",
-   "Good personal and organisational skills.",
-   "Communication and problem-solving skills.",
-   "Ability to work in a team and independently.",
-   "Knowledge of Batho Pele Principles."
-  ],
+ "problems": [
+  "\"to operate cleaning machinery and equipment such as vacuum cleaners\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is seeking a Cleaner to work in Gert Sibande District Animal Health Services, based in Elukwatini Vet. This is a permanent position that involves maintaining cleanliness in various areas of the workplace.",
+  "role": "The Cleaner will be responsible for providing routine cleaning services and any additional cleaning tasks as needed. They will maintain cleaning materials and equipment, report any defects in the workplace to their supervisor, and perform cleaning duties in offices, hallways, toilets, and other buildings. They will also empty dustbins, request cleaning supplies from stores, and carry out other duties assigned by their supervisor.",
+  "requirements": "Applicants must have a Grade 10/ABET Level 4 or equivalent qualification. They must be physically capable of performing manual tasks and lifting heavy objects. Experience in cleaning is an added advantage. The Cleaner must be able to operate cleaning machinery and equipment, such as vacuum cleaners, polishers and pressure cleaners. They should have basic knowledge of cleaning chemicals, equipment, and ablution hygienic principles. Good personal and organisational skills, communication and problem-solving abilities, and the capacity to work both in a team and independently are required. Knowledge of Batho Pele Principles is also necessary.",
+  "apply": "Applications must be submitted online through the link: https://erecruitment.mpg.gov.za. Applicants should include a recent comprehensive CV, ID, and contactable references with telephone numbers and email addresses. The e-recruitment system will automatically generate the initialled Z83. Shortlisted candidates must submit certified copies of all qualifications, Senior Certificate, identity document, and driver's license on or before the day of the interview. The reference number to quote is DARDLEA/GRT/2026/12/198. The closing date is 21 December 2026.",
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references",
+   "contactable references (telephone numbers and email addresses)",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
    "driver's license"
-  ],
-  "about_employer": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Cleaner in Gert Sibande District Animal Health Services, based in Elukwatini Vet.",
-  "mistakes": [
-   "Not quoting the reference number DARDLEA/GRT/2026/12/198. Always quote the reference number when applying. Submitting an incomplete CV without contactable references. Include telephone numbers and email addresses in your CV."
   ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

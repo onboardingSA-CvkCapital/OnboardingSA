@@ -2,46 +2,25 @@
  "id": "PSV-2026-44-749",
  "hash": "8e62ac636b8f1514",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring Administrative Officer: Acquisition Management posts. These are permanent roles based in Mopani District and Sekhukhune district.",
-  "read_first": "Applicants must have Grade 12/Matric and a qualification at NQF level 6 in Supply Chain Management, Logistics Management, Finance, Marketing, Economics or related field. They must have at least 03 years’ experience in Supply Chain Management. A valid Driver’s license is required, except for applicants with disabilities.",
-  "duties": [
-   "Provide district demand for goods and services.",
-   "Facilitate development of the procurement plan.",
-   "Facilitate approval of procurement plan.",
-   "Communicate the procurement plan.",
-   "Provide goods and services according to the procurement plan.",
-   "Provide costing of the procurement plan.",
-   "Procure goods and services in line with the procurement plan.",
-   "Advise on performance of procurement in line with the plan.",
-   "Provide acquisition of goods and services.",
-   "Implement supply chain management policy, strategies and processes."
-  ],
-  "requirements": [
-   "Grade 12/Matric.",
-   "Qualification at NQF level 6 in Supply Chain Management/Logistics Management/Finance/Marketing/Economics as recognized by SAQA.",
-   "At least 03 years’ experience in Supply Chain Management environment.",
-   "Valid Driver’s license, with the exception of applicants with disabilities.",
-   "Knowledge and understanding of policy analysis, development and interpretation, Treasury Regulations.",
-   "Knowledge and understanding of Supply Chain Management procedures, Procurement Procedures, PFMA, DORA, PPPFA.",
-   "Problem solving and analysis, decision making, team leadership, creativity, financial management.",
-   "Customer focus and responsiveness, communication, computer skills, people management.",
-   "Planning and organising.",
-   "Knowledge of relevant Public Service Acts, regulations and frameworks."
-  ],
+ "problems": [
+  "\"0745 or hand deliver at Lebowakgomo Zone A next to\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Public Works, Roads and Infrastructure in Limpopo is seeking four Administrative Officer: Acquisition Management positions. These roles are based in Mopani District and Sekhukhune district. The work involves managing procurement processes and supporting acquisition activities within the department.",
+  "role": "The Administrative Officer: Acquisition Management will be responsible for developing and implementing procurement plans, ensuring goods and services are acquired in line with these plans. They will also manage the supply chain, including requesting quotations, issuing purchase orders, and verifying received goods. The role includes facilitating the evaluation of bids, maintaining a suppliers database, and supporting the BAC secretariat. Additionally, they will monitor the use of equipment, manage staff performance, and ensure compliance with relevant regulations and frameworks.",
+  "requirements": "Applicants must hold a Grade 12/Matric qualification and a qualification at NQF level 6 in Supply Chain Management, Logistics Management, Finance, Marketing, Economics, or a related field as recognized by SAQA. They must have at least 03 years’ experience working in a Supply Chain Management environment. A valid Driver’s license is required, except for applicants with disabilities. Knowledge of policy analysis, development, and interpretation is essential, as well as understanding of Treasury Regulations, PFMA, DORA, PPPFA, and procurement procedures. Skills in problem solving, decision making, team leadership, financial management, communication, and computer use are compulsory. Familiarity with Public Service Acts, regulations, and frameworks is also required. Some knowledge of customer focus, people management, and planning is an advantage.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za. Applications may also be hand delivered or posted to the Department of Public Works, Roads and Infrastructure. For Capricorn District, use Private Bag X9378, Polokwane 0700 or hand deliver at 15 Landros Mare street, next to Correctional Services. For Mopani District, use Private Bag X576, Giyani 0826 or hand deliver at 570 Parliamentary Building, Giyani. For Sekhukhune District, use Private Bag X02, Chuenespoort 0745 or hand deliver at Lebowakgomo Zone A, next to traffic department. Applications must include the reference numbers S.4/3/9/212 and S.4/3/9/216. The closing date is 30 December 2026 at 16h30. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

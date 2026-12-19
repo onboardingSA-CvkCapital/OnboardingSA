@@ -2,48 +2,25 @@
  "id": "PSV-2026-44-787",
  "hash": "90983a55c92c7872",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring an Assistant Director: Ethics and Integrity Management. The post is based in Polokwane and is permanent.",
-  "read_first": "Applicants must have a Grade 12 certificate or equivalent. They must have at least 03 years’ supervisory experience in Ethics and Integrity Management at salary level 7/8. A valid driver’s license is required, except for persons with disabilities.",
-  "duties": [
-   "Coordinate and implement National Anti-Corruption Strategy, Fraud Prevention Plan and Ethics Strategy, Policies and Programmes in the Department.",
-   "Coordinate implementation report on ethics policies.",
-   "Promote the financial disclosure framework in the Department.",
-   "Conduct investigations of all reported cases and monitor the resolutions of disciplinary processes in the Department.",
-   "Conduct impact and knowledge reviews on Fraud and Corruption with relevant stakeholders.",
-   "Coordinate Ethics Committee and provide secretarial services.",
-   "Develop and maintain internal anti-corruption systems and update databases.",
-   "Provide advice on matters of anti-fraud and corruption.",
-   "Analyze corruption and fraud cases to inform the Fraud Prevention Plan and conduct awareness to employees of the Department on Fraud Prevention, Fraud Risks and Integrity Management.",
-   "Facilitate the procurement of promotional material."
-  ],
-  "requirements": [
-   "NQF level 4/Grade 12 certificate or equivalent qualification from a recognized institution of Basic Education.",
-   "An undergraduate Qualification (NQF level 06/07) in Risk Management/Auditing or equivalent qualification related to the field.",
-   "A Certificate in Criminal Justice and Forensic investigations will be an added advantage.",
-   "At least 03 years’ supervisory experience in Ethics and Integrity Management environment at salary level 7/8.",
-   "A valid driver’s license level (except for persons with disabilities).",
-   "Knowledge and Skills: Public service transformation and management issues.",
-   "White Paper on transformation of Public Service.",
-   "Public Service Act.",
-   "Ability to convert policy into action.",
-   "Public Service Regulations and relevant prescripts.",
-   "Departmental policies and procedures.",
-   "Batho Pele principles, Treasury Regulations."
-  ],
+ "problems": [
+  "\"an added advantage. At least 03 years’ supervisory experience in\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Sport, Arts and Culture (Limpopo) is seeking an Assistant Director: Ethics and Integrity Management to work at its Head Office in Polokwane. This is a permanent position that involves managing and implementing strategies related to ethics, integrity and anti-corruption within the department.",
+  "role": "The Assistant Director will coordinate and implement the National Anti-Corruption Strategy, Fraud Prevention Plan and Ethics Strategy, Policies and Programmes. They will also conduct investigations into reported cases, monitor disciplinary processes and provide advice on anti-fraud and corruption matters. The role includes developing internal anti-corruption systems, reviewing relevant frameworks, and drafting progress reports for various committees.",
+  "requirements": "Applicants must hold a NQF level 4/Grade 12 certificate or an equivalent qualification from a recognized institution of Basic Education. They must also have an undergraduate qualification at NQF level 06/07 in Risk Management, Auditing or a related field. A Certificate in Criminal Justice and Forensic investigations is an added advantage. At least 03 years’ supervisory experience in an Ethics and Integrity Management environment at salary level 7/8 is compulsory. A valid driver’s license is required, except for persons with disabilities. Knowledge of Public Service transformation and management issues, the White Paper on transformation of Public Service, the Public Service Act, and Public Service Regulations is essential. Applicants must also be familiar with Departmental policies and procedures, Batho Pele principles, Treasury Regulations, Minimum Information Security Standards, the Public Finance Management Act, and the National Anti-Corruption Strategy. Skills in diplomacy, project management, interpersonal relations, communication, conflict management and problem solving are required.",
+  "apply": "Applicants should apply using the E-Recruitment system at https://erecruitment.limpopo.gov.za by clicking on browse jobs and selecting Department of Sport, Arts and Culture. The Department of Sport, Arts and Culture, 21 Biccard Street, Polokwane, Olympic Towers, can assist applicants with the application process. The reference number to quote is DSAC 2026/16. The closing date is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

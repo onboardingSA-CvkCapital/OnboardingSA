@@ -2,43 +2,25 @@
  "id": "PSV-2026-44-1084",
  "hash": "197cd095e96467a7",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is looking for a Nursing Assistant Grade 1 to 3. The post is based at Kleinvlei Community Health Centre in the Western Cape. The role involves providing basic nursing care and supporting patients with daily activities.",
-  "read_first": "Applicants must have a qualification that allows registration with the South African Nursing Council (SANC) as a Nursing Assistant. Experience required is 10 years for Grade 2 and 20 years for Grade 3. Registration with SANC is compulsory. Candidates without registration may apply but must provide proof of application and payment for registration by the interview date.",
-  "duties": [
-   "Provide basic nursing care.",
-   "Provide elementary clinical nursing care.",
-   "Assist patients with daily living activities.",
-   "Use physical and financial resources effectively.",
-   "Maintain professional standards and self-development.",
-   "Keep records."
-  ],
-  "requirements": [
-   "Minimum educational qualification: Qualification that allows registration with the South African Nursing Council (SANC) as a Nursing Assistant.",
-   "Registration with a professional council: Registration with the SANC as a Nursing Assistant.",
-   "Experience: Grade 1: None.",
-   "Grade 2: at least 10 years appropriate/recognisable experience in nursing after registration as a Nursing Assistant with SANC.",
-   "Grade 3: at least 20 years appropriate/recognisable experience in nursing after registration as a Nursing Assistant with SANC.",
-   "Inherent requirements: Willingness to work overtime when necessary.",
-   "Will be required to work shifts, public holidays, after hours and weekends.",
-   "Ability to work under pressure.",
-   "Competencies (knowledge/skills): Ability to work in the multi-disciplinary team.",
-   "Enhance patient care through the implementation of SOP’s, policies and guidelines.",
-   "Good communication skills (written and verbal).",
-   "Self-discipline and motivation"
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: SOP. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health and Wellness in the Western Cape is seeking a Nursing Assistant Grade 1 to 3 to work at the Kleinvlei Community Health Centre. This is a permanent position that involves providing basic nursing care and supporting patients with daily living activities within a community health setting.",
+  "role": "The Nursing Assistant will provide quality basic nursing care and elementary clinical nursing care. They will assist patients with activities such as hygiene, nutrition, mobility, and elimination. The role also includes managing physical and financial resources efficiently, maintaining professional standards, and keeping accurate records.",
+  "requirements": "Applicants must have a qualification that enables registration with the South African Nursing Council as a Nursing Assistant. Registration with the SANC as a Nursing Assistant is compulsory. Experience requirements vary by grade: Grade 1 requires no experience, Grade 2 needs at least 10 years of relevant nursing experience after registration, and Grade 3 requires at least 20 years of relevant nursing experience after registration. Inherent requirements include willingness to work overtime, working shifts, public holidays, after hours, and weekends. Candidates must also demonstrate the ability to work under pressure. Competencies required are the ability to work in a multi-disciplinary team, implement standard operating procedures and guidelines to improve patient care, possess good written and verbal communication skills, and show self-discipline and motivation.",
+  "apply": "Applications must be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00. Applicants must use the new Z83 form and attach a detailed CV. No payment is required when applying. Candidates without the required registration may apply but must provide proof of application for registration and payment of registration fees by the interview date.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

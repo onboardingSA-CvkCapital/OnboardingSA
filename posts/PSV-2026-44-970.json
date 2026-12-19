@@ -2,42 +2,25 @@
  "id": "PSV-2026-44-970",
  "hash": "4673b3f4206a3057",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Cultural Affairs and Sport (Western Cape) is hiring an Administrative Officer: Information Analysis in the Western Cape. This is a contract position paying R338,106 a year.",
-  "read_first": "Applicants must have at least a 3-year tertiary qualification at NQF level 6 or higher. At least 1 year administration experience is needed.",
-  "duties": [
-   "Capture data statistical information.",
-   "Analyse data statistical information.",
-   "Provide administrative support.",
-   "Provide office support services.",
-   "Provide logistical support.",
-   "Coordinate policy and governance compliance reporting."
-  ],
-  "requirements": [
-   "At least 3-year tertiary qualification at NQF level 6 or equivalent or higher.",
-   "At least 1 year administration experience.",
-   "Knowledge of working with people.",
-   "Knowledge of following instructions and procedures.",
-   "Knowledge of writing and reporting.",
-   "Knowledge of planning and organising.",
-   "Knowledge of learning and researching.",
-   "Knowledge of relating and networking.",
-   "Knowledge of presenting and communicating information.",
-   "Skills in report writing and presentation.",
-   "Skills in ability to work under pressure and meet deadlines."
-  ],
+ "problems": [
+  "\"Knowledge of working with people following instructions and procedures writing\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Cultural Affairs and Sport (Western Cape) is seeking an Administrative Officer: Information Analysis to work in the Western Cape. This is a contract position that involves data analysis and administrative support within the department.",
+  "role": "The Administrative Officer: Information Analysis will be responsible for capturing and analysing statistical data. They will also provide administrative and office support, as well as logistical assistance. The role includes coordinating cross-cutting policy and governance compliance reporting.",
+  "requirements": "Applicants must have a tertiary qualification at NQF level 6 or higher, with at least three years of education and one year of administration experience. Knowledge of working with people, following instructions and procedures, writing and reporting, planning and organising, learning and researching, relating and networking, presenting and communicating information is required. Skills in report writing and presentation, as well as the ability to work under pressure and meet deadlines, are also necessary.",
+  "apply": "To apply, submit your application online via http://www.westerncape.gov.za/jobs or https://westerncapegov.erecruit.co. Include the reference number CAS 41/2026 when applying. The closing date for applications is 25 January 2027. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }
