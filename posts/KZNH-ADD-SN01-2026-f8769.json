@@ -3,27 +3,21 @@
  "hash": "69ccd4f8869bc6f3",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"Use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
-  "the requirements paragraph leaves out: Matric, 2 years. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health in KwaZulu-Natal is seeking a Staff Nurse Grade 1, 2, or 3 to work at Addington Hospital. This is a permanent position that involves providing nursing care and ensuring high standards of patient service and safety.",
-  "role": "The Staff Nurse will be responsible for maintaining client satisfaction through quality service and nursing care. They will ensure infection control and health and safety standards are met, use resources effectively, and maintain clinical and ethical standards. The nurse will also build relationships with colleagues and stakeholders, keep accurate records, and engage in continuous professional development.",
-  "requirements": "Applicants must have a National Senior Certificate or equivalent. They must hold a Staff Nurse Certificate that allows registration with the South African Nursing Council (SANC) and provide current registration proof as a Staff Nurse with SANC (2026 receipt). Computer literacy is required. For Grade 1, no experience is needed. Grade 2 requires at least 10 years of nursing experience after registration as an Enrolled Nurse with SANC. Grade 3 requires at least 20 years of nursing experience after registration as an Enrolled Nurse with SANC. Understanding of nursing legislation and legal and ethical practices is compulsory. Good communication and interpersonal skills are also required. A Certificate of Service from a previous or current employer, endorsed and stamped by HR, is needed only for shortlisted candidates.",
-  "apply": "To apply, follow the instructions provided in the official advert (PDF). Use the new Z83 form and attach a detailed CV. Reference number to quote is ADD/SN01/2026. The closing date is 31 December 2026.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Staff Nurse Grade 1, 2, 3 to work at Addington Hospital. This is a permanent position offering a salary range of R229,440 to R256,671 per year.",
+  "role": "The Staff Nurse will provide nursing care under the supervision of a Registered Nurse, ensuring adherence to the Scope of Practice. They will maintain client satisfaction through quality service and innovation, uphold infection control and health and safety standards, and manage resources effectively. The role also involves maintaining accurate records, promoting patient rights, and participating in continuous professional development.",
+  "requirements": "Applicants must hold a National Senior Certificate or Matric or an equivalent qualification. They must also have a 2-year Staff Nurse Certificate that enables registration with the South African Nursing Council (SANC). Current registration with SANC as a Staff Nurse is required, with a 2026 receipt. Computer literacy is essential. A Certificate of Service from a previous or current employer, endorsed and stamped by HR, is needed only for shortlisted candidates. For Grade 1, no experience is required. Grade 2 requires a minimum of 10 years of appropriate nursing experience after registration as an Enrolled Nurse with SANC. Grade 3 requires a minimum of 20 years of appropriate nursing experience after registration as an Enrolled Nurse with SANC. Applicants must demonstrate understanding of nursing legislation and legal and ethical practices, along with good communication and interpersonal skills.",
+  "apply": "To apply, follow the instructions provided in the official advert (PDF). Applications should include the new Z83 form and a detailed CV. The reference number to quote is ADD/SN01/2026. The closing date for applications is 31 December 2026.",
   "documents": [
-   "National Senior Certificate/ Matric or Equivalent",
-   "Staff Nurse Certificate",
-   "Current registrations with the South African Nursing Council (SANC) as a Staff Nurse (2026 receipt)",
-   "Certificate of Service from previous/current employer endorsed and stamped by HR",
-   "Detailed CV"
+   "new Z83 form",
+   "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

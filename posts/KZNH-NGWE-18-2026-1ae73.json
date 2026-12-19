@@ -4,14 +4,11 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"Use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Health in KwaZulu-Natal is seeking a Professional Nurse (Speciality Nursing) Grade 1 or 2 to work at Ngwelezana Hospital. This is a permanent position that involves providing specialized nursing care and supporting the strategic objectives of the hospital.",
   "role": "The Professional Nurse will provide holistic specialized nursing care to patients as part of a multidisciplinary team. They will maintain accurate patient records, conduct rounds, and monitor client satisfaction. The role also includes assisting the Operational manager, training junior staff and student nurses, and ensuring compliance with infection prevention and control policies.",
   "requirements": "For Grade 1, applicants must have a Senior Certificate or Grade 12, a Diploma or Degree in General Nursing that allows registration with SANC as a Professional Nurse, and a post basic qualification in Orthopedic Nursing Science. They must be registered with SANC, have a current SANC receipt, and provide proof of at least 4 years of relevant nursing experience after registration. They must also submit a confirmation letter of experience from their supervisor on official letterhead. For Grade 2, applicants need a Senior Certificate or Grade 12, a current SANC receipt, and at least 14 years of relevant nursing experience, with at least 10 years in a specific field after obtaining a post basic qualification in that area. They must also demonstrate strong interpersonal, communication, and presentation skills, the ability to make independent decisions, and a deep knowledge of Acts, Policies, Procedures, Prescripts, and Legislations.",
@@ -21,5 +18,6 @@
    "detailed CV"
   ]
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

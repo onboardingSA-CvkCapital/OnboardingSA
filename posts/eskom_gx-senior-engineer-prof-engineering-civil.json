@@ -4,22 +4,17 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: The advert does not specify the exact nature of the technologies related to civil engineering",
-  "not supported by the advert: It also does not clarify whether the 4 years of experience must come after the qualification",
-  "not supported by the advert: The pay is stated as 'Market Related', but the exact amount is not provided",
-  "not supported by the advert: The advert does not specify an application portal, email, or address for submissions"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "Eskom is seeking a Senior Engineer (Prof Engineering - Civil) to join their team in Sunninghill, Gauteng. The role involves developing and supporting technology strategies, processes, and designs within the Generation Head Office. The position requires a strong technical background and the ability to contribute to engineering solutions and standards.",
   "role": "The Senior Engineer will provide technical consulting and support services to customers, produce engineering solutions and designs, and develop technical standards and procedures. They will also conduct research on new technologies, manage product and equipment development, and participate in national and international technical forums. The role includes mentoring engineers, working in teams, and maintaining a focus on safety and professionalism.",
   "requirements": "The advert requires a BSc Eng/B Eng Degree in Engineering at NQF8 with 480 Credits. It also specifies a minimum of 4 years of related technical engineering experience. Professional registration with the Engineering Council of South Africa (ECSA) as a professional engineer is listed as a minimum requirement. The advert mentions knowledge of related technologies, design codes, engineering theory, and relevant legislation, as well as skills in analytical thinking, cost analysis, communication, and technical report writing. These are not explicitly stated as compulsory, but are part of the expected competencies for the role.",
   "apply": "Applicants should apply through the official Eskom advert, using the reference number provided. The advert does not specify an application portal, email, or address for submissions.",
   "documents": []
  },
- "rules": 6
+ "draft": null,
+ "rules": 7
 }

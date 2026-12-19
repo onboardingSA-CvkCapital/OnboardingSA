@@ -175,7 +175,7 @@ def facts_check(text, src):
         if a not in src:
             probs.append(f"{a} is not in the advert")
     for e in set(re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", text)):
-        if e.lower() not in src.lower():
+        if e.rstrip(".").lower() not in src.lower():
             probs.append(f"the email {e} is not in the advert")
     low = text.lower()
     for w in BANNED:
@@ -207,7 +207,7 @@ def check_v5(post, src):
         if a not in src:
             probs.append(f"{a} is not in the advert")
     for e in set(re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", text)):
-        if e.lower() not in src.lower():
+        if e.rstrip(".").lower() not in src.lower():
             probs.append(f"the email {e} is not in the advert")
     sents = re.split(r"(?<=[.\n])\s", src)
     for m in re.finditer(r"\bregist\w*\s+(?:with|at|by)\s+(?:the\s+)?([^.,;\"]+)", text, re.I):
