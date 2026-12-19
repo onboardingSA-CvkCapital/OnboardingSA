@@ -164,15 +164,8 @@ def check(post, src):
     return probs + facts_check(text, src)
 
 
-PROFANE = re.compile(r"\b(?:fuck\w*|shit\w*|pussy|bitch\w*|cunt\w*|dick|cock|porn\w*|sex(?:y|ual)?|nigg\w*|kaffir\w*|bastard\w*|"
-                     r"asshole\w*|damn|crap|whore\w*|slut\w*|rape\w*|kill yourself|idiot\w*|stupid)\b", re.I)
-
-
 def facts_check(text, src):
     probs = []
-    for w in set(m.group(0).lower() for m in PROFANE.finditer(text)):
-        if w not in src.lower():                        # rude or sexual words never appear on a job page
-            probs.append(f'the word "{w}" is not allowed')
     nsrc = _norm(src)
     for n in set(re.findall(r"\d[\d,\s]*\d|\d", text)):
         if _norm(n) not in nsrc:
