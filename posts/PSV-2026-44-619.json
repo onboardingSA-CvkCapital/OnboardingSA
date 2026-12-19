@@ -2,15 +2,23 @@
  "id": "PSV-2026-44-619",
  "hash": "16c7376f749191c6",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
+ "written": "2026-12-19",
+ "tries": 4,
+ "runs": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health in Limpopo is seeking to recruit 11 Personnel Practitioners in Human Resource Management. These are permanent positions based at various hospitals and locations across the province. The role involves managing human resource processes and supporting the department's operational needs.",
+  "role": "The Personnel Practitioner will be responsible for handling a wide range of human resource tasks. This includes processing appointments, managing terminations, overseeing resettlement and transfers, and handling performance management. The role also involves managing medical aid, housing subsidies, and injury on duty claims. Additionally, the individual will process leave gratuities and pension benefits, and supervise subordinates as needed.",
+  "requirements": "Applicants must hold a National Senior Certificate or Grade 12/Matric qualification along with a NQF level 6 qualification in Human Resource Management, Public Administration, Management, or an equivalent recognized by the SAQA. They must have at least three years of experience in a Human Resource Management environment. Computer literacy is required, including proficiency in MS Outlook, Word, Excel, and PowerPoint, as well as literacy in virtual meeting platforms. A valid driver's license is necessary, except for individuals with disabilities. Knowledge of the Public Service Act, 1994, and the Public Service Regulations, 2016, along with the Departmental Human Resource Policies, is compulsory. A thorough knowledge of PERSAL is an added advantage. Good interpersonal skills and strong writing and verbal communication abilities are also required.",
+  "apply": "Applicants are required to apply through the e-Recruitment website at https://erecruitment.limpopo.gov.za. The closing date for applications is 21 December 2026. Use the new Z83 form and attach a detailed CV. Ensure to include the reference number provided in the official advert when submitting the application.",
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ]
+ },
  "draft": null,
- "rules": 4
+ "rules": 7
 }

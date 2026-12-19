@@ -1,46 +1,26 @@
 {
  "id": "PSV-2026-44-974",
- "hash": "eeed168f917f324c",
+ "hash": "47d97c5a189409be",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 3,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "SAICA is not in the advert",
-  "\"Registration with the South African Institute of Chartered Accountants (SAICA) is compulsory\": the advert does not ask for this registration"
+  "\"at least 3 years of relevant experience in management accounting\" is copied from the advert: say it in your own words"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of the Environmental Affairs and Development Planning (Western Cape) is hiring a Deputy Director: Management Accounting. This is a permanent post based in the Western Cape.",
-  "read_first": "Applicants must have a relevant tertiary qualification in financial management at NQF level 7. They must have at least 3 years of relevant experience in management accounting at the supervisory/management level (ASD). Registration with the South African Institute of Chartered Accountants (SAICA) is compulsory.",
-  "duties": [
-   "Manage the financial planning, budgeting and reporting sub-directorate.",
-   "Provide advice and guidance on forecasting methods and tools.",
-   "Undertake financial planning, budgeting and reporting work.",
-   "Manage the roll-over, adjustment estimates, and virement process.",
-   "Manage the Sub-directorate, Management Accounting."
-  ],
-  "requirements": [
-   "A relevant tertiary qualification in financial management at NQF level 7.",
-   "At least 3 years of relevant experience in management accounting at the supervisory/management level (ASD).",
-   "Knowledge of financial norms and standards, including the PFMA.",
-   "Knowledge of National Treasury Regulations and Provincial Treasury Directives.",
-   "Knowledge of MTEF budget processes and procedures, strategic planning, Adjustments Estimates.",
-   "Knowledge of BAS and its structures.",
-   "Knowledge of Appropriation Accounts and Annual Reports.",
-   "Knowledge of departmental budget management.",
-   "Knowledge of submissions to Accounting Officers, ministers.",
-   "Knowledge of Cabinet and Provincial and National Treasuries, and PERSAL.",
-   "Skills in performing numeracy and literacy functions.",
-   "Skills in using computer systems effectively, including advanced MS Office applications."
-  ],
+  "intro": "The Department of Environmental Affairs and Development Planning (Western Cape) is seeking a Deputy Director: Management Accounting for a permanent position based in the Western Cape. The role involves managing financial planning, budgeting, and reporting processes within the department, with a focus on supporting strategic and operational financial functions.",
+  "role": "The Deputy Director: Management Accounting will oversee the financial planning, budgeting, and reporting sub-directorate. They will provide guidance on forecasting methods and tools, manage the roll-over, adjustment estimates, and virement process, and lead the Management Accounting Sub-directorate. The role also involves managing departmental budgets, preparing financial reports, and ensuring compliance with financial regulations and standards.",
+  "requirements": "The candidate must hold a relevant tertiary qualification in financial management at NQF level 7. They must have at least 3 years of relevant experience in management accounting at the supervisory or management level, specifically ASD. Knowledge of public sector finance, financial norms and standards, PFMA, National Treasury Regulations, Provincial Treasury Directives, MTEF budget processes, BAS structures, Appropriation Accounts, Annual Reports, and departmental budget management is compulsory. Experience with submissions to Accounting Officers, ministers, Cabinet, Provincial and National Treasuries, and PERSAL is required. Skills in numeracy and literacy, using computer systems including advanced MS Office applications, effective communication, financial analysis, data analytics, financial forecasting and modelling, strategic and operational planning, decision-making, problem-solving, and working independently and as part of a team are essential. The ability to plan and organise activities, prepare financial reports and submissions, maintain interpersonal relationships, manage budgets, work under pressure, and meet deadlines is also required.",
+  "apply": "Applications must be submitted online via http://www.westerncape.gov.za/jobs or https://westerncapegov.erecruit.co. Include the reference number EADP 33/2026 when applying. The closing date for applications is 25 January 2027. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "rules": 4
+ "rules": 7
 }

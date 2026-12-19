@@ -1,45 +1,24 @@
 {
  "id": "PSV-2026-44-984",
- "hash": "ac123620f14734fa",
+ "hash": "5a6d5bdead7735e6",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-19",
+ "tries": 2,
+ "runs": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"Registration with the Public Service Commission is compulsory\": the advert does not ask for this registration"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of the Environmental Affairs and Development Planning (Western Cape) is hiring an Administrative Officer: Security Support Services and Accommodation. The post is based in the Western Cape and involves providing administrative and logistical support to the department.",
-  "read_first": "Applicants must have a qualification at NQF level 6 as recognised by SAQA. They must have at least 1 year of relevant experience. Registration with the Public Service Commission is compulsory.",
-  "duties": [
-   "Provide administrative support to the component.",
-   "Support databases and information management.",
-   "Offer logistics and secretariat services to stakeholders.",
-   "Assist with financial administration.",
-   "Perform supervisory functions."
-  ],
-  "requirements": [
-   "A relevant qualification at NQF level 6 as recognised by SAQA.",
-   "At least 1-year relevant experience.",
-   "Knowledge of financial and administrative prescripts governing the public sector.",
-   "Knowledge of Western Cape Government and Department legislation, regulations, policies and prescripts.",
-   "Knowledge of general office administration processes.",
-   "Knowledge of database and information management processes.",
-   "Knowledge of project administration processes.",
-   "Knowledge of records management legislation.",
-   "Knowledge of policies, prescripts and processes, people management prescripts.",
-   "Knowledge of policies and processes.",
-   "Skills in numeracy, literacy, computer literacy, language proficiency, accounting.",
-   "Skills in finance and auditing, project management, interpersonal relations, analytical thinking, communication, negotiation, client focus."
-  ],
+ "problems": [],
+ "post": {
+  "intro": "The Department of Environmental Affairs and Development Planning (Western Cape) is seeking an Administrative Officer to provide support in Security Support Services and Accommodation. The role is based in the Western Cape and involves general administrative tasks within a public sector environment.",
+  "role": "The Administrative Officer will assist with daily administrative tasks, including managing databases and information, supporting logistics and secretariat services for stakeholders, and providing financial administration support. They will also perform supervisory functions and ensure compliance with relevant policies and procedures.",
+  "requirements": "The candidate must hold a relevant qualification at NQF level 6 as recognised by SAQA. They should have at least one year of relevant experience. Knowledge of financial and administrative rules for the public sector, as well as legislation and regulations related to the Western Cape Government and the Department, is essential. Understanding of policies, procedures, and processes for the Department and its component is required. Skills in numeracy, literacy, computer use, language proficiency, accounting, finance, and auditing are necessary. The role also demands project management, interpersonal skills, analytical thinking, and communication abilities, particularly in interpreting and applying environmental and planning laws.",
+  "apply": "Applicants must submit their applications online via http://www.westerncape.gov.za/jobs or https://westerncapegov.erecruit.co. Include the reference number EADP 37/2026 when applying. The closing date for applications is 25 January 2027. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "rules": 4
+ "draft": null,
+ "rules": 7
 }

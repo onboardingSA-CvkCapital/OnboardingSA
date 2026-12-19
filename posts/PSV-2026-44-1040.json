@@ -3,23 +3,22 @@
  "hash": "ef44f39034890668",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 4,
+ "runs": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"when applying for this post. Candidates may be required to\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health and Wellness in the Western Cape is seeking an Industrial Technician for General Engineering Production Life Support (Anaesthetics) in Health Technology. The role is based at the Head Office in Cape Town, specifically in the Engineering & Technical Support Services unit in Goodwood. The position involves technical work related to life support and medical equipment.",
-  "role": "The Industrial Technician will perform maintenance, repairs and installation tasks on life support and related medical equipment. They will also liaise with clients to update them on work progress and information. Ensuring compliance with health and safety regulations is part of the role, as is maintaining records and schedules. The technician will also assist with writing reports and specifications. They will visit various institutions to carry out preventative maintenance and service checks.",
-  "requirements": "Applicants must hold a National Diploma in Electrical, Electronic, Mechanical or Mechatronics Engineering (T, S or N stream) or be registered as an Engineering Technician under the Engineering Profession of South Africa Act (Act 46 of 2000). A valid driver's license is mandatory as the role requires travel throughout the Western Cape Province. The candidate must be willing to work overtime and be away from home. Experience in repairing, maintaining and installing life support and related equipment is essential. If not, they must show an aptitude for this type of work. Excellent fault-finding skills and the ability to repair down to the component level are required. Practical hands-on experience with life support equipment is needed, along with computer literacy. Good written and verbal communication skills are also necessary.",
-  "apply": "Applications should be submitted online via the Western Cape government website at www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00. Applicants must use the new Z83 form and include a detailed CV. No payment is needed when applying for this post. Candidates may be required to complete a practical test as part of the selection process.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health and Wellness in the Western Cape is seeking an Industrial Technician for General Engineering Production Life Support (Anaesthetics). The role is based at the Head Office in Cape Town, specifically within the Engineering & Technical Support Services unit in Goodwood. The position involves technical work related to life support and medical equipment.",
+  "role": "The Industrial Technician will perform tasks within set time limits and liaise with clients to provide updates on work progress. They will ensure compliance with health and safety regulations and maintain service continuity by supporting other departments. Responsibilities include requesting parts and services through the Logis system, keeping records and schedules, writing reports, and assisting with specifications. The role also involves carrying out maintenance, repairs, and installations of life support and related medical equipment, as well as visiting institutions to conduct preventative maintenance.",
+  "requirements": "Applicants must hold a National Diploma in Electrical, Electronic, Mechanical, or Mechatronics Engineering (T, S, or N stream) or be registered as an Engineering Technician under the Engineering Profession of South Africa Act (Act 46 of 2000). A valid driver's license is mandatory, as the role requires travel throughout the Western Cape Province and willingness to work overtime and stay away from home. Experience in repairing, maintaining, and installing life support and related equipment is essential, though candidates demonstrating aptitude for this type of work may also be considered. Required skills include the ability to identify and repair faults at the component level, practical hands-on experience with life support equipment, and computer literacy. Good written and verbal communication skills are also necessary.",
+  "apply": "Applications should be submitted online via the Western Cape government website at www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date for submissions is 21 December 2026 at 17:00. Candidates must use the new Z83 form and include a detailed CV. No payment is required when applying for this post. Shortlisted candidates may be asked to complete a practical test.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ]
  },
+ "draft": null,
  "rules": 7
 }

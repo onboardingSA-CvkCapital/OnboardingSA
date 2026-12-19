@@ -2,43 +2,23 @@
  "id": "PSV-2026-44-807",
  "hash": "46acc112cf2d8dbf",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "runs": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Applicants must have a NQF level 1 (Grade 9) certificate from a recognized institution of Basic Education. No experience, compulsory registration, licence, specific place of residence or age is mentioned."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Sport, Arts and Culture (Limpopo) is hiring a Groundsman based in Head Office. The job involves maintaining premises, gardens and gardening equipment.",
-  "read_first": "Applicants must have a NQF level 1 (Grade 9) certificate from a recognized institution of Basic Education. No experience, compulsory registration, licence, specific place of residence or age is mentioned.",
-  "duties": [
-   "Clean premises and surroundings",
-   "Empty dirt bins",
-   "Water the garden",
-   "Prune and trim flowers and trees",
-   "Mow the grass",
-   "Remove weeds and garden refuse",
-   "Apply insecticides",
-   "Cultivate the soil for trees and flowers",
-   "Detect and report malfunctioning of gardening equipment and tools",
-   "Repair minor defects of gardening equipment and tools"
-  ],
-  "requirements": [
-   "NQF level 1 (Grade 9) (AET/ABET level 4 certificate) from a recognized institution of Basic Education",
-   "Ability to operate equipment",
-   "Basic literacy",
-   "Good communication skills",
-   "Knowledge of repetitive work procedures such as cleaning/equipment/gardening",
-   "Knowledge of Health and Safety measures"
-  ],
+ "problems": [],
+ "post": {
+  "intro": "The Department of Sport, Arts and Culture in Limpopo is seeking a Groundsman to work at their Head Office location. This is a permanent position that involves maintaining the premises and surrounding areas as part of the department's operations.",
+  "role": "The Groundsman will be responsible for cleaning the premises and surroundings, including emptying dirt bins. They will also maintain the garden by watering, pruning, trimming, mowing, removing weeds and refuse, applying insecticides, and cultivating soil for trees and flowers. Additionally, they will ensure that gardening equipment and tools are properly maintained by detecting and reporting malfunctions and repairing minor defects.",
+  "requirements": "Applicants must have a NQF level 1 (Grade 9) certificate from a recognized institution of Basic Education, which is equivalent to AET/ABET level 4. They must also possess the ability to operate equipment, basic literacy, and good communication skills. Knowledge of repetitive work procedures such as cleaning, equipment maintenance, and gardening, along with Health and Safety measures, is essential. These requirements are compulsory for the role.",
+  "apply": "Applicants should apply through the E-Recruitment system at https://erecruitment.limpopo.gov.za by clicking on browse jobs and selecting the Department of Sport, Arts and Culture. The reference number to quote is DSAC 2026/49. The closing date is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "new Z83 form",
+   "detailed CV"
+  ]
  },
- "rules": 4
+ "draft": null,
+ "rules": 7
 }

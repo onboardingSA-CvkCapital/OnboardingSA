@@ -1,50 +1,29 @@
 {
  "id": "PSV-2026-44-906",
- "hash": "f71013663fd83caa",
+ "hash": "e4f13599441681d2",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 3,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "SAIIT is not in the advert",
-  "SAIICT is not in the advert",
-  "\"Registration with the South African Institute of Information Technology (SAIIT) or the South African Institute of Information and Communication Technology (SAIICT) is required\": the advert does not ask for this registration",
-  "\"Registration with the South African Institute of Information Technology (SAIIT) or the South African Institute of Information and Communication Technology (SAIICT)\": the advert does not ask for this registration"
+  "\"the integration of knowledge management advanced information systems data science\" is copied from the advert: say it in your own words",
+  "\"Experience in technology implementation digital transformation innovation programme management knowledge\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: SQL. Explain every requirement in the advert.",
+  "AI is not in the advert"
  ],
  "post": null,
  "draft": {
-  "intro": "Public Service (Northern Cape) is looking for a Deputy Director: Knowledge Economy Support (KES) based in Kimberley Office. The role involves supporting economic growth through knowledge management and innovation initiatives.",
-  "read_first": "Applicants must have a NQF 7 Degree in Data Science, Information Systems, Computer Science, or a closely related field. They must have 3-4 years’ experience at Assistant Director (ASD) level or equivalent. Registration with the South African Institute of Information Technology (SAIIT) or the South African Institute of Information and Communication Technology (SAIICT) is required.",
-  "duties": [
-   "Support economic growth through knowledge management and innovation.",
-   "Develop and manage software applications.",
-   "Create a centralized digital repository for institutional knowledge.",
-   "Use data analysis tools to inform decision-making.",
-   "Manage organisational assets on technology systems.",
-   "Implement change management interventions.",
-   "Engage stakeholders and maintain partnerships.",
-   "Promote data science and innovation projects.",
-   "Use cutting-edge technologies to enhance digital ecosystems.",
-   "Support infrastructure projects for MSMEs."
-  ],
-  "requirements": [
-   "NQF 7 Degree in Data Science, Information Systems, Computer Science, or a closely related field. 3-4 years’ experience at Assistant Director (ASD) level or equivalent.",
-   "Registration with the South African Institute of Information Technology (SAIIT) or the South African Institute of Information and Communication Technology (SAIICT).",
-   "Demonstrated hands-on experience in design, development and implementation of digital or data-driven solutions.",
-   "Familiarity with programming languages, database technologies, data analytics or business intelligence tools.",
-   "Understanding of database management, API integrations, and centralized knowledge repository frameworks.",
-   "Practical understanding of artificial intelligence and machine learning applications.",
-   "Ability to conceptualise, prototype, deploy and maintain technology solutions.",
-   "Familiarity with Astronomy Geographic Advantage (AGA) Act, National System of Innovation framework, and public sector governance (PFMA).",
-   "Required skills and competencies: Strategic planning, Leadership, People/stakeholder management and engagement, change management, Innovation orientation, Problem solving, Policy development, Research, Technical expertise, Report writing and financial management."
-  ],
+  "intro": "The Department of Economic Development and Tourism (Northern Cape) is seeking a Deputy Director: Knowledge Economy Support (KES) to work from the Kimberley Office. This is a permanent position focused on supporting economic growth through the integration of knowledge management, advanced information systems, data science, and innovation initiatives.",
+  "role": "The Deputy Director will support the development of software applications and manage their maintenance. They will also establish a centralized digital repository for institutional knowledge. The role involves using data analysis and business intelligence tools to provide insights for decision-making. The individual will ensure the effective use of organisational assets on departmental technology systems and implement change management interventions. They will engage with stakeholders, promote data science and innovation projects, and support infrastructure development for MSMEs. The role also includes providing operational leadership in human resources and project management within the Knowledge Economy Support unit.",
+  "requirements": "The candidate must hold a NQF 7 degree in Data Science, Information Systems, Computer Science, or a closely related field. They should have 3-4 years of experience at Assistant Director (ASD) level or equivalent in public sector, state-owned entities, private sector, tech hubs, research, or innovation institutions. Experience in technology implementation, digital transformation, innovation programme management, knowledge management, or technology-driven enterprise development is required. Practical technical skills include hands-on experience in designing, developing, and implementing digital or data-driven solutions using programming languages, database technologies, and data analytics tools. Familiarity with API integrations, centralized knowledge repository frameworks, and artificial intelligence and machine learning applications is essential. Knowledge of Astronomy Geographic Advantage (AGA) Act, National System of Innovation framework, and public sector governance (PFMA) is required. Required skills include strategic planning, leadership, people management, change management, innovation orientation, problem solving, policy development, research, technical expertise, report writing, and financial management. Familiarity with AI, machine learning, and low-code/no-code platforms is preferred.",
+  "apply": "Applications quoting the reference number NCDEDAT/2026/04 should be sent to The Head of the Department. Candidates can post to Department of Economic Development and Tourism P/Bag X6108, Kimberley, 8300, hand deliver to MetLife Towers, (Post Office Building), T Floor (Registry Office), Post Office Building, Kimber, or email to HRA@ncdedat.gov.za. Use the new Z83 form and attach a detailed CV. The closing date is 21 December 2026.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "rules": 4
+ "rules": 7
 }

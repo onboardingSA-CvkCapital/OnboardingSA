@@ -4,22 +4,21 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "runs": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the requirements paragraph leaves out: SAQA, BCEA, PFMA. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Education in Limpopo is seeking two Senior Personnel Practitioners for Performance Management roles within the Corporate Management division. These are permanent positions that involve supporting the implementation of performance management systems across the department.",
-  "role": "The Senior Personnel Practitioner will provide administrative support and ensure the proper implementation of the Performance Management and Development System. They will also administer and maintain the PMDS database, offer advice and guidance on performance management, and supervise the use of human, financial, and equipment resources.",
-  "requirements": "Applicants must hold a Matric certificate or Grade 12 qualification, along with a NQF level 6 qualification in Human Resource Management, Public Administration, Public Management, or a related field. They must have at least 03-05 years of relevant experience in a PMDS environment or a related field. A Certificate for introductory PERSAL is compulsory. A valid driver’s license is required, except for individuals with disabilities. Knowledge of the Public Service Act, Public Service Regulation, and the Performance Management Development System is essential, along with an understanding of the Basic Conditions of Employment Act and the Public Finance Management Act. Computer literacy in Microsoft Word, PowerPoint, Excel, and Outlook is necessary, as well as the ability to compile reports. Strong communication skills, both written and verbal, and good interpersonal, problem-solving, planning, and organizational skills are required. Attention to detail and good record-keeping are also important.",
-  "apply": "Applications should be submitted to the relevant Centers listed in the advert, quoting the reference number from the official advertisement. Alternatively, applications can be sent via the e-Recruitment system at https://erecruitment.limpopo.gov.za. Applications must include the new Z83 form and a detailed CV. The closing date for applications is 22 January 2027, and late or faxed applications will not be considered.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Education in Limpopo is seeking two Senior Personnel Practitioners for Performance Management roles within Corporate Management. These are permanent positions that involve implementing and managing performance management systems within the department.",
+  "role": "The Senior Personnel Practitioner will provide administrative support to ensure the correct implementation of the Performance Management and Development System (PMDS). They will also administer and maintain the PMDS database, offer advice and guidance on performance management, and supervise human, financial, and equipment resources.",
+  "requirements": "Applicants must hold a Matric/Grade 12 qualification and a NQF level 6 qualification in Human Resource Management, Public Administration, Public Management, or a related field, as recognized by SAQA. They must have at least 03-05 years of relevant experience in a PMDS environment or a related field. A Certificate for introductory PERSAL is compulsory. A valid driver’s license is required, except for individuals with disabilities. Knowledge of the Public Service Act, Public Service Regulation, and Performance Management Development System is essential, along with an understanding of the Basic Conditions of Employment Act (BCEA) and the Public Finance Management Act (PFMA). Computer literacy in Microsoft Word, PowerPoint, Excel, and Outlook is required, as well as the ability to compile reports. Strong communication skills, both written and verbal, are necessary, along with good interpersonal, problem-solving, planning, and organizational skills. Attention to detail and good record-keeping are also important.",
+  "apply": "Applications should be submitted quoting the relevant reference number and sent to the specified addresses for each district, or submitted via the e-Recruitment system at https://erecruitment.limpopo.gov.za. Applications must include the new Z83 form and a detailed CV. The closing date for applications is 22 January 2027, and late or faxed applications will not be considered.",
   "documents": [
    "new Z83 form",
    "detailed CV"
   ]
  },
+ "draft": null,
  "rules": 7
 }

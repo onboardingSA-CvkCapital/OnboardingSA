@@ -2,51 +2,23 @@
  "id": "PSV-2026-44-964",
  "hash": "0f613de19cd9f603",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-19",
+ "tries": 2,
+ "runs": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Handle office administrative tasks",
-  "not supported by the advert: Capture data and collect statistics",
-  "not supported by the advert: Maintain records of clerical duties",
-  "not supported by the advert: Follow legislative frameworks for public service",
-  "not supported by the advert: Adhere to working procedures in the environment",
-  "not supported by the advert: Prepare reports and communicate findings"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture (Western Cape) is hiring an Administration Clerk: Producer Support Services in Western Cape. The role involves providing secretarial, logistical and administrative support to district offices and events.",
-  "read_first": "Applicants must have a Senior Certificate (Grade 12 or equivalent). No other qualifications, experience, registration, licence, place of residence or age are mentioned.",
-  "duties": [
-   "Provide secretarial support to the district/satellite office",
-   "Offer logistical support for project and district meetings",
-   "Manage assets and supply chain within the district",
-   "Support workshops, conferences and farmers days with logistics",
-   "Handle office administrative tasks",
-   "Capture data and collect statistics",
-   "Maintain records of clerical duties",
-   "Follow legislative frameworks for public service",
-   "Adhere to working procedures in the environment",
-   "Prepare reports and communicate findings"
-  ],
-  "requirements": [
-   "Senior Certificate (Grade 12 or equivalent qualification)",
-   "Knowledge of clerical duties and data capture",
-   "Ability to operate computer and collect statistics",
-   "Understanding of legislative framework for public service",
-   "Awareness of working procedures in the environment",
-   "Computer literacy in MS Office Package (Word, Excel, PowerPoint)",
-   "Communication skills (written and verbal)",
-   "Planning and organisation skills",
-   "Ability to work independently and as part of a team"
-  ],
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture (Western Cape) is seeking an Administration Clerk: Producer Support Services to work in the Western Cape. This is a permanent position offering a salary range of R237,453 to R279,708 a year.",
+  "role": "The Administration Clerk will provide secretarial support to the district or satellite office. They will also assist with logistical arrangements for meetings, projects, and office administration. The role includes managing assets and supply chain functions within the district. Additionally, the clerk will support workshops, conferences, and farmers' events by providing logistical assistance.",
+  "requirements": "Applicants must hold a Senior Certificate (Grade 12 or equivalent qualification). They should have knowledge of clerical duties, practices, data capture, computer operation, and statistics collection. They must also understand the legislative framework governing the Public Service and working procedures in the workplace. Required skills include computer literacy with MS Office Package (Word, Excel, PowerPoint), communication abilities in both written and verbal formats, planning and organisation skills, and the ability to work independently and collaboratively. These competencies are essential for the role.",
+  "apply": "To apply, submit your application online via http://www.westerncape.gov.za/jobs or https://westerncapegov.erecruit.co. Include the reference number AGR 71/2026 when applying. The closing date for applications is 25 January 2027. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "new Z83 form",
+   "detailed CV"
+  ]
  },
- "rules": 4
+ "draft": null,
+ "rules": 7
 }

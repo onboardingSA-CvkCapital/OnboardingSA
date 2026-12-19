@@ -2,50 +2,23 @@
  "id": "PSV-2026-44-698",
  "hash": "0f3257437ea24fe0",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-19",
+ "tries": 1,
+ "runs": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "SAISCMS is not in the advert",
-  "\"registered with the South African Institute of Supply Chain Management (SAISCMS)\": the advert does not ask for this registration"
- ],
- "post": null,
- "draft": {
-  "intro": "The Provincial Treasury (Limpopo) is hiring a Senior Admin Officer: SCM Client Support (Mopani) based in Mopani SCM Client Support. This is a permanent position.",
-  "read_first": "Applicants must have a National Senior Certificate. They must have 2 years’ functional experience in Supply Chain Management or related field. They must be registered with the South African Institute of Supply Chain Management (SAISCMS).",
-  "duties": [
-   "Provide tendering advisory support to SMME’s",
-   "Give information, advice, training and help to suppliers during Provincial Events",
-   "Help suppliers access business information from other government institutions",
-   "Help walk-ins complete tender documents daily",
-   "Bring together stakeholders for tendering workshops and roadshows",
-   "Help with logistics during tendering workshops",
-   "Keep records",
-   "Support suppliers with online registration on NCSD",
-   "Help walk-in suppliers register on NCSD",
-   "Help walk-in suppliers update their NCSD profile"
-  ],
-  "requirements": [
-   "National Senior Certificate",
-   "NQF level 6 qualification in Financial Management/Supply Chain Management or related field as recognized by SAQA",
-   "2 years’ functional experience in Supply Chain Management or related field",
-   "Knowledge of Public Sector SCM Policies and procedures, technical/standards/procedures, finance",
-   "Planning & organising",
-   "Computer skills",
-   "Knowledge of needs and priorities of department",
-   "Legal background",
-   "Ability to interpret and apply policy",
-   "Communication skill",
-   "Adaptability during changes to meet the goals",
-   "Financial management"
-  ],
+ "problems": [],
+ "post": {
+  "intro": "The Provincial Treasury in Limpopo is seeking a Senior Admin Officer for SCM Client Support based in Mopani SCM Client Support. This is a permanent position that involves providing administrative and support services to suppliers and managing various aspects of the supply chain management process.",
+  "role": "The Senior Admin Officer will provide tendering advisory support to small and medium enterprises, assist suppliers with information and training during provincial events, and facilitate access to business information across government institutions. They will also support suppliers with online registration and profile updates on the National Central Supplier Database, handle registration queries, and maintain various internal control and records systems. The role includes organizing and facilitating tendering workshops, assisting with logistics, and supporting performance reviews.",
+  "requirements": "Applicants must hold a National Senior Certificate along with an NQF level 6 qualification in Financial Management, Supply Chain Management, or a related field as recognized by SAQA. They must have at least 2 years of functional experience in Supply Chain Management or a related field. Knowledge of Public Sector SCM Policies and procedures, technical standards, and finance is required. Skills in planning, organizing, computer use, and communication are essential. Adaptability, financial management, policy formulation, leadership, research, and strategic management are also necessary. These qualifications and skills are compulsory for the role.",
+  "apply": "Applicants should apply through the official website at https://erecruitment.limpopo.gov.za or submit their applications to the Director: Human Resource Management at Private Bag X9486, Polokwane, 0700. Applications can also be hand delivered to ISMINI Towers Building, Office No. GOO2 (Ground Floor) Registry, 46 Hans van Ransburg Street, Polokwane, 0700. The reference number to quote is LPT/368. The closing date is 12 January 2027 at 16H00. Late applications will not be considered. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "rules": 4
+ "draft": null,
+ "rules": 7
 }

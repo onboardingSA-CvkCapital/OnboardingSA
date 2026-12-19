@@ -2,48 +2,23 @@
  "id": "PSV-2026-44-633",
  "hash": "74d9a7be2190cd41",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-19",
+ "tries": 2,
+ "runs": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "SARS is not in the advert",
-  "\"registered with the South African Revenue Service (SARS)\": the advert does not ask for this registration",
-  "\"Registration with SARS\": the advert does not ask for this registration"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health (Limpopo) is hiring 11 Accounting Clerk: Asset and Inventory Management posts. These are permanent roles at Level 5, based at various hospitals across Limpopo.",
-  "read_first": "Applicants must have a National Senior Certificate/Grade 12/Matric plus at NQF level 4. They must have at least 2 years of relevant experience. They must be registered with the South African Revenue Service (SARS).",
-  "duties": [
-   "Manage asset registers.",
-   "Record asset acquisitions.",
-   "Verify and control assets.",
-   "Safeguard asset movements.",
-   "Manage asset disposals.",
-   "Prepare financial and asset reports.",
-   "Ensure compliance with records.",
-   "Provide administrative support as needed.",
-   "Support supply chain management.",
-   "Register suppliers on LOGIS."
-  ],
-  "requirements": [
-   "A National Senior Certificate/Grade 12/Matric plus at NQF level 4.",
-   "An undergraduate qualification in Supply Chain Management or equivalent in Financial Management/Accounting/Auditing/Public Management at NQF level 6 as recognized by SAQA is an added advantage.",
-   "Basic knowledge of supply chain duties and practices.",
-   "Ability to capture data.",
-   "Operate a computer and collect statistics.",
-   "Basic knowledge of legislative frameworks for public service.",
-   "Basic understanding of working procedures in the environment.",
-   "Registration with SARS.",
-   "Valid driver's license except for people with disabilities."
-  ],
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health (Limpopo) is seeking 11 Accounting Clerk: Asset and Inventory Management professionals to work at various hospitals across the province. These are permanent positions that involve managing assets and inventory through recording, verification, and reporting processes.",
+  "role": "The Accounting Clerk will be responsible for managing asset registers, recording acquisitions, verifying assets, and ensuring their safe movement and disposal. They will also handle financial and asset reporting, maintain compliance and records, and provide administrative and logistical support. The role includes managing supply chain activities such as supplier registration, quotation requests, and order placements. The clerk will also conduct physical asset counts, maintain filing systems, and support the Hospital Disposal Committee.",
+  "requirements": "Applicants must hold a National Senior Certificate/Grade 12/Matric along with a qualification at NQF level 4. An undergraduate qualification in Supply Chain Management or an equivalent in Financial Management, Accounting, Auditing, or Public Management at NQF level 6, as recognized by the South African Qualifications Authority (SAQA), is an added advantage. Computer literacy is required, including proficiency in MS Outlook, word, Excel, and PowerPoint, as well as literacy in virtual meeting platforms. A valid driver's license is required, except for individuals with disabilities. Knowledge of supply chain duties and practices, the ability to capture data, operating a computer, and collecting statistics are essential. Basic understanding of legislative frameworks governing public service and working procedures in the relevant environment are also required.",
+  "apply": "Applicants should register and submit their applications through the e-Recruitment website at https://erecruitment.limpopo.gov.za. Use the new Z83 form and attach a detailed CV. The closing date for applications is 21 December 2026.",
   "documents": [
    "Z83 form",
-   "CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "rules": 4
+ "draft": null,
+ "rules": 7
 }

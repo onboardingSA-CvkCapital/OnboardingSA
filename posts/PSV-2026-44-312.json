@@ -3,24 +3,22 @@
  "hash": "10c38e1a5e781a4e",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 5,
- "runs": 2,
- "failed": true,
- "verified": false,
+ "tries": 4,
+ "runs": 3,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the requirements paragraph leaves out: SAQA. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is seeking a Librarian to work at a District Office located in Amathole District, specifically in Ku-Gompo City. This is a permanent position that involves managing library resources and providing information services within the department.",
-  "role": "The Librarian will be responsible for selecting and organizing library materials, maintaining records, and ensuring the availability of resources to users. They will also provide reference and information services, manage library systems, and support the development of library collections. The role includes supervising staff, coordinating library systems, and contributing to administrative tasks such as budgeting and reporting.",
-  "requirements": "Applicants must hold a National Senior Certificate along with a National Diploma (NQF Level 6) or a B Tech (NQF Level 7) in Library and Information Science or a related field, or a Bachelor of Information Sciences with at least one to two years of experience in a library and information service. They should have knowledge of public service legislation, policies, and regulations. Basic understanding of library and information science procedures is required. Good computer skills, organizational abilities, communication skills, and report writing are essential. Strong interpersonal and human relations skills are also needed. A valid driving licence with code 8 is compulsory.",
-  "apply": "Applications should be submitted by hand delivering them to the specified addresses in the respective districts or through the provincial e-recruitment system at https://ecprov.gov.za or https://erecruitment.ecotp.gov.za. The reference number DSRAC 12/12/2026 must be included. Applications must be received by 21 December 2026. Any applications sent after this date will not be considered. Use the new Z83 form and include a detailed CV.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Sport, Recreation, Arts and Culture (Eastern Cape) is seeking a Librarian to work in a District Office located in Amathole District, specifically in KuGompo City. This is a permanent position that involves managing library resources and providing information services within the department.",
+  "role": "The Librarian will be responsible for selecting and displaying library materials, maintaining records, and ensuring the availability of resources for clients. They will also handle reference queries, manage library systems, and support the development of library services. The role includes supervising staff, coordinating information systems, and contributing to the planning and implementation of library-related activities.",
+  "requirements": "Applicants must hold a National Senior Certificate along with a National Diploma (NQF Level 6) or a B Tech (NQF Level 7) in Library and Information Science or a related field, as recognized by SAQA. A Bachelor of Information Sciences degree with at least one to two years of experience in a library and information service field is also acceptable. Knowledge of public service legislation, policies, and prescripts is compulsory. Basic understanding of library and information science procedures and processes is required. Good computer skills, organizational abilities, communication skills, and report writing capabilities are essential. Excellent human and interpersonal relations are necessary. A sound understanding of stakeholders is needed. A valid driving licence with code 8 is required.",
+  "apply": "Applications should be submitted by hand delivering them to the specified addresses in the respective districts or via the provincial e-recruitment system at https://ecprov.gov.za and https://erecruitment.ecotp.gov.za. The closing date for applications is 21 December 2026. Reference number DSRAC 12/12/2026 must be quoted. Use the new Z83 form and attach a detailed CV. Applications received after the closing date or sent via fax, email, or post will not be considered.",
   "documents": [
    "new Z83 form",
    "detailed CV"
   ]
  },
+ "draft": null,
  "rules": 7
 }

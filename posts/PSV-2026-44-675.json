@@ -3,21 +3,26 @@
  "hash": "5305bdcf44e292c7",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 3,
+ "tries": 5,
+ "runs": 2,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
   "\"programme and project management financial management change management knowledge management\" is copied from the advert: say it in your own words",
-  "the requirements paragraph leaves out: SDI, PFMA. Explain every requirement in the advert."
+  "the requirements paragraph leaves out: PFMA. Explain every requirement in the advert.",
+  "the number 2, 46 is not in the advert"
  ],
  "post": null,
  "draft": {
   "intro": "The Provincial Treasury in Limpopo is seeking a Director for Transversal Contract Management to work at its Head Office in Polokwane. This is a permanent position that involves managing contracts across various departments and public entities within the province.",
-  "role": "The Director will be responsible for arranging and implementing new transversal contracts for provincial departments and public entities. They will also manage the development and execution of these contracts, including bid processes, evaluations, and awards. The role involves monitoring compliance, analyzing data, and preparing reports for stakeholders. Additionally, the Director will oversee supplier performance, manage risk, and coordinate with internal and external parties to ensure effective procurement and service delivery.",
-  "requirements": "The candidate must hold a National Senior Certificate along with an NQF level 7 qualification in Supply Chain Management or Financial Management, as recognized by SAQA. They must have at least 5 years of experience in a middle or senior managerial role within a supply chain management environment. A valid vehicle driver’s license is required, with an exception for persons with disabilities. Core competencies include strategic leadership, people management, programme and project management, financial management, change management, knowledge management, service delivery innovation, problem-solving, communication, honesty, integrity, and the ability to work under pressure. Knowledge of the Public Finance Management Act, Public Service Act, and relevant HR policies is essential. The candidate should also demonstrate the ability to liaise with stakeholders and apply innovative leadership.",
-  "apply": "Applicants should apply through the official website at https://erecruitment.limpopo.gov.za or submit their applications to the Director: Human Resource Management at Private Bag X9486, Polokwane, 0700. Applications can also be hand-delivered to ISMINI Towers Building, Office No. GOO2 (Ground Floor) Registry, 46 Hans van Ransburg Street, Polokwane, 0700. The reference number to quote is LPT/352. The closing date is 12 January 2027 at 16:00. Late applications will not be considered. Applicants must use the new Z83 form and attach a detailed CV.",
-  "documents": []
+  "role": "The Director will be responsible for arranging and implementing new transversal contracts for provincial departments and public entities. They will manage the entire contract lifecycle, from identifying commodities for central facilitation to negotiating procurement prices and developing contracts. The role also involves monitoring compliance, managing risk, and ensuring that all contracts adhere to legal and financial regulations.",
+  "requirements": "The candidate must hold a National Senior Certificate along with an NQF level 7 qualification in Supply Chain Management or Financial Management, as recognized by SAQA. They must have at least 5 years of experience in a middle or senior managerial role within a supply chain management environment. A valid driver's license is required, with an exception for persons with disabilities. Core competencies include strategic leadership, people management, programme and project management, financial management, change management, knowledge management, service delivery innovation, problem-solving, communication, honesty, integrity, and the ability to work under pressure. They must also have knowledge of the Public Finance Management Act, the Public Service Act, and relevant HR policies. SDI is also a key competency.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za or send their application to the Director: Human Resource Management at Private Bag X9486, Polokwane, 0700. They can also hand deliver their application to ISMINI Towers Building, Office No. GOO2, 46 Hans van Ransburg Street, Polokwane, 0700. The closing date is 12 January 2027 at 16:00. Late applications will not be considered. The reference number to quote is LPT/352. Applicants must use the new Z83 form and attach a detailed CV.",
+  "documents": [
+   "new Z83 form",
+   "detailed CV"
+  ]
  },
  "rules": 7
 }

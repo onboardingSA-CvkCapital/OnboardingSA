@@ -3,20 +3,17 @@
  "hash": "adc448546757efde",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "tries": 1,
+ "runs": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"have foreign qualifications evaluated by the South African Qualifications Authority\" is copied from the advert: say it in your own words",
-  "\"to submit certified copies of all qualifications Senior Certificate identity\" is copied from the advert: say it in your own words"
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is seeking an Assistant Director: Service Conditions to work in Ehlanzeni North District Corporate Services. The role is based in Ehlanzeni North District and involves managing service conditions and employee benefits within the department.",
-  "role": "The Assistant Director: Service Conditions will handle the administration of service terminations and ensure all related documents are quality assured. They will approve service terminations on PERSAL promptly and manage pension forms, including nomination forms. The role also involves following up on pension claims with the Government Employees Pension Fund, advising families of deceased employees on funeral benefits, and implementing PERSAL transactions such as housing and allowances. They will oversee leave administration, ensure correct codes are used on PERSAL and E-leave Management systems, and conduct leave audits and calculations for leave pay-out. The role includes supervising staff.",
-  "requirements": "Applicants must hold a Grade 12 qualification along with a recognised Degree or National Diploma at NQF Level 6 in Human Resource Management, Public Administration, Public Management, or Labour Relations. They must have at least 3 years of experience in service conditions. Required skills include knowledge of Public Service Act, Public Service Regulations, Labour Relations Act, Basic Conditions of Employment Act, Public Finance Management Act, Employment Equity Act, Policy on Incapacity Leave and Ill-health Retirement, Promotion of Access to Information Act (PAIA), and Promotion of Administrative Justice Act (PAJA). Computer literacy with Microsoft Office is compulsory, as is knowledge of pension administration and leave management. A certificate in Introduction to PERSAL Management is required. A valid driver's license is also needed. Applicants must have foreign qualifications evaluated by the South African Qualifications Authority (SAQA).",
-  "apply": "Applications must be submitted online through the link: https://erecruitment.mpg.gov.za. Applicants should use the new Z83 form and attach a detailed CV. A recent comprehensive CV, ID, and contactable references with telephone numbers and email addresses must be included. Shortlisted candidates will need to submit certified copies of all qualifications, Senior Certificate, identity document, and driver's license on or before the day of the interview. The reference number to quote is DARDLEA/2026/EHN/12/36. The closing date is 21 December 2026.",
+  "role": "The Assistant Director: Service Conditions will handle the administration of service terminations and ensure all related documents are quality assured. They will also approve service terminations on PERSAL promptly and manage pension forms and claims. The role includes advising families of deceased employees on funeral benefits, implementing PERSAL transactions, and overseeing leave administration processes. They will also supervise staff and conduct leave audits and calculations for leave pay-outs.",
+  "requirements": "Applicants must hold a Grade 12 qualification along with a recognised Degree or National Diploma at NQF Level 6 in Human Resource Management, Public Administration, Public Management, or Labour Relations. They must have at least 3 years of experience in service conditions. Required skills include knowledge of Public Service Act, Public Service Regulations, Labour Relations Act, Basic Conditions of Employment Act, Public Finance Management Act, Employment Equity Act, Policy on Incapacity Leave and Ill-health Retirement, Promotion of Access to Information Act (PAIA), and Promotion of Administrative Justice Act (PAJA). Computer literacy with Microsoft Office is necessary, as well as strong communication and planning skills. Experience in pension administration and leave management is compulsory. A certificate in Introduction to PERSAL Management is required. A valid driver's license is also needed. Foreign qualifications must be assessed by the South African Qualifications Authority (SAQA).",
+  "apply": "Applications should be submitted online via the link https://erecruitment.mpg.gov.za. Applicants must include a recent comprehensive CV, ID, and contactable references with telephone numbers and email addresses. The new Z83 form must be used and attached with a detailed CV. Shortlisted candidates will need to provide certified copies of all qualifications, Senior Certificate, identity document, and driver's license by the day of the interview. Reference number DARDLEA/2026/EHN/12/36 must be quoted.",
   "documents": [
    "recent comprehensive CV",
    "ID",
@@ -27,5 +24,6 @@
    "driver's license"
   ]
  },
+ "draft": null,
  "rules": 7
 }

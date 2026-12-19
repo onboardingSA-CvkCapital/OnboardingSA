@@ -1,54 +1,24 @@
 {
  "id": "PSV-2026-44-915",
- "hash": "1371b873282e802c",
+ "hash": "13e6ec764f263295",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-19",
+ "tries": 1,
+ "runs": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: application form Z83 and CV only combined in one PDF document and as one attachment (Zipped, IMG and JPEG documents will not be accepted)",
-  "not supported by the advert: If an applicant wishes to apply for more than one (1) post, then separate applications must be made for each post applied for.",
-  "not supported by the advert: For attention: The Director: Human Capital Management",
-  "not supported by the advert: Reference numbers to quote: 2026/ACSR60/NW, 2026/ACSR61/NW, 2026/ACSR62/NW",
-  "not supported by the advert: Closing date: 21 December 2026",
-  "not supported by the advert: Use the new Z83 form and attach a detailed CV"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is hiring Service Point Managers. These are permanent posts in Bojanala District and Dr. Ruth Segomotsi Mompati District. The job involves managing service points and ensuring programmes are implemented.",
-  "read_first": "Applicants must have a Grade 12 Certificate. They must have a National Diploma (NQF level 6) or Bachelor’s Degree (NQF level 7) in Social Science or Management or equivalent. They must have at least 3 to 5 years’ experience at supervisory level. A valid driver’s licence is required.",
-  "duties": [
-   "Plan service point performance.",
-   "Report on service point performance.",
-   "Analyse service point outputs and activities.",
-   "Supervise service point employees.",
-   "Implement arts, culture, sport and recreation programmes.",
-   "Coordinate library activities.",
-   "Build partnerships with stakeholders.",
-   "Manage service point performance.",
-   "Compile reports.",
-   "Coordinate skills development."
-  ],
-  "requirements": [
-   "Grade 12 Certificate.",
-   "National Diploma (NQF level 6)/Bachelor’s Degree (NQF level 7) in Social Science or Management or relevant equivalent qualification.",
-   "At least three (3) to 5 years’ experience at supervisory level (junior management).",
-   "Ability to interpret and implement policies and regulations of Public Service, PSA, BCEA, PSR, EEA, PPFA and PMDS.",
-   "Valid driver’s licence.",
-   "Excellent supervisory human relations.",
-   "Excellent report-writing.",
-   "Administrative and organisational skills.",
-   "Good financial skills, including knowledge of financial systems budgeting, the PFMA and supply chain management, Project Management.",
-   "Proven experience of office systems Management.",
-   "Excellent verbal and written communication skills."
-  ],
+ "problems": [],
+ "post": {
+  "intro": "The Department of Arts, Culture, Sports and Recreation (North West) is seeking three Service Point Managers to work in Bojanala District and Dr. Ruth Segomotsi Mompati District. These are permanent positions that involve managing and promoting arts, culture, sport and recreation programmes at designated service points.",
+  "role": "The Service Point Manager will be responsible for planning and reporting on service point performance, analysing outputs and activities, and supervising staff to ensure programme implementation. They will also manage budgets, coordinate library activities, and liaise with stakeholders. The role includes ensuring compliance with health and safety regulations and preparing management reports.",
+  "requirements": "Applicants must hold a Grade 12 Certificate and an appropriate 3 year National Diploma (NQF level 6) or Bachelor’s Degree (NQF level 7) in Social Science, Management or a relevant equivalent qualification. They must have at least three to five years’ experience at a supervisory level. Knowledge of interpreting and implementing policies from Public Service, PSA, BCEA, PSR, EEA, PPFA and PMDS is compulsory. A valid driver’s licence is required. Skills in supervisory human relations, report-writing, administrative and organisational abilities, financial systems, budgeting, PFMA, supply chain management, project management, and excellent verbal and written communication are essential. These skills are necessary for managing staff, programmes and resources effectively.",
+  "apply": "Applicants should submit their applications via post to the Head of Department, Department of Arts, Culture, Sports and Recreation, Private Bag x90, Mmabatho, 2735, or hand deliver to Human Capital Management, 760 Dr James Moroka Drive, Gaabomotho Building, Mmabatho. Email applications should be sent to ACSRJOBS@nwpg.gov.za with the reference number and post title in the subject line. All attachments must include an application form Z83 and CV combined in one PDF document. Applications must be zipped and not include IMG or JPEG files. The reference numbers to quote are 2026/ACSR60/NW, 2026/ACSR61/NW, and 2026/ACSR62/NW. The closing date is 21 December 2026.",
   "documents": [
    "application form Z83",
    "CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "rules": 4
+ "draft": null,
+ "rules": 7
 }

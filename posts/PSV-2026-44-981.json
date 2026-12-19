@@ -1,32 +1,24 @@
 {
  "id": "PSV-2026-44-981",
- "hash": "3b70267e5768e4b3",
+ "hash": "f34985b8e317032d",
  "model": "qwen3:8b",
- "written": "2026-12-18",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
+ "runs": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Provides administrative support through reports and documentation."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of the Environmental Affairs and Development Planning (Western Cape) is hiring an Environmental Support Officer: Biodiversity Management. The post is based in the Western Cape and involves supporting biodiversity management activities.",
-  "read_first": "Applicants must have a 3-year National Diploma/B-Degree (equivalent or higher qualification) at NQF 6. They must have at least 3 years of experience in administrative support.",
-  "duties": [
-   "Manages office operations and records."
-  ],
-  "Provides administrative support through reports and documentation.": "",
-  "requirements": [
-   "An appropriate 3-year National Diploma/B-Degree (equivalent or higher qualification) at NQF 6."
-  ],
-  "At least 3 years of functional experience in administrative support.": "",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Environmental Affairs and Development Planning (Western Cape) is seeking an Environmental Support Officer: Biodiversity Management. This is a permanent position based in the Western Cape, involving administrative and operational support within the environmental sector.",
+  "role": "The Environmental Support Officer will handle office operations, including records, correspondence, and document control. They will provide administrative assistance through reports, presentations, and official documentation. The role also involves coordinating meetings, workshops, and events, as well as supporting financial and procurement activities. The officer will ensure compliance with policies and legislative requirements and facilitate communication with stakeholders.",
+  "requirements": "Applicants must hold an appropriate 3-year National Diploma or B-Degree (equivalent or higher qualification) at NQF 6. They must have at least 3 years of experience in administrative support. Knowledge of the Public Service Framework, including the Batho Pele Principles, is required. Understanding of departmental policies, relevant legislation such as the Public Finance Management Act (PFMA) and Treasury Regulations, and financial management procedures is compulsory. Familiarity with budget management, supply chain management, and human resource functions like leave administration and performance management is needed. Skills in computer literacy, communication, report writing, and organisational abilities are essential. The ability to manage filing systems and work independently while maintaining confidentiality and professionalism is required.",
+  "apply": "Applications must be submitted online via http://www.westerncape.gov.za/jobs or https://westerncapegov.erecruit.co. Include the reference number EADP 35/2026 when applying. The closing date for applications is 25 January 2027. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "rules": 4
+ "draft": null,
+ "rules": 7
 }

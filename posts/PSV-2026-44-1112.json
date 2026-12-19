@@ -1,16 +1,24 @@
 {
  "id": "PSV-2026-44-1112",
- "hash": "dbd05ca1c443616f",
+ "hash": "3da4056d34e062a6",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
+ "written": "2026-12-19",
+ "tries": 4,
+ "runs": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Local Government in the Western Cape is seeking four Assistant Directors for Infrastructure Governance and Service Delivery. These permanent positions are based in the Western Cape and involve work related to energy and water security infrastructure governance and service delivery.",
+  "role": "The Assistant Director will support the investigation of service delivery complaints concerning municipal energy and water security infrastructure. They will also assist in developing and maintaining indicators to monitor the maturity of governance and service delivery in these areas. The role includes participating in various intergovernmental platforms related to energy and water security. Additionally, the individual will coordinate the Single Support Plan with a focus on energy and water security.",
+  "requirements": "Applicants must hold a qualification at NQF level 6 in the Built Environment or an equivalent qualification. They must have a minimum of three years of relevant experience, with at least three years specifically in the Built Environment. Knowledge of specific legislation and frameworks is required, including the Electricity Regulation Act, doRA, MIG and INEP frameworks, the National Water Act, Water Services Act, WSIG and RBIG frameworks, and municipal electricity distribution licensing and energy infrastructure governance frameworks. They must also understand municipal water services development plans and water infrastructure governance frameworks. Competency in modern governance and administration systems, public service procedures, and public finance processes is compulsory. Skills in numeracy, computer literacy, language, project management, accounting, analytical thinking, communication, planning, problem solving, customer focus, report writing, and the ability to work independently are required. Knowledge of information systems used for managing knowledge and information in the line function, such as IPS2, is compulsory. Familiarity with processes and systems is also required. Understanding of public finance and discourse management processes is compulsory. Some competencies, such as knowledge of IPS2 and specific legislation, are considered an advantage.",
+  "apply": "Applications must be submitted online via the provided portal. Candidates should use the new Z83 form and attach a detailed CV. The reference number to quote is LG 55/2026. The closing date for applications is 25 January 2027. Applications submitted offline will not be considered.",
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ]
+ },
  "draft": null,
- "rules": 3
+ "rules": 7
 }

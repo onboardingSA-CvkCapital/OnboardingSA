@@ -2,58 +2,23 @@
  "id": "PSV-2026-44-515",
  "hash": "270e2474bdd353ce",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-19",
+ "tries": 2,
+ "runs": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Process employee leaves.",
-  "not supported by the advert: Handle pension benefits.",
-  "not supported by the advert: Manage compensation and employee benefits.",
-  "not supported by the advert: Administer leave of absence.",
-  "not supported by the advert: Apply HR legislation.",
-  "not supported by the advert: Use HR systems.",
-  "not supported by the advert: Communicate with staff.",
-  "not supported by the advert: Organize work tasks.",
-  "not supported by the advert: Solve problems.",
-  "not supported by the advert: Keep records accurate."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Personnel Officer in Polokwane. The role involves managing employee benefits and leave processes.",
-  "read_first": "Applicants must have Matric and an undergraduate qualification in Public Administration or Human Resource Management. A valid driver’s license is required unless the applicant is a person with disability.",
-  "duties": [
-   "Process employee leaves.",
-   "Handle pension benefits.",
-   "Manage compensation and employee benefits.",
-   "Administer leave of absence.",
-   "Apply HR legislation.",
-   "Use HR systems.",
-   "Communicate with staff.",
-   "Organize work tasks.",
-   "Solve problems.",
-   "Keep records accurate."
-  ],
-  "requirements": [
-   "Matric.",
-   "Undergraduate qualification in Public Administration/Human Resource Management or related field recognized by SAQA.",
-   "Valid driver’s license (exception for persons with disability).",
-   "Sound knowledge of Public Service Act.",
-   "Knowledge of Public Service Regulations.",
-   "Knowledge of PFMA.",
-   "Knowledge of BCEA.",
-   "Knowledge of Labour Relations Act.",
-   "Knowledge of GEP Law.",
-   "Knowledge of PILIR.",
-   "Knowledge of PSCBC Resolutions.",
-   "Knowledge of PERSAL."
-  ],
+ "problems": [],
+ "post": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is seeking a Personnel Officer: Conditions of Services and Remuneration to join its team in Polokwane. This is a permanent position based in Limpopo, involving administrative tasks related to personnel management and service conditions.",
+  "role": "The Personnel Officer will handle the administration of leave processing, pension benefits, and compensation and employee benefits. The role involves ensuring compliance with relevant legislation and regulations, as well as maintaining accurate records and providing support to employees regarding their service conditions.",
+  "requirements": "Applicants must hold a Matric certificate along with an undergraduate qualification at NQF Level 6 in Public Administration, Human Resource Management, or a related field recognized by SAQA. A valid driver’s license is required, except for persons with disabilities. Sound knowledge of relevant legislation such as the Public Service Act, Public Service Regulations, PFMA, BCEA, Labour Relations Act, GEP Law, PILIR, PSCBC Resolutions, and PERSAL is compulsory. Proficiency in HR systems and strong communication, organizational, and problem-solving skills are essential. Attention to detail and leadership abilities are also required. While team management skills are important, they are not explicitly stated as mandatory in the advert.",
+  "apply": "Applications should be submitted online via the provided portal or hand delivered to the Registry Office at 28 Market Street, Polokwane, by 16h00 daily. Alternatively, applications can be posted to The Director: HRMA&EW at the specified address. Include the reference number COGHSTA 89/26 and use the new Z83 form with a detailed CV attached.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "rules": 4
+ "draft": null,
+ "rules": 7
 }

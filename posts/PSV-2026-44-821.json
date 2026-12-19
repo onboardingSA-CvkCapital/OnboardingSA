@@ -1,59 +1,33 @@
 {
  "id": "PSV-2026-44-821",
- "hash": "9328dbcbb3eb3c81",
+ "hash": "68bc71eb7b54c6c6",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 3,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Completion of Compulsory Community Service is required where applicable.",
-  "not supported by the advert: Certified copies of all qualifications",
-  "not supported by the advert: Senior Certificate",
-  "not supported by the advert: identity document",
-  "not supported by the advert: driver's license"
+  "\"animal health programmes including disease prevention surveillance control and eradication.\" is copied from the advert: say it in your own words",
+  "\"a recognised Bachelor of Veterinary Science (BVSc/BVMCh) or a related\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: Grade 12, SAQA. Explain every requirement in the advert."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a State Veterinarian. The post is based in Emalahleni Municipality and Victor Khanye. The role involves managing animal health and disease control.",
-  "read_first": "Applicants must have a Grade 12 and a recognised Bachelor of Veterinary Science (BVSc/BVMCh) or related qualification at NQF Level 8. They must be currently registered with the South African Veterinary Council (SAVC). Completion of Compulsory Community Service is required where applicable.",
-  "duties": [
-   "Develop animal health programmes.",
-   "Implement disease prevention and control measures.",
-   "Monitor disease outbreaks.",
-   "Conduct epidemiological investigations.",
-   "Enforce veterinary legislation.",
-   "Inspect farms and animal facilities.",
-   "Issue veterinary health certificates.",
-   "Promote animal welfare.",
-   "Provide veterinary advice to stakeholders.",
-   "Plan vaccination campaigns."
-  ],
-  "requirements": [
-   "Grade 12.",
-   "Recognised Bachelor of Veterinary Science (BVSc/BVMCh) or related qualification at NQF Level 8.",
-   "Current registration with South African Veterinary Council (SAVC).",
-   "Completion of Compulsory Community Service where applicable.",
-   "Knowledge of Animal Diseases Act, 1984.",
-   "Knowledge of Veterinary and Para-veterinary Professions Act, 1982.",
-   "Knowledge of Animal Identification Act, 2002.",
-   "Knowledge of Performing Animals Protection Amendment Act, 2016.",
-   "Knowledge of Medicines and Related Substances Act, 1965.",
-   "Sound knowledge of veterinary legislation, animal health, disease control and animal welfare.",
-   "Fair knowledge of Meat Safety Act, 2000, Public Finance Management Act, 1999 and other Public Service-related Acts.",
-   "Understanding of animal health, disease control, epidemiology, biosecurity, and animal welfare."
-  ],
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is seeking a State Veterinarian to work in Animal Health Services Nkangala District. The role is based in Emalahleni Municipality and Victor Khanye and involves managing animal health and disease control across these areas.",
+  "role": "The State Veterinarian will develop and implement animal health programmes, including disease prevention, surveillance, control and eradication. They will investigate and respond to outbreaks of controlled and notifiable animal diseases, conduct epidemiological investigations and maintain disease surveillance systems. The role also involves enforcing veterinary legislation, monitoring compliance at various animal-related establishments, and promoting animal welfare through inspections and awareness programmes.",
+  "requirements": "Applicants must hold a recognised Bachelor of Veterinary Science (BVSc/BVMCh) or a related veterinary qualification at NQF Level 8. They must also be currently registered with the South African Veterinary Council (SAVC). Completion of Compulsory Community Service is required where applicable. Relevant experience is an added advantage. Knowledge of specific legislation, including the Animal Diseases Act, 1984, and other related Acts, is compulsory. Computer literacy, good communication skills, and the ability to work independently and in teams are required. A valid driver's license is also necessary.",
+  "apply": "Applications must be submitted online through the link: https://erecruitment.mpg.gov.za. Applicants should use the new Z83 form and attach a detailed CV. A recent comprehensive CV, ID and contactable references must be included. Shortlisted candidates will need to submit certified copies of all qualifications, Senior Certificate, identity document and driver's license on or before the day of the interview. The reference number to quote is DARDLEA/NKA/2026/12/13. The closing date is 21 December 2026.",
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references",
+   "contactable references (telephone numbers and email addresses must be indicated)",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
    "driver's license"
-  ],
-  "about_employer": ""
+  ]
  },
- "rules": 4
+ "rules": 7
 }

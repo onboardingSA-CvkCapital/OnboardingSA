@@ -1,29 +1,32 @@
 {
  "id": "PSV-2026-44-819",
- "hash": "1d1bf9d387de71d9",
+ "hash": "db35b9843c5dbf37",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 3,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Grade 12.",
-  "not supported by the advert: A valid driver’s license is required.",
-  "not supported by the advert: Grade 12 and a recognised Bachelor of Veterinary Science (BVSc/BVMCh) or related qualification at NQF Level 8."
+  "\"a recognised Bachelor of Veterinary Science (BVSc/BVMCh) or a related\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: PFMA. Explain every requirement in the advert."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Deputy Director: Animal Health Services in Ermelo. The role involves managing animal health programmes and ensuring compliance with veterinary legislation.",
-  "read_first": "Applicants must have a Grade 12 and a recognised Bachelor of Veterinary Science (BVSc/BVMCh) or related qualification at NQF Level 8. They must be currently registered with the South African Veterinary Council (SAVC). A valid driver’s license is required.",
-  "duties": [
-   "Manage animal health programmes."
-  ],
-  "requirements": [
-   "Grade 12."
-  ],
-  "documents": [],
-  "about_employer": ""
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is seeking a Deputy Director for Animal Health Services in the Gert Sibande District. The role is based in Ermelo, Mpumalanga, and involves managing animal health programmes and ensuring compliance with relevant legislation and policies.",
+  "role": "The Deputy Director will be responsible for managing and coordinating animal health programmes, including disease surveillance, prevention, control and eradication strategies. They will develop and implement strategic plans, monitor performance targets, and oversee outbreak responses and vaccination programmes. The role also involves managing human and financial resources, providing leadership to staff, and maintaining partnerships with stakeholders such as farmers and veterinary professionals.",
+  "requirements": "Applicants must hold a Grade 12 qualification along with a recognised Bachelor of Veterinary Science (BVSc/BVMCh) or a related veterinary qualification approved by the South African Qualifications Authority (SAQA) at NQF Level 8. They must also be currently registered with the South African Veterinary Council (SAVC). At least three years of experience in middle management within veterinary services is preferred. Essential skills include knowledge of animal health management, disease surveillance, prevention, control and eradication programmes, veterinary legislation, biosecurity measures, and public finance management. Strong leadership, strategic planning, and communication skills are required. A valid driver’s license is also necessary.",
+  "apply": "Applications must be submitted online via the link: https://erecruitment.mpg.gov.za. Applicants should include a recent comprehensive CV, ID document, and contactable references with telephone numbers and email addresses. The reference number to quote is DARDLEA/GRT/2026/12/11. The closing date for applications is 21 December 2026.",
+  "documents": [
+   "recent comprehensive CV",
+   "ID",
+   "contactable references (telephone numbers and email addresses)",
+   "certified copies of all qualifications",
+   "Senior Certificate",
+   "identity document",
+   "driver's license"
+  ]
  },
- "rules": 4
+ "rules": 7
 }

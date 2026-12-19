@@ -2,52 +2,28 @@
  "id": "PSV-2026-44-844",
  "hash": "16fe0775cccc0780",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is looking for an Assistant Director: Transversal Services in Ehlanzeni North District. The role involves providing psychological support and coordinating various programmes within the department.",
-  "read_first": "Applicants must have a Grade 12 and a recognised Undergraduate NQF Level 7 in Psychology or Social Work. They must also be registered with the South African Council for Social Service Professions or Health Profession Council of South Africa. At least 3 years’ experience in an Employee Health and Wellness environment is required.",
-  "duties": [
-   "Provide psychological support to employees.",
-   "Facilitate special programmes.",
-   "Coordinate gender and transformation initiatives.",
-   "Facilitate EHWP programmes.",
-   "Compile content for healthy lifestyle awareness.",
-   "Coordinate safety, health, environment, risk and quality.",
-   "Manage diversity and change.",
-   "Handle daily administration."
-  ],
-  "requirements": [
-   "Grade 12.",
-   "Recognised Undergraduate NQF Level 7 in Psychology/Social Work as recognised by South African Qualifications Authority (SAQA).",
-   "Registration with South African Council for Social Service Professions.",
-   "Registration with Health Profession Council of South Africa.",
-   "At least 3 years’ experience in Employee Health and Wellness environment.",
-   "Extensive knowledge of Human Resource Management in the Public Service.",
-   "Knowledge of employment legislation.",
-   "Knowledge of Public Service Regulatory Frameworks.",
-   "Good interpersonal and organizational skills.",
-   "Good communication skills (written and verbal).",
-   "Ability to work in a team and independently.",
-   "Report writing and presentation skills."
-  ],
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is seeking an Assistant Director: Transversal Services to work in Ehlanzeni North District. The role involves providing psychological support, coordinating various programmes, and managing administrative tasks within the corporate services unit. The position is based in Ehlanzeni North District and is a permanent appointment.",
+  "role": "The Assistant Director will provide psychological support to employees, coordinate special programmes, and manage gender and transformation initiatives. They will also oversee EHWP programmes, compile content for healthy lifestyle awareness, and handle safety, health, environment, risk, and quality matters. The role includes promoting diversity and change management, as well as performing daily administrative duties within the unit.",
+  "requirements": "Applicants must hold a Grade 12 qualification along with a recognised Undergraduate NQF Level 7 degree in Psychology or Social Work, as confirmed by the South African Qualifications Authority (SAQA). Registration with the South African Council for Social Service Professions or the Health Profession Council of South Africa is compulsory. At least 3 years of experience in an Employee Health and Wellness environment is required. Knowledge of Human Resource Management in the Public Service, employment legislation, and Public Service Regulatory Frameworks, including the Public Service Act, Public Service Regulations, Public Finance Management Act, Labour Relations Act, Employment Equity Act, Basic Conditions of Employment Act, Policy on Incapacity Leave and Ill-Health Retirement, Promotion of Access to Information Act, Personal Protective Equipment Act, Occupational Health and Safety Act, Compensation for Occupational Injuries and Diseases Act, and SHEQ is essential. Good interpersonal and organisational skills are required, as well as strong communication skills in both written and verbal formats. The ability to work both independently and in a team is necessary. Applicants must also possess report writing and presentation skills, the capacity to liaise with stakeholders and clients, and the ability to think innovatively, analytically, and creatively. The ability to work under pressure is also required. A valid driver’s license is compulsory.",
+  "apply": "Applications must be submitted online through the link: https://erecruitment.mpg.gov.za. Applicants should include a recent comprehensive CV, ID, and contactable references with telephone numbers and email addresses indicated. The e-recruitment system will automatically generate the initialled Z83. Shortlisted candidates must submit certified copies of all qualifications, Senior Certificate, identity document, and driver's license on or before the day of the interview. The reference number to quote is DARDLEA/EHN/2026/08/37. The closing date is 21 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "recent comprehensive CV",
    "ID",
-   "contactable references",
+   "contactable references (telephone numbers and email addresses must be indicated)",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
    "driver's license"
-  ],
-  "about_employer": ""
+  ]
  },
- "rules": 4
+ "draft": null,
+ "rules": 7
 }

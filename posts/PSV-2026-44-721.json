@@ -1,48 +1,24 @@
 {
  "id": "PSV-2026-44-721",
- "hash": "079069b7642a33d3",
+ "hash": "a539f73a57030809",
  "model": "qwen3:8b",
- "written": "2026-12-18",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: timed out"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Public Works, Roads and Infrastructure (Limpopo) is hiring 4 Chief Artisan Grade A posts in Building Maintenance. These are permanent posts based in Waterberg district Lephalale Building Maintenance and other locations.",
-  "read_first": "Applicants must have a Trade Test Certificate. They must have 10 years of experience after qualification. A valid driver’s license is required, except for applicants with disabilities. They must be registered with the South African Council for the Artisan Profession (SACAP).",
-  "duties": [
-   "Manage technical services and support.",
-   "Ensure safety compliance.",
-   "Update technical manuals and procedures.",
-   "Ensure quality assurance.",
-   "Provide inputs for budgeting.",
-   "Compile and submit reports.",
-   "Update the database.",
-   "Manage artisans and assets.",
-   "Control expenditure within budget.",
-   "Manage human resources for the discipline."
-  ],
-  "requirements": [
-   "Appropriate Trade Test Certificate. 10 years post qualification experience as an Artisan/Artisan Foreman.",
-   "Valid driver’s license, with the exception of applicants with disabilities.",
-   "Technical Competencies: Project Management.",
-   "Technical Design and analysis.",
-   "Computer aided technical applications, legal compliance.",
-   "Technical report writing, Technical Consulting, production.",
-   "Process knowledge and skills.",
-   "Generic Competencies: Problem solving and analysis, decision making, teamwork, creativity, Change Management, Financial Management.",
-   "Customer focus and responsiveness, communication, computer skills.",
-   "Planning and organising."
-  ],
+ "runs": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Public Works, Roads and Infrastructure in Limpopo is seeking four Chief Artisan Grade A positions in Building Maintenance. These roles are based in various districts across Limpopo, including Waterberg, Mopani, and others as listed in the official advert. The work involves managing technical services, ensuring safety standards, and overseeing the maintenance and development of infrastructure.",
+  "role": "The Chief Artisan Grade A will be responsible for managing technical services and supporting Technicians and Artisans in field, workshop, and office activities. They will ensure safety compliance, contribute to technical documentation, and maintain quality standards. The role also includes budgeting, reporting, and managing administrative functions. They will oversee artisans and assets, handle financial management, and ensure the development and motivation of staff. The position requires liaising with relevant bodies and staying updated with new technologies and procedures.",
+  "requirements": "Applicants must hold an appropriate Trade Test Certificate. They must have at least 10 years of post-qualification experience as an Artisan or Artisan Foreman. A valid driver’s license is required, except for applicants with disabilities. Technical competencies include project management, technical design and analysis, computer-aided technical applications, legal compliance, technical report writing, consulting, and production. They should also have knowledge of processes and skills. Generic competencies include problem-solving, decision-making, teamwork, creativity, change management, financial management, customer focus, communication, computer skills, planning, and organisation. These competencies are essential for the role.",
+  "apply": "Applicants should apply through the website https://erecruitment.limpopo.gov.za. They may also hand deliver or post applications to the Department of Public Works, Roads and Infrastructure at the addresses provided in the official advert. The closing date is 30 December 2026 at 16h30. Reference numbers to quote are S.4/3/2/33, S.4/3/2/30, and S.4/3/2/31. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "rules": 4
+ "draft": null,
+ "rules": 7
 }

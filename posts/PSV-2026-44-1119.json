@@ -1,45 +1,24 @@
 {
  "id": "PSV-2026-44-1119",
- "hash": "67e28d951ff78b5d",
+ "hash": "ddb3eef1c881aa0d",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Provincial Treasury (Western Cape) is hiring a Personal Assistant. The post is based in the Western Cape and involves providing administrative and secretarial support to a manager.",
-  "read_first": "Applicants must have Grade 12 and an accredited secretarial diploma or administrative qualification at NQF level 5 or higher. They must have at least 3 years’ experience in supporting management. A certificate of completion must be provided.",
-  "duties": [
-   "Provide administrative support services"
-  ],
-  "Offer secretarial and receptionist support to the manager”, ": "Support the manager with meetings",
-  "Help with the manager's budget administration”, ": "Ensure compliance with public service prescripts and departmental policies",
-  "Apply relevant regulatory frameworks effectively”, ": "Manage diary and stakeholder communication”, ",
-  "Prepare and take minutes of documents”, ": "Handle financial and procurement procedures”, ",
-  "Know relevant legislation and departmental processes”": "",
-  "requirements": [
-   "Grade 12 (Senior Certificate or equivalent qualification)"
-  ],
-  "Accredited secretarial diploma and/or administrative qualification on the level of NQF level 5 or relevant higher tertiary qualification (a certificate of completion should be provided)”, ": "At least 3 years’ experience in rendering a support service to management/senior management”, ",
-  "Knowledge of office administration”, ": "Secretarial and records management practices”, ",
-  "Diary management”, ": "Meeting and stakeholder management”, ",
-  "Document preparation and minute-taking”, ": "Financial and procurement administration procedures”, ",
-  "Relevant public service legislation”, ": "Policies and prescripts”, ",
-  "Departmental governance processes”, ": "Information management systems, and Microsoft Office applications”, ",
-  "Good telephone etiquette”, ": "Computer literacy”, ",
-  "Language skills”, ": "Sound organisational skills”, ",
-  "Good people skills”, ": "High level of reliability”, ",
-  "Written communication skills”, ": "Ability to act with tact and discretion”, ",
-  "Information gathering and analysis of information”, ": "Good grooming and presentation”, ",
-  "Self-management and motivation”, ": "Knowledge of the relevant legislation”, ",
-  "Policies”, ": "Prescripts and procedures, and basic knowledge of financial administration”",
-  "documents": [],
-  "about_employer": ""
+ "written": "2026-12-19",
+ "tries": 1,
+ "runs": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Provincial Treasury (Western Cape) is seeking a Personal Assistant for a permanent position in the Western Cape province. The role involves providing administrative and secretarial support to a manager, ensuring compliance with departmental policies and regulatory frameworks.",
+  "role": "The Personal Assistant will render administrative support services and provide secretarial and receptionist support to the manager. They will assist with the administration of the manager's budget, support meetings, and ensure compliance with relevant public service prescripts and departmental policies. The role also involves managing diary, meeting, and stakeholder management, as well as document preparation and minute-taking.",
+  "requirements": "Applicants must have a Grade 12 qualification, along with an accredited secretarial diploma and/or administrative qualification at NQF level 5 or a relevant higher tertiary qualification. A certificate of completion must be provided. At least 3 years’ experience in providing support services to management or senior management is required. Knowledge of office administration, secretarial and records management practices, diary and meeting management, financial and procurement procedures, public service legislation, departmental governance processes, information management systems, and Microsoft Office applications is compulsory. Skills such as good telephone etiquette, computer literacy, language skills, organisational abilities, people skills, reliability, written communication, tact, discretion, information analysis, grooming, self-management, and motivation are required. Knowledge of relevant legislation, policies, prescripts, and procedures, as well as basic financial administration, is also compulsory.",
+  "apply": "Applications must be submitted online via http://www.westerncape.gov.za/jobs or https://westerncapegov.erecruit.co. Use the new Z83 form and attach a detailed CV. Reference number PT 27/2026 must be quoted. The closing date for applications is 25 January 2027.",
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ]
  },
- "rules": 3
+ "draft": null,
+ "rules": 7
 }

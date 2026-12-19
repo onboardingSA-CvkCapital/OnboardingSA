@@ -1,40 +1,28 @@
 {
  "id": "PSV-2026-44-818",
- "hash": "dd6abf838667d7bc",
+ "hash": "1a4de0c952a31ea7",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 3,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: Grade 12.",
-  "not supported by the advert: CV",
-  "not supported by the advert: ID",
-  "not supported by the advert: certified copies of all qualifications",
-  "not supported by the advert: Senior Certificate",
-  "not supported by the advert: identity document",
-  "not supported by the advert: driver's license"
+  "the requirements paragraph leaves out: SAVC. Explain every requirement in the advert."
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is hiring a Deputy Director: Animal Health Services in Thulamahashe. The role involves managing animal health programmes and ensuring compliance with veterinary legislation.",
-  "read_first": "Applicants must have a Grade 12 and a recognised Bachelor of Veterinary Science (BVSc/BVMCh) or related qualification at NQF Level 8. They must be currently registered with the South African Veterinary Council (SAVC).",
-  "duties": [
-   "Manage animal health programmes."
-  ],
-  "requirements": [
-   "Grade 12."
-  ],
+  "intro": "The Department of Agriculture, Rural Development, Land & Environmental Affairs (Mpumalanga) is seeking a Deputy Director for Animal Health Services in the Ehlanzeni North District, based in Thulamahashe. This is a permanent position that involves managing and overseeing animal health initiatives within the region.",
+  "role": "The Deputy Director will be responsible for managing and coordinating animal health programs, including disease surveillance, prevention, control, and eradication efforts. They will also develop and implement strategic plans, monitor performance targets, and oversee disease control interventions. The role includes leading investigations into animal diseases, managing outbreak responses, and ensuring compliance with veterinary laws and departmental policies. The individual will also manage resources, provide leadership to staff, and maintain partnerships with various stakeholders in the animal health sector.",
+  "requirements": "The candidate must hold a Grade 12 qualification along with a Bachelor of Veterinary Science or a similar veterinary qualification recognized by the South African Qualifications Authority (SAQA) at NQF Level 8. They must be currently registered with the South African Veterinary Council. At least three years of experience in middle management within veterinary services is preferred. Essential skills include knowledge of animal health management, disease surveillance, prevention, control, and eradication programs, as well as understanding of veterinary legislation and biosecurity measures. The candidate must also be familiar with the Public Service Act, Public Finance Management Act (PFMA), and government procurement regulations. Strong leadership, strategic planning, and project management abilities are required, along with excellent communication and analytical skills. Computer literacy and the ability to work under pressure are also necessary. A valid driver’s license is mandatory.",
+  "apply": "Applications should be submitted online via the link: https://erecruitment.mpg.gov.za. Applicants must include a recent comprehensive CV, ID, and contactable references with telephone numbers and email addresses. The reference number to quote is DARDLEA/EHN/2026/12/10. The closing date for applications is 21 December 2026.",
   "documents": [
-   "CV",
-   "ID",
    "certified copies of all qualifications",
    "Senior Certificate",
    "identity document",
    "driver's license"
-  ],
-  "about_employer": ""
+  ]
  },
- "rules": 4
+ "rules": 7
 }
