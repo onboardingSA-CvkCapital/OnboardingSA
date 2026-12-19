@@ -583,8 +583,8 @@ def render(j):
         region=province_of(j.get("location",""))
     schema={
         "@context":"https://schema.org/","@type":"JobPosting",
-        "title":j.get("job_title",""),
-        "description":(" ".join(post[k] for k in ("intro", "role", "requirements", "apply")) if post else
+        "title":re.split(r" - ", j.get("job_title",""))[0].strip() if j.get("employer")=="TFG" else j.get("job_title",""),   # the job only, not "- JD Sports - Canal Walk"
+        "description":("".join(f"<p>{esc(post[k])}</p>" for k in ("intro", "role", "requirements", "apply")) if post else   # Google wants paragraph breaks
                        (j.get("about_role","")+" "+j.get("responsibilities","")+" "+j.get("requirements","")).strip()) or j.get("job_title",""),
         "datePosted":j.get("posted_date","") or TODAY_ISO,
         "validThrough":j.get("closing_date","") or None,
