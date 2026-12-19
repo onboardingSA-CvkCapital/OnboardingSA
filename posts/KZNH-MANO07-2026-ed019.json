@@ -2,46 +2,25 @@
  "id": "KZNH-MANO07-2026-ed019",
  "hash": "0880b1bf18142595",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Operational Manager. The post is based in ZAMAZAMA CLINICS in KwaZulu-Natal. The role involves managing clinic operations and providing health care services.",
-  "read_first": "Applicants must have a National Senior Certificate (Grade 12). They must also have a National Diploma or Degree in General Nursing with Midwifery. A minimum of 09 years of nursing experience is required, with at least 05 years after obtaining the 01 year post basic qualification. Current SANC registration is compulsory.",
-  "duties": [
-   "Provide quality health care services.",
-   "Plan and organize clinic operations.",
-   "Manage stationery and medical stock.",
-   "Control medication and ensure safe keeping.",
-   "Keep up to date with legislation and policies.",
-   "Attend community meetings and committees.",
-   "Plan and control financial expenditure.",
-   "Provide educational services.",
-   "Train and evaluate students and patients.",
-   "Develop staff through training programs."
-  ],
-  "requirements": [
-   "National Senior Certificate (Grade 12).",
-   "National Diploma or Degree in General Nursing with Midwifery. 01 year post basic qualification in clinical nursing science, health assessment, Treatment and care (PHC).",
-   "Minimum of 09 years of nursing experience after registration as Professional Nurse with SANC in General Nursing.",
-   "At least 05 years of experience after obtaining the 01 year post basic qualification.",
-   "Current SANC receipt (2026).",
-   "Knowledge of nursing care process and procedures, nursing statutes and other relevant legal framework.",
-   "Leadership, organizational, decision making and problem-solving abilities.",
-   "Interpersonal skills including public relations, negotiating, conflict handling and counseling skills.",
-   "Financial and budgetary knowledge.",
-   "Insight into nursing care procedures and policies.",
-   "Computer skills and basing programmes."
-  ],
+ "problems": [
+  "\"qualification in clinical nursing science health assessment treatment and care\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is seeking an Operational Manager to work at ZAMAZAMA CLINICS in KwaZulu-Natal. This is a permanent position that involves managing and coordinating various aspects of clinic operations to ensure quality health care services are provided.",
+  "role": "The Operational Manager will be responsible for providing quality community health care, managing administrative tasks, and organizing clinic activities. They will also oversee the ordering and control of medical supplies and medication, ensure compliance with legislation and policies, and engage with community meetings and committees. The role includes financial planning, educational services, clinical teaching, and maintaining professional standards.",
+  "requirements": "The candidate must hold a National Senior Certificate (Grade 12) and a National Diploma or Degree in General Nursing with Midwifery. They must have completed a 01 year post-basic qualification in clinical nursing science, health assessment, treatment, and care (PHC). A minimum of 09 years of nursing experience after registration as a Professional Nurse with SANC is required, with at least 05 years of that experience coming after obtaining the 01 year post-basic qualification in the relevant specialty. They must also have a current SANC receipt for 2026. Knowledge of nursing care processes, statutes, and legal frameworks is essential. The candidate should possess leadership, organizational, decision-making, and problem-solving abilities within the public sector. Strong interpersonal skills, financial and budgetary knowledge, and computer skills are also required.",
+  "unclear": "The advert does not specify the exact location within ZAMAZAMA CLINICS, the salary amount, or the contract length. It also does not clarify whether the 09 years of experience must come after the 01 year post-basic qualification or if the 05 years of experience must be in a specific specialty. Additionally, it does not mention how to apply through the official portal or if any documents are required beyond the CV and Z83 form.",
+  "apply": "Applications should be sent to Assistant Director: HRM Manguzi District Hospital at Private Bag X 301 KwaNgwanase, 3973, or hand-delivered to the HR Department at Manguzi Hospital. The reference number to quote is MANO07/2026. Applications must be submitted by 6 January 2027, and the new Z83 form with a detailed CV should be attached.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 3
+ "rules": 6
 }

@@ -2,38 +2,26 @@
  "id": "PSV-2026-44-331",
  "hash": "8107d552f27a79f0",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring Animal Health Technicians. These are permanent posts in various areas of the Free State province.",
-  "read_first": "Applicants must have a National Diploma in Animal Health. They must be registered with the SA Veterinary Council as Animal Health Technician. They must have 1 to 2 years of experience after qualifying. A valid driver’s licence Code 08 (EB) is required.",
-  "duties": [
-   "Plan disease control measures.",
-   "Administer animal vaccinations.",
-   "Collect and examine disease samples.",
-   "Conduct livestock inspections.",
-   "Participate in disease eradication campaigns.",
-   "Support the State Veterinarian with disease control.",
-   "Enforce animal disease legislation.",
-   "Provide animal health advice to farmers.",
-   "Do presentations at extension events.",
-   "Populate databases and registers."
-  ],
-  "requirements": [
-   "National Diploma in Animal Health.",
-   "Registration with the SA Veterinary Council as Animal Health Technician.",
-   "Valid driver’s licence Code 08 (EB). 1 to 2 years post-qualification experience."
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 1 to 2 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs in the Free State is seeking 12 Animal Health Technicians. These are permanent positions that involve working in various locations across the province to support animal health initiatives and disease control efforts.",
+  "role": "The Animal Health Technician will be responsible for implementing disease control measures, including administering vaccinations for animal diseases such as Rabies, Brucellosis, and Anthrax. They will collect and examine specimens, conduct inspections of livestock for notifiable diseases, and assist in campaigns to prevent the spread of animal diseases. The role also involves supporting the State Veterinarian with inspections, investigations, and data collection, as well as providing extension services to animal owners and performing administrative tasks such as database management and report compilation.",
+  "requirements": "Applicants must hold a National Diploma in Animal Health. They must also be registered with the SA Veterinary Council as an Animal Health Technician. A valid driver’s licence with code 08 (EB) is required. Additionally, candidates must have between one and two years of experience after obtaining their qualification. These are all compulsory requirements for the position.",
+  "unclear": "The advert does not specify the exact locations where the posts will be based beyond mentioning several districts and areas. It also does not state whether the experience must be gained after the qualification or if it can be prior. The advert does not mention the contract length or the process for submitting the Z83 form beyond directing applicants to the e-Recruitment System.",
+  "apply": "Applicants should submit their applications through the e-Recruitment System of the Free State Provincial Department of Agriculture, Rural Development and Environmental Affairs. The reference number to quote is AHT/2026. Applications must be submitted by 16h00 on 23 December 2026. Applicants are required to use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

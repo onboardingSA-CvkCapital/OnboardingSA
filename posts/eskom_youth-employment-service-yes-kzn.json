@@ -2,43 +2,22 @@
  "id": "eskom_youth-employment-service-yes-kzn",
  "hash": "42455cbe87edc8be",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Eskom is hiring for a Youth Employment Service (YES) position in KwaZulu-Natal. The job is part of a national initiative to help young people find work in the energy sector.",
-  "read_first": "Applicants must be South African citizens aged 18 to 34. They need Grade 12 or equivalent. They must not have worked for one employer continuously for more than a year. They must not be studying full time. They must not have joined YES before.",
-  "duties": [
-   "Work in the energy industry.",
-   "Get work experience.",
-   "Help reduce youth unemployment.",
-   "Learn new skills.",
-   "Support Eskom's goals.",
-   "Follow company procedures.",
-   "Complete training.",
-   "Perform assigned tasks.",
-   "Work with team members.",
-   "Meet performance standards."
-  ],
-  "requirements": [
-   "Must be a South African Citizen.",
-   "Aged between 18 to 34.",
-   "Grade 12 or equivalent and/or post matric certificate/programme/qualification.",
-   "No work experience.",
-   "Should not have been employed permanently with a single employer continuously for more than 1 year.",
-   "Should not be studying full time in the year of employment.",
-   "Should not have participated / registered on the YES initiative before."
-  ],
-  "documents": [],
-  "about_employer": "Eskom is creating work opportunities for unemployed youth in South Africa. The position is part of a national initiative to address youth unemployment.",
-  "mistakes": [
-   "Not being a South African citizen. Make sure you are a citizen. Not being between 18 and 34. Check your age before applying. Not having Grade 12 or equivalent. Ensure you meet the minimum qualification. Having worked for one employer for more than a year. Avoid this if you have worked continuously for over a year. Being a full-time student. Do not apply if you are studying full time. Having joined YES before. Do not apply if you have previously registered for YES."
-  ]
+ "problems": [
+  "\"should not be studying full time in the year of\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Eskom is hiring for a Youth Employment Service (YES)-KZN position in KwaZulu-Natal. The role is part of a public-private initiative aimed at tackling youth unemployment in South Africa. The work involves creating employment opportunities for young South Africans in the energy sector.",
+  "role": "The person in this role will be involved in providing work experience to unemployed youth. They will contribute to Eskom's efforts in creating job opportunities within the energy industry. The role will focus on supporting the YES initiative by engaging with young people and offering them a chance to gain valuable work experience.",
+  "requirements": "Applicants must be South African citizens aged between 18 and 34. They must have a Grade 12 certificate or equivalent, or a post-matric certificate, programme, or qualification. No work experience is required. Selection criteria include not having been employed permanently with a single employer for more than 1 year. They should not be studying full time in the year of employment. They must not have participated or registered on the YES initiative before. These are compulsory requirements for the application.",
+  "unclear": "The advert does not specify the exact location of the work, the contract length, or the process for applying. It also does not mention the salary or how to submit the application. Readers are advised to check the official advert for further details.",
+  "apply": "Applicants should apply through the official advert. The reference number, email, address, or portal for submission are not provided in the advert.",
+  "documents": []
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-19"
+ "rules": 6
 }

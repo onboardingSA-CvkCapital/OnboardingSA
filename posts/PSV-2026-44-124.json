@@ -2,45 +2,26 @@
  "id": "PSV-2026-44-124",
  "hash": "74edc3d4b8d4d30d",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Mineral and Petroleum Resources is hiring a Chief Director: Legal Services in Gauteng. The job involves providing legal advice and managing legal matters for the department.",
-  "read_first": "Applicants must have a Bachelor of Laws (LLB) Degree (NQF 7). They must have at least 5 years’ experience at Senior Managerial level (Director or equivalent) in Legal service environment. A driver’s license is required. Coloured or white female including persons with disability are encouraged to apply.",
-  "duties": [
-   "Provide strategic direction to advance the DMPR’s mission.",
-   "Ensure the provision of strategic legal advisory services.",
-   "Provide strategic direction on litigation and dispute management.",
-   "Oversee legal drafting and finalisation of contracts and agreements.",
-   "Oversee legal compliance and risk management.",
-   "Maintain stakeholder relations.",
-   "Manage the Chief Directorate."
-  ],
-  "requirements": [
-   "An appropriate Bachelor of Laws (LLB) Degree (NQF 7).",
-   "Postgraduate qualification (LMM/MBA) will be an added advantage.",
-   "A driver’s license.",
-   "Minimum 5 years’ at Senior Managerial level (Director or equivalent) in Legal service environment.",
-   "Knowledge of Constitutional and administrative law issues.",
-   "Knowledge of DMPR policies and legislation (including the Mineral and Petroleum Resources Development Act and the Mine Health and Safety Act).",
-   "Knowledge of Public Service Policies and legislation.",
-   "Knowledge of Public Finance Management (PFMA and Treasury Regulations).",
-   "Knowledge of Labour and employment law.",
-   "Knowledge of Contract law and public procurement legislation.",
-   "Knowledge of PAJA, PAIA and POPIA.",
-   "Knowledge of Legal drafting."
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: PFMA. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Mineral and Petroleum Resources is seeking a Chief Director: Legal Services for a permanent position based in Gauteng. The role involves providing strategic legal direction to support the department’s mission and objectives, with a focus on legal advisory services and compliance.",
+  "role": "The Chief Director: Legal Services will provide strategic direction to advance the department’s mission and strategic objectives. They will ensure the delivery of legal advisory services to the Ministry and Department, oversee litigation and dispute management, and direct the legal drafting and vetting of contracts and legislative frameworks. The role also involves managing legal compliance, governance, and risk, maintaining stakeholder relations, and leading the Chief Directorate.",
+  "requirements": "The candidate must hold an appropriate Bachelor of Laws (LLB) Degree at NQF level 7. A postgraduate qualification such as LMM or MBA is considered an added advantage. The applicant must also possess a driver’s license and have a minimum of 5 years’ experience at a Senior Managerial level, specifically in a Legal service environment. This experience should focus on drafting, processing of legislation, litigation, and providing legal advice and opinions. The role requires knowledge of Constitutional and administrative law, DMPR policies and legislation, including the Mineral and Petroleum Resources Development Act and the Mine Health and Safety Act. It also involves understanding Public Service Policies and legislation, Public Finance Management, Labour and employment law, Contract law, and public procurement legislation. The candidate must be familiar with PAJA, PAIA, and POPIA, as well as legal drafting, Civil and Criminal procedure, State litigation processes, and court rules. Additional skills include communication, report writing, legal opinion writing, computer literacy, project management, financial management, diplomacy, negotiation, and leadership.",
+  "unclear": "The advert does not specify the exact location of the post within Gauteng, nor does it mention the contract length or whether the experience must be gained after obtaining the LLB qualification. It also does not clarify how to apply through the DMPR E-Recruitment System, whether the Z83 form is available online, or if there are any specific formatting requirements for the CV. The advert does not state whether the driver’s license is for a specific type of vehicle or if it is required for the role.",
+  "apply": "Applicants must submit their applications via the DMPR E-Recruitment System at https://erecruitment.dmpr.gov.za. They should create a user profile, complete all required personal information, and set up login credentials. Once registered, they can browse vacant positions and apply. Alternatively, applications can be submitted by post or courier to The Director-General, Department of Mineral and Petroleum Resources, Private Bag X59, Pretoria, 0001, or hand delivered to Trevenna Campus, corner Meintjies and Francis Baard Street, former Schoeman. The reference number to quote is 0113, and the closing date is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

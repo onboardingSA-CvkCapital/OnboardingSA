@@ -2,44 +2,26 @@
  "id": "PSV-2026-44-106",
  "hash": "3ee05a3884472078",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Home Affairs is looking for a Deputy Director: Planning Support in Tshwane. This is a permanent position based at the Head Office in Gauteng.",
-  "read_first": "Applicants must have an undergraduate degree at NQF level 6 in Strategic Management, Public Management, Public Administration, Business or Commerce Management/Management-related field or Social Sciences. They must have 3 years’ experience in Junior Management/Assistant Director level in Strategic Planning. A valid drivers’ license is an added advantage.",
-  "duties": [
-   "Provide expert advice to support strategic planning",
-   "Support branches in plan formulation",
-   "Review branch plans for compliance and relevance",
-   "Develop guideline documents for planning processes",
-   "Manage stakeholders to gain support for planning",
-   "Use feedback to improve planning support",
-   "Ensure alignment between strategic planning and financial management",
-   "Provide budgeting advice during plan development",
-   "Facilitate discussions on plan affordability with stakeholders",
-   "Ensure compliance with planning and finance policies"
-  ],
-  "requirements": [
-   "Undergraduate qualification in Strategic Management, Public Management, Public Administration, Business or Commerce Management/Management-related field or Social Sciences at NQF level 6 as recognized by SAQA",
-   "Post graduate degree is an added advantage",
-   "3 Years’ experience in Junior Management/Assistant Director level in a Strategic Planning environment",
-   "Knowledge and understanding of all departmental legislations and prescripts",
-   "Knowledge and understanding of Public Service Prescripts and Legislations",
-   "Knowledge and understanding of the Constitution of the Republic of South Africa",
-   "Knowledge of the Public Finance Management Act",
-   "Valid drivers’ license is an added advantage",
-   "Willingness to travel and work extended hours"
-  ],
+ "problems": [
+  "\"fields at NQF level 6 as recognized by SAQA. A\" is copied from the advert: say it in your own words",
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the email ipsrecruitment@dha.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Home Affairs is seeking a Deputy Director: Planning Support to join its Strategic Planning unit based at the Head Office Tshwane in Gauteng. This is a permanent position that involves supporting the strategic planning process within the department and ensuring alignment with financial and legislative requirements.",
+  "role": "The Deputy Director: Planning Support will provide expert advice and support to the strategic planning process. This includes guiding branches on plan formulation, reviewing individual branch plans, and developing guideline documents. The role also involves managing key stakeholders, ensuring compliance with policies and legislation, and facilitating engagements between Strategic Planning, Finance, and departmental branches.",
+  "requirements": "The candidate must hold an undergraduate qualification in Strategic Management, Public Management, Public Administration, Business or Commerce Management/Management-related field, or Social Sciences within these fields at NQF level 6 as recognized by SAQA. A postgraduate degree is an added advantage. The candidate must have 3 years’ experience in Junior Management or Assistant Director level in a Strategic Planning environment. They must also have knowledge and understanding of all departmental legislations and prescripts, Public Service Prescripts and Legislations, the Constitution of the Republic of South Africa, and the Public Finance Management Act. A valid drivers’ license is an added advantage. The candidate must possess skills in strategic capability and leadership, service delivery innovation, client orientation, people management, financial management, attention to detail, manpower forecasting, project management, communication, research methodology, business report writing, influencing, problem solving, conflict management, negotiation, interpersonal relations, presentation, planning, organizing, analytical skills, facilitation, and computer literacy. The candidate must also demonstrate patriotism, honesty, and integrity.",
+  "unclear": "The advert does not specify the exact location of the Head Office Tshwane, the exact nature of the travel required, the contract length, or the process for shortlisted candidates to submit additional documents. It also does not mention whether the 3 years’ experience must be in a specific type of Strategic Planning environment or if it must be recent.",
+  "apply": "Applications must be submitted online at https://erecruitment.dha.gov.za or sent to ipsrecruitment@dha.gov.za. The reference number to quote is HRMC 81/26/3. The closing date is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 3
+ "rules": 6
 }

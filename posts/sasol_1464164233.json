@@ -2,37 +2,22 @@
  "id": "sasol_1464164233",
  "hash": "1a4d43da5617ac19",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Sasol is looking for a Technician Instrument & Control in Secunda, Mpumalanga. The role involves maintaining and improving control systems to help machines operate efficiently.",
-  "read_first": "Applicants must have Matric/N3 with Mathematics, English and Physical Science. A University National Diploma or BEng Tech or B-Tech (Instrumentation) is required.",
-  "duties": [
-   "Maintain and troubleshoot instruments and control systems.",
-   "Provide technical solutions to project teams.",
-   "Upgrade instruments and install new control systems.",
-   "Review existing engineering criteria for revisions.",
-   "Give recommendations for installing or enhancing instruments.",
-   "Adjust control systems and test for performance.",
-   "Use DCS techniques to improve system performance.",
-   "Conduct Failure Trend Analysis and Root Cause Analysis.",
-   "Suggest ways to prevent future failures.",
-   "Use predictive maintenance to identify risks."
-  ],
-  "requirements": [
-   "Matric/N3 with Mathematics, English and Physical Science",
-   "University National Diploma or BEng Tech or B-Tech (Instrumentation)"
-  ],
-  "documents": [],
-  "about_employer": "Sasol is a major employer in the energy and chemical industry.",
-  "mistakes": [
-   "Not including the N3 qualification. Include Matric/N3 in your application.",
-   "Missing the required degree or diploma. Ensure you have a University National Diploma or BEng Tech or B-Tech (Instrumentation)."
-  ]
+ "problems": [
+  "do not use \"dynamic\""
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Sasol is seeking a Technician Instrument & Control to join their team in Secunda, Mpumalanga. The role involves maintaining, installing, and repairing instrumentation and control systems to ensure machines operate efficiently. The position requires a combination of technical knowledge and practical skills in a dynamic industrial environment.",
+  "role": "The Technician Instrument & Control will be responsible for executing maintenance and troubleshooting tasks on instruments and control systems. They will work with multi-disciplinary teams to implement technical solutions and participate in upgrading and installing new systems. The role also involves conducting analyses, generating reports, and ensuring compliance with safety and operational standards.",
+  "requirements": "Applicants must have a Matric/N3 qualification with Mathematics, English, and Physical Science. A University National Diploma or a BEng Tech or B-Tech in Instrumentation is also required. The advert does not specify the number of years of experience needed, but it is implied that relevant experience in instrumentation and control systems is necessary. Knowledge of Distributed Control Systems (DCS) techniques, Failure Trend Analysis (FTA), and Root Cause Analysis (RCA) is advantageous. Compliance with safety, health, and environmental (SHE) practices is compulsory, as is adherence to engineering standards and legislations.",
+  "unclear": "The advert does not specify the exact salary, the type of employment, or the contract length. It also does not clarify whether experience must be gained after obtaining the required qualifications. The exact place of work within Secunda is not mentioned, and the process for applying is not detailed beyond the reference number, email, and address provided.",
+  "apply": "To apply, interested candidates should send their applications to the provided email address with the reference number included. The application should be submitted through the official portal or by post to the given address before the closing date of 2026-12-23.",
+  "documents": []
  },
- "draft": null
+ "rules": 6
 }

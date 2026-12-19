@@ -2,48 +2,26 @@
  "id": "KZNH-NGWE-11-2026-23209",
  "hash": "da254f607582b068",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Operational Manager Nursing (Nephrology). The post is based at NGWELEZANA TERTIARY HOSPITAL. The role involves managing nursing operations and ensuring quality patient care.",
-  "read_first": "Applicants must have a Senior Certificate. They must have a Diploma or Degree in General Nursing that allows registration with SANC as a Professional Nurse. They must be registered with SANC as a Professional Nurse. They must have a post basic qualification in Nephrology Nursing Science that is at least one year long. They must have a minimum of 9 years of experience in nursing after registration. At least 5 of those years must be in Nephrology Nursing Science. They must have current SANC receipt.",
-  "duties": [
-   "Coordinate nursing care within set standards.",
-   "Supervise quality patient care.",
-   "Foster team spirit among staff.",
-   "Manage staff performance.",
-   "Reduce patient complaints.",
-   "Manage patient safety incidents.",
-   "Handle disciplinary and labour issues.",
-   "Manage resources in the unit.",
-   "Coordinate staff training and development.",
-   "Participate in nursing guidelines and procedures."
-  ],
-  "requirements": [
-   "Senior Certificate.",
-   "Diploma / Degree in General Nursing that allows registration with SANC as Professional Nurse.",
-   "Registration with SANC as a Professional Nurse.",
-   "Post basic qualification in Nephrology Nursing Science with a duration of at least one year.",
-   "Current SANC receipt.",
-   "Minimum of 9 years appropriate experience in nursing after registration as a Professional Nurse with the SANC in General Nursing.",
-   "At least 5 years of the period referred to above must be appropriate experience after obtaining the one year post basic qualification in the relevant field.",
-   "Proof of current and previous working experience endorsed by Human Resource Department (Certificate of Service).",
-   "Confirmation letter of relevant experience from supervisor on official letterhead.",
-   "In depth understanding of nursing legislation and related legal and ethical nursing practices and how it impacts on service delivery.",
-   "Nursing Act, Health Act.",
-   "Occupational Health and Safety Act, Patient Rights Charter, Batho Pele Principles, Public Service Regulations, Disciplinary Code and Procedure, Grievance Procedure."
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 5 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is seeking an Operational Manager Nursing (Nephrology) to work at Ngwelezana Tertiary Hospital. This is a permanent position that involves managing and coordinating specialized nursing care within a hospital setting.",
+  "role": "The Operational Manager Nursing (Nephrology) will be responsible for ensuring that high-quality, holistic nursing care is provided in line with professional and legal standards. They will supervise patient care, manage staff performance, and ensure that patient safety and infection control standards are maintained. The role also involves coordinating training, developing operational plans, and maintaining good relationships with stakeholders.",
+  "requirements": "The candidate must hold a Senior Certificate. They must have a Diploma or Degree in General Nursing that allows registration with the South African Nursing Council (SANC) as a Professional Nurse. Registration with SANC is compulsory. They must also have a post-basic qualification in Nephrology Nursing Science, which should be at least one year in duration. A current SANC receipt is required. The candidate must have a minimum of 9 years of relevant nursing experience after registration as a Professional Nurse with SANC. Of these 9 years, at least 5 must have been gained after obtaining the one-year post-basic qualification in Nephrology Nursing Science. Proof of current and previous working experience, endorsed by the Human Resource Department, is necessary. Applicants must also provide a confirmation letter of relevant experience from their supervisor on official letterhead. They must demonstrate an in-depth understanding of nursing legislation, including the Nursing Act, Health Act, Occupational Health and Safety Act, Patient Rights Charter, Batho Pele Principles, Public Service Regulations, Disciplinary Code and Procedure, Grievance Procedure, and Performance Management and Development policy. They should also have a basic understanding of human resources and financial policies. Effective communication, teamwork, report writing, leadership, organizational, decision-making, and problem-solving skills are essential. Knowledge of diversity management and change management is required, along with good interpersonal relations and basic computer skills.",
+  "unclear": "The advert does not specify the exact location within Ngwelezana Tertiary Hospital, the exact responsibilities of the Relief Assistant Manager Nursing role, or the contract length. It also does not mention the exact process for verifying the confirmation letter of experience or how the Z83 form should be completed. The advert does not state whether the 5 years of experience must come after the post-basic qualification or if it can be spread across the 9 years of experience.",
+  "apply": "Applications should be sent to The Deputy Director: HRM Tertiary Hospital, either by hand delivering them to Private Bag X 20021 EMPANGENI 3880 or by submitting them to the Human Resource Department at Ngwelezana Tertiary Hospital. The reference number to quote is NGWE 11 /2026. The closing date is 29 January 2027. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

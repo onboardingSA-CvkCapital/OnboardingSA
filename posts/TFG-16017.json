@@ -1,46 +1,23 @@
 {
  "id": "TFG-16017",
- "hash": "c00a44c5ca6f7488",
+ "hash": "6a6b668f7100255b",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "TFG is hiring an HR Consultant in the Western Cape. The role involves supporting line managers and employees with self-service options and ensuring compliance with policies.",
-  "read_first": "Applicants must have 2 to 3 years’ experience as an HR Generalist. Cross function HR knowledge is non-negotiable. Good MS Office (Excel) skills are required. Preference is given to candidates from designated groups in terms of the Employment Equity Act.",
-  "duties": [
-   "Support line managers and employees with self-service options.",
-   "Ensure adherence to agreed policies and procedures.",
-   "Advise on the use of relevant self-service options.",
-   "Assist with the effective utilisation of self-service tools.",
-   "Interpret complex information to resolve organisational problems.",
-   "Take accountability for performance targets.",
-   "Set goals and take action to achieve results.",
-   "Assess and improve work process efficiency.",
-   "Develop plans that align with organisational goals.",
-   "Prioritise initiatives that support organisational objectives."
-  ],
-  "requirements": [
-   "Experience as an HR Generalist for 2 to 3 years.",
-   "Cross function HR knowledge is non-negotiable.",
-   "Good MS Office (Excel) skills.",
-   "Passion for customer service and user experience.",
-   "Continuous improvement performance mindset.",
-   "Understanding of the TFG business context.",
-   "Skills in review and reporting.",
-   "Skills in managing change.",
-   "Skills in business case contribution.",
-   "Skills in business process modeling (BPM).",
-   "Skills in enterprise readiness assessment.",
-   "Skills in performing gap analysis."
-  ],
-  "documents": [],
-  "about_employer": ""
+ "problems": [
+  "\"review and reporting managing change business case contribution business process\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "TFG is seeking an HR Consultant to join their team in Cape Town, Western Cape. The role involves providing HR consultation and advice across various HR disciplines within the HR Shared Services department. The HR Consultant will support employees and line managers across all TFG divisions and brands.",
+  "role": "The HR Consultant will deliver efficient call resolution and ensure a superior employee experience. They will manage talent acquisition, including sourcing, screening, and placing candidates. The role also involves providing employee relations advice, managing the onboarding process, and supporting projects related to performance, transformation, and reward. The HR Consultant will maintain employee data, adhere to policies, and assist line managers with self-service options.",
+  "requirements": "The HR Consultant must have an HR-related diploma, degree, or postgraduate qualification, although this is preferred rather than compulsory. They must have 2 to 3 years’ experience as an HR Generalist. Cross-functional HR knowledge is a non-negotiable requirement. Good MS Office, particularly Excel, skills are needed. A passion for customer service and user experience is essential. A continuous improvement mindset is required. Understanding of the TFG business context is necessary. The role demands skills in review and reporting, managing change, business case contribution, business process modeling (BPM), enterprise readiness assessment, gap analysis, HR systems and tools, presentation creation, spreadsheet expertise, employee relations, and learning solutions development. Behaviours such as applying market insights, working collaboratively, fostering creativity, strategic thinking, aligning initiatives with organisational goals, navigating dynamics, assessing processes, adapting to change, interpreting complex information, taking accountability, and delivering measurable results are expected.",
+  "unclear": "The advert does not specify the exact salary, the closing date for applications, or the exact location within Cape Town. It also does not mention whether the HR-related qualification must be completed before gaining experience or if experience can come first. There is no information on the length of the contract or how to apply beyond the reference number and contact details provided.",
+  "apply": "Applicants should apply through the official TFG advert, referencing the provided reference number. The email and address for submission are not specified in the advert, so candidates are advised to follow the application instructions given in the official posting.",
+  "documents": []
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

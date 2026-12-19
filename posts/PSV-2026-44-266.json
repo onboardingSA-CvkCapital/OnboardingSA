@@ -2,48 +2,25 @@
  "id": "PSV-2026-44-266",
  "hash": "50329bac62ad86f7",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation is hiring an Administration Clerk Production. The post is based in Jericho Dam (Usutu River), Mpumalanga. The role involves providing administrative support for electrical maintenance activities.",
-  "read_first": "Applicants must have a Senior/Grade 12 certificate or relevant qualification. One (1) to (3) 3 years’ relevant administration experience is an added advantage. A valid unexpired driver’s license is an added advantage. Preference will be given to candidates from the geographical area.",
-  "duties": [
-   "Provide technical administrative support for electrical maintenance.",
-   "Coordinate meetings, take minutes, and distribute documents to stakeholders.",
-   "Type and compile technical reports.",
-   "Compile and track Electrical Maintenance Plans.",
-   "Arrange travel and accommodation documents for maintenance staff.",
-   "Create purchase requisitions and work orders on SAP system.",
-   "Complete procurement documentation for equipment and items.",
-   "Prepare, update, and archive files and documents.",
-   "Perform other tasks related to the electrical maintenance section.",
-   "Update job card information system and upload documents."
-  ],
-  "requirements": [
-   "Senior/Grade 12 certificate or relevant qualification.",
-   "One (1) to (3) 3 years’ relevant administration experience (added advantage).",
-   "Knowledge of general clerical support services.",
-   "Knowledge of office administration and technical data capturing.",
-   "Knowledge of PFMA, Treasury Regulations, and relevant public service administration.",
-   "Computer literacy.",
-   "Sound knowledge of word processing and spreadsheet application.",
-   "Good interpersonal and organizing skills.",
-   "Good communication skills, both verbal and written.",
-   "Strong sense of responsibility.",
-   "Ability to work independently and in a team.",
-   "Disclosure of a valid unexpired driver’s license (added advantage)."
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 3 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is seeking an Administration Clerk Production to work at Jericho Dam in the Usutu River area of Mpumalanga. This is a permanent position that involves providing administrative support within the electrical maintenance department.",
+  "role": "The Administration Clerk Production will provide technical administrative support in the electrical maintenance department. They will coordinate meetings, take minutes, and distribute documents to stakeholders. They will also assist in preparing technical reports, compiling maintenance plans, and managing travel and accommodation for maintenance personnel. The role includes creating purchase requisitions and work orders on the SAP system, preparing procurement documentation, and maintaining files and records. The candidate will also handle job card information, technical data processing, and document uploads as required.",
+  "requirements": "The candidate must hold a Senior/Grade 12 certificate or a relevant qualification. They should have between one and three years of relevant administration experience, preferably in a technical environment such as maintenance. This experience is stated as an added advantage rather than a compulsory requirement. The candidate must possess knowledge of general clerical support services, office administration, and technical data capturing. They should also be familiar with PFMA, Treasury Regulations, and public service administration. Computer literacy is required, including proficiency in word processing and spreadsheet applications. Good interpersonal and organizational skills, along with strong verbal and written communication abilities, are essential. The candidate must demonstrate a strong sense of responsibility and the ability to work both independently and as part of a team. A valid unexpired driver’s license is an added advantage. Accountability and ethical conduct are also required.",
+  "unclear": "The advert does not specify the exact location within Jericho Dam or the Usutu River area. It does not mention the exact contract length or whether the experience must be gained after obtaining the qualification. The advert does not state how the skills and knowledge test will be conducted or what it will involve. There is no information provided on the application process beyond the online portal and the reference number.",
+  "apply": "Applications should be submitted online via the link https://erecruitment.dws.gov.za/. Candidates are required to quote reference number 211226/31. The closing date for applications is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

@@ -3,45 +3,26 @@
  "hash": "39f6a666626995ea",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse for a permanent post at Edumbe CHC. The role involves providing nursing care and supporting health services in line with legal and professional standards.",
-  "read_first": "Applicants must have a Senior Certificate/Grade 12 and a Degree Diploma in general nursing or equivalent qualification. They must be registered with the South African Nursing Council as a Registered Nurse and Midwife/accoucheur. Registration Certificate with SANC as a General Nurse and Midwifery is compulsory. A 2027 Annual Practicing Certificate is required.",
-  "duties": [
-   "Provide directions and supervision for the implementation of the nursing plan",
-   "Implement standards, practices, criteria and indicates for quality nursing",
-   "Practice nursing and health care in accordance with the laws and regulations relevant to nursing and health care",
-   "Provide women/maternal health services, as delegated",
-   "Maintain a constructive working relationship with nursing and other stakeholders",
-   "Utilise human material and physical resources effectively",
-   "Provide optimal holistic specialized nursing care with set standards and within a professional/legal framework",
-   "Participate in training and research",
-   "Provide support to nursing services",
-   "Maintain professional growth/ethical standards and self-development"
-  ],
-  "requirements": [
-   "Senior Certificate/Grade 12",
-   "Degree Diploma in general nursing or equivalent qualification that allows registration with the South African Nursing Council as a Registered Nurse and Midwife/accoucheur",
-   "2027 Annual Practicing Certificate",
-   "Registration Certificate with SANC as a General Nurse and Midwifery",
-   "Knowledge of nursing care processes and procedure, nursing status and other relevant legal frameworks",
-   "Knowledge and experience of Public Service Policies and Regulations",
-   "Sound Management and negotiation skills",
-   "Knowledge of Labour Relations",
-   "Clinical Competences",
-   "Good verbal and written communication and report writing skills",
-   "Knowledge of Clinical Governance Framework"
-  ],
+ "problems": [
+  "\"equivalent qualification that allows registration with the South African Nursing\" is copied from the advert: say it in your own words",
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: SANC. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Professional Nurse to work at Edumbe CHC. This is a permanent position that involves providing high-quality nursing care and supporting the health needs of patients within a professional and legal framework.",
+  "role": "The Professional Nurse will be responsible for implementing nursing plans, ensuring quality patient care, and adhering to relevant laws and regulations. They will also provide women’s health services, maintain relationships with stakeholders, and contribute to training and research. The role includes participating in clinical audits, managing resources, and working as part of a multidisciplinary team to deliver effective healthcare.",
+  "requirements": "The candidate must hold a Senior Certificate or Grade 12, along with a Degree Diploma in general nursing or an equivalent qualification that allows registration with the South African Nursing Council as a Registered Nurse and Midwife. They must also have a 2027 Annual Practicing Certificate. Registration with the South African Nursing Council as a General Nurse and Midwifery is compulsory. The applicant must demonstrate knowledge of nursing care processes, legal frameworks, and public service policies. They should possess sound management and negotiation skills, as well as knowledge of labour relations. Clinical competences, good verbal and written communication skills, and report writing abilities are required. Knowledge of the Clinical Governance Framework is also necessary.",
+  "unclear": "The advert does not specify the exact number of years of experience required, nor does it clarify whether the qualification must be obtained before or after the 2027 Annual Practicing Certificate. It also does not mention the contract length or how to apply through the official portal, aside from the provided address and reference number.",
+  "apply": "Applications should be sent to the Assistant Director: HRM at Edumbe Community Health Centre, 463 eDumbe Main Street Location, Paul Pietersburg 3180. All applications must include the reference number EDU09/2026 and be forwarded to the HR office. The closing date for applications is 5 January 2027. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

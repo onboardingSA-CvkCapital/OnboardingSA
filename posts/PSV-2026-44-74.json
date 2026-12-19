@@ -2,50 +2,32 @@
  "id": "PSV-2026-44-74",
  "hash": "0dd9b2afac28d45f",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Forestry, Fisheries and the Environment is looking for a Director: Security Vetting & Travel Services in Pretoria. The role involves managing security, vetting and travel services for the department.",
-  "read_first": "Applicants must have an undergraduate qualification at NQF7 level in Security Management or related field. They must have at least 5 years’ experience in security, vetting and travel services. Completion of the Senior Management Pre-entry Programme by the National School of Government is required. All applicants must submit their applications online by 28 December 2026.",
-  "duties": [
-   "Manage security service in the department.",
-   "Manage provision of physical security.",
-   "Monitor the effectiveness of security controls and service delivery standards.",
-   "Ensure effective management of Minimum Information Security Standards.",
-   "Facilitate security awareness, security screening, and compliance programmes.",
-   "Manage parking in the department.",
-   "Overseer the performance of security service providers and ensure compliance with contractual obligations, service level agreements, and regulatory requirements.",
-   "Develop, implement and monitor security policies and procedures.",
-   "Manage vetting services in the department.",
-   "Develop, implement, and monitor vetting processes, procedures, and controls in line with MISS and relevant security prescripts."
-  ],
-  "requirements": [
-   "Undergraduate qualification (NQF7) in Security Management/Forensic Investigation/Transport Management/Public Management/ Administration or relevant qualification within the related field as recognised by SAQA.",
-   "At least 5 years’ experience in security, vetting and travel services at middle/senior managerial level.",
-   "Successful completion of the Senior Management Pre-entry Programme as endorsed by the National School of Government (NSG) must be submitted prior to appointment.",
-   "Knowledge of physical security operation and security risk management.",
-   "Understanding security policies and procedures.",
-   "Ability to gather and analyse information.",
-   "Knowledge of vetting and personnel security programmes.",
-   "Knowledge of travel management.",
-   "Manage contracts and service provider.",
-   "Project and financial management.",
-   "Conduct risk assessments, investigations and compliance monitoring.",
-   "Ability to develop and apply policies."
-  ],
+ "problems": [
+  "not supported by the advert: The advert does not specify the exact responsibilities of the role beyond what is listed in the duties section.",
+  "not supported by the advert: It does not mention the exact location of the workplace beyond Pretoria, Gauteng.",
+  "not supported by the advert: The advert does not state whether the 5 years of experience must be in a specific order relative to the qualification.",
+  "not supported by the advert: It also does not clarify the process for applying after the initial submission.",
+  "not supported by the advert: The exact nature of the security vetting process is not provided.",
+  "not supported by the advert: What the exact criteria are for the psychometric assessments is not clarified.",
+  "not supported by the advert: The advert does not state that the completion of the Senior Management Pre-entry Programme is an advantage, but rather a requirement."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Forestry, Fisheries and the Environment is seeking a Director for Security Vetting & Travel Services to be based in Pretoria, Gauteng. This is a permanent position that involves managing security, vetting, and travel services within the department.",
+  "role": "The Director will oversee the management of security services, including physical security and the effectiveness of security controls. They will also manage travel services, fleet services, and ensure compliance with contractual obligations and regulatory requirements. The role involves developing and implementing security and travel policies, monitoring service delivery standards, and providing reports and recommendations to management.",
+  "requirements": "The candidate must hold an undergraduate qualification at NQF7 level in Security Management, Forensic Investigation, Transport Management, Public Management, Administration, or a relevant field as recognised by SAQA. They must have at least 5 years of experience in security, vetting, and travel services at a middle or senior managerial level. Successful completion of the Senior Management Pre-entry Programme, endorsed by the National School of Government (NSG), is mandatory and must be submitted before appointment. The role requires knowledge of physical security operations, security risk management, and travel management. The candidate must understand security policies and procedures, have analytical and communication skills, and be capable of managing contracts and service providers. They should also have an understanding of the Public Finance Management Act (PFMA) and treasury regulations, along with strategic leadership and team management abilities.",
+  "unclear": "The advert does not specify the exact responsibilities of the role beyond what is listed in the duties section. It does not mention the exact location of the workplace beyond Pretoria, Gauteng. The advert does not state whether the 5 years of experience must be in a specific order relative to the qualification. It also does not clarify the process for applying after the initial submission, the exact nature of the security vetting process, or the length of the contract. Additionally, it does not provide details on how the shortlisted candidates will be contacted or what the exact criteria are for the psychometric assessments.",
+  "apply": "Applications must be submitted online via the link: https://erecruitment.environment.gov.za/. The reference number to quote is CMS63/2026. The closing date is 28 December 2026, 16:00. Applicants must use the new Z83 form and attach a detailed CV with at least three contactable references. All applications must be submitted through this portal, and no late applications will be accepted.",
   "documents": [
-   "Z83 form",
-   "detailed CV",
    "certified copies of qualifications",
    "identity document",
    "driver’s license"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

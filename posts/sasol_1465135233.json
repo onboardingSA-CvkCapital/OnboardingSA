@@ -2,36 +2,23 @@
  "id": "sasol_1465135233",
  "hash": "32eff97d0b02bd3d",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Sasol is looking for a Princ Specialist Project Management in Secunda, Mpumalanga. The role involves managing integration and interface management across strategic mining initiatives.",
-  "read_first": "You must have a relevant university degree or B Tech degree. The advert says nothing about where you must live or your age.",
-  "duties": [
-   "Manage integration and interface management across strategic mining initiatives, studies and development programmes",
-   "Align BOT operational priorities with BOF strategic development initiatives",
-   "Coordinate interfaces between Mining Operations, Business Development, Mine Planning, Technical Services and project delivery stakeholders",
-   "Maintain an integrated view of strategic mining initiatives, including key milestones, interdependencies, interfaces and delivery constraints",
-   "Identify and assess potential conflicts between future mining development requirements and existing operational plans, infrastructure capacity and resource availability",
-   "Integrate strategic feasibility studies and development concepts with operational requirements and constraints",
-   "Ensure future mining concepts are informed by operational realities and implementation considerations",
-   "Identify and escalate competing priorities, resource constraints and unresolved interfaces that may affect strategic initiative progression",
-   "Consolidate progress information, key risks and delivery dependencies across the strategic initiative pipeline",
-   "Develop integrated interface reports and management insights to support strategic reviews and decision-making"
-  ],
-  "requirements": [
-   "Relevant University Degree / B Tech Degree"
-  ],
-  "documents": [],
-  "about_employer": "Sasol is a global leader in the production of fuels, chemicals and plastics from coal-based feedstocks.",
-  "mistakes": [
-   "Not including a relevant university degree or B Tech degree. Ensure you have one.",
-   "Failing to mention the required qualifications in the application. Include them clearly."
-  ]
+ "problems": [
+  "\"provide specialist integration and interface management across strategic mining initiatives\" is copied from the advert: say it in your own words",
+  "NQF is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Sasol is seeking a Principal Specialist in Project Management to join their team in Secunda, Mpumalanga. The role involves managing integration and interface management across strategic mining initiatives, ensuring alignment between current operational requirements and future development priorities.",
+  "role": "The Principal Specialist Project Management will provide specialist integration and interface management across strategic mining initiatives, studies and development programmes. They will facilitate alignment between Business of Today operational priorities and Business of Future strategic development initiatives. The role also involves coordinating key interfaces between various departments and stakeholders, maintaining an integrated view of strategic initiatives, and identifying potential conflicts between future development requirements and existing operational plans.",
+  "requirements": "The advert requires a relevant University Degree or B Tech Degree. There is no mention of specific NQF levels or other qualifications. The role does not specify any particular number of years of experience, licence codes, registration bodies, or other mandatory requirements. All other requirements are not clearly stated in the advert.",
+  "unclear": "The advert does not specify the exact employment type, salary details, or the contract length. It also does not mention the exact place of work within Secunda, the number of years of experience required, or whether any specific licences or registrations are needed. Additionally, it does not clarify how to apply or provide further details on the application process.",
+  "apply": "To apply, interested candidates should contact Sasol through their official channels. The reference number for this position is not provided in the advert. The exact email address, address, or portal for submission is not mentioned.",
+  "documents": []
  },
- "draft": null
+ "rules": 6
 }

@@ -2,48 +2,26 @@
  "id": "PSV-2026-44-111",
  "hash": "50c30379e0f990b1",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Land Reform and Rural Development is hiring a Deputy Director for Property Holdings and Disposals in Cape Town. The role involves managing and processing vesting applications and overseeing the disposal of state land.",
-  "read_first": "Applicants must have a Grade 12 Certificate and a Bachelor's Degree or National Diploma in Real Estates/Property Management/Property Portfolio Management/Town and Regional Planning, LLB/BProc or related equivalent qualification. They must have at least 3 years' experience at junior management level in property management. A valid driver’s Licence is required.",
-  "duties": [
-   "Manage and process Vesting Applications.",
-   "Ensure land use investigations are conducted.",
-   "Provide secretariat services to the Provincial State Land Vesting and Disposal Committee.",
-   "Process vesting applications.",
-   "Provide vesting support to state land custodians.",
-   "Manage the disposal of state land.",
-   "Determine the usefulness of immovable assets.",
-   "Manage and coordinate land use inspections.",
-   "Facilitate the disposal of superfluous land.",
-   "Process disposal applications."
-  ],
-  "requirements": [
-   "A Grade 12 Certificate.",
-   "A Bachelor's Degree or National Diploma in Real Estates/Property Management/Property Portfolio Management/Town and Regional Planning, LLB/BProc or related equivalent qualification.",
-   "At least 3 years' experience at junior management level in property management.",
-   "A valid driver’s Licence.",
-   "Knowledge of Public Service Regulations.",
-   "Knowledge of Treasury Regulations.",
-   "Knowledge of Public Finance Management Act, 1999 (PFMA).",
-   "Knowledge of Government Immovable Asset Management Act, 2007.",
-   "Knowledge of Provision of Land and Assistance Act, 1993.",
-   "Knowledge of State Land Disposal Act, 1961.",
-   "Knowledge of any other relevant law.",
-   "Project management."
-  ],
+ "problems": [
+  "\"be submitted by hand delivery during office hours to 4th\" is copied from the advert: say it in your own words",
+  "the email Post427@dlrrd.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Land Reform and Rural Development is seeking a Deputy Director for Property Holdings and Disposals in Cape Town, Western Cape. This is a permanent position that involves managing and processing vesting applications, coordinating land use investigations, and overseeing the disposal of state land.",
+  "role": "The Deputy Director will be responsible for managing and processing vesting applications, ensuring land use investigations are conducted, and providing secretariat services to the Provincial State Land Vesting and Disposal Committee. They will also oversee the disposal of state land, manage land use inspections, and coordinate surveying activities. The role includes facilitating the disposal of superfluous land, managing commercial leases, and ensuring compliance with lease conditions.",
+  "requirements": "The candidate must hold a Grade 12 Certificate and a Bachelor's Degree or National Diploma in Real Estates, Property Management, Property Portfolio Management, Town and Regional Planning, LLB/BProc, or a related equivalent qualification. They must have at least 3 years of experience at junior management level in property management. A valid driver’s Licence is required. Job-related knowledge includes Public Service Regulations, Treasury Regulations, Public Finance Management Act, 1999 (PFMA), Government Immovable Asset Management Act, 2007, and relevant land reform legislation. Required skills include project management, analytical thinking, computer literacy with Microsoft Office applications, communication, problem solving, decision making, planning, organisation, facilitation, presentation, report writing, and interpersonal relations. Willingness to travel is also necessary.",
+  "unclear": "The advert does not specify the exact responsibilities related to the management of commercial leases or the process for verifying invoices against property schedules. It also does not mention the contract length, the exact location within Cape Town, or whether the 3 years of experience must be post-qualification. The advert does not state how the Z83 form should be completed or if any specific format is required for the CV.",
+  "apply": "Applications should be submitted by hand delivery during office hours to 4th floor, No 2 Riebeeck Street, ABSA Building, Cape Town, or by email to Post427@dlrrd.gov.za. The reference number to quote is 3/1/1/1/2026/427. The closing date is 21 December 2026 at 16:00. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

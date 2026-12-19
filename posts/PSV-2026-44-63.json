@@ -2,44 +2,26 @@
  "id": "PSV-2026-44-63",
  "hash": "5b922d1280036e14",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Employment and Labour is hiring a Legal Administration Officer (MR3 to MR5) in Pretoria. The post is permanent and involves legal work for the Compensation Fund.",
-  "read_first": "Applicants must have an undergraduate qualification at NQF Level 6 in LLB/BPROC/BCOM LAW/BA LAW. They must have 2-8 years of legal experience. They must be admitted as an Advocate or Attorney of the High Court of South Africa.",
-  "duties": [
-   "Draft contracts for the Fund.",
-   "Vet contracts for the Fund.",
-   "Handle litigation for the Fund.",
-   "Process section 56 applications.",
-   "Handle 91 objections.",
-   "Provide legal opinions to the Fund.",
-   "Supervise staff."
-  ],
-  "requirements": [
-   "Undergraduate qualification (NQF Level 6) as recognized by SAQA in LLB/BPROC/BCOM LAW/BA LAW. 2-8 years appropriate post qualification legal experience.",
-   "Admission as an Advocate or Attorney of the High Court of South Africa.",
-   "Knowledge of Data Gathering and Analysis.",
-   "Knowledge of Stakeholder Development and Management, Litigation Management.",
-   "Knowledge of Compliance and Governance.",
-   "Knowledge of DEL and Compensation Fund business strategies and goals, COID Act.",
-   "Knowledge of Public Service Regulations, Labour Law.",
-   "Knowledge of Constitution Act 108 of 1996 (amended).",
-   "Knowledge of Promotion of Access to Information Act.",
-   "Knowledge of Promotion of Administrative Justice Act (PAJA).",
-   "Knowledge of Minimum Information Security Standards (MISS).",
-   "Knowledge of Protection of Personal Information Act (POPI)."
-  ],
+ "problems": [
+  "\"as an Advocate or Attorney of the High Court of\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: DEL, COID. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Employment and Labour is seeking a Legal Administration Officer to work at the Compensation Fund in Pretoria. This is a permanent position that involves legal administrative tasks and support for the Fund's operations.",
+  "role": "The Legal Administration Officer will be responsible for drafting and reviewing contracts, managing litigation on behalf of the Fund, processing applications and objections, providing legal opinions, and supervising staff. The role requires handling legal matters and ensuring compliance with relevant legislation and regulations.",
+  "requirements": "Applicants must hold an undergraduate qualification at NQF Level 6 in LLB/BPROC/BCOM LAW/BA LAW, as recognized by SAQA. They must have between 2 to 8 years of relevant legal experience after obtaining their qualification. Admission as an Advocate or Attorney of the High Court of South Africa is mandatory. Knowledge of specific legislation and regulations is required, including the Constitution Act 108 of 1996 (amended), the Promotion of Access to Information Act, the Promotion of Administrative Justice Act (PAJA), the Protection of Personal Information Act (POPI), the Public Services Act, the Public Finance Management Act (PFMA), the Labour Relations Act, the Employment Equity Act, the Skills Development Act (SDA), and the Basic Conditions of Employment Act (BCEA). Skills in legislative and contract development, negotiation, investigation, and project management are also required.",
+  "unclear": "The advert does not specify the exact location within Pretoria, the exact responsibilities of the role, or the process for submitting the Z83 form. It also does not mention the contract length, the number of staff to supervise, or whether the legal experience must be in a specific area of law.",
+  "apply": "Applications should be sent to Jobs-CF13@labour.gov.za with the reference number HR 5/1/2/3/54. The closing date is 21 December 2026 at 16:00 for walk-ins and 23:59 for online submissions. Applicants must use the new Z83 form and include a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

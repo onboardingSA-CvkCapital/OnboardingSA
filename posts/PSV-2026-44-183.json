@@ -2,42 +2,27 @@
  "id": "PSV-2026-44-183",
  "hash": "3139a98d5610e702",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Statistics South Africa is hiring a Deputy Director: Mid-Year Projection. The post is based in Head Office and is permanent. The role involves coordinating data assessments and developing population estimates.",
-  "read_first": "Applicants must have a degree (NQF 7) in Demography, Population Studies, Statistics, Economics, Geography, or related field. They must have 3-4 years at Assistant Director level in statistics or population studies.",
-  "duties": [
-   "Monitor and coordinate data assessment, validation, and triangulation.",
-   "Coordinate development of national, provincial, and district mid-year estimates.",
-   "Monitor local and household estimate development.",
-   "Monitor short-, medium-, and long-term estimate development.",
-   "Coordinate advocacy programmes for mid-year population estimates.",
-   "Develop and review frameworks.",
-   "Manage staff and resources."
-  ],
-  "requirements": [
-   "A degree (NQF 7) in Demography, Population Studies, Statistics, Economics, Geography, or related field. 3-4 years at Assistant Director level in statistics or population studies.",
-   "Practical experience in demographic data analysis using Stata, R, SPSS, or SAS.",
-   "Experience in data collection, analysis, and interpretation in population studies.",
-   "Strong analytical, report writing, and presentation skills.",
-   "Experience in working with census data, household surveys, and administrative records.",
-   "Familiarity with demographic methods such as population projections, fertility and mortality analysis, and migration studies.",
-   "Experience in use of administrative and census data.",
-   "Ability to collaborate in multidisciplinary teams.",
-   "Strong organisational and time management skills.",
-   "Ability to work under pressure."
-  ],
+ "problems": [
+  "\"coordinate the development of national provincial and district mid-year estimates.\" is copied from the advert: say it in your own words",
+  "\"Practical experience in demographic data analysis using software such as\" is copied from the advert: say it in your own words",
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: MYPE. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Statistics South Africa is seeking a Deputy Director: Mid-Year Projection to join its team at the Head Office. This is a permanent position that involves managing and coordinating the development of mid-year population estimates across different levels of government. The role requires a strong background in statistics and population studies.",
+  "role": "The Deputy Director will be responsible for monitoring and coordinating the assessment, validation, and triangulation of data. They will also coordinate the development of national, provincial, and district mid-year estimates. The role includes overseeing the creation of local and household estimates, as well as short-, medium-, and long-term projections. The individual will also manage staff and resources while promoting the use of mid-year population estimates through advocacy programmes.",
+  "requirements": "The candidate must hold a degree (NQF 7) in Demography, Population Studies, Statistics, Economics, Geography, or a related field. They should have 3-4 years of experience at the Assistant Director level in statistics or population studies. Practical experience in demographic data analysis using software such as Stata, R, SPSS, or SAS is required. Experience in data collection, analysis, and interpretation in population studies is essential. Strong analytical, report writing, and presentation skills are necessary to communicate findings effectively. Experience working with census data, household surveys, and administrative records is required. Familiarity with demographic methods like population projections, fertility and mortality analysis, and migration studies is needed. The candidate must be able to work collaboratively in a multidisciplinary team, especially under tight deadlines during mid-year population estimate preparation. They should also demonstrate innovation, independence, and teamwork, along with strong organisational, time management, and pressure-handling skills.",
+  "unclear": "The advert does not specify the exact location within the Head Office, the exact responsibilities related to MYPE, or the contract length. It also does not mention whether the experience must come after the qualification, the exact number of years required for the Assistant Director level, or the process for shortlisted candidates to submit additional documents.",
+  "apply": "Applications must be submitted online via the link provided: www.statssa.gov.za/recruitment. Applicants should use the new Z83 form and attach a detailed CV. The reference number to quote is 05/12/26HO. The closing date for applications is 21 December 2026.",
   "documents": [
-   "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

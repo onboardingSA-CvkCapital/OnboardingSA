@@ -2,44 +2,26 @@
  "id": "PSV-2026-44-133",
  "hash": "ca0fc206361e6f15",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Mineral and Petroleum Resources is hiring an Environmental Officer in Klerksdorp, North West. The role involves assessing environmental documents, conducting inspections, and supporting mine rehabilitation.",
-  "read_first": "Applicants must have a Bachelor’s Degree/BTech Degree/Advanced Diploma in Environmental Management/Environmental Science/Natural Science NQF 7. They must have at least 1 year experience in the mining industry or environmental field. A valid driver’s licence is required.",
-  "duties": [
-   "Assess environmental management plans, impact assessments, and closure plans.",
-   "Conduct environmental inspections.",
-   "Monitor mine closure processes.",
-   "Identify environmental liabilities.",
-   "Investigate and resolve environmental concerns.",
-   "Support mine rehabilitation."
-  ],
-  "requirements": [
-   "An appropriate Bachelor’s Degree/BTech Degree/Advanced Diploma in Environmental Management/Environmental Science/Natural Science NQF 7.",
-   "At least 1 year experience in the mining industry or environmental field.",
-   "Valid driver’s licence.",
-   "Knowledge of integrated environmental management.",
-   "Knowledge of impact assessment, remediation and evaluation methods.",
-   "Knowledge of environmental legislation.",
-   "Knowledge of mining methods, waste generation and disposal.",
-   "Skills in good negotiation, research, communication, and computer use.",
-   "Good verbal and written English.",
-   "Planning and organisation skills.",
-   "Thinking demand: Analytical thinking.",
-   "Fair, reasonable, defensible decision making."
-  ],
+ "problems": [
+  "not supported by the advert: The advert does not specify whether the 1 year of experience must be gained after obtaining the qualification or the type of driver’s licence needed.",
+  "not supported by the advert: It also does not mention the length of the contract, the exact nature of environmental liabilities, or how to complete the Z83 form. Additionally, it does not clarify if the reference number applies to all application methods."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Mineral and Petroleum Resources is seeking an Environmental Officer to work in the North West Region, Klerksdorp. This is a permanent position that involves managing environmental aspects of mining operations and ensuring compliance with relevant regulations.",
+  "role": "The Environmental Officer will assess environmental management plans, conduct inspections, and monitor mine closure processes. They will also identify environmental liabilities, investigate environmental concerns, and support the rehabilitation of inactive mines. The role requires providing support for environmental compliance and resolving disputes within the mining sector.",
+  "requirements": "Applicants must hold a Bachelor’s Degree, BTech Degree, or Advanced Diploma in Environmental Management, Environmental Science, or Natural Science at NQF 7 level. They must have at least 1 year of experience in the mining industry or an environmental-related field. A valid driver’s licence is required. Knowledge of integrated environmental management, impact assessment, environmental legislation, and mining methods is essential. Additional skills include good communication, research, and computer abilities. The advert does not specify whether the 1 year of experience must be gained after obtaining the qualification or the type of driver’s licence needed.",
+  "unclear": "The advert does not specify the exact location within the North West Region, the type of driver’s licence required, or whether the 1 year of experience must be gained after obtaining the qualification. It also does not mention the length of the contract, the exact nature of environmental liabilities, or how to complete the Z83 form. Additionally, it does not clarify if the reference number applies to all application methods.",
+  "apply": "Applicants must submit their applications via the DMPR E-Recruitment System at https://erecruitment.dmpr.gov.za, creating a user profile and logging in. Alternatively, applications can be sent by post or courier to The Director-General, Department of Mineral and Petroleum Resources, Private Bag X59, Pretoria, 0001, or hand delivered to Trevenna Campus, corner Meintjies and Francis Baard Street, former Schoeman. The reference number to quote is 0121, and applications must include the new Z83 form and a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

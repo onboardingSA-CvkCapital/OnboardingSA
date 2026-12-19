@@ -2,48 +2,25 @@
  "id": "PSV-2026-44-91",
  "hash": "85eae8bc05c9bb37",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Higher Education and Training is looking for a Director: Information, Knowledge and Records Management in Pretoria. The role involves managing information, knowledge and records to help the Department make good decisions and protect its records.",
-  "read_first": "Applicants must have a NQF Level 7 qualification in Information Science/Library and Information Studies/Records or Knowledge Management. They must have at least 5 years’ experience in a middle or senior managerial role. A valid driver’s license is required. The Pre-entry Certificate is a minimum entry requirement.",
-  "duties": [
-   "Lead information, knowledge and records management.",
-   "Keep information well managed, secure and lawful.",
-   "Develop and implement information and knowledge management strategy.",
-   "Provide library and information resource services.",
-   "Oversee general records management.",
-   "Manage human resource records.",
-   "Manage the Directorate’s budget and team.",
-   "Ensure compliance with records and information legislation."
-  ],
-  "requirements": [
-   "NQF Level 7 qualification in Information Science/Library and Information Studies/Records or Knowledge Management as recognised by SAQA or a related field.",
-   "At least 5 years’ experience at a middle/Senior Managerial level in information, knowledge or records management.",
-   "Knowledge of Information and Knowledge Management.",
-   "Knowledge of Records and Archives Management.",
-   "Knowledge of ICT Governance and Policy Frameworks.",
-   "Knowledge of Library and Information Services.",
-   "Knowledge of Records and Information Legislation (National Archives Act, PAIA, POPIA, MISS).",
-   "Knowledge of Information Governance and Access to Information (PAIA and POPIA).",
-   "Knowledge of Project and Programme Management.",
-   "Knowledge of Financial and Resource Management.",
-   "Knowledge of Vendor and Contract Management, and Public Service Regulatory Environment.",
-   "Skills in Strategic Leadership and Information Governance."
-  ],
+ "problems": [
+  "\"information and knowledge management records and archives management ICT governance\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Higher Education and Training is seeking a Director for Information, Knowledge and Records Management in the Corporate Services Chief Directorate, based in Pretoria. This is a permanent position that involves managing information, knowledge and records to ensure they are well-organized, secure and lawful, supporting the Department's decision-making and record protection.",
+  "role": "The Director will lead the development and implementation of information and knowledge management strategies, providing library and information resource support services. They will oversee records management, including electronic filing and mail administration, and ensure compliance with relevant legislation. The role also involves managing the Directorate’s budget, leading the team, and ensuring the work remains relevant even if the Department’s ICT arrangements change in the future.",
+  "requirements": "The candidate must hold an appropriate qualification at NQF Level 7 in Information Science, Library and Information Studies, Records or Knowledge Management, or a related field, as recognised by SAQA. They must have at least 5 years of experience in a middle or senior managerial role in information, knowledge or records management. Knowledge is required in information and knowledge management, records and archives management, ICT governance and policy frameworks, library and information services, and records and information legislation such as the National Archives Act, PAIA, POPIA, MISS. They must also understand information governance and access to information, project and programme management, financial and resource management, vendor and contract management, and the public service regulatory environment. Skills required include strategic leadership, decision-making, programme and project management, stakeholder engagement, financial management, risk and compliance management, communication, negotiation, change management, and people management. The candidate must demonstrate values such as professionalism, client orientation, dedication, loyalty, integrity, respect, and being goal-driven. A valid driver’s license and a Pre-entry certificate into SMS, as endorsed by NSG, are also required.",
+  "unclear": "The advert does not specify the exact responsibilities of the role beyond what is stated, nor does it clarify the process for submitting certified documents or the exact nature of the technical exercise. It also does not mention the exact number of candidates who will be shortlisted or the criteria for selecting the successful candidate. The advert does not state whether the Pre-entry Certificate must be completed before applying or if it is only required after shortlisting.",
+  "apply": "Applicants should apply online using the New Z83 form by visiting the Departmental Website and clicking the ‘apply now’ button or accessing http://z83.ngnscan.co.za/apply. They must include a detailed CV and a fully completed and signed Z83 form. The reference number to quote is DHET14/12/2026. The closing date is 24 December 2026. Only shortlisted candidates will be required to submit certified documents and other relevant supporting documents.",
   "documents": [
-   "CV",
-   "Z83 form"
-  ],
-  "about_employer": "The Department of Higher Education and Training is based in Pretoria and is looking for a Director to manage information, knowledge and records.",
-  "mistakes": [
-   "Mentioning a fully completed and signed Z83 form and a detailed CV as required. The advert says these are considered but not required. Do not include them in your application unless asked. Including information about shortlisted candidates needing to submit certified documents. The advert does not say this is required. Do not assume this is needed. Adding details about the Pre-entry Certificate. The advert says it is a minimum entry requirement. Do not add extra information about it."
+   "comprehensive CV",
+   "a fully completed and signed Z8,3 form"
   ]
  },
- "draft": null,
- "rules": 2
+ "rules": 6
 }

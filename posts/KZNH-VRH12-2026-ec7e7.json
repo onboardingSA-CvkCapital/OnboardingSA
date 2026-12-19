@@ -2,48 +2,27 @@
  "id": "KZNH-VRH12-2026-ec7e7",
  "hash": "26927d1e65eafa72",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Clinical Psychologist for Vryheid District Hospital. The role involves providing psychological services to patients and supporting mental health initiatives in the area.",
-  "read_first": "Applicants must have a Master’s degree in Clinical Psychology. They must be registered with the HPCSA as a Clinical Psychologist. RSA qualified employees must have completed Community Service. Foreign qualified employees need one year of relevant experience after registration. Minimum experience varies depending on qualification status.",
-  "duties": [
-   "Provide psychological services to adults and children.",
-   "Develop specialized services for medical areas.",
-   "Administer and interpret psychological tests.",
-   "Write reports on assessments.",
-   "Participate in multidisciplinary meetings.",
-   "Complete administrative tasks.",
-   "Serve as a mentor to peers and students.",
-   "Organize mental health awareness events.",
-   "Liaise with professionals and stakeholders.",
-   "Participate in quality improvement programs."
-  ],
-  "requirements": [
-   "Senior Certificate/Grade 12 or equivalent.",
-   "Master’s degree in Clinical Psychology.",
-   "Certificate of registration with the HPCSA as a Clinical Psychologist (Independent Psychologist).",
-   "Current registration with the HPCSA as a Clinical Psychologist (2026/2027).",
-   "Grade 1.",
-   "None after registration with the Health Professional Council of South Africa (HPCSA) in respect of RSA qualified employees who performed Community Service, as required in South Africa.",
-   "One (1) year relevant experience after registration with the Health Professional Council of South Africa (HPCSA) as Independent Psychologist in respect of foreign qualified employees, of whom it is not required to perform Community Service, as required in South Africa.",
-   "Grade 2.",
-   "Minimum of eight (8) years relevant experience after registration with Health Professional Council of South Africa (HPCSA) as Independent Psychologist in respect of RSA qualified employees who performed Community Service as required in South Africa.",
-   "Minimum of nine (9) years relevant experience after registration with Health Professional Council of South Africa (HPCSA) as Independent Psychologist in respect of foreign qualified employees, of whom it is not required to perform Community Service, as required in South Africa.",
-   "Grade 3.",
-   "Minimum of sixteen (16) years relevant experience after registration with Health Professional Council of South Africa (HPCSA) as Independent Psychologist in respect of RSA qualified employees who performed Community Service as required in South Africa."
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: RSA. Explain every requirement in the advert.",
+  "the email VryheidHospital.HRJobApplication@kznhealth.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Clinical Psychologist to work at Vryheid District Hospital. The role involves providing clinical psychological services to both in- and outpatients, including adults and children, as well as contributing to specialized psychological services within a healthcare setting.",
+  "role": "The Clinical Psychologist will deliver individual and group therapy sessions, conduct psychological assessments, and prepare reports on clinical and psychometric evaluations. They will also take part in multidisciplinary meetings, contribute to quality improvement initiatives, and support public mental health awareness activities. Administrative tasks and collaboration with other healthcare professionals within the hospital and sub-district are also part of the role.",
+  "requirements": "Applicants must hold a Senior Certificate/Grade 12 or equivalent, along with a Master’s degree in Clinical Psychology. They must be registered with the HPCSA as a Clinical Psychologist, with current registration valid for 2026/2027. The advert specifies different experience requirements based on whether the applicant is a South African qualified employee who performed Community Service or a foreign qualified employee who did not. South African qualified employees need Grade 1, Grade 2, or Grade 3 experience, which corresponds to 1 year, 8 years, or 16 years of relevant experience after registration. Foreign qualified employees require 1 year, 9 years, or 17 years of relevant experience. Applicants must also demonstrate sound knowledge in psycho-diagnostic, psychotherapy, and psychological assessment, as well as medico-legal assessment and forensic reporting. They should be familiar with professional principles, policies, and ethics, and possess strong communication, interpersonal, and administrative skills.",
+  "unclear": "The advert does not specify the exact location within Vryheid District Hospital where the role will be based, nor does it clarify the type of patients the psychologist will work with. It also does not mention the nature of the multidisciplinary team the psychologist will join. The contract length is not stated, and the method of applying through the official portal is not provided. The email address for applications is not included in the original advert.",
+  "apply": "Applications should be sent to Assistant Director: HRM at Private Bag X9371, Vryheid 3100, or delivered in person at Coswald Brown Street, Vryheid 3100, HR office No: 09. Email applications should be sent to VryheidHospital.HRJobApplication@kznhealth.gov.za. The reference number to quote is VRH12/2026. The closing date is 5 February 2027. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

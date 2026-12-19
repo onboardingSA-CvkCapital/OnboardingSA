@@ -2,47 +2,31 @@
  "id": "KZNH-MALCHC02-2026-01b71",
  "hash": "3a6bc1bd9d75be0e",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Operational Manager (Speciality) -Primary Health Care. The post is based in Mfundo Arnold Lushaba CHC and is permanent.",
-  "read_first": "Applicants must have a National Senior Certificate / Matric or equivalent. They must have a Basic R425 qualification, which allows registration with South African Nursing Council (SANC) as a Professional Nurse. They must be currently registered with SANC for 2026. They must have at least 9 years of experience in nursing after registration. They must have a Year post basic qualification in Clinical Nursing Science, Health Assessment, Treatment and Care (PHC).",
-  "duties": [
-   "Provide quality comprehensive Community Health Care Package.",
-   "Facilitate implementation of Quality Improvement Programmes.",
-   "Ensure adequate controls and allocation of Human and material resources.",
-   "Supervise and monitor staff performance.",
-   "Facilitate and ensure proper clinical governance.",
-   "Facilitate implementation of all PHC Re-engineering requirements.",
-   "Exercise control of discipline, professionalism and ethics.",
-   "Ensure effective utilization and monitoring of all resources.",
-   "Facilitate provision of clinical and educational services.",
-   "Assist in Departmental projects."
-  ],
-  "requirements": [
-   "National Senior Certificate / Matric or equivalent.",
-   "Basic R425 qualification (i.e. Diploma/ Degree in Nursing) or equivalent qualification that allows registration with South African Nursing Council (SANC) as a Professional Nurse.",
-   "Current registration with South African Nursing Council (SANC for 2026).",
-   "A minimum of 9 years appropriate / recognizable experience in nursing after registration as a Professional Nurse with SANC in General Nursing and Midwifery.",
-   "Year post basic qualification in Clinical Nursing Science, Health Assessment, Treatment and Care (PHC).",
-   "Certificate of Service from previous employers for all relevant experience is compulsory.",
-   "Include verification of employment from current employer endorsed and signed by Human Resources.",
-   "Applicants with foreign qualifications must attach evaluation certificate from SAQA.",
-   "Computer literacy with proficiency in MS software applications.",
-   "Unendorsed driver’s licence.",
-   "In depth knowledge of Nursing legislation, related legal, ethical practice and legislative framework in the public service.",
-   "Sound knowledge of Office of Health Standards Compliance and Ideal Clinic Realization."
-  ],
+ "problems": [
+  "\"Use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking an Operational Manager (Speciality) -Primary Health Care to work at Mfundo Arnold Lushaba CHC. The role involves managing and delivering comprehensive community health care services within a primary health care setting.",
+  "role": "The Operational Manager will oversee the delivery of quality health care services, ensuring compliance with health standards and regulations. They will manage resources, supervise staff, and support clinical governance. The role also involves implementing quality improvement programs, monitoring performance, and contributing to medical research and departmental projects.",
+  "requirements": "Applicants must hold a National Senior Certificate or Matric or equivalent. They must also have a Basic R425 qualification, such as a Diploma or Degree in Nursing, which allows registration with the South African Nursing Council (SANC) as a Professional Nurse. Current registration with SANC is compulsory for 2026. A minimum of 9 years of relevant nursing experience after registration is required. They must have completed a year of post-basic qualification in Clinical Nursing Science, Health Assessment, Treatment and Care (PHC). A certificate of service from previous employers is compulsory. Verification of employment from the current employer, endorsed and signed by Human Resources, is also required. Foreign qualification holders must include an evaluation certificate from SAQA. Computer literacy with proficiency in MS software applications is needed. An unendorsed driver’s licence is required. In-depth knowledge of nursing legislation, legal and ethical practice, and the public service framework is essential. Sound knowledge of the Office of Health Standards Compliance and Ideal Clinic Realization is necessary. Understanding of nursing scope of practice and standards under Primary Health Care Re-engineering is required. The candidate must demonstrate leadership, organizational skills, decision-making, problem-solving, and interpersonal abilities. They should also have human resource management and conflict management skills. Willingness to work outside normal hours, including weekends and public holidays, is mandatory.",
+  "unclear": "The advert does not specify the exact location within Mfundo Arnold Lushaba CHC, the exact responsibilities related to the PHC Re-engineering requirements, or the nature of the clinical governance role. It also does not mention the contract length, the exact process for shortlisted candidates to submit documents, or how to apply through the official portal.",
+  "apply": "Applicants should forward their applications to The Chief Executive Officer (Attention: Human Resources) at Mfundo Arnold Lushaba Community Health Centre Pvt Bag X07 Hibberdene 4220. Applications must include the reference number MALCHC02/2026. The closing date is 31 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "detailed CV"
-  ],
-  "about_employer": ""
+   "National Senior Certificate / Matric or equivalent",
+   "Basic R425 qualification (Diploma/ Degree in Nursing) or equivalent",
+   "Current registration with South African Nursing Council (SANC) for 2026",
+   "Certificate of Service from previous employers",
+   "Verification of employment from current employer (endorsed and signed by Human Resources)",
+   "Evaluation certificate from SAQA for foreign qualifications",
+   "Computer literacy with proficiency in MS software applications",
+   "Unendorsed driver’s licence"
+  ]
  },
- "draft": null,
- "rules": 3
+ "rules": 6
 }

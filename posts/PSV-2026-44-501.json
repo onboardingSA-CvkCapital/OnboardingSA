@@ -2,41 +2,26 @@
  "id": "PSV-2026-44-501",
  "hash": "657db4f05e5e5a1b",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is hiring a Senior Admin Officer: Institutional Support Services in Waterberg District. The role involves providing administrative support to Traditional Councils.",
-  "read_first": "Applicants must have Matric and an undergraduate qualification (NQF Level 6) in Public Administration or related field. They must have at least 2 years’ relevant experience and a valid driver’s license, unless they have a disability. They must apply online or by post.",
-  "duties": [
-   "Provide administrative services to Traditional Councils.",
-   "Administer financial services of Traditional Councils.",
-   "Facilitate events of Traditional Councils.",
-   "Handle installations and funerals for Traditional Councils."
-  ],
-  "requirements": [
-   "Matric plus an undergraduate qualification (NQF Level 6) in Public Administration or related as recognized by SAQA.",
-   "Minimum 2 years’ relevant experience.",
-   "Valid driver’s license (with exception of person with disability).",
-   "Sound and in-depth knowledge of relevant prescripts.",
-   "Application of the legislative framework governing the public service e.g Public Service Act.",
-   "Labour Relation Act.",
-   "Traditional and Khoi-San Leadership Act no.3 of 2019.",
-   "Limpopo Traditional Leadership and Institutions Act 6 of 2005 and its regulations.",
-   "Customary Initiation Act (act no.2 of 2021) and its regulations.",
-   "Limpopo House of Traditional Leaders.",
-   "PFMA.",
-   "Negotiation skills."
-  ],
+ "problems": [
+  "\"(act no.2 of 2021) and its regulations Limpopo House of\" is copied from the advert: say it in your own words",
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Co-Operative Governance, Human Settlements and Traditional Affairs (Limpopo) is seeking a Senior Admin Officer: Institutional Support Services to work in Traditional Affairs. The position is based in Waterberg District, Limpopo, and is a permanent role. The post involves providing administrative and financial support to Traditional Councils.",
+  "role": "The Senior Admin Officer will provide administrative services to Traditional Councils, including managing their financial services and facilitating events such as installations and funerals. The role also involves supporting the operations of Traditional Councils through administrative and logistical coordination.",
+  "requirements": "The candidate must hold a Matric certificate and an undergraduate qualification at NQF Level 6 in Public Administration or a related field as recognized by SAQA. They must have a minimum of 2 years of relevant experience. A valid driver’s license is required, except for persons with disabilities. The candidate must demonstrate sound knowledge of relevant prescripts and the legislative framework governing the public service, including the Public Service Act, Labour Relation Act, Traditional and Khoi-San Leadership Act no.3 of 2019, Limpopo Traditional Leadership and Institutions Act 6 of 2005 and its regulations, Customary Initiation Act (act no.2 of 2021) and its regulations, Limpopo House of Traditional Leaders, PFMA, and other related legislation. They should also possess negotiation skills, presentation skills, people management skills, time management, communication, computer skills, and numeracy skills.",
+  "unclear": "The advert does not specify the exact location within Waterberg District, the contract length, or whether the 2 years of experience must be in a specific field. It also does not mention the exact responsibilities related to financial services or the nature of events facilitated. The advert does not state whether the driver’s license is required for all applicants or only those without disabilities.",
+  "apply": "Applications should be submitted online through http://erecruitment.limpopo.gov.za or hand delivered to 28 Market Street (Next to UNISA) Registry Office (First Floor by 16h00 daily) or posted to The Director: HRMA&EW; Department of Co-operative Governance, Human Settlements and Traditional Affairs, Private Bag X9485, Polokwane, 0700. The reference number to quote is COGHSTA 75/26. The closing date is 30 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

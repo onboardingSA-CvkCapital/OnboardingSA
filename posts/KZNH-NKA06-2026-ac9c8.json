@@ -2,47 +2,26 @@
  "id": "KZNH-NKA06-2026-ac9c8",
  "hash": "4561c3b6c131d9f0",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Professional Nurse General Stream with Midwifery. The post is based at Nkandla Hospital and is permanent.",
-  "read_first": "Applicants must have a minimum of 10 years appropriate recognisable experience in nursing after registration. They must be registered with the South African Nursing Council as a General Nurse and Midwifery. A 2026 Annual Practicing Certificate is required.",
-  "duties": [
-   "Provide directions and supervision for nursing plans.",
-   "Implement quality nursing standards.",
-   "Practice nursing according to laws and regulations.",
-   "Provide women’s health services.",
-   "Maintain good working relationships.",
-   "Use resources effectively.",
-   "Provide specialized nursing care.",
-   "Participate in training and research.",
-   "Support nursing services.",
-   "Maintain professional growth."
-  ],
-  "requirements": [
-   "One year experience, where applicable (completion of community service).",
-   "Grade 2: R411 978.00 Per Annum - R485 289.00.",
-   "A Minimum Of 10 years appropriate recognisable experience in nursing after registration.",
-   "Senior Certificate/ Grade 12 or Equivalent qualification.",
-   "Degree Diploma in general nursing or equivalent qualification.",
-   "Registration with SANC as a Registered Nurse and Midwife/ accoucheur. 2026 Annual Practicing Certificate.",
-   "Registration Certificate with SANC as a General Nurse and Midwifery.",
-   "Knowledge of nursing care processes and procedure.",
-   "Knowledge of Public Service Policies and Regulations.",
-   "Sound Management and negotiation skills.",
-   "Knowledge of Labour Relations.",
-   "Clinical Competences."
-  ],
+ "problems": [
+  "\"Use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: SANC. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Professional Nurse General Stream with Midwifery to work at Nkandla Hospital. This is a permanent position that involves providing nursing care and supporting maternal health services in a public healthcare setting.",
+  "role": "The nurse will be responsible for implementing nursing plans, ensuring quality patient care, and adhering to legal and regulatory standards. They will also provide women’s health services, maintain professional relationships, manage resources effectively, and contribute to training, research, and clinical audits. The role requires collaboration with a multidisciplinary team and participation in infection control and service delivery improvements.",
+  "requirements": "The candidate must have a minimum of 10 years of relevant nursing experience after registration with the South African Nursing Council as a Registered Nurse and Midwife. They must hold a Degree or Diploma in general nursing or an equivalent qualification that enables registration with the South African Nursing Council. Registration with the South African Nursing Council as a General Nurse and Midwife is compulsory. A 2026 Annual Practicing Certificate is required. A Senior Certificate or Grade 12 or equivalent qualification is also needed. Knowledge of nursing care processes, legal frameworks, and public service policies and regulations is essential. The candidate should possess sound management and negotiation skills, as well as knowledge of labour relations. Clinical competences, good verbal and written communication, and report writing skills are also required.",
+  "unclear": "The advert does not specify the exact location within Nkandla Hospital, the contract length, or whether the one year experience must come before or after the completion of community service. It also does not mention how to apply through the official advert or any additional documents beyond the CV and Z83 form.",
+  "apply": "Applicants should apply through the official advert (PDF) as instructed. The reference number to quote is NKA06/2026. Applications must be submitted by 31 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

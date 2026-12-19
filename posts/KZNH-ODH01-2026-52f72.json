@@ -3,53 +3,26 @@
  "hash": "8ab2135ad906e31a",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse General with Midwifery Grade 1,2,3. The post is based in Osindisiweni Hospital, KwaZulu-Natal. The role involves providing nursing care and managing health services.",
-  "read_first": "Applicants must have Matric / Senior certificate. They must have a Degree or Diploma in general nursing or equivalent qualification. They must be registered with the South African Nursing Council. Current registration with SANC 2023 receipt is required. Registration certificate with SANC as a General Nurse is needed. Current and previous experience endorsed and stamped by Human Resource is required.",
-  "duties": [
-   "Work with a multidisciplinary team to provide nursing care.",
-   "Provide specialized nursing care within legal standards.",
-   "Handle obstetric and paediatric emergencies.",
-   "Follow legal and professional guidelines.",
-   "Create a safe and therapeutic environment.",
-   "Take part in quality improvement programs.",
-   "Keep accurate records as required.",
-   "Manage resources effectively.",
-   "Implement infection control protocols.",
-   "Support saving mothers, saving babies recommendations."
-  ],
-  "requirements": [
-   "Matric / Senior certificate.",
-   "Degree or Diploma in general nursing or equivalent qualification that allows registration with the South African Nursing Council as a registered nurse.",
-   "Current registration with SANC 2023 receipt.",
-   "Registration certificate with SANC as a General Nurse.",
-   "Current and previous experience endorsed and stamped by Human Resource (Certificate of service).",
-   "Knowledge of nursing care processes and procedures.",
-   "Nursing Act.",
-   "Problem solving and decision making.",
-   "Report writing skills.",
-   "Health promotion and team building.",
-   "Good communication skills, public speaking, listening and summarizing.",
-   "Good interpersonal skills.",
-   "Applicants to submit certified copies/attachment/proof/certificates/ID/Driver’s License/qualifications only when shortlisted."
-  ],
+ "problems": [
+  "\"equivalent qualification that allows registration with the South African Nursing\" is copied from the advert: say it in your own words",
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Professional Nurse General with Midwifery Grade 1,2,3 to work at Osindisiweni Hospital. The role involves providing nursing care within a multidisciplinary team and adhering to professional and legal standards.",
+  "role": "The nurse will deliver holistic nursing care, manage emergencies, and ensure a safe therapeutic environment. They will also maintain accurate records, participate in quality improvement programs, and implement infection control protocols. The role includes supporting nursing services, maintaining professional standards, and contributing to policy development.",
+  "requirements": "Applicants must have Matric or Senior certificate. They need a Degree or Diploma in general nursing or an equivalent qualification that allows registration with the South African Nursing Council. Current registration with SANC is required, along with a 2023 receipt. A registration certificate with SANC as a General Nurse is also compulsory. Current and previous experience must be endorsed and stamped by Human Resources, with a Certificate of service. Knowledge of nursing care processes, the Nursing Act, problem solving, decision making, report writing, health promotion, team building, good communication skills, public speaking, listening, and summarizing is required. Good interpersonal skills are also needed. Applicants must submit certified copies of their documents, including ID, Driver’s License, and qualifications, only when shortlisted.",
+  "unclear": "The advert does not specify the exact number of years of experience required, whether the experience must be after the qualification, or the contract length. It also does not mention the exact place of work beyond Osindisiweni Hospital, nor does it clarify how to apply through the portal if available.",
+  "apply": "Applications should be couriered or hand delivered to the Human Resource Department at Osindisweni District Hospital, Oakford Road, Verulam, 4340, or e-mailed to the closing date of 31 December 2026. The reference number to quote is ODH01/2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "detailed CV",
-   "certified copies",
-   "attachment",
-   "proof",
-   "certificates",
    "ID",
-   "Driver’s License"
-  ],
-  "about_employer": ""
+   "Driver’s License",
+   "qualifications"
+  ]
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

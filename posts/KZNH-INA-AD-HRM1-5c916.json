@@ -3,50 +3,24 @@
  "hash": "84f7bcdd0dc25d52",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Assistant Director: Human Resource Management. The post is based in Inanda C Community Health Centre and is permanent.",
-  "read_first": "Applicants must have a Senior Certificate/Grade 12 or equivalent. They must have a Degree/National Diploma in Human Resource Management/Public Management/Administration. At least 3 to 5 years of supervisory experience in HR is required. A valid driver's license is compulsory. Proof of previous and current work experience is needed.",
-  "duties": [
-   "Manage day to day HR functions.",
-   "Oversee HR Practices, Planning, Labour Relations, and Employee Wellness.",
-   "Develop and implement HR standards.",
-   "Implement National Core Standards and quality initiatives.",
-   "Create HR Plan including Equity, Operational, and Skills development Plans.",
-   "Maintain HR committees.",
-   "Monitor HR budget and suspense accounts.",
-   "Ensure performance management.",
-   "Submit reports to District and Head Office.",
-   "Represent HR in internal and District committees."
-  ],
-  "requirements": [
-   "Senior Certificate/Grade 12 or equivalent.",
-   "Degree/National Diploma in Human Resource Management/Public Management/Administration.",
-   "At least 3 to 5 year’s appropriate supervisory experience in Human Resource Component.",
-   "Valid driver's license.",
-   "Persal Certificates.",
-   "Computer literacy.",
-   "Proof of previous and current work experience (certificate of services) endorsed by HR.",
-   "Working knowledge of health policies and current public service and health related legislation.",
-   "Broad knowledge and understanding of Human Resource Management.",
-   "Sound Knowledge of Human Resource Practices, Staff Relations, Employee Wellness and Human Resource Development.",
-   "Ability of strategic planning, execution, monitoring and evaluation.",
-   "Sound knowledge of persal, Project Management and financial management.",
-   "Ability to lease with Management.",
-   "Knowledge of EPMDS.",
-   "Computer literacy in word processing and spreadsheet packages.",
-   "High level of information presentation."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 3 to 5 year. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking an Assistant Director for Human Resource Management to work at Inanda C Community Health Centre. This is a permanent position that involves managing human resource services and ensuring compliance with relevant legislation and standards.",
+  "role": "The Assistant Director will oversee daily operations related to human resource management, including HR practices, planning, development, and labour relations. They will also be responsible for developing and implementing HR standards, monitoring budgets, and maintaining various HR committees. The role involves ensuring effective performance management and representing HR in internal and district-level committees.",
+  "requirements": "Applicants must hold a Senior Certificate or Grade 12 qualification. A degree or National Diploma in Human Resource Management, Public Management, or Administration is required. They must have between three to five years of supervisory experience in HR. A valid driver's license is compulsory. Persal Certificates and proof of previous and current work experience, endorsed by HR, are needed. Computer literacy is required, as well as knowledge of health policies and public service legislation. They must also have a sound understanding of HR practices, staff relations, and financial management. Knowledge of EPMDS and the ability to work with management are essential. Familiarity with the Public Service Act, Public Service Regulations, Labour Relations Act, and Basic Conditions of Employment Act is mandatory.",
+  "unclear": "The advert does not specify the exact responsibilities related to budget management or the nature of the HR committees. It also does not mention the exact number of years of experience required beyond the 3 to 5 years, nor does it clarify how to apply beyond referencing the official advert. The advert does not state whether the supervisory experience must be in a specific type of HR role or if it can be in any HR-related position.",
+  "apply": "Applicants should apply through the official advert, which is provided as a PDF. The reference number to quote is INA/AD-HRM1. The closing date for applications is 27 December 2026. Candidates must use the new Z83 form and include a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

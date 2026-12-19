@@ -3,50 +3,31 @@
  "hash": "012db460290cab3a",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Manager: Medical Services Grade 1. The post is based in Nkandla Hospital. The role involves managing medical and allied health services at the hospital and associated primary healthcare facilities.",
-  "read_first": "Applicants must have a Senior Certificate/Matric or Grade 12. They must also have an MBChB degree or equivalent and be currently registered with the Health Professions Council of South Africa (HPCSA) as a Medical Practitioner. They must have at least four (4) years’ experience after registration with the HPCSA.",
-  "duties": [
-   "Manage the provision of safe, ethical and high-quality medical and allied health care.",
-   "Provide support and supervision to all medical and allied health staff.",
-   "Actively participate in strategic and operational planning.",
-   "Facilitate the formulation of medical and allied health service policies.",
-   "Ensure the provision and development of protocols and guidelines.",
-   "Plan, manage and control resources allocated to medical and allied health services.",
-   "Manage the performance of medical and allied health staff.",
-   "Ensure regular skills audits and staff development and training.",
-   "Maintain discipline and deal with grievances and labour-related issues.",
-   "Assist with information management and analysis."
-  ],
-  "requirements": [
-   "Senior Certificate/Matric or Grade 12.",
+ "problems": [
+  "\"clinical domains such as medicine paediatrics obstetrics and gynaecology and\" is copied from the advert: say it in your own words",
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: Matric. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Manager: Medical Services Grade 1 to work at Nkandla Hospital. This is a permanent position that involves managing the delivery of medical and allied health care services within a hospital and associated primary healthcare facilities.",
+  "role": "The Manager will oversee the provision of safe and high-quality medical care, support and supervise medical and allied health staff, and ensure compliance with legal and ethical standards. They will also contribute to strategic planning, policy development, and resource management. The role includes monitoring clinical performance, managing staff development, and ensuring accurate health records are maintained.",
+  "requirements": "The candidate must hold a Senior Certificate or Grade 12 qualification. They must also have an MBChB degree or equivalent, along with current registration with the Health Professions Council of South Africa (HPCSA) as a Medical Practitioner. A minimum of four years’ experience is required after registration with the HPCSA. Knowledge of health and public service legislation, clinical domains such as medicine, paediatrics, obstetrics and gynaecology, and surgery is essential. Experience with strategic documents like the SDGs, APP, and DHER is also needed. The candidate must have knowledge of the District Health System, health ethics, and the Health Information System. They should possess decision-making, communication, leadership, and computer skills. Good supervisory, planning, and organisational skills are compulsory. Knowledge of the Employee Performance Management and Development System (EPMDS) is required. Some of these, such as knowledge of the Health Information System and EPMDS, are considered advantages.",
+  "unclear": "The advert does not specify the exact location within Nkandla Hospital, the exact number of years of experience required beyond the four years, or whether the experience must be in a specific setting. It also does not mention the contract length, the process for submitting proof of registration, or how to apply beyond referencing the official advert.",
+  "apply": "Applicants should apply through the official advert (PDF) as instructed. The reference number to quote is NKA05/2026. The closing date is 31 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
+  "documents": [
+   "Senior Certificate/Matric or Grade 12",
    "MBChB degree or equivalent",
    "current registration certificate with the Health Professions Council of South Africa (HPCSA) as a Medical Practitioner",
-   "and a minimum of four (4) years’ experience after registration with the HPCSA as a Medical Practitioner.",
-   "Knowledge of current health and public service legislation and policies.",
-   "Broad clinical knowledge, competency and skills in general clinical domains such as medicine, paediatrics, obstetrics and gynaecology, and surgery.",
-   "Knowledge of strategic documents, e.g SDGs, APP and DHER.",
-   "Knowledge and experience in the District Health System.",
-   "Knowledge of health ethics and the Health Information System.",
-   "Decision-making skills.",
-   "Good communication, leadership, team-building, motivation and computer skills.",
-   "Good supervisory, planning and organisational skills.",
-   "Knowledge of the Employee Performance Management and Development System (EPMDS)"
-  ],
-  "documents": [
-   "Z83 form",
-   "detailed CV",
    "proof of registration",
    "foreign qualification (where applicable)",
-   "current and previous working experience"
-  ],
-  "about_employer": ""
+   "current and previous working experience",
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

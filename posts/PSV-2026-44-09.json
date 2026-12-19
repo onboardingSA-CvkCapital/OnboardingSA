@@ -2,50 +2,25 @@
  "id": "PSV-2026-44-09",
  "hash": "ddfd0fd1e743fb98",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Civilian Secretariat for Police Service is hiring a Deputy Director: Police Compliance in Pretoria. The role involves developing compliance policies and monitoring SAPS adherence to legislation.",
-  "read_first": "Applicants must have a National Diploma or Bachelor’s Degree in relevant fields. They need 3 years of management experience in monitoring and evaluation.",
-  "duties": [
-   "Develop compliance monitoring policies and guidelines.",
-   "Design compliance monitoring tools and systems.",
-   "Create annual costed monitoring and evaluation plans.",
-   "Analyse DVA and GBV legislation.",
-   "Monitor SAPS compliance with Ministerial Directives.",
-   "Assess SAPS compliance levels.",
-   "Oversee intervention plans for non-compliance.",
-   "Coordinate special projects.",
-   "Participate in Intersectoral Committees.",
-   "Develop DVA compliance reports for Parliament."
-  ],
-  "requirements": [
-   "National Diploma or Bachelor’s Degree in Social Sciences (Criminology, Criminal Justice, Policing, Sociology, Psychology), Development Studies, Gender Studies or Public Administration or relevant equivalent qualification. 3 years’ management experience in monitoring and evaluation field.",
-   "Understanding of monitoring and evaluation strategies, policies and procedures.",
-   "Understanding of monitoring and evaluation methodologies.",
-   "Extensive knowledge and experience in development of monitoring and evaluation tools and systems.",
-   "Knowledge of the Constitution of the Republic of South Africa and Batho Pele Principles.",
-   "Public Service Regulations, Public Service Act, South African Police Act and Civilian Secretariat for Police Service Act.",
-   "Computer Literacy, verbal and written communication skills, presentation skills.",
-   "Planning and organizing.",
-   "Problem solving and decision making skills.",
-   "Applied strategic thinking, facilitation skills and team leadership.",
-   "Project management."
-  ],
+ "problems": [
+  "\"of the Constitution of the Republic of South Africa and\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Civilian Secretariat for Police Service is seeking a Deputy Director: Police Compliance to work in Pretoria, Gauteng. This is a permanent position that involves developing and implementing compliance monitoring policies and ensuring adherence to relevant legislation and directives.",
+  "role": "The Deputy Director: Police Compliance will be responsible for creating compliance monitoring tools and systems, analysing legislation related to policing, and evaluating the Police Service's adherence to legal requirements. They will also oversee intervention plans for non-compliance, manage data collection and analysis, and coordinate compliance monitoring activities across different levels of the organisation.",
+  "requirements": "Applicants must hold a National Diploma or Bachelor’s Degree in Social Sciences, Criminology, Criminal Justice, Policing, Sociology, Psychology, Development Studies, Gender Studies, Public Administration, or a relevant equivalent qualification. They must have 3 years of management experience in the monitoring and evaluation field. Knowledge of monitoring and evaluation strategies, policies, and methodologies is essential. Experience in developing monitoring and evaluation tools and systems is required. Understanding of the Constitution of the Republic of South Africa and the Batho Pele Principles is necessary. Familiarity with the Public Service Regulations, Public Service Act, South African Police Act, and Civilian Secretariat for Police Service Act is compulsory. Computer literacy, strong verbal and written communication skills, and presentation abilities are needed. Applicants should also demonstrate planning and organizing skills, problem-solving abilities, decision-making skills, strategic thinking, facilitation skills, and team leadership. Project management experience is required.",
+  "unclear": "The advert does not specify the exact responsibilities related to the Constitution of the Republic of South Africa and Batho Pele Principles, nor does it clarify whether the 3 years of management experience must come after obtaining the qualification. It also does not mention the contract length, the exact location within Pretoria, or how to apply through the official portal. The closing date is provided, but it is unclear if there are any further stages in the application process.",
+  "apply": "Applicants should email their application to DD-PC@csp.gov.za, quoting the reference number CSP/18/2026. They must use the new Z83 form and include a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": "The Department of Civilian Secretariat for Police Service is based in Pretoria and offers a permanent position.",
-  "mistakes": [
-   "Not quoting the reference number CSP/18/2026. Include the reference number in your email.",
-   "Not using the new Z83 form. Use the new Z83 form when applying.",
-   "Not attaching a detailed CV. Include a detailed CV with your application."
   ]
  },
- "draft": null
+ "rules": 6
 }

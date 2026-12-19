@@ -3,47 +3,26 @@
  "hash": "b6a6e00a34f81a82",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Operational Manager Speciality (Theatre and CSSD) at Ekombe District Hospital. The role involves managing a speciality unit and providing quality nursing care to patients.",
-  "read_first": "Applicants must have a Senior Certificate {Grade 12} or equivalent qualification. They must also have a Degree/ Diploma in General Nursing and Midwifery. A minimum of 09 years experience as a Professional Nurse with SANC is required, with at least Five {5} years in Operating Theatre after obtaining a One {1} year Post Basic Qualification in Operating Theatre. Current registration with SANC (2023) is compulsory.",
-  "duties": [
-   "Provide quality nursing care to patients in a speciality unit.",
-   "Plan, organize and monitor the objectives of the specialized unit.",
-   "Manage resources within the unit to ensure good service delivery.",
-   "Plan and organize own work and that of support personnel.",
-   "Show concern for patients and respond to their needs.",
-   "Work with a multidisciplinary team.",
-   "Communicate effectively with patients, supervisors and clinicians.",
-   "Follow all National and Provincial professional prescripts.",
-   "Participate in nursing policy development.",
-   "Help evaluate staff and monitor training needs."
-  ],
-  "requirements": [
-   "Senior Certificate {Grade 12} or equivalent qualification.",
-   "Degree/ Diploma in General Nursing and Midwifery.",
-   "One {1} year Post Basic qualification in Operating Theatre.",
-   "Current registration certificate with SANC (2023) as a General Nurse and Midwifery.",
-   "Minimum of 09 years appropriate/ recognizable experience in Nursing after registration as a Professional Nurse with SANC in General Nursing.",
-   "At least Five {5} years of the period referred above must be appropriate/ recognizable experience in Operating Theatre after obtaining the One {1} year Post Basic Qualification in Operating Theatre.",
-   "Proof of previous and current experience endorsed and stamped by Human Resource Department (Certificate of Service) {Only when shortlisted}.",
-   "Demonstrate in depth understanding of nursing legislation and related legal and ethical nursing practices.",
-   "Possess communication skills for dealing with patients, supervisors and other members of the multi-disciplinary team including the writing of reports when required.",
-   "Good human relations displaying a concern of patients, promoting and advocating proper treatment and care including a willingness and awareness to respond patient’s needs required and expectations {Batho Pele}.",
-   "Demonstrate a basic understanding of HR and Financial Policies and Practices.",
-   "Demonstrate basic computer literacy as a support tool to enhance service delivery.",
-   "Ability to plan and organize own work, time and that of support personnel to ensure proper nursing care in the unit."
-  ],
+ "problems": [
+  "\"Proof of previous and current experience endorsed and stamped by\" is copied from the advert: say it in your own words",
+  "\"Use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 09 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is seeking an Operational Manager Speciality (Theatre and CSSD) to work at Ekombe District Hospital. This is a permanent position that involves managing and coordinating nursing care in a specialized unit, ensuring efficient and effective service delivery.",
+  "role": "The Operational Manager Speciality will be responsible for providing quality nursing care to patients, planning and organizing the objectives of the specialized unit, managing resources effectively, and ensuring compliance with professional standards. They will also work as part of a multidisciplinary team, communicate with patients and colleagues, and participate in policy development and staff training.",
+  "requirements": "The candidate must hold a Senior Certificate (Grade 12) or equivalent qualification, along with a Degree or Diploma in General Nursing and Midwifery. They must also have a one-year Post Basic qualification in Operating Theatre. Current registration with SANC as a General Nurse and Midwifery is required, dated 2023. A minimum of nine years of relevant nursing experience is needed, with at least five of those years in Operating Theatre after obtaining the Post Basic qualification. Proof of previous and current experience, endorsed and stamped by the Human Resource Department (Certificate of Service), is required only if shortlisted. The candidate must demonstrate an in-depth understanding of nursing legislation and legal and ethical practices, along with good communication skills and basic computer literacy. They should also show the ability to plan and organize their own work and that of support staff.",
+  "unclear": "The advert does not specify the exact location within Ekombe District Hospital, the contract length, or how to apply through the official portal. It also does not mention the exact responsibilities related to CSSD or whether the experience must be gained after obtaining the Post Basic qualification.",
+  "apply": "Applications should be sent to The Assistant Director: HRM Ekombe District Hospital, Private Bag X 203 Kranskop, 3268. The reference number to quote is EKO OM 01/2026. Applications must be submitted by 4 January 2027. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "detailed CV"
-  ],
-  "about_employer": ""
+   "Certificate of Service",
+   "Detailed CV"
+  ]
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

@@ -2,47 +2,26 @@
  "id": "PSV-2026-44-256",
  "hash": "cc42f97479c57343",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation is hiring a State Accountant: Revenue Management. The post is based in Groblersdal Area Office, Limpopo. The role involves managing revenue services and financial administration.",
-  "read_first": "Applicants must have a National Diploma (NQF level 6) in Financial Management or related field. They must have 1 to 2 years of relevant experience. A valid unexpired driver’s license is required.",
-  "duties": [
-   "Manage debtor relationships.",
-   "Collect debt and reconcile customer accounts.",
-   "Record all receivables.",
-   "Implement billing and debt management policies.",
-   "Plan and manage revenue services for the area office.",
-   "Provide financial administration of SAP.",
-   "Monitor customer reconciliation and debt reports.",
-   "Investigate payments in the suspense account.",
-   "Follow up on bad debt and attend meetings.",
-   "Implement revenue strategies and supervise staff."
-  ],
-  "requirements": [
-   "A National Diploma (NQF level 6) in Financial Management/Financial Accounting/Management Accounting/Internal Auditing.",
-   "At least One (1) to 2 years of relevant experience in Revenue Management.",
-   "Disclosure of a valid unexpired driver’s license.",
-   "Knowledge of PFMA, Treasury Regulations, GRAP, and applicable public-sector financial prescripts.",
-   "Knowledge of debtors and revenue collection.",
-   "Knowledge of internal controls and audit processes.",
-   "Knowledge of SAP authorisations.",
-   "Computer literacy, particularly MS Excel, Word, and Outlook.",
-   "Analytical skills.",
-   "Problem-solving and analysis.",
-   "People management and client orientation.",
-   "Good communication and interpersonal skills."
-  ],
+ "problems": [
+  "\"client orientation good communication and interpersonal skills attention to detail\" is copied from the advert: say it in your own words",
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 2 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is seeking a State Accountant: Revenue Management to work in the Groblersdal Area Office, located in the Limpopo province. This is a permanent position that involves managing revenue-related activities and ensuring the accurate handling of financial transactions within the department.",
+  "role": "The State Accountant: Revenue Management will be responsible for coordinating debtor relationships, collecting debts, and reconciling customer accounts. They will also manage billing and debt management policies, provide financial administration using SAP, and monitor customer accounts through monthly reports. The role includes investigating payments in suspense accounts, following up on bad debt, and supervising staff. They will also compile reports, liaise with customers and internal stakeholders, and implement revenue enhancement strategies.",
+  "requirements": "The candidate must hold a National Diploma (NQF level 6) in Financial Management, Financial Accounting, Management Accounting, or Internal Auditing. They must have at least one to two years of relevant experience in Revenue Management. A valid unexpired driver’s license must be disclosed. Knowledge of PFMA, Treasury Regulations, GRAP, and applicable public-sector financial prescripts is required. The role also demands knowledge of debtors and revenue collection, internal controls, and audit processes, as well as SAP authorisations. Computer literacy, particularly in MS Excel, Word, and Outlook, is essential. The candidate must possess analytical skills, problem-solving abilities, people management skills, client orientation, good communication and interpersonal skills, attention to detail, and the ability to meet deadlines. Integrity, accountability, and professionalism are also required.",
+  "unclear": "The advert does not specify the exact location within Groblersdal Area Office, the exact responsibilities related to SAP authorisations, or the nature of the internal controls and audit processes. It also does not mention the contract length, the exact number of years of experience required, or how the experience relates to the qualification. Additionally, it does not state whether the driver’s license is for a specific type of vehicle or if it is required for daily duties.",
+  "apply": "Applications should be submitted online via the link https://erecruitment.dws.gov.za/. The reference number to quote is 211226/21. The closing date for applications is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

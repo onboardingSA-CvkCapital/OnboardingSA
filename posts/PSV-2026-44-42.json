@@ -2,41 +2,25 @@
  "id": "PSV-2026-44-42",
  "hash": "ee7eb7ec3fc5a67e",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Defence is hiring an Administration Clerk: Production. The post is based in the Defence Intelligence Division in Gauteng. The role involves providing clerical support and administrative services.",
-  "read_first": "You must have at least Grade 12 (NQF Level 4) or equivalent. You must use the new Z83 form and attach a detailed CV.",
-  "duties": [
-   "Provide clerical support. Render general clerical support. Liaise with clients. Perform personnel administration tasks."
-  ],
-  "requirements": [
-   "At least Grade 12 (NQF Level 4) or equivalent.",
-   "No experience.",
-   "Knowledge of clerical duties, practices, data capture and data collection.",
-   "Knowledge of legislative framework governing the Public service.",
-   "Knowledge of working procedures in terms of working environment.",
-   "Language proficiency in English.",
-   "Computer operating skills (MS Word, Excel and PowerPoint).",
-   "Good interpersonal skills.",
-   "Good organising and planning skills.",
-   "Good communication skills (written and verbal).",
-   "Flexibility.",
-   "Teamwork."
-  ],
+ "problems": [
+  "not supported by the advert: The advert does not specify the exact location within Gauteng, the contract length, or the exact responsibilities beyond what is listed. It also does not mention the process for shortlisted candidates to submit additional documents."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Defence is seeking an Administration Clerk: Production to work at the Defence Intelligence Division in Gauteng. This is a permanent position that involves providing clerical support and administrative services within a military intelligence environment.",
+  "role": "The Administration Clerk: Production will be responsible for delivering general clerical support, assisting with personnel administration tasks, liaising with clients, and ensuring effective communication. The role requires maintaining organisational efficiency and supporting the smooth operation of the unit through routine administrative duties.",
+  "requirements": "Applicants must have at least Grade 12 (NQF Level 4) or equivalent. No specific work experience is required. They must demonstrate knowledge of clerical duties, data collection, and the legislative framework governing the public service. Understanding of workplace procedures and proficiency in English are essential. Computer skills in MS Word, Excel, and PowerPoint are necessary. Strong interpersonal, organisational, and communication skills are required, along with flexibility and teamwork abilities. The ability to perform routine tasks is also important.",
+  "unclear": "The advert does not specify the exact location within Gauteng, the contract length, or the exact responsibilities beyond what is listed. It also does not mention the process for shortlisted candidates to submit additional documents.",
+  "apply": "Applications should be sent to the Department of Defence at Private Bag X367, Pretoria, 0001, or delivered to 241 Third Road, Halfway Gardens, Midrand. The reference number DI/44/44/26 must be included. Applications must be submitted by 16h00 on 21 December 2026. Use the new Z83 form and include a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": "The Department of Defence is hiring for a permanent position in the Defence Intelligence Division in Gauteng.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV."
   ]
  },
- "draft": null,
- "rules": 2
+ "rules": 6
 }

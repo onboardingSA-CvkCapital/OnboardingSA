@@ -1,48 +1,31 @@
 {
  "id": "PSV-2026-44-396",
- "hash": "3e0bb19e094dd172",
+ "hash": "b7ff3419742fb79e",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Operational Manager Specialty in Neonatal Services. The post is based at Dr Pixley Ka Isaka Seme Memorial Hospital and is permanent.",
-  "read_first": "Applicants must have a Grade 12/Senior Certificate or equivalent. They must have at least 9 years of experience after registration with the South African Nursing Council. Current registration with SANC is compulsory. A post basic qualification in Neonatal Nursing is required. 5 years of the 9 years must be in Neonatal nursing after obtaining a 1 year post basic qualification in Midwifery and Neonatal Nursing Science.",
-  "duties": [
-   "Coordinate specialised nursing care within set standards",
-   "Manage resource utilisation and supervision",
-   "Communicate effectively with families and teams",
-   "Ensure high-quality care for maternal and child health clients",
-   "Plan and manage training and research programs",
-   "Instil discipline and professionalism among employees",
-   "Develop strategies for quality care and infection control",
-   "Maintain a constructive working environment",
-   "Provide support to nursing services",
-   "Maintain professional growth and ethical standards"
-  ],
-  "requirements": [
-   "Grade 12/Senior Certificate or equivalent",
-   "Basic R425 qualification i.e. Degree/Diploma in nursing or equivalent allowing registration with the South African Nursing Council as a Professional Nurse",
-   "Current registration with the South African Nursing Council as a Professional Nurse",
-   "Post basic qualification in Neonatal Nursing",
-   "At least 9 years appropriate/recognizable experience after registration with SANC as a Professional Nurse",
-   "05 years of the period referred to above must be appropriate/recognisable experience in Neonatal nursing after obtaining the 01 year post basic qualification in the Midwifery and Neonatal Nursing Science",
-   "Current registration with SANC (2026)",
-   "Certificate of service endorsed by HR department from previous and current employer for shortlisted candidates",
-   "Knowledge of Nursing care processes, procedures, nursing statutes and other relevant legal framework such as Nursing Act, Health Act, Occupational Health and Safety Act",
-   "Knowledge of Patient Right Charter, Batho Pele principles, Public Service regulations, Labour Relations Act, Disciplinary code and Grievance procedure",
-   "Financial and budgetary knowledge pertaining to relevant resources under management",
-   "Insight into policies and procedures pertaining to nursing care"
-  ],
+ "problems": [
+  "\"allows registration with the South African Nursing Council as a\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 05 years, 01 year, PLUS, SANC. Explain every requirement in the advert.",
+  "the email pixley.recruitment@kznhealth.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking an Operational Manager Specialty for Neonatal Services. The position is based at Dr Pixley Ka Isaka Seme Memorial Hospital and involves managing and coordinating specialised nursing care within a hospital setting.",
+  "role": "The Operational Manager Specialty will be responsible for coordinating specialised nursing care, managing resources, and ensuring high-quality care for maternal and child health services. They will also oversee training and research initiatives, maintain professional standards, and ensure compliance with quality care and infection prevention protocols.",
+  "requirements": "Applicants must have a Grade 12/Senior Certificate or equivalent. They must also hold a basic R425 qualification, such as a Degree or Diploma in nursing, which allows registration with the South African Nursing Council as a Professional Nurse. Current registration with the South African Nursing Council is required, along with a post basic qualification in Neonatal Nursing. They must have at least 9 years of experience after registration, with 5 of those years in Neonatal nursing after obtaining a 1-year post basic qualification in Midwifery and Neonatal Nursing Science. Shortlisted candidates will need current registration with the South African Nursing Council and a certificate of service endorsed by the HR department from previous and current employers. Knowledge of nursing care processes, legal frameworks, financial management, and leadership skills is also required.",
+  "unclear": "The advert does not specify the exact location beyond the hospital name, nor does it mention the contract length or how to apply if the application is not submitted through the specified methods. It also does not clarify whether the 5 years of Neonatal nursing experience must come after the 1-year post basic qualification or if the 1-year qualification is a separate requirement. The exact process for the pre-entry assessments is not detailed.",
+  "apply": "Applications must be hand delivered to 310 Bhejane Street (Hospital Gate Number 2) Kwamashu or emailed to pixley.recruitment@kznhealth.gov.za. The reference number DPKISMH39/2026 must be included on the Z83 form. Applications must be submitted by 21 December 2026.",
   "documents": [
    "Application for employment form (Z83 Latest Version)",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "Detailed CV",
+   "Certificate of service endorsed by HR department from previous and current employer (for shortlisted candidates)",
+   "Evaluation certificate from the South African Qualifications Authority (SAQA) for foreign qualifications (if applicable)",
+   "Documentary proof of citizenship or work permit (for non-RSA citizens/permanent residents)"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

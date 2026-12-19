@@ -2,47 +2,24 @@
  "id": "PSV-2026-44-243",
  "hash": "19e6b60c6e41450f",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation is hiring a Control Engineering Technologist Grade A in Pretoria Head Office. The role involves managing drawing services and providing technological support for infrastructure projects.",
-  "read_first": "Applicants must have a Bachelor of Technology (BTech) Degree in Engineering or relevant qualification. They need 6 years post-qualification experience. Compulsory registration with Engineering Council of South Africa (ECSA) as a Professional Engineering Technologist (Pr Tech Eng). A valid unexpired driver’s licence is required, except for persons with disabilities.",
-  "duties": [
-   "Manage the Drawing Services sub-directorate, including planning, allocation and quality control of drafting and design work.",
-   "Provide technological support to engineers and associate professionals on infrastructure projects.",
-   "Evaluate and quality-assure technical designs, drawings and specifications.",
-   "Monitor and update technical manuals, standard drawings and drawing office procedures.",
-   "Manage drawing registers, document control and archiving of engineering and as-built drawings.",
-   "Identify and optimise technical solutions using engineering principles.",
-   "Ensure adherence to safety standards.",
-   "Develop, maintain and manage current technologies, including CADD software.",
-   "Provide inputs into budgeting and operational planning.",
-   "Compile and submit reports as required."
-  ],
-  "requirements": [
-   "A Bachelor of Technology (BTech) Degree in Engineering or relevant qualification as recognised by SAQA. 6 years post-qualification experience as an Engineering Technologist.",
-   "Compulsory registration with Engineering Council of South Africa (ECSA) as a Professional Engineering Technologist (Pr Tech Eng).",
-   "Disclosure of a valid unexpired driver’s licence (except for persons with disabilities).",
-   "Experience in providing technological advisory services, including evaluation and quality assurance of technical designs and drawings with specifications.",
-   "Experience in planning and providing technological support to engineers.",
-   "Experience in managing or supervising a drawing office or a team of draughtspersons and technicians, including drawing standards, drawing registers and document control.",
-   "Knowledge of applicable engineering drawing standards and practices (e.g. SANS 10111).",
-   "Practical experience in mentoring graduate interns and training of technical personnel.",
-   "Knowledge of contract administration, project management, and technical drawing and design principles.",
-   "Understanding of procurement processes within the public sector environment.",
-   "Sound financial planning and management capability.",
-   "Knowledge of the National Water Act, Water Services Act, applicable environmental legislation, and the Public Finance Management Act (PFMA)."
-  ],
+ "problems": [
+  "not supported by the advert: The role includes managing technical documentation, maintaining databases, and supervising technical staff. They will contribute to budgeting, report preparation, and the development of technical solutions using engineering principles."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is seeking a Control Engineering Technologist Grade A to work in the Pretoria Head Office. This is a permanent position within the Infrastructure Management division, specifically in the Technical Engineering Support Services Sub-directorate under the Drawing Services team. The role involves managing technical design and drafting processes to support infrastructure projects.",
+  "role": "The Control Engineering Technologist Grade A will oversee the planning, distribution, and quality assurance of drafting and design work. They will provide technical support to engineers and professionals, evaluate and approve technical designs, and ensure compliance with safety and regulatory standards. The role also includes managing technical documentation, maintaining databases, and supervising technical staff. They will contribute to budgeting, report preparation, and the development of technical solutions using engineering principles.",
+  "requirements": "The candidate must hold a Bachelor of Technology (BTech) Degree in Engineering or a related qualification approved by SAQA. They must have at least 6 years of post-qualification experience as an Engineering Technologist. Compulsory registration with the Engineering Council of South Africa (ECSA) as a Professional Engineering Technologist (Pr Tech Eng) is required. A valid unexpired driver’s licence is also mandatory, except for individuals with disabilities. Experience in evaluating technical designs, providing technological support, and managing a drawing office or team is essential. Knowledge of engineering drawing standards like SANS 10111 is necessary. Practical experience in mentoring and training technical personnel is required. Understanding of the National Water Act, Water Services Act, and PFMA is compulsory. Additional advantages include knowledge of contract administration, project management, and CADD software such as AutoCAD.",
+  "unclear": "The advert does not specify the exact location within Pretoria Head Office, the exact nature of the technological advisory services, or the type of projects involved. It also does not mention the contract length, the process for selecting shortlisted candidates, or the specific documents to be included in the application beyond the CV and Z83 form.",
+  "apply": "Applications should be submitted online via the link https://erecruitment.dws.gov.za/. Applicants must include the reference number 211226/08 and use the new Z83 form with a detailed CV. The closing date for applications is 21 December 2026.",
   "documents": [
-   "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

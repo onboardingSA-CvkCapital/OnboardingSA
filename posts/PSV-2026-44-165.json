@@ -2,49 +2,26 @@
  "id": "PSV-2026-44-165",
  "hash": "45af8bdcbe9e5703",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The National Prosecuting Authority is hiring a Human Resources Clerk: Supervisor. The post is based in DPP Cape Town, Western Cape. The role involves managing HR administration and supporting recruitment processes.",
-  "read_first": "Applicants must have a B degree (NQF level 7) or Three-year Diploma (NQF level 6). They must have at least 2 years’ relevant experience in Human Resources Administration.",
-  "duties": [
-   "Administer recruitment and selection.",
-   "Preside as an HR rep for shortlisting and interviews.",
-   "Prepare appointment memorandum.",
-   "Administer the implementation of service benefits.",
-   "Ensure processing of leave on PERSAL.",
-   "Approve transactions on PERSAL.",
-   "Conduct leave inspections and compile report.",
-   "Processing of performance rewards.",
-   "Implementation of labour relations awards.",
-   "Implementation of salary structures and updating of personnel information."
-  ],
-  "requirements": [
-   "An appropriate B degree (NQF level 7) or Three-year Diploma (NQF level 6).",
-   "Minimum 2 years’ relevant experience in Human Resources Administration.",
-   "Demonstrable competency in acting independently, professionally, accountably, and with Credibility.",
-   "Working knowledge of PERSAL.",
-   "Knowledge of legislation and regulations pertaining to public service administration, specifically: the Public Service Act and Regulations, NPA Act, Basic Conditions of Employment Act, Labour Relations Act, Employment Equity Act, Skills Development Act.",
-   "Knowledge of HR information management.",
-   "Computer literacy in MS Word, Excel, Outlook and PowerPoint.",
-   "Excellent administrative skills.",
-   "Good written and verbal communication skills.",
-   "Good planning and organising skills.",
-   "Problem solving skills.",
-   "Sound coordination, administrative skills."
-  ],
+ "problems": [
+  "\"years’ relevant experience in Human Resources Administration. Demonstrable competency in\" is copied from the advert: say it in your own words",
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The National Prosecuting Authority is seeking a Human Resources Clerk: Supervisor to work in DPP Cape Town, Western Cape. This is a permanent position that involves managing various human resources administrative functions within the organisation.",
+  "role": "The Human Resources Clerk: Supervisor will be responsible for administering recruitment and selection processes, presiding as an HR representative during shortlisting and interviews, and preparing appointment memorandums. They will also manage service benefits, process leave on PERSAL, approve transactions on PERSAL, conduct leave inspections, and compile reports. The role includes processing performance rewards, implementing labour relations awards, and ensuring compliance with policies and procedures.",
+  "requirements": "The candidate must hold an appropriate B degree at NQF level 7 or a Three-year Diploma at NQF level 6. They must have a minimum of 2 years’ relevant experience in Human Resources Administration. Demonstrable competency in acting independently, professionally, accountably, and with credibility is required. Knowledge of PERSAL is essential, as well as understanding of legislation and regulations related to public service administration, including the Public Service Act and Regulations, NPA Act, Basic Conditions of Employment Act, Labour Relations Act, Employment Equity Act, and Skills Development Act. The candidate must have knowledge of HR information management and be computer literate in MS Word, Excel, Outlook, and PowerPoint. Excellent administrative skills, good written and verbal communication skills, strong planning and organising abilities, and problem-solving skills are also required. Sound coordination and administrative skills are compulsory.",
+  "unclear": "The advert does not specify the exact location within DPP Cape Town, the contract length, or whether the experience must be gained after obtaining the qualification. It also does not mention the exact number of hours worked per week or the process for shortlisted candidates to submit additional documents.",
+  "apply": "Applicants should email their application to Recruit2026489@npa.gov.za, quoting the reference number RECRUIT 2026/489. The closing date for applications is 22 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": "The National Prosecuting Authority is part of the National Prosecutions Service.",
-  "mistakes": [
-   "Claiming to live in the Western Cape when not. Do not mention where you live. Sending a CV without the reference number. Add RECRUIT 2026/489 to your CV."
   ]
  },
- "draft": null
+ "rules": 6
 }

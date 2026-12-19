@@ -2,42 +2,25 @@
  "id": "PSV-2026-44-23",
  "hash": "44e8a7fc5aab8830",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Cooperative Governance is looking for a Deputy Director: Municipal Employment Practices in Pretoria. The role involves developing policies and supporting municipalities on employment practices.",
-  "read_first": "Applicants must have a 3-Year National Diploma or Bachelor’s Degree in Human Resource Management/Public Administration/Management or equivalent at NQF Level 6/7. They must have 3-5 years’ experience in a related field. A Driver’s License is required. Applications must be sent electronically.",
-  "duties": [
-   "Develop policies for municipal staff systems and procedures.",
-   "Manage consultation with national departments, local government, trade unions and professional bodies.",
-   "Provide technical support to municipalities on employment practices.",
-   "Monitor compliance and assess impact of employment practices.",
-   "Establish systems for reporting on employment practices."
-  ],
-  "requirements": [
-   "A 3-Year National Diploma or Bachelor’s Degree in Human Resource Management/Public Administration/Management or equivalent qualification at NQF Level 6/7 as recognised by SAQA.",
-   "A Degree in Law will be considered as an added advantage. 3-5 years’ experience in a related field.",
-   "Proficient in Microsoft Office Packages (MS Word, MS PowerPoint, MS Teams, MS Excel and Outlook etc.).",
-   "Other: A Driver’s License.",
-   "Extensive Travelling.",
-   "Planning and Organising.",
-   "Problem Solving & Decision Making.",
-   "People Management & Empowerment, Team Leadership.",
-   "Communication (Verbal & Written).",
-   "Client Orientation & Customer Focus, Diversity Management.",
-   "In-depth knowledge of: Policy Development.",
-   "Policy analysis & interpretation."
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Cooperative Governance is seeking a Deputy Director: Municipal Employment Practices to join its team in Pretoria, Gauteng. This is a permanent position that involves developing and managing employment practices across municipal systems.",
+  "role": "The Deputy Director will be responsible for creating policies that set uniform standards for municipal staff employment practices. They will also manage consultations with various stakeholders, provide technical support to municipalities, and ensure compliance with employment regulations. The role includes monitoring the impact of policies and establishing systems for effective oversight reporting.",
+  "requirements": "Applicants must hold a 3-Year National Diploma or Bachelor’s Degree in Human Resource Management, Public Administration, Management, or an equivalent qualification at NQF Level 6 or 7 as recognised by SAQA. A Degree in Law is considered an added advantage. They must have 3-5 years’ experience in a related field. Proficiency in Microsoft Office Packages is required, as well as a Driver’s License. The role demands extensive travelling. Generic competencies include planning and organising, problem solving, people management, communication, and diversity management. Technical competencies require in-depth knowledge of policy development, policy analysis, local government legislation, public administration, and stakeholder management.",
+  "unclear": "The advert does not specify the exact nature of the Driver’s License or whether it must be a specific type. It also does not mention the contract length or how the Z83 form should be completed. The exact responsibilities related to stakeholder management and policy analysis are not fully detailed.",
+  "apply": "Applications must be sent electronically via email to Response6@multilead.co.za, quoting reference number DDMEP04. The closing date is 21 December 2026. Applicants are required to use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

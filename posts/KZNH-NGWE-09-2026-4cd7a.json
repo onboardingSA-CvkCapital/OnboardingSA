@@ -2,48 +2,32 @@
  "id": "KZNH-NGWE-09-2026-4cd7a",
  "hash": "4419014576331264",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Operational Manager Nursing (Primary Health Care) at NGWELEZANA TERTIARY HOSPITAL. The role involves managing nursing operations and ensuring quality care in primary health care services.",
-  "read_first": "Applicants must have a Senior Certificate / Grade 12. They must have a Diploma / Degree in General nursing that allows registration with SANC as a Professional Nurse. Registration with SANC as a Professional Nurse is compulsory. They must have a post-basic qualification in Clinical Nursing Science, Health Assessment, Treatment and Care (Primary Health Care) with a duration of at least one year. They must have a minimum of 9 years of experience in nursing after registration. At least 5 of those years must be in the relevant field after obtaining the one-year post-basic qualification. They must have current SANC receipt.",
-  "duties": [
-   "Ensure effective clinical governance through quality improvement processes.",
-   "Monitor and evaluate primary health care services.",
-   "Analyse health policies and develop implementation strategies.",
-   "Manage staff performance according to department policy.",
-   "Manage complaints and norms and standards initiatives.",
-   "Implement disciplinary code and procedures.",
-   "Manage records and submit monthly reports.",
-   "Ensure facility acquires clean audits.",
-   "Implement disciplinary measures according to labour relations act.",
-   "Reduce the burden of diseases."
-  ],
-  "requirements": [
-   "Senior Certificate / Grade 12.",
-   "Diploma / Degree in General nursing that allows registration with SANC as a Professional Nurse.",
-   "Registration with the SANC as a Professional Nurse.",
-   "Post basic qualification in Clinical Nursing Science, Health Assessment, Treatment and Care (Primary Health Care) with a duration of at least one year.",
-   "Current SANC receipt.",
-   "Minimum of 9 years appropriate/recognizable experience in nursing after registration as a Professional Nurse with the SANC in General Nursing.",
-   "At least 5 years of the period referred to above must be appropriate / recognizable experience after obtaining the one- year post-basic qualification in the relevant field.",
-   "Proof of current and previous working experience endorsed by Human Resource department (certificate of service).",
-   "Applicants must submit confirmation letter of relevant experience from their supervisors in an official letterhead of the employer when they apply.",
-   "Basic Computer Skills.",
-   "In depth understanding of nursing legislation and related legal and ethical nursing practices and how it impacts on service delivery.",
-   "Nursing Act, Health Act."
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 5 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is seeking an Operational Manager Nursing (Primary Health Care) to work at Ngwelezana Tertiary Hospital. This is a permanent position that involves managing and improving primary health care services within the designated service area.",
+  "role": "The Operational Manager Nursing will be responsible for ensuring effective clinical governance through quality improvement processes, including clinical auditing and risk management. They will monitor and evaluate primary health care services, analyse health policies, and develop strategies for service providers. The role also involves managing staff performance, handling complaints, and ensuring compliance with standards and regulations. The individual will also manage records, submit reports, and collaborate with internal and external stakeholders.",
+  "requirements": "The candidate must hold a Senior Certificate or Grade 12 qualification. They must have a Diploma or Degree in General Nursing that allows registration with the South African Nursing Council (SANC) as a Professional Nurse. Registration with SANC is compulsory. A post-basic qualification in Clinical Nursing Science, Health Assessment, Treatment and Care (Primary Health Care) is required, with a duration of at least one year. Proof of current SANC receipt is needed. The candidate must have a minimum of 9 years of appropriate nursing experience after registration as a Professional Nurse with SANC. At least 5 of these years must be in the relevant field after obtaining the one-year post-basic qualification. Proof of previous and current working experience, endorsed by the Human Resource department, is required, along with a confirmation letter from a supervisor on official letterhead. Basic computer skills are compulsory. The candidate must have an in-depth understanding of nursing legislation, including the Nursing Act, Health Act, Occupational Health and Safety Act, Patient Rights Charter, Batho Pele Principles, Public Service Regulations, Disciplinary Code and Procedure, Grievance Procedure, and Performance Management and Development policy. They should also have a basic understanding of human resources and financial policies. Effective communication, teamwork, report writing, leadership, organizational, decision-making, and problem-solving skills are required. Knowledge of diversity management and change management is necessary, along with good interpersonal relations.",
+  "unclear": "The advert does not specify the exact location within Ngwelezana Tertiary Hospital, the exact responsibilities related to clean audits, or the nature of the CARMMA Components. It also does not mention the contract length, whether the experience must come after the qualification, or how the confirmation letter from the supervisor should be formatted.",
+  "apply": "Applications should be sent to The Deputy Director: HRM Tertiary Hospital, either by hand delivering to Private Bag X 20021 EMPANGENI 3880 or by email to The Human Resource Department Ngwelezana Tertiary Hospital. The reference number to quote is NGWE 09 /2026. The closing date is 29 January 2027. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "detailed CV"
-  ],
-  "about_employer": ""
+   "Senior Certificate / Grade 12",
+   "Diploma / Degree in General nursing that allows registration with SANC as a Professional Nurse",
+   "Registration with the SANC as a Professional Nurse",
+   "Post-basic qualification in Clinical Nursing Science, Health Assessment, Treatment and Care (Primary Health Care) with a duration of at least one year",
+   "Current SANC receipt",
+   "Proof of current and previous working experience endorsed by Human Resource department (certificate of service)",
+   "Confirmation letter of relevant experience from their supervisors in an official letterhead of the employer",
+   "Basic Computer Skills"
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

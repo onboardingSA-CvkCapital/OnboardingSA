@@ -2,47 +2,25 @@
  "id": "KZNH-NGWE-06-2026-6155e",
  "hash": "5837e0e43cbac546",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Medical Specialist Grade 1, 2 &3 (Internal Medicine) for Ngwelezane Hospital. The role involves providing specialist care in internal medicine and managing patient care.",
-  "read_first": "Applicants must have a Senior Certificate / Grade 12. They must have an MBChB and be registered with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Internal Medicine. Experience is required for Grades 02 and 03. Grade 03 needs at least ten years relevant experience after registration.",
-  "duties": [
-   "Provide specialist care to patients needing internal medicine services.",
-   "Provide specialist care in outpatient clinics.",
-   "Provide after-hours coverage in Internal Medicine and support junior staff.",
-   "Train undergraduate and postgraduate medical students.",
-   "Support clinical research and CPD activities.",
-   "Conduct regular ward rounds and manage patient care.",
-   "Provide outreach to surrounding District Hospitals.",
-   "Participate in quality improvement programs.",
-   "Set protocols for patient management and procedures.",
-   "Ensure equipment is maintained and functional."
-  ],
-  "requirements": [
-   "Senior Certificate / Grade 12.",
-   "Appropriate qualification for registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Internal Medicine.",
-   "Appropriate tertiary qualification in Health Science (MBChB).",
-   "Initial and current registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Internal Medicine.",
-   "Proof of current and previous working experience endorsed by Human Resource department (certificate of service).",
-   "Applicants must submit confirmation letter of relevant experience from their supervisors in an official letterhead of the employer when they apply.",
-   "Grade 01.",
-   "No experience required Grade 02.",
-   "A minimum of five (05) years relevant experience after registration with the Health Profession Council of South Africa (HPCSA) as a Medical Specialist in Internal Medicine.",
-   "Grade 03.",
-   "A minimum of ten (10) years relevant experience after registration with the Health Profession Council of South Africa (HPCSA) as a Medical Specialist in Internal Medicine.",
-   "Sound clinical concept within the specific domain."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 05 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Medical Specialist Grade 1, 2 &3 in Internal Medicine to work at Ngwelezane Hospital. This is a permanent position that involves providing specialist care to patients and supporting clinical activities within the hospital.",
+  "role": "The Medical Specialist will provide specialist care to patients in the internal medicine domain, including outpatient clinics and after-hours coverage. They will also conduct ward rounds, manage patient care, and support clinical research and training. The role includes outreach to district hospitals, participation in quality improvement programs, and supervision of junior staff and students.",
+  "requirements": "Applicants must have a Senior Certificate or Grade 12. They must hold an appropriate tertiary qualification in Health Science, specifically an MBChB. Registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Internal Medicine is required. For Grade 01, no experience is needed. Grade 02 requires no experience, while Grade 03 needs a minimum of ten years of relevant experience after registration. Proof of current and previous work experience, endorsed by the Human Resource department, is necessary. Applicants must submit a confirmation letter from their supervisor on official letterhead. They must also demonstrate sound clinical knowledge, teamwork, teaching and supervisory skills, and the ability to manage common internal medicine conditions. Good communication and conflict management skills are essential, along with knowledge of public service legislation and policies.",
+  "unclear": "The advert does not specify the exact location within Ngwelezane Hospital, the contract length, or how to apply through the portal. It also does not mention the exact responsibilities for each grade or whether experience must be after registration. The pay range is provided, but no details on how it is structured or when it will be paid are given.",
+  "apply": "Applications should be sent to The Deputy Director: HRM Tertiary Hospital, either by hand delivering to Private Bag X 20021 EMPANGENI 3880 or to The Human Resource Department Ngwelezana Tertiary Hospital. The reference number to quote is NGWE 06/2026. Applications must include the new Z83 form and a detailed CV. The closing date is 29 January 2027.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

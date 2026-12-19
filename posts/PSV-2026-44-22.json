@@ -2,41 +2,26 @@
  "id": "PSV-2026-44-22",
  "hash": "16ade3baa25ec785",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Cooperative Governance is looking for a Deputy Director: Education, Training and Research. The role is based in Pretoria, Gauteng. The position is permanent.",
-  "read_first": "Applicants must have a 3-year Degree/Advanced Diploma in Disaster Management/Development Studies/Social Sciences or equivalent qualification at NQF Level 7 as recognised by SAQA. They must have 3-5 years’ experience in disaster management. A Valid Driver's License is required.",
-  "duties": [
-   "Manage strategic partnerships with the education sector to promote disaster risk management capacity building.",
-   "Maintain disaster management bursary programme to strengthen disaster risk management capacity.",
-   "Coordinate implementation of the National Disaster Risk Management Research Agenda.",
-   "Develop and implement disaster management training programme."
-  ],
-  "requirements": [
-   "A 3-year Degree/Advanced Diploma in Disaster Management/Development Studies/Social Sciences or equivalent qualification at NQF Level 7 as recognised by SAQA. 3-5 years’ experience in disaster management.",
-   "Proficient in Microsoft Office Packages (MS Word, MS PowerPoint, MS Teams, MS Excel and Outlook etc.).",
-   "A Valid Driver's License.",
-   "Extensive Travelling.",
-   "Planning and Organising.",
-   "Problem Solving & Decision Making.",
-   "People Management & Empowerment, Team Leadership.",
-   "Communication (Verbal & Written), Project Management.",
-   "Client Orientation & Customer Focus, Diversity Management.",
-   "In-depth knowledge of: Policy and legislation relevant to the disaster risk management function in South Africa.",
-   "Public Service Act and Regulations.",
-   "Project management methodologies."
-  ],
+ "problems": [
+  "\"strategic partnerships with the education sector to promote disaster risk\" is copied from the advert: say it in your own words",
+  "\"equivalent qualification at NQF Level 7 as recognised by SAQA.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Cooperative Governance is seeking a Deputy Director for Education, Training and Research to join its team in Pretoria, Gauteng. This is a permanent position that involves managing initiatives related to disaster risk management and capacity building within the education sector.",
+  "role": "The Deputy Director will be responsible for managing strategic partnerships with the education sector to promote disaster risk management capacity building. They will also oversee the disaster management bursary programme, coordinate the implementation of the National Disaster Risk Management Research Agenda, and manage the development and implementation of the disaster management training programme.",
+  "requirements": "The candidate must hold a 3-year Degree/Advanced Diploma in Disaster Management, Development Studies, Social Sciences, or an equivalent qualification at NQF Level 7 as recognised by SAQA. They must have 3-5 years’ experience in disaster management. Proficiency in Microsoft Office Packages is required, as well as a Valid Driver's License. Extensive travelling is also required. Generic competencies include planning and organising, problem solving, people management, communication, project management, client orientation, and diversity management. Technical competencies include in-depth knowledge of policy and legislation related to disaster risk management, the Public Service Act and Regulations, project management methodologies, education, training, and research, as well as skills development legislation and acts.",
+  "unclear": "The advert does not specify the exact nature of the travel required or the extent of the travel. It also does not mention the contract length or whether the position is subject to any performance management processes. The exact responsibilities related to the disaster management bursary programme are not fully explained.",
+  "apply": "Applications must be sent electronically via email to dcog23@tttrecruitment.co.za with the reference number DD-ETS/03 quoted. The new Z83 form should be used, and a detailed CV must be attached. The closing date for applications is 21 December 2026.",
   "documents": [
    "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

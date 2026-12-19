@@ -2,43 +2,24 @@
  "id": "AECI-2438",
  "hash": "989d31d8bc4605fd",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "AECI is looking for an Approvals Coordinator based in Modderfontein, Gauteng. The role involves supporting the execution and maintenance of global product approvals and certifications for the company's electronic and software products.",
-  "read_first": "Applicants must have a degree in Business Administration, Engineering, Technical Administration, Project Management, or a related field. They must have 2-5 years' experience in a project coordination, technical administration, compliance administration, or approvals support role.",
-  "duties": [
-   "Support product approval and certification projects globally.",
-   "Coordinate with external testing labs and certification bodies.",
-   "Maintain approval documentation and records.",
-   "Act as a link between internal teams and external providers.",
-   "Support compliance team with certification schedules.",
-   "Compile and organize approval documents.",
-   "Store technical files and certificates according to company procedures.",
-   "Update approval databases and tracking tools.",
-   "Prepare application packages for certification submissions.",
-   "Support new approval applications and updates."
-  ],
-  "requirements": [
-   "Degree in Business Administration, Engineering, Technical Administration, Project Management, or a related field.",
-   "Minimum 2-5 years' experience in a project coordination, technical administration, compliance administration, or approvals support role.",
-   "Experience working with technical documentation and external service providers is advantageous.",
-   "Exposure to product certification, regulatory approvals, quality assurance, or engineering environments would be beneficial.",
-   "Strong organisational and planning skills.",
-   "Excellent administrative and document management capabilities.",
-   "Strong attention to detail and accuracy.",
-   "Good written and verbal communication skills.",
-   "Ability to manage multiple activities simultaneously and meet deadlines.",
-   "Ability to work effectively with both technical and non-technical stakeholders.",
-   "Professional, customer-focused approach when interacting with internal and external partners."
-  ],
-  "documents": [],
-  "about_employer": ""
+ "problems": [
+  "\"the execution and maintenance of global product approvals and certifications\" is copied from the advert: say it in your own words",
+  "\"support multiple product approval and certification projects across global markets.\" is copied from the advert: say it in your own words",
+  "\"2-5 years' experience in a project coordination technical administration compliance\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "AECI is seeking an Approvals Coordinator to work in Modderfontein, Gauteng. The role involves supporting the execution and maintenance of global product approvals and certifications for the company's electronic and software products. The position requires coordination of approval activities and management of certification documentation.",
+  "role": "The Approvals Coordinator will support multiple product approval and certification projects across global markets. They will coordinate activities with external testing laboratories, certification bodies, and homologation partners. The role also involves maintaining approval documentation, submissions, reports, and certification records. The person will act as an administrative and coordination link between internal project teams and external approval service providers. They will support the Product Compliance & Certification team in meeting certification schedules and project milestones. The role includes compiling, organizing, and maintaining approval documentation required for certification submissions.",
+  "requirements": "The advert requires a degree in Business Administration, Engineering, Technical Administration, Project Management, or a related field. Applicants must have a minimum of 2-5 years' experience in a project coordination, technical administration, compliance administration, or approvals support role. Experience working with technical documentation and external service providers is considered an advantage. Exposure to product certification, regulatory approvals, quality assurance, or engineering environments is also an advantage. The role demands strong organisational and planning skills, excellent administrative and document management capabilities, strong attention to detail and accuracy, good written and verbal communication skills, the ability to manage multiple activities simultaneously and meet deadlines, and the ability to work effectively with both technical and non-technical stakeholders. A professional and customer-focused approach is essential when interacting with internal and external partners.",
+  "unclear": "The advert does not specify the exact salary, the exact location within Modderfontein, the contract length, or the process for applying. It also does not mention whether experience must come after the qualification, the number of hours per week, or the specific tools or software used for managing approval databases and tracking tools.",
+  "apply": "Applicants should apply through the official AECI advert. The reference number, email address, and physical address are not provided in the advert, so interested candidates should contact AECI directly for further details on how to apply.",
+  "documents": []
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

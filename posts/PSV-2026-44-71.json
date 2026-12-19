@@ -1,46 +1,29 @@
 {
  "id": "PSV-2026-44-71",
- "hash": "f56a682d454412ba",
+ "hash": "1f1b7835c38034e7",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Forestry, Fisheries and the Environment is hiring a Chief Director: Environmental Knowledge and Information in Pretoria. This is a permanent post.",
-  "read_first": "Applicants must have an undergraduate qualification in Environmental Science/Natural Science or relevant qualification on NQF 7. They must have 5 years of senior managerial experience. They must complete the Senior Management Pre-entry Programme as endorsed by the National School of Government (NSG) before appointment.",
-  "duties": [
-   "Provide leadership for the Chief Directorate.",
-   "Ensure spatial information is available for sustainable development.",
-   "Ensure environmental information informs decision-making.",
-   "Improve environmental knowledge management.",
-   "Manage Integrated Environmental Management (IEM) instruments."
-  ],
-  "requirements": [
-   "Undergraduate qualification in Environmental Science/Natural Science or relevant qualification on NQF 7. 5 years of senior managerial experience.",
-   "Successful completion of the Senior Management Pre-entry Programme as endorsed by the National School of Government (NSG).",
-   "Leadership and management.",
-   "Problem solving.",
-   "Strategic Planning.",
-   "Programme and project management.",
-   "Change management.",
-   "Sound research and analytical skills.",
-   "Good interpersonal skills.",
-   "Coordination and stakeholder liaison.",
-   "Financial management.",
-   "Service delivery."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 5 years, NSG. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Forestry, Fisheries and the Environment is seeking a Chief Director: Environmental Knowledge and Information to join its team in Pretoria, Gauteng. This is a permanent position that involves leading and managing environmental knowledge and information to support sustainable development and policy-making.",
+  "role": "The Chief Director will provide strategic leadership to ensure the effective management and coordination of the Chief Directorate. They will oversee the availability and use of high-quality spatial information to inform policy and interventions. The role also involves enhancing environmental knowledge management, managing Integrated Environmental Management instruments, and ensuring that decisions are based on reliable and up-to-date environmental data.",
+  "requirements": "Applicants must hold an undergraduate qualification in Environmental Science, Natural Science, or a related field at NQF 7, as recognised by SAQA. They must have at least five years of experience in a senior managerial role within the relevant field. Completion of the Senior Management Pre-entry Programme by the National School of Government is mandatory. Required skills include leadership and management, problem-solving, strategic planning, programme and project management, change management, research and analytical skills, interpersonal skills, coordination, stakeholder liaison, financial management, and service delivery. Advanced knowledge in environmental quality and protection, information and knowledge management, report writing, presentation techniques, outreach methods, spatial information management, business planning, policy development, research methodologies, legislation, and education is necessary. Applicants must demonstrate proven leadership, integrity, ethical conduct, and the ability to manage teams and resolve conflicts.",
+  "unclear": "The advert does not specify the exact responsibilities of the role beyond what is stated, nor does it clarify the process for submitting the required documents for the pre-entry assessments. It also does not state whether the five years of experience must be post-qualification or if foreign qualifications require additional steps beyond SAQA evaluation. The exact nature of the technical exercises and psychometric assessments is not provided. Additionally, the advert does not mention the contract length or the specific criteria for the equity plan.",
+  "apply": "Interested applicants should apply online via the link: https://erecruitment.environment.gov.za/. They must use the reference number RCSM41/2026 and complete the Z83 form with a detailed CV and at least three contactable references. Applications must be submitted by 16:00 on 28 December 2026. Shortlisted candidates will need to provide certified copies of qualifications, identity documents, and a driver’s license on the day of the interview.",
   "documents": [
-   "Z83 form",
    "detailed CV",
+   "three contactable references",
    "certified copies of qualifications",
    "identity document",
    "driver’s license"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

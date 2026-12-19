@@ -2,48 +2,25 @@
  "id": "KZNH-OTH-CHC-09-2026-57f4f",
  "hash": "fdc9f62a60fc9f0b",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional nurse. The post is based in OTHOBOTHINI CHC, KwaZulu-Natal. The job involves providing nursing care and supporting quality healthcare services.",
-  "read_first": "Applicants must have Matric / Grade 12. They must have a Diploma/ Degree in Nursing (Registered Nurse). They must have South African Nursing Council (SANC) Registration Certificate as a Registered Nurse. They must have Annual Practicing Certificate (APC) with SANC 2026. They must be African males.",
-  "duties": [
-   "Demonstrate understanding of nursing legislation and legal practices.",
-   "Perform clinical nursing practice according to nursing standards.",
-   "Promote quality nursing care.",
-   "Provide nursing care to improve service delivery.",
-   "Participate in data management.",
-   "Participate in CCMDD programme and other community treatment models.",
-   "Ensure clinical interventions including medication and patient observation.",
-   "Promote patient health through education and awareness.",
-   "Create and maintain accurate client records.",
-   "Implement infection prevention and control standards."
-  ],
-  "requirements": [
-   "13™ Cheque.",
-   "Matric / Grade 12.",
-   "Diploma/ Degree in Nursing (Registered Nurse).",
-   "Annual Practicing Certificate (APC) with SANC 2026.",
-   "South African Nursing Council (SANC) Registration Certificate as a Registered Nurse.",
-   "PROFESSIONAL NURSE GRADE 1.",
-   "PROFESSIONAL NURSE GRADE 2.",
-   "E A minimum of 10 years appropriate/recognizable experience in nursing after registration as a Registered Nurse with SANC.",
-   "Knowledge of SANC rules and regulations.",
-   "Knowledge of Nursing Care processes and procedures.",
-   "Ability to function well within a team.",
-   "Good communication, interpersonal, conflict handling, counselling, decision making and problem solving skills."
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Professional nurse (grade 1 or 2) to work at OTHOBOTHINI CHC. The role involves providing nursing care and supporting the delivery of health services in a permanent capacity.",
+  "role": "The nurse will perform clinical nursing practice in line with institutional standards and nursing legislation. They will promote quality care, maintain accurate client records, and participate in data management processes. The role also includes implementing infection prevention measures, supporting community-based treatment models, and ensuring proper use of resources.",
+  "requirements": "Applicants must have Matric / Grade 12 and a Diploma/ Degree in Nursing with registration as a Registered Nurse. They must also hold an Annual Practicing Certificate (APC) with SANC 2026 and a South African Nursing Council (SANC) Registration Certificate. For grade 1, no experience is required. For grade 2, a minimum of 10 years of appropriate nursing experience after registration is needed. Knowledge of SANC rules and regulations, nursing care processes, and good communication and interpersonal skills are compulsory. Empathy, counselling, and decision-making skills are also required. The advert does not specify whether experience must come after registration or mention working hours.",
+  "unclear": "The advert does not state the exact location within OTHOBOTHINI CHC, the contract length, or specific working hours. It also does not mention how to apply through an official portal, though it provides an email and address for submission. The reference number, email, and address are provided, but the exact application process beyond using the Z83 form and attaching a CV is unclear.",
+  "apply": "Applications should be hand-delivered to the Othobothini CHC HR Department near Msiyane High School, JOZINI 3969, or emailed to ASIBE MEALTH KZN. The reference number to quote is OTH CHC 09/2026. The closing date is 8 January 2027. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

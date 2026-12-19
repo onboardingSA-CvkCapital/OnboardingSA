@@ -3,38 +3,21 @@
  "hash": "85ebebcdbf836c07",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Standard Bank is hiring a Customer Liaison Officer in Mfuleni. The role involves providing branch reception services and ensuring customers are directed to the correct area for assistance.",
-  "read_first": "Applicants must have a secondary school qualification. They need 1-2 years of experience in branch banking and administrative work. No specific registration is required.",
-  "duties": [
-   "Welcome customers at the branch.",
-   "Identify customer needs.",
-   "Record customer information.",
-   "Monitor customer requests.",
-   "Direct customers to the right area.",
-   "Maintain high ethical standards.",
-   "Provide assistance to customers.",
-   "Keep records of customer interactions.",
-   "Follow procedures for query management.",
-   "Ensure customer needs are met."
-  ],
-  "requirements": [
-   "Client Coverage: Personal and Private Banking.",
-   "Experience Required: 1-2 years.",
-   "Branch banking and administrative experience, exposure to enquiries and query management.",
-   "Type of Qualification: Secondary/High school/A levels/Matric.",
-   "Field of Study: Not applicable.",
-   "Behavioural Competencies: Documenting Facts, Embracing Change, Following Procedures, Interacting with People, Interpreting Data, Managing Tasks, Meeting Timescales, Producing Output, Showing Composure, Team Working, Thinking Positively, Upholding Standards.",
-   "Technical Competencies: Banking Process & Procedures, Client Servicing, Customer Reception and Channelling, Product Knowledge (Consumer Banking)"
-  ],
-  "documents": [],
-  "about_employer": ""
+ "problems": [
+  "\"documenting facts embracing change following procedures interacting with people interpreting\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Standard Bank is seeking a Customer Liaison Officer to work in Mfuleni. The role involves providing a branch reception function, focusing on identifying customer needs and ensuring they are directed to the appropriate area for assistance. The position requires maintaining high standards of integrity and ethical behaviour.",
+  "role": "The Customer Liaison Officer will be responsible for welcoming customers, understanding their needs, and guiding them to the correct department for support. They will also record and monitor customer interactions, ensuring that all queries are handled efficiently. The role includes maintaining a professional and courteous attitude while adhering to the bank's policies and procedures.",
+  "requirements": "Applicants must have 1-2 years of experience in branch banking and administrative roles, with exposure to managing customer enquiries and queries. A secondary school qualification, such as Matric, is required. The role demands strong behavioural competencies including documenting facts, embracing change, following procedures, interacting with people, interpreting data, managing tasks, meeting timescales, producing output, showing composure, team working, and thinking positively. Technical competencies required include knowledge of banking processes and procedures, client servicing, customer reception and channelling, and product knowledge in consumer banking. Upholding standards is also essential.",
+  "unclear": "The advert does not specify the exact province, salary amount, or closing date. It also does not mention the contract length or how to apply. Readers should check the official advert for these details.",
+  "apply": "Applicants should apply through the official Standard Bank advert. The reference number, email address, and address are not provided in the advert.",
+  "documents": []
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

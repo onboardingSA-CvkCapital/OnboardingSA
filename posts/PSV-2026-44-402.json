@@ -2,53 +2,27 @@
  "id": "PSV-2026-44-402",
  "hash": "ac04a973a93b01e8",
  "model": "qwen3:8b",
- "written": "2026-12-15",
+ "written": "2026-12-19",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: At least 4 years appropriate /recognizable experience in Nursing after registration as a Professional Nurse with SANC in General Nursing.",
-  "not supported by the advert: At least 14 years appropriate/recognizable experience in nursing after registration as a Professional Nurse with SANC in General Nursing.",
-  "not supported by the advert: At least 10 years of the period referred to above must be appropriate /recognizable experience in the specialty after obtaining the 1 year post basic qualification in the relevant specialty.",
-  "not supported by the advert: Degree/Diploma in General Nursing allows registration with SANC as a Professional Nurse.",
-  "not supported by the advert: 1 Year post basic /post graduate qualification in Midwifery and Neonatal Nursing Science (Advanced Midwifery)."
+  "\"experience in nursing after registration as a Professional Nurse with\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 10 years. Explain every requirement in the advert.",
+  "the email UthukelaDistrictHealth.HRJobapplication@kznhealth.gov.za. is not in the advert"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring Professional Nurse (Specialty) - Advanced Midwife posts. These are permanent roles based in Uthukela District Office. The job involves improving maternal and child health through nursing care and programs.",
-  "read_first": "Applicants must have Grade 12. They must have current registration with the South African Nursing Council. They must have at least 4 years experience as a General Nurse. They must have at least 14 years experience in nursing after registration as a Professional Nurse with SANC in General Nursing.",
-  "duties": [
-   "Reduce infant, under-five, and maternal mortality.",
-   "Improve women’s health.",
-   "Provide high-quality nursing care to maternal clients.",
-   "Implement CARMA, ESMOE, KINC, Helping Babies Breathe, and IMCI programs.",
-   "Implement BANC and antenatal care programs.",
-   "Manage and integrate HAST programs.",
-   "Supervise resources.",
-   "Provide training and research on maternal and child health.",
-   "Encourage discipline and professionalism.",
-   "Ensure compliance with quality and infection control programs."
-  ],
-  "requirements": [
-   "Current registration with South African Nursing Council.",
-   "At least 4 years experience as a General Nurse.",
-   "At least 14 years experience in nursing after registration as a Professional Nurse with SANC in General Nursing.",
-   "Grade 12 Certificate.",
-   "Degree or Diploma in General Nursing. 1 Year post basic /post graduate qualification in Midwifery and Neonatal Nursing Science (Advanced Midwifery).",
-   "Knowledge of nursing care processes and procedures.",
-   "Knowledge of Nursing Act and other legal frameworks.",
-   "Knowledge of Occupational Health and Safety Act.",
-   "Knowledge of Patients’ Rights Charter.",
-   "Knowledge of Batho Pele principles.",
-   "Knowledge of Public Service Regulations.",
-   "Knowledge of Labour Relations Act."
-  ],
+  "intro": "The Department of Health in KwaZulu-Natal is seeking three Professional Nurse (Specialty) - Advanced Midwife positions to be based at the Uthukela District Office. These are permanent roles focused on improving maternal and child health through specialized nursing care and program implementation.",
+  "role": "The successful candidate will be responsible for implementing initiatives aimed at reducing infant, under-five, and maternal mortality. They will also focus on improving women’s health and ensuring high-quality nursing care for clients accessing maternal services. This includes managing antenatal care programs, integrating health programs into maternity units, and maintaining compliance with quality and infection control standards. The role also involves coordinating training and research, supporting nursing services, and fostering a professional work environment.",
+  "requirements": "Applicants must have a Grade 12 Certificate and a Degree or Diploma in General Nursing, which allows registration with the South African Nursing Council. They must have at least 14 years of appropriate experience in nursing after registration as a Professional Nurse with SANC in General Nursing. Of these 14 years, at least 10 must be in the specialty area, specifically in Midwifery and Neonatal Nursing Science, following a 1-year post-basic qualification in the relevant specialty. Current registration with the South African Nursing Council is compulsory. Knowledge of nursing care processes, legal frameworks, and public service regulations is required. Computer skills in basic programs are also needed. Experience in managing resources and leading teams within the public sector is essential.",
+  "unclear": "The advert does not specify the exact location within Uthukela District Office, the exact salary amount, or the contract length. It also does not clarify whether the 14 years of experience must come after the qualification or if it includes the qualification period. The process for applying through Siyathesha waya eservices is not detailed. Additionally, the email address UthukelaDistrictHealth.HRJobapplication@kznhealth.gov.za is not listed in the advert and may be incorrect.",
+  "apply": "Applications should be sent to The Human Resource Manager at Uthukela Health District Office, either by post to Private Bag X9958, Ladysmith, 3370, hand-delivered to 32 Lyell Street, Ladysmith, 3370, or emailed to UthukelaDistrictHealth.HRJobapplication@kznhealth.gov.za. The reference number UTHUK 11/2026 must be included on the application form. Applications must be submitted by 23 December 2026.",
   "documents": [
    "Application for Employment form (Z83)",
    "Detailed Curriculum Vitae"
-  ],
-  "about_employer": ""
+  ]
  },
- "rules": 4
+ "rules": 6
 }

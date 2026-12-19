@@ -3,48 +3,24 @@
  "hash": "ab1d8037acb9054b",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Occupational Therapy Technician. The post is based in Manguzi Hospital and is permanent.",
-  "read_first": "Applicants must have Grade 12 or Senior Certificate. They must be registered with HPCSA as an Occupational Therapy Technician. They must have at least 10 years of relevant experience after registration. A valid driver's license is essential.",
-  "duties": [
-   "Assist with OT intervention in inpatient and outpatient departments.",
-   "Screen and assess clients who need OT treatment.",
-   "Treat clients according to treatment plans.",
-   "Render OT treatment for physical, psychiatric and pediatric patients.",
-   "Provide adult and pediatric rehabilitation.",
-   "Do neurological and orthopedic rehabilitation.",
-   "Do upper-limb rehabilitation and functional retraining.",
-   "Assess and intervene in Activities of Daily Living under OT supervision.",
-   "Fabricate, fit and maintain splints and assistive devices.",
-   "Issue assistive devices."
-  ],
-  "requirements": [
-   "Grade 12 / Senior Certificate plus an appropriate qualification with duration of at least 2 years, or prescribed in-service training of at least 2 years, that allows registration with HPCSA as an Occupational Therapy Technician.",
-   "Current registration with HPCSA as an Occupational Therapy Technician.",
-   "Grade 2: Minimum 10 years appropriate / recognizable experience after registration.",
-   "Knowledge of Community-Based Rehabilitation (CBR) and Primary Health Care services.",
-   "Knowledge of relevant Health and Safety Act.",
-   "Knowledge of OT scope of practice for OTT - work under supervision of an Occupational Therapist.",
-   "Good verbal and written communication skills.",
-   "Good interpersonal relations.",
-   "Problem solving skills and innovative skills.",
-   "Good report writing skills.",
-   "Ability to work within a multidisciplinary team approach.",
-   "Ability to perform basic quality assurance tests.",
-   "Computer literacy.",
-   "Valid driver's license is essential."
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: OTT. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is seeking an Occupational Therapy Technician to work at Manguzi Hospital. This is a permanent position that involves providing support to patients through various therapeutic interventions under the supervision of an Occupational Therapist.",
+  "role": "The Occupational Therapy Technician will assist in delivering occupational therapy services to patients, including screening, assessing, and treating individuals with physical, psychiatric, and pediatric needs. They will also fabricate and maintain assistive devices, educate patients and caregivers, and participate in group therapy sessions. The role requires working closely with a multidisciplinary team and following the scope of practice for an Occupational Therapy Technician.",
+  "requirements": "Applicants must hold a Grade 12 certificate or Senior Certificate along with a qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as an Occupational Therapy Technician. The qualification must have a duration of at least 2 years. Current registration with HPCSA as an Occupational Therapy Technician is compulsory. Experience requirements include less than 10 years of relevant experience for Grade 1 and a minimum of 10 years for Grade 2. Knowledge of Community-Based Rehabilitation (CBR) and Primary Health Care services is required. Applicants must also understand the Health and Safety Act and the scope of practice for an Occupational Therapy Technician, which involves working under the supervision of an Occupational Therapist. Good verbal and written communication skills, interpersonal relations, problem-solving abilities, and report writing skills are essential. Computer literacy is required. A valid driver's license is essential for conducting home visits, outreach, and community work.",
+  "unclear": "The advert does not specify the exact location within Manguzi Hospital, the exact nature of the clinical load, or the type of experience required for Grade 1 and Grade 2. It also does not mention the contract length, the process for applying through the official advert, or whether the 2 years of qualification duration must be completed before registration with HPCSA.",
+  "apply": "To apply, follow the instructions provided in the official advert (PDF). The reference number to quote is MAN13/2026. Applicants should use the new Z83 form and attach a detailed CV. The closing date for applications is 6 December 2027.",
   "documents": [
-   "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

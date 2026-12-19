@@ -1,48 +1,26 @@
 {
  "id": "KZNH-PHC01-2026-b4ad7",
- "hash": "fd7a6d36e9734dc0",
+ "hash": "2a60fefbc2161274",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Assistant Manager Nursing (PHC) at Benedictine Hospital. The role involves managing nursing and health care services in a primary health care setting.",
-  "read_first": "Applicants must have a Grade 12 or Senior Certificate. They must have a Degree or Diploma in General Nursing and Midwifery plus 1 year post basic qualification in Primary Health Care. They must be registered with South Africa Nursing Council as a Professional Nurse and Midwife. They must have a minimum of 09 years appropriate experience after registration, with 5 years in Primary Health Care and 3 years at management level. They must also have a Diploma or Degree in Health Service Management.",
-  "duties": [
-   "Manage nursing and health care services in PHC.",
-   "Manage infection prevention and control.",
-   "Manage on-call nursing and night duty services.",
-   "Develop and implement clinical policies.",
-   "Develop and implement improvement plans.",
-   "Maintain client satisfaction through quality service.",
-   "Ensure staff development and performance.",
-   "Use resources effectively in the department.",
-   "Monitor and evaluate all programs.",
-   "Ensure PHC facilities meet ICRM and OHSC standards."
-  ],
-  "requirements": [
-   "Grade 12 or Senior Certificate.",
-   "Degree / Diploma in General Nursing and Midwifery plus 1 year post basic qualification in Primary Health Care.",
-   "Registration with South Africa Nursing Council as a Professional Nurse and midwife.",
-   "Current registration as a Professional Nurse with SANC.",
-   "Minimum of 09 years appropriate experience after registration as a Professional Nurse and Midwife, with the SANC.",
-   "Six (5) years of the period referred to above must be appropriate experience after obtaining a 1 year post basic qualification in Primary Health Care.",
-   "Atleast three (3) years of the period referred to above must be appropriate experience at management level.",
-   "Diploma/Degree in Health Service Management.",
-   "Valid code 8 or 10 drivers’ licence.",
-   "In depth knowledge of nursing legislation and related legal and ethical practices.",
-   "In depth knowledge of Primary Health care protocols and guidelines.",
-   "Basic understanding and knowledge of HR and financial policies."
-  ],
+ "problems": [
+  "\"Use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking an Assistant Manager Nursing (PHC) to work at Benedictine Hospital. This is a permanent position that involves managing nursing and health care services within a primary health care setting.",
+  "role": "The Assistant Manager Nursing (PHC) will oversee the delivery of high-quality nursing and health care services. This includes managing infection prevention, quality management, and on-call nursing services. They will also be responsible for developing and implementing clinical policies, staff development, and ensuring compliance with health and safety standards.",
+  "requirements": "The candidate must have a Grade 12 or Senior Certificate. They need a Degree or Diploma in General Nursing and Midwifery, along with 1 year of post-basic qualification in Primary Health Care. Registration with the South Africa Nursing Council as a Professional Nurse and Midwife is required, as well as current registration as a Professional Nurse with SANC. A minimum of 09 years of appropriate experience after registration is needed, with at least 5 years of that experience coming after obtaining the 1 year post-basic qualification in Primary Health Care. Additionally, at least 3 years of the 09 years must be at a management level. A Diploma or Degree in Health Service Management is also required. A valid code 8 or 10 drivers’ licence is necessary. The role demands in-depth knowledge of nursing legislation, primary health care protocols, and HR and financial policies. Good communication, report writing, conflict management, and interpersonal skills are essential.",
+  "unclear": "The advert does not specify the exact location within KwaZulu-Natal, the contract length, or how to apply through the official portal. It also does not mention whether the 09 years of experience must come after the qualification or if there are any specific benefits or pay details beyond the stated salary.",
+  "apply": "Applicants should hand deliver their application to Benedictine Hospital, Vryheid main road Nongoma 3950. The reference number to quote is PHC01/2026. The closing date is 29 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

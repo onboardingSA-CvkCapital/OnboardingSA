@@ -2,50 +2,23 @@
  "id": "PSV-2026-44-101",
  "hash": "6018ab244ebab6f4",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Higher Education and Training is looking for a State Accountant (Financial Accounting) in East London. The role involves managing financial records, payments, and ensuring compliance with financial regulations.",
-  "read_first": "Applicants must have a National Senior Certificate or equivalent, plus a National Diploma or bachelor’s degree in Accounting or a related field. They must have at least 2 to 3 years of relevant experience. A valid driver’s license is compulsory.",
-  "duties": [
-   "Provide payroll and salary administration service.",
-   "Provide expenditure and general payments services.",
-   "Provide cash and revenue management services.",
-   "Provide asset liability and debt management.",
-   "Provide bookkeeping and financial accounting services.",
-   "Supervise human resources/staff.",
-   "Develop staff and compile monthly reports.",
-   "Monitor appointments and salary payments.",
-   "Monitor establishment and implementation of policies.",
-   "Apply financial management legislation, regulations, policies and approved accounting procedures."
-  ],
-  "requirements": [
-   "A National Senior Certificate /an equivalent qualification in (NQF level 4) plus an appropriate National Diploma (NQF Level 6) or bachelor’s degree (NQF Level 7) in Accounting, Financial Management, Accounting Sciences, Cost and Management Accounting or a relevant qualification.",
-   "At least 2 to 3 years' relevant experience in management accounting, budgeting or financial management.",
-   "A valid driver’s license.",
-   "Knowledge of financial functions, practices as well as the ability to capture data, operate computer and collate financial statistics.",
-   "Knowledge of financial accounting procedure, methods and principle established for the processing of specific salary/financial transactions.",
-   "Knowledge of the Public Service financial legislations, procedures and Treasury Regulations (PFMA, DORA, PSA, PSR, PPPFA, Treasury Regulations Financial Manual and applicable public-sector financial management prescripts).",
-   "Computer skills.",
-   "Planning and organizing.",
-   "Good verbal and written communication.",
-   "Ability to perform routine tasks.",
-   "Ability to operate office equipment.",
-   "Flexibility."
-  ],
-  "documents": [
-   "Z83 form",
-   "CV",
-   "certified copies of qualifications",
-   "other relevant documents"
-  ],
-  "about_employer": ""
+ "problems": [
+  "\"(NQF Level 6) or bachelor’s degree (NQF Level 7) in\" is copied from the advert: say it in your own words",
+  "the email RECRUITMENT@EC.CETC.EDU.ZA. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Higher Education and Training is seeking a State Accountant (Financial Accounting) to work in Community Education and Training, based in Admin Hub (East London) in the Eastern Cape. This is a permanent position that involves managing financial processes and ensuring compliance with relevant financial regulations.",
+  "role": "The State Accountant will handle payroll and salary administration, manage expenditure and payments, oversee cash and revenue management, and maintain asset liability and debt records. They will also perform bookkeeping and financial accounting tasks, supervise staff, and develop reports. The role includes monitoring appointments and salary payments, implementing policies, and ensuring compliance with financial legislation. The individual will also liaise with other units to resolve accounting queries and manage staff development and performance.",
+  "requirements": "Applicants must hold a National Senior Certificate or equivalent (NQF level 4), along with a National Diploma (NQF Level 6) or bachelor’s degree (NQF Level 7) in Accounting, Financial Management, Accounting Sciences, Cost and Management Accounting, or a relevant field. They must have at least 2 to 3 years of experience in management accounting, budgeting, or financial management. Knowledge of financial management systems is an added advantage. A valid driver’s license is required. Candidates should have knowledge of financial functions, practices, data capture, computer operation, and financial statistics. They must also understand financial accounting procedures, methods, and principles for processing salary and financial transactions. Familiarity with Public Service financial legislations, such as PFMA, DORA, PSA, PSR, PPPFA, Treasury Regulations, and Financial Manual is necessary. Computer skills, planning, organizing, verbal and written communication, accuracy, and problem-solving abilities are essential.",
+  "unclear": "The advert does not specify the exact location within East London, the number of hours worked per week, or the contract length. It also does not mention the exact responsibilities related to security clearance or the nature of the personnel suitability checks. The advert does not state whether the experience must be in a specific sector or if it must be in a public service environment.",
+  "apply": "Applications should be submitted to Eastern Cape CET College, Border Training Centre, 10 Mfaxa street, NU1 Mdantsane, East London, Eastern Cape, 5219, or by email to RECRUITMENT@EC.CETC.EDU.ZA. The reference number must be included, which can be found in the official advert and starts with ECCET. Applications must be sent by 11:00 on 29 December 2026. All applications must include a completed Z83 form and a detailed CV with at least three contactable references.",
+  "documents": []
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

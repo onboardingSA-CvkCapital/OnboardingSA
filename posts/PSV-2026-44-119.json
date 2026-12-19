@@ -2,48 +2,26 @@
  "id": "PSV-2026-44-119",
  "hash": "19735df155979b91",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Land Reform and Rural Development is hiring a Senior Project Officer in Mbombela, Mpumalanga. The role involves managing land claims and supporting rural development projects.",
-  "read_first": "Applicants must have a Bachelor’s Degree or National Diploma at NQF Level 6 in relevant fields. They must have at least 2 years’ experience in land reform. A valid driver’s license is required.",
-  "duties": [
-   "Investigate restitution claims.",
-   "Gather oral and documentary evidence.",
-   "Compile research reports.",
-   "Verify claim beneficiaries.",
-   "Compile family trees.",
-   "Compile verification reports.",
-   "Negotiate claim settlements.",
-   "Conduct claim options.",
-   "Resolve claims.",
-   "Prepare terms of reference."
-  ],
-  "requirements": [
-   "A Grade 12 Certificate.",
-   "Bachelor’s Degree/National Diploma in Agriculture/Development Studies/Social Science/Law (NQF Level 6) or related equivalent qualification.",
-   "At least 2 years’ experience in land reform environment.",
-   "A valid driver’s license.",
-   "Development management knowledge.",
-   "Research methods knowledge.",
-   "Community facilitation knowledge.",
-   "Business plan interpretation knowledge.",
-   "Land reform knowledge.",
-   "Restitution knowledge.",
-   "Rural development knowledge.",
-   "Project management skills."
-  ],
+ "problems": [
+  "\"Use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the email Post413@dlrrd.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Land Reform and Rural Development is seeking a Senior Project Officer to work in Operational Management. The position is based in Mbombela, Mpumalanga, and involves managing land reform projects and supporting rural development initiatives.",
+  "role": "The Senior Project Officer will investigate and validate restitution claims, gather evidence, and compile research reports. They will also verify beneficiaries, negotiate settlements, and manage land claims enquiries. The role includes engaging with stakeholders, responding to various levels of government inquiries, and facilitating the finalisation of claims.",
+  "requirements": "Applicants must have a Grade 12 Certificate and a Bachelor’s Degree or National Diploma in Agriculture, Development Studies, Social Science, Law, or a related field at NQF Level 6. They should have at least 2 years of experience in a land reform environment. A valid driver’s license is required. Job-related knowledge includes development management, research methods, community facilitation, and understanding land reform and restitution issues. Required skills include project management, negotiation, communication, report writing, and the ability to manage consultants and facilitate community meetings. Computer literacy and willingness to travel are also necessary.",
+  "unclear": "The advert does not specify the exact responsibilities related to the valuation process or the nature of the stakeholders involved. It also does not mention the contract length, the exact number of claims the role will handle, or the specific tools or software required for computer literacy. Additionally, it does not clarify whether the experience must be in a specific type of land reform environment.",
+  "apply": "Applications should be submitted by hand during office hours to the address provided or emailed to Post413@dlrrd.gov.za. The reference number to include is 3/1/1/1/2026/413. The closing date is 21 December 2026 at 16:00. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

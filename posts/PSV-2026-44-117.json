@@ -2,40 +2,28 @@
  "id": "PSV-2026-44-117",
  "hash": "1ce8ace90b122b5b",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Land Reform and Rural Development is looking for an Assistant Director: Project Implementation in Polokwane, Limpopo. The role involves managing the National Rural Youth Service Corps programme.",
-  "read_first": "Applicants must have a National Diploma in Business/Community Development/Project Management/Public Administration (NQF Level 6) or equivalent. They must have at least 3 years of experience in youth development at a supervisory level. A valid driver’s licence is required.",
-  "duties": [
-   "Coordinate recruitment and management of youth in the NARYSEC Programme",
-   "Engage local stakeholders for NARYSEC recruitment",
-   "Prepare and place recruitment advertisements",
-   "Chair interviews and keep minutes",
-   "Arrange orientation for new youth in the programme",
-   "Facilitate recruitment of eligible youth and submit documents",
-   "Help sign contracts with recruited youth",
-   "Monitor youth participation and compile monthly reports",
-   "Update records of youth in training and community service",
-   "Facilitate election of NARYSEC Participant Committees members"
-  ],
-  "requirements": [
-   "A Grade 12 Certificate",
-   "National Diploma in Business/Community Development/Project Management/Public Administration (NQF Level 6) or any related equivalent qualification",
-   "At least 3 years working experience in the Youth Development field at supervisory level",
-   "A valid driver’s licence"
-  ],
+ "problems": [
+  "\"Pele principles diversity management Public Service Regulations government systems and\" is copied from the advert: say it in your own words",
+  "\"be submitted by hand delivery during office hours to 61\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 3 years. Explain every requirement in the advert.",
+  "the email Post416@dlrrd.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Land Reform and Rural Development is seeking an Assistant Director: Project Implementation for the National Rural Youth Service Corps, based in Polokwane, Limpopo. This is a permanent position that involves managing and coordinating youth development initiatives within the department.",
+  "role": "The Assistant Director: Project Implementation will be responsible for overseeing the recruitment and management of youth participants in the NARYSEC Programme. This includes engaging local stakeholders, preparing recruitment advertisements, chairing interviews, and arranging orientations for new recruits. The role also involves monitoring youth participation, compiling reports, and ensuring compliance with programme requirements. Additionally, the individual will coordinate skills development, career guidance, and logistical arrangements for training and community service activities.",
+  "requirements": "The candidate must hold a Grade 12 Certificate and a National Diploma in Business, Community Development, Project Management, or Public Administration at NQF Level 6, or an equivalent qualification. They must have at least three years of working experience in the Youth Development field at a supervisory level. A valid driver’s licence is also required. Job-related knowledge includes understanding the project management life cycle, the Skills Development Act, the South African Qualification Act, youth development, the constitution, government decision-making processes, internal performance evaluation, and reporting. They should also be familiar with good governance, Batho Pele principles, diversity management, Public Service Regulations, government systems and structures, the Labour Relations Act, the Public Finance Management Act, departmental policies, and NARYSEC policy. Required skills include planning and organisation, financial management, decision-making, communication (both verbal and written), interpersonal relations, and computer literacy with Microsoft Word, Project, Excel, PowerPoint, and Internet. These are all essential for the role.",
+  "unclear": "The advert does not specify the exact location within Polokwane, the contract length, or how to apply through the official portal. It also does not mention the pay scale beyond the stated salary, the exact duties related to the EE Targets, or whether experience must be gained after obtaining the qualification. Readers should check the official advert for more details.",
+  "apply": "Applications should be submitted by hand delivery during office hours to 61 Biccard street, Polokwane, 0700, or by email to Post416@dlrrd.gov.za. The reference number to quote is 3/1/1/1/2026/416. The closing date is 21 December 2026 at 16:00. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "new Z83 form",
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

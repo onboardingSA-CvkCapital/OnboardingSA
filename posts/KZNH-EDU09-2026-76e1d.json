@@ -3,47 +3,29 @@
  "hash": "33b0e863950646a8",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Assistant Director: Facilities. The post is based at eDumbe CHC in KwaZulu-Natal. The role involves managing systems and services at the health centre.",
-  "read_first": "Applicants must have a Bachelor's Degree National Diploma in Public Administration/Public Management. They must have three years supervisory experience in Systems Management. A valid driver's licence code 08 or 10 is required.",
-  "duties": [
-   "Manage day to day functioning of systems unit.",
-   "Manage cleaning, telecommunications, food services, mortuary services, maintenance, grounds, waste management, registry, patient administration and security services.",
-   "Implement and monitor systems policies.",
-   "Render expert advice to management.",
-   "Provide technical advice on operations.",
-   "Contribute to multi-disciplinary management team.",
-   "Ensure PMDS compliance.",
-   "Participate in departmental audits."
-  ],
-  "requirements": [
-   "Certified copy of Grade 12.",
-   "Bachelor's Degree National Diploma in Public Administration/Public Management.",
-   "Three (3) years supervisory experience in the Systems Management environment.",
-   "Computer Literacy.",
-   "Valid code 08 or 10 driver's licence.",
-   "Previous and current proof of experience endorsed by Human Resource must be attached with complete dates, months and years.",
-   "Knowledge of prescripts governing public service.",
-   "Knowledge in general administration, management, maintenance services and security services.",
-   "Knowledge of relevant acts and regulations including patient fees manual.",
-   "Ability to develop policies and understand HR matters.",
-   "Sound leadership qualities and ability to work independently and as a team.",
-   "Sound management, negotiation, interpersonal, decision making and problem-solving skills.",
-   "Good planning, leading and organizing skills.",
-   "Knowledge of project management, communication skills (both verbal and written).",
-   "Knowledge of employee performance management and development systems (EPMDS)"
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: EPMDS. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking an Assistant Director: Facilities to work at eDumbe CHC. This is a permanent position that involves managing various services and systems within a health institution. The role requires a combination of administrative, managerial, and technical skills.",
+  "role": "The Assistant Director: Facilities will oversee the daily operations of multiple services including cleaning, telecommunications, food services, and security. They will ensure these services are used efficiently and cost-effectively. The role also involves developing and implementing policies, providing expert advice to management, and ensuring compliance with legal and regulatory requirements. The individual will contribute to the management team and participate in audits and assessments.",
+  "requirements": "Applicants must have a certified copy of their Grade 12 results and a Bachelor's Degree or National Diploma in Public Administration or Public Management. They must also have three years of supervisory experience in a Systems Management environment. Computer literacy is required. A valid driver's licence with code 08 or 10 is necessary. Previous and current proof of experience, endorsed by Human Resources, must be included with complete dates. Knowledge of public service prescripts, general administration, management, and relevant acts and regulations is essential. Understanding of HR matters and the ability to develop policies are required. Strong leadership qualities, independent working ability, and teamwork are necessary. Applicants must have good management, negotiation, interpersonal, decision-making, and problem-solving skills. They should also possess planning, leading, and organizing abilities, as well as knowledge of project management and communication skills. Familiarity with employee performance management and development systems is mandatory.",
+  "unclear": "The advert does not specify the exact responsibilities related to PMDS compliance or the nature of the multi-disciplinary management team. It also does not mention the contract length, the exact location of the HR office, or how to apply through the official portal. The advert does not state whether the supervisory experience must be in a specific type of Systems Management environment.",
+  "apply": "Applications should be sent to the Assistant Director: HRM at Edumbe Community Health Centre, located at 463 eDumbe Main Street Location, Paul Pietersburg 3180. The reference number to include is EDU09/2026. All applications must be submitted by 5 January 2027. Applicants are required to use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "detailed CV"
-  ],
-  "about_employer": ""
+   "certified copy of Grade 12",
+   "Bachelor's Degree or National Diploma in Public Administration/Public Management",
+   "previous and current proof of experience",
+   "valid driver's licence",
+   "detailed CV",
+   "Z83 form"
+  ]
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

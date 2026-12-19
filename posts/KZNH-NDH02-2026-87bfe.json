@@ -3,52 +3,27 @@
  "hash": "02e398c4ba028343",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Clinical Nurse Practitioner. The post is based at Northdale Hospital (Umngeni Clinic) Hiv&aids Conditional. The role involves providing nursing care and supporting clinic operations.",
-  "read_first": "Applicants must have a Senior Certificate/ Matric. They must have a Degree/Diploma in General Nursing and Midwifery. They must be registered with the SANC as a General Nurse, Midwife and Primary Health Care Nurse. They must have at least 4 years of experience in nursing after registration.",
-  "duties": [
-   "Communicate effectively with patients, supervisors and other clinicians.",
-   "Assist the unit manager with clinic management.",
-   "Work with a multidisciplinary team to provide nursing care.",
-   "Promote health for clients and the community.",
-   "Use resources efficiently and keep records updated.",
-   "Plan and organise work for proper nursing care.",
-   "Provide nursing care that improves service delivery.",
-   "Maintain clinical competencies.",
-   "Supervise patients and provide basic needs.",
-   "Ensure quality clinical interventions."
-  ],
-  "requirements": [
-   "Grade 1.",
-   "Senior Certificate/ Matric.",
-   "Degree/Diploma in General Nursing and Midwifery.",
-   "One year post basic qualification in Primary Health Care.",
-   "Registration to practice with the SANC as a General Nurse, Midwife and Primary Health Care Nurse receipt and NOT proof of payment.",
-   "A minimum of 4 years appropriate or recognizable experience in nursing after registration as Professional Nurse and Midwife with SANC.",
-   "Certificate of service for previous and current work experience endorsed and stamped by HR Office must be attached.",
-   "Grade 2.",
-   "Senior Certificate/ Matric supplied by UMELUSI not statement of symbols.",
-   "Degree/Diploma in Nursing and Midwifery. 1 year post basic qualification in Primary Health Care.",
-   "A minimum of 14 years appropriate or recognizable experience in nursing after registration as a Professional Nurse and Midwife with SANC.",
-   "At least 10 years of the period referred above must be appropriate/recognizable experience in PHC setting after obtaining a one (1) year post basic qualification in Primary Health Care.",
-   "Certificate of Service for previous and current work experience endorsed and stamped by HR.",
-   "NIMART Training.",
-   "Computer literacy with a proficiency in MS Office Software application.",
-   "Appropriate or recognizable experience in a Primary Health care setting."
-  ],
+ "problems": [
+  "\"Certificate of Service for previous and current work experience endorsed\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 1 year, 10 years, NOT, PHC. Explain every requirement in the advert.",
+  "AIDS is not in the advert",
+  "HIV is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Clinical Nurse Practitioner to work at Northdale Hospital, specifically at the Umngeni Clinic. This is a permanent position that involves providing nursing care in a clinic setting with a focus on HIV and AIDS conditions.",
+  "role": "The Clinical Nurse Practitioner will be responsible for delivering nursing care to patients, working within a multidisciplinary team, and ensuring that patients receive proper treatment. They will also manage resources effectively, maintain accurate records, and support the clinic's operations. The role includes providing patient care, administering medication, and ensuring that all clinical interventions meet quality standards. The individual will also be expected to participate in outreach activities and work during extended hours as needed.",
+  "requirements": "The advert requires a Grade 1 or Grade 2 qualification, which includes a Senior Certificate or Matric. For Grade 1, a Degree or Diploma in General Nursing and Midwifery is needed, along with one year of post-basic qualification experience in Primary Health Care. Registration with the SANC as a General Nurse, Midwife, and Primary Health Care Nurse is compulsory, and the receipt must be provided. A minimum of four years of relevant nursing experience after registration is required. For Grade 2, a Degree or Diploma in Nursing and Midwifery is needed, along with one year of post-basic qualification experience in Primary Health Care. A minimum of 14 years of relevant nursing experience is required, with at least 10 of those years in a Primary Health Care setting. A Certificate of Service for previous and current work experience, endorsed and stamped by the HR Office, is also required. Additional requirements include computer literacy, knowledge of legislation and guidelines, good interpersonal and communication skills, and the ability to work under pressure. The advert also mentions the need for NIMART Training and the ability to formulate patient care policies.",
+  "unclear": "The advert does not specify the exact location of the clinic beyond Northdale Hospital and Umngeni Clinic. It does not mention the exact salary range, whether experience must come after registration, the length of the contract, or how to apply through the S’thesha Waya-Waya e-recruitment system. It also does not clarify if the HIV and AIDS Conditional aspect refers to specific responsibilities or if it is part of the clinic's focus area.",
+  "apply": "Applicants should email all documents to the Human Resource Office at Northdale Hospital, or hand deliver them to the same address. They can also apply through the official S’thesha Waya-Waya e-recruitment system. The reference number to quote is NDH02/2026. Applications must include the new Z83 form and a detailed CV. The closing date for applications is 28 December 2026.",
   "documents": [
-   "Z83 form",
-   "detailed CV",
-   "Certificate of service for previous and current work experience endorsed and stamped by HR Office",
-   "Certificate of Service for previous and current work experience endorsed and stamped by HR"
-  ],
-  "about_employer": ""
+   "new Z83 form",
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

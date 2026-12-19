@@ -2,40 +2,25 @@
  "id": "OUT-REF4388H",
  "hash": "da930665741f952f",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "OUTsurance is hiring an OUTsurance Broker in Bedfordview, Gauteng. The role involves growing the business insurance portfolio by selling personal and commercial lines of short-term insurance.",
-  "read_first": "Applicants must have completed Matric or National Senior Certificate. They must have 3 years of external sales experience in a face-to-face selling environment. A valid code B driver’s license is required. They must have their own reliable vehicle with uninterrupted access to it.",
-  "duties": [
-   "Sell personal lines of insurance.",
-   "Sell commercial lines of insurance.",
-   "Prospect for new business sales.",
-   "Canvass for new business sales.",
-   "Generate leads.",
-   "Cold call potential clients.",
-   "Manage relationships with clients.",
-   "Open doors to new opportunities.",
-   "Work under pressure.",
-   "Adapt to changing environments."
-  ],
-  "requirements": [
-   "Completed Matric or National Senior Certificate.",
-   "Valid code B driver’s license. 3 years of external sales experience in a face-to-face selling environment.",
-   "Experience in lead generation.",
-   "Experience in cold calling.",
-   "Experience in relationship management.",
-   "Experience in opening doors.",
-   "FAIS credits or Full Insurance Qualifications (depending on Date of first appointment - DOFA).",
-   "RE5 (depending on Date of first appointment - DOFA)."
-  ],
-  "documents": [],
-  "about_employer": ""
+ "problems": [
+  "\"the business insurance portfolio by building a book of short-term\" is copied from the advert: say it in your own words",
+  "\"will report directly to the OUTsurance Broker Regional Manager and\" is copied from the advert: say it in your own words",
+  "\"years of external sales experience in a face-to-face selling environment\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 3 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "OUTsurance is seeking an OUTsurance Broker to join their team in Bedfordview, Gauteng. The role involves growing the business insurance portfolio by building a book of short-term insurance, with a focus on selling personal lines and commercial lines through prospecting and canvassing for new business sales.",
+  "role": "The OUTsurance Broker will be responsible for generating new business sales by prospecting and canvassing. They will also manage relationships with clients and work closely with the Commercial team. The individual will report directly to the OUTsurance Broker Regional Manager and will need to demonstrate strong business acumen, communication skills, and the ability to work both independently and as part of a team.",
+  "requirements": "The candidate must have completed Matric or National Senior Certificate. They must also possess a valid code B driver’s license and have their own reliable vehicle with uninterrupted access to it. Three years of external sales experience in a face-to-face selling environment is required. Experience in lead generation, cold calling, relationship management, and opening doors is essential. If the candidate has previous experience as a FAIS representative, they must have FAIS credits or Full Insurance Qualifications, depending on the Date of first appointment (DOFA). RE5 is also required, depending on the Date of first appointment (DOFA). The candidate must demonstrate a self-starter and entrepreneur mindset, strong business acumen, communication skills in English, analytical, numerical, and mathematical skills, team supervisory skills, problem-solving skills, relationship management skills, presentation and facilitation skills, resilience, flexibility, adaptability, and discretion, judgment, and high levels of trust.",
+  "unclear": "The advert does not specify the exact salary, the closing date for applications, or the exact place of work beyond Bedfordview, Gauteng. It also does not clarify whether the experience as a FAIS representative must come after the qualification or if the DOFA is a specific date that needs to be provided. Additionally, the method of application and the portal or contact details for submitting an application are not provided.",
+  "apply": "To apply, interested candidates should contact OUTsurance through their official channels. The reference number for this application is not provided in the advert. Candidates are advised to apply through the official advert for further details.",
+  "documents": []
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

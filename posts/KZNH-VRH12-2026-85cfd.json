@@ -2,48 +2,29 @@
  "id": "KZNH-VRH12-2026-85cfd",
  "hash": "72c99b6d2562d80b",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Professional Nurse Speciality (Trauma & Resuscitation) at Vryheid District Hospital. The role involves providing nursing care to patients in a trauma and resuscitation unit.",
-  "read_first": "Applicants must have a Diploma or B Degree in General Nursing or equivalent. They must be registered with SANC as a Professional Nurse with Midwifery. They must have at least 4 years experience after registration. They must also have a Grade 1 or Grade 2 qualification.",
-  "duties": [
-   "Provide nursing care to patients in trauma and resuscitation units.",
-   "Assist in planning and monitoring the unit's objectives.",
-   "Manage resources to ensure good service delivery.",
-   "Plan and organize work for support staff.",
-   "Advocate for patients' needs.",
-   "Work with a team to deliver care.",
-   "Communicate with patients and staff.",
-   "Write reports when needed.",
-   "Follow all health and safety regulations.",
-   "Ensure compliance with national and provincial guidelines."
-  ],
-  "requirements": [
-   "Diploma / B Degree in General Nursing or equivalent qualification that allows registration with the SANC as a Professional Nurse with Midwifery.",
-   "Relevant one year post basic qualification (Trauma and Emergency Nursing/Critical Care Nursing Science).",
-   "Registration with SANC as Professional Nurse with Midwifery (General) and Trauma and Emergency Nursing/Critical Care Nursing Science.",
-   "Current SANC receipt.",
-   "Grade 1.",
-   "A minimum of 4 years appropriate /recognizable experience in nursing after registration as Professional Nurse with SANC in general nursing.",
-   "Grade 2.",
-   "A minimum of 14 years appropriate /recognizable experience in nursing after registration as Professional Nurse with SANC in general nursing.",
-   "At least 10 years of the period referred above must be appropriate/recognizable experience in specific speciality after obtaining the 1 year post basic qualification in the relevant speciality.",
-   "Knowledge of National Guidelines on HIV/AIDS, TB and VTP.",
-   "Ability to provide mentoring and coaching to her/his supervisees.",
-   "Good communication and interpersonal skills."
-  ],
+ "problems": [
+  "\"equivalent qualification that allows registration with the SANC as a\" is copied from the advert: say it in your own words",
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 1 year. Explain every requirement in the advert.",
+  "the number 3010 is not in the advert",
+  "the email VryheidHospital.HRJobApplication@kznhealth.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Professional Nurse Speciality (Trauma & Resuscitation) to work at Vryheid District Hospital. This is a permanent position that involves providing care to patients in a trauma and resuscitation unit, ensuring efficient and effective service delivery.",
+  "role": "The nurse will deliver quality nursing care to patients in the trauma and resuscitation unit. They will assist in planning and organizing the unit's objectives, manage resources effectively, and ensure proper nursing care is provided. The role also involves working with a multidisciplinary team, communicating with patients and colleagues, and maintaining compliance with relevant legislation and guidelines.",
+  "requirements": "Applicants must hold a Diploma or B Degree in General Nursing or an equivalent qualification that allows registration with the SANC as a Professional Nurse with Midwifery. They must have completed a one-year post-basic qualification in Trauma and Emergency Nursing or Critical Care Nursing Science. Registration with the SANC as a Professional Nurse with Midwifery (General) and Trauma and Emergency Nursing/Critical Care Nursing Science is required. A current SANC receipt is also needed. Applicants must have at least 4 years of relevant nursing experience after registration, with a minimum of 14 years in total. Of these, at least 10 years must be in the specific specialty after obtaining the one-year post-basic qualification. Knowledge of National Guidelines on HIV/AIDS, TB and VTP is compulsory. The candidate must also have mentoring and coaching skills, good communication and interpersonal abilities, and an understanding of nursing care processes and procedures. They should be familiar with the Nursing Act, Health Act, and Occupational Health and Safety Act, and demonstrate concern for patients, report writing skills, conflict management, and team-building abilities.",
+  "unclear": "The advert does not specify the exact location within Vryheid District Hospital, the type of contract, or the process for submitting the Z83 form. It also does not mention whether the one year of post-basic qualification must be completed before gaining experience or if experience can come first. The advert does not state how to apply through the official portal or if there are any additional documents required beyond the CV.",
+  "apply": "Applications should be sent to Assistant Director: HRM, Private Bag X9371 Vryheid 3010, or delivered to Coswald Brown Street, Vryheid 3100, HR office No: 09. Email applications should be sent to VryheidHospital.HRJobApplication@kznhealth.gov.za. The reference number to include is VRH12/2026. The closing date is 5 February 2027. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

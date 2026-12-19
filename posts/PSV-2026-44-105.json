@@ -2,47 +2,25 @@
  "id": "PSV-2026-44-105",
  "hash": "4f339355cfedb8a5",
  "model": "qwen3:8b",
- "written": "2026-12-13",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Home Affairs is looking for a Deputy Director: Business Intelligence in Tshwane. The role involves managing business intelligence operations and supporting strategic decision-making.",
-  "read_first": "Applicants must have an undergraduate qualification in Business Management, Public Management, BSc Information Science or Social Sciences at NQF level 6. They must have 3 years’ experience in an Assistant Director level role in a BI environment.",
-  "duties": [
-   "Manage coordination operations for Business Intelligence",
-   "Collect, review and validate customer data",
-   "Monitor analytics and implement new data analysis methods",
-   "Review customer files to ensure data integrity",
-   "Analyse department processes and report on analytics and financials",
-   "Interact with data sources for tactical conclusions",
-   "Audit data quality and make recommendations",
-   "Extract insights from datasets and translate into business conclusions",
-   "Conduct risk analysis and collect intelligence data",
-   "Ensure sustainable BI solutions and data visualisation"
-  ],
-  "requirements": [
-   "Undergraduate qualification in Business Management, Public Management, BSc Information Science or Social Sciences at NQF level 6 as recognised by SAQA",
-   "3 Years’ experience in an Assistant Director (Junior Management) level in a Business Intelligence (BI) environment",
-   "Knowledge of the South African Constitution",
-   "Knowledge of Immigration Act, Refugee Act and Citizenship Act",
-   "Sound knowledge and understanding of the Citizenship Act and Identification Act",
-   "Knowledge and understanding of Civic Services legislation and Prescripts",
-   "Knowledge of the Public Service Regulations Act",
-   "Knowledge of IT governance frameworks (COBIT, ITIL, ISO/IEC 20000)",
-   "Knowledge of Service Model, Operating Model, Revenue Model and Delivery Model Design",
-   "Knowledge of the Public Finance Management Act (PFMA) and National Treasury Regulations",
-   "Knowledge of International Immigration Practices",
-   "Knowledge of Government Programme of Action and Medium-Term Expenditure Framework (MTEF)"
-  ],
+ "problems": [
+  "\"or Social Sciences at NQF level 6 as recognised by\" is copied from the advert: say it in your own words",
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Home Affairs is seeking a Deputy Director: Business Intelligence in Operational Support to join its team in Head Office Tshwane, Gauteng. This is a permanent position that involves managing and coordinating business intelligence operations within the department.",
+  "role": "The Deputy Director: Business Intelligence will oversee the collection, review, and validation of customer data, conduct audits, and monitor analytics and metrics results. They will also manage data quality, implement data analysis methodologies, and ensure compliance with data standards. The role includes translating business requirements into technological specifications, designing data solutions, and providing expert advice on aligning branch strategies with the department's overall goals.",
+  "requirements": "The candidate must hold an undergraduate qualification in Business Management, Public Management, BSc Information Science, or Social Sciences at NQF level 6 as recognised by SAQA. They must have 3 years of experience in an Assistant Director (Junior Management) level in a Business Intelligence environment. Knowledge of the South African Constitution, Immigration Act, Refugee Act, Citizenship Act, Civic Services legislation, Public Service Regulations Act, Public Finance Management Act (PFMA), and National Treasury Regulations is required. Understanding of Government Programme of Action, Medium-Term Expenditure Framework (MTEF), and International Immigration Practices is also essential. Knowledge of IT governance frameworks such as COBIT, ITIL, and ISO/IEC 20000 is essential. A valid drivers’ license is an added advantage. The role requires strategic capability, leadership, service delivery innovation, client orientation, people management, financial reporting, honesty, integrity, change management, programme and project management, decision-making, communication skills, business continuity planning, financial risk management, interpersonal skills, problem-solving, conflict management, performance monitoring systems, compliance management, information security risk principles, presentation skills, planning and organising skills, strong analytical skills, facilitation skills, negotiation skills, and computer literacy.",
+  "unclear": "The advert does not specify the exact location within Tshwane, the exact number of years of experience required beyond the 3 years, whether the experience must be in a specific sector, or the exact nature of the travel involved. It also does not clarify the contract length or how to apply through the portal. The email address civicsrecruitment@dha.gov.za is not mentioned in the advert.",
+  "apply": "Applications must be submitted online at https://erecruitment.dha.gov.za or through the official recruitment portal. The reference number to quote is HRMC 81/26/2. The closing date is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

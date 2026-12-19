@@ -2,47 +2,26 @@
  "id": "KZNH-UMZIN-09-2026-c6591",
  "hash": "529f6f3257646a5a",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Clinical Nurse Practitioner-District HAST trainer-Grade 1 or 2. The post is based in Umzinyathi Health District Office. The role involves training and supporting healthcare workers in HAST-related activities.",
-  "read_first": "Applicants must have Matric/Senior Certificate (Grade 12). They must have a Diploma/Degree in General nursing. They must have 1 year post basic qualification in Primary Health Care accredited by SANC. They must be currently registered with SANC. They must have a valid drivers license code 08 (B) OR 10 (C1).",
-  "duties": [
-   "Coordinate HAST-related training and clinical skills development",
-   "Improve healthcare workers' adherence to clinical guidelines",
-   "Develop an annual HAST Training and Mentorship Plan",
-   "Conduct training needs assessments with Programme Coordinators and PHC Trainers",
-   "Identify competency gaps and prioritize training",
-   "Prioritize training based on National and Provincial HAST priorities",
-   "Coordinate training schedules, venues, and resources",
-   "Work with Provincial training structures like RTC",
-   "Ensure integration of trainings for all PHC programmes",
-   "Assess training needs and develop an integrated HAST training plan"
-  ],
-  "requirements": [
-   "Matric/Senior Certificate (Grade 12)",
-   "Diploma/Degree in General nursing",
-   "1 (One) year post basic qualification in Primary Health Care accredited by SANC",
-   "Current registration with SANC",
-   "Valid drivers license code 08 (B) OR 10 (C1)",
-   "GRADE 1: A minimum of Four (4) years appropriate experience in nursing after registration as Professional Nurse with SANC in General Nursing",
-   "GRADE 2: A minimum of Fourteen (14) appropriate nursing experience after registration as a professional nurse with SANC in General Nursing of which at least 5 years must be appropriate or recognizable experience after obtaining one year post basic qualification in PHC",
-   "NIMART trained plus 1-year relevant experience after obtaining the NIMART certificate",
-   "Experience in PHC and HAST Training Experience in the HAST Program",
-   "Report Writing skills",
-   "Financial Management skills",
-   "Empathy and counseling skills and knowledge"
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: Grade 12, 5 years, 1-year. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Clinical Nurse Practitioner-District HAST trainer to work in the Umzinyathi Health District Office. This is a permanent position that involves coordinating and implementing training programs focused on health care delivery and clinical skills development.",
+  "role": "The Clinical Nurse Practitioner-District HAST trainer will be responsible for organizing and delivering training sessions, assessing the training needs of healthcare workers, and developing a comprehensive annual training plan. They will also manage resources, collaborate with various stakeholders, and ensure that all training aligns with national and provincial health priorities. The role includes mentoring healthcare workers, translating health policies into training initiatives, and maintaining detailed records of training activities.",
+  "requirements": "Applicants must have a Matric/Senior Certificate and a Diploma or Degree in General Nursing. They must also have one year of post-basic qualification experience in Primary Health Care, accredited by SANC. Current registration with SANC is compulsory. A valid drivers license code 08 (B) or 10 (C1) is required. For Grade 1, a minimum of four years of relevant nursing experience after registration is needed. For Grade 2, a minimum of fourteen years of relevant nursing experience is required, with at least five years after obtaining the one-year post-basic qualification in PHC. NIMART training plus one year of relevant experience after obtaining the NIMART certificate is also required. Experience in PHC and HAST training is essential. Report writing, financial management, empathy, counseling, interpersonal, communication, presentation, and project management skills are all necessary. The ability to make independent decisions and understand public health challenges is also required.",
+  "unclear": "The advert does not specify the exact salary, the exact location within Umzinyathi Health District Office, the exact contract length, or the process for submitting the application. It also does not clarify whether the one-year post-basic qualification experience must come before or after the four or fourteen years of nursing experience. Additionally, it does not state how to apply through the official portal or if there are any specific documents required beyond the CV and Z83 form.",
+  "apply": "Applications should be hand delivered to 64 Ann Street-EMS DHQ OFFICE Dundee 3000. The reference number to quote is UMZIN/09/2026. Applicants must use the new Z83 form and attach a detailed CV. The closing date for applications is 31 December 2026.",
   "documents": [
    "Z83 form",
-   "CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 3
+ "rules": 6
 }

@@ -2,49 +2,27 @@
  "id": "KZNH-AMN-MCWH-PAEDS-1-2026-23b1f",
  "hash": "566fbf12a45eb9c5",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Assistant Manager Nursing - (MCWH) and Paediatric Unit. The post is based in Benedictine Hospital and is permanent.",
-  "read_first": "Applicants must have a Senior certificate/Grade 12 or equivalent qualification. They must have a Diploma/ Degree in General Nursing and Midwifery. They must be currently registered with SANC as General Nurse and Midwife. They must have a minimum of 09 years appropriate experience after registration as a Professional Nurse with SANC. At least 5 years of that must be experience after obtaining one year Post Basic qualification in Advanced Midwifery and Neonatal Nursing Science. At least 3 years of that must be experience at management level.",
-  "duties": [
-   "Provide management and professional leadership in specialized units.",
-   "Manage resources effectively and appropriately.",
-   "Promote patient care and ensure the unit follows Batho Pele principles.",
-   "Develop staff and implement EPMDS.",
-   "Maintain clinical competence by following nursing principles and clinical governance.",
-   "Resolve conflicts and manage disciplinary and grievance matters.",
-   "Lead in implementing National Core Standards.",
-   "Ensure quality data management.",
-   "Ensure obstetrics and Gynaecology Units and Paediatric ward comply with IHRM and OHSC standards."
-  ],
-  "requirements": [
-   "Senior certificate/Grade 12 or equivalent qualification.",
-   "Diploma/ Degree in General Nursing and Midwifery.",
-   "One year Post Basic Diploma in Advanced Midwifery and Neonatal Nursing Science.",
-   "Current registration with SANC as General Nurse and Midwife.",
-   "Aminimum of 09 years appropriate/ recognisable experience after registration as a Professional Nurse with SANC IN General Nursing.",
-   "Atleast 5 years of the period above must be recognizable experience after obtaining one year Post Basic qualification in Advanced Midwifery and Neonatal - Nursing Science.",
-   "Atleast 3 years of the period referred to above must be appropriate/recognizable experience at management level.",
-   "Certificate of service from previous employers is compulsory.",
-   "Verification of employment from current employer, which must be endorsed and signed by Human Resource Management.",
-   "Knowledge of public service policies and other health related prescripts.",
-   "Sound knowledge of code of conduct.",
-   "Good interpersonal skills."
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is seeking an Assistant Manager Nursing for the MCWH and Paediatric Unit at Benedictine Hospital. This is a permanent position that involves managing and leading specialized nursing units, ensuring quality patient care and adherence to health policies.",
+  "role": "The Assistant Manager Nursing will provide leadership in the MCWH and Paediatric Unit, ensuring effective management of resources and promoting patient care in line with Batho Pele principles. They will oversee staff development, implement and evaluate EPMDS, maintain clinical standards, and manage conflicts and disciplinary matters. The role also involves ensuring compliance with national standards and quality data management.",
+  "requirements": "Applicants must hold a Senior certificate/Grade 12 or equivalent qualification. A Diploma or Degree in General Nursing and Midwifery is required, along with a Post Basic Diploma in Advanced Midwifery and Neonatal Nursing Science. They must be currently registered with SANC as a General Nurse and Midwife. A minimum of 09 years of appropriate experience after registration is needed, with at least 5 years after obtaining the Post Basic qualification and at least 3 years at a management level. A certificate of service from previous employers is compulsory, and verification of employment from the current employer, endorsed and signed by Human Resource Management, is also required. Additional advantages include a Diploma or Degree in Nursing Management, computer literacy with proficiency in MS office software, and knowledge of public service policies and health-related prescripts.",
+  "unclear": "The advert does not specify the exact location within Benedictine Hospital, the contract length, or how to verify employment details beyond the requirement to include a certificate of service and verification from the current employer. It also does not mention the exact responsibilities related to the IHRM and OHSC standards or the specific tasks involved in Quality Data Management.",
+  "apply": "Applications should be sent to The HR Office at Benedictine Hospital, Vryheid Main Road, P/Bag X 5007, Nongoma 3950. All applications must include the reference number AMN MCWH & Paeds 1/2026 and be submitted by 29 December 2026. Applicants are required to use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV",
    "certificate of service from previous employers",
    "verification of employment from current employer"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

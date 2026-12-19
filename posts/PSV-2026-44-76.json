@@ -2,32 +2,27 @@
  "id": "PSV-2026-44-76",
  "hash": "11fbd28ea3fba94a",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Forestry, Fisheries and the Environment is looking for a Deputy Director: Vetting Services in Pretoria. The role involves managing security vetting and personnel investigations.",
-  "read_first": "Applicants must have a National Diploma (NQF6)/Bachelor’s Degree in Social Sciences/Security Management or related field. They must have 5 years’ experience, including 3 years at an Assistant Director level or equivalent.",
-  "duties": [
-   "Manage vetting investigations. Coordinate security vetting services. Conduct field investigations for employees and contractors. Submit 2204 applications to SSA. Manage personnel suitability checks. Develop vetting policies. Submit Z204 applications to SSA. Conduct security screenings. Identify security risks. Maintain personnel records. Promote vetting awareness. Liaise with security agencies. Ensure compliance with policies."
-  ],
-  "requirements": [
-   "National Diploma (NQF6)/Bachelor’s Degree in Social Sciences/Security Management or relevant qualification. 5 years’ experience, including 3 years at Assistant Director level or equivalent. Knowledge of security vetting and investigations. Understanding of security vetting policies. Knowledge of fraud and prevention. Ability to gather and analyse information. Knowledge of national vetting strategy. Ability to develop and apply policies. Personnel security investigation. Ability to lead multidisciplinary team. Strategic coordination and planning. Report writing. Conflict management. Good communication (Written and verbal), interpersonal relations and decision-making skills. Sense of responsibility and loyalty."
-  ],
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "\"field investigations and vetting processes for employees contractors interns and\" is copied from the advert: say it in your own words",
+  "\"5 years’ experience in security vetting investigations personnel suitability checks\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Forestry, Fisheries and the Environment is seeking a Deputy Director: Vetting Services to join its team in Pretoria, Gauteng. This is a permanent position that involves managing and coordinating vetting investigations and security vetting services in line with relevant legislation and policies.",
+  "role": "The Deputy Director: Vetting Services will be responsible for managing and coordinating the execution of vetting investigations and security vetting services. This includes overseeing field investigations and vetting processes for employees, contractors, interns, and service providers. The role also involves developing and implementing vetting policies, managing personnel suitability checks, and ensuring compliance with security requirements. The individual will also liaise with relevant security agencies and stakeholders, and maintain secure records and databases in accordance with information security standards.",
+  "requirements": "Applicants must hold a National Diploma (NQF6), Bachelor’s Degree in Social Sciences, Security Management, or a relevant qualification as recognised by SAQA. They must have 5 years’ experience in security vetting investigations, personnel suitability checks, security screening, and personnel security management, with 3 years at an entry or junior managerial level, such as Assistant Director or equivalent. Knowledge of security vetting and investigations, understanding of security vetting policies, and knowledge of fraud and prevention are required. The candidate must also be able to gather and analyse information, develop and apply policies, and lead multidisciplinary teams. Good communication, interpersonal relations, decision-making, and conflict management skills are essential. These are compulsory requirements for the role.",
+  "unclear": "The advert does not specify the exact location within Pretoria, the exact salary range, or the contract length. It also does not clarify whether the 3 years of managerial experience must come after the qualification or if it can be combined. The advert does not state how to apply directly through the portal or whether there are any additional steps required beyond submitting the Z83 form and CV. It also does not mention the exact number of candidates who will undergo psychometric assessments or the criteria for selecting them.",
+  "apply": "Applicants should submit their applications online via the link: https://erecruitment.environment.gov.za/. They must use the new Z83 form and attach a detailed CV with at least three contactable references. The reference number to quote is CMS64/2026. Applications must be submitted by 16:00 on 28 December 2026. No late applications will be accepted.",
   "documents": [
-   "Z83 form",
-   "detailed CV",
    "certified copies of qualifications",
    "identity document",
    "driver’s license"
-  ],
-  "about_employer": "The Department of Forestry, Fisheries and the Environment is an equal opportunity employer. Preference may be given to appointable applicants from underrepresented groups. Persons with disabilities are encouraged to apply.",
-  "mistakes": [
-   "Not completing all sections on the Z83 form. Complete all sections on the online Z83 form.",
-   "Failing to attach three contactable references. Include at least three contactable references in your CV.",
-   "Not having foreign qualifications evaluated by SAQA. Ensure foreign qualifications are evaluated by SAQA."
   ]
  },
- "verified": true
+ "rules": 6
 }

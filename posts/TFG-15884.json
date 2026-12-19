@@ -3,47 +3,21 @@
  "hash": "e0c6016d3a549aa8",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "TFG is looking for an Accountant - Accounts Payable - Rent & Utilities in the Western Cape. The role involves managing payments for rental contracts and utility bills, ensuring accurate financial records and compliance with company standards.",
-  "read_first": "Applicants must have an Advanced Diploma or equivalent certification in Finance/Accounting. They need 5+ years of relevant working experience and 3-5 years leading a small team (5-10) in a transactional environment. Proficiency in MS Excel and financial systems is required.",
-  "duties": [
-   "Process monthly payments for rental contracts.",
-   "Monitor municipal rates and update SAP.",
-   "Extract SAPRE and SAP FI interfaces for accuracy.",
-   "Review vendor balances and resolve discrepancies.",
-   "Perform duplicate and tolerance checks.",
-   "Submit utility and rental payment proposals for approval.",
-   "Update USD contracts in SAP with correct exchange rates.",
-   "Set up new vendors and ensure compliance.",
-   "Collect excess rental payments from landlords.",
-   "Document utility and rental reconciliations for audit."
-  ],
-  "requirements": [
-   "Advanced Diploma or equivalent certification in Finance/Accounting. 5+ years of relevant working experience. 3-5 years experience leading a small team (5-10) in a transactional environment.",
-   "Proficiency in MS Excel and financial systems.",
-   "Reconciliation and Analysis.",
-   "Debt Management.",
-   "Accounting and Reporting.",
-   "Auditing.",
-   "Cash Management.",
-   "Financial Risk Management.",
-   "Mergers and Acquisitions.",
-   "Excellent project management skills.",
-   "Strong business communication skills with an ability to work well in a collaborative environment with senior executives.",
-   "Ability to draft commentary, analyse information to establish key messages, present information both visually and written.",
-   "Strong attention to detail, planning, and time management.",
-   "Business Insight.",
-   "Ensures Accountability.",
-   "Financial Acumen."
-  ],
-  "documents": [],
-  "about_employer": ""
+ "problems": [
+  "\"reconciliation and analysis debt management accounting and reporting auditing cash\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "TFG is seeking an Accountant for the Accounts Payable - Rent & Utilities role based in the Western Cape. The position involves managing financial transactions related to rental contracts and utility payments, ensuring accuracy and compliance with financial standards.",
+  "role": "The Accountant will handle the processing of monthly payments for rental contracts, monitor municipal rates, and ensure accurate data entry in SAP. They will also review vendor balances, perform checks to prevent overpayments, and coordinate with vendors and the Systems team. The role includes supporting financial reporting, resolving queries, and ensuring adherence to company policies and procedures.",
+  "requirements": "The candidate must hold an Advanced Diploma or equivalent certification in Finance or Accounting. They should have 5+ years of relevant working experience, with 3-5 years specifically leading a small team of 5-10 in a transactional environment. Proficiency in MS Excel and financial systems is required. Key skills include reconciliation and analysis, debt management, accounting and reporting, auditing, cash management, and financial risk management. Experience in mergers and acquisitions is also needed. Excellent project management and communication skills are essential, along with the ability to work collaboratively with senior executives. The candidate must demonstrate strong attention to detail, planning, and time management. Required behaviors include business insight, accountability, financial acumen, decision quality, trustworthiness, complexity management, process optimization, and a strategic mindset.",
+  "unclear": "The advert does not specify the exact location within the Western Cape, the salary amount, the closing date for applications, or the method of application. It also does not clarify whether experience must be gained after obtaining the qualification, the contract length, or how to submit the application.",
+  "apply": "Applicants should apply through the official TFG advert, as the method, address, email, and reference number are not provided.",
+  "documents": []
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

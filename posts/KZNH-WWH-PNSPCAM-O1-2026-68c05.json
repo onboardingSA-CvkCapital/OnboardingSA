@@ -3,51 +3,29 @@
  "hash": "d15245f98516f06e",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse Speciality: Advanced Midwifery. The post is based in Wentworth Hospital. The role involves providing specialist midwifery care to patients throughout pregnancy, childbirth and after birth.",
-  "read_first": "Applicants must have a Matric/Senior Certificate or equivalent. They must have a Diploma/Degree in General Nursing and Basic Midwifery. They must have one year post basic qualification in Midwifery and Neonatal Nursing Science. They must be registered with the SANC. They must have a minimum of 4 years experience as a Professional Nurse. They must have proof of current SANC registration in 2026.",
-  "duties": [
-   "Provide specialist midwifery care to antenatal, intrapartum, postnatal and neonatal patients.",
-   "Set standards, policies and procedures for quality services.",
-   "Reduce maternal and child mortality and morbidity rates.",
-   "Lead obstetric programs like PPIP and PMTCT.",
-   "Manage obstetric and neonatal emergencies.",
-   "Implement maternity quality improvement programs.",
-   "Manage resources efficiently.",
-   "Ensure infection prevention and control.",
-   "Keep accurate patient records.",
-   "Promote maternal and family health education."
-  ],
-  "requirements": [
-   "Matric/Senior Certificate or equivalent qualification.",
-   "Diploma/Degree in General Nursing and Basic Midwifery.",
-   "One year post basic qualification in Midwifery and Neonatal Nursing Science.",
-   "A minimum of 4 years appropriate or recognisable experience in nursing after registration as Professional Nurse with the SANC in General Nursing.",
-   "Proof of current registration with the SANC (2026).",
-   "Certificate of Service from previous and current employer endorsed and stamped by HR must be attached.",
-   "Salary Notch (Grade 2): R 607 350.00 - R 752 913.00 Per annum.",
-   "Matric/Senior Certificate or equivalent qualification.",
-   "A minimum of 14 years appropriate or recognisable experience in nursing after registration as Professional Nurse with the SANC in General Nursing.",
-   "At least 10 years of the period referred above must appropriate /recognisable experience in a specific field after obtaining post basic qualification in Advanced Midwifery.",
-   "Strong interpersonal, communication and presentation skills.",
-   "Ability to make independent decisions.",
-   "An understanding of the challenges facing the public health sector.",
-   "Ability to prioritize issues and other work-related matters and comply with time frames.",
-   "High level of accuracy.",
-   "Depth knowledge of Acts, Policies, Procedures, Prescripts and Legislations."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 10 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Professional Nurse Speciality: Advanced Midwifery to work at Wentworth Hospital. The role involves providing specialist midwifery care to patients throughout their maternity journey and contributing to the improvement of maternal and child health outcomes.",
+  "role": "The successful candidate will provide comprehensive midwifery care to antenatal, intrapartum, postnatal, and neonatal patients. They will lead obstetric programs, manage emergencies, and implement quality improvement initiatives. The role also involves managing resources, ensuring infection control, maintaining accurate records, and promoting health education. The individual will also be responsible for administrative tasks and leading the team during their shift.",
+  "requirements": "Applicants must have a Matric/Senior Certificate or equivalent qualification. They must hold a Diploma or Degree in General Nursing and Basic Midwifery. A minimum of one year of experience in Midwifery and Neonatal Nursing Science after obtaining the basic qualification is required. A minimum of four years of appropriate nursing experience after registration with the SANC in General Nursing is compulsory. Proof of current SANC registration for 2026 must be provided. A certificate of service from previous and current employers, endorsed and stamped by HR, is also required. Additionally, applicants must have a minimum of 14 years of nursing experience after registration with the SANC, with at least 10 of those years in a specific field after obtaining the post-basic qualification in Advanced Midwifery. Strong interpersonal, communication, and presentation skills are essential. The candidate must be able to make independent decisions, understand challenges in the public health sector, prioritize tasks, and maintain high accuracy. They must also have depth of knowledge about Acts, Policies, Procedures, Prescripts, and Legislations, along with report writing skills, computer literacy, planning, and organizing abilities.",
+  "unclear": "The advert does not specify the exact location within Wentworth Hospital, the exact responsibilities related to specific programs like PPIP, PMTCT, CARMA, MBFHI, ESMOE, or the exact nature of the administrative duties. It also does not mention the contract length, whether the experience must come after the qualification, or how to apply through the portal. The salary range provided in the requirements section differs from the advertised salary, which may be a discrepancy.",
+  "apply": "Applicants should submit their applications by dropping them off at the box located by the security gate (South Gate) on 1 Boston Road, Jacobs 4026. The reference number to include is WWH/PNSPCAM/O1/2026. All applications must use the new Z83 form and include a detailed CV. The closing date for applications is 31 December 2026.",
   "documents": [
+   "Matric/Senior Certificate or equivalent qualification",
+   "Diploma/Degree in General Nursing and Basic Midwifery",
+   "Certificate of Service from previous and current employer endorsed and stamped by HR",
+   "Proof of current registration with the SANC (2026)",
+   "Salary Notch (Grade 2): R 607 350.00 - R 752 913.00 Per annum",
    "Z83 form",
-   "detailed CV",
-   "Certificate of Service from previous and current employer endorsed and stamped by HR"
-  ],
-  "about_employer": ""
+   "Detailed CV"
+  ]
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

@@ -1,46 +1,29 @@
 {
  "id": "KZNH-VRH12-2026-4ad5e",
- "hash": "9d13f516eb680612",
+ "hash": "f63994a6246f0416",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Professional Nurse Speciality (Advanced Midwifery) at Vryheid District Hospital. The role involves providing maternal and child health care and following national guidelines.",
-  "read_first": "Applicants must have a Diploma or B Degree in nursing and be registered with SANC as a Professional Nurse with Midwifery. They must have at least 4 years of nursing experience after registration. They must also be registered with SANC as a Professional Nurse (General) and Advanced Midwifery.",
-  "duties": [
-   "Provide maternal, neonatal and child health care.",
-   "Follow Vertical Transmission Prevention Guidelines.",
-   "Follow National Maternity Guidelines.",
-   "Follow National Guidelines for HTS, TB, STI and PMTCT.",
-   "Lead the ward team.",
-   "Handle patient complaints quickly.",
-   "Train midwives and students.",
-   "Follow IPC Guidelines and protocols."
-  ],
-  "requirements": [
-   "Diploma / B Degree in nursing or equivalent qualification allowing registration with SANC as a Professional Nurse with Midwifery.",
-   "Relevant post basic qualification (Diploma in Advanced Midwifery and Neonatal Nursing Science).",
-   "Registration with SANC as Professional Nurse (General) and Advanced Midwifery.",
-   "Current SANC receipt.",
-   "Grade 1.",
-   "A minimum of 04 years appropriate /recognizable experience in nursing after registration as Professional Nurse with SANC in general nursing.",
-   "Grade 2.",
-   "A minimum of 14 years appropriate /recognizable experience in nursing after registration as Professional Nurse with SANC in general nursing.",
-   "At least 10 years of the period referred above must be appropriate/recognizable experience in specific speciality after obtaining the 1 year post basic qualification in the relevant speciality.",
-   "Knowledge of Nursing Acts, Mental Act, OH&S Act, Batho Pele and Patients’ Rights Charter.",
-   "Knowledge and insight into nursing processes and procedures.",
-   "Leadership, organizational, decision-making, problem-solving conflict management and counselling skills."
-  ],
+ "problems": [
+  "\"equivalent qualification that allows registration with the SANC as a\" is copied from the advert: say it in your own words",
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: OHSC, MMLLH, ICRM, IHRM, HIV, AIDS, VTP, MCWH. Explain every requirement in the advert.",
+  "the email VryheidHospital.HRJobApplication@kznhealth.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is seeking a Professional Nurse Speciality (Advanced Midwifery) to work at Vryheid District Hospital. This is a permanent position that involves implementing maternal, neonatal and child health care programmes, as well as following national guidelines related to HIV/AIDS, TB and vertical transmission prevention.",
+  "role": "The Professional Nurse Speciality (Advanced Midwifery) will implement maternal, neonatal and child health care programmes. They will also implement Vertical Transmission Prevention (VTP) Guidelines and National Maternity Guidelines. The role includes coordinating ward activities as a team leader, attending to patients’ complaints, conducting in-service trainings and mentoring midwives and students. They will also implement infection prevention control guidelines and protocols.",
+  "requirements": "The candidate must hold a Diploma or B Degree in nursing or an equivalent qualification that allows registration with the SANC as a Professional Nurse with Midwifery. They must also have a relevant post-basic qualification, specifically a Diploma in Advanced Midwifery and Neonatal Nursing Science. Registration with the SANC as a Professional Nurse (General) and Advanced Midwifery is compulsory, along with a current SANC receipt. The candidate must hold Grade 1 and Grade 2 qualifications. They must have a minimum of 04 years of appropriate experience in nursing after registration as a Professional Nurse with the SANC in general nursing. Additionally, they must have a minimum of 14 years of appropriate experience in nursing after registration, with at least 10 years of that experience in the specific speciality after obtaining the 1 year post-basic qualification. Knowledge of relevant legal frameworks, nursing processes, and leadership skills is required. They must also be able to work as part of a multi-disciplinary team and have good communication and interpersonal skills.",
+  "unclear": "The advert does not specify the exact location within Vryheid District Hospital, the exact contract length, or whether the experience must come after the qualification. It also does not mention the pay grade, the exact number of years required for Grade 1 and Grade 2, or how to apply through the official portal.",
+  "apply": "Applications should be sent to Assistant Director: HRM, Private Bag X9371 Vryheid 3100, or hand delivered at Coswald Brown Street, Vryheid 3100, HR office No: 09. Email applications should be sent to VryheidHospital.HRJobApplication@kznhealth.gov.za. The reference number to quote is VRH12/2026. The closing date is 5 February 2027. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

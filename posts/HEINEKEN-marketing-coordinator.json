@@ -2,38 +2,22 @@
  "id": "HEINEKEN-marketing-coordinator",
  "hash": "c10a68e2ceca2108",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Heineken is hiring a Marketing coordinator in Paarl, Western Cape. The role involves managing wine awards, digital marketing, brand campaigns and administrative support.",
-  "read_first": "Applicants must have a diploma or degree in Marketing, Brand Management, Communications, Business, Digital Marketing or a related field. They must have 2-4 years experience in marketing coordination or similar roles.",
-  "duties": [
-   "Manage wine awards and competition entries.",
-   "Maintain records of entries and results.",
-   "Coordinate post-award activities.",
-   "Liaise with internal and external teams.",
-   "Track awards expenditure.",
-   "Manage CRM programme and consumer database.",
-   "Coordinate digital marketing campaigns.",
-   "Assist with website updates.",
-   "Monitor digital media performance.",
-   "Support Brand Home events and campaigns."
-  ],
-  "requirements": [
-   "Relevant diploma or degree in Marketing, Brand Management, Communications, Business, Digital Marketing or a related field.",
-   "Wine qualification or demonstrated wine category knowledge would be advantageous. 2-4 years experience in marketing coordination, assistant/junior brand management, digital marketing or a similar execution-focused role.",
-   "Practical experience coordinating campaigns, agency briefs, digital/social content and marketing administration.",
-   "Exposure to CRM/email marketing, paid media reporting and customer database management.",
-   "Budget administration experience, including purchase orders, invoice processing and reconciliation.",
-   "Experience in wine, FMCG, premium hospitality, tourism or consumer brands is advantageous."
-  ],
-  "documents": [],
-  "about_employer": ""
+ "problems": [
+  "\"Exposure to CRM/email marketing paid media reporting and customer database\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Heineken Beverages is seeking a Marketing coordinator to join their team in Paarl, Western Cape. The role involves managing various marketing initiatives, including wine awards, digital campaigns, and brand home activities. The position requires a candidate who can handle multiple responsibilities across different marketing channels and ensure compliance with brand standards.",
+  "role": "The Marketing coordinator will be responsible for managing the end-to-end process of wine awards and competitions, including tracking submissions, maintaining records, and coordinating post-award activities. They will also oversee the execution of the CRM programme, manage digital marketing and social media campaigns, and support Brand Home marketing efforts. The role involves liaising with multiple departments and external partners to ensure deadlines are met and campaigns are executed effectively.",
+  "requirements": "The candidate must hold a relevant diploma or degree in Marketing, Brand Management, Communications, Business, Digital Marketing, or a related field. A wine qualification or knowledge of the wine category is considered an advantage. They should have 2-4 years of experience in marketing coordination, assistant or junior brand management, digital marketing, or a similar role. Practical experience in coordinating campaigns, preparing agency briefs, and managing digital and social media content is essential. Exposure to CRM/email marketing, paid media reporting, and customer database management is required. Experience in budget administration, including purchase orders, invoice processing, and reconciliation, is also necessary. Experience in the wine, FMCG, premium hospitality, tourism, or consumer brands sectors is advantageous.",
+  "unclear": "The advert does not specify the exact salary or the number of hours the role entails. It also does not mention the exact location within Paarl, the contract length, or the process for applying. Additionally, it does not clarify whether the wine qualification must be obtained before or after the relevant marketing qualification.",
+  "apply": "Applicants should apply through the official Heineken Beverages advert, as the advert does not provide specific details on how or where to submit the application. The reference number for the application is not provided in the advert.",
+  "documents": []
  },
- "draft": null,
- "rules": 3
+ "rules": 6
 }

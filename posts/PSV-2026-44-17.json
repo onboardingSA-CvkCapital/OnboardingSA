@@ -2,42 +2,28 @@
  "id": "PSV-2026-44-17",
  "hash": "544154ca3f58ed9f",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Cooperative Governance is hiring a Chief Director: CWP Implementation (EC, WC and NC) in Pretoria. This is a permanent position focused on implementing and managing the Community Work Programme across specified provinces.",
-  "read_first": "Applicants must have an undergraduate qualification in Social Sciences/Community Development/Public Administration or equivalent at NQF Level 7. They must have 5 years’ experience at a senior managerial level. A valid driver’s license is required. Candidates must complete the Nyukela Senior Management Pre-Entry Programme before appointment.",
-  "duties": [
-   "Facilitate the implementation of CWP in allocated provinces.",
-   "Oversee and coordinate the implementation of CWP processes, policies, frameworks, norms and standards and maintenance of work opportunities.",
-   "Oversee the monitoring and reporting to ensure effective contract management and compliance with CWP norms and standards.",
-   "Oversee the establishment and functionality of CWP provincial stakeholder coordination processes, as well as local stakeholder structures.",
-   "Coordinate the establishment, facilitation and implementation of smart partnerships to enhance the impact of CWP."
-  ],
-  "requirements": [
-   "Undergraduate qualification in Social Sciences/Community Development/Public Administration or equivalent qualification at NQF Level 7 as recognised by SAQA. 5 years’ experience at a senior managerial level.",
-   "Proficiency in MS Word.",
-   "Nyukela Senior Management Pre-Entry Programme completed before appointment.",
-   "Valid driver’s license.",
-   "Intensive travelling.",
-   "MS PowerPoint and MS Project are an advantage.",
-   "Strategic capacity and leadership.",
-   "People Management and Empowerment.",
-   "Programme and project management, financial management, change management, knowledge management.",
-   "Service delivery innovation.",
-   "Problem solving and analysis.",
-   "Client orientation and customer focus."
-  ],
+ "problems": [
+  "\"programme and project management financial management change management knowledge management\" is copied from the advert: say it in your own words",
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 5 years. Explain every requirement in the advert.",
+  "the email cwp@ntirho.co.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Cooperative Governance is seeking a Chief Director for the CWP Implementation role in Pretoria, Gauteng. This is a permanent position that involves managing and coordinating the implementation of the Community Work Programme across specific provinces. The role requires strategic leadership and coordination to ensure effective execution of CWP initiatives.",
+  "role": "The Chief Director will be responsible for overseeing the implementation of the Community Work Programme in the allocated provinces. This includes managing processes, policies, and frameworks related to CWP, ensuring compliance with standards, and maintaining work opportunities. The role also involves monitoring and reporting on contract management, establishing stakeholder coordination structures, and fostering partnerships to enhance the impact of the programme.",
+  "requirements": "The candidate must hold an undergraduate qualification in Social Sciences, Community Development, or Public Administration at NQF Level 7, as recognised by SAQA. They must have at least five years of experience in a senior managerial position. Proficiency in MS Word is compulsory. Completion of the Nyukela Senior Management Pre-Entry Programme is required before appointment. A valid driver’s license and the ability to travel intensively are also mandatory. Proficiency in MS PowerPoint and MS Project is an advantage. The candidate must demonstrate strategic leadership, people management, programme and project management, financial management, change management, knowledge management, service delivery innovation, problem-solving, communication, and technical competencies in community development, cooperative governance, poverty eradication, job creation, public-private partnerships, stakeholder relations, due diligence, and resource mobilisation.",
+  "unclear": "The advert does not specify the exact provinces where the role will be implemented. It also does not mention the contract length or how to access the reference number for the application. The exact nature of the Z83 form is not described, and there is no information on the application process beyond sending an email.",
+  "apply": "Applications should be sent electronically via email to cwp@ntirho.co.za. The reference number must be included as it starts with CD-CWP. The closing date for applications is 21 December 2026. Applicants are required to use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

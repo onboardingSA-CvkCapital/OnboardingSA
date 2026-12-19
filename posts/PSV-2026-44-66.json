@@ -2,41 +2,26 @@
  "id": "PSV-2026-44-66",
  "hash": "4266b0d73db0c6b0",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Employment and Labour is hiring a Supply Chain Management Clerk in Pretoria. The role involves providing clerical support for assets, demand and acquisition, and logistical services.",
-  "read_first": "Applicants must have a Grade 12 certificate or equivalent. No experience is required. Priority will be given to Persons with disability, Indians and Whites.",
-  "duties": [
-   "Provide clerical support for assets management",
-   "Provide clerical support for demand and acquisition",
-   "Provide logistical support services"
-  ],
-  "requirements": [
-   "Grade 12 certificate or equivalent",
-   "Knowledge of data capturing and collection statistics",
-   "Knowledge of Compensation Fund services",
-   "Knowledge of Compensation Fund value chain and business processes",
-   "Knowledge of relevant Fund policies, procedures and processes, stakeholders and customers",
-   "Knowledge of customer service (Batho Pele principles), fund values",
-   "Knowledge of General knowledge of the public service Regulations",
-   "Knowledge of Occupational Health and Safety Act (OHS), COIDA Act",
-   "Knowledge of Regulations and Policies",
-   "Knowledge of Legislative requirements: Public Service Act",
-   "Knowledge of Legislative requirements: Public Finance Management Act",
-   "Skills in supply and demand management, contract management"
-  ],
+ "problems": [
+  "\"supply and demand management contract management analysing and interpreting information\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: OHS. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Employment and Labour is seeking a Supply Chain Management Clerk to work at the Compensation Fund in Pretoria, Gauteng. This is a permanent position that involves providing clerical support in areas such as assets management, demand and acquisition, and logistical services.",
+  "role": "The Supply Chain Management Clerk will perform clerical tasks related to managing assets, handling demand and acquisition processes, and supporting logistical operations. The role requires attention to detail, organisational skills, and the ability to work within a structured environment. The individual will also contribute to maintaining accurate records and ensuring compliance with relevant regulations and policies.",
+  "requirements": "The candidate must hold a Grade 12 certificate or an equivalent qualification. No prior work experience is required. Knowledge of data capturing and statistical collection is essential, as is familiarity with the services and operations of the Compensation Fund. Understanding of the fund's value chain, business processes, and relevant policies, procedures, and stakeholders is necessary. Candidates should also be aware of the Batho Pele principles and the fund's values, as well as have knowledge of the Public Service Act and the Public Finance Management Act. Technical knowledge of the Occupational Health and Safety Act and the COIDA Act is required. Skills in supply and demand management, contract management, analysing and interpreting information, asset management, financial accounting management, and investment and property management are compulsory. These skills ensure the candidate can effectively manage and support the supply chain processes within the department.",
+  "unclear": "The advert does not specify the exact location within Pretoria, the number of hours worked per week, or the exact responsibilities related to logistical support services. It also does not mention the contract length or the process for selecting candidates after the closing date. Additionally, it does not clarify whether the Grade 12 certificate must be from a specific institution or if there are any language requirements.",
+  "apply": "Applicants should send their applications directly to Jobs-CF9@labour.gov.za, quoting the reference number HR5/1/2/3/57. The closing date is 21 December 2026 at 16:00 for walk-ins and 23:59 for online submissions. The application must include the new Z83 form and a detailed CV.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "new Z83 form",
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

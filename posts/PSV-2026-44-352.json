@@ -2,37 +2,25 @@
  "id": "PSV-2026-44-352",
  "hash": "5957917b8a1f102d",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs (Free State) is hiring an Administrative Clerk. The post is based in Glen ICT, HR Planning, Research and Development; Lejweleputswa District Theunissen, Mangaung Metro Thaba Nchu. The role involves general clerical support.",
-  "read_first": "Applicants must have a grade 12 certificate or equivalent. No previous experience is required.",
-  "duties": [
-   "Provide general clerical support",
-   "Record and organize correspondence and data",
-   "Update registers and statistics",
-   "Handle routine enquiries",
-   "Make photocopies and send facsimiles",
-   "Distribute documents to stakeholders",
-   "Maintain the filing system",
-   "Type letters and correspondence when needed",
-   "Keep track of incoming and outgoing documents",
-   "Provide supply chain clerical support"
-  ],
-  "requirements": [
-   "A grade 12 certificate or equivalent"
-  ],
+ "problems": [
+  "NQF is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture, Rural Development and Environmental Affairs in the Free State is seeking eight Administrative Clerk positions. These are permanent roles based in various locations across the province, including Glen ICT, HR Planning, Research and Development, and other areas listed in the official advertisement. The work involves providing general clerical support to different components within the department.",
+  "role": "The Administrative Clerk will perform a range of clerical tasks, including organizing and managing correspondence, maintaining records, and handling routine inquiries. They will also assist with supply chain and personnel administration tasks, such as stock control, leave registers, and attendance tracking. The role includes liaising with internal and external stakeholders, managing procurement processes, and providing financial support by capturing expenditure and verifying claims.",
+  "requirements": "Applicants must hold a grade 12 certificate or an equivalent qualification. No prior work experience is required for this position. The advert does not specify any additional qualifications, NQF levels, or specific skills beyond the grade 12 certificate. There is no mention of any licence, registration, or other formal requirements.",
+  "unclear": "The advert does not provide details about the exact locations where the posts will be based, aside from mentioning several areas in the Free State. It also does not specify the contract length, the number of hours worked per week, or whether the position is full-time or part-time. The advert does not mention any benefits, pay details, or how to apply beyond the reference number, closing date, and the e-Recruitment System link.",
+  "apply": "Applicants should submit their applications through the e-Recruitment System of the Free State Provincial Department of Agriculture, Rural Development and Environmental Affairs. The application must include the new Z83 form and a detailed CV. The closing date for applications is 23 December 2026 at 16h00. The reference number to quote is AC/2026.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "new Z83 form",
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

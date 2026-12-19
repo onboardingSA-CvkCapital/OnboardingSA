@@ -2,47 +2,26 @@
  "id": "PSV-2026-44-69",
  "hash": "663b125c9ddef499",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Employment and Labour is hiring an Accounting Clerk: Payroll. The post is based in Pretoria, Gauteng. The role involves supporting payroll administration and processing transactions.",
-  "read_first": "Applicants must have a Grade 12 certificate. Knowledge of VIP Payroll, payroll accounting, PFMA, BCEA, PAYE, POPIA and Treasury Regulations is required. Skills in planning, communication, payroll processing, excel, analytical thinking, reconciliation, record management and problem-solving are needed.",
-  "duties": [
-   "Support payroll administration",
-   "Process payroll transactions",
-   "Administer leave and pension",
-   "Administer provident fund and medical aid",
-   "Administer statutory deductions",
-   "Prepare payroll reports",
-   "Prepare reconciliations and statistics",
-   "Maintain payroll records",
-   "Support compliance",
-   "Support audits"
-  ],
-  "requirements": [
-   "Grade 12 certificate",
-   "Knowledge of VIP Payroll",
-   "Knowledge of payroll accounting",
-   "Knowledge of PFMA",
-   "Knowledge of BCEA",
-   "Knowledge of PAYE",
-   "Knowledge of POPIA",
-   "Knowledge of Treasury Regulations",
-   "Skills in planning",
-   "Skills in communication",
-   "Skills in payroll processing",
-   "Skills in excel"
-  ],
+ "problems": [
+  "\"planning communication payroll processing Excel analytical thinking reconciliation record management\" is copied from the advert: say it in your own words",
+  "\"Use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Employment and Labour is seeking an Accounting Clerk: Payroll to work at Supported Employment Enterprises in Pretoria, Gauteng. This is a permanent position that involves providing administrative support for payroll-related tasks.",
+  "role": "The Accounting Clerk: Payroll will support payroll administration by processing transactions on the VIP Payroll System. They will also manage leave, pension, provident fund, medical aid, and statutory deductions. The role includes preparing reports, reconciliations, and statistics, as well as maintaining payroll records to ensure compliance and support audits.",
+  "requirements": "Applicants must have a Grade 12 certificate. They should possess knowledge of VIP Payroll, payroll accounting, PFMA, BCEA, PAYE, POPIA, and Treasury Regulations. Required skills include planning, communication, payroll processing, Excel, analytical thinking, reconciliation, record management, and problem-solving. These qualifications and skills are essential for performing the duties of the role effectively.",
+  "unclear": "The advert does not specify the exact number of years of experience required. It also does not mention the contract length or the exact responsibilities related to the VIP Payroll System. The email address Jobs- SEE13@labour.gov.za is not provided in the advert.",
+  "apply": "To apply, send your application to Chief Director: Human Resources Management at Private Bag X117, Pretoria, 0001, or hand deliver it to 215 Francis Baard Street, Pretoria. Include the reference number HR 4/26/11/01 when applying. The closing date is 21 December 2026 at 16:00 (walk-in) and 23:59 (online). Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 3
+ "rules": 6
 }

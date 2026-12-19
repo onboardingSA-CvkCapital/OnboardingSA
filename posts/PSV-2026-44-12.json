@@ -2,49 +2,25 @@
  "id": "PSV-2026-44-12",
  "hash": "f66bd9e8f31fb804",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Civilian Secretariat for Police Service is hiring a Senior Practitioner: Asset Management in Pretoria. The role involves managing assets and ensuring they are properly recorded, tracked and disposed of.",
-  "read_first": "Applicants must have an undergraduate qualification in Logistics/Supply Chain Management/Purchasing Management/Public Management or equivalent. They must have at least 3 years’ experience in a Supply Chain Management environment. A valid Driver’s licence is required.",
-  "duties": [
-   "Implement the Asset Management Plan.",
-   "Barcode all assets and record them in the asset register.",
-   "Perform physical asset verification and submit a report.",
-   "Monitor the physical asset register.",
-   "Allocate assets according to policy.",
-   "Supervise asset information capturing.",
-   "Follow up on missing assets.",
-   "Manage asset verification within time frames.",
-   "Compile asset condition reports.",
-   "Advise staff on asset management."
-  ],
-  "requirements": [
-   "Undergraduate qualification (NQF Level 6 as recognised by SAQA) in Logistics/Supply Chain Management/Purchasing Management/Public Management or equivalent qualification.",
-   "At least 3 years’ experience in Supply Chain Management (SCM) environment.",
-   "Knowledge of Public Finance Management Act, Treasury regulations, Supply Chain Management Framework and SCM Policies and Procedures.",
-   "Knowledge of BAS and LOGIS system, Logistics and procurement processes.",
-   "Knowledge of Asset and disposal management, Asset Life Cycle and Asset Classification.",
-   "Methods for Valuating Assets.",
-   "Ability to liaise with suppliers, internal stakeholders and management.",
-   "Computer literacy, communication (verbal and written), Planning and organising.",
-   "Problem solving, report writing, negotiation and project management.",
-   "Ethical Conduct and Integrity, time management.",
-   "Accountability and Transparency.",
-   "Valid Driver’s licence."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: SAQA. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Civilian Secretariat for Police Service is seeking a Senior Practitioner: Asset Management to work in Pretoria, Gauteng. This is a permanent position that involves managing and maintaining assets within the department, ensuring compliance with relevant policies and procedures.",
+  "role": "The Senior Practitioner: Asset Management will implement the Asset Management Plan, oversee the recording and verification of assets, and ensure they are properly allocated. They will also manage the disposal of assets, compile reports, and provide support to the Asset Disposal Management Committee. The role includes liaising with internal and external parties, managing resources, and ensuring adherence to regulations and procedures.",
+  "requirements": "The candidate must hold an undergraduate qualification at NQF Level 6 in Logistics/Supply Chain Management/Purchasing Management/Public Management or an equivalent field. They must have at least 3 years of experience in a Supply Chain Management environment. Knowledge of the Public Finance Management Act, Treasury regulations, and SCM policies is essential. Familiarity with BAS and LOGIS systems, logistics and procurement processes, asset disposal management, and asset valuation methods is required. The role demands computer literacy, strong communication skills, problem-solving abilities, and project management skills. Ethical conduct, integrity, accountability, and transparency are compulsory. A valid driver’s licence is also required. Preference is given to youth, persons with disabilities, and individuals from Coloured, Indian, and White communities.",
+  "unclear": "The advert does not specify the exact location within Pretoria, the exact responsibilities related to fleet management, or the specific systems used in BAS and LOGIS. It also does not mention the contract length, the exact process for applying, or whether the experience must be gained after obtaining the qualification. The advert does not state how the Z83 form should be completed or if additional documents are required beyond the CV.",
+  "apply": "Applicants should email their application to SPAsset@csp.gov.za, quoting the reference number CSP/21/2026. The application must include the new Z83 form and a detailed CV. The closing date for applications is 23 December 2026.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": "The Department of Civilian Secretariat for Police Service is based in Pretoria and offers a permanent position.",
-  "mistakes": [
-   "Mentioning preference for youth and persons with disability. Do not include this in your application."
   ]
  },
- "draft": null
+ "rules": 6
 }

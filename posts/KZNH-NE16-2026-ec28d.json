@@ -2,48 +2,32 @@
  "id": "KZNH-NE16-2026-ec28d",
  "hash": "b8869f1d094d7c85",
  "model": "qwen3:8b",
- "written": "2026-12-18",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Enrolled Nursing Assistant (Grade1-3) at NEWCASTLE REGIONAL HOSPITAL. The job is permanent and involves providing nursing care and support to patients.",
-  "read_first": "Applicants must have a Senior Certificate / Grade 12 and a One Year Nursing Assistant certificate. They must be registered with the South African Nursing Council (SANC) as Enrolled Nursing Auxiliary. They must also have current SANC receipt 2026. They must have one to 20 years’ appropriate experience as an Enrolled Nursing Assistant after registration with the SANC, depending on the grade.",
-  "duties": [
-   "Execute nursing duties according to scope of practice as laid down by the SANC.",
-   "Do observations for patients, identify and report abnormalities to the Professional Nurse.",
-   "Provide a safe and therapeutic environment for patients, relatives and staff.",
-   "Ensure proper utilisation and management of material resources in the unit.",
-   "Participate in the implementation of National Core Standards and ensure compliance to the Six Key Priorities.",
-   "Maintain client satisfaction and quality nursing care through upholding the principles of Batho Pele and Patient's Rights Charter.",
-   "Generate accurate and keep clear records of all care rendered.",
-   "Patient health promotion for individuals, families and communities.",
-   "Health education: carries out basic health and family planning information to individuals and groups.",
-   "Nursing care plans: Carries out basic nursing care plans and meets fundamental human needs."
-  ],
-  "requirements": [
-   "Senior Certificate / Grade 12.",
-   "One Year Nursing Assistant certificate.",
-   "Registration with the South African Nursing Council (SANC) as Enrolled Nursing Auxiliary.",
-   "Current SANC receipt 2026.",
-   "Certificate of Service (Proof of Work Experience) from previous and current employer endorsed and stamped by HR must be attached.",
-   "Demonstrate basic understanding of Nursing Legislation and related legal and ethical practices.",
-   "Perform a basic clinical Nursing Practice in the accordance with the scope of practice and Nursing Standards at determined by relevant health facility.",
-   "Promote quality of basic nursing care as directed by the Professional Scope of practice and standards as determined by the relevant health facility.",
-   "Enrolled Nursing Assistant Grade 1: R181 230.00 to R207 225.00 pa.",
-   "Enrolled Nursing Assistant Grade 2: R211 401.00 to R239 922.00 pa.",
-   "Enrolled Nursing Assistant Grade 3: R249 141.00 R310 890.00 pa. 10 years’ appropriate experience as an Enrolled Nursing Assistant after registration with the SANC. 20 years’ appropriate experience as an Enrolled Nursing Assistant after registration with the SANC."
-  ],
+ "problems": [
+  "not supported by the advert: The advert does not specify whether the 10 years or 20 years of experience must be completed after registration with the SANC.",
+  "not supported by the advert: It also does not mention the exact salary range for Grade 1 or Grade 3.",
+  "not supported by the advert: The advert does not state whether the experience must be in a specific setting or if there are any additional requirements for the medical aid or home owners’ allowance.",
+  "not supported by the advert: The advert does not clarify the process for applying through the official portal or how to submit the application."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking an Enrolled Nursing Assistant (Grade 1-3) to work at Newcastle Regional Hospital. The role involves carrying out nursing duties in line with the scope of practice and ensuring the delivery of quality care to patients.",
+  "role": "The Enrolled Nursing Assistant will execute nursing duties as defined by the South African Nursing Council, including patient observations, maintaining a safe environment, and ensuring proper use of resources. They will also participate in implementing National Core Standards, maintain accurate records, and provide health education to individuals and groups. The role includes assisting with nutrition and feeding, responding to clinical emergencies, and promoting hygiene and comfort for patients.",
+  "requirements": "Applicants must have a Senior Certificate or Grade 12 qualification and a one-year Nursing Assistant certificate. They must be registered with the South African Nursing Council (SANC) as an Enrolled Nursing Auxiliary and provide a current SANC receipt for 2026. A Certificate of Service, endorsed and stamped by HR, from previous and current employers is required. Experience is necessary, with Grade 1 requiring no specific years, Grade 2 needing 10 years of appropriate experience, and Grade 3 requiring 20 years of experience after registration. Applicants must demonstrate a basic understanding of nursing legislation and legal and ethical practices, and be able to perform basic clinical nursing practice in accordance with the scope of practice and standards set by the health facility.",
+  "unclear": "The advert does not specify whether the 10 years or 20 years of experience must be completed after registration with the SANC. It also does not mention the exact salary range for Grade 1 or Grade 3, nor does it clarify the process for applying through the official portal or how to submit the application. The advert does not state whether the experience must be in a specific setting or if there are any additional requirements for the medical aid or home owners’ allowance.",
+  "apply": "Applications should be sent to The Recruitment Officer or hand delivered to the Recruitment & Selection Office at Newcastle Regional Hospital, No4 Hospital Street, Private Bag x 6653, Newcastle Regional Hospital, Newcastle. The reference number to quote is NE16/2026. Applications must use the new Z83 form and include a detailed CV. The closing date is 24 December 2026.",
   "documents": [
-   "Z83 form",
-   "detailed CV",
-   "Certificate of Service (Proof of Work Experience) from previous and current employer endorsed and stamped by HR"
-  ],
-  "about_employer": ""
+   "Senior Certificate / Grade 12",
+   "One Year Nursing Assistant certificate",
+   "Registration with the South African Nursing Council (SANC) as Enrolled Nursing Auxiliary",
+   "Current SANC receipt 2026",
+   "Certificate of Service (Proof of Work Experience) from previous and current employer endorsed and stamped by HR",
+   "Detailed CV"
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

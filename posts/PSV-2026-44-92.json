@@ -2,64 +2,27 @@
  "id": "PSV-2026-44-92",
  "hash": "d51232bb718e7b84",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "not supported by the advert: A fully completed and signed Z83 form and a detailed Curriculum Vitae will be considered.",
-  "not supported by the advert: Only shortlisted candidates will be required to submit certified documents/copies of qualifications and other relevant documents to support the application on or before the day of the interviews.",
-  "not supported by the advert: It is the applicant’s responsibility to have foreign qualifications evaluated by the South African Qualification Authority (SAQA).",
-  "not supported by the advert: Candidates whose appointments promote representativity in terms of race, gender, and disability will receive preference.",
-  "not supported by the advert: All shortlisted candidates for SMS posts will be subjected to a technical exercise that intends to test relevant technical elements of the job, the logistics of which will be communicated by the Department.",
-  "not supported by the advert: The successful candidate(s) will be required to undergo a Competency Assessment.",
-  "not supported by the advert: All shortlisted candidates, including the SMS, shall undertake two pre-entry assessments.",
-  "not supported by the advert: One will be a practical exercise to determine a candidate’s suitability based on the post’s technical and generic requirements and the other must be an integrity (ethical conduct) assessment.",
-  "not supported by the advert: Selection panels shall score both technical exercises as an additional criterion in the interview process.",
-  "not supported by the advert: All shortlisted candidates for SMS posts will be subjected to a technical exercise and interview.",
-  "not supported by the advert: Following the technical exercise and interview, a maximum of three (3) SMS candidates will undergo psychometric assessments to assess cognitive capabilities, behavioural preferences, emotional intelligence, and integrity.",
-  "not supported by the advert: One of the minimum entry requirements for the SMS position is the Pre-entry Certificate.",
-  "not supported by the advert: No appointment will occur without successfully completing the pre-entry certificate and submission thereof.",
-  "not supported by the advert: The candidate(s) will be required to sign an annual performance agreement, disclose his/her financial interests, and be subjected to security clearance.",
-  "not supported by the advert: If you have not been contacted within three (3) months of the closing date of this advertisement, please accept that your application was unsuccessful.",
-  "not supported by the advert: Suitable candidates will be subjected to personnel suitability checks (criminal record check, citizenship verification, qualification/study verification, and previous employment verification).",
-  "not supported by the advert: Applications received after the closing date will not be considered.",
-  "not supported by the advert: DHET is committed to providing equal opportunities and practising affirmative action employment. It is our intention to promote equity in terms of (race, gender, and disability) through the filling of this post with a candidate whose transfer/ promotion/ appointment will promote representativity in line with the numeric targets as contained in our Employment Equity plan."
+  "the requirements paragraph leaves out: BSCEA, MISS. Explain every requirement in the advert.",
+  "the number 80 is not in the advert",
+  "Z80 is not in the advert"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Higher Education and Training is looking for a Director: Security Management in Pretoria. The role involves managing security policies, risk assessments, and ensuring compliance with security standards.",
-  "read_first": "Applicants must have a NQF Level 7 qualification in Security Management or related field. They must be Grade A PSIRA registered. They must complete the State Security Agency, Security Management Advisory Course, and Vetting course. A valid driver’s license is required.",
-  "duties": [
-   "Manage security policies and procedures",
-   "Review and update security policies",
-   "Align security policies with national standards",
-   "Advise senior management on security implications",
-   "Monitor compliance with security policies",
-   "Conduct security risk assessments",
-   "Identify and assess security risks",
-   "Develop security consistency plans",
-   "Coordinate security risk mitigation measures",
-   "Manage physical security and access control"
-  ],
-  "requirements": [
-   "NQF Level 7 qualification in Security Management/Security Risk Management/Policing/Criminal Justice or related field",
-   "Grade A PSIRA registered",
-   "State Security Agency, Security Management Advisory Course",
-   "Vetting course",
-   "At least 5 years’ experience at middle/Senior Managerial level in Security Management",
-   "Knowledge of Public Service Regulations, security laws, Controlling institutions protocol, State Security Agency, Investigation principles and processes, Data base management, anti-corruption legislation, BSCEA, MISS, Protection of Information Act",
-   "Knowledge of Criminal Procedure Act, legislation, Intelligence Act, and policies and implementation strategies",
-   "Skills in decision-making, financial management, conflict management, time and people management, professionalism, client orientation, dedication with integrity",
-   "Pre-entry certificate into SMS as endorsed by NSG",
-   "A valid driver’s license"
-  ],
+  "intro": "The Department of Higher Education and Training is seeking a Director: Security Management to work in Corporate Services, based in Pretoria, Gauteng. This is a permanent position that involves managing security policies, risk assessments, and coordination with various security institutions.",
+  "role": "The Director: Security Management will be responsible for developing, implementing, and maintaining security policies and procedures in line with national security directives. They will oversee physical security measures, manage security risk assessments, and ensure compliance with security requirements. The role also involves coordinating with law enforcement agencies, managing personnel security, and leading the sub-directorate team to ensure effective resource utilisation and service delivery.",
+  "requirements": "The candidate must hold an appropriate qualification at NQF Level 7 in Security Management, Security Risk Management, Policing, Criminal Justice, or a related field as recognised by SAQA. They must also be Grade A PSIRA registered and have completed the State Security Agency, Security Management Advisory Course, and Vetting course. At least 5 years of experience at a middle or senior managerial level in Security Management is required. Knowledge of public service regulations, security laws, controlling institutions protocol, investigation principles, and relevant legislation is compulsory. Skills in decision-making, financial management, conflict management, time and people management, and professionalism are required. A Pre-entry Certificate into SMS as endorsed by NSG is mandatory, along with a valid driver’s license.",
+  "unclear": "The advert does not specify the exact location beyond Pretoria, Gauteng. It does not clarify whether the 5 years of experience must be post-qualification or if it includes relevant work before obtaining the qualification. The exact responsibilities of the pre-entry certificate are not detailed. The advert does not specify the exact process for applying through the Z80 form and the exact requirements for supporting documents beyond the need for a CV and the Z83 form.",
+  "apply": "Applicants should apply online using the New Z83 form by accessing the Departmental Website or http://z83.ngnscan.co.za/apply. The reference number to quote is DHET15/12/2026. Applications must be submitted by 24 December 2026. A detailed CV and a fully completed and signed Z83 form should be attached. Shortlisted candidates will be required to submit certified documents and copies of qualifications and other relevant documents on or before the day of the interviews.",
   "documents": [
-   "New Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "a comprehensive CV",
+   "a fully completed and signed Z83 form"
+  ]
  },
- "rules": 4
+ "rules": 6
 }

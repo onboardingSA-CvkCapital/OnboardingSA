@@ -2,51 +2,26 @@
  "id": "PSV-2026-44-07",
  "hash": "e7f58b7ce8221a31",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Civilian Secretariat for Police Service is hiring a Director: Oversight Entity in Pretoria. The role involves managing oversight entities and ensuring compliance with legislation and governance frameworks.",
-  "read_first": "Applicants must have an undergraduate qualification in Law at NQF level 7 as recognised by SAQA. They must have 5 years of experience at middle/senior managerial level. A valid drivers license (B & C1) is required.",
-  "duties": [
-   "Develop policies and procedures for oversight entities.",
-   "Create frameworks and SOPs according to legislation.",
-   "Keep DNA Board, CIC Council and NPAC Committee informed of legislative requirements.",
-   "Ensure oversight entities follow legislation, policies and governance.",
-   "Monitor corporate governance standards.",
-   "Compile consolidated oversight reports for senior management and stakeholders.",
-   "Act as main contact between CSPS and oversight entities.",
-   "Support communication and coordination for oversight entities.",
-   "Oversee system software for National Forensic DNA Database.",
-   "Manage operations and administration of DNA Database."
-  ],
-  "requirements": [
-   "Undergraduate qualification (NQF level 7) in Law as recognised by SAQA.",
-   "Qualification in Public Administration/Business Administration is an added advantage. 5 years of experience at middle/senior managerial level.",
-   "Pre-entry certificate into Senior Management Services (SMS): Nyukela.",
-   "Understanding of Public Service Policy and Legislative Framework and Public Sector Governance.",
-   "Knowledge of Policy analysis and interpretation.",
-   "Knowledge of administrative operations and governance framework.",
-   "Understanding of information management and formal government reporting systems.",
-   "Knowledge of oversight, accountability and ethics.",
-   "Knowledge of Public Sector Financial and Strategic Management, Labour Relations Act, National Development Plan, Public Service Act, Public Service Regulations, Public Finance Management Act, Critical Infrastructure Protection Act, National Policing Policy, Criminal Law Act, Civilian Secretariat for Police Service Act and South African Police Service Act.",
-   "Good computer literacy, verbal and written communication skills, presentation skills.",
-   "Planning and organising skills.",
-   "Problem-solving and decision-making skills."
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the email Director-OE@csp.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Civilian Secretariat for Police Service is seeking a Director: Oversight Entity to work in Pretoria, Gauteng. This is a permanent position that involves managing and overseeing various oversight entities and ensuring compliance with relevant legislation and policies.",
+  "role": "The Director: Oversight Entity will be responsible for developing and implementing policies and procedures for oversight entities, as well as creating frameworks and Standard Operating Procedures. They will also monitor adherence to corporate governance standards and manage the compilation of consolidated oversight reports. The role includes serving as a primary liaison between the CSPS and oversight entities, facilitating communication, and overseeing the operations of the National Forensic DNA Database.",
+  "requirements": "The candidate must hold an undergraduate qualification at NQF level 7 in Law, as recognised by SAQA. A qualification in Public Administration or Business Administration is an added advantage. They must have 5 years of experience in middle or senior managerial roles. A pre-entry certificate into the Senior Management Services (SMS): Nyukela is required. Knowledge of Public Service Policy, Legislative Framework, and Public Sector Governance is compulsory. The candidate should also have an understanding of policy analysis, administrative operations, and governance frameworks. They must be familiar with the management of information and formal government reporting systems, as well as oversight, accountability, and ethics. Knowledge of several acts and policies, including the Public Service Act and the Critical Infrastructure Protection Act, is required. Good computer literacy, communication skills, and problem-solving abilities are essential. Valid drivers licenses for categories B and C1 are also required.",
+  "unclear": "The advert does not specify the exact responsibilities related to the National Forensic DNA Database or the nature of the oversight entities. It also does not mention the exact number of hours worked per week, the working conditions, or the process for selecting shortlisted candidates. Additionally, it does not clarify whether the experience must be in a specific sector or if the managerial experience must be in a particular type of organisation.",
+  "apply": "Interested candidates should apply by emailing their application to Director-OE@csp.gov.za. They must include the reference number CSP/16/2026 in their application. The closing date for applications is 23 December 2026. Applicants are required to use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": "The Department of Civilian Secretariat for Police Service is based in Pretoria and is responsible for oversight entities and related governance frameworks.",
-  "mistakes": [
-   "Not including the reference number CSP/16/2026 in the email. Add the reference number when emailing.",
-   "Not using the Z83 form. Use the new Z83 form as specified."
   ]
  },
- "draft": null,
- "rules": 2
+ "rules": 6
 }

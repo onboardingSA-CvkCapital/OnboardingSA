@@ -2,47 +2,25 @@
  "id": "PSV-2026-44-267",
  "hash": "60d19725106f160d",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation is hiring an Administration Clerk Production (Supply Chain Management) in Tugela Vaal. The role involves supporting logistics, inventory management and administrative tasks in the supply chain.",
-  "read_first": "Applicants must have a Senior/Grade 12 certificate. One to two years’ experience in Supply Chain Management (logistics) is an added advantage. A valid unexpired driver’s license is also an added advantage. Preference is given to candidates from the geographical area.",
-  "duties": [
-   "Support logistics and inventory management",
-   "Administer purchase orders",
-   "Manage goods receipt process",
-   "Receive and verify goods from suppliers",
-   "Capture goods and services receipt vouchers",
-   "Check and issue receivables to responsible components",
-   "Perform stocktaking",
-   "Receive and issue stock from the warehouse",
-   "Manage 0-9 file and expediting open purchase orders",
-   "Report on open purchase orders (commitments)"
-  ],
-  "requirements": [
-   "Senior/Grade 12 certificate",
-   "One (1) to (2) 2 years’ experience in Supply Chain Management (logistics) will serve as an added advantage",
-   "Disclosure of a valid unexpired driver’s license will be added advantage",
-   "Computer literacy (MS word, excel, power point and exchange)",
-   "Knowledge of financial operating system (SAP)",
-   "Knowledge and understanding of the legislative framework governing the public services",
-   "Knowledge of working procedures in terms of working environment",
-   "Interpersonal relations, flexibility and teamwork",
-   "Basic knowledge of problem solving and analysis",
-   "People and diversity management",
-   "Client orientation and customer focus",
-   "Good communication skills (both verbal and written)"
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 2 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is seeking an Administration Clerk Production (Supply Chain Management) to work in Tugela Vaal. This is a permanent position that involves supporting logistics and inventory management within the Water Resource Infrastructure Operations and Maintenance Directorate.",
+  "role": "The Administration Clerk Production (Supply Chain Management) will support logistics and inventory management tasks. This includes administering purchase orders, managing the goods receipt process, receiving and verifying goods from suppliers, and capturing receipt vouchers. The role also involves stocktaking, managing warehouse stock, handling the 0-9 file, expediting purchase orders, and reporting on open purchase orders. The individual will also perform other administrative duties as required by the supervisor.",
+  "requirements": "The candidate must have a Senior/Grade 12 certificate. They should have one to two years of experience in Supply Chain Management (logistics), although this is listed as an added advantage. Computer literacy is required, specifically in MS Word, Excel, PowerPoint, and Exchange. Knowledge of the financial operating system SAP is necessary. The candidate must also understand the legislative framework governing public services and be familiar with working procedures in the relevant environment. Interpersonal skills, flexibility, and teamwork are essential. Basic problem-solving and analytical skills are required, along with knowledge of people and diversity management, client orientation, and customer focus. Good communication skills, both verbal and written, are compulsory. Accountability and ethical conduct are also required. A valid unexpired driver’s license is an added advantage.",
+  "unclear": "The advert does not specify the exact location within Tugela Vaal, the contract length, or whether the experience in Supply Chain Management must be gained after obtaining the Senior/Grade 12 certificate. It also does not mention the exact process for the skills and knowledge test or how to apply through the online portal beyond the provided link.",
+  "apply": "Applications should be submitted online via the link https://erecruitment.dws.gov.za/. The reference number to include is 211226/32. The closing date is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

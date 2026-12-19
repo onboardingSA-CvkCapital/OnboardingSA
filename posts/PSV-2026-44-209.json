@@ -2,51 +2,29 @@
  "id": "PSV-2026-44-209",
  "hash": "28cff2543bb46ffd",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "National Treasury is looking for a Human Resources Practitioner: Graduate Development Programmes in Pretoria. The role involves managing graduate development and bursary programmes.",
-  "read_first": "Applicants must have a Grade 12 certificate and a minimum Diploma/Degree at NQF 6/7 in relevant fields. They must have at least 2 years' experience in HR development.",
-  "duties": [
-   "Coordinate graduate development programmes",
-   "Administer application and selection processes",
-   "Prepare appointment documents",
-   "Manage onboarding for new staff",
-   "Maintain records of programme participants",
-   "Monitor contracts for compliance",
-   "Assign mentors and organise training",
-   "Track learning agreements",
-   "Prepare quarterly reports on candidate performance",
-   "Handle exit processes for programme participants"
-  ],
-  "requirements": [
-   "Grade 12 certificate",
-   "Minimum Diploma/Degree at NQF 6/7 in Human Resources Management/Public Administration/Public Management/Industrial Psychology",
-   "At least 2 years' experience in Human Resource Development",
-   "Experience in Bursary Administration, Graduate Development Programmes, or related HR environment",
-   "Experience within the Public Service",
-   "Exposure to graduate development programmes",
-   "Experience dealing with Higher Education Institutions",
-   "Knowledge of bursary funding administration",
-   "Talent Management initiatives"
-  ],
+ "problems": [
+  "\"in Corporate Services based in Pretoria. This is a permanent\" is copied from the advert: say it in your own words",
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the email erecruitment@treasury.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The National Treasury is seeking a Human Resources Practitioner: Graduate Development Programmes to work in Corporate Services based in Pretoria. This is a permanent position that involves managing graduate development and bursary programmes, as well as supporting internal and external stakeholders.",
+  "role": "The Human Resources Practitioner will be responsible for coordinating graduate development programmes, including internships and work-integrated learning. They will manage application and selection processes, prepare appointment documentation, and oversee onboarding. The role also involves administering bursary schemes, managing research projects, and maintaining records and databases. The individual will support compliance with policies and procedures, assist in the development of guidelines, and engage with stakeholders to ensure programme success.",
+  "requirements": "The candidate must hold a Grade 12 certificate along with a Diploma or Degree at NQF level 6 or 7 in Human Resources Management, Public Administration, Public Management, or Industrial Psychology. They must have at least 2 years of experience in Human Resource Development, preferably in a bursary administration or graduate development programme environment. Experience within the Public Service and exposure to graduate development programmes are compulsory. The role also requires experience dealing with Higher Education Institutions and knowledge of bursary funding administration. Talent Management initiatives are an important part of the role. While experience in research administration is an advantage, all these requirements are essential for the position.",
+  "unclear": "The advert does not specify the exact salary, the exact location of the workplace beyond Pretoria, the exact number of years of experience required, or whether the experience must be gained after obtaining the qualification. It also does not clarify the contract length, how to apply if the e-Recruitment system is not accessible, or the exact process for submitting documents. Additionally, it does not mention the exact number of assessments or the nature of the integrity assessment.",
+  "apply": "Applications must be submitted through the e-Recruitment system at https://erecruitment.treasury.gov.za/eRecruitment. The reference number to quote is S135/2026. The closing date is 15 January 2027 at midday. Applicants must use the new Z83 form and attach a detailed CV. All queries should be directed to the Human Resources Graduate Recruitment Team via email at erecruitment@treasury.gov.za.",
   "documents": [
-   "Z83 form",
-   "CV",
-   "Copy of all qualifications including National Senior Certificate/Matric certificate",
+   "copies of all qualifications including National Senior Certificate/Matric certificate",
    "ID",
-   "Full official academic record"
-  ],
-  "about_employer": "National Treasury is based in Pretoria and offers a permanent position paying R413,001 a year.",
-  "mistakes": [
-   "Not completing the e-Recruitment profile. Ensure your profile is fully completed.",
-   "Failing to evaluate foreign qualifications with SAQA. Get your qualifications evaluated before applying.",
-   "Using AI in assessments. Do not use AI when completing assessments."
+   "CV",
+   "full official academic record"
   ]
  },
- "draft": null
+ "rules": 6
 }

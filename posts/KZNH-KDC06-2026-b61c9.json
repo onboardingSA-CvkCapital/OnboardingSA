@@ -1,48 +1,35 @@
 {
  "id": "KZNH-KDC06-2026-b61c9",
- "hash": "b40208c79c5a2314",
+ "hash": "9d9d1a95d7ab656b",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Operational Manager Nursing (MCWH). The post is based in Kwa Dabeka CHC. The role involves managing nursing operations and ensuring quality care.",
-  "read_first": "Applicants must have a Senior Certificate/Grade 12 certificate. They must have a Diploma/Degree in General Nursing and Midwifery that allows registration with the SANC as a Professional Nurse. They must also have a post-basic qualification with at least one year in Midwifery and Neonatal Nursing Science accredited by SANC. They must be registered with the SANC as a General Nurse, Midwife, and Primary Health Care specialty. They must have current 2026 registration with SANC (APC). They must have at least 9 years as a Professional Nurse and 5 years appropriate experience after registration in Midwifery and Neonatal Nursing Science.",
-  "duties": [
-   "Plan, organize, implement and monitor objectives in MOU.",
-   "Manage a therapeutic environment for staff, patients and the public.",
-   "Communicate effectively with patients, families and team members.",
-   "Implement and monitor MCWH programs like BANC Plus, ESMOE and HBB.",
-   "Manage human and material resources with cost containment.",
-   "Monitor staff performance through EPMDS.",
-   "Facilitate staff training and research on MCWH programs.",
-   "Manage discipline, professionalism and work ethics.",
-   "Maintain compliance with quality care, Ideal CHC, OHSC and SANC Nursing standards.",
-   "Implement IPC Guidelines and policies."
-  ],
-  "requirements": [
-   "Senior Certificate/Grade 12 certificate.",
-   "Diploma/Degree in General Nursing and Midwifery that allows registration with the SANC as a Professional Nurse.",
-   "Post-basic qualification with a minimum of one (1) year in Midwifery and Neonatal Nursing Science accredited by SANC.",
-   "Proof of current registration with SANC as a General Nurse, Midwife including specialty.",
-   "Proof of current 2026 registration with SANC (APC).",
-   "A minimum of 9 years as a Professional Nurse and 5 years appropriate/recognizable experience after registration in Midwifery and Neonatal Nursing Science.",
-   "Computer Literacy.",
-   "Proof of current and previous work experience endorsed by the Human Resource Manager or Delegated person in the HR Component.",
-   "Valid Drivers Licence Code 8 or 10.",
-   "Knowledge of nursing care processes, procedures, policies, relevant government prescripts and Nursing Act 33 of 2005 as amended.",
-   "Sound knowledge of Occupational health and safety act, Patients’ rights charter, conflict management, complaints management, Patients Safety, Batho Pele principles, Public service regulations, Labour relations act, Disciplinary codes and procedures, Grievance procedure and PFMA.",
-   "Planning, leadership, organizational, decision making and problem-solving skills."
-  ],
+ "problems": [
+  "\"in General Nursing and Midwifery that allows registration with the\" is copied from the advert: say it in your own words",
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 4 years, PFMA, KEY, AREAS, EPMDS. Explain every requirement in the advert.",
+  "the email HRJobApplication@kznhealth.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking an Operational Manager Nursing (MCWH) to work at Kwa Dabeka CHC. This is a permanent position that involves managing and coordinating nursing operations within a community health care setting.",
+  "role": "The Operational Manager Nursing (MCWH) will be responsible for planning, organizing, and monitoring objectives outlined in the MOU. They will manage the therapeutic environment for staff, patients, and the public, ensuring effective communication with various stakeholders. The role also involves implementing and monitoring MCWH programs, managing resources, and maintaining compliance with quality care standards. The individual will supervise and mentor subordinates, participate in multidisciplinary teams, and ensure prompt clinical interventions based on national guidelines.",
+  "requirements": "The candidate must hold a Senior Certificate or Grade 12 certificate. They must have a Diploma or Degree in General Nursing and Midwifery that allows registration with the SANC as a Professional Nurse. A post-basic qualification in Midwifery and Neonatal Nursing Science, as well as in Health Service Management, is required, with a minimum of one year of experience in each. Proof of current registration with SANC as a General Nurse, Midwife, and Primary Health Care specialty is compulsory. They must also provide proof of current 2026 registration with SANC (APC). A minimum of 9 years as a Professional Nurse and 5 years of appropriate experience after registration in Midwifery and Neonatal Nursing Science is needed. Computer literacy is essential. Valid Drivers Licence Code 8 or 10 is required. Knowledge of nursing care processes, policies, and the Nursing Act 33 of 2005 is necessary. Sound understanding of occupational health and safety, patient rights, conflict management, and public service regulations is also required. Planning, leadership, organizational, decision-making, and problem-solving skills are essential. Good interpersonal and communication skills are needed. The candidate must demonstrate knowledge of IPC and Quality Assurance practices. They should be able to lead, supervise, teach, and mentor subordinates. Ability to understand and implement patient care guidelines and policies is required. Knowledge of health programs at the PHC level, OHSC, SANC Nursing Standards, and Ideal CHC is compulsory. They must also be able to communicate effectively and work within a multidisciplinary team.",
+  "unclear": "The advert does not specify the exact location within Kwa Dabeka CHC, the exact nature of the work shifts, or the process for verifying previous work experience. It also does not mention the contract length or how the Z83 form should be completed. The exact responsibilities related to the 95/95/95 strategy and EPMDS are not clearly defined. Readers should check the official advert for further details.",
+  "apply": "Applications must be hand delivered to the Human Resource Office at 4 Khululeka Drive, KwaDabeka Township, or emailed to kwadabekaCHC,HRJobApplication@kznhealth.gov.za. The reference number to quote is KDC06/2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "detailed CV"
-  ],
-  "about_employer": ""
+   "Senior Certificate/Grade 12 certificate",
+   "Diploma/Degree in General Nursing and Midwifery",
+   "Post-basic qualification in Midwifery and Neonatal Nursing Science",
+   "Post-basic qualification in Health Service Management",
+   "Proof of current registration with SANC as a General Nurse, Midwife, and Primary Health Care specialty",
+   "Proof of current 2026 registration with SANC (APC)",
+   "Valid Drivers Licence Code 8 or 10",
+   "Proof of current and previous work experience"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

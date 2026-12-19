@@ -2,47 +2,26 @@
  "id": "PSV-2026-44-05",
  "hash": "669b46e8cfd0e609",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Civilian Secretariat for Police Service is looking for a Chief Director: Research and Policy in Pretoria. The role involves providing strategic advice and managing research and policy development for policing and safety.",
-  "read_first": "Applicants must have an undergraduate qualification at NQF Level 7 in Social Science/Data Science/Statistics, Economics, Public Administration, Law, Public Policy, Political Science. They must have 5 years of senior managerial experience and 5 years in research and policy environments. A Pre-entry certificate into the Senior Management Services (SMS): Nyukela is compulsory.",
-  "duties": [
-   "Provide strategic advice to the Secretary for Police Service.",
-   "Support the Secretary in policy and research matters.",
-   "Ensure civilian oversight over the South African Police Service.",
-   "Manage and review policing policies.",
-   "Analyse Provincial Policing Needs and Priorities reports.",
-   "Develop policies through research.",
-   "Manage implementation plans for policies.",
-   "Work with the Legislation Unit on policy streamlining.",
-   "Manage research in policing and safety.",
-   "Analyse research findings and provide recommendations."
-  ],
-  "requirements": [
-   "Undergraduate qualification at NQF Level 7 in Social Science/Data Science/Statistics, Economics, Public Administration, Law, Public Policy, Political Science. 5 years of senior managerial experience. 5 years’ experience in Research and Policy environment.",
-   "Pre-entry certificate into the Senior Management Services (SMS): Nyukela.",
-   "Understanding of research and policy development methodologies.",
-   "Sound knowledge of quantitative and qualitative research methodologies.",
-   "Evidence-based research.",
-   "Knowledge of quantitative research software (e.g. SPSS, Stata, Python, Ms Excel).",
-   "Sound knowledge of Policy and Analysis methods, Monitoring and Evaluation methods, Policy development principles, processes and procedures, Research Reports and Policy Briefs.",
-   "Analysis of policing and public safety issues.",
-   "Extensive knowledge and experience in Policy development and research environment.",
-   "Understanding of Civilian Secretariat for Police Service Act, South African Police Service Act.",
-   "Good Governance and Batho Pele Principles, Integrated Crime and Violence Prevention Strategy, White Paper on Safety and Security, DPME Evaluation Policy Framework and Guidelines.",
-   "Good governance and Bath, Pele Principles, Government Legislation/Regulatory Framework, Internal performance evaluation and reporting, Public Service Act, Public Service Regulations, Public Finance Management Act."
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: DPME. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Civilian Secretariat for Police Service is seeking a Chief Director: Research and Policy to join its team in Pretoria, Gauteng. This is a permanent position that involves providing strategic advice and support to ensure the effective implementation of the Civilian Secretariat Act, 2011, and contributing to the development of policies and research initiatives related to policing and public safety.",
+  "role": "The Chief Director: Research and Policy will provide strategic advice to the Secretary for Police Service on policy and research matters, ensuring compliance with relevant legislation. They will manage the analysis and development of policies, conduct research on policing and safety, and support the implementation of knowledge management strategies. The role also involves engaging with stakeholders, managing risk assessments, and ensuring the effective management of resources.",
+  "requirements": "The candidate must hold an undergraduate qualification at NQF Level 7 in Social Science, Data Science, Statistics, Economics, Public Administration, Law, Public Policy, or Political Science, as recognised by SAQA. They must have 5 years of experience in senior managerial roles and 5 years of experience in a research and policy environment. A pre-entry certificate into the Senior Management Services (SMS): Nyukela is required. Knowledge of research and policy development methodologies, quantitative and qualitative research techniques, and evidence-based research is essential. The candidate must be proficient in quantitative research software such as SPSS, Stata, Python, and Ms Excel. They should also have a sound understanding of policy and analysis methods, monitoring and evaluation, and the Civilian Secretariat for Police Service Act, South African Police Service Act, and other relevant legislation. Good computer literacy, communication skills, and project management abilities are compulsory. A valid driver’s license is required.",
+  "unclear": "The advert does not specify the exact responsibilities related to the Risk Assessment, the nature of the stakeholder relations, or the exact scope of the Research agenda. It also does not mention the contract length, the exact location within Pretoria, or how the Z83 form should be completed. The advert does not state whether the experience must be gained after obtaining the qualification or if it is acceptable to have it concurrently.",
+  "apply": "Applicants should email their application to CD-Research@csp.gov.za, quoting reference number CSP/14/2026. They must use the new Z83 form and attach a detailed CV. The closing date for applications is 23 December 2026.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

@@ -2,29 +2,25 @@
  "id": "PSV-2026-44-11",
  "hash": "45231f7d2195962e",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Civilian Secretariat for Police Service is hiring a Deputy Director: Performance Monitoring & Reporting in Pretoria. The role involves managing performance monitoring and reporting processes for the department.",
-  "read_first": "Applicants must have a Bachelor’s Degree or National Diploma at NQF Level 6. They must have 5 years’ experience, including 3 years at Assistant Director Level. A valid Driver’s licence (Code B and C1) is required.",
-  "duties": [
-   "Manage performance monitoring and reporting processes. Review reporting templates against APP commitments. Check shared drives for performance information. Review standard operating procedures for reporting. Coordinate monitoring mechanisms across departmental programmes. Develop performance-monitoring policies and tools. Facilitate awareness workshops. Monitor monthly targets. Customise government-wide reporting policies. Facilitate branch-specific performance reviews. Quality assure performance review packs. Review minutes from performance reviews. Participate in provincial performance reviews. Review workplans for performance reports. Quality assure inputs for quarterly and annual reports. Review performance presentations and reports. Check evidence for claimed achievements. Quality assure reports on electronic system. Manage implementation of management recommendations. Coordinate responses to audit queries. Provide information to stakeholders on objectives."
-  ],
-  "requirements": [
-   "National Diploma/Bachelor’s Degree (NQF Level 6 as recognised by SAQA) in Business Science, Management Science/Strategic Studies, Public/Business Management or equivalent qualifications. 5 years’ experience in Strategy Planning, Monitoring, Evaluation and Reporting environment of which 3 years must be at Assistant Director Level. Sound strategy planning process, project management process, government planning cycle (MTEF, MTDP, Outcomes approach, etc.). Knowledge of government policies related to strategic planning, monitoring, evaluation and reporting process. Knowledge and application of project management principles. Knowledge of quarterly performance reporting guidelines, NDP-National Development Plan, Public Service Regulations, government systems and structures and Public Finance Management Act. Good computer literacy, verbal and written communication skills, presentation skills. Planning and organising. Problem solving and decision-making skills. Ability to work with different stakeholders. Valid Driver’s licence (Code B and C1)"
-  ],
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "the requirements paragraph leaves out: SAQA, MTEF, MTDP, NDP. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Civilian Secretariat for Police Service is seeking a Deputy Director for Performance Monitoring & Reporting to work in Pretoria, Gauteng. This is a contract position that involves managing performance monitoring and reporting processes within the department.",
+  "role": "The Deputy Director will be responsible for managing institutional performance monitoring and reporting processes, reviewing templates and procedures, coordinating monitoring mechanisms, and developing policies and guidelines. They will also facilitate workshops, monitor targets, and ensure quality assurance of performance reports and reviews. The role includes reviewing and responding to queries from various stakeholders and managing the implementation of recommendations from internal and external audits.",
+  "requirements": "Applicants must hold a National Diploma or Bachelor’s Degree (NQF Level 6) in Business Science, Management Science/Strategic Studies, Public/Business Management, or an equivalent qualification. They must have 5 years’ experience in a Strategy Planning, Monitoring, Evaluation, and Reporting environment, with 3 years specifically at Assistant Director Level. Knowledge of government policies, project management principles, quarterly performance reporting guidelines, the National Development Plan, Public Service Regulations, government systems, and the Public Finance Management Act is required. Good computer literacy, verbal and written communication skills, presentation skills, planning and organising abilities, problem-solving, decision-making, and stakeholder engagement are essential. A valid Driver’s licence (Code B and C1) is also required.",
+  "unclear": "The advert does not specify the exact start date of the contract, the number of working days per week, or whether the position is full-time or part-time. It also does not mention the exact responsibilities related to the Provincial specific performance review sessions or the nature of the internal audit queries. Additionally, it does not clarify whether the 5 years’ experience must be in a government setting or if it can include other environments.",
+  "apply": "Interested candidates should apply by emailing their application to DD-PMR@csp.gov.za, quoting the reference number CSP/20/2026. They must use the new Z83 form and include a detailed CV with their application. The closing date for applications is 23 December 2026.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": "The Department of Civilian Secretariat for Police Service is based in Pretoria.",
-  "mistakes": [
-   "Not quoting the reference number CSP/20/2026. Quote the reference number when applying.",
-   "Not using the new Z83 form. Use the new Z83 form as specified.",
-   "Not including the valid Driver’s licence (Code B and C1). Include your licence details in the application."
   ]
  },
- "verified": true
+ "rules": 6
 }

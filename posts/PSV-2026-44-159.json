@@ -2,29 +2,26 @@
  "id": "PSV-2026-44-159",
  "hash": "4c0ba71a82222571",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The National Prosecuting Authority wants a Financial Investigator in Kimberley, Northern Cape. This is a permanent position involving financial investigations in complex cases.",
-  "read_first": "You need a B-degree (NQF level 7) or 3 year Diploma (NQF level 6) in Forensic Investigations, Forensic Auditing, Criminal Investigation or equivalent. You must have 3 years’ experience in financial investigation. You must have a Certified Fraud Examiner qualification.",
-  "duties": [
-   "Assess cases. Plan cases. Investigate financial matters. Engage with stakeholders. Provide case management support."
-  ],
-  "requirements": [
-   "B-degree (NQF level 7) or 3 year Diploma (NQF level 6) in Forensic Investigations, Forensic Auditing, Criminal Investigation or equivalent. Certified Fraud Examiner. 3 years’ experience in financial investigation. Demonstrable competency in acting Independently, Professionally, Accountable and with Credibility. Ability to perform administrative tasks efficiently, effectively, and error free. Ability to present facts and ideas clearly and persuasively. Excellent written and verbal communication. Ability to plan and organize work. Ability to achieve excellence in customer service outcomes. Ability to identify and solve problems using critical thinking. Valid driver’s licence."
-  ],
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 3 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The National Prosecuting Authority is seeking a Financial Investigator to join its team in Kimberley, Northern Cape. This is a permanent position that involves conducting detailed financial investigations on high value and complex matters. The role is part of the Asset Forfeiture Unit.",
+  "role": "The Financial Investigator will conduct case assessments and case planning. They will also perform detailed financial investigations, engage with stakeholders, and provide administrative support for case management. The role requires the ability to communicate effectively, both verbally and in writing, and to present facts clearly and persuasively.",
+  "requirements": "The candidate must hold an appropriate B-degree (NQF level 7) or a 3-year Diploma (NQF level 6) in Forensic Investigations, Forensic Auditing, Criminal Investigation, or an equivalent field. They must also be a Certified Fraud Examiner. Three years of experience in financial investigation is required. Demonstrable competency in acting independently, professionally, and with accountability and credibility is essential. The ability to perform administrative tasks efficiently and accurately is compulsory. The candidate must have excellent written and verbal communication skills. They should be able to plan and organize work, distinguish between urgent and important tasks, and achieve excellence in customer service outcomes for the NPA. A valid driver’s licence is also required.",
+  "unclear": "The advert does not specify the exact nature of the financial investigations, whether the experience must be gained after obtaining the qualification, or the contract length. It also does not mention the exact responsibilities related to stakeholder engagements or the specific standards of customer service expected. The advert does not state how the Z83 form should be completed or if there are any additional documents required beyond the CV.",
+  "apply": "Applicants should apply by emailing Recruit2026483@npa.gov.za with the reference number RECRUIT 2026/483. The closing date for applications is 22 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": "The National Prosecuting Authority is hiring for a Financial Investigator post in Kimberley.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form.",
-   "Not attaching a detailed CV. Attach a detailed CV.",
-   "Not quoting the reference number. Quote RECRUIT 2026/483 when applying."
   ]
  },
- "verified": true
+ "rules": 6
 }

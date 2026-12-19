@@ -2,47 +2,25 @@
  "id": "PSV-2026-44-104",
  "hash": "4165874d6661c443",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Home Affairs is hiring a Deputy Director: Births and Deaths. The post is based in Head Office Tshwane, Gauteng. The role involves managing births and deaths registration operations across different service channels.",
-  "read_first": "Applicants must have a qualification at NQF level 6 in Business Management, Public Management, Public Administration, Operations Management, Management/Administration, Social Science, or related fields. They must have 3 years’ experience in Junior Management or Assistant Director level. A valid drivers’ license is required.",
-  "duties": [
-   "Manage births and deaths registration operations.",
-   "Develop strategies for service delivery.",
-   "Coordinate operations across different offices and service channels.",
-   "Monitor performance targets and service standards.",
-   "Analyse performance trends and improve efficiency.",
-   "Improve business processes.",
-   "Monitor operational risks and implement solutions.",
-   "Ensure service continuity.",
-   "Provide guidance to provincial managers.",
-   "Manage partnerships with stakeholders."
-  ],
-  "requirements": [
-   "Qualification in Business Management, Public Management, Public Administration, Operations Management, Management/Administration, Social Science, or related fields at NQF level 6. 3 years’ experience in Junior Management or Assistant Director level.",
-   "Knowledge of departmental legislation and prescripts.",
-   "Knowledge of Public Service Prescripts and Legislation.",
-   "Knowledge of Public Service Regulations.",
-   "Knowledge of Human Resource Regulatory Framework.",
-   "Knowledge of the Constitution of South Africa.",
-   "Valid drivers’ license.",
-   "Willingness to travel and work extended hours.",
-   "Skills in programme and project management.",
-   "Skills in people management and empowerment.",
-   "Skills in knowledge and information management.",
-   "Skills in decision making and initiating action."
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Home Affairs is seeking a Deputy Director: Births and Deaths to work at its Head Office in Tshwane, Gauteng. This is a permanent position that involves managing and overseeing the operations related to births and deaths registration across various service channels.",
+  "role": "The Deputy Director will be responsible for leading and managing national births and deaths operations, developing strategies for service delivery, and coordinating end-to-end registration processes. They will also monitor performance targets, analyse trends, and implement improvements to ensure efficient service delivery. The role includes managing risks, ensuring business continuity, and providing strategic guidance to provincial managers and stakeholders.",
+  "requirements": "The candidate must hold a qualification in Business Management, Public Management, Public Administration, Operations Management, Management/Administration, or Social Science at NQF level 6 as recognised by SAQA. They must have 3 years of experience in a junior management or assistant director role within an operations environment. Knowledge of departmental legislation, public service prescripts, regulations, and the Constitution of South Africa is required. A valid drivers’ license is also required. The role demands skills in programme and project management, people management, decision making, service delivery innovation, policy development, and communication. Willingness to travel and work extended hours is compulsory.",
+  "unclear": "The advert does not specify the exact location beyond Head Office Tshwane, nor does it mention the contract length or whether experience must come after the qualification. It also does not state how to apply through the official advert or provide details on the application process beyond the reference number and portal.",
+  "apply": "Applications must be submitted online at https://erecruitment.dha.gov.za or sent to civicsrecruitment@dha.gov.za with the reference number HRMC 81/26/1. The closing date for applications is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 3
+ "rules": 6
 }

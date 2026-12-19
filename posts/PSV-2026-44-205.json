@@ -2,39 +2,25 @@
  "id": "PSV-2026-44-205",
  "hash": "781dfbccbe8e420e",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The National Treasury is hiring two Deputy Director: Provincial Budget Analysis & Monitoring posts in Pretoria. These are permanent roles focused on budget analysis, monitoring, and intergovernmental coordination.",
-  "read_first": "Applicants must have a Grade 12 and a National Diploma or Bachelor’s degree in Economics, Public Finance, Accounting, or Statistical Analysis. They must have at least 4 years’ experience, including 2 years at Assistant Director level or equivalent.",
-  "duties": [
-   "Evaluate provincial budget submissions and assess revenue and expenditure estimates.",
-   "Analyse data for annual benchmarks and provide updated information to stakeholders.",
-   "Participate in provincial MTEC hearings and produce reports.",
-   "Compile reports on provincial budget status and spending trends.",
-   "Assist in drafting presentations for senior officials and committees.",
-   "Provide inputs during budget visits and compile reports on outcomes.",
-   "Develop provincial non-financial databases.",
-   "Manage data submissions aligned with budget schedules.",
-   "Prepare reports for parliament and other stakeholders.",
-   "Contribute to Provincial Budget and Expenditure Review publications."
-  ],
-  "requirements": [
-   "A Grade 12 is required coupled with a minimum National Diploma (equivalent to NQF level 6) or Bachelor’s degree (equivalent to NQF level 7) in Economics or Public Finance or Accounting or Statistical Analysis.",
-   "A minimum 4 years’ experience of which 2 years should be at an Assistant Director level or equivalent obtained in public finance and budget allocation systems.",
-   "Knowledge and experience of public financial management systems.",
-   "Knowledge and experience of the Public Finance framework pertaining to applicable laws and regulations on public sector budgeting methodologies."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 4 years, 2 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The National Treasury is seeking two Deputy Directors for Provincial Budget Analysis & Monitoring in the Intergovernmental Relations department, based in Pretoria. These are permanent positions that involve working on budget preparation, implementation, and intergovernmental coordination across the Gauteng province.",
+  "role": "The Deputy Director will be responsible for evaluating provincial budget submissions, monitoring expenditure and revenue trends, and providing reports to various stakeholders. They will also assist in drafting presentations for senior officials and contribute to the development of provincial budget guidelines and databases.",
+  "requirements": "Applicants must hold a Grade 12 certificate along with a National Diploma (NQF level 6) or Bachelor’s degree (NQF level 7) in Economics, Public Finance, Accounting, or Statistical Analysis. They must have a minimum of four years of experience, with at least two years at an Assistant Director level or equivalent in public finance and budget allocation systems. Knowledge of public financial management systems and the Public Finance framework, including relevant laws and regulations on public sector budgeting methodologies, is compulsory. Experience in budget reforms and budget formats is also required.",
+  "unclear": "The advert does not specify the exact location beyond Pretoria and Gauteng, nor does it mention the contract length or whether experience must come after the qualification. It also does not state how to apply through the official advert or provide details on the application process beyond visiting the given website.",
+  "apply": "Applicants should visit the provided website to apply and use the reference number S132/2026 when submitting their application. The closing date is 11 January 2027 at 12:00 pm (Midday). The application should include a detailed CV and the new Z83 form.",
   "documents": [
-   "Z83 form",
-   "detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV",
+   "new Z83 form"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

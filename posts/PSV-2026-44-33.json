@@ -2,41 +2,27 @@
  "id": "PSV-2026-44-33",
  "hash": "67a4634d051b5bf1",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Correctional Services is looking for a Deputy Commissioner: Financial and Management Accounting. The post is based in Pretoria, Gauteng. The role involves managing financial and management accounting matters within the department.",
-  "read_first": "Applicants must have an undergraduate qualification in Accounting or Financial Management at NQF level 7. They must have five years of senior management experience. A certificate for entry into the Senior Management Services from the National School of Government is compulsory. Security clearance is required. A valid driver’s licence is needed.",
-  "duties": [
-   "Provide strategic direction on financial accounting matters.",
-   "Manage financial accounting systems and procedures.",
-   "Submit the departmental financial report to National Treasury.",
-   "Provide strategic direction on management accounting.",
-   "Manage the departmental budget.",
-   "Monitor business plans.",
-   "Manage performance information.",
-   "Handle human resources, finances and assets."
-  ],
-  "requirements": [
-   "Undergraduate qualification in Accounting/Financial Management related or relevant qualification.",
-   "Five [5] years senior management experience in the relevant field.",
-   "Certificate for entry into the Senior Management Services (SMS) obtained from the National School of Government (NSG).",
-   "Security clearance.",
-   "Computer literate.",
-   "Valid driver’s licence.",
-   "Knowledge of the dynamics of the justice Cluster.",
-   "Understanding of the public service policy and related legislative framework (Public Service Act and Regulations, Public Finance Management Act and Correctional Service Act 111 of 1998 as amended)."
-  ],
+ "problems": [
+  "\"relevant field. A certificate for entry into the Senior Management\" is copied from the advert: say it in your own words",
+  "\"The Department of Correctional Services reserves the right not to\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: PFMA. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Correctional Services is seeking a Deputy Commissioner: Financial and Management Accounting to work at the National Head Office in Pretoria, Gauteng. This is a permanent position that involves managing financial and management accounting matters within the department.",
+  "role": "The Deputy Commissioner will provide strategic direction on financial accounting and management accounting matters. They will manage the development and implementation of financial systems, ensure timely submission of financial reports, and provide strategic direction on the departmental budget. The role also includes managing business plans, performance information, and human resources, finances, and assets.",
+  "requirements": "The candidate must hold an undergraduate qualification at NQF level 7 in Accounting or Financial Management. They must have five years of senior management experience in a relevant field. A certificate for entry into the Senior Management Services (SMS) from the National School of Government (NSG) is compulsory. Security clearance is required, along with being computer literate and holding a valid driver’s licence. Knowledge of the justice Cluster dynamics and understanding of public service policy and legislative frameworks, including the Public Service Act, Public Finance Management Act, and Correctional Service Act 111 of 1998, is necessary. Competencies include strategic thinking, project management, decision making, problem solving, communication, conflict management, and policy development.",
+  "unclear": "The advert does not specify the exact responsibilities beyond what is listed, nor does it mention the contract length or how the appointment will be made under the Correctional Service Act. It also does not state whether the five years of experience must come after the qualification or if it is acceptable to have it alongside. The exact process for security clearance is not explained.",
+  "apply": "Applications should be submitted online at https://careers.dcs.gov.za/. The reference number to quote is HO 2026/12/01. Applications must be submitted by 15h45 on 21 December 2026. The Department of Correctional Services reserves the right not to fill any of these advertised posts. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

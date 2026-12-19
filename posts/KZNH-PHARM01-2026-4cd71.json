@@ -1,45 +1,26 @@
 {
  "id": "KZNH-PHARM01-2026-4cd71",
- "hash": "44706683bbf6a801",
+ "hash": "5a34c4737f6a37eb",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Pharmacist Assistant (Post-Basic) Grade 1. The post is based in INANDA CHC. The role involves supporting the pharmacy team with medication and clinic needs.",
-  "read_first": "Applicants must have a Grade 12 qualification. They must be registered with SAPC as a Pharmacy Assistant (Post Basic) and have current registration as a Pharmacist Assistant (Post Basic) 2026. An unendorsed driver’s licence is required.",
-  "duties": [
-   "Prepack medication for patient use",
-   "Order medication from bulk store",
-   "Order labels from bulk store",
-   "Prepare documentation for pre-packing",
-   "Clean tablet counters and spatulas",
-   "Manufacture or compound medication under supervision",
-   "Order raw materials from bulk store",
-   "Prepare manufacturing area",
-   "Close prepacking and manufacturing processes",
-   "Issue chronic medications to clinics"
-  ],
-  "requirements": [
-   "Grade 12 qualification",
-   "Registration with SAPC as a Pharmacy Assistant (Post Basic)",
-   "Current registration as a Pharmacist Assistant (Post Basic) 2026",
-   "Unendorsed driver’s licence",
-   "Will be required to work staggered and or extended hours",
-   "Report to Pharmacy Manager",
-   "Assist with pharmaceutical services for the facility and satellite clinics",
-   "Knowledge of mathematics",
-   "Computer literacy"
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: PLUS. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Pharmacist Assistant (Post-Basic) Grade 1 to work at INANDA CHC. This is a permanent position that involves supporting the provision of pharmaceutical services to the facility and its satellite clinics.",
+  "role": "The Pharmacist Assistant will be responsible for prepacking medication, ordering supplies, maintaining cleanliness in the pharmacy area, and assisting with the preparation and distribution of medicines. They will also provide information to healthcare professionals, support staff training, and ensure that all pharmaceutical processes are carried out efficiently.",
+  "requirements": "Applicants must have a Grade 12 qualification. They must also be registered with SAPC as a Pharmacy Assistant (Post Basic) and hold current registration as a Pharmacist Assistant (Post Basic) 2026. An unendorsed driver’s licence is required. The role involves working staggered or extended hours. The candidate must have mathematical ability and be computer literate. Registration with SAPC is compulsory, while computer literacy is an advantage.",
+  "unclear": "The advert does not specify the exact location within INANDA CHC, the contract length, or the process for applying through the official advert. It also does not mention the exact responsibilities related to the staggered or extended hours, nor does it clarify whether the mathematical ability must be applied in a specific context.",
+  "apply": "Applicants should apply through the official advert, which is provided as a PDF. The reference number to quote is PHARM01/2026. The application must include the new Z83 form and a detailed CV.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "new Z83 form",
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

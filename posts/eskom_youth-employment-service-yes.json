@@ -2,40 +2,22 @@
  "id": "eskom_youth-employment-service-yes",
  "hash": "18863700cdc0d5fc",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Eskom is hiring for a Youth Employment Service (YES) position in Welkom Thabong, Free State. The job is part of a public-private initiative to help reduce youth unemployment in South Africa.",
-  "read_first": "Applicants must be South African citizens aged 18 to 34. They must have Grade 12 or equivalent and/or post matric certificate/qualification/programme. No work experience is required. They must not have been employed permanently with a single employer continuously for more than 1 year.",
-  "duties": [
-   "Work in Eskom's energy industry.",
-   "Get a first work experience.",
-   "Help reduce youth unemployment.",
-   "Follow company values.",
-   "Work with a team.",
-   "Serve customers.",
-   "Complete tasks as assigned.",
-   "Follow instructions.",
-   "Be professional.",
-   "Be honest."
-  ],
-  "requirements": [
-   "Must be a South African Citizen.",
-   "Aged between 18 to 34.",
-   "Grade 12 or equivalent and/or post matric certificate/qualification/programme.",
-   "No work experience.",
-   "Should not have been employed permanently with a single employer continuously for more than 1 year.",
-   "Should not be studying full time in the year of employment.",
-   "Should not have participated / registered on the YES initiative before."
-  ],
-  "documents": [],
-  "about_employer": ""
+ "problems": [
+  "the requirements paragraph leaves out: 1 year. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Eskom is hiring for a Youth Employment Service (YES) position in the Welkom Thabong area of the Free State province. The role is part of a private public initiative aimed at tackling youth unemployment in South Africa. The work involves creating opportunities for young South Africans to gain their first work experience in the energy sector.",
+  "role": "The person in this role will be part of Eskom's efforts to provide employment opportunities for unemployed youth. They will work within the Retail Operations department, contributing to the Central East Cluster (Free State) operations. The role involves engaging with customers, maintaining a professional attitude, and working as part of a team to support Eskom's goals in the energy industry.",
+  "requirements": "Applicants must be South African citizens aged between 18 and 34. They must have completed Grade 12 or an equivalent qualification, or be enrolled in a post-matric programme. No work experience is required. They should not have been employed permanently by the same employer for more than one year continuously. They should not be studying full time during the year of employment. They should not have previously participated in or registered for the YES initiative. These criteria are compulsory for eligibility.",
+  "unclear": "The advert does not specify the exact location beyond Welkom Thabong, nor does it mention the contract length or the exact salary amount, which is stated as market related. It also does not clarify how to apply or provide details on the application process beyond the reference number and contact information.",
+  "apply": "Applicants should apply through the official Eskom YES initiative portal or contact the provided email address with the reference number included. The closing date for applications is 22 December 2026.",
+  "documents": []
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-19"
+ "rules": 6
 }

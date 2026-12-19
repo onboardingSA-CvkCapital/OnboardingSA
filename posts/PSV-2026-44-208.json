@@ -2,47 +2,24 @@
  "id": "PSV-2026-44-208",
  "hash": "991959f983e3e858",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "National Treasury is hiring an Assistant Director: Talent Management in Pretoria. The role involves managing talent development, succession planning, and employee engagement.",
-  "read_first": "Applicants must have a Diploma or Degree at NQF level 6 or 7 in relevant fields. They need at least 3 years' experience in talent management and related areas.",
-  "duties": [
-   "Provide input into developing talent management policies.",
-   "Coordinate talent management programmes across the Department.",
-   "Facilitate talent identification and reviews.",
-   "Establish talent pools and databases.",
-   "Identify and track high-potential employees.",
-   "Conduct talent assessments and profiling.",
-   "Research talent management trends.",
-   "Develop process maps and guidelines.",
-   "Monitor talent initiatives and report findings.",
-   "Compile reports and dashboards for management."
-  ],
-  "requirements": [
-   "A Grade 12 certificate is required.",
-   "A Diploma/Degree at NQF level 6 or 7 in Human Resources Management/Public Administration/Public Management/Industrial Psychology.",
-   "At least 3 years' experience in Talent Management, Talent Development, Succession Planning, Career Management, Human Capital Development or Organisational Development.",
-   "Experience in developing and implementing Talent Management and Succession Planning frameworks.",
-   "Experience in Competency Framework development and implementation.",
-   "Experience in Career Management, employee development and leadership pipeline initiatives.",
-   "Experience in employee recognition, retention and engagement interventions.",
-   "Experience in stakeholder engagement, facilitation, research, project coordination and report writing.",
-   "Experience in HR analytics, talent reporting and HR information systems."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 3 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The National Treasury is seeking an Assistant Director: Talent Management to work in Corporate Services, based in Pretoria, Gauteng. This is a permanent position that involves managing talent development, succession planning, and employee engagement across the Department.",
+  "role": "The Assistant Director: Talent Management will be responsible for developing and implementing talent management policies, coordinating talent programmes, and maintaining talent databases. They will also manage succession planning, career development, and employee recognition initiatives. The role includes conducting research, benchmarking practices, and providing strategic support to management on talent-related matters.",
+  "requirements": "The candidate must hold a Grade 12 certificate along with a Diploma or Degree at NQF level 6 or 7 in Human Resources Management, Public Administration, Public Management, or Industrial Psychology. They must have at least three years of experience in areas such as talent management, succession planning, competency frameworks, career management, and employee recognition. Experience in developing and implementing talent and succession planning frameworks is compulsory. Knowledge of competency framework development, career development, leadership pipelines, and HR analytics is also required. Skills in stakeholder engagement, project coordination, and report writing are essential.",
+  "unclear": "The advert does not specify the exact responsibilities related to HR information systems or the nature of the talent profiling processes. It also does not mention the contract length, the exact location within Pretoria, or how the Z83 form should be completed. The advert does not state whether the experience must be gained after obtaining the qualification.",
+  "apply": "Applicants should visit the provided website to apply: https://erecruitment.treasury.gov.za/eRecruitment. They must quote the reference number S134/2026 and use the new Z83 form, attaching a detailed CV. The closing date is 11 January 2027 at 12:00 pm (Midday).",
   "documents": [
-   "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": "National Treasury is a government department based in Pretoria, Gauteng.",
-  "mistakes": [
-   "Not using the Z83 form. Use the new Z83 form as specified. Not attaching a detailed CV. Include a detailed CV with your application."
   ]
  },
- "draft": null,
- "rules": 2
+ "rules": 6
 }

@@ -1,48 +1,27 @@
 {
  "id": "KZNH-QADI-PN-01-2026-cb329",
- "hash": "8b8e86db31e5f297",
+ "hash": "f1f355003bc39bb0",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Professional Nurse Grade 1/2/3 General. The post is based in QADI CLINIC, KwaZulu-Natal. The role involves providing nursing care and following health regulations.",
-  "read_first": "Applicants must have a Senior Certificate/National Senior Certificate/Matric. Grade 1 requires no experience. Grade 2 needs TEN years of nursing experience. Grade 3 needs TWENTY years of nursing experience. Must be registered with the South African Nursing Council (SANC) as General Nurse and midwifery. Proof of current SANC registration in 2026 is needed.",
-  "duties": [
-   "Implement quality nursing care standards.",
-   "Practice nursing according to laws and regulations.",
-   "Follow clinical guidelines and protocols.",
-   "Provide clinical nursing care.",
-   "Take part in quality improvement programs.",
-   "Supervise nursing care plans.",
-   "Uphold patient rights and Batho Pele Principles.",
-   "Keep patient records accurately.",
-   "Provide accurate statistical data.",
-   "Work with nursing and other stakeholders."
-  ],
-  "requirements": [
-   "Senior Certificate/National Senior Certificate/Matric.",
-   "Degree/Diploma in General Nursing Science and Midwifery.",
-   "Registration certificate with South African Nursing Council (SANC) as General Nurse and midwifery.",
-   "Proof of current registration with SANC (2026).",
-   "Grade 1: No experience required.",
-   "Grade 2: A minimum of TEN years appropriate experience in Nursing.",
-   "Grade 3: A minimum of TWENTY years appropriate experience in Nursing.",
-   "Knowledge of nursing processes and procedures.",
-   "Knowledge of nursing statutes and Public Service Acts.",
-   "Decision making and problem-solving skills.",
-   "Interpersonal skills and conflict management.",
-   "Knowledge of OHSC, MMLLH and IHRM."
-  ],
+ "problems": [
+  "\"registration certificate with the South African Nursing Council (SANC) as\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: Matric. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Professional Nurse Grade 1/2/3 General to work at Qadi Clinic. This is a permanent position that involves providing high-quality nursing care in accordance with relevant laws and regulations.",
+  "role": "The Professional Nurse will implement nursing standards and practices, ensure compliance with legal and regulatory requirements, and deliver clinical nursing care. They will also participate in quality improvement initiatives, maintain accurate patient records, and promote a safe and therapeutic environment. The role includes supervising nursing care plans, supporting health promotion efforts, and contributing to the professional development of nursing staff.",
+  "requirements": "Applicants must have a Senior Certificate or National Senior Certificate, along with a Degree or Diploma in General Nursing Science and Midwifery. They must also hold a current registration certificate with the South African Nursing Council (SANC) as a General Nurse and Midwife. Registration proof from 2026 is required. For Grade 1, no experience is needed. Grade 2 requires at least ten years of relevant nursing experience after registration. Grade 3 requires at least twenty years of relevant nursing experience. Knowledge of nursing processes, statutes, and Public Service Acts is essential. Applicants must possess decision-making and problem-solving skills, along with interpersonal skills and conflict management abilities. They should also have knowledge of OHSC, MMLLH, and IHRM, as well as hospital quality assurance and infection control practices. Good communication skills and computer literacy are necessary.",
+  "unclear": "The advert does not specify the exact location within Qadi Clinic, the contract length, or whether the experience must be gained after obtaining the qualification. It also does not mention the exact process for applying through the official advert or how to submit the application.",
+  "apply": "To apply, follow the instructions provided in the official advert (PDF). Include the reference number QADI/PN/01/2026 when applying. Applications should be submitted by 27 December 2026.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

@@ -3,39 +3,21 @@
  "hash": "8b3da27d81b040db",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Rand Water is hiring two Document Management Coordinators on a fixed-term contract. The role is based in Glenvista, Gauteng, and involves managing technical documents and ensuring information is available to users.",
-  "read_first": "Applicants must have a Matric and a Document Management Course. Two years’ experience in a document management environment is essential. A Configuration management experience (WKS Coding) is desirable.",
-  "duties": [
-   "Monitors document management challenges within COO.",
-   "Identifies and manages technical documents.",
-   "Controls document identification numbers.",
-   "Oversees capturing documents into an EDMS.",
-   "Ensures information is electronically accessible.",
-   "Provides information within agreed time frame.",
-   "Participates in ECM system.",
-   "Creates project files upon request.",
-   "Administers replication process including scanning and printing.",
-   "Handles general project information administration."
-  ],
-  "requirements": [
-   "Education/NQF Level: Matric, Document Management Course.",
-   "Desirable qualifications: Configuration management experience (WKS Coding).",
-   "Administrative function. 2 years’ experience in a document management environment.",
-   "EDMS experience.",
-   "Knowledge of procurement procedures.",
-   "Skills: Proven communication skills.",
-   "Computer Literate.",
-   "Attitude: Demonstrate clear and professional verbal and written communication, facilitating the effective exchange of information and guidance on, document control processes."
-  ],
-  "documents": [],
-  "about_employer": ""
+ "problems": [
+  "\"administrative function 2 years’ experience in a document management environment\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Rand Water is seeking two Document Management Coordinators on a fixed-term contract for a position based at Rietvlei, Glenvista in Gauteng. The role is part of the Bulk Water Services - Operations division and involves managing technical documents to ensure they are accessible and of high integrity.",
+  "role": "The Document Management Coordinator will monitor the implementation of best practices for identifying and managing document challenges within the COO. They will handle technical documents such as drawings, reports, and manuals, assign document identification numbers, and oversee the capture of documents into an EDMS. The role also includes ensuring information is electronically accessible, providing information within agreed time frames, participating in the ECM system, creating project files, and managing the replication process through scanning and printing. General administrative tasks related to project information will also be part of the role.",
+  "requirements": "The essential qualifications include a Matric and a Document Management Course. The desirable qualifications are Configuration management experience with WKS Coding, experience in an administrative function, 2 years’ experience in a document management environment, EDMS experience, and knowledge of procurement procedures. Skills required are proven communication skills and being computer literate. The attitude required is the ability to demonstrate clear and professional verbal and written communication to facilitate the effective exchange of information and guidance on document control processes. The NQF level is not specified in the advert.",
+  "unclear": "The advert does not specify the exact salary, the contract length, or the exact location of the workplace beyond Rietvlei, Glenvista. It also does not mention whether the 2 years’ experience must come after the qualification or if it is acceptable to have it alongside. The exact nature of the EDMS experience and the specific procurement procedures knowledge are not detailed. Additionally, the advert does not state how to apply or provide a portal for submissions.",
+  "apply": "Applicants should apply through the official Rand Water advert as no specific email, address, or portal is provided for submission. The reference number is not mentioned in the advert.",
+  "documents": []
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

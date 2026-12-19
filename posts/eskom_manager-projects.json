@@ -2,41 +2,23 @@
  "id": "eskom_manager-projects",
  "hash": "a446f1dad24b0994",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Eskom is looking for a Manager Projects. The role involves leading projects and people, with a focus on profitability and safety. The position is based in various locations across South Africa.",
-  "read_first": "Applicants must have at least 5 years in a management role related to Construction projects. They must also have relevant qualifications in Electrical/Civil Engineering or Construction management.",
-  "duties": [
-   "Lead construction projects.",
-   "Manage conflict.",
-   "Plan and direct projects.",
-   "Implement and control processes.",
-   "Review project performance.",
-   "Communicate with senior management.",
-   "Negotiate with clients and third parties.",
-   "Write clear reports.",
-   "Use computer systems like SAP.",
-   "Manage financial aspects of projects."
-  ],
-  "requirements": [
-   "Relevant Qualification in Electrical/Civil Engineering or Construction management.",
-   "Project Management training would be advantageous.",
-   "At least 5 years in a management role related to Construction projects with operational experience and background.",
-   "Should be able to show Programming and Planning ability.",
-   "Must have experience in managing turnover / demonstrate project Profitability"
-  ],
-  "documents": [],
-  "about_employer": "Eskom is a major electricity provider in South Africa. The advert mentions the position is in the Powerline Business Unit under Construction Services.",
-  "mistakes": [
-   "Not including the required qualification in Electrical/Civil Engineering or Construction management. Make sure to include it. Not showing experience in managing turnover or project profitability. Include this in your application."
-  ]
+ "problems": [
+  "not supported by the advert: Knowledge of legislative acts such as the Basic Conditions of Employment Act and OHSA is essential.",
+  "not supported by the advert: Familiarity with Powerline construction and refurbishment is also required."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Eskom is seeking a Manager Projects to lead projects and people within the Powerline Department of the Construction Services Business Unit. The role involves managing projects across various sites in South Africa, with a focus on driving profitability and ensuring safety across all operations.",
+  "role": "The Manager Projects will be responsible for overseeing the execution of construction projects, ensuring they meet financial, safety, and quality standards. They will manage teams, plan and implement project strategies, and maintain communication with stakeholders. The role also involves handling human resources, health and safety compliance, and financial management for projects.",
+  "requirements": "Applicants must hold a relevant qualification in Electrical/Civil Engineering or Construction Management. Project Management training is considered an advantage. They must have at least 5 years of experience in a management role related to construction projects, with a background in operational activities. The candidate should demonstrate programming and planning abilities and have experience in managing project turnover to ensure profitability. Knowledge of legislative acts such as the Basic Conditions of Employment Act and OHSA is essential. Familiarity with Powerline construction and refurbishment is also required.",
+  "unclear": "The advert does not specify the exact provinces where the role will be based, the salary amount, or the contract length. It also does not clarify whether the 5 years of experience must come after obtaining the relevant qualification or if it can include prior experience. Additionally, the method of application and the exact deadline for submitting applications are not stated.",
+  "apply": "To apply, interested candidates should submit their applications through the official Eskom advert. The reference number, email address, and physical address for submission are not provided in the advert.",
+  "documents": []
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-19"
+ "rules": 6
 }

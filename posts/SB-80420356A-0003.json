@@ -3,44 +3,22 @@
  "hash": "68e2418868fe23a4",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Standard Bank is hiring a Data Quality Management Analyst in Johannesburg, Gauteng. The role involves shaping and implementing data quality and reporting strategies, as well as supporting remediation efforts across business units.",
-  "read_first": "Applicants must have a Bachelor's Degree or Advanced Diploma (NQF 7 or higher) in Information Technology, Information Systems or Computer Science. They must have 3 to 4 years' data management experience, with knowledge of data quality management relating to financial services data.",
-  "duties": [
-   "Execute data standards and business rules with Data Stewards and business stakeholders.",
-   "Identify critical data elements with Data Stewards and Data Managers.",
-   "Extract and profile large volumes of data from different systems.",
-   "Analyse and resolve critical data quality issues.",
-   "Develop data quality monitoring dashboards.",
-   "Report on data remediation efforts.",
-   "Enforce governance principles and policies.",
-   "Escalate data element governance violations."
-  ],
-  "requirements": [
-   "Data Management and Data Quality Management.",
-   "Data Integrity and Data Remediation.",
-   "Data Architecture and Data Profiling.",
-   "Information Management and Data Governance.",
-   "Data Analysis and Root Cause Analysis.",
-   "Data Reporting and Dashboard Development.",
-   "Bachelor's Degree or Advanced Diploma (NQF 7 or higher) in Information Technology, Information Systems or Computer Science. 3 to 4 years' data management experience, with knowledge of data quality management relating to financial services data.",
-   "Knowledge of the systems and data principles that form the basis for data quality management.",
-   "Project management experience, with exposure to governance and regulatory matters as they relate to data.",
-   "Examining Information and Interpreting Data.",
-   "Checking Things and Upholding Standards.",
-   "Adopting Practical Approaches and Exploring Possibilities.",
-   "Taking Action and Producing Output.",
-   "Convincing People and Interacting with People.",
-   "Team Working and Inviting Feedback"
-  ],
-  "documents": [],
-  "about_employer": ""
+ "problems": [
+  "\"examining information and interpreting data checking things and upholding standards\" is copied from the advert: say it in your own words",
+  "IT is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Standard Bank is seeking a Data Quality Management Analyst to join their team in Johannesburg, Gauteng. The role involves shaping and implementing data quality and reporting strategies, as well as supporting remediation strategies that ensure data accuracy and consistency across the business. This position plays a vital part in strengthening data governance and enabling informed decision-making.",
+  "role": "The Data Quality Management Analyst will execute data standards and business rules in collaboration with Data Stewards and stakeholders. They will identify critical data elements, ensure business rules are approved, and enable the extraction and profiling of large data volumes from various systems. The role also involves analysing and resolving data quality issues, developing monitoring dashboards, and supporting governance principles and policies. They will work closely with teams to enforce data quality standards and ensure compliance with IT production change requirements.",
+  "requirements": "The candidate must have a Bachelor's Degree or Advanced Diploma (NQF 7 or higher) in Information Technology, Information Systems, or Computer Science. They should have 3 to 4 years of data management experience, specifically in data quality management related to financial services data. Knowledge of systems and data principles that underpin data quality management is essential. Project management experience is required, with exposure to governance and regulatory aspects of data. Behavioural competencies include examining information and interpreting data, checking things and upholding standards, adopting practical approaches, taking action, convincing people, and working effectively in a team. These competencies are compulsory for the role.",
+  "unclear": "The advert does not specify the exact salary, the closing date for applications, or the method of application. It also does not mention whether the data management experience must be in a specific industry or whether any of the behavioural competencies are considered advantages rather than requirements. Readers should check the official advert for these details.",
+  "apply": "Applicants should apply through the official Standard Bank advert, as the method, address, email, and reference number are not provided in the given text.",
+  "documents": []
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

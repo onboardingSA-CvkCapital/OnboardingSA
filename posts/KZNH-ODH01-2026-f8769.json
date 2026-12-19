@@ -3,43 +3,26 @@
  "hash": "5777cce946992072",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Staff Nurse Grade 1, 2, 3. The post is based in Osindisweni District Hospital. The role involves providing nursing care and supporting healthcare services.",
-  "read_first": "Applicants must have Matric / Senior certificate. They must be enrolled as a nurse. They must be registered with SANC 2026. They must have current and previous experience endorsed and stamped by Human Resource. Experience in public service policies and regulations is required.",
-  "duties": [
-   "Provide nursing care under supervision.",
-   "Maintain client satisfaction through quality service.",
-   "Work with a multi-disciplinary team.",
-   "Keep accurate patient records.",
-   "Ensure infection control and safety standards.",
-   "Use resources efficiently.",
-   "Implement health promotion activities.",
-   "Conduct outreach programs.",
-   "Participate in War Room and Operation Sukuma Sakhe structures."
-  ],
-  "requirements": [
-   "Matric / Senior certificate.",
-   "Enrolled Nurse Certificate.",
-   "Current registration with SANC 2026.",
-   "Proof of current and previous experience endorsed and stamped by Human Resource (Service Certificate).",
-   "Knowledge of nursing care processes and procedure, nursing status and other relevant legal frameworks.",
-   "Knowledge and experience of public service policies and regulations.",
-   "Sound management and negotiation skills.",
-   "Knowledge of labour relations.",
-   "Good verbal and written communication skills.",
-   "Ability to function as part of a team."
-  ],
+ "problems": [
+  "\"Proof of current and previous experience endorsed and stamped by\" is copied from the advert: say it in your own words",
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Staff Nurse Grade 1, 2, 3 to work at Osindisweni District Hospital. This is a permanent position that involves providing nursing care and supporting healthcare services in a public health setting.",
+  "role": "The Staff Nurse will render nursing care under the supervision of a registered nurse, ensuring client satisfaction through quality service and adherence to Batho Pele principles. They will work as part of a multi-disciplinary team, maintain accurate patient records, and ensure infection control and safety standards are met. The role also includes managing resources efficiently, promoting health through integrated activities, and participating in outreach and operational structures like War Room and Operation Sukuma Sakhe.",
+  "requirements": "Applicants must have Matric or Senior certificate. They must hold an Enrolled Nurse Certificate. Current registration with SANC is required, along with proof of registration receipt for 2026. Proof of current and previous experience, endorsed and stamped by Human Resource through a Service Certificate, must be attached. Knowledge of nursing care processes, legal frameworks, public service policies, and labour relations is necessary. Sound management and negotiation skills, good verbal and written communication skills, and the ability to work as part of a team are also required.",
+  "unclear": "The advert does not specify the exact format of the Z83 form to be used. It does not state the exact number of years of experience required or whether the experience must be in a specific healthcare setting. The process for verifying the Service Certificate is not detailed. The salary range applies to all grades, but it is unclear if there is a difference between the grades. The exact place of work within the hospital is not specified.",
+  "apply": "Applications should be couriered or hand delivered to the Human Resource Department at Osindisweni District Hospital, Oakford Road, Verulam, 4340, or e-mailed to the address provided. The reference number to quote is ODH01/2026. The closing date is 31 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
-   "detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV",
+   "proof of current and previous experience endorsed and stamped by Human Resource (Service Certificate)"
+  ]
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

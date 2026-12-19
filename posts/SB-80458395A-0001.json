@@ -3,47 +3,21 @@
  "hash": "77b4af30e854862c",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Standard Bank is hiring a Customer Liaison Officer in Somerst West, Western Cape. The role involves providing branch reception services and ensuring customers are directed to the correct area for assistance.",
-  "read_first": "Applicants must have a secondary/high school education. They need 1-2 years of branch banking and administrative experience. No specific registration is required.",
-  "duties": [
-   "Welcome customers at the branch.",
-   "Identify customer needs.",
-   "Record customer information.",
-   "Monitor customer requests.",
-   "Allocate customers to the correct area.",
-   "Maintain high ethical standards.",
-   "Provide assistance to customers.",
-   "Manage customer enquiries.",
-   "Handle customer queries.",
-   "Ensure accurate documentation."
-  ],
-  "requirements": [
-   "Secondary/High school/A levels/Matric qualification. 1-2 years of branch banking and administrative experience.",
-   "Exposure to enquiries and query management.",
-   "Documenting Facts.",
-   "Embracing Change.",
-   "Following Procedures.",
-   "Interacting with People.",
-   "Interpreting Data.",
-   "Managing Tasks.",
-   "Meeting Timescales.",
-   "Producing Output.",
-   "Showing Composure.",
-   "Team Working.",
-   "Thinking Positively.",
-   "Upholding Standards.",
-   "Banking Process & Procedures.",
-   "Client Servicing."
-  ],
-  "documents": [],
-  "about_employer": ""
+ "problems": [
+  "\"documenting facts embracing change following procedures interacting with people interpreting\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Standard Bank is seeking a Customer Liaison Officer to work in Somerst West, Western Cape. The role involves providing a branch reception function, ensuring customers are directed to the appropriate area for assistance while maintaining high standards of integrity and ethics.",
+  "role": "The Customer Liaison Officer will be responsible for identifying customer needs, recording information, monitoring customer interactions, and allocating customers to the correct service area. They will also ensure that all customer inquiries are managed efficiently and that service standards are upheld throughout the process.",
+  "requirements": "Applicants must have 1-2 years of experience in branch banking and administrative roles, with exposure to handling customer enquiries and managing queries. A secondary school qualification, such as Matric, is required. Essential behavioural competencies include documenting facts, embracing change, following procedures, interacting with people, interpreting data, managing tasks, meeting timescales, producing output, showing composure, team working, and thinking positively. Technical competencies required are knowledge of banking processes and procedures, client servicing, customer reception and channelling, and product knowledge in consumer banking. Upholding standards is also a key requirement.",
+  "unclear": "The advert does not specify the exact salary, closing date, or how to apply. It also does not mention whether the experience must be gained after obtaining the required qualification or if there are any specific contract terms.",
+  "apply": "To apply, interested candidates should contact Standard Bank through their official advert. The reference number, email address, and address for application are not provided in the advert.",
+  "documents": []
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

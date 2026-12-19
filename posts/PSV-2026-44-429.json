@@ -2,43 +2,25 @@
  "id": "PSV-2026-44-429",
  "hash": "b2287ade2a1e752d",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Agriculture and Rural Development (Limpopo) is hiring two Senior State Accountant: Supply Chain and Asset Management posts. These are permanent roles based in Capricorn District and Vhembe District.",
-  "read_first": "Applicants must have a Grade 12 and an NQF level 6 qualification in Supply chain management, Logistics management, Purchasing Management or an equivalent tertiary qualification recognized by SAQA. They must have at least 2-3 years’ experience in supply chain and management. A valid driver’s license is required, except for people with disabilities.",
-  "duties": [
-   "Provide demand management services.",
-   "Provide acquisition management services.",
-   "Provide purchase management services.",
-   "Supervise subordinates.",
-   "Utilise resources in accordance with relevant directives and legislation."
-  ],
-  "requirements": [
-   "Grade 12.",
-   "NQF level 6 qualification in Supply chain management.",
-   "NQF level 6 qualification in Logistics management.",
-   "NQF level 6 qualification in Purchasing Management.",
-   "Equivalent tertiary qualification as recognized by SAQA.",
-   "At least 2-3 years’ experience in supply chain and management.",
-   "Valid driver’s license.",
-   "Exception for people with disabilities.",
-   "Knowledge of relevant prescripts and applications of supply chain and assets management.",
-   "Understanding of legislative framework governing the Public Service.",
-   "Understanding of People Management.",
-   "Understanding of Financial Management."
-  ],
+ "problems": [
+  "\"NQF level 6 qualification in supply chain management logistics management\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Agriculture and Rural Development in Limpopo is seeking two Senior State Accountant: Supply Chain and Asset Management professionals. These permanent positions are based in Capricorn District and Vhembe District. The role involves managing supply chain and asset management processes within the department.",
+  "role": "The Senior State Accountant will be responsible for providing demand, acquisition, and purchase management services. They will also supervise subordinates and manage resources in line with relevant directives and legislation. The role requires coordination and implementation of supply chain and asset management activities.",
+  "requirements": "Applicants must hold a Grade 12 certificate along with an NQF level 6 qualification in supply chain management, logistics management, purchasing management, or an equivalent tertiary qualification recognized by SAQA. They must have at least 2 to 3 years of experience in supply chain and management. A valid driver’s license is required, except for individuals with disabilities. Knowledge of relevant prescripts and applications in supply chain and asset management is essential, along with an understanding of the legislative framework governing the Public Service, People Management, Financial Management, and Problem Solving. Skills in planning, organizing, time management, policy analysis, communication, and facilitation are also required.",
+  "unclear": "The advert does not specify the exact location for each post beyond Capricorn District and Vhembe District. It also does not mention the contract length, the exact number of years of experience required, or whether the experience must be gained after obtaining the qualification. Additionally, it does not clarify how to apply for the positions in the electronic format or whether the Z83 form is available online.",
+  "apply": "Applicants must apply through the official website at https://erecruitment.limpopo.gov.za and quote the reference numbers LDARD 52/12/2026 or LDARD 53/12/2026. For hard copy applications, they should be sent to the relevant addresses listed in the advert. The closing date is 21 December 2026 at 16:00 for walk-ins and 00:00 for online applications.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

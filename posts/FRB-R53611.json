@@ -2,39 +2,22 @@
  "id": "FRB-R53611",
  "hash": "cb9d5e9bd568b6ee",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "FirstRand is hiring a Banking Advisor Wealth in Cape Town. The role involves managing private wealth clients and supporting sales and service activities.",
-  "read_first": "Applicants must have a NQF7 Degree in Finance, Economics or Accounting. They must have 2 - 3 years’ experience in a banking or financial sales/service role.",
-  "duties": [
-   "Provide customer-focused advice and recommendations.",
-   "Administer services efficiently through planning and reporting.",
-   "Compile reports to guide business decisions.",
-   "Manage the leads pipeline effectively.",
-   "Support sales through client portfolio analysis.",
-   "Assist in profit growth by acquiring new clients.",
-   "Achieve financial targets and service levels.",
-   "Identify opportunities to expand the customer base.",
-   "Grow the customer base by managing existing clients and generating new leads.",
-   "Use resources responsibly to reduce costs."
-  ],
-  "requirements": [
-   "Relevant NQF7 Level Degree in Finance, Economics or Accounting.",
-   "Completed RE5 qualification.",
-   "Have 2 - 3 years’ experience within a Sales/Service area of a banking / financial environment.",
-   "In accordance with National Credit Act (NCA) candidates applying for this role will require a credit record check."
-  ],
-  "documents": [],
-  "about_employer": "FirstRand is one of the largest financial services groups in Africa. RMB is a leading African Corporate and Investment Bank (CIB) that offers advisory, lending, trading, securities, corporate banking, private equity and investment solutions.",
-  "mistakes": [
-   "Mentioning a CV in the application. The advert does not mention a CV. Mentioning Z83 form. The advert does not mention a Z83 form. Mentioning the number 83. The advert does not mention the number 83."
-  ]
+ "problems": [
+  "the requirements paragraph leaves out: NCA. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "FirstRand is seeking a Banking Advisor Wealth to join their team in Cape Town, Western Cape. The role involves supporting private wealth clients and contributing to the growth of the business through effective client management and service delivery.",
+  "role": "The Banking Advisor Wealth will provide tailored financial advice and recommendations to clients, ensuring their needs are met through thorough analysis and research. They will manage client portfolios, support sales efforts, and maintain accurate records to inform business decisions. The role also includes identifying new business opportunities, managing relationships with stakeholders, and contributing to the overall growth of the client base.",
+  "requirements": "Applicants must hold a relevant NQF7 Level Degree in Finance, Economics, or Accounting. They must also have completed the RE5 qualification. A minimum of 2 to 3 years’ experience in a sales or service role within a banking or financial environment is required. Candidates must undergo a credit record check as mandated by the National Credit Act. These qualifications and experience are essential for the role.",
+  "unclear": "The advert does not specify the exact salary, the precise location within Cape Town, the contract length, or the process for applying. It also does not mention whether the experience must be gained after completing the qualification or if there are any specific benefits offered.",
+  "apply": "Applications should be submitted through the official FirstRand advert, as the advert does not provide specific details on how to apply, including an email address, postal address, or application portal.",
+  "documents": []
  },
- "draft": null,
- "rules": 3
+ "rules": 6
 }

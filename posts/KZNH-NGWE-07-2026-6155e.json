@@ -4,49 +4,23 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Medical Specialist Grade 1, 2 &3 (Psychiatry) for Ngwelezane Hospital. The role involves providing specialist care and managing patient treatment in a permanent position.",
-  "read_first": "Applicants must have a Senior Certificate / Grade 12. They must be registered with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry. Experience is required: Grade 01 needs no experience, Grade 02 needs no experience, Grade 03 needs a minimum of ten (10) years relevant experience after registration with HPCSA.",
-  "duties": [
-   "Provide specialist care to patients.",
-   "Provide specialist care in outpatient clinics.",
-   "Provide after-hours coverage in Psychiatry.",
-   "Ensure continuous clinical support to junior staff.",
-   "Undertake training of medical students.",
-   "Support clinical research and CPD activities.",
-   "Conduct regular ward rounds.",
-   "Administer expert interventions for patient care.",
-   "Provide outreach to District Hospitals.",
-   "Participate in quality improvement programs."
-  ],
-  "requirements": [
-   "Senior Certificate / Grade 12.",
-   "Appropriate qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry.",
-   "Appropriate tertiary qualification in the Health Science (MBChB).",
-   "Initial and current registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry.",
-   "Proof of current and previous working experience endorsed by Human Resource department (certificate of service).",
-   "Applicants must submit confirmation letter of relevant experience from their supervisors in an official letterhead of the employer when they apply.",
-   "Grade 01.",
-   "No experience required Grade 02.",
-   "A minimum of five (05 years relevant experience after registration with Health Profession Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry.",
-   "Grade 03.",
-   "A minimum of ten (10) years relevant experience after registration with the Health Profession Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry.",
-   "Sound clinical concept within the specific domain.",
-   "Ability to work in multidisciplinary team.",
-   "Teaching and supervisory skills.",
-   "Ability to diagnose and manage most common psychiatry conditions, including emergencies.",
-   "Good verbal and written communication skills and interpersonal skills."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 05 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is seeking a Medical Specialist Grade 1, 2 &3 (Psychiatry) to work at Ngwelezane Hospital. This is a permanent position that involves providing specialist care to patients and supporting clinical activities within the hospital.",
+  "role": "The Medical Specialist will provide specialist care to patients in both inpatient and outpatient settings. They will also conduct ward rounds, manage patient care, and offer after-hours coverage. The role includes training medical students, participating in research, and contributing to quality improvement programs. The specialist will also maintain equipment, manage human resources, and ensure compliance with legal and professional standards.",
+  "requirements": "Applicants must have a Senior Certificate or Grade 12 qualification. They must hold an appropriate tertiary qualification in Health Science, specifically an MBChB, and be registered with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry. Registration must be current. For Grade 01, no experience is required. For Grade 02, applicants must have a minimum of five years of relevant experience after registration. For Grade 03, a minimum of ten years of relevant experience after registration is required. They must also have sound clinical knowledge in psychiatry, including the ability to diagnose and manage common conditions and emergencies. Strong verbal and written communication skills are necessary, along with good interpersonal skills. Applicants should demonstrate teaching and supervisory abilities, conflict management skills, innovation, and stress tolerance. They must also have knowledge of Public Service Legislation, Policies, and Procedures.",
+  "unclear": "The advert does not specify the exact location within Ngwelezane Hospital, the exact nature of the clinical support provided to junior staff, or the specific protocols that need to be set. It also does not mention the contract length, the exact responsibilities of the role in relation to administrative matters, or how the experience requirement relates to the qualification. The advert does not state how to apply through the official portal or whether the Z83 form is available online.",
+  "apply": "Applications should be sent to The Deputy Director: HRM Tertiary Hospital, hand delivered to Private Bag X 20021 EMPANGENI 3880, or to The Human Resource Department Ngwelezana Tertiary Hospital. Applicants must quote the reference number NGWE 07/2026 and use the new Z83 form, attaching a detailed CV. The closing date for applications is 29 January 2027.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

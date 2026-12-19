@@ -2,48 +2,26 @@
  "id": "KZNH-EKO-AF-01-2026-11079",
  "hash": "3089afe49e874b66",
  "model": "qwen3:8b",
- "written": "2026-12-15",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Artisan Forman (Electrical) to work at Ekombe District Hospital. The role involves managing electrical maintenance and ensuring services are delivered effectively.",
-  "read_first": "Applicants must have a Standard 10 {Grade 12} or equivalent. They must have at least 5 years post qualification experience as an Artisan in an appropriate field. A valid driver’s license is required.",
-  "duties": [
-   "Perform maintenance and repair tasks.",
-   "Ensure unplanned maintenance is done on time.",
-   "Compile reports and plans for new work and services.",
-   "Investigate technical issues as needed.",
-   "Supervise subordinates in the Electrical Division.",
-   "Ensure workplace cleaning is done properly.",
-   "Control Tradesman Aid and Handyman.",
-   "Keep tools and equipment in good condition.",
-   "Maintain an up to date equipment register.",
-   "Manage materials and complete jobs."
-  ],
-  "requirements": [
-   "Standard 10 {Grade 12} or equivalent.",
-   "Appropriate Trade Test Certificate in terms of section 13(2) (h) of the Manpower Act of 1981 as amended.",
-   "Artisan Grade A: At least 5 years post qualification experience as an Artisan in an appropriate field.",
-   "Artisan Grade B: At least 14 years appropriate/ recognizable experience in an area after obtaining the relevant trade certificate.",
-   "Valid driver’s license.",
-   "Technical analysis knowledge.",
-   "Computer- aided technical applications.",
-   "Knowledge of legal compliance.",
-   "Technical report writing.",
-   "Production, process knowledge and skills.",
-   "Problem solving and analysis.",
-   "Decision making."
-  ],
+ "problems": [
+  "\"Proof of previous and current experience endorsed and stamped by\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: Grade 12. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking an Artisan Forman (Electrical) to work at Ekombe District Hospital. This is a permanent position that involves managing electrical maintenance and operations within the hospital and associated clinics.",
+  "role": "The Artisan Forman (Electrical) will oversee the maintenance and repair of electrical systems, ensuring that all unplanned work is completed on time. They will also compile reports, manage subordinates, and maintain equipment and tools. The role includes attending training courses, performing standby duties, and visiting clinics for maintenance tasks. They will also evaluate staff performance and contribute to training needs assessments.",
+  "requirements": "Applicants must have a Standard 10 certificate or equivalent. They need a Trade Test Certificate under section 13(2) (h) of the Manpower Act of 1981. For Artisan Grade A, at least 5 years of experience after obtaining the certificate is required. For Artisan Grade B, at least 14 years of experience in a relevant field is needed. A valid driver’s license is compulsory. Proof of previous and current experience, endorsed and stamped by the Human Resource Department, is required only if shortlisted. Technical analysis knowledge, computer-aided technical applications, legal compliance knowledge, technical report writing, production and process skills, problem-solving, decision-making, analytical skills, customer focus, communication, computer skills, planning, and organizing are all essential. These skills and qualifications are necessary for the role.",
+  "unclear": "The advert does not specify the exact location within Ekombe District Hospital, the contract length, or how to apply through the official portal. It also does not mention whether experience must be gained after obtaining the trade certificate or if there are any specific benefits included in the salary.",
+  "apply": "Applications should be sent to The Assistant Director: HRM at Ekombe District Hospital, Private Bag X 203 Kranskop, 3268. The reference number to include is EKO AF 01/2026. Applications must be submitted by 4 January 2027. Use the new Z83 form and include a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

@@ -2,47 +2,25 @@
  "id": "PSV-2026-44-144",
  "hash": "6ffaf2601cafee0c",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The National Prosecuting Authority is hiring two Senior Public Prosecutor posts. These permanent roles are based in CPP Welkom (Bethlehem), Free State, and CPP Mmabatho (Vryburg), North West. The job involves managing and guiding prosecutors, handling criminal cases, and representing the State in court.",
-  "read_first": "Applicants must have an LLB. They must have at least 8 years of legal experience after qualification. A valid driver's license is required. They must have completed any appropriate legal qualification if they are a serving prosecutor seeking promotion.",
-  "duties": [
-   "Manage and train prosecutors.",
-   "Supervise lower-level prosecutors and trainees.",
-   "Study case dockets and decide on criminal proceedings.",
-   "Train stakeholders in preparing case dockets.",
-   "Represent the State in courts.",
-   "Present the State’s case and lead witness examinations.",
-   "Attend to complaints and representations.",
-   "Follow instructions from senior prosecutors.",
-   "Lead prosecutors to meet strategic goals.",
-   "Perform administrative duties."
-  ],
-  "requirements": [
-   "An LLB.",
-   "For serving prosecutors seeking promotion any appropriate legal qualification.",
-   "At least 8 years post qualification legal experience. 5 years’ experience in legal practice will be an added advantage.",
-   "Demonstrable competency in acting Independently, Professionally, Accountable and with Credibility.",
-   "Good management skills.",
-   "Manage, give guidance to and train prosecutors.",
-   "Proficiency in prosecuting/litigation, guiding investigations and giving instructions in reasonably complex or more difficult common law and statutory offences.",
-   "Able to draft charge sheets and complex court documents.",
-   "Ability to act independently without constant supervision.",
-   "Good administrative skills.",
-   "A valid driver's license."
-  ],
+ "problems": [
+  "the number 2036 is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The National Prosecuting Authority is seeking two Senior Public Prosecutor candidates to work in CPP Welkom (Bethlehem), Free State, and CPP Mmabatho (Vryburg), North West. These are permanent positions that involve managing and guiding legal proceedings, training prosecutors, and representing the State in court.",
+  "role": "The Senior Public Prosecutor will be responsible for managing, training, and guiding lower-level prosecutors and trainees. They will supervise the allocation of work and performance management, study case dockets, and decide on the institution and conduct of criminal proceedings. The role also involves representing the State in courts, presenting cases, leading and cross-examining witnesses, and addressing the court on matters such as conviction. Additionally, the individual will attend to representations and complaints, follow instructions from senior officials, and ensure that all duties are carried out in line with the NPA's code of conduct and policies.",
+  "requirements": "Applicants must hold an LLB qualification. Those seeking promotion should have any appropriate legal qualification. They must have at least 8 years of legal experience after qualifying. Experience in legal practice for 5 years is an added advantage. Demonstrable competency in acting independently, professionally, accountably, and with credibility is required. Good management skills are essential, as is the ability to manage, guide, and train prosecutors. Proficiency in prosecuting and litigation, guiding investigations, and giving instructions in complex common law and statutory offences is necessary. The ability to draft charge sheets and complex court documents is also required. Good administrative skills are compulsory, and a valid driver's license is needed.",
+  "unclear": "The advert does not specify the exact province for the posts, the contract length, or whether the 5 years of legal practice experience must come after the LLB qualification. It also does not mention the exact location within the Free State or North West, nor does it clarify how to apply through the official portal or if any documents other than the CV are required.",
+  "apply": "Interested candidates should apply by email to Recruit2026451@npa.gov.za for the Welkom (Bethlehem) post and Recruit2026452@npa.gov.za for the Mmabatho (Vryburg) post. Applications must include the new Z83 form and a detailed CV. Reference numbers to quote are Recruit 2026/451 and Recruit 2036/452. The closing date for applications is 22 December 2026.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-19"
+ "rules": 6
 }

@@ -3,47 +3,26 @@
  "hash": "034a3783e9917de2",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse Speciality (Theatre) at Vryheid District Hospital. The role involves providing specialized nursing care in the theatre setting.",
-  "read_first": "Applicants must have a Diploma or B Degree in nursing or equivalent qualification. They must be registered with SANC as a Professional Nurse with Midwifery. They must have 1 year post basic qualification in Operating Theatre Nursing Science. They must have 4 years experience as a Professional Nurse with SANC. They must have 14 years experience as a Professional Nurse with SANC. At least 10 of those years must be in the specific speciality.",
-  "duties": [
-   "Provide specialized nursing care.",
-   "Supervise clinical nursing practice.",
-   "Provide quality nursing care as part of a team.",
-   "Ensure a safe environment for patients and staff.",
-   "Maintain accurate patient records.",
-   "Provide accurate statistical information.",
-   "Monitor Quality Assurance.",
-   "Advocate for patient rights."
-  ],
-  "requirements": [
-   "Diploma / B Degree in nursing or equivalent qualification that allows registration with the SANC as a Professional Nurse with Midwifery.",
-   "Relevant one year post basic qualification (Operating Theatre Nursing Science).",
-   "Registration with SANC as Professional Nurse (General) and Theatre Nursing Science.",
-   "Current SANC receipt.",
-   "Grade 1.",
-   "A minimum of 4 years appropriate / recognizable experience in nursing after registration as Professional Nurse with SANC in general nursing.",
-   "Grade 2.",
-   "A minimum of 14 years appropriate / recognizable experience in nursing after registration as Professional Nurse with SANC in general nursing.",
-   "At least 10 years of the period referred above must be appropriate/recognizable experience in specific speciality after obtaining the 1 year post basic qualification in the relevant speciality.",
-   "Knowledge of nursing care processes and procedures, nursing statutes and other relevant legal frameworks.",
-   "Personal attributes: demonstrate ethical nursing practices, professionalism, responsiveness, pro-activeness accuracy, flexibility, initiative, co-operation, supportive, and assertive.",
-   "Conflict management and negotiation skills.",
-   "Problem solving skills.",
-   "Good communication skills.",
-   "Ability to work in a team."
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 1 year. Explain every requirement in the advert.",
+  "the email VryheidHospital.HRJobApplication@kznhealth.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is seeking a Professional Nurse Speciality (Theatre) to work at Vryheid District Hospital. This is a permanent position that involves providing specialized nursing care in a theatre setting, following established standards and legal frameworks.",
+  "role": "The Professional Nurse Speciality (Theatre) will be responsible for delivering high-quality, holistic nursing care in line with professional and legal guidelines. They will supervise clinical nursing practices, collaborate with a multidisciplinary team, and ensure a safe environment for patients and staff. The role also involves maintaining accurate patient records, contributing to data management, and supporting quality assurance initiatives within the unit.",
+  "requirements": "The candidate must hold a Diploma or B Degree in nursing or an equivalent qualification that allows registration with the South African Nursing Council (SANC) as a Professional Nurse with Midwifery. They must have completed a one-year post-basic qualification in Operating Theatre Nursing Science. Registration with SANC as a Professional Nurse (General) and Theatre Nursing Science is compulsory, along with a current SANC receipt. The candidate must hold Grade 1 and Grade 2 qualifications. They must have a minimum of 4 years of relevant nursing experience after registration, with at least 14 years in total, of which 10 years must be in the specific speciality after obtaining the one-year post-basic qualification. Knowledge of nursing care processes, statutes, and legal frameworks is required. Personal attributes such as ethical nursing practices, professionalism, responsiveness, and good communication skills are essential. Conflict management, problem-solving, and team-working abilities are also required.",
+  "unclear": "The advert does not specify the exact location within Vryheid District Hospital, the exact nature of the theatre nursing speciality, or whether the 14 years of experience must include the one-year post-basic qualification. It also does not mention the contract length, the exact responsibilities related to the theatre environment, or how the 10 years of specific speciality experience should be verified.",
+  "apply": "Applications should be sent to Assistant Director: HRM, Private Bag X9371 Vryheid 3100, or hand delivered to Coswald Brown Street, Vryheid 3100, HR office No: 09. Email applications should be sent to VryheidHospital.HRJobApplication@kznhealth.gov.za. The reference number to quote is VRH12/2026. The closing date is 5 February 2027. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

@@ -2,51 +2,26 @@
  "id": "PSV-2026-44-77",
  "hash": "6e569fb203c2f413",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Forestry, Fisheries and the Environment is hiring a Control Environmental Officer Grade A: Chemicals and Waste Information in Pretoria. The role involves managing waste information systems and reporting.",
-  "read_first": "Applicants must have a 4 year degree in Natural Science or relevant qualification, plus 6 years’ post qualification experience. A valid Driver’s license is required. Applicants must complete all sections on the online Z83 form and attach a detailed CV with at least three contactable references.",
-  "duties": [
-   "Register users on the South African Waste Information System (SAWIS)",
-   "Collect and report waste data",
-   "Maintain and share SAWIS information",
-   "Coordinate the development of the State of Waste Report",
-   "Create waste data diversion reports",
-   "Develop and improve web applications for SAWIC",
-   "Prepare the State of Waste report",
-   "Update national waste information regulations",
-   "Verify SAWIS data",
-   "Work with stakeholders on waste management"
-  ],
-  "requirements": [
-   "A 4 year degree in Natural Science or relevant qualification as recognised by SAQA",
-   "6 years’ post qualification experience in a related field",
-   "Understanding of policy and legislative framework for pollution and waste management",
-   "Sound analytical and research skills",
-   "Ability to manage and plan activities, including projects and policy matters",
-   "Ability to develop, interpret and apply policies, strategies and legislation",
-   "Good interpersonal relations skills",
-   "Stakeholder engagement, Strategic Capability and Leadership skills",
-   "Financial Management, work individually and in a team",
-   "Ability to work independently and efficiently under pressure",
-   "Ability to work with difficult persons and resolve conflict",
-   "A valid Driver’s license and willingness to travel"
-  ],
+ "problems": [
+  "\"African Waste Information System (SAWIS) registration data collection and reporting.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Forestry, Fisheries and the Environment is seeking a Control Environmental Officer Grade A: Chemicals and Waste Information to work in Pretoria, Gauteng. This is a permanent position that involves managing waste information systems and related environmental data.",
+  "role": "The Control Environmental Officer Grade A: Chemicals and Waste Information will be responsible for facilitating the South African Waste Information System (SAWIS) registration, data collection, and reporting. They will also develop quarterly monitoring reports and ensure the maintenance and dissemination of SAWIS information. The role includes coordinating the development of the State of Waste Report, creating waste data diversion reports, and working on web applications hosted on the South African Waste Information Centre. They will also conduct data verifications and amend national waste regulations.",
+  "requirements": "Applicants must hold a 4-year degree in Natural Science or a relevant qualification recognized by the South African Qualification Authority (SAQA), along with 6 years of post-qualification experience in a related field. They must understand the policy and legislative framework for pollution and waste management. Strong analytical and research skills are required, as well as the ability to manage and plan activities, including projects and policy matters. The ability to develop, interpret, and apply policies, strategies, and legislation is essential. Good interpersonal relations, stakeholder engagement, strategic capability, and leadership skills are necessary. Financial management skills and the ability to work both independently and in a team are also required. The incumbent must be able to work under pressure, resolve conflicts, and interact with difficult people. A valid driver’s license and willingness to travel are mandatory.",
+  "unclear": "The advert does not specify the exact responsibilities related to the South African Waste Information System (SAWIS) beyond what is stated. It does not mention the salary range, the exact location of work beyond Pretoria, the contract length, or the process for applying after the closing date. It also does not clarify whether the 6 years of experience must come after the qualification or if it can include prior work.",
+  "apply": "Interested applicants should apply online via the provided link: https://erecruitment.environment.gov.za/. They must use the new Z83 form and attach a detailed CV with at least three contactable references. The reference number to quote is CWM10/2026. Applications must be submitted by 16:00 on 28 December 2026. No late applications will be accepted.",
   "documents": [
-   "Z83 form",
-   "Detailed CV with at least three contactable references"
-  ],
-  "about_employer": "The Department of Forestry, Fisheries and the Environment is an equal opportunity, affirmative action employer. Preference may be given to appointable applicants from underrepresented designated groups. Persons with disabilities are encouraged to apply.",
-  "mistakes": [
-   "Not completing all sections on the Z83 form. Complete all sections on the online Z83.",
-   "Not attaching a detailed CV with at least three contactable references. Include at least three contactable references in your CV.",
-   "Not quoting the reference number CWM10/2026. Include the reference number in your application."
+   "certified copies of qualifications",
+   "identity document",
+   "driver’s license"
   ]
  },
- "draft": null
+ "rules": 6
 }

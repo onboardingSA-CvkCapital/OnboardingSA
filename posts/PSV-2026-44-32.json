@@ -2,37 +2,26 @@
  "id": "PSV-2026-44-32",
  "hash": "803ab9b21b7ac853",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Cooperative Governance is looking for a Driver/Messenger in Pretoria. The role involves delivering documents and assisting with vehicle-related tasks.",
-  "read_first": "Applicants must have a Senior Certificate or equivalent. They must have 5 years driving experience. A Driver’s License code 8/B is required.",
-  "duties": [
-   "Collect and deliver documents, equipment, and parcels between DCOG buildings and external clients.",
-   "Assist with chauffeur services.",
-   "Inspect vehicles daily and report defects.",
-   "Drop off and collect vehicles for services and repairs.",
-   "Help with issuing vehicles and logbook reconciliation."
-  ],
-  "requirements": [
-   "A Senior Certificate or equivalent qualification. 5 years driving experience.",
-   "A Driver’s License code 8/B.",
-   "Quality of Work, reliability.",
-   "Initiative, communication, Interpersonal Relations, Planning and Execution, teamwork.",
-   "Driving.",
-   "Physical inspection of vehicles.",
-   "Interpret instructions for proper use of all controls for safe operation of vehicles."
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the email recruitment38@cogta.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Cooperative Governance is seeking a Driver/Messenger to work in Pretoria, Gauteng. This is a permanent position that involves transporting documents, equipment, and parcels between different locations and providing chauffeur services.",
+  "role": "The Driver/Messenger will be responsible for collecting and delivering items between DCOG buildings and external clients. They will also assist with vehicle maintenance tasks such as daily inspections, reporting defects, and managing vehicle logs. Additional duties include dropping off and picking up vehicles for repairs and supporting the issuance of vehicles.",
+  "requirements": "Applicants must have a Senior Certificate or equivalent qualification. They must also have at least 5 years of driving experience. A Driver’s License code 8/B is required. The role demands strong communication skills, reliability, and the ability to work as part of a team. Technical skills include driving, conducting vehicle inspections, and understanding how to operate vehicle controls safely.",
+  "unclear": "The advert does not specify the exact nature of the driving experience required, whether it must be in a specific type of vehicle or with a particular employer. It also does not mention the contract length or the exact responsibilities related to vehicle logbooks and reconciliation.",
+  "apply": "Applications should be submitted electronically via email to recruitment38@cogta.gov.za. The reference number to quote is DCOG-DM1. The closing date is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

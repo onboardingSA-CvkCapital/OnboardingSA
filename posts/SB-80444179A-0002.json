@@ -2,39 +2,22 @@
  "id": "SB-80444179A-0002",
  "hash": "64aefd31ef6bdfa3",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Standard Bank is hiring a Private Banking Relationship Banker in Cape Town, Western Cape. The role involves building relationships with clients and offering tailored financial solutions.",
-  "read_first": "Applicants must have a Bachelor of Commerce, Advanced Diploma or equivalent NQF 7 or higher qualification in Finance, Business Commerce, Accounting or a related field. They must also have a FAIS recognised or FAIS aligned qualification.",
-  "duties": [
-   "Build and maintain relationships with clients.",
-   "Drive portfolio growth through retention and sales.",
-   "Understand client needs and recommend solutions.",
-   "Support credit applications and reviews.",
-   "Manage client queries and compliance requirements."
-  ],
-  "requirements": [
-   "Have knowledge of banking processes and procedures.",
-   "Understand customer needs and products.",
-   "Show financial and commercial acumen.",
-   "Identify and report risks.",
-   "Have a Bachelor of Commerce, Advanced Diploma or equivalent NQF 7 or higher qualification in Finance, Business Commerce, Accounting or a related field.",
-   "Qualification must be FAIS recognised or FAIS aligned.",
-   "Meet Fit and Proper requirements.",
-   "Have 2 to 4 years’ experience in private banking or relationship management.",
-   "Have experience in sales, service, credit applications and financial solutions.",
-   "Have exposure to portfolio management and client retention.",
-   "Have experience in lending, credit processes and financial analysis.",
-   "Prove ability to identify sales opportunities."
-  ],
-  "documents": [],
-  "about_employer": ""
+ "problems": [
+  "\"Advanced Diploma or equivalent NQF 7 or higher qualification in\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Standard Bank is seeking a Private Banking Relationship Banker to join its team in Cape Town, Western Cape. The role involves delivering a relationship-based Private Banking offering by engaging with clients and providing tailored financial solutions. The position is full-time and requires a proactive approach to enhance client experiences and support the bank's profitability.",
+  "role": "The Private Banking Relationship Banker will focus on building and maintaining strong relationships with clients through active engagement. They will drive portfolio growth by retaining clients, cross-selling products, and identifying new opportunities. The role also involves understanding client needs and recommending suitable banking and wealth solutions. The individual will support credit applications, manage client queries, and ensure compliance with bank standards.",
+  "requirements": "The candidate must hold a Bachelor of Commerce, Advanced Diploma, or equivalent NQF 7 or higher qualification in Finance, Business Commerce, Accounting, or a related field. The qualification must be FAIS recognised or FAIS aligned. They must also meet the Fit and Proper requirements. Experience is required in sales, service, relationship management, credit applications, and financial solutioning within the financial services industry. The candidate should have 2 to 4 years’ experience working with affluent or private banking clients. Experience in lending, credit processes, financial analysis, and client reviews is advantageous. The role demands strong behavioural competencies such as establishing rapport, interacting with people, making decisions, and seizing opportunities.",
+  "unclear": "The advert does not specify the exact salary, closing date, or how to apply. It also does not mention whether experience must come after the qualification, the contract length, or the exact location within Cape Town. These details are unclear and should be checked in the official advertisement.",
+  "apply": "Applicants should apply through the official Standard Bank advertisement. The reference number, email, address, or portal for submission are not provided in the advert.",
+  "documents": []
  },
- "draft": null,
- "rules": 3
+ "rules": 6
 }

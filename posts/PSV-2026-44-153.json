@@ -2,58 +2,25 @@
  "id": "PSV-2026-44-153",
  "hash": "335c16c8e8d2b186",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The National Prosecuting Authority is hiring a State Advocate for DPP Limpopo in Polokwane. This is a permanent position involving legal work in criminal cases.",
-  "read_first": "Applicants must have an LLB and at least 5 years’ post qualification legal experience. They must use the new Z83 form and include the reference number RECRUIT 2026/467 in their email subject line.",
-  "duties": [
-   "Study case dockets.",
-   "Decide to start criminal proceedings.",
-   "Draft court documents.",
-   "Represent the State in courts.",
-   "Prepare cases for court.",
-   "Present the State’s case.",
-   "Argue cases in court.",
-   "Attend to legal representations.",
-   "Appear in court for criminal matters.",
-   "Follow NPA code of conduct."
-  ],
-  "Decide on the institution of and conduct criminal proceedings.": "Draft charge sheets, indictments and other court documents.",
-  "Represent the State in all courts.": "Prepare a case for court, including the acquisition of additional evidence and draft charge sheets and indictments.",
-  "Present the State’s case in court, lead and cross-examine witnesses, address the court on, inter alia, conviction and sentence, and study appeals and reviews.": "Attend to representations, prepare opinions and heads of arguments and argue cases in the appropriate court.",
-  "Appear in court in motion application pertaining to criminal matters and in general conduct prosecution on behalf of the state.": "Perform all duties related thereto in accordance with the code of conduct policy and directives of the NPA.",
-  "Promote partner integration, community involvement and customer satisfaction in conjunction with partners in the criminal justice system.": "requirements",
-  "requirements": [
-   "An LLB.",
-   "For serving prosecutors seeking promotion any appropriate legal qualification.",
-   "Right of appearance as contemplated in section 25(2) of the NPA Act, 32 of 1998.",
-   "At least 5 years’ post qualification legal experience.",
-   "Demonstrable competency in acting independently, professionally, accountably, and with Credibility.",
-   "High level of proficiency in prosecuting/litigating and presenting/arguing cases in court.",
-   "Experience in guiding criminal investigations and giving instructions in law and statutory offences.",
-   "Interpersonal skills.",
-   "Knowledge of and or experience in prosecution/litigation of the Prevention of Organised Crime Act (POCA) matters.",
-   "Written and verbal communication skills.",
-   "Ability to work independently."
-  ],
-  "For serving prosecutors seeking promotion any appropriate legal qualification.": "Right of appearance as contemplated in section 25(2) of the NPA Act, 32 of 1998.",
-  "At least 5 years’ post qualification legal experience.": "Demonstrable competency in acting independently, professionally, accountably, and with Credibility.",
-  "High level of proficiency in prosecuting/litigating and presenting/arguing cases in court.": "Experience in guiding criminal investigations and giving instructions in law and statutory offences.",
-  "Interpersonal skills.": "Knowledge of and or experience in prosecution/litigation of the Prevention of Organised Crime Act (POCA) matters.",
-  "Written and verbal communication skills.": "Ability to work independently.",
+ "problems": [
+  "the requirements paragraph leaves out: POCA. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The National Prosecuting Authority is seeking a State Advocate to join its team in DPP Limpopo, located in Polokwane, Limpopo. This is a permanent position that involves representing the State in legal proceedings and ensuring the proper conduct of criminal prosecutions.",
+  "role": "The State Advocate will be responsible for studying and guiding criminal investigations, deciding on the initiation and conduct of criminal proceedings, and drafting legal documents for court. They will represent the State in all courts, prepare and present cases, lead and cross-examine witnesses, and address the court on matters such as conviction and sentencing. The role also involves attending to legal representations, preparing opinions, and arguing cases in the appropriate courts.",
+  "requirements": "The applicant must hold an LLB qualification. Those seeking promotion must have any appropriate legal qualification. They must have the right of appearance as outlined in section 25(2) of the NPA Act, 32 of 1998. A minimum of 5 years’ legal experience after qualification is required. Demonstrable competency in acting independently, professionally, and with credibility is essential. High proficiency in prosecuting and presenting cases in court is necessary. Experience in guiding criminal investigations and providing legal instructions is required. Strong interpersonal skills, written and verbal communication abilities, and knowledge or experience in prosecuting matters under the Prevention of Organised Crime Act are also needed.",
+  "unclear": "The advert does not specify the exact location within Polokwane, the nature of the legal qualifications for promotion, or whether the 5 years’ experience must be in a specific area of law. It also does not mention the contract length, the exact responsibilities related to partner integration and community involvement, or how to apply through the official portal.",
+  "apply": "Applicants should email their application to Recruit2026467@npa.gov.za, quoting the reference number RECRUIT 2026/467. The closing date for applications is 22 December 2026. They must use the new Z83 form and include a detailed CV.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": "The National Prosecuting Authority is responsible for prosecuting criminal cases in South Africa.",
-  "mistakes": [
-   "Not including the reference number RECRUIT 2026/467 in the email subject line. Add the reference number to your email subject line. Sending a CV without the reference number. Include the reference number in your email subject line."
   ]
  },
- "draft": null
+ "rules": 6
 }

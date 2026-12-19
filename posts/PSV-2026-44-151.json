@@ -2,46 +2,25 @@
  "id": "PSV-2026-44-151",
  "hash": "8767467cd299dbec",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The National Prosecuting Authority is hiring four Head Control Prosecutor 3 posts. These are permanent roles based in Bellville, George, Mitchells Plain and Polokwane.",
-  "read_first": "Applicants must have an LLB. They must have at least 6 years’ post qualification legal experience. A valid driver's license is required.",
-  "duties": [
-   "Manage and train prosecutors.",
-   "Study case dockets.",
-   "Decide on criminal proceedings.",
-   "Prepare cases for court.",
-   "Draft charge sheets.",
-   "Present the State’s case in court.",
-   "Assist with staff performance assessments.",
-   "Manage court administration.",
-   "Promote community involvement."
-  ],
-  "requirements": [
-   "An LLB.",
-   "For serving prosecutors, any appropriate legal qualification.",
-   "At least 6 years’ post qualification legal experience.",
-   "Demonstrable competency in acting independently, professionally, accountable and with credibility.",
-   "Proficiency in prosecuting/litigation, guiding investigation and giving instructions in reasonably complex or more difficult common law and statutory offences in lower courts.",
-   "Proficiently drafting complex charge sheets and other complex court documents.",
-   "Ability to act independently without constant supervision.",
-   "Good management and administrative skills.",
-   "General computer literacy with excellent knowledge of Ms Word, PowerPoint, Excel and Outlook ECMS system.",
-   "High level of reliability.",
-   "Ability to act with tact and discretion.",
-   "Ability to identify and handle confidential matters."
-  ],
+ "problems": [
+  "the email Recruit2026465@npa.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The National Prosecuting Authority is seeking four Head Control Prosecutor 3 positions across various locations in the Western Cape and Limpopo. These are permanent roles that involve managing and guiding prosecutors, preparing cases for court, and conducting criminal proceedings on behalf of the State.",
+  "role": "The Head Control Prosecutor 3 will oversee and train prosecutors, study case dockets, and decide on the initiation and conduct of criminal proceedings. They will prepare and present cases in court, draft charge sheets, and manage court and case flow independently. The role also involves administrative duties, performance assessments, and promoting collaboration with criminal justice partners.",
+  "requirements": "Applicants must hold an LLB qualification. Those seeking promotion should have an appropriate legal qualification. A minimum of 6 years’ legal experience post qualification is required. Demonstrable competency in acting independently, professionally, and with credibility is compulsory. Proficiency in prosecuting and litigation, as well as guiding investigations, is needed. The ability to draft complex charge sheets and court documents is essential. Good management and administrative skills are required, along with general computer literacy, including expertise in Microsoft Word, PowerPoint, Excel, Outlook, and the ECMS system. A valid driver's license is mandatory.",
+  "unclear": "The advert does not specify the exact locations for each post, the exact nature of the legal qualifications for promotion, or whether the 6 years’ experience must be in a specific area of law. It also does not mention the contract length, the exact responsibilities related to performance assessments, or how the Z83 form should be completed.",
+  "apply": "To apply, send the completed Z83 form along with a detailed CV to the specified email addresses: Recruit2026462@npa.gov.za, Recruit2026463@npa.gov.za, Recruit2026464@npa.gov.za, and Recruit2026465@npa.gov.za. Reference numbers to include are Recruit 2026/462, Recruit 2026/463, Recruit 2026/464, and Recruit 2026/465. The closing date for applications is 22 December 2026.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

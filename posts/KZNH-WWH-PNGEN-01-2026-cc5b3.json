@@ -3,48 +3,29 @@
  "hash": "575fb527a907a9d8",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Professional Nurse - General. The post is based at Wentworth Hospital in KwaZulu-Natal. The role involves providing nursing care and supporting hospital operations.",
-  "read_first": "Applicants must have a Diploma or Degree in General Nursing. They must have at least 10 years of experience after registration with SANC. Current registration with SANC is compulsory. A Grade 12 certificate is required.",
-  "duties": [
-   "Provide nursing care according to hospital standards.",
-   "Use hospital resources effectively.",
-   "Keep accurate records for evaluation.",
-   "Ensure safe and therapeutic patient environments.",
-   "Take part in record audits.",
-   "Promote quality care as per hospital guidelines.",
-   "Advocate for patients' needs.",
-   "Follow legal and safety regulations."
-  ],
-  "requirements": [
-   "Standard 10 certificate/Grade 12.",
-   "Basic R425 (Degree/ Diploma) in General Nursing with Midwifery.",
-   "Proof of current registration with the SANC (2026).",
-   "Certificate of Service from previous and current employer endorsed and stamped by HR.",
-   "Salary Notch (Grade 2): R411 978.00 to R485 289.00 per annum.",
-   "Matric/Senior Certificate or equivalent qualification.",
-   "Diploma/Degree in General Nursing.",
-   "A minimum of 10 years appropriate / recognizable experience in nursing after registration as a Professional Nurse with SANC in General Nursing.",
-   "Salary Notch (Grade 3): R495 423.00 to R635 088.00 per annum.",
-   "Matric/Senior Certificate or equivalent qualification.",
-   "Diploma/Degree in General Nursing.",
-   "A minimum of 20 years appropriate / recognizable experience in nursing after registration as a Professional Nurse with SANC in General Nursing.",
-   "Knowledge of nursing care processes and procedures, nursing statutes and other relevant legal framework.",
-   "Nursing act, Health act, Occupational Health & Safety, Patient Right Charter, Public Services Regulation, Labour Relation act, Disciplinary and Grievance Procedure etc. Good communication and interpersonal skills.",
-   "Ability to function as part of the team.",
-   "Batho Pele Principles."
-  ],
+ "problems": [
+  "\"off at the box by the security gate (South Gate)\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: Matric, 20 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Professional Nurse - General to work at Wentworth Hospital. This is a permanent position that involves providing clinical nursing care and supporting hospital operations in line with established standards and regulations.",
+  "role": "The Professional Nurse - General will perform clinical nursing tasks in accordance with nursing standards and hospital protocols. They will manage resources effectively, contribute to administrative duties such as data collection and financial planning, and ensure safe and therapeutic environments for patients. The role also includes participating in clinical audits, promoting quality care, and adhering to legal and ethical frameworks such as the Nursing Act and Batho Pele Principles.",
+  "requirements": "Applicants must have a Standard 10 certificate or Grade 12. They must hold a Basic R425 qualification in General Nursing with Midwifery. Current registration with the South African Nursing Council (SANC) is required, with proof provided. A certificate of service from previous and current employers, endorsed and stamped by HR, must be attached. A Diploma or Degree in General Nursing is compulsory. Applicants must have a minimum of 10 years of relevant nursing experience after registration as a Professional Nurse with SANC. Knowledge of nursing care processes, legal frameworks such as the Nursing Act, Health Act, and Patient Right Charter is essential. Good communication, teamwork, and computer literacy are required. Report writing skills and knowledge management are also necessary.",
+  "unclear": "The advert does not specify the exact location within Wentworth Hospital, the type of nursing experience required, or whether the 10 years of experience must be in a specific setting. It also does not mention the contract length, the exact responsibilities of the role, or how the salary range relates to the position. Readers should check the official advert for further details.",
+  "apply": "Applications should be submitted by dropping them off at the box by the security gate (South Gate) on 1 Boston Road, Jacobs 4026. All applications must include the reference number WWH/PNGEN/01/2026 and be accompanied by a detailed CV. The closing date for applications is 31 December 2026.",
   "documents": [
-   "Z83 form",
-   "detailed CV"
-  ],
-  "about_employer": ""
+   "Standard 10 certificate/Grade 12",
+   "Basic R425 qualification in General Nursing with Midwifery",
+   "Proof of current registration with the SANC",
+   "Certificate of Service from previous and current employer endorsed and stamped by HR",
+   "Diploma/Degree in General Nursing",
+   "Detailed CV"
+  ]
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

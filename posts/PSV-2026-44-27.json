@@ -2,36 +2,27 @@
  "id": "PSV-2026-44-27",
  "hash": "cc36dcf83f2eceb6",
  "model": "qwen3:8b",
- "written": "2026-12-15",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Cooperative Governance is hiring an Assistant Director: Spatial and Urban Development Planning in Pretoria. The role involves planning and coordinating development strategies for municipalities.",
-  "read_first": "Applicants must have a National Diploma/Bachelor’s Degree in Urban/Town and Regional Planning or Development Planning at NQF Level 6/7. They must have 3-5 years’ experience in a related field. Registration with SACPLAN as a Technical or Professional Town Planner is an added advantage.",
-  "duties": [
-   "Analysing municipal spatial planning tools to guide strategic integrated development",
-   "Coordinating the implementation of the Small-Town Regeneration strategy",
-   "Facilitating the development of Town Planning and GIS capacity strategy",
-   "Coordinating the implementation of the Smart Cities framework (SCF) in municipalities",
-   "Facilitating Land use management responses in the department and formulating reports"
-  ],
-  "requirements": [
-   "A National Diploma/Bachelor’s Degree in Urban/Town and Regional Planning or Development Planning at NQF Level 6/7 as recognised by SAQA",
-   "3-5 years’ experience in a related field",
-   "Proficient in Microsoft Office packages (MS Word, MS PowerPoint, MS Teams, MS Excel and Outlook etc.)",
-   "Driver’s License",
-   "Extensive Travelling",
-   "Registration with SACPLAN as a Technical or Professional Town Planner will be an added advantage"
-  ],
+ "problems": [
+  "\"of urban development planning research and policy development integrated development\" is copied from the advert: say it in your own words",
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the email Response5@multilead.co.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Cooperative Governance is seeking an Assistant Director for Spatial and Urban Development Planning based in Pretoria, Gauteng. This is a permanent position that involves strategic planning and coordination in the field of urban development.",
+  "role": "The Assistant Director will be responsible for analysing spatial planning tools, coordinating the implementation of the Small-Town Regeneration strategy, and facilitating the development of a Town Planning and GIS capacity strategy. They will also coordinate the Smart Cities framework in municipalities and manage land use responses within the department. The role involves extensive travel and requires strong coordination and analytical skills.",
+  "requirements": "Applicants must hold a National Diploma or Bachelor’s Degree in Urban/Town and Regional Planning or Development Planning at NQF Level 6 or 7, as recognised by SAQA. They must have 3 to 5 years’ experience in a related field. Proficiency in Microsoft Office packages is required, along with a Driver’s License. Registration with SACPLAN as a Technical or Professional Town Planner is an added advantage. The role demands in-depth knowledge of urban development planning, research and policy development, integrated development planning, spatial planning, and Smart City design. Experience with Small-Town Regeneration strategies is also required.",
+  "unclear": "The advert does not specify the exact responsibilities related to Smart Cities or Small-Town Regeneration. It also does not mention the exact nature of the travel required. The advert does not state whether the experience must be gained after obtaining the qualification or if it can be combined with study. Additionally, the advert does not provide details on the contract length or the process for shortlisted candidates to submit additional documents.",
+  "apply": "Applications must be submitted electronically via email to Response5@multilead.co.za. The reference number to quote is ASDSUDP04. The closing date is 21 December 2026. Applicants are required to use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "new Z83 form",
+   "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

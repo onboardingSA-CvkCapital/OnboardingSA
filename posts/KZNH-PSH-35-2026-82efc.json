@@ -1,49 +1,28 @@
 {
  "id": "KZNH-PSH-35-2026-82efc",
- "hash": "9901a942402d4da9",
+ "hash": "a3673f3b6e6864bf",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Professional Nurse - General (Grade1). The post is based at PORT SHEPSTONE REGIONAL HOSPITAL in various wards. The role involves providing patient care and following nursing guidelines.",
-  "read_first": "Applicants must have Grade 12 / Matric or Equivalent. They must have a Diploma / Degree in General Nursing Science or Midwifery Nursing Science. They must be currently registered with SANC as General Nurse and Midwife / Accoucher. They must have a current SANC receipt for 2026.",
-  "duties": [
-   "Provide patient care.",
-   "Follow nursing guidelines.",
-   "Implement policies and procedures.",
-   "Participate in quality improvement programs.",
-   "Uphold patient rights.",
-   "Maintain patient records.",
-   "Manage resources.",
-   "Supervise nursing staff.",
-   "Assist with induction.",
-   "Take on shift-leader duties."
-  ],
-  "requirements": [
-   "No Experience Required.",
-   "Grade 12 / Matric or Equivalent.",
-   "Diploma / Degree in General Nursing Science.",
-   "Diploma / Degree in Midwifery Nursing Science.",
-   "Current registration with SANC as General Nurse and Midwife / Accoucher.",
-   "Current SANC receipt for 2026.",
-   "Understand nursing legislation.",
-   "Perform clinical nursing practice.",
-   "Communicate effectively with patients and staff.",
-   "Work with diverse groups.",
-   "Plan and organize work.",
-   "Advocate for patient needs."
-  ],
+ "problems": [
+  "\"that the employment equity target for this post is African\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: PLEASE. Explain every requirement in the advert.",
+  "the email PSRH.Recruitment@kznhealth.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Professional Nurse - General (Grade 1) to work at Port Shepstone Regional Hospital, covering various wards. This is a permanent position that involves providing quality patient care and adhering to legal and ethical nursing standards.",
+  "role": "The Professional Nurse - General (Grade 1) will execute nursing duties in line with applicable legislation, provide patient care efficiently, and implement clinical guidelines and protocols. They will also participate in quality improvement programs, infection prevention, and occupational health and safety initiatives. The role includes maintaining accurate patient records, managing resources, assisting with staff orientation, and acting as a shift-leader when needed.",
+  "requirements": "The advert requires a Grade 12 / Matric or equivalent qualification. Applicants must hold a Diploma or Degree in General Nursing Science or Midwifery Nursing Science. They must be currently registered with SANC as a General Nurse and Midwife / Accoucher, with a valid SANC receipt for 2026. Knowledge of nursing legislation, legal and ethical practices, and clinical nursing standards is essential. Effective communication with patients and colleagues, including report writing, is required. The ability to plan and organize work, work cooperatively with diverse groups, and advocate for patient needs is compulsory. Demonstrating concern for patients and willingness to respond to their needs is also required. The advert notes that the employment equity target for this post is African male.",
+  "unclear": "The advert does not specify the exact location within Port Shepstone Regional Hospital, the number of hours worked per week, or the contract length. It also does not clarify whether the nursing experience must be gained after obtaining the qualification, the exact process for the pre-entry assessments, or how to apply through the portal if available. The email address PSRH.Recruitment@kznhealth.gov.za is not mentioned in the advert.",
+  "apply": "Applications should be posted or hand delivered to The Human Resource Manager, Port Shepstone Hospital, Private Bag X5706, Port Shepstone 4240. The reference number to quote is PSH 35/2026. Applications must include the Z83 form and a detailed CV. Shortlisted candidates must submit copies of their applications, and all applicants are encouraged to use courier services, S’Thesha Waya Waya, or email to PSRH.Recruitment@kznhealth.gov.za. The closing date is 31 December 2026.",
   "documents": [
-   "Detailed application for employment (Z83)",
-   "Curriculum Vitae",
-   "Certified copies"
-  ],
-  "about_employer": ""
+   "Z83 form",
+   "Curriculum Vitae"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

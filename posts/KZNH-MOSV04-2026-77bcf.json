@@ -2,51 +2,32 @@
  "id": "KZNH-MOSV04-2026-77bcf",
  "hash": "ddd2c3394cad6abc",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring an Assistant Manager Nursing in Mosvold District Hospital. The role involves managing nursing care in theatre, CCSD, trauma and outpatient services.",
-  "read_first": "Applicants must have a Grade 12 certificate. They must have a degree or diploma in nursing and midwifery with SANC registration. They must have at least 10 years of nursing experience, including 6 years in theatre and 3 years in a managerial role.",
-  "duties": [
-   "Manage nursing care in theatre, CCSD, trauma and outpatient services.",
-   "Ensure quality care standards are maintained.",
-   "Supervise staff and provide quality patient care.",
-   "Use resources effectively.",
-   "Ensure infection control practices are followed.",
-   "Implement healthcare policies and procedures.",
-   "Monitor patient care and records.",
-   "Advocate for patients.",
-   "Evaluate staff performance.",
-   "Manage data effectively."
-  ],
-  "requirements": [
-   "Grade 12/std 10 cerificate.",
-   "Degree/Diploma in general Nursing and midwifery that allows registration with the SANC as a professional Nurse.",
-   "A post basic nursing qualification in operating theatre: nursing science with duration of at least one year accredited with SANC.",
-   "A minimum of ten (10) years appropriate/recognizable experience in nursing after registration as a professional nurse with S.ANC in general nursing.",
-   "At least six (6) years of the period referred to above must be appropriate/recognizable experience in the specific field after registration in the specific specialty (Theatre) and at least 3 years of the period referred to above must be appropriate experience at managerial level.",
-   "Certificate of registration with SANC (general Nursing and relevant post basic qualification).",
-   "Proof of annual nursing Certificate with SANC (2027).",
-   "Proof of current and previous work experience endorsed by Human Resources (Certificate of service).",
-   "Diploma in Nursing Management will be an added advantage.",
-   "Knowledge of South African Nursing Council (SANC) rural and regulations.",
-   "Decision making and problem-solving skills.",
-   "Conflict management and negotiating skills."
-  ],
+ "problems": [
+  "\"experience in nursing after registration as a professional nurse with\" is copied from the advert: say it in your own words",
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 3 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is seeking an Assistant Manager Nursing for the Theatre, CCSD, Trauma & Outpatient departments at Mosvold District Hospital. This is a permanent position that involves managing and coordinating nursing care in these specialized areas.",
+  "role": "The Assistant Manager Nursing will oversee the delivery of nursing care in the operating theatre and outpatient services, ensuring quality standards are maintained. They will supervise staff, manage resources effectively, and implement health care policies. The role also includes monitoring patient care, evaluating staff performance, and maintaining accurate records.",
+  "requirements": "Applicants must have a Grade 12 certificate. They need a degree or diploma in general nursing and midwifery that allows registration with the South African Nursing Council (SANC) as a professional nurse. A post-basic nursing qualification in operating theatre nursing science, with a duration of at least one year and accredited by SANC, is required. A minimum of ten years of experience in nursing after registration as a professional nurse with SANC is compulsory, with at least six of those years in the specific field of theatre nursing and at least three years at a managerial level. Proof of current and previous work experience, endorsed by Human Resources, is needed. A certificate of registration with SANC for general nursing and relevant post-basic qualifications is mandatory. Proof of annual nursing certification with SANC for 2027 is required. A diploma in nursing management is an added advantage. Knowledge of SANC rural regulations and South African nursing laws is essential. The candidate must demonstrate decision-making, problem-solving, conflict management, and negotiation skills. Effective communication with patients, supervisors, and health professionals is necessary. Leadership, organizational skills, and time management are also required.",
+  "unclear": "The advert does not specify the exact location within Mosvold District Hospital, the exact responsibilities related to trauma and outpatient services, or the type of managerial experience required. It also does not mention the contract length, the process for verifying work experience, or how to submit the application through the portal.",
+  "apply": "Applications should be sent to The Chief Executive Officer, Mosvold District Hospital, Private Bag X 2211, Ingwavuma, 3968. The reference number to quote is MOSV04/2026. The closing date is 4 January 2027. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Z83 form",
-   "detailed CV"
-  ],
-  "about_employer": "The Department of Health (KwaZulu-Natal) is based in Mosvold District Hospital.",
-  "mistakes": [
-   "Not including the SANC registration number in the CV. Add your number at the top of your CV.",
-   "Not using the Z83 form. Use the new Z83 form when applying.",
-   "Not quoting the reference number MOSV04/2026. Include the reference number in your application."
+   "Grade 12 certificate",
+   "Degree/Diploma in general nursing and midwifery",
+   "Certificate of registration with SANC",
+   "Proof of annual nursing certificate with SANC (2027)",
+   "Proof of current and previous work experience endorsed by Human Resources",
+   "Certificate of service",
+   "Diploma in Nursing Management (added advantage)"
   ]
  },
- "draft": null
+ "rules": 6
 }

@@ -2,47 +2,25 @@
  "id": "PSV-2026-44-258",
  "hash": "52fa620f6369aca5",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation is looking for a Supply Chain Clerk Supervisor. The post is based in Hartbeespoort Area Office, North West. The role involves managing supply chain processes and supporting procurement activities.",
-  "read_first": "Applicants must have a Senior/Grade 12 certificate or relevant qualification. They need 3 to 5 years’ experience in supply chain management. Knowledge of the legislative framework governing the public service or sector is compulsory.",
-  "duties": [
-   "Supervise subordinates or staff",
-   "Administer procurement of goods and services",
-   "Ensure compliance with SCM policies, processes, and procedures",
-   "Provide clerical support for demand and acquisition",
-   "Update and maintain supplier database",
-   "Register suppliers on the system",
-   "Request and receive quotations",
-   "Capture specifications on the electronic purchasing system",
-   "Place orders on time",
-   "Issue and receive bid documents"
-  ],
-  "requirements": [
-   "Senior/Grade 12 certificate or relevant qualification",
-   "Three (3) to 5 years’ experience in supply chain management",
-   "Knowledge and experience in Supply Chain Management",
-   "Basic knowledge and understanding of the legislative framework governing the public service or sector",
-   "Teamwork",
-   "Flexibility",
-   "Basic knowledge of problem solving and analysis",
-   "People and diversity management",
-   "Client orientation and customer focus",
-   "Planning and organising",
-   "Good communication skill (both verbal and written)",
-   "Computer literacy"
-  ],
+ "problems": [
+  "\"experience in supply chain management. Knowledge and experience in supply\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 5 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is seeking a Supply Chain Clerk Supervisor to work at the Hartbeespoort Area Office in the North West province. This is a permanent position that involves managing supply chain operations and supporting procurement processes within the Water Resource Infrastructure Operations and Maintenance Directorate.",
+  "role": "The Supply Chain Clerk Supervisor will oversee subordinates or staff, manage the procurement of goods and services, and ensure compliance with supply chain management policies. They will also provide clerical support, maintain supplier databases, and handle the ordering and verification of goods. The role includes coordinating with suppliers, preparing bid documents, and offering logistical support to end-users.",
+  "requirements": "Applicants must hold a Senior/Grade 12 certificate or a relevant qualification. They should have between three and five years of experience in supply chain management. Knowledge and experience in supply chain management are compulsory. Basic knowledge of the legislative framework governing the public service or sector is required. Teamwork, flexibility, problem-solving, and analysis skills are essential. Candidates must demonstrate people and diversity management skills, client orientation, planning, and organizing abilities. Good communication skills, both verbal and written, are necessary. Computer literacy is required. Accountability and ethical conduct are also mandatory. Some of these, such as teamwork and flexibility, are considered advantages.",
+  "unclear": "The advert does not specify the exact location within the Hartbeespoort Area Office, the contract length, or the exact responsibilities related to the legislative framework. It also does not mention the process for shortlisted candidates to submit additional documents or how the Z83 form should be completed.",
+  "apply": "Applications should be submitted online via the link https://erecruitment.dws.gov.za/. Applicants must quote reference number 211226/23 when applying. The closing date for applications is 21 December 2026. A detailed CV must be attached using the new Z83 form.",
   "documents": [
-   "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

@@ -2,42 +2,27 @@
  "id": "PSV-2026-44-34",
  "hash": "d57ee719041b88d4",
  "model": "qwen3:8b",
- "written": "2026-12-13",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Correctional Services is hiring a Deputy Commissioner: Social Reintegration (Community Liaison) in Pretoria. The role involves managing community corrections and reintegration programmes.",
-  "read_first": "Applicants must have an undergraduate qualification at NQF level 7 in Public Administration, Law, Criminology, Criminal Justice, Social Sciences or equivalent. They must have 5 years of senior managerial experience. A certificate for entry into the Senior Management Services from the National School of Government is compulsory.",
-  "duties": [
-   "Manage organisational structure and systems for community corrections",
-   "Administer correctional supervision and parole systems",
-   "Promote stakeholder involvement in reintegration programmes",
-   "Coordinate the Victim-Empowerment Programme",
-   "Develop and implement social reintegration policies"
-  ],
-  "requirements": [
-   "Undergraduate qualification (NQF level 7) in Public Administration/Law/Criminology/Criminal Justice/Social Sciences or equivalent qualification as recognised by the SAQA",
-   "5 years of experience at senior managerial level",
-   "Certificate for entry into the Senior Management Services (SMS) obtained from the National School of Government (NSG)",
-   "Computer literacy",
-   "Valid driver’s licence",
-   "Understanding of the dynamics of the Justice Cluster",
-   "Understanding of public service policy and related legislative framework (Public Service Act and Regulations, Public Finance Management Act, with emphasis on the Correctional Service Act 111 of 1998 as amended)",
-   "Strategic capability and leadership",
-   "Plan, organise, lead and control",
-   "Communication skills (verbal and written)",
-   "Policy development",
-   "Diversity management"
-  ],
+ "problems": [
+  "\"A certificate for entry into the Senior Management Services (SMS)\" is copied from the advert: say it in your own words",
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 5 years, NSG. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Correctional Services is seeking a Deputy Commissioner: Social Reintegration (Community Liaison) to work at the National Head Office in Pretoria, Gauteng. This is a permanent position that involves managing and coordinating social reintegration programmes and services aimed at crime prevention within the community.",
+  "role": "The Deputy Commissioner will be responsible for managing the organisational structure and systems for effective functioning in Community Corrections. They will also oversee administrative tasks related to correctional supervision and parole systems. The role includes promoting stakeholder involvement in reintegration programmes, managing the Victim-Empowerment Programme, and developing and implementing social reintegration policies.",
+  "requirements": "Applicants must hold an undergraduate qualification at NQF level 7 in Public Administration, Law, Criminology, Criminal Justice, Social Sciences, or an equivalent qualification recognised by SAQA. They must have five years of experience in a senior managerial role. A certificate for entry into the Senior Management Services (SMS) from the National School of Government is required. Computer literacy is necessary, along with a valid driver’s licence. Knowledge of the Justice Cluster dynamics and understanding of public service policy and legislative frameworks, including the Correctional Service Act 111 of 1998, is essential. Required competencies include strategic capability, leadership, communication skills, project management, problem-solving, and high integrity. These attributes are crucial for managing complex programmes and ensuring effective service delivery.",
+  "unclear": "The advert does not specify the exact responsibilities beyond what is listed, nor does it mention the exact number of hours worked per week or the contract length. It also does not clarify whether the five years of experience must be in a specific sector or if it must be post-qualification. The advert does not state how the application will be assessed or what criteria will be used for shortlisting.",
+  "apply": "Applications should be submitted online at https://careers.dcs.gov.za/. The reference number to include is HO 2026/12/02. Applications must be sent by 15h45 on 21 December 2026. The Department of Correctional Services may choose not to fill any of these advertised posts. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 3
+ "rules": 6
 }

@@ -2,15 +2,24 @@
  "id": "VP-REF81537F",
  "hash": "69f3e2386835ca14",
  "model": "qwen3:8b",
- "written": "2026-12-18",
+ "written": "2026-12-19",
  "tries": 3,
  "failed": true,
  "verified": false,
- "model_error": true,
+ "model_error": false,
  "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
+  "\"low voltage electrical components on all equipment at the Mototolo\" is copied from the advert: say it in your own words",
+  "\"in the engineering department at a C2 level reporting to\" is copied from the advert: say it in your own words",
+  "\"at least 2 to 5 years’ experience as an artisan\" is copied from the advert: say it in your own words"
  ],
  "post": null,
- "draft": null,
- "rules": 4
+ "draft": {
+  "intro": "Valterra Platinum is seeking three Auto Electricians to work on a 12-month fixed-term contract based in Steelpoort, Limpopo. The role involves providing specialised engineering technical support to the Engineering Supervisor by maintaining low voltage electrical components on all equipment at the Mototolo Mine.",
+  "role": "The Auto Electrician will attend and conduct safety meetings and risk assessments, address breakdowns and emergencies as needed, and maintain Trackless Mobile Machines according to OEM recommendations and specifications. They will also ensure that materials, spares, and equipment are available as required, manage stock control, and exercise precision when replacing components. The role requires recording and ensuring compliance with legal examinations and inspections, completing job cards, and detailing work and spares used. The position is based in the engineering department at a C2 level, reporting to the Coordinator Engineering.",
+  "requirements": "The candidate must hold a Technical Trade Specific N2 qualification and an Auto Electrician Trade Certificate. A Competent B Certificate is considered an advantage. They must have at least 2 to 5 years’ experience as an artisan working in mechanised underground mines. Experience with GHH Low Profile Machines, Toyota LDV, UV Botswana, and Surface support/Excavating machines is advantageous. Experience in battery powered machines is also advantageous. The candidate must be able to read auto electrical schematics. They must be able to do standby, hold a valid driving license code 08, and have their own car. Willingness to work shifts and the ability to work independently are required. If successful, the candidate will need to undergo a Medical Fitness Test.",
+  "unclear": "The advert does not specify the exact salary, the exact location within Steelpoort, the contract start date, or the process for applying. It also does not mention whether the experience must be gained after obtaining the qualifications or if there are any specific working conditions or hours beyond shift work.",
+  "apply": "To apply, interested candidates should contact Valterra Platinum through the official advert. The reference number, email address, and address are not provided in the advert.",
+  "documents": []
+ },
+ "rules": 6
 }

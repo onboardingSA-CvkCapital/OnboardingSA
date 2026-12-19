@@ -3,48 +3,30 @@
  "hash": "15248853cf83abf3",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Enrolled Nurse (Grade 1-3) to work at Newcastle Regional Hospital. The job is permanent and pays R229,440 a year.",
-  "read_first": "Applicants must have a Matric Certificate and a Certificate in Enrolled Nursing. They must be registered with the SANC as an Enrolled Nurse. Proof of current SANC receipt for 2026 is needed. Experience is required for Grades 2 and 3. Grade 1 needs no experience. Candidates must use the new Z83 form and attach a detailed CV.",
-  "duties": [
-   "Execute nursing duties according to the scope of practice laid down by the SANC.",
-   "Provide a safe therapeutic environment for patients, relatives and staff.",
-   "Ensure proper utilization and management of material resources in the unit.",
-   "Participate in the implementation of National Core Standards and ensure compliance to six (06) key priorities.",
-   "Maintain client satisfaction and quality nursing care through upholding the principles of Batho Pele and Patient’s Rights Charter.",
-   "Develop and implement basic patients care plans.",
-   "Promote principles of infant and young child feeding/ exclusive breast feeding.",
-   "Promote family planning.",
-   "Implement infection prevention and control principle and guidelines.",
-   "Notify communicable diseases."
-  ],
-  "requirements": [
-   "Matric Certificate.",
-   "Certificate in Enrolled Nursing.",
-   "Registration with the SANC as Enrolled Nurse.",
-   "Proof of Current SANC receipt 2026 as Enrolled Nurse.",
-   "Certificate of Service (Proof of Work Experience) from previous and current employer endorsed and stamped by HR must be attached.",
-   "Good communication and interpersonal skills.",
-   "Ability to work under pressure and meet deadlines.",
-   "Knowledge of Nursing Care processes.",
-   "Good organization skills.",
-   "Perform basic clinical nursing practices in accordance with the scope of practice and standards.",
-   "Staff Nurse Grade 1: Registration with the South African nursing council as Enrolled Nurse.",
-   "No experience required.",
-   "Staff Nurse Grade 2: A minimum of ten (10) years appropriate/ recognizable experience in Nursing after registration with the SANC as an Enrolled Nurse.",
-   "Staff Nurse Grade 3: A minimum of twenty (20) years appropriate / recognizable experience in nursing after registration with the SANC as an Enrolled Nurse."
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: STAFF. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking an Enrolled Nurse (Grade 1-3) to work at Newcastle Regional Hospital. This is a permanent position that involves providing nursing care and supporting the delivery of health services in a hospital setting.",
+  "role": "The Enrolled Nurse will carry out nursing duties within the scope of practice defined by the South African Nursing Council. They will ensure a safe and therapeutic environment for patients, their families, and hospital staff. The role also includes managing resources effectively, participating in the implementation of national standards, and promoting health education and disease prevention.",
+  "requirements": "The advert requires a Matric Certificate, a Certificate in Enrolled Nursing, and registration with the South African Nursing Council (SANC) as an Enrolled Nurse. Applicants must also provide proof of current SANC registration for 2026. For Grade 1, no experience is required. For Grade 2, a minimum of ten years of relevant nursing experience after registration is needed. For Grade 3, a minimum of twenty years of relevant nursing experience after registration is required. Good communication and interpersonal skills, the ability to work under pressure, knowledge of nursing care processes, and strong organizational skills are also required. Basic clinical nursing practices must be performed in line with the scope of practice and standards.",
+  "unclear": "The advert does not specify the exact location within Newcastle Regional Hospital, the type of nursing experience required for each grade, or how the Grade 1-3 classification relates to the role. It also does not mention the contract length, the process for determining the final grade, or how the 13” Cheque Medical Aid and home owners’ allowance are determined.",
+  "apply": "Applications should be sent to The Recruitment Officer or hand-delivered to the Recruitment & Selection Office at Newcastle Regional Hospital, No4 Hospital Street, Private Bag x 6653, Newcastle Regional Hospital L Newcastle 2940. The reference number to quote is NE17/2026. Applicants must use the new Z83 form and attach a detailed CV. The closing date is 24 December 2026.",
   "documents": [
+   "Matric Certificate",
+   "Certificate in Enrolled Nursing",
+   "Registration with the South African Nursing Council as Enrolled Nurse",
+   "Proof of Current SANC receipt 2026 as Enrolled Nurse",
+   "Certificate of Service (Proof of Work Experience) from previous and current employer endorsed and stamped by HR",
    "Z83 form",
-   "detailed CV"
-  ],
-  "about_employer": ""
+   "Detailed CV"
+  ]
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

@@ -2,44 +2,25 @@
  "id": "PSV-2026-44-147",
  "hash": "d858d33982a36389",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The National Prosecuting Authority is hiring a Senior State Advocate in East London. The role involves handling asset forfeiture cases and working with prosecutors and investigators.",
-  "read_first": "Applicants must have an LLB and at least 8 years of legal experience. They must also have the right of appearance under section 25(2) of the NPA Act, 32 of 1998.",
-  "duties": [
-   "Handle civil litigation for the State on asset freezing and forfeiture orders.",
-   "Work with prosecutors on cases with asset forfeiture potential.",
-   "Draft and present asset forfeiture applications.",
-   "Train prosecutors and investigators on asset forfeiture law.",
-   "Stay updated on legal developments."
-  ],
-  "requirements": [
-   "Have an LLB.",
-   "For serving prosecutors seeking promotion, have any appropriate legal qualification.",
-   "Show competency in acting independently, professionally, accountable and with credibility.",
-   "Have at least 8 years post qualification legal experience in civil and/or criminal litigation.",
-   "Have the right of appearance as contemplated in section 25(2) of the NPA Act, 32 of 1998.",
-   "Have good advocacy and legal drafting skills.",
-   "Have good knowledge of civil and/or criminal procedure.",
-   "Being an admitted Advocate and/or Attorney is an added advantage.",
-   "Have knowledge of Asset Forfeiture law is an added advantage.",
-   "Have strong computer skills and knowledge of MS Word, Excel, Outlook, PowerPoint.",
-   "Be willing to travel and work extended hours.",
-   "Be able to do legal research."
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The National Prosecuting Authority is seeking a Senior State Advocate to join its team in East London, located in the Eastern Cape province. This is a permanent position that involves working on legal matters related to asset forfeiture, specifically focusing on civil litigation and the freezing of property for the State.",
+  "role": "The Senior State Advocate will handle civil litigation cases on behalf of the State, focusing on the freezing of property and obtaining final forfeiture or confiscation orders. They will also work closely with Prosecutors to identify cases with potential for asset forfeiture, draft and present applications in court, and provide training to Prosecutors and Investigators on asset forfeiture law. The role requires staying updated with legal developments and maintaining strong advocacy and legal drafting skills.",
+  "requirements": "The candidate must hold an LLB degree. For those seeking promotion from serving prosecutors, any appropriate legal qualification is acceptable. They must demonstrate competency in acting independently, professionally, and with accountability and credibility. A minimum of 8 years of post-qualification legal experience in civil and/or criminal litigation is required. The candidate must have the right of appearance as outlined in section 25(2) of the NPA Act, 32 of 1998. Good advocacy and legal drafting skills are essential. Knowledge of civil and/or criminal procedure is necessary. Being an admitted Advocate and/or Attorney is an added advantage. Knowledge of Asset Forfeiture law is also an added advantage. Strong computer skills, including proficiency with MS Word, Excel, Outlook, and PowerPoint, are required. The candidate must be willing to travel and work extended hours. They should also have the ability to conduct legal research and possess a valid driver's license.",
+  "unclear": "The advert does not specify the exact nature of the legal qualifications for serving prosecutors seeking promotion. It also does not mention the exact contract length, the specific legal developments the role requires the candidate to stay updated on, or the exact process for submitting the Z83 form. Additionally, it does not clarify whether the legal experience must be in civil, criminal, or both litigation.",
+  "apply": "Applicants should apply by emailing Recruit2026457@npa.gov.za and include the reference number RECRUIT 2026/457. They must use the new Z83 form and attach a detailed CV. The closing date for applications is 22 December 2026.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": "The National Prosecuting Authority is a government body responsible for prosecuting serious crimes and managing asset forfeiture cases.",
-  "mistakes": [
-   "Not using the new Z83 form. Use the new Z83 form. Not attaching a detailed CV. Attach a detailed CV. Not quoting the reference number. Quote RECRUIT 2026/457 when applying."
   ]
  },
- "draft": null
+ "rules": 6
 }

@@ -1,35 +1,24 @@
 {
  "id": "TFG-16293",
- "hash": "dee613b47b5a98c9",
+ "hash": "240fed08fd86bb0f",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "TFG (1896 Jewellery) is looking for a Specialist Sales Associate in Menlyn, Gauteng. The role involves representing a luxury jewellery brand and providing a memorable client experience.",
-  "read_first": "Applicants must have a Grade 12 qualification. They need 3 Years Sales experience, preferably in luxury or hospitality. They must be articulate and have a deep appreciation for fine craftsmanship. They must also be proactive and maintain high standards of presentation.",
-  "duties": [
-   "Represent the brand in a warm and personalized way.",
-   "Offer tailored solutions to meet client needs.",
-   "Meet and exceed sales targets.",
-   "Stay informed about jewellery, fashion, and design trends.",
-   "Build new client relationships.",
-   "Keep the store clean, well-stocked, and presentable."
-  ],
-  "requirements": [
-   "A Grade 12 qualification. 3 Years Sales experience (luxury or hospitality is essential).",
-   "Articulate and poised, with a deep appreciation for fine craftsmanship and storytelling.",
-   "Proactive in approach and consistently exceed expectations.",
-   "Maintains the highest standards of presentation, with a discerning eye for detail and Jewellery craftmanship.",
-   "Navigates luxury environments with grace, sensitivity, and professionalism.",
-   "Builds genuine client relationships while maintaining confidentiality."
-  ],
-  "documents": [],
-  "about_employer": ""
+ "problems": [
+  "\"articulate and poised with a deep appreciation for fine craftsmanship\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: VIP. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "TFG, operating under the brand 1896 Jewellery, is seeking a Specialist Sales Associate to join their team in Menlyn, Gauteng. The role involves representing a luxury jewellery brand that focuses on reimagining heritage through timeless craftsmanship and bold innovation. The position requires a professional who can deliver an exceptional client experience and embody the brand's values.",
+  "role": "The Specialist Sales Associate will serve as a brand ambassador, ensuring clients receive a warm, personalized, and memorable experience. They will anticipate and exceed client expectations by offering tailored solutions, monitor and surpass sales targets, and maintain the store's presentation and stock levels. The role also involves cultivating new client relationships, driving business growth, and ensuring the brand's standards of excellence are upheld.",
+  "requirements": "The role requires a Grade 12 qualification. Applicants must have 3 years of sales experience, with a focus on luxury or hospitality. They should be articulate and poised, with a deep appreciation for fine craftsmanship and storytelling. Proactivity and the ability to consistently exceed expectations are essential. The candidate must maintain high standards of presentation, with a discerning eye for detail and jewellery craftsmanship. They should navigate luxury environments with grace, sensitivity, and professionalism. Building genuine client relationships while maintaining confidentiality is also required. The role demands a discreet and trustworthy nature, with the ability to handle high-net-worth clients and sensitive information. Candidates should be curious and knowledge-driven, continuously learning about gems, design, fashion trends, and competitors. They must also anticipate and adopt innovations in digital and technology applications. Authenticity and personability are important, as the candidate must build genuine rapport with clients while remaining professional. Resilience and composure under pressure are necessary, as well as the ability to handle rejection or difficult situations gracefully. Proactive engagement, active listening, and a graceful presence are also required. Adaptability and the ability to multi-task are essential. The candidate should understand when to guide versus let the product speak, using storytelling to close sales. Team-oriented behaviour and a brand-builder mindset are necessary, as well as being consistently present and attentive to each client.",
+  "unclear": "The advert does not specify the exact salary, the exact location within Menlyn, the contract length, or the process for applying. It also does not clarify whether the 3 years of sales experience must come after obtaining the Grade 12 qualification or if it is acceptable to have the qualification first. The advert does not mention any specific benefits, the exact start date, or how to apply through the official portal.",
+  "apply": "Applications should be submitted through the official advert. The reference number is 1896 Jewellery - Menlyn. For further details, contact the employer directly using the provided email or address.",
+  "documents": []
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

@@ -2,32 +2,25 @@
  "id": "PSV-2026-44-59",
  "hash": "612209cf2a76ad04",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Employment and Labour is hiring an Administration Officer - Provincial Support in KwaZulu-Natal. The role involves providing administrative and human resources support to the Public Employment Services unit.",
-  "read_first": "Applicants must have a Senior Certificate plus a 3 year relevant tertiary qualification at NQF 6 in Public Administration/Public Management/Business Administration. They must have 2 years functional experience in Public Employment/Administration Services.",
-  "duties": [
-   "Provide human resources management support to the PES unit.",
-   "Support budget administration for the PES unit.",
-   "Consolidate monthly and quarterly statistics for the PES unit.",
-   "Perform general administrative tasks for the PES unit."
-  ],
-  "requirements": [
-   "Senior Certificate plus a 3 year relevant tertiary qualification at NQF 6 as recognised by SAQA in Public Administration/Public Management/Business Administration. 2 years functional experience in Public Employment/Administration Services.",
-   "Knowledge of Social Plan Guidelines, ILO Conventions, PEA Regulations, Immigration Act and Employment Services Act.",
-   "Skills in planning and organising, communication, computer use, analytical thinking, presentation, interpersonal skills and report writing."
-  ],
+ "problems": [
+  "the email Jobs-KZN33@labour.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Employment and Labour is seeking an Administration Officer - Provincial Support to work at the Provincial Office in KwaZulu-Natal. This is a permanent position that involves providing administrative and human resources support to the Public Employment Services business unit.",
+  "role": "The Administration Officer will be responsible for managing human resources functions for the PES business unit, supporting budget administration, consolidating monthly and quarterly statistics, and performing general administrative tasks. The role requires coordination and organisation to ensure the smooth operation of the unit's administrative processes.",
+  "requirements": "Applicants must hold a Senior Certificate along with a 3-year relevant tertiary qualification at NQF 6 in Public Administration, Public Management, or Business Administration, as recognised by SAQA. They must also have 2 years of functional experience in Public Employment or Administration Services. Knowledge of Social Plan Guidelines, ILO Conventions, PEA Regulations, Immigration Act, and Employment Services Act is required. Skills in planning and organising, communication, computer use, analytical thinking, presentation, interpersonal skills, and report writing are compulsory. These qualifications and skills are essential for performing the duties effectively.",
+  "unclear": "The advert does not specify the exact location within KwaZulu-Natal, the contract length, or whether the experience must be gained after the qualification. It also does not mention the exact number of working days per week or the specific responsibilities related to the PES business unit beyond what is stated.",
+  "apply": "Applicants should apply by submitting the new Z83 form along with a detailed CV either by hand delivering to 267 Anton Lembede Street, Durban, or by sending an email to Jobs-KZN33@labour.gov.za. The reference number to quote is HR4/4/10/5. The closing date is 21 December 2026 at 16:00 for walk-ins and 23:59 for online applications.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

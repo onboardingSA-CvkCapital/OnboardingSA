@@ -3,50 +3,24 @@
  "hash": "435dcb36a1eee589",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is hiring a Professional Nurse (Speciality) Operating. The post is based in Addington Hospital, KwaZulu-Natal. The role involves providing nursing care and managing resources in a speciality unit.",
-  "read_first": "Applicants must have a National Senior certificate/ Grade 12. They must have a Diploma/ Degree in General Nursing and Midwifery. A post basic degree/diploma in Operating Theatre Nursing Science is required. Registration with SANC is compulsory. Current registration receipt with SANC (2026) is needed.",
-  "duties": [
-   "Provide nursing care to patients in a speciality unit.",
-   "Assist in planning and organizing the unit's objectives.",
-   "Manage resources to ensure good service delivery.",
-   "Plan and organize work for support staff.",
-   "Advocate for patients' needs and expectations.",
-   "Work as part of a multidisciplinary team.",
-   "Communicate effectively with patients and colleagues.",
-   "Ensure compliance with national and professional regulations.",
-   "Participate in policy development.",
-   "Assist in staff evaluation and training needs."
-  ],
-  "requirements": [
-   "National Senior certificate/ Grade 12.",
-   "Diploma/ Degree in General Nursing and Midwifery.",
-   "A post basic degree/diploma in Operating Theatre Nursing Science.",
-   "Certificate of registration with SANC in General Nursing and Midwifery.",
-   "Post Basic registration certificate accredited by SANC in the relevant Speciality: Operating Theatre Nursing Science.",
-   "Current registration receipt with SANC (2026).",
-   "A minimum of 4 years appropriate recognizable experience in General Nursing after registration as a Professional Nurse and Midwife with the South African Nursing Council.",
-   "A minimum of 14 years appropriate recognisable experience in General Nursing after registration as a Professional Nurse and Midwife with the South African Nursing Council.",
-   "At least 10 years of the period referred to above must be appropriate/recognizable experience in the specific speciality after obtaining the 1-year post-basic qualification in the Child Nursing Science.",
-   "Knowledge of nursing care processes and procedures, nursing statutes, and other relevant legal frameworks.",
-   "Good verbal and written communication and report writing skills.",
-   "Decision making and problem-solving skills.",
-   "Conflict management and negotiation skills.",
-   "Project Management skills.",
-   "Must have good knowledge of Cardiac Conditions.",
-   "Basic Computer skills."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 14 years, 10 years, OTHER. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Professional Nurse (Speciality) Operating to work at Addington Hospital. This is a permanent position that involves providing high-quality nursing care in a speciality unit, ensuring efficient service delivery and patient satisfaction.",
+  "role": "The Professional Nurse (Speciality) Operating will provide comprehensive nursing care to patients, assist in planning and monitoring the objectives of the specialized unit, manage resources effectively, and ensure a safe and therapeutic environment. They will also work as part of a multidisciplinary team, communicate with patients and colleagues, and participate in the development of nursing policies and procedures.",
+  "requirements": "Applicants must have a National Senior certificate or Grade 12. They must hold a Diploma or Degree in General Nursing and Midwifery, along with a post-basic degree or diploma in Operating Theatre Nursing Science. Registration with SANC is required for General Nursing and Midwifery, and a post-basic registration certificate accredited by SANC in Operating Theatre Nursing Science is also needed. A current registration receipt with S,ANC from 2026 is compulsory. The role requires at least 4 years of experience in General Nursing after registration, with at least 10 of those years in the specific speciality after obtaining a 1-year post-basic qualification in Operating Theatre Nursing Science. Knowledge of nursing care processes, statutes, and legal frameworks is essential. Good verbal and written communication, report writing, decision-making, problem-solving, conflict management, negotiation, and project management skills are required. Applicants must also have a good understanding of cardiac conditions and basic computer skills.",
+  "unclear": "The advert does not specify the exact location within Addington Hospital, the contract length, or how to apply through the official advert. It also does not mention the exact process for submitting the Z83 form or whether the 13th cheque and medical aid are mandatory or optional.",
+  "apply": "Applicants should apply through the official advert (PDF) as instructed. The reference number to quote is ADH03/2026. The closing date is 31 December 2026.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5
+ "rules": 6
 }

@@ -2,47 +2,25 @@
  "id": "PSV-2026-44-156",
  "hash": "44dace0cdf487773",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The National Prosecuting Authority is hiring three Head Control Prosecutor 2 posts. These are permanent roles based in Heilbron, Ficksburg and Dzanani. The job involves managing prosecutors and conducting criminal proceedings.",
-  "read_first": "Applicants must have an LLB. They must have at least 4 years’ post-qualification legal experience. They must be proficient in prosecuting and litigation. They must be able to act independently without constant supervision.",
-  "duties": [
-   "Manage and train prosecutors.",
-   "Study case dockets.",
-   "Decide on criminal proceedings.",
-   "Prepare cases for court.",
-   "Draft charge sheets and court documents.",
-   "Present the State’s case in court.",
-   "Assist with staff performance assessments.",
-   "Manage court and case flow.",
-   "Promote community involvement.",
-   "Attend to office administration."
-  ],
-  "requirements": [
-   "An LLB.",
-   "For serving prosecutors seeking promotion any appropriate legal qualification.",
-   "At least 4 years’ post-qualification legal experience.",
-   "Demonstrable competency in acting independently, professionally, accountably, and with Credibility.",
-   "Proficiency in prosecuting/litigation, guiding investigation and giving instructions in reasonably complex or more difficult common law and statutory offences in the lower courts.",
-   "Proficiently drafting complex charge sheets and other complex court documents.",
-   "Must be able to act independently without constant supervision and manage court and case flow independently.",
-   "Good management and administrative skills.",
-   "General computer literacy with excellent knowledge of Ms Word, PowerPoint, Excel and Outlook.",
-   "High level of reliability.",
-   "Ability to act with tact and discretion.",
-   "Ability to identify and handle confidential matters."
-  ],
+ "problems": [
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The National Prosecuting Authority is seeking three Head Control Prosecutor 2 candidates to work in different locations across the Free State and Limpopo provinces. These are permanent positions that involve managing and guiding legal proceedings in regional and district courts.",
+  "role": "The Head Control Prosecutor 2 will oversee and train prosecutors, review case dockets, and decide on the initiation and conduct of criminal proceedings. They will prepare cases for court, draft charge sheets, and present the State’s case in court. They will also manage court and case flow independently, assist in staff performance assessments, and ensure all duties are carried out in line with the National Prosecuting Authority’s policies and directives.",
+  "requirements": "Applicants must hold an LLB qualification. Those seeking promotion should have any appropriate legal qualification. They must have at least 4 years of legal experience after obtaining their qualification. Demonstrable competency in acting independently, professionally, and with credibility is required. They should be proficient in prosecuting and litigation, guiding investigations, and giving instructions in complex common law and statutory offences in lower courts. They must be able to draft complex charge sheets and court documents. Good management and administrative skills are essential, along with general computer literacy, including expertise in Microsoft Word, PowerPoint, Excel, and Outlook. High reliability, tact, discretion, and the ability to handle confidential matters are also required. Knowledge of relevant legislation, policies, and procedures in the public sector is necessary.",
+  "unclear": "The advert does not specify the exact locations for each post beyond the listed CPP offices. It does not mention the exact contract length, whether experience must come after the qualification, or the process for shortlisted candidates to submit additional documents. The advert also does not state the exact number of posts available in each location.",
+  "apply": "Applicants should apply by email to Recruit2026471@npa.gov.za, Recruit2026472@npa.gov.za, or Recruit2026473@npa.gov.za, depending on the location. They must use the new Z83 form and attach a detailed CV. The closing date for applications is 22 December 2026. Reference numbers to quote are Recruit 2026/471, Recruit 2026/472, and Recruit 2026/473.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

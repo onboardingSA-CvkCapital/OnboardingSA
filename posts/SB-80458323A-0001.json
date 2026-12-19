@@ -2,41 +2,22 @@
  "id": "SB-80458323A-0001",
  "hash": "7cc2a8e96f98ce8a",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "Standard Bank is hiring a Relationship Banker Prestige Banking in Cape Town, Western Cape. The job involves acquiring, growing and retaining clients in Prestige Banking, part of Private Banking within Personal and Private Banking South Africa.",
-  "read_first": "You need a Bachelor’s Degree or Advanced Diploma (NQF 7 FAIS-recognised qualification or higher) in a field related to the role. You must have a FAIS Representative registration. You must have a valid driver’s licence and be able to travel to client sites. You need 3 to 4 years’ experience in sales, service and relationship management in financial services.",
-  "duties": [
-   "Acquire new Prestige Banking clients through proactive prospecting, referrals and lead management",
-   "Deepen every relationship through cross-pillar solutions",
-   "Conduct structured needs analyses and lead proactive holistic client reviews",
-   "Work with specialist teams to convert wealth, investment and fiduciary opportunities into client solutions",
-   "Recommend lending structures from the client credit profile",
-   "Prepare quality credit applications and act on client instructions within the defined mandate",
-   "Keep the portfolio compliant"
-  ],
-  "requirements": [
-   "Client Acquisition and Client Retention",
-   "Client Servicing and Service Gap Resolution",
-   "Customer Understanding and Product Uptake",
-   "Credit Application and Balance Sheet Understanding",
-   "Banking Process and Procedures, and Mandate Management",
-   "Risk Identification and Risk Awareness",
-   "Bachelor’s Degree or Advanced Diploma (NQF 7 FAIS-recognised qualification or higher) in a field related to the role",
-   "FAIS Representative",
-   "Valid driver’s licence and mobility to travel to client sites",
-   "3 to 4 years’ experience in sales, service and relationship management in financial services",
-   "Proven sales track record, evidencing targets achieved, new clients acquired and growth in products held per client",
-   "Client acquisition and business development experience, including prospecting, referral and lead pipeline management, and converting prospects into onboarded clients"
-  ],
-  "documents": [],
-  "about_employer": ""
+ "problems": [
+  "\"or Advanced Diploma (NQF 7 FAIS-recognised qualification or higher) in\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "Standard Bank is seeking a Relationship Banker for the Prestige Banking division in Cape Town, Western Cape. The role is full-time and involves managing high-net-worth clients within the Private Banking sector. The position requires a strong focus on client acquisition, relationship management, and delivering tailored financial solutions.",
+  "role": "The Relationship Banker will be responsible for acquiring new clients, growing existing relationships, and ensuring client satisfaction through comprehensive financial solutions. Daily tasks include conducting structured needs analyses, managing credit applications, and collaborating with specialist teams to provide wealth and investment solutions. The role also involves maintaining compliance, tracking performance, and ensuring the portfolio meets growth targets.",
+  "requirements": "Applicants must hold a Bachelor’s Degree or Advanced Diploma (NQF 7 FAIS-recognised qualification or higher) in a relevant field. They must also be registered as FAIS Representatives with a valid driver’s licence. Experience is required in sales, service, and relationship management within financial services, specifically 3 to 4 years with at least 1 year managing a portfolio in private, prestige, premium, or wealth banking. A proven sales track record with evidence of targets achieved, new clients acquired, and product growth is essential. Candidates should have experience in client acquisition, business development, and credit application preparation. Knowledge of the National Credit Act and balance sheet analysis is also required. Behavioural competencies include rapport building, opportunity seizing, data interpretation, and decision-making.",
+  "unclear": "The advert does not specify the exact salary, closing date, or the exact location within Cape Town. It also does not mention the contract length or how to apply beyond the reference number and contact details provided.",
+  "apply": "To apply, interested candidates should contact Standard Bank using the reference number provided in the official advert. The email and address for submission are included in the original advertisement.",
+  "documents": []
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

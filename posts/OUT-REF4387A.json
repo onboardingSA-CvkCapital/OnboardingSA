@@ -2,42 +2,23 @@
  "id": "OUT-REF4387A",
  "hash": "e1ebe9221a7b054b",
  "model": "qwen3:8b",
- "written": "2026-12-14",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "OUTsurance is hiring an OUTsurance Broker in Centurion, Gauteng. The role involves selling personal and commercial lines of short-term insurance.",
-  "read_first": "Applicants must have completed Matric or National Senior Certificate. They must have 3 years of external sales experience. A valid code B driver’s license is required. They must have their own reliable vehicle.",
-  "duties": [
-   "Sell personal lines of insurance.",
-   "Sell commercial lines of insurance.",
-   "Prospect for new business sales.",
-   "Canvass for new business sales.",
-   "Generate leads.",
-   "Make cold calls.",
-   "Manage relationships.",
-   "Open doors.",
-   "Work independently.",
-   "Work as part of a team."
-  ],
-  "requirements": [
-   "Completed Matric or National Senior Certificate.",
-   "Own reliable vehicle with uninterrupted access.",
-   "Valid code B driver’s license. 3 years of external sales experience in a face-to-face selling environment.",
-   "Experience in lead generation.",
-   "Experience in cold calling.",
-   "Experience in relationship management.",
-   "Experience in opening door.",
-   "FAIS credits or Full Insurance Qualifications (depending on Dofa).",
-   "RE5 (depending on Dofa)."
-  ],
-  "documents": [],
-  "about_employer": ""
+ "problems": [
+  "\"Experience in lead generation cold calling relationship management and opening\" is copied from the advert: say it in your own words",
+  "the requirements paragraph leaves out: 3 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "OUTsurance is seeking an OUTsurance Broker to join their team in Centurion, Gauteng. The role involves growing the business insurance portfolio by focusing on short-term insurance, with an emphasis on personal and commercial lines. The individual will be responsible for generating new business through prospecting and canvassing.",
+  "role": "The OUTsurance Broker will be tasked with expanding the insurance portfolio by selling personal and commercial insurance products. They will engage in proactive outreach to secure new clients and build relationships. The role requires managing leads, conducting cold calls, and maintaining existing client relationships. The broker will also collaborate with the Commercial team and report to the Regional Manager.",
+  "requirements": "The candidate must have completed Matric or National Senior Certificate. They must possess a valid code B driver’s license and own a reliable vehicle with uninterrupted access. Three years of experience in external sales, specifically in a face-to-face selling environment, is required. Experience in lead generation, cold calling, relationship management, and opening doors is essential. If the candidate has previous experience as a FAIS representative, they must have FAIS credits or full insurance qualifications, depending on Dofa requirements. RE5 is also required depending on Dofa. The role demands strong business acumen, communication skills in English, analytical and numerical abilities, team supervisory skills, problem-solving skills, resilience, adaptability, and the ability to work independently and as part of a team.",
+  "unclear": "The advert does not specify the exact salary or closing date for the application. It also does not mention the contract length or the exact location within Centurion. There is no information provided on how to apply or whether the experience must be obtained after completing the qualification. The advert does not clarify if the FAIS credits or qualifications are mandatory or if they are an advantage.",
+  "apply": "To apply, interested candidates should contact OUTsurance through the official advert. The reference number, email address, and address are not provided in the advert, so applicants are advised to refer to the official advertisement for application details.",
+  "documents": []
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

@@ -2,43 +2,27 @@
  "id": "PSV-2026-44-172",
  "hash": "1476535f2306faf4",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Office of the Chief Justice is looking for an Administration Clerk: DCRS. The post is based in Division of The High Court Mbombela, Mpumalanga. The role involves supporting court proceedings through administrative tasks.",
-  "read_first": "Applicants must have a Grade twelve certificate or equivalent qualification at NQF level four. No experience is required. A Valid Driver’s license is an added advantage.",
-  "duties": [
-   "Provide administrative support in pre-recording of court proceedings.",
-   "Check the readiness of the court before court proceedings.",
-   "Test the CRT machine and report faults.",
-   "Capture cases set down on the CRT machine and court book.",
-   "Preschedule cases before court starts.",
-   "Record court proceedings accurately.",
-   "Add parties’ details and case annotations.",
-   "Pause and resume the recorder during breaks.",
-   "Set up and operate equipment for Children’s court.",
-   "Annotate postponed cases."
-  ],
-  "requirements": [
-   "A Grade twelve (12) certificate or equivalent qualification at NQF level four (4) as recognised by SAQA.",
-   "No experience required.",
-   "A Valid Driver’s license will serve as an added advantage.",
-   "Knowledge of the digital recording process e.g. system tests and recording equipment is properly functional, fault reports, court proceedings.",
-   "Knowledge of digital filing system.",
-   "Knowledge of manual filing system and Batho Pele Principles.",
-   "Skilled in technical, communication, interpersonal relations, typing, computer literacy (MS Office), and problem-solving.",
-   "Skilled in administration skills."
-  ],
+ "problems": [
+  "\"equivalent qualification at NQF level four (4) as recognised by\" is copied from the advert: say it in your own words",
+  "\"use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words",
+  "the email OCJ@judiciary.org.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Office of the Chief Justice is seeking an Administration Clerk: DCRS to work in the Division of The High Court Mbombela. This is a permanent position that involves providing administrative support for court proceedings and related tasks.",
+  "role": "The Administration Clerk: DCRS will provide administrative support in the pre-recording of court proceedings. They will check the readiness of the court before proceedings, test the CRT machine, and report any faults. They will also capture cases set down on the CRT machine and court book, preschedule cases, and record court proceedings accurately. The role includes conducting regular data backups, transferring court recordings, and using headphones to monitor recordings. The clerk will also attend to playback requests, verify court orders, and handle general administrative functions for court administration.",
+  "requirements": "The candidate must have a Grade twelve (12) certificate or an equivalent qualification at NQF level four (4) as recognised by SAQA. No experience is required. A Valid Driver’s license is an added advantage. Knowledge of the digital recording process, including system tests and fault reporting, is required. Familiarity with digital and manual filing systems is needed, as well as understanding of Batho Pele Principles. The candidate must be skilled in technical tasks, communication, interpersonal relations, typing, computer literacy with MS Office, problem-solving, and administration skills.",
+  "unclear": "The advert does not specify the exact responsibilities related to the Children’s court or the nature of the court proceedings the clerk will handle. It also does not mention the exact number of court sessions the clerk will attend or the frequency of data backups. The advert does not state whether the Driver’s license must be for a specific type of vehicle or if it is required for travel to circuit courts. There is no information on the exact nature of the administrative functions or the specific tasks related to the strong room or Court Recording Technology office.",
+  "apply": "Applications should be sent via email to 2026/186/OCJ@judiciary.org.za. The reference number to quote is 2026/186/OCJ. The closing date is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }

@@ -2,46 +2,25 @@
  "id": "KZNH-THH01-2026-8428c",
  "hash": "50a3124bcf4aab77",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for an Enrolled Nursing Assistant. The post is based at TOWNHILL HOSPITAL. The role involves providing nursing care and supporting patient needs.",
-  "read_first": "Applicants must have a Senior certificate/National Senior Certificate/Matric. Experience is required for Grades 2 and 3. Grade 2 needs ten years of experience. Grade 3 needs twenty years of experience. SANC enrolment is compulsory. Current South African Nursing Council receipt for 2026 APC is compulsory.",
-  "duties": [
-   "Provide nursing care as directed.",
-   "Assist with patient nutrition and elimination.",
-   "Measure and record patient vital signs.",
-   "Provide health education.",
-   "Use equipment properly.",
-   "Maintain client satisfaction through complaint management.",
-   "Keep the environment safe and therapeutic.",
-   "Follow infection prevention rules.",
-   "Keep records accurate.",
-   "Take part in CPD training."
-  ],
-  "requirements": [
-   "Senior certificate/National Senior Certificate/Matric.",
-   "SANC enrolment certificate as Enrolled Nursing Assistant.",
-   "Current South African Nursing Council receipt (2026 APC).",
-   "Grade 1: No experience required.",
-   "Grade 2: A minimum of TEN YEARS appropriate/recognizable experience as an enrolled Nursing Assistant after registration with SANC.",
-   "Grade 3: A minimum of twenty (20) years appropriate/recognizable experience as an Enrolled Nursing Assistant after registration with SANC.",
-   "Understanding of nursing legislation and legal/ethical practices.",
-   "Good interpersonal and communication skills.",
-   "Knowledge of nursing practice standards.",
-   "Knowledge of Batho Pele Principles and Patient’s rights charter."
-  ],
+ "problems": [
+  "\"provide quality nursing care as directed by the scope of\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking an Enrolled Nursing Assistant to work at Townhill Hospital. This is a permanent position that involves providing nursing care and supporting patient needs in a healthcare setting.",
+  "role": "The Enrolled Nursing Assistant will provide quality nursing care as directed by the scope of practice. They will assist in maintaining patients' nutritional status and elimination process, measure and record vital signs, and report any abnormalities to the supervisor. The role also includes providing health education, using equipment safely, maintaining a safe environment for patients, and keeping accurate records. The assistant will also participate in continuing professional development training.",
+  "requirements": "Applicants must have a Senior certificate, National Senior Certificate, or Matric. They must also have a SANC enrolment certificate as an Enrolled Nursing Assistant. A current South African Nursing Council receipt for 2026 Annual Professional Competence (APC) is required. For Grade 1, no experience is needed. Grade 2 requires a minimum of ten years of appropriate experience as an Enrolled Nursing Assistant after registration with SANC, along with a certificate of service endorsed by HR. Grade 3 requires a minimum of twenty years of appropriate experience with the same certificate of service. Applicants must understand nursing legislation and legal and ethical practices. They should have good interpersonal and communication skills, knowledge of nursing practice standards, and familiarity with Batho Pele Principles and the Patients’ Rights and responsibilities charter.",
+  "unclear": "The advert does not specify the exact location within Townhill Hospital, the type of patients the assistant will work with, or the exact responsibilities related to the complaint management system. It also does not mention the contract length, whether experience must come after registration with SANC, or how the Z83 form should be completed. The advert does not state whether the salary is taxable or if there are any additional benefits.",
+  "apply": "Applications should be sent to the Human Resource Department at Townhill Hospital, Private Bag x 400, Pietermaritzburg 3200, with attention to the Assistant Director:HRM. The reference number to quote is THH01/2026. All applications must use the new Z83 form and include a detailed CV. The closing date for applications is 28 December 2026.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 6
 }

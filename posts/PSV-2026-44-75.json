@@ -2,53 +2,27 @@
  "id": "PSV-2026-44-75",
  "hash": "3066a751cddbe9b5",
  "model": "qwen3:8b",
- "written": "2026-12-11",
+ "written": "2026-12-19",
  "tries": 3,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Forestry, Fisheries and the Environment is hiring a Deputy Director: Fleet Administration in Pretoria. The role involves managing state and subsidised vehicles and ensuring compliance with transport policies.",
-  "read_first": "Applicants must have a National Diploma (NQF6) in Transport/Public Management/Administration or related field. They must have at least 5 years’ experience, including 3 years at an Assistant Director level or equivalent.",
-  "duties": [
-   "Administer fleet and operations management.",
-   "Coordinate allocation and scheduling of state vehicles.",
-   "Manage parking and shuttle services.",
-   "Monitor vehicle maintenance and compliance.",
-   "Compile monthly fleet reports.",
-   "Maintain fleet management databases.",
-   "Conduct contract performance reviews.",
-   "Ensure fleet compliance with transport policies.",
-   "Manage Service Level Agreements.",
-   "Identify and mitigate fleet-related risks."
-  ],
-  "requirements": [
-   "National Diploma (NQF6) in Transport/Public Management/Administration or relevant qualification as recognised by SAQA.",
-   "At least 5 years’ experience in transport/fleet management, including 3 years at an Assistant Director level or equivalent.",
-   "Knowledge of state vehicle fleet management.",
-   "Understanding of government subsidised vehicle schemes.",
-   "Ability to gather and analyse information.",
-   "Manage contract and service level agreements (SLA).",
-   "Monitor budget and expenditure.",
-   "Understanding of fleet compliance and risk management.",
-   "Project management.",
-   "Ability to develop and apply government transport policies.",
-   "Report writing skills.",
-   "Ability to lead multidisciplinary team."
-  ],
+ "problems": [
+  "the requirements paragraph leaves out: 5 years, 3 years. Explain every requirement in the advert."
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Forestry, Fisheries and the Environment is seeking a Deputy Director: Fleet Administration to join its team in Pretoria, Gauteng. This is a permanent position that involves managing and coordinating the department’s fleet operations and related administrative functions.",
+  "role": "The Deputy Director: Fleet Administration will be responsible for administering fleet and operations management, including the allocation, utilisation, and scheduling of state vehicles. They will also manage parking, shuttle services, and subsidised vehicle schemes, ensuring compliance with relevant policies and regulations. The role involves monitoring vehicle maintenance, lifecycle management, and contract performance, as well as compiling reports and maintaining fleet management databases.",
+  "requirements": "Applicants must hold a National Diploma (NQF6) in Transport, Public Management, Administration, or a related field as recognised by SAQA. They must have at least five years’ experience in transport or fleet management, with a minimum of three years at an entry or junior managerial level, such as Assistant Director or equivalent. Knowledge of state vehicle fleet management and government subsidised vehicle schemes is essential. Candidates must also be able to gather and analyse information, manage contracts and service level agreements (SLA), monitor budgets, and demonstrate understanding of fleet compliance and risk management. Project management, report writing, leadership of multidisciplinary teams, and strong research, analytical, organisational, planning, and presentation skills are required. Good verbal and written communication and interpersonal skills are also necessary. A sense of responsibility and loyalty is important.",
+  "unclear": "The advert does not specify the exact responsibilities of the role beyond what is listed in the duties section. It does not mention the salary range, the exact location of the workplace beyond Pretoria, the type of vehicle fleet managed, or the specific government regulations that will be followed. It also does not clarify whether the experience must be in a managerial role after obtaining the qualification or if it can be combined with other experience. The advert does not state the length of the contract or the process for applying through the portal beyond submitting the Z83 form and CV.",
+  "apply": "Interested applicants should apply online via the link: https://erecruitment.environment.gov.za/. They must use the reference number CMS65/2026 and complete the Z83 form, attaching a detailed CV with at least three contactable references. Applications must be submitted by 16:00 on 28 December 2026. Shortlisted candidates will need to submit certified copies of qualifications, identity documents, and driver’s licenses on the day of the interview.",
   "documents": [
-   "Z83 form",
    "detailed CV",
    "certified copies of qualifications",
    "identity document",
    "driver’s license"
-  ],
-  "about_employer": "The Department of Forestry, Fisheries and the Environment is an equal opportunity, affirmative action employer. Preference may be given to appointable applicants from underrepresented designated groups. Persons with disabilities are encouraged to apply.",
-  "mistakes": [
-   "Failing to complete all sections on the Z83 form. Complete all sections on the online Z83. Failing to include three contactable references in the CV. Include at least three contactable references in your CV. Not attaching certified copies of qualifications, identity document and driver’s license. Bring certified copies of qualifications, identity document and driver’s license on the day of the interview."
   ]
  },
- "draft": null,
- "rules": 2
+ "rules": 6
 }

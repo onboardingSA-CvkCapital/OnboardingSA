@@ -2,28 +2,25 @@
  "id": "PSV-2026-44-16",
  "hash": "45c10ba2a0f9a3f2",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 1,
- "failed": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Civilian Secretariat for Police Service wants a Cleaner in Pretoria. The job is permanent and pays R144,024 a year.",
-  "read_first": "You need a Grade 10 or ABET qualification. You must be able to communicate well and work under pressure.",
-  "duties": [
-   "Clean office areas. Dust and wax furniture. Sweep and scrub floors. Vacuum and shampoo floors. Empty waste bins. Clean rest rooms. Refill soap and toilet paper. Wash waste bins. Report broken machines. Request cleaning supplies."
-  ],
-  "requirements": [
-   "Grade 10 or ABET. Good verbal and written communication. Customer service orientation. Integrity and honesty. Ability to work under pressure."
-  ],
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "the email Cleaner@csp.gov.za. is not in the advert"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Civilian Secretariat for Police Service is seeking a Cleaner to work in Pretoria, Gauteng. This is a permanent position that involves maintaining cleanliness in various areas of the workplace.",
+  "role": "The Cleaner will be responsible for cleaning office furniture, floors, restrooms, and other areas as required. They will also empty waste bins, refill supplies, and ensure that all cleaning equipment is properly maintained. The role includes reporting any issues with machines and requesting additional cleaning materials when needed.",
+  "requirements": "Applicants must have a Grade 10 or ABET qualification. They should possess good communication skills, both verbal and written, along with a customer service orientation. Integrity, honesty, and the ability to work under pressure are also required. These are compulsory requirements for the position.",
+  "unclear": "The advert does not specify the exact location within Pretoria, the number of hours worked per day, or the contract length. It also does not mention whether experience is required or if it is an advantage. The process for submitting the Z83 form and CV is not detailed beyond the instruction to attach them.",
+  "apply": "Interested candidates should apply by emailing their application to Cleaner@csp.gov.za. The reference number to include is CSP/25/2026. The closing date for applications is 23 December 2026.",
   "documents": [
    "Z83 form",
-   "CV"
-  ],
-  "about_employer": "The Department of Civilian Secretariat for Police Service is based in Pretoria.",
-  "mistakes": [
-   "Not quoting the reference number CSP/25/2026. Include it in your email subject line.",
-   "Sending an incomplete CV. Make sure your CV is detailed and includes all relevant information."
+   "detailed CV"
   ]
  },
- "verified": true
+ "rules": 6
 }

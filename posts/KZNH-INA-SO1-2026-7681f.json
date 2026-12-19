@@ -2,44 +2,24 @@
  "id": "KZNH-INA-SO1-2026-7681f",
  "hash": "65b6aceb159f73dd",
  "model": "qwen3:8b",
- "written": "2026-12-14",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 3,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is looking for a Health and Safety Officer (Level8). The post is based in Inanda C Community Health Centre. The role involves ensuring health and safety standards are met in the institution.",
-  "read_first": "Applicants must have a Senior Certificate/Grade 12 or equivalent. They must have a degree or diploma in Safety Management or Environmental Health. They must be registered with HPCSA and SACPCMP. They must have at least Three (3) years’ experience as Safety Officer.",
-  "duties": [
-   "Identify situations that could cause injury or damage.",
-   "Report potential risks to the Assistant Director.",
-   "Help develop health and safety manuals and policies.",
-   "Conduct safety audits.",
-   "Ensure buildings and equipment meet safety standards.",
-   "Manage health and safety committees.",
-   "Submit reports on time to Head Office."
-  ],
-  "requirements": [
-   "Senior Certificate/Grade 12 or equivalent.",
-   "An appropriate degree/National Diploma in Safety Management/Environmental Health or B Tech degree in Safety Management/Environmental Health.",
-   "Current Registration with HPCSA and SACPCMP.",
-   "Minimum of Three (3) years’ experience as Safety Officer.",
-   "Proof of previous and current work experience (certificate of services) endorsed by HR.",
-   "Valid driver’s license.",
-   "Legislation pertaining to Occupational Health and Safety.",
-   "Identification, control, elimination and monitoring of hazards.",
-   "Health education and administration of the service.",
-   "Knowledge of systems and contract management.",
-   "Ability to work under a multidisciplinary team setting.",
-   "Good communication skills with co-workers, management and Head office officials."
-  ],
+ "problems": [
+  "\"Use the new Z83 form and attach a detailed CV.\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking a Health and Safety Officer (Level8) to work at Inanda C Community Health Centre. This is a permanent position that involves ensuring health and safety standards are met within the institution.",
+  "role": "The Health and Safety Officer will identify potential risks that could lead to injury, disability, or death, and report these to the Assistant Director. They will also assist in developing policies and protocols for health and safety training programs. The role includes conducting safety audits, ensuring compliance with health and safety regulations, and maintaining relevant health and safety committees. The officer will also submit required reports to the Districts and Head Office on time.",
+  "requirements": "The candidate must have a Senior Certificate or Grade 12 or equivalent. They must also hold an appropriate degree or National Diploma in Safety Management or Environmental Health, or a B Tech degree in the same fields. Current registration with the HPCSA and SACPCMP is required. A minimum of three years’ experience as a Safety Officer is necessary. Proof of previous and current work experience, endorsed by HR, is also required. A valid driver’s license is compulsory. Knowledge of Occupational Health and Safety legislation, hazard identification, and control is needed. The candidate should have good communication skills and the ability to work in a multidisciplinary team. They must also possess computer literacy and knowledge of Public Service Legislation, Regulation, and Policies.",
+  "unclear": "The advert does not specify the exact location within Inanda C Community Health Centre. It also does not mention the contract length or how to apply through the official advert. The exact responsibilities related to health education and administration are not clearly defined. Additionally, it is unclear whether the three years’ experience must be in a specific type of setting.",
+  "apply": "Applicants should apply as set out in the official advert (PDF). The reference number to quote is INA/SO1/2026. Use the new Z83 form and attach a detailed CV. The closing date for applications is 27 December 2026.",
   "documents": [
-   "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 6
 }
