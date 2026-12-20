@@ -247,7 +247,10 @@ def _key(t):
     return re.sub(r"[\s-]+|\bto\b|\band\b|\bbetween\b|\blevel\b", "", t)
 
 
-SAME_AS = {"grade12": r"senior certificate|matric|grade 12|grade twelve", "matric": r"senior certificate|matric|grade 12"}
+SAME_AS = {"phc": r"primary health ?care", "ott": r"occupational therapy (?:technician|assistant)",
+           "epmds": r"performance management", "pmds": r"performance management", "nimart": r"nurse.initiated|antiretroviral",
+           "art": r"antiretroviral", "hiv": r"\bhiv\b", "icu": r"intensive care", "sanc": r"nursing council",
+           "hpcsa": r"health professions council", "grade12": r"senior certificate|matric|grade 12|grade twelve", "matric": r"senior certificate|matric|grade 12"}
 
 
 def _said_otherwise(term, post_parts, advert_text=""):
@@ -281,6 +284,10 @@ def requirements_kept(post_reqs, advert_reqs):
             continue
         if t.isupper() and len(t) > 3 and t.lower() in (advert_reqs or "").lower().replace(t.lower(), "", 1):
             continue                                   # an ordinary word the advert also writes in small letters
+        if t.isupper() and re.search(r"\b[A-Z]{2,}\s+" + re.escape(t) + r"\b|\b" + re.escape(t) + r"\s+[A-Z]{2,}\b", advert_reqs or ""):
+            continue                                   # part of a heading in capitals, such as KEY PERFORMANCE AREAS
+        if t.isupper() and len(t) > 3 and re.search(r"\b" + t.lower() + r"\b", " ".join(post_reqs or []).lower()):
+            continue                                   # a word in capitals that the post uses in small letters
         if _key(t) in have or t in lost:
             continue
         if _said_otherwise(t, post_reqs, advert_reqs):
