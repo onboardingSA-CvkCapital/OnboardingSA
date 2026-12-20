@@ -4,22 +4,23 @@
  "model": "qwen3:8b",
  "written": "2026-12-20",
  "tries": 5,
- "runs": 4,
- "failed": false,
- "verified": true,
+ "runs": 5,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Education in Limpopo is seeking two Administrative Officers for Assets Management Services in the Finance sector. These are permanent positions that involve managing and tracking assets within the department's operations.",
-  "role": "The Administrative Officer will be responsible for maintaining an accurate asset register, monitoring the movement and location of assets, and conducting regular audits. They will also manage asset maintenance and repairs, update records and databases, and prepare reports on asset performance and status. Ensuring that all activities comply with departmental policies and procedures is also part of the role.",
-  "requirements": "Applicants must hold a Matric certificate or Grade 12 qualification, along with a NQF level 6 qualification in Public Administration, Supply Chain Management, Asset Management, Logistics, Financial Management, or any related field, as recognized by SAQA. They must have at least two years of experience in Assets Management Services or a similar area. A valid driver’s license is required, except for individuals with disabilities. Knowledge of asset management principles and practices is essential, as is proficiency in record-keeping, data management, and audit procedures. Experience in coordinating maintenance and repair activities, along with skills in report writing, communication, analytical thinking, problem-solving, attention to detail, and organization are also required. Some of these skills may be considered an advantage.",
-  "apply": "Applications should be sent to the relevant Centers listed in the official advert, quoting the reference number. Alternatively, applications can be submitted via the e-Recruitment system at https://erecruitment.limpopo.gov.za. Applications must be sent by 22 January 2027. Use the new Z83 form and include a detailed CV.",
+ "problems": [
+  "\"at least 02 years’ experience in Assets Management Services or\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Education in Limpopo is seeking two Administrative Officers for Assets Management Services in the Finance sector. These are permanent positions that involve managing and maintaining assets within the department's operations.",
+  "role": "The Administrative Officer will be responsible for maintaining an asset register, tracking the movement and location of assets, conducting regular audits, and managing asset maintenance and repairs. They will also update asset records and databases, prepare reports on asset performance and status, ensure compliance with policies and procedures, and coordinate asset disposal or write-off processes.",
+  "requirements": "Applicants must have a Matric/Grade 12 qualification and a NQF level 6 qualification recognized by SAQA in Public Administration, Supply Chain Management, Asset Management, Logistics, Financial Management, or any relevant field. They must have at least 02 years’ experience in Assets Management Services or a related field. A valid driver’s license is required, except for individuals with disabilities. Knowledge of Asset Management principles and practices is essential, as well as skills in record-keeping and data management, audit and compliance procedures, maintenance and repair coordination, report writing, communication, analytical and problem-solving abilities, and attention to detail with strong organizational skills.",
+  "apply": "Applications should be submitted quoting the relevant reference number and sent to the specified addresses for each district or emailed to the e-Recruitment system at https://erecruitment.limpopo.gov.za. Applications must be received by 22 January 2027. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ]
  },
- "draft": null,
- "rules": 7,
- "revalidated": "2026-12-20"
+ "rules": 7
 }

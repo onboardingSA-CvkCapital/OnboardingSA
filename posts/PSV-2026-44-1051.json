@@ -2,26 +2,23 @@
  "id": "PSV-2026-44-1051",
  "hash": "0e0885e852c4221c",
  "model": "qwen3:8b",
- "written": "2026-12-19",
- "tries": 5,
- "runs": 1,
- "failed": true,
- "verified": false,
+ "written": "2026-12-20",
+ "tries": 2,
+ "runs": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"Council of South Africa (HPSCA) as a physiotherapist. Registration with\" is copied from the advert: say it in your own words",
-  "the requirements paragraph leaves out: 1-year, 11 years, 21 years. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health and Wellness (Western Cape) is seeking a Physiotherapist Grade 1 to 3 (6/8th) to work at Alexandra Hospital. The role involves providing clinical services and supporting administrative and educational activities within the healthcare setting.",
-  "role": "The physiotherapist will deliver individual and group physiotherapy assessments and interventions. They will manage human and physical resources effectively, handle administrative tasks related to physiotherapy, and contribute to the clinical education of undergraduate students. The role also includes participating in outreach activities and collaborating with stakeholders. Ongoing professional development is an essential part of the job.",
-  "requirements": "Applicants must hold a qualification that enables registration with the Health Professions Council of South Africa (HPSCA) as a physiotherapist. Registration with the HPSCA is mandatory. For RSA-qualified employees, Grade 1 requires no experience, Grade 2 needs at least 10 years of relevant experience, and Grade 3 requires at least 20 years of experience. Foreign-qualified employees need one additional year of experience for each grade. A valid B/EB driver licence is required. Knowledge of physiotherapy assessment, treatment, rehabilitation, and health promotion is essential. Candidates must demonstrate critical thinking and clinical reasoning skills, as well as understanding of health legislation, regulations, and ethical standards. They should also have knowledge of public health acts, policies, and clinical governance. The ability to implement risk management strategies and compile monthly reports is necessary. Basic people management and staff development knowledge is also required.",
-  "apply": "Applications should be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00. Use the new Z83 form and include a detailed CV. No payment is required when applying. Candidates without the required registration may apply but must provide proof of application for registration and payment of registration fees by the interview date.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health and Wellness (Western Cape) is seeking a Physiotherapist Grade 1 to 3 (6/8th) to work at Alexandra Hospital in the Western Cape. The role involves providing physiotherapy services and contributing to the broader healthcare environment.",
+  "role": "The physiotherapist will deliver clinical services, conduct individual and group assessments, and implement therapeutic interventions. They will manage resources, handle administrative tasks, and support the training of students. The role also includes participating in outreach activities and collaborating with stakeholders. Ongoing professional development is an essential part of the job.",
+  "requirements": "Applicants must hold a qualification that allows registration with the Health Professions Council of South Africa (HPSCA) as a physiotherapist. Registration with the HPCSA is compulsory. Experience requirements vary by grade: Grade 1 requires no experience for RSA-qualified employees, while foreign-qualified employees need 1 year of relevant experience. Grade 2 requires 10 years of experience for RSA-qualified employees and 11 years for foreign-qualified employees. Grade 3 requires 20 years for RSA-qualified employees and 21 years for foreign-qualified employees. A valid B/EB driver licence is required. Knowledge of physiotherapy assessment, treatment, rehabilitation, and health promotion is essential. Candidates must demonstrate critical thinking and clinical reasoning skills. They should have a sound understanding of physical health conditions, mental health disorders, and intellectual disabilities, along with knowledge of health legislation and ethical standards. Familiarity with public health acts and clinical governance frameworks is necessary. The ability to identify and apply risk management strategies is required. A commitment to evidence-based practice and continuous learning is important. Basic understanding of people management, performance management, and staff development is needed.",
+  "apply": "Applications must be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00. Use the new Z83 form and include a detailed CV. No payment is needed when applying. Candidates without the required registration may apply but must provide proof of registration application and payment of fees by the interview date.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ]
  },
+ "draft": null,
  "rules": 7
 }

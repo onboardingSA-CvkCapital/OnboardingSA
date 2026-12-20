@@ -1,30 +1,24 @@
 {
  "id": "PSV-2026-44-1009",
- "hash": "8127b7c6cc668128",
+ "hash": "8b336af05efe96d3",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-20",
+ "tries": 1,
+ "runs": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: RSA-qualified employees need 10 years of experience for Grade 2 and 20 years for Grade 3. Foreign-qualified employees need 11 years for Grade 2 and 21 years for Grade 3."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health and Wellness (Western Cape) is hiring a Radiographer Grade 1 to 3 (Ultrasound) at the Cape Winelands TB Centre. The job involves providing ultrasound services to support medical teams and patients in the area.",
-  "read_first": "Applicants must have a qualification that allows registration with the Health Professions Council of South Africa (HPCSA) in Ultrasound/Radiography. RSA-qualified employees need 10 years of experience for Grade 2 and 20 years for Grade 3. Foreign-qualified employees need 11 years for Grade 2 and 21 years for Grade 3. Registration with the HPCSA as Ultrasound Radiography is compulsory. A valid (Code B/EB) driver’s license is required.",
-  "duties": [
-   "Provide ultrasound services to support medical teams and patients in the area."
-  ],
-  "requirements": [
-   "Minimum educational qualification: Appropriate qualification that allows registration with the Health Professions Council of South Africa (HPCSA) in Ultrasound/Radiography."
-  ],
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health and Wellness (Western Cape) is seeking a Radiographer Grade 1 to 3 (Ultrasound) to work at the Cape Winelands TB Centre in the Western Cape. The role involves providing ultrasound services to support medical care in the area, with responsibilities covering patient care, imaging, and administrative tasks within the Radiography department.",
+  "role": "The Radiographer will perform ultrasound imaging and produce diagnostic reports, manage ultrasound services, and maintain case records. They will also support the day-to-day operations of the sonography service, including financial and asset management, and ensure patient referrals and equipment are properly handled. The role includes training and supervising junior colleagues, as well as participating in self-development and in-service training.",
+  "requirements": "Applicants must hold a qualification that allows registration with the Health Professions Council of South Africa (HPCSA) in Ultrasound or Radiography. Registration with the HPCSA as an Ultrasound Radiographer is compulsory. For RSA-qualified employees, Grade 1 requires no experience, Grade 2 requires at least 10 years of experience, and Grade 3 requires at least 20 years of experience. Foreign qualified employees need one, 11, and 21 years of experience respectively. A valid (Code B/EB) driver’s license is an inherent requirement. Knowledge of human anatomy and physiology, along with understanding of disease pathologies related to sonographic findings, is essential. Applicants must also demonstrate proficiency in cranial, abdominal, vascular, musculoskeletal, obstetric, paediatric, and gynaecology ultrasound studies. Computer literacy in word processing, data management, and reporting systems is required. Ethical practice, patient confidentiality, and the ability to manage stress are also necessary.",
+  "apply": "Applications should be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00PM. Use the new Z83 form and attach a detailed CV. No payment is required when applying. Candidates without the stipulated registration requirements may apply, but must provide proof of application for registration and payment of registration fees with their application or upon appointment.",
   "documents": [
    "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "rules": 3
+ "draft": null,
+ "rules": 7
 }

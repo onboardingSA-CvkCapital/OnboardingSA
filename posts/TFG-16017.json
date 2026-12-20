@@ -4,19 +4,22 @@
  "model": "qwen3:8b",
  "written": "2026-12-20",
  "tries": 5,
- "runs": 5,
- "failed": false,
- "verified": true,
+ "runs": 6,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "TFG is seeking an HR Consultant to join their team in Cape Town, Western Cape. The role involves providing HR consultation and advice across various HR disciplines within the HR Shared Services department. The HR Consultant will focus on delivering excellent service and support to employees across all TFG divisions and brands.",
-  "role": "The HR Consultant will handle day-to-day HR tasks, including resolving employee inquiries, supporting talent acquisition processes, and offering guidance on employee relations. They will also manage onboarding, contribute to projects, and assist with performance and reward-related matters. The role requires maintaining employee data, ensuring compliance with policies, and supporting line managers in using self-service tools. The HR Consultant will also be involved in reporting, reviewing processes, and contributing to organisational development initiatives.",
-  "requirements": "The HR Consultant must have a diploma, degree, or postgraduate qualification in HR or a related field. They must have between two to three years of experience as an HR Generalist. Cross-functional HR knowledge is essential and cannot be negotiated. Good proficiency in Microsoft Office, particularly Excel, is required. A passion for customer service and user experience is important. The candidate should have a continuous improvement mindset and an understanding of the TFG business context. Required skills include reviewing and reporting, managing change, contributing to business cases, business process modeling, enterprise readiness assessments, gap analysis, and using HR systems and tools. Presentation creation, spreadsheet expertise, employee relations, and learning solutions development are also needed. The candidate should demonstrate behaviours such as applying business insights to drive organisational goals, working collaboratively, fostering creativity, strategic thinking, aligning initiatives with organisational goals, understanding process dynamics, improving work processes, adapting quickly, interpreting complex information, taking accountability, setting ambitious goals, and delivering measurable results. Preference will be given to candidates from designated groups as per the Employment Equity Act.",
-  "apply": "Interested candidates should apply through the official advert. The reference number, email, address, or portal details are not provided in the advert, so applicants should follow the official application process outlined in the original advertisement.",
+ "problems": [
+  "\"first-line HR consultation and advice across all HR disciplines within\" is copied from the advert: say it in your own words",
+  "\"responsible for talent acquisition including sourcing screening assessment coordination and\" is copied from the advert: say it in your own words",
+  "\"review and reporting managing change business case contribution business process\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "TFG is seeking an HR Consultant to join their team in Cape Town, Western Cape. The role is full-time and involves providing first-line HR consultation and advice across all HR disciplines within HR Shared Services. The HR Consultant will ensure employees across all TFG divisions receive an excellent experience.",
+  "role": "The HR Consultant will deliver efficient first-line call resolution while providing superior service and an excellent employee experience. They will be responsible for talent acquisition, including sourcing, screening, assessment coordination, and candidate placement. The role also involves providing employee relations advice and support, managing the onboarding process, and participating in projects. The HR Consultant will offer guidance on performance, transformation, OD, reward, and benefits, while maintaining adherence to policies and procedures. They will assist line managers and employees in using self-service options and maintain employee data and reporting.",
+  "requirements": "The HR Consultant must have an HR-related diploma, degree, or postgraduate qualification, although this is preferred rather than compulsory. They must have 2 to 3 years’ experience as an HR Generalist. Cross-functional HR knowledge is a non-negotiable requirement. Good MS Office, particularly Excel, skills are essential. A passion for customer service and user experience is required. A continuous improvement performance mindset is also necessary. Understanding of the TFG business context is mandatory. The role requires skills in review and reporting, managing change, business case contribution, business process modeling (BPM), enterprise readiness assessment, gap analysis, human resources systems and tools, presentation creation, spreadsheet expertise, employee relations, and learning solutions development. Behaviours such as applying market and business insights, working effectively with others, fostering creativity, strategic thinking, aligning initiatives with organisational goals, navigating dynamics, assessing and improving processes, adapting quickly, interpreting complex information, taking accountability, setting ambitious goals, and delivering measurable results are compulsory. Preference will be given to candidates from designated groups in terms of the Employment Equity Act.",
+  "apply": "Interested candidates should apply through the official advert. The reference number, email, address, or portal details are not provided in the advert.",
   "documents": []
  },
- "draft": null,
- "rules": 7,
- "revalidated": "2026-12-20"
+ "rules": 7
 }

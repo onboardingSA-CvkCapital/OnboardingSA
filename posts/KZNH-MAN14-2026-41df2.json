@@ -4,22 +4,23 @@
  "model": "qwen3:8b",
  "written": "2026-12-20",
  "tries": 5,
- "runs": 5,
- "failed": false,
- "verified": true,
+ "runs": 6,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health in KwaZulu-Natal is seeking an Operational Manager General Stream (Male Ward) to work at Manguzi District Hospital. This is a permanent position that involves managing and supervising the operations of a male ward to ensure effective and efficient patient care.",
-  "role": "The Operational Manager General Stream (Male Ward) will oversee the daily operations of the male ward, ensuring that staff are adequately supervised and that patient care is delivered effectively. They will also develop and implement systems to improve patient care, maintain good relationships with nursing staff and other stakeholders, and ensure adherence to quality standards and health policies. The role includes managing resources, resolving conflicts, and participating in the planning and implementation of nursing policies.",
-  "requirements": "Applicants must hold a Standard 10/Grade 12 qualification. They must also have a Diploma or Degree in General Nursing and a Diploma in Midwifery, along with proof of current registration with the South African Nursing Council (SANC) as a General Nurse and Midwifery/Accoucheur. A minimum of seven years of relevant experience in nursing after being registered as a professional nurse with SANC is required. Previous and current experience must be endorsed by the Human Resource Department. A Degree or Diploma in Nursing Management is an advantage. Proof of computer literacy is also required. Knowledge of public services policies, acts, and regulations is compulsory, as is understanding of the code of conduct, labour relations, conflict management, and negotiation skills. Skills in planning, organising, leading, and controlling are essential. The ability to interact with diverse stakeholders and healthcare users, along with good verbal and written communication and report writing skills, is required. Facilitation and coordination skills are also necessary. The candidate must be able to work effectively in a team and have knowledge of SANC rules and regulations, care processes, and procedures. They must also be able to work cooperatively and politely with people of diverse intellectual, cultural, and racial backgrounds. Human resource and financial management skills are compulsory.",
-  "apply": "Applications should be sent to the Assistant Director: HRM Manguzi District Hospital at Private Bag X 301 KwaNgwanase, 3973, or hand delivered to the HR Department at Manguzi Hospital. Applicants must quote the reference number MAN14/2026 and use the new Z83 form, attaching a detailed CV. The closing date for applications is 6 December 2027.",
+ "problems": [
+  "\"as a professional nurse with SANC in general nursing and\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health in KwaZulu-Natal is seeking an Operational Manager General Stream (Male Ward) to work at Manguzi District Hospital. This is a permanent position that involves managing and supervising operations within the hospital to ensure effective and efficient patient care.",
+  "role": "The Operational Manager General Stream (Male Ward) will oversee staff coverage and supervision to ensure quality patient care. They will develop systems and practices to support effective service delivery, maintain relationships with nursing and other stakeholders, and assist in planning and monitoring institutional objectives. The role also involves leading the implementation of hospital standards, managing resources, and ensuring adherence to health and safety protocols.",
+  "requirements": "Applicants must have a Standard 10/Grade 12 qualification. They must hold a Diploma/Degree in General Nursing and a Diploma in Midwifery, with proof of current registration with SANC (2027). Registration with the South Africa Nursing Council as a General Nurse and midwifery/accoucheur is required. They must have a minimum of 07 years of relevant experience in nursing after being registered as a professional nurse with SANC in general nursing and midwifery. Previous and current experience with a certificate of service endorsed by the Human Resource Department is compulsory. A Degree/Diploma in Nursing Management is an advantage. Proof of computer literacy is also required. Knowledge of public services policies, acts, and regulations is necessary. Applicants must demonstrate understanding of the code of conduct, labour relations, conflict management, and negotiation skills. They should possess skills in planning, organising, leading, and controlling. The ability to interact with diverse stakeholders and healthcare users is essential. Good verbal and written communication and report writing skills are required, along with facilitation and coordination skills. The candidate must be able to work effectively in a team. Knowledge of SANC rules and regulations, care processes, and procedures is mandatory. They must also be able to work cooperatively and politely with people of diverse intellectual, cultural, and racial backgrounds. Human resource and financial management skills are necessary.",
+  "apply": "Applications should be sent to the Assistant Director: HRM Manguzi District Hospital at Private Bag X 301 KwaNgwanase, 3973, or hand delivered to the HR Department at Manguzi Hospital. Include the reference number MAN14/2026 when applying. Use the new Z83 form and attach a detailed CV. The closing date for applications is 6 December 2027.",
   "documents": [
    "new Z83 form",
    "detailed CV"
   ]
  },
- "draft": null,
- "rules": 7,
- "revalidated": "2026-12-20"
+ "rules": 7
 }
