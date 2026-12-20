@@ -4,24 +4,21 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 5,
- "runs": 1,
- "failed": true,
- "verified": false,
+ "runs": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "HR is not in the advert",
-  "NQF is not in the advert"
- ],
- "post": null,
- "draft": {
-  "intro": "The Presidency is offering two internships for Human Resource Operations (Corporate Management) positions based in Pretoria, Gauteng. The role involves supporting human resource operations within a corporate management environment. The internship provides hands-on experience in a government setting.",
-  "role": "The intern will assist with the day-to-day operations of human resources, including administrative tasks, record-keeping, and supporting HR initiatives. They will also contribute to the coordination of HR activities and ensure compliance with relevant policies and procedures. The role may involve liaising with internal departments and external stakeholders to support HR functions.",
-  "requirements": "Applicants must hold a National Diploma or Degree in Human Resource Management or an equivalent qualification. This ensures they have the necessary theoretical knowledge and skills in HR operations. No other qualifications are specified in the advert. Experience is not mentioned as a requirement, so it is not compulsory. However, candidates with prior HR experience may have an advantage. No specific NQF level is stated in the advert.",
-  "apply": "To apply, candidates should send their applications to internship@presidency.gov.za. The subject line of the email must include the reference number INTERNSHIP25/PRES/2026 without any spaces. Applications can also be hand-delivered to Government Avenue, Union Buildings, Pretoria, or sent via post to The Presidency, Private Bag X1000, Pretoria, 0001. The closing date for applications is 21 December 2026 at 16:30 for walk-ins and 00:00 for email submissions.",
+ "problems": [],
+ "post": {
+  "intro": "The Presidency is offering two internships for Human Resource Operations (Corporate Management) positions based in Pretoria, Gauteng. The role involves supporting human resource operations within a corporate management environment. The internship provides an opportunity to gain practical experience in a government setting.",
+  "role": "The intern will assist in the day-to-day operations of human resources, including administrative tasks, record-keeping, and supporting recruitment processes. They will also contribute to the coordination of employee-related activities and ensure compliance with relevant policies and procedures. The role may involve liaising with various departments and maintaining accurate documentation.",
+  "requirements": "Applicants must hold a National Diploma or Degree in Human Resource Management or an equivalent qualification. This ensures they have the necessary theoretical knowledge and skills to perform the duties effectively. No other qualifications are specified in the advert. Experience is not mentioned as a requirement, but the advert encourages candidates to submit a detailed CV as part of the application process.",
+  "apply": "Applicants should apply by submitting their applications either by post to The Presidency, Private Bag X1000, Pretoria, 0001, or by hand delivering them to Government Avenue, Union Buildings, Pretoria. Email applications must be sent to internship@presidency.gov.za with the subject line stating ONLY the reference number: INTERNSHIP25/PRES/2026 (with no spaces). The closing date for applications is 21 December 2026 at 16:30 for walk-ins and 00:00 for email submissions.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ]
  },
+ "draft": null,
  "rules": 7
 }

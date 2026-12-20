@@ -4,21 +4,27 @@
  "model": "qwen3:8b",
  "written": "2026-12-19",
  "tries": 5,
- "runs": 3,
+ "runs": 4,
  "failed": true,
  "verified": false,
  "model_error": false,
  "problems": [
-  "the requirements paragraph leaves out: Grade 12. Explain every requirement in the advert."
+  "\"the provision of safe ethical and high-quality medical and allied\" is copied from the advert: say it in your own words",
+  "\"submit proof of registration foreign qualification (where applicable) and current\" is copied from the advert: say it in your own words"
  ],
  "post": null,
  "draft": {
-  "intro": "The Department of Health (KwaZulu-Natal) is seeking a Manager: Medical Services Grade 1 to work at Nkandla Hospital. This is a permanent position that involves overseeing the delivery of medical and allied health care services in a hospital and associated primary healthcare facilities.",
-  "role": "The manager will be responsible for ensuring that medical and allied health care is provided safely, ethically and to a high standard. They will supervise and support medical and allied health staff across various disciplines, including pharmacy, radiology, rehabilitation, social work and optometry. The role also involves contributing to strategic planning, policy development and monitoring, as well as managing resources and staff performance.",
-  "requirements": "The candidate must hold a Senior Certificate or Matric qualification. They must also have an MBChB degree or equivalent, along with current registration with the Health Professions Council of South Africa (HPCSA) as a Medical Practitioner. A minimum of four years’ experience is required after registration. Knowledge of health and public service laws and policies is essential, as is understanding of clinical areas such as medicine, paediatrics, obstetrics and gynaecology, and surgery. Experience with strategic documents like the SDGs, APP and DHER is also needed. The candidate should be familiar with the District Health System, health ethics, and the Health Information System. They must possess strong decision-making, communication, leadership, team-building, motivation and computer skills. Good supervisory, planning and organisational abilities are required, as well as knowledge of the Employee Performance Management and Development System (EPMDS).",
-  "apply": "Applicants should apply through the official advert (PDF) and include a detailed CV. The reference number to quote is NKA05/2026. The closing date for applications is 31 December 2026. Use the new Z83 form and attach all required documents.",
+  "intro": "The Department of Health (KwaZulu-Natal) is seeking a Manager: Medical Services Grade 1 to work at Nkandla Hospital. This is a permanent position that involves managing the delivery of medical and allied health care services in a hospital and associated primary healthcare facilities.",
+  "role": "The Manager: Medical Services Grade 1 will oversee the provision of safe, ethical and high-quality medical and allied health care. They will supervise and support medical and allied health staff, including pharmacy, radiology, rehabilitation, social work and optometry. The role also involves participating in strategic and operational planning, formulating policies and procedures, managing resources, ensuring staff performance and development, and maintaining compliance with legal and ethical standards.",
+  "requirements": "Applicants must have a Senior Certificate/Matric or Grade 12. They must hold an MBChB degree or equivalent, be currently registered with the Health Professions Council of South Africa (HPCSA) as a Medical Practitioner, and have a minimum of four (4) years’ experience after registration. Only shortlisted candidates will be required to submit proof of registration, foreign qualification (where applicable), and current and previous working experience. Knowledge of current health and public service legislation and policies is compulsory. Applicants must also have broad clinical knowledge, competency and skills in general clinical domains such as medicine, paediatrics, obstetrics and gynaecology, and surgery. Knowledge of strategic documents, such as the SDGs, APP and DHER, is required. They must also have knowledge of the District Health System, health ethics, the Health Information System, decision-making skills, good communication, leadership, team-building, motivation and computer skills. Good supervisory, planning and organisational skills are compulsory. Knowledge of the Employee Performance Management and Development System (EPMDS) is also required.",
+  "apply": "Applicants should apply as set out in the official advert (PDF). The reference number to quote is NKA05/2026. The closing date is 31 December 2026. Use the new Z83 form and attach a detailed CV.",
   "documents": [
-   "Senior Certificate/Matric or Grade 12"
+   "Senior Certificate/Matric or Grade 12",
+   "MBChB degree or equivalent",
+   "current registration certificate with the Health Professions Council of South Africa (HPCSA) as a Medical Practitioner",
+   "proof of registration",
+   "foreign qualification (where applicable)",
+   "current and previous working experience"
   ]
  },
  "rules": 7

@@ -2,42 +2,26 @@
  "id": "PSV-2026-44-969",
  "hash": "d6e50c308f03e478",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 1,
- "failed": false,
- "verified": true,
+ "written": "2026-12-20",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Cultural Affairs and Sport (Western Cape) is hiring a Personal Assistant: Cultural Affairs in the Western Cape. The role involves providing secretarial and administrative support to senior management.",
-  "read_first": "Applicants must have Grade 12 and an accredited secretarial diploma or administrative qualification at NQF level 5. They must have at least 3 years’ experience in secretarial or administrative support roles.",
-  "duties": [
-   "Provide secretarial and receptionist support to the manager.",
-   "Offer administrative support services.",
-   "Assist the senior manager with meetings.",
-   "Help manage the manager’s budget.",
-   "Study relevant policies and procedures to support the manager effectively."
-  ],
-  "requirements": [
-   "Grade 12 (Senior Certificate or equivalent).",
-   "Accredited secretarial diploma and/or administrative qualification at NQF level 5 or relevant higher tertiary qualification.",
-   "Certificate of completion must be provided.",
-   "At least 3 years’ experience in secretarial/administrative support services to management/senior management.",
-   "Knowledge of Planning and Organising.",
-   "Knowledge of Working with People.",
-   "Knowledge of Following instructions and Procedures.",
-   "Knowledge of Persuading and influencing.",
-   "Knowledge of Delivering Results and Meeting Customer Expectations.",
-   "Knowledge of Adhering to Principles and Values.",
-   "Knowledge of Relating and Networking.",
-   "Knowledge of Presenting and Communicating Information, analysing."
-  ],
+ "problems": [
+  "\"planning and organising working with people following instructions and procedures\" is copied from the advert: say it in your own words",
+  "do not use \"dynamic\""
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Cultural Affairs and Sport (Western Cape) is seeking a Personal Assistant: Cultural Affairs to work in the Western Cape. This is a permanent position that involves providing administrative and secretarial support to senior management within the department.",
+  "role": "The Personal Assistant: Cultural Affairs will offer secretarial and receptionist support to the manager, assist with administrative tasks, and provide support during meetings. They will also manage the manager’s budget and ensure compliance with relevant policies and procedures. The role requires attention to detail and the ability to work efficiently in a dynamic environment.",
+  "requirements": "Applicants must have a Grade 12 qualification, such as the Senior Certificate or an equivalent, along with an accredited secretarial diploma or administrative qualification at NQF level 5 or a relevant higher tertiary qualification. A certificate of completion must be provided. At least 3 years of experience in secretarial or administrative support for management or senior management is compulsory. Knowledge of planning and organising, working with people, following instructions and procedures, persuading and influencing, delivering results, meeting customer expectations, adhering to principles and values, relating and networking, presenting and communicating information, analysing, adapting and responding to change, writing and reporting is required. Coping with pressures and setbacks is also essential.",
+  "apply": "To apply, submit your application online via http://www.westerncape.gov.za/jobs or https://westerncapegov.erecruit.co. Include the new Z83 form and a detailed CV. Reference number CAS 36/2026 must be quoted. The closing date for applications is 25 January 2027.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

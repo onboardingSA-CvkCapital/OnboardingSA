@@ -3,21 +3,22 @@
  "hash": "66a9024229da41e2",
  "model": "qwen3:8b",
  "written": "2026-12-19",
- "tries": 5,
- "runs": 1,
- "failed": true,
- "verified": false,
+ "tries": 3,
+ "runs": 2,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the requirements paragraph leaves out: SANC. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Health in Limpopo is seeking six Deputy Manager: Nursing Services (PN A-8) (Shifts) candidates for permanent positions. These roles involve providing leadership and management support to ensure the delivery of high-quality nursing care within a professional and legal framework. The work requires coordination of training, research, and resource management in line with relevant policies and legislation.",
-  "role": "The Deputy Manager: Nursing Services will provide leadership, guidance, and technical support to ensure the delivery of optimal nursing care. They will ensure adherence to policies and procedures, coordinate training and research for professional growth, and monitor clinical outcomes to deliver cost-effective healthcare. The role also involves managing human, financial, and physical resources, utilizing information technology for data collection, and supporting management through constructive stakeholder relationships. They will participate in the development and implementation of nursing guidelines and standards.",
-  "requirements": "Applicants must hold a National Senior Certificate/Grade 12/Matric along with a Basic R425 qualification, such as a diploma or degree in nursing, as recognized by SAQA. They must be currently registered with the South African Nursing Council as a Professional Nurse. A minimum of 9 years of relevant nursing experience is required, with at least 4 years of that experience at a management level. Candidates must be willing to work during after-hours and be on call, including shift work. Computer literacy is essential, covering MS Outlook, Word, Excel, and PowerPoint, as well as proficiency in virtual meeting platforms. A valid driver’s license is required, except for individuals with disabilities. Knowledge of relevant statutes, policies, and the Performance Management and Development System is compulsory. Understanding of strategic planning, PFMA and Treasury Regulations, Batho Pele principles, Patients’ Rights Charter, and quality assurance systems is also required. Additional skills include managing workplace discipline, communication, presentation, negotiation, and research. Well-developed communication, presentation, negotiation, and research skills are essential for the role.",
-  "apply": "Applicants should register and submit their applications through the e-Recruitment website at https://erecruitment.limpopo.gov.za. The closing date for applications is 21 December 2026. Use the new Z83 form and attach a detailed CV. The reference number for this application is not specified in the advert.",
-  "documents": []
+ "problems": [],
+ "post": {
+  "intro": "The Department of Health in Limpopo is seeking six Deputy Manager: Nursing Services (PN A-8) (Shifts) candidates for permanent positions. These roles involve providing leadership and management support to ensure the delivery of high-quality nursing care within a professional and legal framework. The work requires coordination of training, research, and resource management in accordance with relevant policies and legislation.",
+  "role": "The Deputy Manager: Nursing Services will provide leadership, guidance, and technical support to ensure optimal nursing care is delivered within set standards. They will coordinate training and research initiatives to promote professional growth and ethical standards. The role also involves monitoring and evaluating nursing service practices and clinical outcomes to ensure cost-effective and quality healthcare. They will manage human, financial, and physical resources, utilize information technology for data collection, and support management in maintaining constructive relationships with stakeholders.",
+  "requirements": "Applicants must hold a National Senior Certificate/Grade 12/Matric along with a Basic R425 qualification, such as a diploma or degree in nursing, as recognized by SAQA. They must be currently registered with the South African Nursing Council [SANC] as a Professional Nurse. A minimum of 9 years of relevant nursing experience is required, with at least 4 years at a management level. They must be willing to work during after-hours and be on call, including shift work. Computer literacy is essential, covering MS Outlook, Word, Excel, and PowerPoint, as well as proficiency in virtual meeting platforms. A valid driver’s license is required, except for individuals with disabilities. Knowledge of relevant statutes, policies, and public service regulations is compulsory, as is understanding of Performance Management and Development System, strategic planning, PFMA and Treasury Regulations, Batho Pele principles, Patients’ Rights Charter, and quality assurance systems. Well-developed communication, presentation, negotiation, and research skills are also required. Knowledge of hospital performance indicators is an advantage.",
+  "apply": "Applicants should register and submit their applications through the e-Recruitment website at https://erecruitment.limpopo.gov.za. The closing date for applications is 21 December 2026. Use the new Z83 form and attach a detailed CV. The reference number for this advert is not specified, but applicants should ensure they follow the application process outlined in the official advert.",
+  "documents": [
+   "Z83 form",
+   "detailed CV"
+  ]
  },
+ "draft": null,
  "rules": 7
 }

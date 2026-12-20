@@ -2,40 +2,25 @@
  "id": "PSV-2026-44-988",
  "hash": "af89a08b6b2ae2b5",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-20",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is hiring a Medical Specialist Grade 1 to 3 in General Medicine. The post is based at Groote Schuur Hospital, with possible rotations at other hospitals in the Western Cape.",
-  "read_first": "Applicants must have a qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Internal Medicine. Grade 1 requires no experience. Grade 2 needs at least 5 years’ experience. Grade 3 needs at least 10 years’ experience. Registration with the HPCSA is compulsory.",
-  "duties": [
-   "Teach and train junior staff.",
-   "Give academic presentations.",
-   "Participate in academic meetings.",
-   "Provide clinical service in general medicine.",
-   "Provide clinical service in hepatology."
-  ],
-  "requirements": [
-   "Minimum educational qualification: Appropriate qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Internal Medicine.",
-   "Registration with a professional council: Registration with the HPCSA as a Medical Specialist in Internal Medicine.",
-   "Experience: Grade 1: None after registration with the HPCSA as a Medical Specialist.",
-   "Grade 2: at least 5 years’ appropriate experience as Medical Specialist after registration with the HPCSA (or a recognised foreign Health Professional Council in respect of a foreign qualified employee) as a Medical Specialist in Internal Medicine.",
-   "Grade 3: at least 10 years’ appropriate experience as Medical Specialist after registration with the HPCSA (or a recognised foreign Health Professional Council in respect of a foreign qualified employee) as a Medical Specialist in Internal Medicine.",
-   "Inherent requirement of the job: Commuted overtime is compulsory.",
-   "Competencies (knowledge/skills): Clinical Skills required of a Medical Specialist (e.g. Assessment, diagnosis and treatment of outpatients and Inpatients).",
-   "Communication including report generation, letter writing, consultation in OPD setting.",
-   "Knowledge of Hepatology and Liver Transplantation"
-  ],
+ "problems": [
+  "\"qualification that allows registration with the Health Professions Council of\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health and Wellness in the Western Cape is seeking a Medical Specialist Grade 1 to 3 in General Medicine. The position is based at Groote Schuur Hospital in Observatory, with possible rotations at Metro West and Rural East hospitals. The role involves providing clinical service in general medicine and hepatology.",
+  "role": "The Medical Specialist will be responsible for delivering clinical care to patients in general medicine and hepatology. They will also engage in teaching and training junior staff, as well as participating in academic presentations and meetings. The role may include working across the department’s training platform and rotating between different hospitals as required.",
+  "requirements": "Applicants must hold a qualification that allows registration with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Internal Medicine. Registration with the HPCSA as a Medical Specialist in Internal Medicine is compulsory. Experience requirements vary by grade: Grade 1 requires no experience after registration, Grade 2 needs at least 5 years of appropriate experience as a Medical Specialist, and Grade 3 requires at least 10 years of appropriate experience. For foreign qualified employees, experience must be with a recognised foreign Health Professional Council. Commuted overtime is an inherent requirement of the job. Applicants must demonstrate clinical skills, including the ability to assess, diagnose, and treat both outpatients and inpatients. Communication skills are also required, such as report generation, letter writing, and consultation in the OPD setting. Knowledge of Hepatology and Liver Transplantation is essential. Candidates who are not registered with the HPCSA may apply, but they must provide proof of application for registration and payment of registration fees with their application.",
+  "apply": "Applications must be submitted online via www.westerncape.gov.za/health-jobs by 17:00 on 21 December 2026. Use the new Z83 form and attach a detailed CV. No payment is required when applying. Ensure your CV is updated and includes all relevant information.",
   "documents": [
    "Z83 form",
-   "detailed CV",
-   "updated CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }
