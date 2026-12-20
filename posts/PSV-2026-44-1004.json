@@ -2,23 +2,25 @@
  "id": "PSV-2026-44-1004",
  "hash": "1fc26ac5a0fd3d87",
  "model": "qwen3:8b",
- "written": "2026-12-20",
- "tries": 2,
- "runs": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is seeking a Psychologist Grade 1 to 3 to work in Metro Health Services at Khayelitsha District Hospital. The role involves providing mental health services to patients and vulnerable groups within a permanent position.",
-  "role": "The psychologist will ensure mental health services are delivered in line with professional standards and ethical principles. They will develop treatment and prevention programs, establish referral pathways, and collaborate with stakeholders. The role also includes supporting lay health workers and registered counsellors through supervision and mentoring. The psychologist will contribute to improving internal systems and work within the Metro East ecosystem.",
-  "requirements": "Applicants must hold a qualification that enables registration with the Health Professions Council of South Africa as a psychologist. Registration with the HPCSA is compulsory. For Grade 1, no experience is required after registration for RSA qualified employees, while foreign qualified employees need at least 1 year of relevant experience. Grade 2 requires at least 8 years of experience for RSA qualified employees and 9 years for foreign qualified employees. Grade 3 requires at least 16 years of experience for RSA qualified employees and 17 years for foreign qualified employees. A valid driver’s licence (Code B/EB) and computer literacy are required. Knowledge of counselling, psychometric assessments, and mental health challenges is essential. Applicants must understand the Mental Health Care Act and other relevant laws, and have good interpersonal and conflict resolution skills. Computer literacy in MS Word, PowerPoint, and Excel is mandatory.",
-  "apply": "Applications must be submitted online via www.westerncape.gov.za/health-jobs by 17:00 on 21 December 2026. Use the new Z83 form and include a detailed CV. No payment is required when applying. Candidates without the required registration may apply but must provide proof of registration application and payment by the interview date.",
+ "problems": [
+  "\"and support to lay health workers and registered counsellors as\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health and Wellness (Western Cape) is seeking a Psychologist Grade 1 to 3 to work in Metro Health Services at Khayelitsha District Hospital. The role involves delivering mental health services to individuals and vulnerable groups within a permanent position.",
+  "role": "The psychologist will provide mental health care through treatment, prevention, promotion and protection initiatives. They will ensure services are delivered in line with professional standards and ethical guidelines. The role includes establishing referral pathways, working with stakeholders, and focusing on suicide and substance use disorder prevention. Collaboration across different sectors and disciplines is also required. The psychologist will offer guidance and support to lay health workers and registered counsellors as part of the mental health teams.",
+  "requirements": "Applicants must hold a qualification that enables registration with the Health Professions Council of South Africa as a psychologist. Registration with the HPCSA is mandatory. For Grade 1, no experience is required after registration for RSA qualified employees, while foreign qualified employees need at least 1 year of relevant experience. Grade 2 requires at least 8 years of experience for RSA qualified employees and 9 years for foreign qualified employees. Grade 3 needs at least 16 years for RSA qualified employees and 17 years for foreign qualified employees. A valid driver’s licence with Code B/EB is required, and computer literacy is essential. Knowledge of counselling, psychometric assessments, and identifying mental health challenges is necessary. Applicants must understand their professional scope, know when to refer for specialized care, and be familiar with the Mental Health Care Act and related policies. Good interpersonal and communication skills are also required.",
+  "apply": "Applications should be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00. Use the new Z83 form and include a detailed CV. No payment is required when applying. Candidates without the required registration may apply but must provide proof of registration application and payment of fees by the interview date.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ]
  },
- "draft": null,
  "rules": 7
 }

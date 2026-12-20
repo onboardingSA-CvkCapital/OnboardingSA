@@ -3,22 +3,24 @@
  "hash": "5d22096f3536e18e",
  "model": "qwen3:8b",
  "written": "2026-12-20",
- "tries": 2,
+ "tries": 5,
  "runs": 5,
- "failed": false,
- "verified": true,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health (KwaZulu-Natal) is seeking a Head Clinical Department (Medical) Grade 1 to work at Ngwelezane Hospital. This is a permanent position that involves managing medical services and ensuring high-quality patient care within the region.",
-  "role": "The Head Clinical Department (Medical) Grade 1 will oversee psychiatry specialist services across Region 4, ensuring resources are distributed effectively to improve patient outcomes. They will manage clinical governance, allocate resources efficiently, and provide expert guidance to medical staff. The role also includes training healthcare professionals, developing tertiary services, and maintaining a 24-hour psychiatric service. The individual will be responsible for administrative tasks, quality assurance, and fostering partnerships with stakeholders.",
-  "requirements": "The candidate must hold a Senior Certificate or Grade 12 qualification. They must have a tertiary qualification in Health Science, specifically an MBChB, and be registered with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry. They must have at least 7 years of experience as a Medical Specialist in Psychiatry after registration. Proof of current and previous work experience, endorsed by the Human Resource department, is required. A confirmation letter from a supervisor on official letterhead is also needed. The role demands knowledge of specialist procedures, basic human resource management, budget control, and project management. The candidate must be able to assess, diagnose, and manage patients. They should possess managerial and financial skills, computer proficiency, driving skills, and problem-solving abilities. Excellent interpersonal skills, stress tolerance, and awareness of cross-cultural differences are also necessary. A valid driver’s license is required.",
-  "apply": "Applications should be sent to The Deputy Director: HRM Tertiary Hospital or The Human Resource Department Ngwelezana Tertiary Hospital. Hand deliver to Private Bag X 20021 EMPANGENI 3880. Use the new Z83 form and include a detailed CV. Reference number NGWE 04 /2026 must be quoted. The closing date for applications is 29 January 2027.",
+ "problems": [
+  "\"(HPCSA) as a Medical Specialist in Psychiatry. A minimum of\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health (KwaZulu-Natal) is seeking a Head Clinical Department (Medical) Grade 1 to work at Ngwelezane Hospital. This is a permanent position that involves managing psychiatry services and ensuring high-quality patient care within the region.",
+  "role": "The Head Clinical Department (Medical) Grade 1 will oversee the management of psychiatry specialist services in Region 4, ensuring resources are distributed effectively to provide optimal patient care. They will also manage clinical governance, ensure the rational use of resources, and deliver efficient administration of the psychiatry department. The role includes training staff, supporting clinical research, developing tertiary services, and providing expert advice to clinicians. The individual will also be responsible for maintaining a 24-hour service, managing human resources, and ensuring compliance with health and safety regulations.",
+  "requirements": "Applicants must have a Senior Certificate or Grade 12 qualification. They must hold an appropriate tertiary qualification in Health Science, specifically an MBChB, and be registered with the Health Professions Council of South Africa (HPCSA) as a Medical Specialist in Psychiatry. A minimum of 7 years of experience as a Medical Specialist in Psychiatry after registration is required. Proof of current and previous working experience, endorsed by the Human Resource department, is compulsory. Applicants must also submit a confirmation letter of relevant experience from their supervisors on official letterhead. Knowledge of specialist procedures and protocols in psychiatry is essential. Understanding of basic human resource matters, including labour relations, is required. Skills in budget control, expenditure monitoring, and project management are necessary. The candidate must be able to assess, diagnose, and manage patients within their field of expertise. Managerial and financial management skills, computer skills, driving skills, problem-solving skills, concern for excellence, courtesy, interpersonal relations, stress tolerance, innovation, awareness of cross-cultural differences, and a valid driver’s license are all required.",
+  "apply": "Applications should be sent to The Deputy Director: HRM Tertiary Hospital, hand delivered to Private Bag X 20021 EMPANGENI 3880, or to The Human Resource Department Ngwelezana Tertiary Hospital. The reference number to quote is NGWE 04 /2026. The closing date is 29 January 2027. Applicants must use the new Z83 form and attach a detailed CV.",
   "documents": [
    "new Z83 form",
    "detailed CV"
   ]
  },
- "draft": null,
  "rules": 7
 }

@@ -4,21 +4,23 @@
  "model": "qwen3:8b",
  "written": "2026-12-20",
  "tries": 5,
- "runs": 2,
- "failed": false,
- "verified": true,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness in the Western Cape is seeking a Senior Administrative Officer for Supply Chain Management, specifically in Goods and Services Sourcing. The role is based at the Head Office in Cape Town and is a permanent position.",
-  "role": "The Senior Administrative Officer will manage the demand, acquisition, and contract management of goods and services for the Department. This includes handling bid processes, contract administration, and ensuring compliance with reporting requirements. The role also involves maintaining essential supplies lists and managing the sourcing pipeline. The individual will support procurement planning and work with various stakeholders to ensure all procurement activities meet legal and regulatory standards.",
-  "requirements": "Applicants must hold a National Diploma (NQF 6) or equivalent. They should have experience in procuring consumables, services, and equipment. A valid driver’s licence with Code B/EB is required. Knowledge of strategic sourcing processes in a non-clinical environment is essential. Candidates must demonstrate understanding of the healthcare procurement market and possess project management skills. They should be able to work accurately under pressure, pay attention to detail, and meet deadlines. Good written and verbal communication skills are necessary, along with the ability to engage stakeholders effectively. Financial and commercial awareness is also required. Computer literacy with Microsoft Office and supply chain software such as Ariba or LOGIS/SYSPRO is mandatory. Knowledge of contract management, including legal aspects in supply chain, is compulsory, as well as familiarity with SCM prescripts, AOS, and Delegations. The ability to draft heads of terms and contribute to SLA negotiations is essential.",
-  "apply": "Applications should be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00. Applicants must use the new Z83 form and include a detailed CV. No payment is required when applying. Shortlisted candidates will undergo competency assessments and proficiency tests.",
+ "problems": [
+  "\"ability to draft heads of terms and input to SLA\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health and Wellness in the Western Cape is seeking a Senior Administrative Officer: Supply Chain Management (Goods and Services Sourcing) to work at its Head Office in Cape Town. This is a permanent position that involves managing supply chain activities related to goods and services sourcing within the department.",
+  "role": "The Senior Administrative Officer will be responsible for providing integrated demand, acquisition, and contract management services for information technology, office supplies, and other goods and services. This includes bid management, contract administration, and maintaining compliance with reporting and procurement requirements. The role also involves managing the Essential Supplies List and maintaining the sourcing pipeline and contract register.",
+  "requirements": "Applicants must hold a National Diploma (NQF 6) or equivalent. They should have appropriate experience in procuring consumables, services, and equipment. A valid (Code B/EB) driver’s licence is an inherent requirement of the job. The role demands strategic sourcing knowledge across a range of commodities in a non-clinical environment. Candidates must demonstrate detailed knowledge of the healthcare procurement market and possess project management skills. They should be able to work accurately under pressure, pay attention to detail, and meet deadlines. Good written and verbal communication skills are essential, along with an understanding of communication processes within a project management framework. Knowledge of contract management, including legal aspects in supply chain and the ability to draft heads of terms and input to SLA negotiations is required. Familiarity with SCM prescripts, AOS, and Delegations is necessary. Applicants must be able to use MS Office software for analysis and reporting, as well as supply chain software such as Ariba, LOGIS, and SYSPRO. Experience with bid specification and evaluation processes across a range of goods and services commodities is essential. Demonstrable stakeholder engagement and influencing skills, along with financial and commercial awareness, are also required. Computer literacy in Word, Excel, Outlook, and PowerPoint is mandatory.",
+  "apply": "Applications should be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00PM. Applicants must use the new Z83 form and attach a detailed CV. No payment is required when applying for this post.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ]
  },
- "draft": null,
  "rules": 7
 }

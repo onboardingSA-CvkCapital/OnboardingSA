@@ -2,23 +2,25 @@
  "id": "PSV-2026-44-1047",
  "hash": "3eba0e6ba5caf9b4",
  "model": "qwen3:8b",
- "written": "2026-12-20",
- "tries": 2,
- "runs": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-19",
+ "tries": 5,
+ "runs": 2,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is seeking a Professional Nurse Grade 1 to 3 (General Nursing) (School Health) to work in Worcester CDC, Breede Valley Sub-district. This is a permanent position that involves providing healthcare services to learners in schools and supporting community health initiatives.",
-  "role": "The nurse will deliver health services to students in schools with parental permission, including health checks, vaccinations, and deworming. They will also take part in health campaigns, assist teachers and other professionals in schools, and support a public health clinic by offering services outside regular school hours. The role includes tracking referrals, working with local groups, and managing program data and reports.",
-  "requirements": "Applicants must have a minimum of a Basic R425 qualification, such as a diploma or degree in nursing, which enables them to register with the South African Nursing Council (SANC) as a Professional Nurse. Alternatively, a 4-year bachelor’s degree in nursing or an equivalent qualification that permits SANC registration is also acceptable. Registration with the SANC as a Professional Nurse is mandatory. Experience requirements vary by grade: Grade 1 requires no experience after registration, Grade 2 needs at least 10 years of relevant nursing experience, and Grade 3 requires at least 20 years. A valid driver’s licence with code B/EB is essential. Computer skills in MS Word and Excel are needed, along with strong communication and teamwork abilities. Knowledge of community-based primary care is also required.",
-  "apply": "Applications should be submitted online through www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00. Use the new Z83 form and include a detailed CV. No payment is required for applying. Candidates without the required registration may still apply but must provide proof of registration application and payment of fees by the interview date.",
+ "problems": [
+  "\"registration with the South African Nursing Council (SANC) as a\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health and Wellness (Western Cape) is seeking a Professional Nurse Grade 1 to 3 (General Nursing) (School Health) to work in Worcester CDC, Breede Valley Sub-district. The role involves providing school health services and supporting community health initiatives within the Western Cape province.",
+  "role": "The Professional Nurse will deliver clinical school health services to learners with parental consent, including health assessments, immunisation, and deworming. They will also participate in health campaigns, support the CCW and teachers in schools, and assist in providing youth-friendly services at PHC facilities. The role includes monitoring referrals, linking with community structures, and managing program data and reporting.",
+  "requirements": "Applicants must have a minimum educational qualification of Basic R425 (diploma/degree in nursing) or equivalent that enables registration with the South African Nursing Council (SANC) as a Professional Nurse. Alternatively, a 4-year bachelor’s degree in nursing or equivalent that allows SANC registration is acceptable. Registration with the SANC as a Professional Nurse is compulsory. Experience requirements vary by grade: Grade 1 requires no experience after registration, Grade 2 needs at least 10 years of relevant nursing experience, and Grade 3 requires at least 20 years. A valid driver’s licence with code B/EB is an inherent requirement. Computer literacy in MS Word and Excel, good interpersonal and communication skills, the ability to work independently and in a team, and knowledge of community-oriented primary care are essential competencies.",
+  "apply": "Applications should be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026 at 17:00. Use the new Z83 form and include a detailed CV. No payment is required when applying. Candidates without the required registration may apply but must provide proof of application for registration and payment of fees by the interview date.",
   "documents": [
    "Z83 form",
    "detailed CV"
   ]
  },
- "draft": null,
  "rules": 7
 }
