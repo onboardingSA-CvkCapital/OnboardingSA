@@ -250,11 +250,17 @@ def _key(t):
 SAME_AS = {"grade12": r"senior certificate|matric|grade 12|grade twelve", "matric": r"senior certificate|matric|grade 12"}
 
 
-def _said_otherwise(term, post_parts):
+def _said_otherwise(term, post_parts, advert_text=""):
     """The post states the term in other words: "10 of these years" for "10 years", "matric" for "Grade 12"."""
     text = " ".join(post_parts or []).lower()
     text = re.sub(r"\b(" + "|".join(NUM_WORDS) + r")\b", lambda m: NUM_WORDS[m.group(1)], text)
+    term = re.sub(r"\b0+(\d)", r"\1", term)                 # "07 years" is "7 years"
     k = _key(term)
+    if term.isupper():                                        # an acronym the post spells out: "Primary Health Care" for PHC
+        for full in re.findall(r"((?:[A-Z][\w&'-]*\s+(?:of\s+|and\s+|for\s+|in\s+)?){1,7})\(\s*" + re.escape(term) + r"\s*\)", advert_text or ""):
+            words = [x for x in re.findall(r"[a-z]{3,}", full.lower()) if x not in ("and", "for", "the")]
+            if words and all(x in text for x in words[-len(term):]):
+                return True
     if k in SAME_AS:
         return bool(re.search(SAME_AS[k], text))
     m = re.fullmatch(r"(\d+)\s*(?:-|to)?\s*(\d*)\s*-?\s*years?", term.strip().lower())
@@ -277,7 +283,7 @@ def requirements_kept(post_reqs, advert_reqs):
             continue                                   # an ordinary word the advert also writes in small letters
         if _key(t) in have or t in lost:
             continue
-        if _said_otherwise(t, post_reqs):
+        if _said_otherwise(t, post_reqs, advert_reqs):
             continue
         lost.append(t)
     return lost
