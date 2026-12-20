@@ -2,45 +2,23 @@
  "id": "PSV-2026-43-162",
  "hash": "efde957af4ff85e8",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 3,
- "failed": true,
- "verified": false,
- "model_error": true,
- "problems": [
-  "model error: HTTP Error 500: Internal Server Error"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Transport is looking for a Director in Pretoria. The role involves managing ICT systems, governance and security for the department.",
-  "read_first": "Applicants must have a NQF level 7 qualification in Computer Science or related field. They must have 5 years of managerial experience in ICT. Certificates in ITIL, COBIT and TOGAF are mandatory. A drivers licence is required.",
-  "duties": [
-   "Manage ICT governance and architecture.",
-   "Develop ICT compliance and risk management.",
-   "Ensure secure ICT systems.",
-   "Provide strategic leadership for transport systems.",
-   "Oversee ICT audit and assurance.",
-   "Manage directorate resources."
-  ],
-  "requirements": [
-   "Undergraduate NQF level 7 qualification in Computer Science/Information Technology/Computer Systems Engineering/Information Systems/Informatics/Business Information Systems. 5 years working experience at a middle/senior managerial level in ICT.",
-   "Certificates in ITIL, COBIT and TOGAF.",
-   "CGEIT Certificate is an added advantage.",
-   "Knowledge of Public Service Regulations.",
-   "Knowledge of Public Financial Management Act (PFMA).",
-   "Knowledge of Treasury Regulations.",
-   "Knowledge of Government Wide Enterprise Architecture (GWEA) Framework.",
-   "Knowledge of DPSA Policy Framework on Corporate Governance of ICT.",
-   "Extensive knowledge of ICT Security and related directives and standards.",
-   "Knowledge of project management.",
-   "Understanding of performance management system.",
-   "Drivers licence."
-  ],
+ "written": "2026-12-20",
+ "tries": 2,
+ "runs": 1,
+ "failed": false,
+ "verified": true,
+ "model_error": false,
+ "problems": [],
+ "post": {
+  "intro": "The Department of Transport is seeking a Director for Transport Information Systems, ICT Governance and IT Security in Pretoria, Gauteng. This is a permanent position that involves managing and coordinating ICT systems, governance, and security within the department.",
+  "role": "The Director will be responsible for ensuring effective ICT governance and enterprise architecture, as well as coordinating transport information systems. They will develop and manage ICT architecture, compliance, audit assurance, risk management, and continuity. The role also involves providing strategic leadership in planning and overseeing transport information systems, as well as managing the directorate's resources.",
+  "requirements": "The candidate must hold an undergraduate qualification at NQF level 7 in Computer Science, Information Technology, Computer Systems Engineering, Information Systems, Informatics, or Business Information Systems, as recognised by SAQA. They must have at least five years of working experience at a middle or senior managerial level in the ICT environment and the ICT field. Certificates in ITIL, COBIT, and TOGAF are required, while the CGEIT Certificate is an added advantage. Knowledge of Public Service Regulations, the Public Financial Management Act (PFMA), and Treasury Regulations is necessary. The candidate must also understand the Government Wide Enterprise Architecture (GWEA) Framework and the DPSA Policy Framework on Corporate Governance of ICT. They should have extensive knowledge of ICT security and related directives and standards, as well as project management skills. Additionally, they must demonstrate understanding of performance management systems, hold a drivers licence, and possess skills in communication, financial management, strategic capability and leadership, people management, and empowerment.",
+  "apply": "Applications should be submitted to the Department of Transport, Private Bag X193, Pretoria, 0001, or hand delivered to the 159 Forum Building, Cnr Struben and Bosman Street, Pretoria, for attention to the Recruitment Unit. Applications can also be emailed to Recruitment@dot.gov.za or submitted via the e-recruitment system at erecruit.transport.gov.za. Email applications must be sent as a single attachment and include the name of the post in the subject line. The reference number to quote is DOT/HRM/2026/43. The closing date is 08 January 2027.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "rules": 4
+ "draft": null,
+ "rules": 7
 }

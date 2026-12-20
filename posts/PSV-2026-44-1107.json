@@ -2,25 +2,23 @@
  "id": "PSV-2026-44-1107",
  "hash": "855033d556cc54ae",
  "model": "qwen3:8b",
- "written": "2026-12-19",
- "tries": 5,
- "runs": 2,
- "failed": true,
- "verified": false,
+ "written": "2026-12-20",
+ "tries": 2,
+ "runs": 3,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "the requirements paragraph leaves out: MIG, WSIG, RBIG, PFMA. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
+ "problems": [],
+ "post": {
   "intro": "The Department of Local Government in the Western Cape is seeking two Deputy Directors for the Water Resilience: Infrastructure Governance and Service Delivery role. These are permanent positions based in the Western Cape, focusing on managing and improving water security infrastructure and service delivery systems.",
-  "role": "The Deputy Director will support the Chief Engineer in managing the Water Resilience Programme, including programme management and technical oversight. They will develop and track indicators to assess the progress of municipal water security infrastructure governance and service delivery. The role also involves participating in intergovernmental relations platforms, coordinating the development of the Single Support Plan, and managing the performance of the directorate. Additionally, they will handle financial management tasks related to the position.",
-  "requirements": "Applicants must hold a qualification at NQF level 6 in Civil Engineering or higher. They must have at least 3 years of middle management experience and 3 years of experience in the Engineering field. Required competencies include knowledge of legislation, regulatory frameworks, policies, and best practices related to water infrastructure governance and service delivery. They must also understand information systems like IPS2, procurement processes, and relevant acts such as the National Water Act and Water Services Act. Familiarity with financial policies, public finance, and human resources processes is essential. Required skills include communication, numeracy, computer literacy, and financial management. Additional advantages include knowledge of modern governance systems, regional factors affecting water security, and skills in conflict management and innovation.",
+  "role": "The Deputy Director will support the Chief Engineer in managing the Water Resilience Programme, including programme management and technical oversight. They will also develop and track indicators to assess the maturity of municipal water security governance and service delivery. The role involves participating in intergovernmental platforms related to water security, coordinating the development of the Single Support Plan, and ensuring the successful implementation of water security initiatives. They will also manage the performance of the directorate and handle financial management tasks.",
+  "requirements": "Applicants must hold a qualification at NQF level 6 in Civil Engineering or a higher equivalent. They must have at least 3 years of middle management experience and 3 years of experience in the engineering field. Competencies include a working knowledge of legislation, regulatory frameworks, policies, and best practices related to water infrastructure governance and service delivery. They should also understand information systems used for managing knowledge and information, such as IPS2, and be familiar with project management, procurement, and tendering processes. Knowledge of the National Water Act, Water Services Act, doRA, MIG, WSIG, and RBIG frameworks is required. They must also have an understanding of modern governance systems, public service procedures, public finance, human resources, PFMA, and financial policies. Additionally, they should be aware of regional and local political, economic, and social factors affecting water security in the Western Cape. Required skills include communication, numeracy, computer literacy, accounting, analytical thinking, creativity, self-management, financial management, customer focus, planning, conflict management, people management, negotiation, problem-solving, innovation, and self-discipline. Adaptability and openness to new ideas are also essential.",
   "apply": "Applications must be submitted online via the provided portal: http://www.westerncape.gov.za/jobs or https://westerncapegov.erecruit.co. Use the new Z83 form and include a detailed CV. Reference number LG 49/2026 must be quoted. The closing date for applications is 25 January 2027.",
   "documents": [
-   "new Z83 form",
+   "Z83 form",
    "detailed CV"
   ]
  },
+ "draft": null,
  "rules": 7
 }

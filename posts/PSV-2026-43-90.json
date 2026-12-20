@@ -2,43 +2,23 @@
  "id": "PSV-2026-43-90",
  "hash": "1bbaf0c271b4a0b2",
  "model": "qwen3:8b",
- "written": "2026-12-11",
- "tries": 3,
- "failed": true,
- "verified": false,
+ "written": "2026-12-20",
+ "tries": 5,
+ "runs": 1,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "not supported by the advert: Mentioning computer skills. Remove computer skills from requirements.",
-  "not supported by the advert: Mentioning knowledge of the Public Finance Management Act. Remove this from requirements.",
-  "not supported by the advert: Mentioning knowledge of Treasury Regulations. Remove this from requirements.",
-  "not supported by the advert: Mentioning knowledge of Preferential Procurement Policy Framework Act and applicable procurement prescripts, B-BBEE requirements, asset management, demand, acquisition, logistics, contract and disposal management. Remove this from requirements.",
-  "not supported by the advert: documents: [\"Z83 form\", \"CV\"]"
- ],
- "post": null,
- "draft": {
-  "intro": "The Department of Higher Education and Training is looking for an Assistant Director: Supply Chain Management. The post is based in Central Office, North West, and is permanent.",
-  "read_first": "Applicants must have a Grade 12 or NC(V) Level 4, a recognised three-year National Diploma or Bachelor's degree (NQF Level 6) in Supply Chain Management, Logistics, Finance or another relevant qualification. They must have at least 5 years' relevant supply chain management experience, of which at least 3 years must have been at supervisory level.",
-  "duties": [
-   "Develop supply chain management policies and procedures."
-  ],
-  "Implement and monitor internal controls for supply chain management policies and procedures.": "Manage demand planning, acquisition and logistics processes.",
-  "Support the annual procurement plan.": "Oversee procurement of goods and services.",
-  "Manage quotations, bids, supplier records, contract administration and procurement reporting.": "Oversee asset management, inventory and disposal processes.",
-  "Ensure reliable audit trails and records.": "Monitor procurement risks, compliance and audit findings.",
-  "Manage staff, budgets and resources within the unit.": "",
-  "requirements": [
-   "Grade 12 or NC(V) Level 4."
-  ],
-  "A recognised three-year National Diploma or Bachelor's degree (NQF Level 6) in Supply Chain Management, Logistics, Finance or another relevant qualification.": "At least 5 years' relevant supply chain management experience.",
-  "Of which at least 3 years must have been at supervisory level.": "A valid driver's license.",
+ "problems": [],
+ "post": {
+  "intro": "The Department of Higher Education and Training is seeking an Assistant Director: Supply Chain Management to join its Finance and Administration team at the Central Office in North West. This is a permanent position that involves managing supply chain processes and ensuring compliance with relevant legislation.",
+  "role": "The Assistant Director will be responsible for developing and implementing supply chain policies, managing procurement processes, and overseeing asset management. They will also monitor procurement risks, manage staff and budgets, and ensure compliance with legal and regulatory requirements. The role requires coordination with stakeholders and the production of detailed reports.",
+  "requirements": "Applicants must hold a Grade 12 certificate or NC(V) Level 4, along with a recognised three-year National Diploma or Bachelor's degree (NQF Level 6) in Supply Chain Management, Logistics, Finance, or a related field. They must have at least 5 years of relevant experience, with a minimum of 3 years in a supervisory role. A valid driver's license and computer skills are compulsory. Knowledge of the Public Finance Management Act, Treasury Regulations, Preferential Procurement Policy Framework Act, and related procurement guidelines is required. Understanding of B-BBEE requirements, asset management, and contract management is also necessary. Strong skills in ethical decision-making, planning, stakeholder engagement, report preparation, financial oversight, and team leadership are essential.",
+  "apply": "Applications should be emailed to centraloffice.recruitment@taletso.edu.za with the post title and reference number TLT/21/11/2026 in the subject line. Alternatively, applications can be hand-delivered to the HR Office at Taletso TVET College, Kgora Building, Mafikeng Campus, Mahikeng. Faxed applications will not be accepted. The closing date is 15 January 2027 at 16h00.",
   "documents": [
-   "Z83 form",
-   "CV"
-  ],
-  "about_employer": "The Department of Higher Education and Training is based in Central Office, North West.",
-  "mistakes": [
-   "Mentioning computer skills. Remove computer skills from requirements."
-  ],
-  "Mentioning knowledge of the Public Finance Management Act. Remove this from requirements.": "Mentioning knowledge of Treasury Regulations. Remove this from requirements."
- }
+   "completed and signed prescribed Z83 application form (2021 version)",
+   "comprehensive, updated CV"
+  ]
+ },
+ "draft": null,
+ "rules": 7
 }
