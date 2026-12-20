@@ -104,7 +104,18 @@ jobs:
           git add posts jobs employers sitemap.xml *.html
           git diff --cached --quiet && exit 0
           git commit -m "Write job posts"
-          for i in 1 2 3; do git push && break; git pull --rebase -X theirs || { git rebase --abort; exit 1; }; sleep 5; done
+          for i in 1 2 3; do
+            git push && break
+            # main moved (the nightly run): take it as it is, put the new posts on top and build again
+            cp -r posts /tmp/new_posts
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp /tmp/new_posts/*.json posts/ && rm -rf /tmp/new_posts
+            python build_static.py && python build_employers.py && python build_guides.py && python audit_site.py
+            git add posts jobs employers sitemap.xml *.html
+            git diff --cached --quiet && break
+            git commit -qm "Write job posts"
+            sleep 5
+          done
       - name: Keep writing until every job has a post
         if: always()
         env:
