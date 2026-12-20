@@ -121,7 +121,16 @@ jobs:
           git commit -m "Update jobs, static pages, sitemap" || echo "no changes"
           for i in 1 2 3; do
             git push && break
-            git pull --rebase -X theirs || { git rebase --abort; exit 1; }
+            if ! git pull --rebase -X theirs; then
+              # a file one side deleted and the other changed: keep this run's version of site files, and the writer's posts
+              for f in $(git diff --name-only --diff-filter=U); do
+                case "$f" in
+                  posts/*) git checkout --ours -- "$f" 2>/dev/null && git add "$f" || git rm -q "$f" ;;
+                  *) git checkout --theirs -- "$f" 2>/dev/null && git add "$f" || git rm -q "$f" ;;
+                esac
+              done
+              GIT_EDITOR=true git rebase --continue || { git rebase --abort; exit 1; }
+            fi
             sleep 5
           done
 
