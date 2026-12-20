@@ -129,7 +129,7 @@ def copied(post, src, n=10):
             run = ws[i:i + n]
             if sum(1 for w in run if w[:1].isupper() or re.search(r"\d|/", w)) >= n * 0.5:
                 continue
-            if re.search(r"Z83|\bCV\b|certified|Senior Management|SAQA|NQF|Senior Certificate|identity|Street|Private|Bag|Road|corner|Building|Floor|Office|Avenue|Drive|@|http|www", " ".join(run), re.I):
+            if re.search(r"Z83|\bCV\b|certified|Senior Management|SAQA|NQF|Council|registration with|//|gov\.za|Senior Certificate|identity|Street|Private|Bag|Road|corner|Building|Floor|Office|Avenue|Drive|@|http|www", " ".join(run), re.I):
                 continue                               # how to apply: the form, the address and the email must be exact
             if " " + " ".join(w.lower() for w in run) + " " in " " + adv + " ":
                 out.append(" ".join(run))
@@ -247,6 +247,22 @@ def _key(t):
     return re.sub(r"[\s-]+|\bto\b|\band\b|\bbetween\b|\blevel\b", "", t)
 
 
+SAME_AS = {"grade12": r"senior certificate|matric|grade 12|grade twelve", "matric": r"senior certificate|matric|grade 12"}
+
+
+def _said_otherwise(term, post_parts):
+    """The post states the term in other words: "10 of these years" for "10 years", "matric" for "Grade 12"."""
+    text = " ".join(post_parts or []).lower()
+    text = re.sub(r"\b(" + "|".join(NUM_WORDS) + r")\b", lambda m: NUM_WORDS[m.group(1)], text)
+    k = _key(term)
+    if k in SAME_AS:
+        return bool(re.search(SAME_AS[k], text))
+    m = re.fullmatch(r"(\d+)\s*(?:-|to)?\s*(\d*)\s*-?\s*years?", term.strip().lower())
+    if m:
+        return all(re.search(r"\b" + n + r"\b(?:\W+\w+){0,5}?\W+years?\b", text) for n in m.groups() if n)
+    return False
+
+
 def requirements_kept(post_reqs, advert_reqs):
     """What the rewritten requirements left out of the advert's own list: every NQF level, number of years,
     licence code, registration body or acronym, licence, degree, diploma and matric must still be there.
@@ -259,8 +275,11 @@ def requirements_kept(post_reqs, advert_reqs):
             continue
         if t.isupper() and len(t) > 3 and t.lower() in (advert_reqs or "").lower().replace(t.lower(), "", 1):
             continue                                   # an ordinary word the advert also writes in small letters
-        if _key(t) not in have and t not in lost:
-            lost.append(t)
+        if _key(t) in have or t in lost:
+            continue
+        if _said_otherwise(t, post_reqs):
+            continue
+        lost.append(t)
     return lost
 
 
