@@ -1,0 +1,23 @@
+{
+ "id": "TFG-15181",
+ "hash": "ea8b1c717eb31907",
+ "model": "qwen3:8b",
+ "written": "2026-12-20",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
+ "model_error": false,
+ "problems": [
+  "\"must have at least 3 years of relevant IT experience\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "TFG is seeking a Data Engineer to join their team in the Western Cape. The role involves designing, implementing, and maintaining data infrastructure to support data analysis and insights for the Insights team. The Data Engineer will work closely with various stakeholders to ensure data is effectively sourced, stored, and accessible.",
+  "role": "The Data Engineer will be responsible for developing and managing data pipelines to extract, transform, and load data from multiple sources into data warehouses or lakes. They will also design and implement data models, optimize database schemas, and ensure data security and compliance. The role includes monitoring and troubleshooting ETL processes, creating dashboards and reports, and collaborating with cross-functional teams to align with data strategies.",
+  "requirements": "The candidate must have at least 3 years of relevant IT experience or related qualification. They should have 3+ years of experience in data pipeline design and development. Proficiency in Python and/or SQL is required, along with experience with relational database management systems such as SQL Server, MySQL, and PostgreSQL. They must also be able to use scripting languages like Powershell, Bash, or Python for automation. Experience using unit and integration tests is compulsory. The candidate should be proficient in working with production environments and tools used for business intelligence, such as PowerBI, Tableau, or Pyramid Analytics. A Databricks Certified Data Engineer Associate certification is required. Experience with Azure data technologies and relevant Azure certifications is advantageous. Hands-on experience with Azure DevOps, Git, CI/CD practices, Docker, and containerization is compulsory. Exposure to .net entity framework, Databricks, Delta Lake, and PySpark is required. Experience with data streaming or distributed processing technologies like Kafka or Hadoop is compulsory. Experience delivering data projects in Retail, Finance, Customer, or HR domains is advantageous. Experience mentoring junior engineers is advantageous. The candidate must demonstrate behaviours such as managing complexity, having a strategic mindset, being tech-savvy, cultivating innovation, and driving engagement.",
+  "apply": "Interested candidates should apply through the official advert. For more information, contact TFG directly using the contact details provided in the original advertisement.",
+  "documents": []
+ },
+ "rules": 7
+}

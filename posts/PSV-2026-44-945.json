@@ -2,44 +2,25 @@
  "id": "PSV-2026-44-945",
  "hash": "edf230e0ab75065c",
  "model": "qwen3:8b",
- "written": "2026-12-18",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-20",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Office of the Premier (North West) is hiring an Assistant Director: Organizational Development in Mmabatho. The role involves supporting organisational development services in the Office of the Premier.",
-  "read_first": "Applicants must have a three-year tertiary qualification at NQF level 6. They must have 3-5 years’ experience in organisational development, with 2 years at supervisory level. No registration is compulsory.",
-  "duties": [
-   "Design and develop strategic focus structure",
-   "Facilitate job evaluation and create job descriptions",
-   "Manage and improve processes",
-   "Maintain personnel information systems and establishment control",
-   "Develop and implement service delivery improvement programmes",
-   "Manage change management processes"
-  ],
-  "requirements": [
-   "Three-year tertiary qualification in Management Services/Organisational Development/Production Management/Operations Management/Industrial and Organisational psychology/Human Resources Management at NQF level 6 NQF level and credits",
-   "3-5 years’ experience in organisational development",
-   "2 years’ experience at supervisory level",
-   "Knowledge of organisational development/design",
-   "Knowledge of form design and control",
-   "Knowledge of job evaluation system, procedure and methods study",
-   "Knowledge of work processes and procedures",
-   "Knowledge of compilation of management report",
-   "Knowledge of HR Planning",
-   "Knowledge of business process management",
-   "Knowledge of service delivery improvement principles",
-   "Knowledge of change management techniques"
-  ],
+ "problems": [
+  "\"service delivery improvement principles change management techniques organisational functionality assessment\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Office of the Premier (North West) is seeking an Assistant Director: Organizational Development to work in Mmabatho. This is a permanent position that involves providing organisational development services within the Office of the Premier.",
+  "role": "The Assistant Director will be responsible for facilitating the design and development of strategic focus structures. They will also manage the process of job evaluation and create job descriptions. The role includes overseeing process management and improvement, maintaining personnel information systems, and implementing service delivery improvement programmes along with change management initiatives.",
+  "requirements": "Applicants must hold a three-year tertiary qualification in Management Services, Organisational Development, Production Management, Operations Management, Industrial and Organisational psychology, or Human Resources Management at NQF level 6 with credits. They must have 3-5 years’ experience in organisational development, with a minimum of 2 years at a supervisory level. Knowledge of organisational development and design, form design and control, job evaluation systems, procedures, and methods study is required. Candidates should also understand work processes and procedures, management reporting, HR planning, and business process management. They must be familiar with service delivery improvement principles, change management techniques, organisational functionality assessment, and personal information systems. Good communication skills, report writing skills, planning and organising abilities, facilitation, coordination, conflict resolution, problem solving, project management, leadership, and presentation skills are essential. The ability to interpret and apply policy, formulate policy, think analytically and innovatively, and conduct research is also required.",
+  "apply": "Applications should be emailed to ooprecruitment13@nwpg.gov.za. Include the reference number from the official advert, which starts with NWP/OOP/2026. The closing date is 21 December 2026 at 16H00. Late applications will not be considered. Use the new Z83 form and attach a detailed CV.",
   "documents": [
    "Z83 form",
-   "Detailed CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }

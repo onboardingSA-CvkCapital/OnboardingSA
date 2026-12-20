@@ -2,42 +2,26 @@
  "id": "PSV-2026-44-1066",
  "hash": "477d26c86cd03b16",
  "model": "qwen3:8b",
- "written": "2026-12-15",
- "tries": 3,
- "failed": false,
- "verified": true,
+ "written": "2026-12-20",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Health and Wellness (Western Cape) is hiring an Administration Clerk: Finance (Revenue). The post is based in Groote Schuur Hospital and is permanent.",
-  "read_first": "Applicants must have a Senior Certificate (or equivalent) with Mathematics or Accounting as a passed subject or equivalent experience. No compulsory registration or licence is required. There is no mention of where you must live or your age.",
-  "duties": [
-   "Manage fees revenue and follow-up administration according to PGWC policies and procedures",
-   "Collect revenue on outstanding hospital accounts",
-   "Provide Debt Relief",
-   "Perform Main Cashier duties, general fees administration and account related duties",
-   "Liaise with patients, all categories of staff and other external bodies such as the medical aid schemes and administrators",
-   "File documents, compile stats and perform relief duties",
-   "Cover for colleagues in all areas as required"
-  ],
-  "requirements": [
-   "Minimum educational qualification: Senior Certificate (or equivalent) with Mathematics or Accounting as a passed subject and/or Senior Certificate (or equivalent) with experience/competencies that focuses on the Key Performance Areas (KPA’s) of the post",
-   "Experience: Appropriate experience in a Fees related environment",
-   "Competencies (knowledge/skills): Good interpersonal abilities",
-   "Competencies (knowledge/skills): Strong sense of confidentiality and communication skills",
-   "Competencies (knowledge/skills): Knowledge of Hospital Fees Memorandum 18",
-   "Competencies (knowledge/skills): Knowledge of UPFS",
-   "Competencies (knowledge/skills): Knowledge of HIS (Clinicom, AR Systems)",
-   "Competencies (knowledge/skills): Knowledge of Finance Instructions",
-   "Competencies (knowledge/skills): Knowledge of PFMA and Treasury Instructions",
-   "Competencies (knowledge/skills): Computer literacy"
-  ],
+ "problems": [
+  "\"Certificate (or equivalent) with Mathematics or Accounting as a passed\" is copied from the advert: say it in your own words",
+  "\"No payment of any kind is required when applying for\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Health and Wellness (Western Cape) is seeking an Administration Clerk: Finance (Revenue) to work at Groote Schuur Hospital. This is a permanent position that involves managing fees revenue and related administrative tasks in accordance with established policies and procedures.",
+  "role": "The Administration Clerk: Finance (Revenue) will handle fees revenue and follow-up administration functions as per PGWC policies. They will collect revenue from outstanding hospital accounts, provide debt relief, and perform duties related to main cashiering, general fees administration, and account management. The role also includes liaising with patients, staff, and external bodies such as medical aid schemes. They will file documents, compile statistics, and perform relief duties as needed, while also covering for colleagues in different areas when required.",
+  "requirements": "Applicants must have a minimum educational qualification of Senior Certificate (or equivalent) with Mathematics or Accounting as a passed subject, or a Senior Certificate (or equivalent) with experience or competencies that focus on the Key Performance Areas (KPA’s) of the post. They must have appropriate experience in a fees-related environment. Competencies required include good interpersonal abilities, a strong sense of confidentiality, and strong communication skills. Knowledge of Hospital Fees Memorandum 18, UPFS, HIS (Clinicom, AR Systems), Finance Instructions, PFMA, and Treasury Instructions is essential. Computer literacy is also required. These qualifications and skills are compulsory for the role.",
+  "apply": "Applications should be submitted online via www.westerncape.gov.za/health-jobs by clicking on 'online applications'. The closing date is 21 December 2026, 17:00PM. Applicants must use the new Z83 form and attach a detailed CV. No payment of any kind is required when applying for this post.",
   "documents": [
    "Z83 form",
-   "CV"
-  ],
-  "about_employer": ""
+   "detailed CV"
+  ]
  },
- "draft": null,
- "rules": 4
+ "rules": 7
 }

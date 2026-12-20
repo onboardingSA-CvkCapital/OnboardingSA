@@ -2,48 +2,25 @@
  "id": "PSV-2026-44-1103",
  "hash": "1999ba8094f893da",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-20",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Infrastructure (Western Cape) is hiring a Candidate Engineer for the Candidate Programme and Professional Development in Oudtshoorn. The post is based in the Department of Infrastructure, Infrastructure Western Cape Government.",
-  "read_first": "Applicants must have an Engineering Degree (B Eng/BSC (Eng)) or relevant qualification in Civil Engineering. Registration with ECSA as a Candidate Engineer is compulsory. A valid driving licence is required.",
-  "duties": [
-   "Design new systems to solve practical engineering problems.",
-   "Plan, design, operate and maintain engineering projects.",
-   "Develop cost-effective solutions according to standards.",
-   "Evaluate existing technical manuals, standard drawings and procedures.",
-   "Train and develop technicians and technologists.",
-   "Promote safety in line with statutory and regulatory requirements.",
-   "Prepare inputs for resource utilisation.",
-   "Adhere to regulations for Supply Chain Management and HR administration.",
-   "Report on service delivery.",
-   "Keep up with new technologies and procedures."
-  ],
-  "requirements": [
-   "Engineering Degree (B Eng/BSC (Eng)) or relevant qualification in Civil Engineering.",
-   "Registration with ECSA as a Candidate Engineer is compulsory upon appointment.",
-   "A valid driving licence.",
-   "Technical project management.",
-   "Engineering design and analysis knowledge.",
-   "Research and development.",
-   "Computer-aided engineering applications.",
-   "Knowledge of legal compliance.",
-   "Technical report writing.",
-   "Networking.",
-   "Decision making.",
-   "Team work."
-  ],
+ "problems": [
+  "\"at level D or E while working on civil infrastructure\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Infrastructure (Western Cape) is seeking a Candidate Engineer for the Candidate Programme and Professional Development role in Oudtshoorn. This is a contract position based in Oudtshoorn, within the Western Cape province. The role involves engineering tasks related to planning, designing, and maintaining infrastructure projects.",
+  "role": "The Candidate Engineer will be responsible for designing systems to address engineering challenges and enhance efficiency and safety. They will plan, design, operate, and maintain engineering projects, develop cost-effective solutions, and evaluate existing technical manuals and procedures. The role also includes training technicians and technologists, promoting safety, and performing office administration tasks such as preparing resource utilisation inputs and adhering to supply chain and HR procedures. The individual will also report on service delivery, conduct research, and liaise with relevant bodies and councils.",
+  "requirements": "Applicants must hold an Engineering Degree such as B Eng or BSC (Eng) or a relevant qualification in Civil Engineering. Registration with ECSA as a Candidate Engineer is required upon appointment. A valid driving licence is also necessary. Experience of three to six years post-qualification, preferably in civil infrastructure projects, is preferred. Preference may be given to those who have achieved a Degree of Responsibility at level D or E while working on civil infrastructure projects. Competencies required include project management, engineering design and analysis knowledge, research and development skills, computer-aided engineering applications, legal compliance knowledge, and technical report writing. Generic competencies include decision making, teamwork, analytical skills, creativity, self-management, customer focus, communication, computer skills, planning and organising, and problem-solving abilities.",
+  "apply": "Applications must be submitted online via http://www.westerncape.gov.za/jobs or https://westerncapegov.erecruit.co. Use the new Z83 form and attach a detailed CV. Reference number DOI 10/2026 must be quoted. The closing date for applications is 25 January 2027.",
   "documents": [
-   "Z83 form",
+   "new Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 5,
- "revalidated": "2026-12-18"
+ "rules": 7
 }
