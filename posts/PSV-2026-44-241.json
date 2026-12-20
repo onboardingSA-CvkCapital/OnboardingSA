@@ -3,22 +3,24 @@
  "hash": "4537d30b9c4f0f5a",
  "model": "qwen3:8b",
  "written": "2026-12-20",
- "tries": 3,
- "runs": 4,
- "failed": false,
- "verified": true,
+ "tries": 5,
+ "runs": 7,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of Water and Sanitation is seeking a Chief Engineer Grade A to work in Infrastructure Management within the Central Operation Chief Directorate. The position is based in Pretoria, Gauteng, and is a permanent role.",
-  "role": "The Chief Engineer Grade A will manage technical services at Operations Central and provide engineering support to the water and sanitation sector. They will also contribute to strategic development and ensure quality assurance of technical solutions. The role involves designing engineering specifications, managing contracts, and overseeing work conducted by professional service providers. The individual will also be responsible for budgeting, project management, and site supervision.",
-  "requirements": "The candidate must hold an Engineering Degree (B Eng/BSc Eng) or a relevant qualification. They must have 6 years of post-qualification experience as a registered professional engineer and be compulsorily registered with the Engineering Council of South Africa (ECSA). A valid unexpired driver’s license is required. Experience in planning, designing, and constructing water resources infrastructure projects is necessary. The candidate must have extensive experience in project management, particularly for large water infrastructure projects. They should have a detailed understanding of construction procurement processes and experience in financial planning and management. Knowledge of project risk analysis and risk management is compulsory. The candidate must be able to work with multidisciplinary teams and have site supervision and project close-out experience. They should also have knowledge of programme, project, and financial management, as well as legal compliance in the technical environment. Familiarity with the water sector and relevant legislation, including the National Water Act, Public Finance Management Act (PFMA), and National Environmental Management Act, is required. The candidate must have working knowledge of computer-aided engineering applications and possess professional judgement, financial management skills, people management abilities, customer focus, and excellent communication skills.",
-  "apply": "Applications should be submitted online via the link https://erecruitment.dws.gov.za/. Include the reference number 211226/06 when applying. The closing date is 21 December 2026. Use the new Z83 form and attach a detailed CV. Candidates may need to complete skills, knowledge, practical, and theoretical tests. The office will transition to an SANWRI agency.",
+ "problems": [
+  "\"large water infrastructure projects. A detailed understanding of construction procurement\" is copied from the advert: say it in your own words",
+  "\"Candidates may be required to complete skills knowledge practical and\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Water and Sanitation is seeking a Chief Engineer Grade A to work in Infrastructure Management within the Central Operation Chief Directorate. The role is based in Pretoria, Gauteng, and involves managing technical services and providing engineering support to the water and sanitation sector.",
+  "role": "The Chief Engineer Grade A will oversee technical services at Operations Central and offer engineering support to the water and sanitation sector. They will also contribute to strategic development by providing recommendations to the Area Office and Cluster. The role includes evaluating and updating technical manuals, ensuring quality assurance through engineering principles, and managing contracts. They will also be involved in budgeting, supervising personnel and assets, and overseeing work conducted by professional service providers.",
+  "requirements": "The candidate must hold an Engineering Degree (B Eng/BSc Eng) or a relevant qualification. They need 6 years of post-qualification experience as a registered professional Engineer. Compulsory registration with the Engineering Council of South Africa (ECSA) as a Professional Engineer is required. A valid unexpired driver’s license must be disclosed. Experience in planning, designing, and constructing water resources infrastructure projects is necessary. They should have extensive experience in project management, particularly for large water infrastructure projects. A detailed understanding of construction procurement processes is essential. Experience in financial planning and financial management is required. Knowledge of project risk analysis and risk management is compulsory. The candidate must be able to work with associated professional fields in a multi-disciplinary team. They should have experience in site supervision and project close-out. Knowledge of programme, project, and financial management, along with the ability to liaise with various sector role players, is needed. They must understand the water sector and relevant legislation, including the National Water Act, Public Finance Management Act, and National Environmental Management Act. A working knowledge of Computer-aided Engineering applications is required. Knowledge of legal compliance in the technical environment, professional judgement, financial management, people management, customer focus, and excellent communication skills (both written and verbal) are also required. Strategic capability and leadership are important.",
+  "apply": "Applications should be submitted online via the link https://erecruitment.dws.gov.za/. The reference number to quote is 211226/06. The closing date is 21 December 2026. Applicants must use the new Z83 form and attach a detailed CV. Candidates may be required to complete skills, knowledge, practical, and theoretical tests. The office will transition to an SANWRI agency.",
   "documents": [
-   "Z83 form",
    "detailed CV"
   ]
  },
- "draft": null,
  "rules": 7
 }
