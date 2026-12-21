@@ -32,7 +32,7 @@ jobs:
       - id: plan
         run: |
           n=$(python write_posts.py --pending)
-          s=$(( (n + 44) / 45 )); [ $s -gt 20 ] && s=20   # one runner writes about 45 posts in its 4 hours
+          s=$n; [ $s -gt 20 ] && s=20   # always the most runners; each keeps rewriting its failed posts until they pass
           echo "count=$n" >> $GITHUB_OUTPUT
           echo "shards=$(python -c "import json;print(json.dumps(list(range($s))))")" >> $GITHUB_OUTPUT
           echo "$n posts pending, $s runners"

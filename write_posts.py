@@ -546,12 +546,17 @@ def main():
     todo = [j for i, j in enumerate(todo) if i % a.shards == a.shard]
     os.makedirs(OUT, exist_ok=True)
     start, done, failed = time.time(), 0, 0
-    for j in todo:
+    queue, recs = list(todo), {}
+    while queue:                                   # a post that fails goes to the back and is written again while time is left
+        j = queue.pop(0)
         if time.time() - start > MAX_SECONDS:
             print("time budget reached, the rest waits for the next run", file=sys.stderr)
             break
         t0 = time.time()
-        rec = scrub(write_one(j, load(j["id"])))
+        rec = scrub(write_one(j, recs.get(j["id"]) or load(j["id"])))
+        recs[j["id"]] = rec
+        if rec["failed"]:
+            queue.append(j)
         with open(os.path.join(OUT, page_id(j["id"]) + ".json"), "w", encoding="utf-8") as f:
             json.dump(rec, f, ensure_ascii=False, indent=1)
         done += 1
