@@ -331,6 +331,23 @@ def verify(post, src):
             if str(s).strip() and _overlap(str(s), src) < 0.8]
 
 
+ADD_MISSING = """You add to a job post written from a job advert. Write one or two plain sentences, in your own words, that explain
+these requirements from the advert: {terms}. Say what each one means for the applicant and whether the advert makes it
+compulsory. Keep every number, code and abbreviation exactly as the advert writes it. Do not copy the advert's sentences.
+Do not add anything the advert does not say. No lists, no headings, no dashes. Return JSON only: {{"sentences": "..."}}"""
+
+
+def add_missing(src, terms):
+    body = json.dumps({"model": MODEL, "stream": False, "think": False, "format": "json",
+                       "options": {"temperature": 0.2, "num_ctx": 8192},
+                       "messages": [{"role": "system", "content": ADD_MISSING.format(terms=terms)},
+                                    {"role": "user", "content": "ADVERT:\n" + src}]}).encode()
+    req = urllib.request.Request(OLLAMA + "/api/chat", body, {"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=1800) as r:
+        out = json.loads(json.loads(r.read())["message"]["content"])
+    return str(out.get("sentences") or "").strip()
+
+
 def write_one(j, old=None):
     src = advert(j)
     post, probs, tries, model_error = None, ["not written"], 0, False
@@ -357,6 +374,17 @@ def write_one(j, old=None):
             continue
         if not probs:
             break
+        lost = [p for p in probs if p.startswith("the requirements paragraph leaves out: ")]
+        if lost and len(lost) == len(probs):
+            try:                                   # only items left out: ask for the missing sentences, add them, check again
+                terms = lost[0][len("the requirements paragraph leaves out: "):].split(". Explain")[0]
+                fixed = dict(post, requirements=post["requirements"].rstrip() + " " + add_missing(src, terms))
+                probs = check(fixed, src) or verify(fixed, src)
+                if not probs:
+                    post = fixed
+                    break
+            except Exception:
+                pass
         feedback = "\n".join("- " + p for p in probs)
     prev_rec = load(j["id"]) or {}
     runs = (prev_rec.get("runs", 1) + 1) if prev_rec.get("hash") == advert_hash(j) and prev_rec.get("rules") == RULES_VERSION else 1
