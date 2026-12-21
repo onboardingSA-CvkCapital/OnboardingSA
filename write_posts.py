@@ -129,7 +129,7 @@ def copied(post, src, n=10):
             run = ws[i:i + n]
             if sum(1 for w in run if w[:1].isupper() or re.search(r"\d|/", w)) >= n * 0.5:
                 continue
-            if re.search(r"Z83|\bCV\b|certified|Senior Management|SAQA|NQF|Council|registration with|//|gov\.za|Senior Certificate|identity|Street|Private|Bag|Road|corner|Building|Floor|Office|Avenue|Drive|@|http|www", " ".join(run), re.I):
+            if re.search(r"Z83|\bCV\b|certified|Degree in|Diploma in|BCom|(?:management\W+\w*\W*){3}|Senior Management|SAQA|NQF|Council|registration with|//|gov\.za|Senior Certificate|identity|Street|Private|Bag|Road|corner|Building|Floor|Office|Avenue|Drive|@|http|www", " ".join(run), re.I):
                 continue                               # how to apply: the form, the address and the email must be exact
             if " " + " ".join(w.lower() for w in run) + " " in " " + adv + " ":
                 out.append(" ".join(run))
