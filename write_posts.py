@@ -337,6 +337,22 @@ compulsory. Keep every number, code and abbreviation exactly as the advert write
 Do not add anything the advert does not say. No lists, no headings, no dashes. Return JSON only: {{"sentences": "..."}}"""
 
 
+REPHRASE = """Rewrite this one sentence from a job post so that it says the same thing in clearly different words from the
+job advert: change the order and the wording, and do not reuse any run of five or more words from the advert. Keep every
+fact, number, name, code and abbreviation exactly. Add nothing. No dashes. Return JSON only: {"sentence": "..."}"""
+
+
+def rephrase(src, sentence):
+    body = json.dumps({"model": MODEL, "stream": False, "think": False, "format": "json",
+                       "options": {"temperature": 0.4, "num_ctx": 8192},
+                       "messages": [{"role": "system", "content": REPHRASE},
+                                    {"role": "user", "content": "ADVERT:\n" + src + "\n\nSENTENCE:\n" + sentence}]}).encode()
+    req = urllib.request.Request(OLLAMA + "/api/chat", body, {"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=1800) as r:
+        out = json.loads(json.loads(r.read())["message"]["content"])
+    return str(out.get("sentence") or sentence).strip()
+
+
 def add_missing(src, terms):
     body = json.dumps({"model": MODEL, "stream": False, "think": False, "format": "json",
                        "options": {"temperature": 0.2, "num_ctx": 8192},
@@ -374,6 +390,24 @@ def write_one(j, old=None):
             continue
         if not probs:
             break
+        copies = [p for p in probs if p.startswith('"') and '" is copied from the advert' in p]
+        if copies and len(copies) == len(probs):
+            try:                                   # only copied runs: have each sentence that holds one said again in other words
+                fixed = dict(post)
+                for p in copies:
+                    run = p[1:p.index('" is copied')]
+                    for k in PARAS:
+                        sents = re.split(r"(?<=[.!?])\s+", fixed.get(k) or "")
+                        for i, sen in enumerate(sents):
+                            if run.split()[0] in sen and run.split()[-1].strip(".") in sen:
+                                sents[i] = rephrase(src, sen)
+                        fixed[k] = " ".join(sents)
+                probs = check(fixed, src) or verify(fixed, src)
+                if not probs:
+                    post = fixed
+                    break
+            except Exception:
+                pass
         lost = [p for p in probs if p.startswith("the requirements paragraph leaves out: ")]
         if lost and len(lost) == len(probs):
             try:                                   # only items left out: ask for the missing sentences, add them, check again
