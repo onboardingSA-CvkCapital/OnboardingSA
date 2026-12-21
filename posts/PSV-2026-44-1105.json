@@ -1,43 +1,26 @@
 {
  "id": "PSV-2026-44-1105",
- "hash": "3ecf3ecce736bace",
+ "hash": "37aa66da720c6ef2",
  "model": "qwen3:8b",
- "written": "2026-12-12",
- "tries": 2,
- "failed": false,
- "verified": true,
+ "written": "2026-12-21",
+ "tries": 5,
+ "runs": 1,
+ "failed": true,
+ "verified": false,
  "model_error": false,
- "problems": [],
- "post": {
-  "intro": "The Department of the Local Government (Western Cape) is hiring a Chief Engineer (Electrical): Municipal Capital Budget Implementation. The post is based in the Department of the Local Government, Infrastructure Western Cape; Government. It is a permanent position.",
-  "read_first": "Applicants must have a 4-year Bachelor of Engineering (BEng) or Bachelor of Science in Engineering (BSc Eng) in Electrical Engineering. They must have at least 6 years' post-qualification experience. They must be compulsorily registered with the Engineering Council of South Africa (ECSA) as a Professional Engineer (Pr Eng). A valid driving license is required.",
-  "duties": [
-   "Support municipal interventions and energy resilience.",
-   "Provide technical oversight and compliance monitoring for provincial energy security infrastructure.",
-   "Manage financial, risk and governance compliance.",
-   "Oversee technical aspects of municipal infrastructure delivery across Western Cape municipalities.",
-   "Provide capacity building and professional mentorship."
-  ],
-  "requirements": [
-   "A 4-year Bachelor of Engineering (BEng) or Bachelor of Science in Engineering (BSc Eng) in Electrical Engineering.",
-   "Compulsory, active registration with the Engineering Council of South Africa (ECSA) as a Professional Engineer (Pr Eng).",
-   "At least 6 years' post-qualification appropriate engineering experience.",
-   "A valid driving license.",
-   "Knowledge of the Electricity Regulation Act and the National Energy Regulator of South Africa (NERSA) regulatory mandates.",
-   "Knowledge of municipal electricity distribution licensing.",
-   "Knowledge of energy loss and demandside management frameworks.",
-   "Knowledge of the Municipal Systems Act.",
-   "Knowledge of the Municipal Structures Act.",
-   "Knowledge of the Municipal Finance Management Act.",
-   "Knowledge of the Occupational Health and Safety Act and applicable electrical installation regulations.",
-   "Knowledge of modern systems of governance and administration, and public service procedures."
-  ],
+ "problems": [
+  "\"of Engineering (BEng) or Bachelor of Science in Engineering (BSc\" is copied from the advert: say it in your own words"
+ ],
+ "post": null,
+ "draft": {
+  "intro": "The Department of Local Government in the Western Cape is seeking a Chief Engineer (Electrical) to oversee the implementation of the municipal capital budget. This is a permanent position based in the Western Cape, focusing on technical and financial management of energy infrastructure projects.",
+  "role": "The Chief Engineer (Electrical) will provide specialist technical oversight and compliance monitoring for provincial energy security infrastructure. They will manage financial aspects, risk, and governance compliance. The role involves overall technical supervision of municipal infrastructure delivery across Western Cape municipalities, as well as capacity building and professional mentorship.",
+  "requirements": "The candidate must hold a 4-year degree in Electrical Engineering, either a Bachelor of Engineering (BEng) or Bachelor of Science in Engineering (BSc Eng). They must be actively registered with the Engineering Council of South Africa (ECSA) as a Professional Engineer (Pr Eng). At least 6 years of relevant engineering experience post-qualification is required. A valid driving license is compulsory. Knowledge of electrical distribution networks, substations, protection systems, and electrical structural/installation design norms is essential. The candidate must have deep understanding of the Electricity Regulation Act and the National Energy Regulator of South Africa (NERSA) regulatory mandates. Mastery of public finance and infrastructure frameworks, including PFMA, MFMA, DoRA, MIG, and INEP guidelines, as well as the IDMS, is required. They must apply engineering project contract models such as GCC, NEC, and FIDIC. Knowledge of municipal electricity distribution licensing, energy loss and demandside management frameworks, and relevant acts like the Municipal Systems Act, Municipal Structures Act, and Municipal Finance Management Act is compulsory. Familiarity with the Occupational Health and Safety Act and electrical installation regulations is needed. The candidate should also have skills in numeracy, computer literacy, language, project management, accounting, and finance. Strategic capability, leadership, problem-solving under pressure, and technical report writing are required. Experience with computer-aided design (CAD) and geographic information systems (GIS) toolsets, financial and contract management, and strategic intergovernmental relations (IGR) across Eskom and others is essential. Exceptional technical report writing, executive briefing, personnel management, professional coaching, and team empowerment are also required.",
+  "apply": "Applications must be submitted online via http://www.westerncape.gov.za/jobs or https://westerncapegov.erecruit.co. Include the reference number LG 54/2026 when applying. Use the new Z83 form and attach a detailed CV. The closing date for applications is 25 January 2027.",
   "documents": [
    "Z83 form",
    "detailed CV"
-  ],
-  "about_employer": ""
+  ]
  },
- "draft": null,
- "rules": 3
+ "rules": 7
 }
