@@ -4,22 +4,18 @@
  "model": "qwen3:8b",
  "written": "2026-12-22",
  "tries": 5,
- "runs": 10,
- "failed": true,
- "verified": false,
+ "runs": 11,
+ "failed": false,
+ "verified": true,
  "model_error": false,
- "problems": [
-  "\"technology teams and service providers to resolve operational issues strengthen\" is copied from the advert: say it in your own words",
-  "\"in finance accounting information systems business engineering or a related\" is copied from the advert: say it in your own words",
-  "the requirements paragraph leaves out: UAT. Explain every requirement in the advert."
- ],
- "post": null,
- "draft": {
-  "intro": "SAB is seeking a Business Transformation Lead for Finance and Order-to-Cash operations based in Sandton, Gauteng. The role involves enabling stable and continuously improving Finance and Order-to-Cash processes across the Africa Zone through collaboration with various teams and stakeholders.",
-  "role": "The Business Transformation Lead will work closely with functional process owners, operational teams, technology teams and service providers to resolve operational issues, strengthen controls and deliver ERP-enabled improvements. They will oversee incident and change management, support finance and OTC processes, drive process improvement initiatives and ensure compliance with control frameworks. The role also involves managing vendor and technology partners, coordinating project delivery and ensuring knowledge transfer during transitions.",
-  "requirements": "The candidate must hold a Bachelor’s degree in finance, accounting, information systems, business, engineering or a related discipline. They should have approximately 6 years of experience in business transformation, ERP delivery, process improvement, finance systems or operational support. At least 3 to 5 years of experience leading cross-functional transformation, ERP support or continuous-improvement initiatives is required. Experience in Finance and/or OTC processes within a shared-services, regional or global environment is essential. The role requires experience with SAP S/4HANA and/or SAP ECC, project delivery and BAU support. Knowledge of incident, problem, change and release management, vendor management, system integration testing, user acceptance testing, deployment and hypercare is compulsory. Multi-country experience, preferably in Africa, with exposure to SOX, MICS or a comparable control framework is required. Project management, Agile, Lean Six Sigma, business analysis, ITIL or SAP certification are advantageous. The candidate must have knowledge of Finance/R2R and Order-to-Cash processes, incident, problem, change and release management, process mapping, business requirements, root-cause analysis, system integration testing, user acceptance testing, internal-control and audit-evidence requirements. Advanced Microsoft Excel and PowerPoint skills, along with Power BI or equivalent reporting capability, are necessary. Additional advantageous skills include SAP FSCM and credit management, SAP FI/CO and SAP SD integration knowledge, banking, middleware, API and tax-platform integrations, ServiceNow or a comparable ticket-management platform, data migration and master-data governance, Lean Six Sigma, Agile delivery and working-capital analytics, and shared-services and global-business-services operating models.",
-  "apply": "Applicants should apply through the official advert. For further details, contact the employer directly using the provided contact information.",
+ "problems": [],
+ "post": {
+  "intro": "SAB is seeking a Business Transformation Lead for the Finance & OTC Business as a Service (BAU) role, based in Sandton, Gauteng. The position involves leading transformation initiatives to improve Finance and Order-to-Cash operations across the Africa Zone, ensuring stable and continuously improving processes.",
+  "role": "The Business Transformation Lead will work closely with functional process owners, operational teams, countries, technology teams and service providers to resolve operational issues and strengthen controls. They will oversee incident, problem and change management, support critical business cycles, and drive process improvements. The role also involves managing vendor and technology partners, ensuring compliance with control frameworks, and maintaining performance data to identify and prioritise interventions.",
+  "requirements": "The role requires a Bachelor’s degree in finance, accounting, information systems, business, engineering or a related discipline. Applicants must have approximately 6 years of experience in business transformation, ERP delivery, process improvement, finance systems or operational support. They must also have at least 3 to 5 years of experience leading cross-functional transformation, ERP support or continuous-improvement initiatives. Experience in Finance and/or OTC processes within a shared-services, regional or global environment is essential. Knowledge of SAP S/4HANA and/or SAP ECC, project delivery and BAU support is required. Experience in incident, problem, change and release management, vendor management, system integration testing (SIT), user acceptance testing (UAT), deployment and hypercare is also necessary. Mandatory is experience in multiple countries, especially in Africa, along with familiarity with SOX, MICS or a similar control framework. Project management, Agile, Lean Six Sigma, business analysis, ITIL or SAP certification are advantageous. Finance/R2R and Order-to-Cash process knowledge, incident, problem, change and release management, process mapping, business requirements, root-cause analysis, SIT and U.T. are all required. Advanced Microsoft Excel and PowerPoint skills, along with Power BI or equivalent reporting capability, are essential. SAP FSCM and credit management, SAP FI/CO and SAP SD integration knowledge, banking, middleware, API and tax-platform integrations, ServiceNow or a comparable ticket-management platform, data migration and master-data governance, Lean Six Sigma, Agile delivery and working-capital analytics are considered advantageous.",
+  "apply": "Interested candidates should apply through the official SAB advert. For specific application details, including the reference number, email, address or portal, please refer to the original advertisement.",
   "documents": []
  },
+ "draft": null,
  "rules": 7
 }
