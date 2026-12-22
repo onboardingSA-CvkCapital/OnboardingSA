@@ -117,6 +117,11 @@ def tidy(post):
     return post
 
 
+GLUE = {"the", "a", "an", "to", "be", "is", "are", "was", "must", "will", "should", "can", "may", "have", "has", "you",
+        "your", "we", "our", "this", "that", "which", "who", "for", "on", "at", "by", "as", "it", "they", "their",
+        "with", "from", "all", "any", "not", "no", "of"}
+
+
 def copied(post, src, n=10):
     """Runs of n words the post takes word for word from the advert. A run made mostly of names, numbers and
     qualification titles (capitalised words, NQF levels, references) is a fact that must be exact, not copying."""
@@ -131,6 +136,8 @@ def copied(post, src, n=10):
                 continue
             if re.search(r"Z83|\bCV\b|certified|\.za\b|\bAct\b|\bsection \d|Degree in|Diploma in|BCom|(?:management\W+\w*\W*){3}|Senior Management|SAQA|NQF|Council|registration with|//|gov\.za|Senior Certificate|identity|Street|Private|Bag|Road|corner|Building|Floor|Office|Avenue|Drive|@|http|www", " ".join(run), re.I):
                 continue                               # how to apply: the form, the address and the email must be exact
+            if sum(1 for w in run if w.lower() in GLUE) <= 1:
+                continue                               # a list of named things (plant, fields, systems) the post must name, not a copied sentence
             if " " + " ".join(w.lower() for w in run) + " " in " " + adv + " ":
                 out.append(" ".join(run))
                 break
