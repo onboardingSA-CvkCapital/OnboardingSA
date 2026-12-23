@@ -310,7 +310,10 @@ def tidy_post(post, j):
 def our_post(j):
     """The OnboardingSA write-up of this advert (write_posts.py), if one passed its checks for this exact advert."""
     from write_posts import load, advert_hash
+    from write_posts import writable
     rec = load(j.get("id", ""))
+    if not writable(j):
+        return None                                    # a one-line advert: no post can describe the job without inventing it
     if rec and rec.get("verified") and rec.get("post") and rec.get("hash") == advert_hash(j):
         from write_posts import tidy, check, advert
         post = tidy(dict(rec["post"]))

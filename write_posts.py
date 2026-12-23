@@ -477,6 +477,24 @@ def load(jid):
         return None
 
 
+def advert_words(j):
+    """Words the employer wrote about the job itself: duties, requirements and the About text, without our own
+    one-line summary ("X is hiring a Y, based in Z") and without the how-to-apply part."""
+    about = re.split(r"\n\s*How to apply\s*:", j.get("about_role") or "", flags=re.I)[0]
+    about = re.sub(r"^[^\n.]*\b(?:is hiring|is offering)\b[^\n]*", "", about.strip())     # our summary line
+    return len(" ".join([about, j.get("responsibilities") or "", j.get("requirements") or ""]).split())
+
+
+def writable(j):
+    """Enough of an advert to write a full post from without making anything up."""
+    return advert_words(j) >= 40 and len((j.get("responsibilities") or "").split()) + len(about_words(j)) >= 8
+
+
+def about_words(j):
+    about = re.split(r"\n\s*How to apply\s*:", j.get("about_role") or "", flags=re.I)[0]
+    return re.sub(r"^[^\n.]*\b(?:is hiring|is offering)\b[^\n]*", "", about.strip()).split()
+
+
 def pending(jobs):
     out, seen = [], set()
     for j in jobs:
@@ -485,7 +503,7 @@ def pending(jobs):
         seen.add(j.get("id"))
         if not j.get("id") or j.get("status", "live") != "live":
             continue
-        if len(" ".join(j.get(k) or "" for k in ("about_role", "responsibilities", "requirements")).split()) < 40:
+        if not writable(j):
             continue                                   # too little in the advert to write a post from
         old = load(j["id"])
         if old and old.get("hash") == advert_hash(j):
