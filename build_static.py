@@ -294,12 +294,15 @@ META_SENT = re.compile(
     r"|^There (?:is|are) no (?:mention|specific|compulsory|mentions)\b"
     r"|\b(?:it is implied|it is expected that|is expected, though|should be disregarded|may help improve|repeated in the advert)\b"
     r"|\bas stated in the advert\b|\bwhich is compulsory\.$"
-    r"|\bensures? the candidate\b|\bindicates the necessary\b|\bmeans the applicant must\b|\bwhich (?:refers to|stands for)\b"
-    r"|^(?:While )?[Ss]ome (?:of (?:these|the) )?(?:competencies|skills)\b[^.]*\b(?:advantage\w*|preferred|mandatory|considered)\b"
+    r"|\bensures? the candidate\b|\bindicates the necessary\b|\bmeans the applicant must\b|\b(?:it|which) (?:refers to|stands for)\b"
+    r"|\b(?:are|is) crucial for effectively\b|\bwhich (?:is|are) (?:a )?compulsory requirements?\b|\bwill help the candidate\b|\bthe only (?:qualifications|requirements)\b|\bmentioned in the requirements section\b"
+    r"|^(?:While )?[Ss]ome (?:of (?:these|the) )?(?:competencies|skills|requirements)\b[^.]*\b(?:advantage\w*|preferred|mandatory|considered)\b"
     r"|^While some competencies\b|\badvantageous but (?:are )?not (?:required|mandatory)\b"
     r"|^All (?:requirements|the requirements) are based on\b|^(?:It|The requirements) (?:focuses|focus|are based) on\b"
     r"|^For further details, contact\b|^Applications should be sent to the (?:email or portal|specified online portal)\b"
-    r"|^All applicants are encouraged to apply, but\b|^Candidates with the specified\b",
+    r"|^All applicants are encouraged to apply, but\b|^Candidates with the specified\b"
+    r"|\b, meaning (?:the|that) (?:applicant|candidate)\b|\bunspecified location\b|^While [^.]* is required, other [^.]* (?:are|is) considered advantageous\b|^These (?:qualities|competencies|skills|attributes|traits) are (?:essential|critical|crucial|important|key) for\b|^No [\w ,]*(?:details|information) (?:is|are) (?:provided|given|listed)\b|^This is a compulsory requirement\.$|\bare listed as knowledge rather than\b|^While [^.]* are listed as required\b"
+    r"|^The [A-Z][\w ]{2,30} (?:section|part) (?:outlines|emphasi[sz]es|highlights|lists|stresses)\b",
     re.I)
 CAPS_SENT = re.compile(r"^[^a-z]{12,}$")          # a sentence shouted in capitals, copied from the advert's notes
 
@@ -315,6 +318,14 @@ def _fix_text(x):
     x = re.sub(r"\{([^{}]{1,30})\}", r"(\1)", x)
     x = re.sub(r"\bPret,\s?oria\b|\bPret oria\b|\bPret\.(?=\s|$)|\bPret, Pretoria\b", "Pretoria", x)
     x = re.sub(r"\b([A-Za-z]+),([A-Za-z.]+@[\w.-]+)", r"\1.\2", x)    # "kwadabekaCHC,HRJob@..." in an email address
+    x = re.sub(r"^The advert (also )?(?:requires|asks for)\b", lambda m: "The role " + (m.group(1) or "") + "requires", x)
+    x = re.sub(r"^The advert (also )?(?:lists|mentions|highlights|notes|specifies|states)\b", lambda m: "The role " + (m.group(1) or "") + "calls for", x)
+    x = re.sub(r"\bcompanys\b", "company's", x)
+    x = re.sub(r"^It also specifies\b", "It also calls for", x)
+    x = re.sub(r"\bis listed as a minimum requirement\b", "is a minimum requirement", x)
+    x = re.sub(r",? (?:but|though|although) this is not a (?:mandatory )?requirement(?=\.)", "", x)   # invented gloss on the EE line
+    x = re.sub(r"\bZ8[.,]\s?[3T]\b|\bZ8\.T\b", "Z83", x)                  # "Z8,3" / "Z8.T" broken in the advert's PDF
+    x = re.sub(r"\b([A-Z]{1,4}),([A-Z]{1,4}\d)", r"\1\2", x)               # "DH,ET06/12/2026"
     return x
 
 
@@ -332,6 +343,12 @@ def tidy_post(post, j):
             seen.add(key)
             out.append(x)
         post[k] = " ".join(out) if out else post[k]
+    parts = [x.strip() for x in (j.get("job_title") or "").split(" - ")]
+    if (j.get("employer") or "") == "TFG" and len(parts) >= 3:          # "Store Manager - Sneaker Factory - Philippi": a TFG shop brand,
+        b = re.escape(parts[1])                                          # which the writer once took for a factory
+        for k in ("intro", "role"):
+            post[k] = re.sub(r"\bTFG, an? " + b + r" (?:based|located) in ([^.]*?), (is|are)\b", lambda m: f"TFG's {parts[1]} store in {m.group(1)} {m.group(2)}", post[k], flags=re.I)
+            post[k] = re.sub(r"\b(their|its) " + b + r" (?:located|based) in ", lambda m: f"{m.group(1)} {parts[1]} store in ", post[k], flags=re.I)
     from job_extras import source_of
     ref = (j.get("reference_no") or "").strip()
     if source_of(j) == "gov" and ref and not re.match(r"(?:PSV|KZNH)-", ref) and ref.lower() not in post["apply"].lower() and not re.search(r"[A-Z]{2,}[\s/-]*\d", post["apply"]):

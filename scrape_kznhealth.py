@@ -164,6 +164,8 @@ def read_post(block, cover, row, full=""):
     title = re.split(r"\s{3,}|\bREF(?:ERENCE)?\s*NO\b", title, flags=re.I)[0].strip(" :-([")
     title = re.sub(r"\s*[\u2013\u2014]\s*", " - ", title)
     title = re.sub(r"[\s(]*\b(?:AMENDED|RE-?ADVERT\w*)\b\)?\s*$", "", title, flags=re.I).strip(" :-")
+    if re.fullmatch(r"(?:(?:post|posts|centre|center|reference|ref|number|no|of|salary|facility)\b[\s:./]*)+", title, re.I):
+        title = ""                                     # the table header "CENTRE REFERENCE NUMBER OF POSTS", not a post
     ref = field(block, r"REF(?:ERENCE)?\.?\s*(?:NO|NUMBER)\.?") or row["ref"]
     ref = re.split(r"\s{2,}|\(", ref)[0].strip(" .:")
     salary = field(block, r"SALARY(?:\s+(?:NOTCH|LEVEL|SCALE|RANGE|PACKAGE))?|REMUNERATION|PACKAGE|STIPEND", multiline=True)

@@ -99,8 +99,11 @@ def build_row(cfg, x, columns):
             continue
         if p not in tail:
             tail.append(p)
-    province = PROV.get(region.lower(), "") or abbr.get(region.lower(), "") or (region if region in PROV.values() else "") \
-        or province_of(" ".join(tail))
+    named = any(PROV.get(p.lower()) or abbr.get(p.lower()) or p in PROV.values() or
+                re.search(r"\s(?:" + "|".join(PROV.values()) + r")$", p) for p in parts[2:])
+    town = province_of(" ".join(tail))
+    province = (town if town and not named else "") or PROV.get(region.lower(), "") or abbr.get(region.lower(), "") \
+        or (region if region in PROV.values() else "") or town          # a known town beats the feed's region (Groblersdal is not in Gauteng)
     loc = ", ".join(tail + ([province] if province else [])) or region
     plain = _h.unescape(re.sub(r"<[^>]+>", " ", desc))
     sched = (x.get("JobSchedule") or "").lower()

@@ -1814,6 +1814,17 @@ def _clean_once(j):
             j["about_role"] = (j.get("about_role") or "").replace(j["location"], "; ".join(segs))
             j["location"] = "; ".join(segs)
     fix_ref_in_location(j)
+    if re.fullmatch(r"R\s?\d{1,2}(?:,\d{3})?", (j.get("salary") or "").strip()):      # "R1,395": the figure was cut off in the PDF
+        j["about_role"] = re.sub(r",? paying " + re.escape(j["salary"]) + r"(?=\.)", "", j.get("about_role") or "")
+        j["salary"] = ""
+    if j.get("employer") == "TFG" and j.get("location"):
+        from sa_places import province_of as _prov
+        town = _prov(j["location"].split(",")[0])
+        if town and town != j.get("province") and town not in j["location"]:
+            j["location"] = j["location"].replace(j.get("province") or "\0", town) if j.get("province") else j["location"]
+            j["province"] = town                                              # "Groblersdal Mall, Gauteng": the feed's region was wrong
+    if j.get("location"):
+        j["location"] = re.sub(r"\s*;\s*;+", ";", j["location"]).strip(" ;,")   # "; Limpopo Regional Office" (an empty first place)
     fix_ref_closing_glued(j)
     fix_ref_items(j)
     fix_readvert_in_location(j)
@@ -1915,9 +1926,13 @@ def fix_plural_posts(j):
             j["about_role"] = new + about[len(first):]
 
 
+HEADER_TITLE = re.compile(r"(?:(?:post|posts|centre|center|reference|ref|number|no|of|salary|facility|institution)\b[\s:./]*)+", re.I)
+
+
 if __name__ == "__main__":
     for p in sys.argv[1:] or ["jobs.json"]:
         data = json.load(open(p, encoding="utf-8"))
         data = [clean_job(j) for j in data]
+        data = [j for j in data if not HEADER_TITLE.fullmatch(j.get("job_title") or "")]   # a table header read as the title
         json.dump(data, open(p, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         print(f"{p}: cleaned {len(data)} jobs", file=sys.stderr)

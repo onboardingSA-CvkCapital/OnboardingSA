@@ -367,13 +367,16 @@ def to_bullets(text, max_items_per_group=12, split_lists=False):
 
 
 def money(salary_text):
-    m = re.search(r"R\s?(\d{1,3}(?:[ ,]\d{3})+|\d{4,})(?:\.\d+)?(?:\s*[-–]\s*R?\s?(\d{1,3}(?:[ ,]\d{3})+|\d{4,}))?"
+    g = r"\d{1,3}(?:(?:,\s?|\s|\.(?=\d{3}(?!\d)))\d{3})+(?!\d)|\d{4,}"     # "R1,395, 095" and "R1.395.095" in OCR'd PDFs
+    m = re.search(r"R\s?(" + g + r")(?:\.\d+)?(?:\s*[-–]\s*R?\s?(" + g + r"))?"
                   r"\s*(per annum|per month|p\.?a\.?|pm)?", salary_text or "", re.I)
     if not m:
         return ""
-    fmt = lambda x: "R" + f"{int(re.sub(r'[ ,]', '', x)):,}"
-    amt = fmt(m.group(1)) + (f" to {fmt(m.group(2))}" if m.group(2) else "")
+    fmt = lambda x: "R" + f"{int(re.sub(r'[ ,.]', '', x)):,}"
     per = (m.group(3) or "").lower()
+    if int(re.sub(r"[ ,.]", "", m.group(1))) < 15000 and not re.search(r"month|pm|hour|day|week|stipend", (per or salary_text or ""), re.I):
+        return ""                                     # "R1,395": the rest of the figure was lost in the PDF
+    amt = fmt(m.group(1)) + (f" to {fmt(m.group(2))}" if m.group(2) else "")
     return amt + (" a month" if "month" in per or per == "pm" else " a year" if per else "")
 
 
@@ -385,7 +388,8 @@ def short_salary(text):
         low = min(float(re.sub(r"[ ,]", "", h)) for h in hourly)
         return f"From R{low:,.0f} an hour"
     if not pay:
-        return norm_ws(re.split(r"[(.,;]", text or "")[0])[:60]
+        rest = norm_ws(re.split(r"[(.,;]", text or "")[0])[:60]
+        return "" if re.fullmatch(r"R\s?\d{1,2}", rest) else rest
     lvl = re.search(r"\bLevel\s*(\d{1,2})", text or "", re.I)
     return pay + (f" (Level {int(lvl.group(1))})" if lvl else "")
 
