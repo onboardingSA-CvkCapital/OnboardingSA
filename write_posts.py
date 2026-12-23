@@ -426,6 +426,10 @@ def write_one(j, old=None):
                     break
             except Exception:
                 pass
+        trimmed = drop_bad(post, src)
+        if trimmed is not post and not verify(trimmed, src):
+            post, probs = trimmed, []
+            break
         feedback = "\n".join("- " + p for p in probs)
     prev_rec = load(j["id"]) or {}
     runs = (prev_rec.get("runs", 1) + 1) if prev_rec.get("hash") == advert_hash(j) and prev_rec.get("rules") == RULES_VERSION else 1
@@ -492,6 +496,28 @@ def pending(jobs):
     return out
 
 
+def drop_bad(post, src):
+    """Take out the sentences that copy the advert or name something the advert does not have. Taking text out adds
+    nothing, so what is left is kept only if it still passes every check (every requirement still there)."""
+    p = dict(post)
+    for _ in range(4):
+        bad = []
+        for x in check(p, src):
+            m = re.match(r'"(.+?)" is copied', x)
+            if m:
+                ws = m.group(1).split()
+                bad += [ws[:3], ws[-3:]]
+            m = re.match(r"(\S+) is not in the advert", x)
+            if m:
+                bad.append([m.group(1)])
+        if not bad:
+            break
+        for k in PARAS:
+            sents = re.split(r"(?<=[.!?])\s+", p.get(k) or "")
+            p[k] = " ".join(x for x in sents if not any(all(t in x for t in b) for b in bad))
+    return p if not check(p, src) else post
+
+
 def revalidate(jobs):
     """Without the model: a post written for an earlier version of the same advert (the cleaning changed its
     text), or one that failed only on checker flags the advert itself supports, is checked again against the
@@ -506,7 +532,7 @@ def revalidate(jobs):
         if not stale and not r.get("failed"):
             continue
         src = advert(j)
-        cand = tidy(dict(cand))
+        cand = drop_bad(tidy(dict(cand)), src)
         probs = check(cand, src)
         if not stale:
             probs += [p for p in r.get("problems", []) if p.startswith("not supported by the advert: ")
