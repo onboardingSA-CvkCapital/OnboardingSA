@@ -285,6 +285,39 @@ FILLER_SENT = re.compile(r"^(?:These (?:are|qualifications|competencies|skills|r
                          r"|[^.]*\b(?:opportunit\w+ for growth|well-established company|growth within)\b[^.]*)\.$")
 
 
+# Sentences about the advert itself, or about how a requirement should be read, instead of about the job.
+META_SENT = re.compile(
+    r"\b(?:the advert|the advertisement|the official advert)\b[^.]*\b(?:does not|doesn't|do not|did not|makes it|mentions? (?:a )?preference|"
+    r"repeats?|also (?:does|notes))\b"
+    r"|\b(?:not|nothing) (?:explicitly )?(?:specif\w*|stated|mentioned|listed|outlined)\b"
+    r"|\bno (?:specific|particular|mention|other|additional|further)\b[^.]*\b(?:provided|mentioned|stated|specified|listed|required)\b"
+    r"|^There (?:is|are) no (?:mention|specific|compulsory|mentions)\b"
+    r"|\b(?:it is implied|it is expected that|is expected, though|should be disregarded|may help improve|repeated in the advert)\b"
+    r"|\bas stated in the advert\b|\bwhich is compulsory\.$"
+    r"|\bensures? the candidate\b|\bindicates the necessary\b|\bmeans the applicant must\b|\bwhich (?:refers to|stands for)\b"
+    r"|^(?:While )?[Ss]ome (?:of (?:these|the) )?(?:competencies|skills)\b[^.]*\b(?:advantage\w*|preferred|mandatory|considered)\b"
+    r"|^While some competencies\b|\badvantageous but (?:are )?not (?:required|mandatory)\b"
+    r"|^All (?:requirements|the requirements) are based on\b|^(?:It|The requirements) (?:focuses|focus|are based) on\b"
+    r"|^For further details, contact\b|^Applications should be sent to the (?:email or portal|specified online portal)\b"
+    r"|^All applicants are encouraged to apply, but\b|^Candidates with the specified\b",
+    re.I)
+CAPS_SENT = re.compile(r"^[^a-z]{12,}$")          # a sentence shouted in capitals, copied from the advert's notes
+
+
+def _same(a, b):
+    """Two sentences that say the same thing (the writer sometimes repeats a sentence with a word changed)."""
+    wa, wb = set(re.findall(r"[a-z0-9]+", a.lower())), set(re.findall(r"[a-z0-9]+", b.lower()))
+    return len(wa) >= 6 and len(wb) >= 6 and len(wa & wb) / min(len(wa), len(wb)) >= 0.85
+
+
+def _fix_text(x):
+    x = re.sub(r"\bS,\s?ANC\b", "SANC", x)
+    x = re.sub(r"\{([^{}]{1,30})\}", r"(\1)", x)
+    x = re.sub(r"\bPret,\s?oria\b|\bPret oria\b|\bPret\.(?=\s|$)|\bPret, Pretoria\b", "Pretoria", x)
+    x = re.sub(r"\b([A-Za-z]+),([A-Za-z.]+@[\w.-]+)", r"\1.\2", x)    # "kwadabekaCHC,HRJob@..." in an email address
+    return x
+
+
 def tidy_post(post, j):
     """Fixed rules on a finished post: no filler sentences about the advert, no line said twice, and for a
     company post a plain account of how to apply (the writer once sent readers to an email the advert never gave)."""
@@ -292,13 +325,17 @@ def tidy_post(post, j):
         sents = [x for x in re.split(r"(?<=[.!?])\s+", post[k].strip()) if x]
         out, seen = [], set()
         for x in sents:
+            x = _fix_text(x)
             key = "licence" if re.search(r"driv\w*.{0,3}s?\s*licen[cs]e", x, re.I) and len(x) < 90 else x.lower()
-            if FILLER_SENT.match(x) or key in seen:
+            if FILLER_SENT.match(x) or META_SENT.search(x) or CAPS_SENT.match(x) or key in seen or any(_same(x, o) for o in out):
                 continue
             seen.add(key)
             out.append(x)
         post[k] = " ".join(out) if out else post[k]
     from job_extras import source_of
+    ref = (j.get("reference_no") or "").strip()
+    if source_of(j) == "gov" and ref and not re.match(r"(?:PSV|KZNH)-", ref) and ref.lower() not in post["apply"].lower() and not re.search(r"[A-Z]{2,}[\s/-]*\d", post["apply"]):
+        post["apply"] = post["apply"].rstrip() + f" The reference number to quote is {ref}."
     if source_of(j) != "gov":
         emp = j.get("employer") or "the employer"
         when = f" before it closes on {fmt_date(j['closing_date'])}" if j.get("closing_date") else ", as soon as you can, because the post closes once it is filled"

@@ -30,7 +30,10 @@ RULES = """You write one South African job advert as an original OnboardingSA jo
 Facts:
 - Use ONLY facts stated in the advert. Never add pay, dates, benefits, places, years, qualifications or duties that are not in it.
 - Copy every number, date, amount, qualification name, NQF level, licence code, registration body, acronym, reference number, address and email exactly as the advert writes it.
-- If the advert does not say something, leave it out. Do not guess.
+- If the advert does not say something, leave it out. Do not guess. Never write about what the advert does not say,
+  never explain what a requirement "means" or "ensures", and never say that skills "may be an advantage".
+- "Grade 1", "Grade 2" and "Grade 3" in a nursing or public service advert are salary levels of the post, not school
+  qualifications: say what experience each grade needs. Only "Grade 12" is a school qualification.
 - Requirements come only from what the advert says applicants must have. Documents that shortlisted candidates bring later are not requirements. Never call something required if the advert says it is an advantage or preferred.
 
 Style:
@@ -144,11 +147,29 @@ def copied(post, src, n=10):
     return out
 
 
+def grade_mixups(text):
+    """Post grades (salary levels) read as qualifications, or one grade given two different experience levels."""
+    out = []
+    if re.search(r"\bGrade [1-4](?: (?:or|and) Grade [1-4])? qualifications?\b|\bhold Grade [1-4] and Grade [1-4]\b"
+                 r"|\bGrade [1-4] is required\b", text):
+        out.append("a post grade (Grade 1, 2 or 3) is written as a qualification: the grades are salary levels, say what experience each needs")
+    for g in re.findall(r"\bGrade 0?([1-4])\b", text):
+        sents = [x for x in re.split(r"(?<=[.!?])\s+", text) if re.search(r"\bGrade 0?" + g + r"\b", x)]
+        none = any(re.search(r"\bno (?:specific )?(?:work )?experience\b|requires no experience|no experience is (?:required|needed)", x, re.I) for x in sents)
+        some = any(re.search(r"\b(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten)\b[^.]{0,25}\byears?\b", x, re.I)
+                   and not re.search(r"\bno\b", x, re.I) for x in sents)
+        if none and some:
+            out.append(f"Grade {g} is said to need no experience and also some years of experience: say it once, correctly")
+            break
+    return out
+
+
 def check(post, src):
     """Problems that make a post unusable. Empty list means it passed."""
     probs = []
     if "role" not in post:
         return ["written in the old list format, not as paragraphs"]
+    probs += grade_mixups(str(post.get("requirements") or ""))
     for k in PARAS:
         if not isinstance(post.get(k), str) or len(post[k].split()) < (15 if k in ("apply", "intro") else 25):
             probs.append(f'"{k}" is missing or too short')
