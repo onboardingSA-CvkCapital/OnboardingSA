@@ -281,7 +281,7 @@ footer.site a{color:var(--navy);text-decoration:none;font-weight:500}
       <a class="jobcard" href="jobs/KZNH-MOSV-06-2026-489ec.html" aria-label="Facility Information Officer at Department of Health (KwaZulu-Natal)"><div class="card-head"><div class="avatar"><img src="https://raw.githubusercontent.com/onboardingSA-CvkCapital/OnboardingSA/main/government.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('DO'))"></div><div class="card-head-txt"><h3>Facility Information Officer</h3><div class="emp">Department of Health (KwaZulu-Natal)</div><div class="loc">Mosvold District Hospital, KwaZulu-Natal</div></div></div><div class="chips"><span class="chip">Permanent</span><span class="chip">R338,106 a year</span><span class="chip close-soon">Closes 4 Jan 2027 · 2 days left</span></div></a>
       <a class="jobcard" href="jobs/KZNH-MOSV-05-2026-76e1d.html" aria-label="Assistant Director: Facilities (Mosvold District Hospital) at Department of Health (KwaZulu-Natal)"><div class="card-head"><div class="avatar"><img src="https://raw.githubusercontent.com/onboardingSA-CvkCapital/OnboardingSA/main/government.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('DO'))"></div><div class="card-head-txt"><h3>Assistant Director: Facilities (Mosvold District Hospital)</h3><div class="emp">Department of Health (KwaZulu-Natal)</div><div class="loc">Mosvold District Hospital, KwaZulu-Natal</div></div></div><div class="chips"><span class="chip">Permanent</span><span class="chip">R487,197 a year</span><span class="chip close-soon">Closes 4 Jan 2027 · 2 days left</span></div></a>
       <a class="jobcard" href="jobs/KZNH-MOSV04-2026-77bcf.html" aria-label="Assistant Manager Nursing (THEATRE, CCSD, TRAUMA &amp; OUTPATIENT) at Department of Health (KwaZulu-Natal)"><div class="card-head"><div class="avatar"><img src="https://raw.githubusercontent.com/onboardingSA-CvkCapital/OnboardingSA/main/government.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('DO'))"></div><div class="card-head-txt"><h3>Assistant Manager Nursing (THEATRE, CCSD, TRAUMA &amp; OUTPATIENT)</h3><div class="emp">Department of Health (KwaZulu-Natal)</div><div class="loc">Mosvold District Hospital, KwaZulu-Natal</div></div></div><div class="chips"><span class="chip">Permanent</span><span class="chip">R785,568 a year</span><span class="chip close-soon">Closes 4 Jan 2027 · 2 days left</span></div></a>
-      <a class="jobcard" href="jobs/PSV-2026-44-191.html" aria-label="Director: Manufacturing Industries at Department of Trade, Industry and Competition"><div class="card-head"><div class="avatar"><img src="https://raw.githubusercontent.com/onboardingSA-CvkCapital/OnboardingSA/main/government.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('DO'))"></div><div class="card-head-txt"><h3>Director: Manufacturing Industries</h3><div class="emp">Department of Trade, Industry and Competition</div><div class="loc">Pretoria, Gauteng</div></div></div><div class="chips"><span class="chip">Permanent</span><span class="chip">R1,317,384 a year (Level 13)</span><span class="chip close-soon">Closes 4 Jan 2027 · 2 days left</span></div></a>
+      <a class="jobcard" href="jobs/PSV-2026-44-191-pretoria.html" aria-label="Director: Manufacturing Industries at Department of Trade, Industry and Competition"><div class="card-head"><div class="avatar"><img src="https://raw.githubusercontent.com/onboardingSA-CvkCapital/OnboardingSA/main/government.png" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('DO'))"></div><div class="card-head-txt"><h3>Director: Manufacturing Industries</h3><div class="emp">Department of Trade, Industry and Competition</div><div class="loc">Pretoria, Gauteng</div></div></div><div class="chips"><span class="chip">Permanent</span><span class="chip">R1,317,384 a year (Level 13)</span><span class="chip close-soon">Closes 4 Jan 2027 · 2 days left</span></div></a>
       <!--JOBS_END-->
     </div>
     <div class="pager" id="pager"></div>
@@ -513,8 +513,8 @@ function boot(rows){
     .map(j=>{
       const ref=(j.reference_no||'').trim();
       const preset=(j._rawid||'').trim();
-      if(ref){ j.id=ref; seen.add(ref); }
-      else if(preset){ j.id=preset; seen.add(preset); }
+      if(preset){ j.id=preset; seen.add(preset); }
+      else if(ref){ j.id=ref; seen.add(ref); }
       else { j.id=makeJobId({job_title:j.job_title,employer:j.employer},seen); }
       return j;
     });
@@ -591,8 +591,8 @@ function quickRender(rows){
     .map(j=>{
       const ref=(j.reference_no||'').trim();
       const preset=(j._rawid||'').trim();
-      if(ref){ j.id=ref; seen.add(ref); }
-      else if(preset){ j.id=preset; seen.add(preset); }
+      if(preset){ j.id=preset; seen.add(preset); }
+      else if(ref){ j.id=ref; seen.add(ref); }
       else { j.id=makeJobId({job_title:j.job_title,employer:j.employer},seen); }
       return j;
     });

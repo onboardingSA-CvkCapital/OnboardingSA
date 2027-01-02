@@ -97,7 +97,7 @@ def safe_id(rid):
 
 
 def render_card(j):
-    rid = j.get("reference_no") or j.get("id") or ""
+    rid = j.get("id") or j.get("reference_no") or ""          # pages are named by id (a split post: "PSV-2026-44-191-pretoria")
     href = f"jobs/{safe_id(rid)}.html"
     gold = " gold" if str(j.get("featured", "")).lower() == "yes" else ""
     badge = '<span class="badge">★ Featured</span>' if gold else ""
